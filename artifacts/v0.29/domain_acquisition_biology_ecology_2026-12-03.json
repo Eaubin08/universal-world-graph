@@ -1,0 +1,98 @@
+{
+  "status": "COMPLETED_IN_SCOPE",
+  "campaign_id": "v029-biology-ecology-supplement-20261203",
+  "acquisition": {
+    "status": "COMPLETED_IN_SCOPE",
+    "campaign_id": "v029-biology-ecology-supplement-20261203",
+    "processed_count": 2,
+    "results": [
+      {
+        "job_id": "421874d3-c38c-5f88-bdbc-b05476b86c3b",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "38ee207f-9197-5607-9a4e-bce227147fb1",
+        "summary_id": "b603ffb3-0ed3-5a7a-b5d3-24e4663d61e8",
+        "proposition_count": 8,
+        "assertion_count": 8,
+        "knowledge_record_count": 26,
+        "characters_processed": 14776,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "9f70d203-a67f-559e-b33f-150fbf872c68",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "aeab2c88-8d4d-5f61-8d88-9453c8980c7a",
+        "summary_id": "cfbae1db-a119-5016-9126-ca75b05d38db",
+        "proposition_count": 1,
+        "assertion_count": 1,
+        "knowledge_record_count": 21,
+        "characters_processed": 1402,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "COMPLETED_IN_SCOPE": 2
+    },
+    "source_body_persisted": false
+  },
+  "sources": [
+    {
+      "job_id": "421874d3-c38c-5f88-bdbc-b05476b86c3b",
+      "domain": "biology",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "38ee207f-9197-5607-9a4e-bce227147fb1",
+      "proposition_count": 8,
+      "g2_candidate_count": 8,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "e8e2f228-3bba-55d7-9867-292e12af25b4",
+      "typed_world_representation_id": "06ad93ab-d474-514c-a3f1-1a44c214c21a",
+      "typed_world_components": {
+        "entities_and_relations": 8,
+        "quantities": 0,
+        "units": 0,
+        "equations": 0,
+        "conditions": 0,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "summary_id": "b603ffb3-0ed3-5a7a-b5d3-24e4663d61e8",
+      "summary_status": "organized_candidate_summary"
+    },
+    {
+      "job_id": "9f70d203-a67f-559e-b33f-150fbf872c68",
+      "domain": "ecology",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "aeab2c88-8d4d-5f61-8d88-9453c8980c7a",
+      "proposition_count": 1,
+      "g2_candidate_count": 1,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "1e6ad4c5-c5d9-5763-b04b-837b7266c2c6",
+      "typed_world_representation_id": "94dff386-8dc3-57d3-aa75-e120f1858f32",
+      "typed_world_components": {
+        "entities_and_relations": 1,
+        "quantities": 0,
+        "units": 0,
+        "equations": 0,
+        "conditions": 0,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "summary_id": "cfbae1db-a119-5016-9126-ca75b05d38db",
+      "summary_status": "organized_candidate_summary"
+    }
+  ],
+  "source_text_persisted": false,
+  "scientific_validation_promoted": false,
+  "lineage": "Separate supplement campaign preserves the original two blocked source jobs and their evidence."
+}

@@ -1,0 +1,48 @@
+{
+  "queue": {
+    "status": "QUEUED",
+    "campaign_id": "uwg.v031.biology.evolution.openstax",
+    "job_ids": [
+      "c0c9f265-07be-553b-99de-ea92325ffdca",
+      "523b017a-5000-589e-b8cb-e326552e6269"
+    ],
+    "source_count": 2
+  },
+  "run": {
+    "status": "PARTIAL",
+    "campaign_id": "uwg.v031.biology.evolution.openstax",
+    "processed_count": 2,
+    "results": [
+      {
+        "job_id": "c0c9f265-07be-553b-99de-ea92325ffdca",
+        "status": "BLOCKED",
+        "error": "ValueError"
+      },
+      {
+        "job_id": "523b017a-5000-589e-b8cb-e326552e6269",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+        "summary_id": "a455f73e-bc4d-584c-be34-db9bed8e511f",
+        "proposition_count": 88,
+        "assertion_count": 91,
+        "knowledge_record_count": 47,
+        "characters_processed": 10953,
+        "limitation_count": 17,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "BLOCKED": 1,
+      "COMPLETED_IN_SCOPE": 1
+    },
+    "source_body_persisted": false
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "raw_body_persisted": false,
+  "license_correction": {
+    "previous_classification": "CC BY 4.0",
+    "corrected_classification": "CC BY-NC-SA 4.0",
+    "correction_basis": "current OpenStax Biology 2e licensing notice",
+    "metadata_revised_with_history": true
+  }
+}

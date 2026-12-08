@@ -1,0 +1,26 @@
+{
+  "status": "EXERCISED",
+  "math_composition": {
+    "operations": [
+      "math.simplify",
+      "math.differentiate",
+      "math.verify_derivative"
+    ],
+    "expression": "x**2 + 2*x + x",
+    "simplified": "x*(x + 3)",
+    "derivative": "2*x + 3",
+    "verified": true
+  },
+  "cognitive_composition_counts": {
+    "problem_count": 91,
+    "steps": 740,
+    "operations": [
+      "memory.fractal_context",
+      "memory.retrieve_for_problem",
+      "problem.classify",
+      "problem.reconstruct",
+      "problem.verify"
+    ]
+  },
+  "composition_model": "typed operation DAG linearized by dependency order; persisted before execution"
+}

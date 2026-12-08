@@ -1,0 +1,274 @@
+{
+  "version": "V0.32",
+  "status": "IMPLEMENTED_AND_EXERCISED",
+  "runtime": "canonical RuntimeEngine and shared SQLite candidate",
+  "new_capabilities_exercised": [
+    "domain.schema.compare_v032",
+    "domain.schema.extend_v032",
+    "domain.schema.register_v032",
+    "multimodal.science_chain_v032",
+    "patrimony.exact_duplicates.assess_v032",
+    "relations.compose_candidate_v032",
+    "representation.compare_v032",
+    "representation.convert_v032",
+    "representation.reconstruct_v032",
+    "revision.impact.discover_v032",
+    "scientific.model.readiness_v032",
+    "scientific.result.compare_observation_v032",
+    "sources.cache.reuse_v032",
+    "spatial.bounds.compare_v032"
+  ],
+  "receipts": [
+    {
+      "capability": "representation.convert_v032",
+      "status": "EXECUTED",
+      "input_record_ids": [
+        "d5e87510-9089-5853-ac47-1d96a34a68bd",
+        "9dd06112-8364-5fd3-b472-1e8e33ed09b7"
+      ],
+      "input_was_synthetic": false,
+      "representation_id": "c77113ff-4afe-53b6-b26a-23b1528e2692",
+      "form": "structured_graph",
+      "unknown_fields_retained": true,
+      "information_loss": []
+    },
+    {
+      "capability": "representation.convert_v032",
+      "status": "EXECUTED",
+      "input_record_ids": [
+        "d5e87510-9089-5853-ac47-1d96a34a68bd",
+        "9dd06112-8364-5fd3-b472-1e8e33ed09b7"
+      ],
+      "input_was_synthetic": false,
+      "representation_id": "79739f63-7200-5914-9004-a7730ab5b017",
+      "form": "adjacency",
+      "unknown_fields_retained": true,
+      "information_loss": []
+    },
+    {
+      "capability": "representation.convert_v032",
+      "status": "EXECUTED",
+      "input_record_ids": [
+        "d5e87510-9089-5853-ac47-1d96a34a68bd",
+        "9dd06112-8364-5fd3-b472-1e8e33ed09b7"
+      ],
+      "input_was_synthetic": false,
+      "representation_id": "0f785b9b-b49a-50fb-b7e4-8f444af876bf",
+      "form": "tabular",
+      "unknown_fields_retained": true,
+      "information_loss": []
+    },
+    {
+      "capability": "representation.reconstruct_v032",
+      "status": "TESTED_PASS",
+      "exact": true,
+      "source_records_still_extant": true
+    },
+    {
+      "capability": "representation.compare_v032",
+      "status": "EXECUTED",
+      "structural_identity": true,
+      "semantic_equivalence": "UNKNOWN"
+    },
+    {
+      "capability": "sources.cache.reuse_v032",
+      "status": "FRESH",
+      "source_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+      "network_request_performed": false,
+      "linked_record_count": 304,
+      "limitation": null
+    },
+    {
+      "capability": "representation.convert_v032",
+      "status": "EXECUTED",
+      "scenario": "C05 historical to temporal representation",
+      "source_record_id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+      "input_was_synthetic": false,
+      "temporal_projection": {
+        "events_and_periods": [
+          {
+            "record_id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+            "kind": "world_event",
+            "label": "ICS geologic-time boundary-age update reported by USGS",
+            "frame_id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+            "start": "2023",
+            "end": "2023",
+            "time_role": "unknown",
+            "uncertainty": "unknown",
+            "source_ids": [
+              "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d"
+            ],
+            "opaque_record": {
+              "assertion_kind": "revision",
+              "causality_inferred": false,
+              "confirmation_or_revision_time": null,
+              "created_at": "2026-12-08T12:28:37.250920+00:00",
+              "description": "The USGS geologic-time bookmark states that its boundary age estimates were ratified by the International Commission on Stratigraphy in 2023.",
+              "description_time": null,
+              "domain": "history of geology and scientific standardization",
+              "entity_ids": [
+                "abfc4e55-4d64-5928-8552-a9a5533c6840"
+              ],
+              "epistemic_status": "asserted_in_source",
+              "event_time": null,
+              "id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+              "interpretation_id": null,
+              "knowledge_times": {},
+              "observation_time": null,
+              "record_type": "world_event",
+              "related_record_ids": [
+                "abfc4e55-4d64-5928-8552-a9a5533c6840"
+              ],
+              "revision": 1,
+              "source_ids": [
+                "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d"
+              ],
+              "source_locator": "USGS GIP 141: 2023 geologic-time boundary-age note",
+              "spatial": {},
+              "temporal": {
+                "calendar": "proleptic Gregorian year",
+                "end": "2023",
+                "frame_id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+                "precision": "calendar year only; the month/day is not stated by this source",
+                "scale": "year CE",
+                "start": "2023",
+                "uncertainty": {
+                  "lower": 0,
+                  "upper": 0
+                },
+                "uncertainty_model": "exact"
+              },
+              "theory_time": null,
+              "title": "ICS geologic-time boundary-age update reported by USGS",
+              "uwg_acquisition_time": "2026-12-08T12:28:37.250883+00:00"
+            }
+          }
+        ],
+        "unresolved_temporal_records": [],
+        "date_roles_conflated": false,
+        "unknown_fields_retained": true
+      },
+      "date_roles_conflated": false
+    },
+    {
+      "capability": "domain.schema.register_v032",
+      "status": "EXECUTED",
+      "scenario": "capoeira movement schema scaffold",
+      "domain_facts_acquired": false,
+      "schema_id": "6a254f7a-be71-5481-b5a0-f9627630ac7d",
+      "unknown_fields_preserved": true
+    },
+    {
+      "capability": "domain.schema.extend_v032",
+      "status": "EXECUTED",
+      "parent_schema_preserved": true,
+      "new_schema_id": "d51b7582-0365-5a5e-bf73-d0db72585836",
+      "versioned_without_overwrite": true
+    },
+    {
+      "capability": "domain.schema.compare_v032",
+      "status": "EXECUTED",
+      "right_only_properties": [
+        "measurement",
+        "spatial_reference_frame"
+      ],
+      "automatic_schema_merge": false
+    },
+    {
+      "capability": "domain.schema.register_v032",
+      "status": "EXECUTED",
+      "scenario": "domain without a dedicated UWG engine",
+      "schema_id": "86b83b76-5449-50da-9bae-3b34a0596c37",
+      "domain_facts_acquired": false,
+      "schema_scaffold_only": true
+    },
+    {
+      "capability": "multimodal.science_chain_v032",
+      "status": "EXECUTED",
+      "scenario": "C03 image-to-science chain on available persisted candidate records",
+      "chain_id": "80db2b43-b098-5fc8-9cb5-662013c95834",
+      "chain_status": "partial_with_unknowns",
+      "stage_statuses": {
+        "visual_record_id": "UNKNOWN",
+        "object_id": "PRESENT_CANDIDATE",
+        "concept_id": "PRESENT_CANDIDATE",
+        "phenomenon_id": "PRESENT_CANDIDATE",
+        "spatial_context_id": "PRESENT_CANDIDATE",
+        "scientific_model_id": "PRESENT_CANDIDATE"
+      },
+      "unknown_stages": [
+        "visual_record_id"
+      ],
+      "scientific_validity": "UNKNOWN",
+      "no_visual_or_scientific_identity_inferred": true
+    },
+    {
+      "capability": "scientific.model.readiness_v032",
+      "status": "EXECUTED",
+      "model_id": "80e9ba9e-1a52-5d37-b808-f6dcbfcaae92",
+      "readiness": "READY_FOR_BOUNDED_CALCULATION",
+      "unresolved_symbols": [],
+      "scientific_validation": "NOT_VALIDATED",
+      "calculation_performed": false
+    },
+    {
+      "capability": "scientific.result.compare_observation_v032",
+      "status": "BLOCKED",
+      "calculation_id": "48b9fd1b-524b-502f-bf18-b57d1d2476ca",
+      "observation_id": "fd02cf33-a473-5b5b-8d99-24dd32f99209",
+      "result": null,
+      "reason": "UNKNOWN: observation has no explicit finite numeric value",
+      "model_validation_established": false
+    },
+    {
+      "capability": "revision.impact.discover_v032",
+      "status": "EXECUTED",
+      "record_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+      "potentially_affected_count": 398,
+      "records_modified": false,
+      "revisions_propagated": false
+    },
+    {
+      "capability": "patrimony.exact_duplicates.assess_v032",
+      "status": "EXECUTED",
+      "input_was_synthetic": false,
+      "input_count": 2,
+      "duplicate_group_count": 0,
+      "records_deleted_or_merged": false
+    },
+    {
+      "capability": "spatial.bounds.compare_v032",
+      "status": "EXECUTED",
+      "synthetic_fixture": true,
+      "coordinate_topology": "intersects",
+      "geographic_meaning": "UNKNOWN"
+    },
+    {
+      "capability": "spatial.bounds.compare_v032",
+      "status": "BLOCKED",
+      "synthetic_fixture": true,
+      "incompatible_frames_remain_unknown": true
+    },
+    {
+      "capability": "relations.compose_candidate_v032",
+      "status": "EXECUTED",
+      "synthetic_fixture": true,
+      "result_status": "candidate",
+      "epistemic_status": "candidate",
+      "input_relations_preserved": true
+    },
+    {
+      "capability": "representation.reconstruct_v032",
+      "status": "TESTED_PASS",
+      "after_runtime_restart": true,
+      "exact": true,
+      "no_new_acquisition": true
+    }
+  ],
+  "interpretation_limits": [
+    "Synthetic fixtures test deterministic primitives only.",
+    "Existing graph records may themselves be candidates; exercise does not validate their science.",
+    "Missing visual/geographic/scientific links remain UNKNOWN.",
+    "No Obsidia engine or KX108 authority is reconstructed or modified."
+  ]
+}

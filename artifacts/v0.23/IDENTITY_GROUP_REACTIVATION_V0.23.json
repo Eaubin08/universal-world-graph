@@ -1,0 +1,8 @@
+{
+  "status": "IMPLEMENTED_AND_TESTED_PASS",
+  "test_fixture": "synthetic runtime graph with concept and explicit canonical identity plus linked definition",
+  "synthetic_test_passed": true,
+  "candidate_corpus_effects": 0,
+  "interpretation": "repeated representations add a weak contextual score only; they are not independent evidence",
+  "real_corpus_effect_observed": false
+}

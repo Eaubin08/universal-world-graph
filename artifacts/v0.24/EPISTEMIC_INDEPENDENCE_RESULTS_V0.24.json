@@ -1,0 +1,22 @@
+{
+  "providers": [
+    "Article authors; CC BY 4.0",
+    "NASA Earth Observatory",
+    "National Institute of Standards and Technology",
+    "NumPy Developers",
+    "Python Software Foundation",
+    "SymPy Development Team",
+    "U.S. Geological Survey"
+  ],
+  "distinct_origin_groups": [
+    "docs.python.org",
+    "docs.sympy.org",
+    "journals.plos.org",
+    "numpy.org",
+    "science.nasa.gov",
+    "www.nist.gov",
+    "www.usgs.gov"
+  ],
+  "corroboration_claimed": false,
+  "note": "Different web pages from the same provider are not independent evidence."
+}

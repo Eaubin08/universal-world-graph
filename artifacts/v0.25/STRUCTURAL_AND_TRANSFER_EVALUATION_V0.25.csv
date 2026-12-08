@@ -1,0 +1,5 @@
+﻿case_id,input,expected_scope,observed,status,method
+source_pair_1,citizen_science_foodweb -> marine_foodweb,candidate topology mapping with no scientific equivalence claim,no_subgraph_mapping_found,PARTIAL,deterministic graph matching over source-extracted proposition candidates
+source_pair_2,sympy_calculus -> nist_si,candidate topology mapping with no scientific equivalence claim,no_subgraph_mapping_found,PARTIAL,deterministic graph matching over source-extracted proposition candidates
+source_pair_3,sympy_calculus -> citizen_science_foodweb,candidate topology mapping with no scientific equivalence claim,no_subgraph_mapping_found,PARTIAL,deterministic graph matching over source-extracted proposition candidates
+transfer_execution,stored methods,"preconditions, adaptation, execution and verification",not exercised,NOT_IMPLEMENTED,not evaluated

@@ -1,0 +1,351 @@
+{
+  "schema": "UWG_DONOR_COMPONENT_PROVENANCE_V0.18",
+  "recovery_scope": "targeted_read_only",
+  "source_repositories_mutated": false,
+  "git_merge": false,
+  "recovered_adapted_files": [
+    {
+      "source_path": "brody/linguistic/french_grammar.py",
+      "source_sha256": "A3B875A2C9DD729869497CD35726F45D435A0F485CB064D5531E899A93B84083",
+      "target_path": "worldgraph/_donor_grammar/french_grammar.py",
+      "adapted_sha256": "95BAA6587D5CC06F36E3F2246CFA64434AFCB13950847F94EC375C76BBCE33E4",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "brody/linguistic/english_grammar.py",
+      "source_sha256": "3124322FC3EF19C386D5D1BEDC3A9DF5F5272A3153F37CE6D8CFBFD4BC72D003",
+      "target_path": "worldgraph/_donor_grammar/english_grammar.py",
+      "adapted_sha256": "D79E55134DBD140CE3D12EFBC77270BD3D08E03C2DA4965A5D658AC56FE7ADB2",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "brody/linguistic/primitives.py",
+      "source_sha256": "5BBD526199EC5A67AA68122497A64BD3979B5DD558B42CE5F86CBFE67822AD5C",
+      "target_path": "worldgraph/_donor_grammar/primitives.py",
+      "adapted_sha256": "5BBD526199EC5A67AA68122497A64BD3979B5DD558B42CE5F86CBFE67822AD5C",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "brody/linguistic/ordered_meaning_flow.py",
+      "source_sha256": "FCBF647665A69CC42F68B1E58A9BD392A3FDF3C79B6BB02C6071EE1D36B9AE37",
+      "target_path": "worldgraph/_donor_grammar/ordered_meaning_flow.py",
+      "adapted_sha256": "9CCEC89B57041F202B321F1EFD50984A77FBE34105120E06A6CC0A7BA3BF5F1E",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "brody/linguistic/flow_validators.py",
+      "source_sha256": "7546CC4EAADFCFAF7E462AF0D807E148FE7C2F04090C2215AAE9613730707F73",
+      "target_path": "worldgraph/_donor_grammar/flow_validators.py",
+      "adapted_sha256": "7546CC4EAADFCFAF7E462AF0D807E148FE7C2F04090C2215AAE9613730707F73",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "brody/linguistic/lexicon.py",
+      "source_sha256": "667BB6A48CC8E55F3D2006BCC45CCDD54DA9160493C62CE89AA1EA33D55046E8",
+      "target_path": "worldgraph/_donor_grammar/lexicon.py",
+      "adapted_sha256": "B3534F3AB06908ED5BE71E4E8DEF520A59D5E22214421B645F0A5A8708968A3D",
+      "source_ref": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/clause_scope.py",
+      "source_sha256": "220F4856BED44B30AEB8C55C4AF64755AC5A2096A3575E3D4DCF167FDC5F537E",
+      "target_path": "worldgraph/_donor_grammar/clause_scope.py",
+      "adapted_sha256": "220F4856BED44B30AEB8C55C4AF64755AC5A2096A3575E3D4DCF167FDC5F537E",
+      "source_ref": "9962f2c06852cedbf5c3849b7684591963801b36 (preserved at 308f1ef0064b74e7d0f9c8ac4684d3463a373bf9)",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/discourse_references.py",
+      "source_sha256": "2F3DA7CD5C98DD97E529A861C13AA15F0CE956C65ED62C71709D2AB58DEC6C9C",
+      "target_path": "worldgraph/_donor_grammar/discourse_references.py",
+      "adapted_sha256": "2F3DA7CD5C98DD97E529A861C13AA15F0CE956C65ED62C71709D2AB58DEC6C9C",
+      "source_ref": "9962f2c06852cedbf5c3849b7684591963801b36 (preserved at 308f1ef0064b74e7d0f9c8ac4684d3463a373bf9)",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    },
+    {
+      "source_path": "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/reference_candidates.py",
+      "source_sha256": "433AB6C4B5A1E07ED30F705B98B7BCBF56628AA06BDFE652C32F31AFF234D7CE",
+      "target_path": "worldgraph/_donor_grammar/reference_candidates.py",
+      "adapted_sha256": "433AB6C4B5A1E07ED30F705B98B7BCBF56628AA06BDFE652C32F31AFF234D7CE",
+      "source_ref": "9962f2c06852cedbf5c3849b7684591963801b36 (preserved at 308f1ef0064b74e7d0f9c8ac4684d3463a373bf9)",
+      "status": "REUSE_WITH_ADAPTER",
+      "notes": "Local UWG adapter; provenance retained; no donor runtime imported."
+    }
+  ],
+  "inspected_extracted_files_not_copied": [
+    {
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "source_commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "source_path": "brody/memory/fractal.py",
+      "source_sha256": "FEC8D5732E38F978CC0718093E4DD0DE0767CB162C82FBF7DB40E55C3A4C8BCB",
+      "bytes": 4045,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "source_commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "source_path": "brody/memory/ars_ard.py",
+      "source_sha256": "3DFB1EEE6192FF7A5A96A771DF4EB138278E1064FB2DB8AFFDE9F74663BAFCBA",
+      "bytes": 4194,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "source_commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "source_path": "brody/memory/swarm.py",
+      "source_sha256": "0FF76049D64B15F08D4D664991A894EBBC7FB86A8F25E735D28405F58C12A41A",
+      "bytes": 5482,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "source_commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "source_path": "brody/memory/srl.py",
+      "source_sha256": "9D569EFBC30520DFEC4B95DA4738D411E1BC779BB6A98F7192980C018EAFDA07",
+      "bytes": 3956,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/brody-world-physique-obsidien-",
+      "source_commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "source_path": "brody_world_physique/experience_memory_v1.py",
+      "source_sha256": "2BEEEDE815F94049DEF618A2535DC06EDEF60489FECA6EB4205AC8ED52ADCFEB",
+      "bytes": 27442,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/brody-world-physique-obsidien-",
+      "source_commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "source_path": "brody_world_physique/contracts_v0.py",
+      "source_sha256": "229A5E074A220EBE6BABF37CD0CF51C9ACD8DD9C0587F9AC22127B66CEFC9357",
+      "bytes": 15037,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/brody-world-physique-obsidien-",
+      "source_commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "source_path": "brody_world_physique/compositional_learning_and_real_interstack_v1.py",
+      "source_sha256": "864D2D98CBE7990FF5AFEA0C8F64FC3DDD566B19C0063249BB937C2502A7AAD9",
+      "bytes": 46161,
+      "status": "REQUIRES_EXTRACTION"
+    },
+    {
+      "source_repo": "Eaubin08/brody-world-physique-obsidien-",
+      "source_commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "source_path": "brody_world_physique/multidimensional_retrieval_v2.py",
+      "source_sha256": "E064E0796D533DBAE2B2009410D91C56E0AB0E106DB49B784BB9CE9DCB02D17C",
+      "bytes": 18194,
+      "status": "REQUIRES_EXTRACTION"
+    }
+  ],
+  "component_assessments": [
+    {
+      "id": "fr_en_grammar",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot2-linguistic-core",
+      "commit": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "paths": [
+        "brody/linguistic/french_grammar.py",
+        "brody/linguistic/english_grammar.py",
+        "brody/linguistic/primitives.py",
+        "tests/linguistic/test_native_chain_e2e.py",
+        "tests/linguistic/test_native_fr_en_grammar_analysis_v1.py"
+      ],
+      "contracts": [
+        "UtteranceFrame",
+        "PredicateUnit",
+        "Argument",
+        "LatticeRelation"
+      ],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "Recovered FR/EN parsers feed UWG frame and proposition candidates."
+    },
+    {
+      "id": "F10_source_and_diagnostics",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202-contributions",
+      "commit": "308f1ef0064b74e7d0f9c8ac4684d3463a373bf9",
+      "paths": [
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/tests/test_native_complex_grammar_f10.py",
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/tests/test_native_grammar_f10b.py",
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/docs/BRODY_FR_EN_NATIVE_GRAMMAR_BUILD_V1.md",
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/_provenance_linguistique_runtime.csv"
+      ],
+      "contracts": [],
+      "status": "UNKNOWN",
+      "assessment": "No reuse claim."
+    },
+    {
+      "id": "clause_scope_and_discourse_refs",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202-contributions",
+      "commit": "308f1ef0064b74e7d0f9c8ac4684d3463a373bf9",
+      "paths": [
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/clause_scope.py",
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/discourse_references.py",
+        "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/reference_candidates.py"
+      ],
+      "contracts": [],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "Adapted resolvers consume UWG-scoped candidate mentions; unresolved alternatives retained."
+    },
+    {
+      "id": "ordered_meaning_flow",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot2-linguistic-core",
+      "commit": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "paths": [
+        "brody/linguistic/ordered_meaning_flow.py",
+        "brody/linguistic/flow_validators.py"
+      ],
+      "contracts": [
+        "FlowFamily",
+        "FlowPath",
+        "OrderedMeaningFlow"
+      ],
+      "status": "EXERCISED",
+      "assessment": "Flows derived from recovered parser frames; descriptive candidates only."
+    },
+    {
+      "id": "event_reference_semantic_closure",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot3-native-memory",
+      "commit": "c6f1e3e8ef15abb5d71cc841ffc40c06e956cf45",
+      "paths": [
+        "brody/linguistic/event_reference_resolution.py",
+        "brody/linguistic/semantic_closure.py",
+        "brody/linguistic/event_index.py"
+      ],
+      "contracts": [],
+      "status": "REQUIRES_EXTRACTION",
+      "assessment": "Not copied; UWG retains unresolved dependencies as explicit gaps."
+    },
+    {
+      "id": "memory_retrieval_context_continuity",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot3-native-memory",
+      "commit": "c6f1e3e8ef15abb5d71cc841ffc40c06e956cf45",
+      "paths": [
+        "brody/memory/native_reader.py",
+        "brody/context/context_assembly.py",
+        "brody/context/contracts.py",
+        "brody/memory/continuity.py",
+        "tests/memory/test_native_memory_e2e.py"
+      ],
+      "contracts": [],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "UWG's own shared-SQLite memory packet and Continuum are used; donor runtime/provider not imported."
+    },
+    {
+      "id": "memzum_activation_assessment",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "paths": [],
+      "contracts": [],
+      "status": "INCOMPATIBLE",
+      "assessment": "Do not port KX108-specific score dimensions; UWG activation remains its own candidate retrieval."
+    },
+    {
+      "id": "fractal_link_validation",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "paths": [],
+      "contracts": [
+        "StructuredFractalLink"
+      ],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "Evidence-linked candidate edges; failed candidates are reported, never deleted."
+    },
+    {
+      "id": "ars_ard_candidate_projection",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "paths": [],
+      "contracts": [],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "UWG candidate temporal/symbolic relations; donor snapshots remain inactive."
+    },
+    {
+      "id": "swarm_candidate_validation",
+      "source_repo": "Eaubin08/obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "paths": [],
+      "contracts": [],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "Distinct actor route preferences; no consensus or truth effect."
+    },
+    {
+      "id": "visual_compositional_experience",
+      "source_repo": "Eaubin08/brody-world-physique-obsidien-",
+      "branch": "main",
+      "commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "paths": [
+        "brody_world_physique/compositional_learning_and_real_interstack_v1.py",
+        "brody_world_physique/experience_memory_v1.py",
+        "brody_world_physique/multidimensional_retrieval_v2.py",
+        "brody_world_physique/contracts_v0.py",
+        "tests/test_compositional_learning_and_real_interstack_v1.py",
+        "tests/test_experience_memory_v1.py"
+      ],
+      "contracts": [],
+      "status": "REUSE_WITH_ADAPTER",
+      "assessment": "Experience fields adapted to general UWG execution traces; visual runtime not imported."
+    },
+    {
+      "id": "obsidure_semantic_compiler",
+      "source_repo": "Eaubin08/obsidia-obsidure",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "7c6d25e25576924034efbaac3cd87580bb7bed0",
+      "paths": [],
+      "contracts": [
+        "SemanticOperation",
+        "NativeDelta"
+      ],
+      "status": "INCOMPATIBLE",
+      "assessment": "Code-generation responsibility excluded."
+    },
+    {
+      "id": "obsidure_math_provider",
+      "source_repo": "Eaubin08/obsidia-obsidure",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "7c6d25e25576924034efbaac3cd87580bb7bed0",
+      "paths": [],
+      "contracts": [],
+      "status": "INCOMPATIBLE",
+      "assessment": "Separate JSON memory store excluded."
+    },
+    {
+      "id": "obsidure_mission_semantic_bridge",
+      "source_repo": "Eaubin08/obsidia-obsidure",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "7c6d25e25576924034efbaac3cd87580bb7bed0",
+      "paths": [],
+      "contracts": [],
+      "status": "INCOMPATIBLE",
+      "assessment": "External SENS/Brody/X108 bridge excluded."
+    }
+  ],
+  "licensing": {
+    "grammar_repository_license_file_found": false,
+    "local_adaptation_authorized_by_user": true,
+    "release": "HOLD pending provenance/licensing review"
+  }
+}

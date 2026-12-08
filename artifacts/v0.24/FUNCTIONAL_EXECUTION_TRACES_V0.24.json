@@ -1,0 +1,294 @@
+{
+  "campaign_events": [
+    {
+      "seq": 1555,
+      "kind": "scientific_campaign.created",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203",
+        "job_ids": [
+          "5df86ddb-f9b0-5c15-806a-dc54af511207",
+          "48afb8d8-2456-5fa8-bd1d-3721af0e97b9",
+          "3d103553-e864-5ca4-a7f4-28f6875be20f",
+          "9865c8c8-40a5-58e9-add8-141b1cce1ff9",
+          "b8f45e23-defd-532f-8449-59e7fa53edb9",
+          "21f68241-c403-5864-a004-b8e1f1c3fb7e",
+          "eec48693-84a3-5049-bdda-a66ee7cf75b9",
+          "7ea19cec-3fef-57a3-b824-c965fb7d86be",
+          "9fbe1b05-33f7-5589-9193-79ec71b641c1",
+          "92f81742-7ac2-5ca9-9227-274c8c13be38",
+          "73317821-4bf6-589f-aa5e-c55a57164375"
+        ],
+        "source_body_persisted": false
+      }
+    },
+    {
+      "seq": 1557,
+      "kind": "scientific_campaign.created",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "job_ids": [
+          "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+          "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+          "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+          "6a9501af-2331-564f-8f88-a915b62da547",
+          "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+          "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+          "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+          "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+          "67c01720-715e-5777-9422-2f18511a69e8"
+        ],
+        "source_body_persisted": false
+      }
+    },
+    {
+      "seq": 1558,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+        "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+      }
+    },
+    {
+      "seq": 1559,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+        "source_url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/"
+      }
+    },
+    {
+      "seq": 1560,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+        "source_url": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      }
+    },
+    {
+      "seq": 1561,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "6a9501af-2331-564f-8f88-a915b62da547",
+        "source_url": "https://www.nist.gov/pml/special-publication-330"
+      }
+    },
+    {
+      "seq": 1562,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+        "source_url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html"
+      }
+    },
+    {
+      "seq": 1563,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+        "source_url": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+      }
+    },
+    {
+      "seq": 1564,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+        "source_url": "https://docs.python.org/3/tutorial/datastructures.html"
+      }
+    },
+    {
+      "seq": 1565,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+        "source_url": "https://docs.python.org/3/library/graphlib.html"
+      }
+    },
+    {
+      "seq": 1566,
+      "kind": "scientific_campaign.local_file_attached",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "file_hash_recorded_by_transport": true,
+        "job_id": "67c01720-715e-5777-9422-2f18511a69e8",
+        "source_url": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017"
+      }
+    },
+    {
+      "seq": 1625,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 86,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+        "knowledge_record_count": 0,
+        "limitation_count": 15,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      }
+    },
+    {
+      "seq": 1783,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 299,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+        "knowledge_record_count": 0,
+        "limitation_count": 15,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "179bbab7-b3e9-551a-b146-99c02325bf6f"
+      }
+    },
+    {
+      "seq": 1844,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 89,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+        "knowledge_record_count": 1,
+        "limitation_count": 15,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "a3016b60-230b-57ce-a459-8577a9371b86"
+      }
+    },
+    {
+      "seq": 1873,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 26,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "6a9501af-2331-564f-8f88-a915b62da547",
+        "knowledge_record_count": 0,
+        "limitation_count": 15,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "1f25597e-f5c0-57d9-abf7-c2c50e78cab9"
+      }
+    },
+    {
+      "seq": 1976,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 93,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+        "knowledge_record_count": 22,
+        "limitation_count": 16,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3"
+      }
+    },
+    {
+      "seq": 2101,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "error": "ContractError",
+        "job_id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+        "source_body_persisted": false,
+        "status": "BLOCKED"
+      }
+    },
+    {
+      "seq": 2143,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "error": "ContractError",
+        "job_id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+        "source_body_persisted": false,
+        "status": "BLOCKED"
+      }
+    },
+    {
+      "seq": 2208,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 93,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+        "knowledge_record_count": 6,
+        "limitation_count": 16,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3"
+      }
+    },
+    {
+      "seq": 2242,
+      "kind": "scientific_campaign.job_finished",
+      "payload": {
+        "assertion_count": 53,
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "characters_processed": 0,
+        "job_id": "67c01720-715e-5777-9422-2f18511a69e8",
+        "knowledge_record_count": 2,
+        "limitation_count": 15,
+        "proposition_count": 0,
+        "runtime_journey_mode": "research",
+        "source_body_persisted": false,
+        "source_id": "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3"
+      }
+    }
+  ],
+  "canonical_query_executed": true,
+  "source_link_counts": {
+    "73873f0e-5fe2-58ea-9212-7dd2894c32e4": 161,
+    "48b72272-baeb-539b-a368-39090cfa7f23": 517,
+    "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d": 241,
+    "8cbfde30-3347-560b-bb06-0b28b7224b28": 105,
+    "4360bf02-507d-5905-81c4-e0e0667fd849": 181,
+    "a2650344-2d6d-5de6-8db4-8e7e88e77f0e": 1,
+    "06fd9122-87cc-5dc1-9f6d-77948d74aa2b": 1,
+    "c2ccd841-6b03-56ee-8d9a-1214f6a0af66": 183,
+    "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0": 269
+  }
+}

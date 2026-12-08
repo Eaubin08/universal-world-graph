@@ -1,0 +1,33 @@
+﻿reference_dataset_id,not_in_cognitive_graph,candidate_index,mention,status,candidate_count,selected_antecedent,correctness
+uwg-v020-usgs-groundwater-quality-heldout,True,0,a well that yields plenty of water,no_antecedent_found,0,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,1,that,ambiguous_candidates,2,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,2,a drink,ambiguous_candidates,4,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,3,it,ambiguous_candidates,7,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,4,it,ambiguous_candidates,10,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,5,which,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,6,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,7,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,8,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,9,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,10,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,11,they,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,12,a rural highway,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,13,some small doghouse - looking enclosures or some metal pipes and tubing,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,14,them,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,15,This,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,16,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,17,it,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,18,Earth,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,19,they,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,20,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,21,it,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,22,it,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,23,that water,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,24,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,25,it,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,26,just looking,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,27,How much,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,28,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,29,"the amount of water that is ""self-supplied"", or water withdrawn directly by users, such as from",ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,30,that,ambiguous_candidates,20,,NOT_EVALUATED
+uwg-v020-usgs-groundwater-quality-heldout,True,31,We,exophoric_reference_unresolved,0,,NOT_EVALUATED

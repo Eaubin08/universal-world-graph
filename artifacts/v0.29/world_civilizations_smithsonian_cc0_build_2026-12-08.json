@@ -1,0 +1,137 @@
+{
+  "campaign_id": "v029-world-civilizations-smithsonian-cc0-20261208",
+  "started_at": "2026-12-08T09:12:13.110394+00:00",
+  "status": "COMPLETED_PARTIAL",
+  "source_policy": "Smithsonian catalog metadata marked CC0; object media not downloaded or stored.",
+  "raw_source_persisted": false,
+  "sources": {
+    "smithsonian-egypt-predynastic-oil-jar": {
+      "status": "FACT_REFERENCE_ONLY",
+      "url": "https://www.si.edu/object/oil-jar%3Anmnhanthropology_8168655",
+      "source_id": "b48b57a9-a54c-5dc6-a2e0-974d969b2537",
+      "source_hash": "",
+      "record_change_count": 0,
+      "error_or_answer": "GET failed with HTTP 403",
+      "limitations": [
+        "Request failed; inspect persisted event log."
+      ],
+      "raw_source_persisted": false
+    },
+    "smithsonian-indus-harappan-cast": {
+      "status": "FACT_REFERENCE_ONLY",
+      "url": "https://www.si.edu/es/object/male-head-cast-head-full-size-statue%3Anmnhanthropology_8238864",
+      "source_id": "bb3252f8-6000-5e36-a4ea-14bbb7d147d2",
+      "source_hash": "",
+      "record_change_count": 0,
+      "error_or_answer": "GET failed with HTTP 403",
+      "limitations": [
+        "Request failed; inspect persisted event log."
+      ],
+      "raw_source_persisted": false
+    },
+    "smithsonian-mesopotamia-cuneiform-tablet": {
+      "status": "FACT_REFERENCE_ONLY",
+      "url": "https://www.si.edu/object/cuneiform-clay-tablet%3Anmnhanthropology_8082459",
+      "source_id": "122b47fa-19b0-5b87-8228-371b4b25380e",
+      "source_hash": "",
+      "record_change_count": 0,
+      "error_or_answer": "GET failed with HTTP 403",
+      "limitations": [
+        "Request failed; inspect persisted event log."
+      ],
+      "raw_source_persisted": false
+    },
+    "smithsonian-maya-yucatan-vessel": {
+      "status": "FACT_REFERENCE_ONLY",
+      "url": "https://www.si.edu/object/vessel%3ANMAI_259468",
+      "source_id": "b1fd3b35-0379-5143-8cad-96a3773cf749",
+      "source_hash": "",
+      "record_change_count": 0,
+      "error_or_answer": "GET failed with HTTP 403",
+      "limitations": [
+        "Request failed; inspect persisted event log."
+      ],
+      "raw_source_persisted": false
+    }
+  },
+  "events": [
+    {
+      "id": "05bfdc2c-1982-5167-8b73-b976488091e7",
+      "source_id": "b48b57a9-a54c-5dc6-a2e0-974d969b2537",
+      "source_item_id": "smithsonian-egypt-predynastic-oil-jar",
+      "region": "northeast_africa",
+      "title": "Predynastic Egyptian oil jar from Abydos",
+      "temporal": {
+        "frame_id": "26b8cc36-543b-5828-b696-38ca777141a7",
+        "start": "-3999",
+        "end": "-3499",
+        "uncertainty": {},
+        "precision": "Smithsonian object notes give conflicting approximate dates, ca. 4000 BCE and ca. 3500 BCE; preserved as an alternative source range, not reconciled.",
+        "calendar": "Gregorian civil year mapped to astronomical numbering (1 BCE = 0; B BCE = 1-B)",
+        "scale": "year",
+        "uncertainty_model": "unquantified"
+      }
+    },
+    {
+      "id": "559e1e6f-f5e4-5622-914e-e02bcfd00d08",
+      "source_id": "bb3252f8-6000-5e36-a4ea-14bbb7d147d2",
+      "source_item_id": "smithsonian-indus-harappan-cast",
+      "region": "south_asia",
+      "title": "Harappan male-head cast associated with Mohenjo-Daro",
+      "temporal": {
+        "frame_id": "26b8cc36-543b-5828-b696-38ca777141a7",
+        "start": "-2499",
+        "end": "-2499",
+        "uncertainty": {},
+        "precision": "Smithsonian catalog culture label: Harappan, circa 2500 BCE; artifact is a cast/replica, not the original object.",
+        "calendar": "Gregorian civil year mapped to astronomical numbering (1 BCE = 0; B BCE = 1-B)",
+        "scale": "year",
+        "uncertainty_model": "unquantified"
+      }
+    },
+    {
+      "id": "cc0cd0a3-8f45-5342-8fb1-3d5c40f18000",
+      "source_id": "122b47fa-19b0-5b87-8228-371b4b25380e",
+      "source_item_id": "smithsonian-mesopotamia-cuneiform-tablet",
+      "region": "west_asia",
+      "title": "Cuneiform clay tablet cataloged to Mesopotamia",
+      "temporal": {
+        "frame_id": "26b8cc36-543b-5828-b696-38ca777141a7",
+        "start": "-1999",
+        "end": "-1594",
+        "uncertainty": {},
+        "precision": "Smithsonian object card states circa 2000–1595 BCE; place is cataloged as Mesopotamia, not a more specific polity.",
+        "calendar": "Gregorian civil year mapped to astronomical numbering (1 BCE = 0; B BCE = 1-B)",
+        "scale": "year",
+        "uncertainty_model": "unquantified"
+      }
+    },
+    {
+      "id": "13314ff0-42fc-5957-8493-440c03e625de",
+      "source_id": "b1fd3b35-0379-5143-8cad-96a3773cf749",
+      "source_item_id": "smithsonian-maya-yucatan-vessel",
+      "region": "mesoamerica",
+      "title": "Vessel attributed to Maya culture in Yucatán",
+      "temporal": {
+        "frame_id": "26b8cc36-543b-5828-b696-38ca777141a7",
+        "start": "650",
+        "end": "1100",
+        "uncertainty": {},
+        "precision": "Smithsonian date range AD 650–1100; cultural attribution is qualified as probably Maya.",
+        "calendar": "Gregorian civil year mapped to astronomical numbering (1 BCE = 0; B BCE = 1-B)",
+        "scale": "year",
+        "uncertainty_model": "unquantified"
+      }
+    }
+  ],
+  "limitations": [
+    "This is a small, geographically distributed catalog tranche, not exhaustive world-history coverage.",
+    "Catalog dates and cultural identifications remain attributed claims; no independent archaeological adjudication was performed.",
+    "The Egyptian catalog record preserves two conflicting approximate dates as an unresolved range.",
+    "The Indus record describes a cast/replica; it is not treated as an original artifact.",
+    "The Maya catalog attribution is qualified and remains so in the candidate record.",
+    "No causal or direct cultural-influence relations are inferred from temporal overlap or catalog grouping."
+  ],
+  "frame_id": "26b8cc36-543b-5828-b696-38ca777141a7",
+  "completed_at": "2026-12-08T09:12:20.804871+00:00"
+}

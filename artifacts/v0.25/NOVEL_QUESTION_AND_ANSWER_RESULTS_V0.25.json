@@ -1,0 +1,297 @@
+{
+  "answers": [
+    {
+      "question": "marine food web network topology clustering path length",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "9b007926-a3f9-5450-9999-db37cf5624c0",
+          "kind": "knowledge_summary",
+          "label": "Lexical condensation: Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+          "content": "Source lexical themes: article\nSource lexical themes: https, doi, org, journal, pone\nSource lexical themes: empirical, random, cpl, webs, small-world, networks, considered, present, similar, lower, values, between\nSource lexical themes: results\nSource lexical themes: only, webs, presented, higher, random, counterpart\nSource lexical themes: small, number, food, webs, showed, both, features, low, cpl, high, compared, random\nSource lexical themes: comparison, between, empirical, random, food, webs, clustering, coefficient, characteristic, path, length\nSource lexical themes: characteristic, path, length, cpl, clustering, coefficient, empirical, random, ratios\nSource lexical themes: empiric, random\nSource lexical themes: table\nSource lexical themes: comparison, small-world-ness, metric, proposed, humphries, gurney, our, method\nSource lexical themes: dunne\nSource lexical themes: food, webs\nSource lexical themes: individual, webs\nSource lexical themes: general, model, food, web, structure\nSource lexical themes: food-web, theory, marine, ecosystems\nSource lexical themes: network, structure, robustness, marine, food, webs\nSource lexical themes: marine, ecology\nSource lexical themes: journal, marine, systems\nSource lexical themes: network, structure, food, webs",
+          "epistemic_status": "derived_from_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "0ee9b7c0-3f8e-5f87-a954-a389ded9cdfc",
+          "kind": "concept",
+          "label": "likely make this list the most representative and comprehensive picture of the topology in real-world marine food webs",
+          "content": "likely make this list the most representative and comprehensive picture of the topology in real-world marine food webs",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "66659f97-4420-5ad9-94ee-e8b13861a9d2",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+          "content": "Definitions and identities\nHere we investigated if the small-world topology is a common structural pattern in marine food webs. On the other hand, CC quantifies the local interconnectedness of the network and it is defined as the fraction of the number of existing links between neighbours of node i among all possible links between these neighbours.\n\nOther supported relations\nThe first condition for a network to exhibits a SW topology is a short distance between all nodes of the web. The source relates an increase in Network structure and biodiversity loss in food webs: robustness to connectance.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "09511ccb-aa40-50f1-9b58-1e928b579d33",
+          "kind": "concept",
+          "label": "structural pattern that is not maximized in marine food webs; thus it is probably not an effective model to study robustness, stability and feasibility of marine ecosystems",
+          "content": "structural pattern that is not maximized in marine food webs; thus it is probably not an effective model to study robustness, stability and feasibility of marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+          "kind": "concept",
+          "label": "structural pattern that is not so frequent neither maximized in marine food webs; thus it is probably not an effective model to study the robustness, stability and feasibility of marine ecosystems",
+          "content": "structural pattern that is not so frequent neither maximized in marine food webs; thus it is probably not an effective model to study the robustness, stability and feasibility of marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "c42b3395-f0c2-564a-830b-570d24311906",
+          "kind": "canonical_structure",
+          "label": "marine foodweb",
+          "content": "marine foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "fa6a7f5b-c38b-5674-8606-4a902d45e68c",
+          "kind": "canonical_structure",
+          "label": "marine foodweb",
+          "content": "marine foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "1fa0bd97-e393-5118-8810-47a91fc73286",
+          "kind": "concept",
+          "label": "web topology in marine ecosystems",
+          "content": "web topology in marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    },
+    {
+      "question": "Who Eats Whom global food web citizen science",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "eb3a30e0-9e3a-58a3-af16-2c9c086a77cb",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Definitions and identities\nIn this source, On the origin of species by means of natural selection. Making sense of this network is a goal of fundamental importance to ecology.\n\nOther supported relations\nCitizen science contains abundant yet underutilized data about species interactions. The source describes One particularly important type of ecological interaction is feeding, given its role in mediating energy and material flowing through ecosystems. Ecological communities comprises both individual species and the tangled bank of interactions among those species 1. The emergence provides a unique and underutilized opportunity to improve and centralize our understanding of what species eat 5. INaturalist contains hundreds of millions of photographs of wildlife compiled by volunteers from around the world. Whom network contains the Who Eats. Incomplete food webs provide valuable data that can be used for a variety of purposes including sophisticated quantitative methods such as ecological network analysis 2.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "ff274e21-f059-5ca5-8388-8c0e7eb0b164",
+          "kind": "knowledge_summary",
+          "label": "Lexical condensation: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Source lexical themes: article\nSource lexical themes: global, food, web, derived, citizen, science\nSource lexical themes: building, who, eats, whom\nSource lexical themes: searching, who, eats, whom, website\nSource lexical themes: uses, who, eats, whom\nSource lexical themes: future, who, eats, whom\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: food, webs\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: science",
+          "epistemic_status": "derived_from_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "272ac224-7db0-517d-bf32-b877d3ef254e",
+          "kind": "concept",
+          "label": "the first attempt to create a global food web derived specifically from verifiable citizen science photographs 9",
+          "content": "the first attempt to create a global food web derived specifically from verifiable citizen science photographs 9",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+          "kind": "canonical_structure",
+          "label": "citizen science foodweb",
+          "content": "citizen science foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "1f6af007-43dd-5a0c-b8c6-8c0f3d1f6e46",
+          "kind": "canonical_structure",
+          "label": "citizen science foodweb",
+          "content": "citizen science foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "b1cd8f02-c9e0-55e0-8d54-4b7f31f3f8fc",
+          "kind": "assertion",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "44884a27-bf6b-5b0e-8343-a187b3a2e2a2",
+          "kind": "semantic_proposition",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [],
+          "conditions": []
+        },
+        {
+          "id": "86457411-b06b-51e7-9739-09f60ee2beaa",
+          "kind": "concept",
+          "label": "Who Eats Whom the capacity for continued growth and improvement and being tied to the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "content": "Who Eats Whom the capacity for continued growth and improvement and being tied to the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    },
+    {
+      "question": "what information is known about viscosity",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "6d10d721-eef9-57ed-9b52-5aec5213adc2",
+          "kind": "concept",
+          "label": "information about distance in miles",
+          "content": "information about distance in miles",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "af4788f7-ab39-5169-8708-6fd08b5da7ac",
+          "kind": "concept",
+          "label": "the potential to be used by ecologists in several ways including searching for basic natural history data about a species food needs or natural enemies",
+          "content": "the potential to be used by ecologists in several ways including searching for basic natural history data about a species food needs or natural enemies",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "e46eb9a1-0d60-5e80-99f6-770e860c09ad",
+          "kind": "assertion",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "ee4bfeb9-7f50-5897-a4e9-0a8482a939e9",
+          "kind": "semantic_proposition",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [],
+          "conditions": []
+        },
+        {
+          "id": "74725b40-9a8d-57b4-9137-c1f9257793fa",
+          "kind": "concept",
+          "label": "the reference to a string, which is known",
+          "content": "the reference to a string, which is known",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "24374735-8592-5eea-94a8-e8bf0e7e7dc1",
+          "kind": "concept",
+          "label": "existing information",
+          "content": "existing information",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "eb3a30e0-9e3a-58a3-af16-2c9c086a77cb",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Definitions and identities\nIn this source, On the origin of species by means of natural selection. Making sense of this network is a goal of fundamental importance to ecology.\n\nOther supported relations\nCitizen science contains abundant yet underutilized data about species interactions. The source describes One particularly important type of ecological interaction is feeding, given its role in mediating energy and material flowing through ecosystems. Ecological communities comprises both individual species and the tangled bank of interactions among those species 1. The emergence provides a unique and underutilized opportunity to improve and centralize our understanding of what species eat 5. INaturalist contains hundreds of millions of photographs of wildlife compiled by volunteers from around the world. Whom network contains the Who Eats. Incomplete food webs provide valuable data that can be used for a variety of purposes including sophisticated quantitative methods such as ecological network analysis 2.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "f818da8b-7052-5400-8933-f2b14b8cc40d",
+          "kind": "concept",
+          "label": "o the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "content": "the database is constantly updating and improving",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    }
+  ],
+  "status": "grounded retrieval or abstention only",
+  "inference_enabled": false,
+  "question_count": 3
+}

@@ -1,0 +1,35 @@
+{
+  "version": "V0.33",
+  "runtime": "single RuntimeEngine and shared CapabilityRegistry",
+  "graph": "candidate SQLite database backed up from V0.32; no separate domain engines",
+  "external_services_required": [],
+  "optional_existing_consumers": [
+    "content.segment_mixed",
+    "content.comprehend",
+    "concept.characterize_from_evidence",
+    "patrimony.metrics"
+  ],
+  "network_requests_by_v033_execution": 0,
+  "external_source_access": "not exercised in this pass; prior source permissions remain applicable",
+  "obsidia_engines_rebuilt": false,
+  "kx108_authority": "UNCHANGED",
+  "module_function_class_census": {
+    "discovered_source_modules": 63,
+    "importable_modules": 62,
+    "module_level_functions": 343,
+    "all_function_and_async_definitions": 904,
+    "class_definitions": 98,
+    "module_level_runtime_classes": 113,
+    "async_function_definitions": 0,
+    "module_import_failures": [
+      {
+        "module": "worldgraph._donor_grammar.clause_scope",
+        "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+      },
+      {
+        "module": "worldgraph._donor_grammar.occurrence_projection",
+        "error": "ModuleNotFoundError: No module named 'brody'"
+      }
+    ]
+  }
+}

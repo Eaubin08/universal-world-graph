@@ -1,0 +1,10 @@
+{
+  "acquisition_elapsed_seconds": "not recorded per-source in canonical campaign output",
+  "structural_matching_runtime": "not instrumented per pair",
+  "candidate_sqlite_bytes": 884551680,
+  "amortization": "not established",
+  "limitations": [
+    "no matched quality-controlled reuse comparison",
+    "SQLite dbstat unavailable in this Python build"
+  ]
+}

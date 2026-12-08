@@ -1,0 +1,9 @@
+{
+  "status": "PARTIAL",
+  "example": {
+    "input": "frequency-based unresolved concept candidate",
+    "output": "lexical_candidate_uncharacterized; definition=null; missing dimensions retained"
+  },
+  "test": "tests/test_v025_structural_intelligence.py::test_v025_concept_characterization_does_not_promote_lexical_candidates",
+  "positive_documented_definition": "not available from this campaign"
+}

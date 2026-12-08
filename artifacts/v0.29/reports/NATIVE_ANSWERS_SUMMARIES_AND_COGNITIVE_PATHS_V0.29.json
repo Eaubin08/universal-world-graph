@@ -1,0 +1,414 @@
+{
+  "F01_question": "What relations link condensation and the water cycle?",
+  "answer": "The candidate evidence separates into these roles: condensation has the candidate relation aspect_of to hydrologic cycle. hydrologic cycle has the candidate relation also_named_as to the water cycle. A component_of_terminological_alias_candidate composition is available as a candidate inference, supported by premises e3b29c03-ebbd-5206-98bc-9516f6c12930, 547be8b1-b321-5bb9-bf27-a726cb0e1cab; conditions are preserved. The included relations remain source-attributed candidates and are not independently validated.",
+  "continuation_v029": {
+    "construction_pass_2026-12-03": {
+      "anti_ouroboros_executors": {
+        "epistemic_limits": "No general science, equivalence, physical scale invariance or scientific validity inferred.",
+        "history": "Prior exploration steps/results preserved; reroute receipt links findings, executor output, prior/new steps and contribution comparison.",
+        "operations": [
+          "change_method",
+          "change_dimension",
+          "change_granularity",
+          "change_scale",
+          "change_angle",
+          "change_reference_frame"
+        ],
+        "preconditions_and_receipts": "Applicability and execution receipts expose canonical outputs; absent references, incompatible axes, unregistered operations or unavailable explicit levels refuse execution.",
+        "selection_boundary": "Standing caller-supplied Brody action order selects first admissible action; declared authority is not authenticated by UWG.",
+        "status": "IMPLEMENTED_TESTED_PASS"
+      },
+      "architecture_boundary": {
+        "Brody": "Cognitive objectives, method/dimension choice, reroute priority, learning and solution composition.",
+        "UWG": "Canonical knowledge/world objects, identities, relations, provenance, revisions and registered acquisition/memory/transformation/structural verification primitives.",
+        "integration": "Caller-provided Brody policy may order UWG executor candidates; UWG records but does not authenticate declared authority. No permanent autonomous UWG cognitive authority claimed."
+      },
+      "date": "2026-12-03",
+      "focused_functional_campaigns": {
+        "failed": 0,
+        "passed": 107,
+        "status": "TESTED_PASS",
+        "suites": [
+          "dynamic exploration",
+          "native memory activation",
+          "native memory",
+          "Reverso method experience triage",
+          "method composition",
+          "scientific campaign",
+          "semantic closure",
+          "V0.29 historical flow",
+          "Ouroboros",
+          "doctrine dimensions",
+          "semantic composition"
+        ]
+      },
+      "global_regression": {
+        "failed": 0,
+        "passed": 226,
+        "skipped": 1,
+        "status": "TESTED_PASS",
+        "xml": "artifacts/v0.29/pytest-final.xml"
+      },
+      "governance": {
+        "freeze": "HOLD",
+        "merge": false,
+        "new_version": false,
+        "push": false,
+        "release": "HOLD",
+        "reset": false,
+        "v019_campaign_replayed": false
+      },
+      "restart_recall": {
+        "answer_status": "PARTIAL",
+        "scientific_validation": "not independently evaluated",
+        "source_provenance_preserved": true,
+        "status": "TESTED_PASS",
+        "summary_candidates_consumed": 5,
+        "verification": "After candidate SQLite runtime restart, source-linked summaries were retrieved by native cross-memory search and the answer composer."
+      },
+      "scientific_acquisition": {
+        "nonempty_rule": "Acquisition requires processed non-empty content and linked summary/proposition/assertion/knowledge records.",
+        "openstax": {
+          "assertions": 71,
+          "knowledge_records": 46,
+          "provider": "OpenStax",
+          "raw_text_persisted": false,
+          "section": "University Physics Volume 1, 14.1 Fluids, Density, and Pressure",
+          "semantic_propositions": 20,
+          "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+          "status": "candidate comprehension; scientific quality not independently assessed",
+          "summaries": 4,
+          "transient_characters": 24238,
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+        },
+        "quantitative_data": {
+          "data_kind": "provider reanalysis estimates, not direct instrument measurements",
+          "date_range": [
+            "2026-11-29",
+            "2026-12-01"
+          ],
+          "observations": 72,
+          "point_records": 72,
+          "provider": "Open-Meteo archive API",
+          "source_id": "32176c88-c5d9-5abb-beee-9521755a9016",
+          "status": "acquired and points constructed"
+        },
+        "status": "IMPLEMENTED_TESTED_PASS_CANDIDATE_COMPREHENSION"
+      },
+      "storage_persistence": {
+        "database_bytes": 1182429184,
+        "deduplication_performed": false,
+        "edges": 38891,
+        "historical_databases_mutated": false,
+        "nodes": 87814,
+        "sha256": "7596dd8b98638277d230a3586135eaf0f1a7731badae806976a5c3e20a4c61be",
+        "sqlite_integrity": "ok",
+        "status": "TESTED_PASS"
+      }
+    },
+    "contribution": {
+      "causality_established": false,
+      "comparison_id": "091a7830-a932-5947-9c91-62c6e681ec46",
+      "deltas": {
+        "pressure_msl": {
+          "unit": "hPa",
+          "value": -0.3
+        },
+        "temperature_2m": {
+          "unit": "?C",
+          "value": 0.3
+        }
+      },
+      "measurement_kind": "provider reanalysis estimate; not a direct local instrument reading",
+      "point_record_ids": [
+        "531d3094-01a6-5fdf-8618-daff3b46494a",
+        "ea58cfec-c072-50a0-a60d-119d0855e930"
+      ],
+      "same_source_origin": true,
+      "source_id": "b448f068-31a9-5d9d-96e1-c79b570fec30",
+      "temporal_order_established": false
+    },
+    "new_native_answer": {
+      "answer_id": "5bebc82d-a675-5f22-89c0-3268ce2ffe5a",
+      "consumed_contribution": "PointCloudComparisonV029 quantitative delta",
+      "consumer": "native_answer_composer",
+      "limitation": "No matching G2 endpoint; response reports difference but does not establish a scientific explanation.",
+      "status": "PARTIAL"
+    },
+    "reason": "quantitative question answered from persisted candidate comparison; explanatory G2 linkage absent; not a completed scientific explanatory path",
+    "status": "PARTIAL"
+  },
+  "current_native_source_summaries": {
+    "epistemic_status": "source-attributed candidate; no truth promotion",
+    "source_bodies_retained": false,
+    "source_ids": [
+      "005af854-d025-5b3a-869e-c7e575f079e1",
+      "0a7ef455-43fe-5347-a2e5-73043cfb1f96",
+      "12a74209-3aae-5be7-9d5f-8578c9a3586c",
+      "12cf5070-a277-55a2-a64c-a8ff371e036a",
+      "19482b6c-bb1e-5ffc-81ed-4c7202ea4bd3",
+      "1d24813f-dc83-5da4-806e-8d4178ab61d4",
+      "2fb6dd68-8960-58b2-baac-dce8ca279b42",
+      "31069569-55e6-5128-ad7d-0a142ca4e55c",
+      "329f18ad-76f1-5b29-96b0-762664c63e97",
+      "342f3d99-c636-5420-8c05-797bc69a1314",
+      "36bb47eb-1df0-52d2-a673-12f9670337d1",
+      "37915864-2a3e-54f5-a30d-55e26d795c06",
+      "3a7a95f6-90ce-55e4-97f6-0c368739ada5",
+      "424ae201-71f4-5a88-a7f4-6ea615f23c64",
+      "5d0e16ce-f022-541a-b4b1-2a4110086014",
+      "66d3df90-1ac5-5b9f-a0c2-61af9d2d880f",
+      "70908580-a283-5931-a3cc-4243b3f75f70",
+      "75993908-0db6-59bd-b519-28a56ffe9bf2",
+      "7c680a8c-67c0-5ad6-bdc2-9dd8f21d47ea",
+      "7fd4b467-0677-552c-92e3-f66a52104da4",
+      "827f000b-8722-509c-9f90-325dc458988a",
+      "8579a8ab-d510-55fc-94b7-0c3ad4361e8d",
+      "8c268245-49db-5f4b-9304-57a0462b66f3",
+      "97314054-6423-515f-9da0-aaa39dc819ae",
+      "a13018d5-dc8f-52b9-877c-deaf3105683d",
+      "b1fca5fb-205c-5edb-a966-c11c575a00e0",
+      "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+      "cb1ab227-eac6-555b-8a40-87f6d2434982",
+      "ccd9b6d3-985c-58e0-8e27-c4e004b4dff0",
+      "cd3ecd92-b684-5743-998a-2a4a2f0f2a70",
+      "d4d8761c-a155-5901-b1f2-85fe3718d980",
+      "dca4eb75-3fb4-50fe-8b18-46359b454f7e",
+      "dde77f48-a55f-5e23-9666-0cd40fd16aec",
+      "e029d355-d9a8-594d-80d5-3656912f28d5",
+      "eae9af34-2098-5ecc-9342-6b5a3f79d9c9",
+      "fda71ad5-ccc9-5a64-a06e-4d178367cb75"
+    ],
+    "summary_count": 26,
+    "summary_ids": [
+      "6f5d83cf-a908-5bd0-b2f4-72b4be681341",
+      "6ddfd143-5587-59b3-aef0-64918387018c",
+      "7e22f9f4-3bd1-564e-a8e1-1d8f962bff21",
+      "f1efd879-28d8-5ebc-ae8f-33f2f95d53cc",
+      "b7364abb-c0f7-52b2-bc3a-ec45631ab3a3",
+      "64e55990-e6da-5710-b4e3-046cf6c5fecb",
+      "71e978e7-031a-5d35-bd60-02e3d0b321ac",
+      "0127abc3-6498-5c77-91b5-ce2c1293fa14",
+      "549b4fcb-eaf4-5f23-989e-1125c5dee571",
+      "f04f4756-8b11-50e1-9ec3-be45a21ff960",
+      "5ce1f0d1-f5e1-559f-8893-9f7866047be1",
+      "abcf9ed4-be0f-5686-9bad-32396e9fc522",
+      "cfd86efc-8295-569c-9a61-4a05f09733c1",
+      "74196ab8-00c1-58e4-8e14-604cf6082f28",
+      "0b147174-4847-58ad-8828-9c4f8dd0b9ed",
+      "42b2297c-1a9c-55b8-a016-d2849edc27ff",
+      "ccdc0e06-ed4c-5299-9a63-4206416d2a6b",
+      "0d8ffba7-d12c-5485-b7ed-eea06834641a",
+      "f1579558-b8c5-5b5d-ba62-c0ee87b30135",
+      "bd761b07-ce31-5a8d-907e-c9c112db7bc3",
+      "2271b4b2-3157-5024-b571-1184b3c18ed3",
+      "b76acbc0-e2fd-5ed8-9fcc-48aef4fb4ab1",
+      "01690a7d-6f2d-52e9-bf3e-847983eb2c23",
+      "0d7c829f-5243-576f-9ceb-a26cde94e435",
+      "e6041ed5-81bc-5617-9ec6-8f735116fcd6",
+      "b5939360-ab8f-5815-b2e1-03f5a093f7fa"
+    ]
+  },
+  "g3_example": {
+    "graph_level_from": "G2",
+    "graph_level_to": "G3",
+    "knowledge_ids": [
+      "2bf68e25-ec99-5615-8288-0d6d68bc032b"
+    ],
+    "omitted": [],
+    "selection_origin": "caller",
+    "selection_trace": [
+      {
+        "expansion_depth": 0,
+        "knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+        "objective_overlap": 2.24,
+        "selection_reason": "objective_argument_match"
+      }
+    ],
+    "state_transformations": [
+      {
+        "conditions": [],
+        "context": {
+          "adapter": "historical_world_state_transformation_contract",
+          "endpoints_are_states": false,
+          "physical_validity": "not_independently_evaluated",
+          "state_interpretation": "not_established"
+        },
+        "epistemic_status": "source_attributed_transformation_candidate",
+        "execution_status": "DESCRIPTIVE_NOT_SIMULATED",
+        "id": "1460bc63-087b-501e-82f3-cce6cea682f7",
+        "provenance_ids": [
+          "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+        ],
+        "record_type": "world_transformation_candidate",
+        "relation_family": "flow",
+        "source_endpoint_id": "bfcf4cc1-39f9-5c46-ad73-9e12d32efb06",
+        "source_knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+        "source_locator": "line:20:sentence:15",
+        "source_proposition_id": "43ffef70-a19e-5358-b9e9-14b26e359520",
+        "target_endpoint_id": "1e9ca9f2-8b1b-5549-8c6b-d2decf35c73e",
+        "transformation_relation": "flows_through"
+      }
+    ],
+    "status": "candidate_structure_constructed",
+    "structure_id": "058813db-0e5f-550b-b21f-25e418390769"
+  },
+  "interpretation": "Path composition is a candidate structural explanation. It links condensation to hydrologic cycle and alias to water cycle; it does not explain the physical condensation mechanism. No native scientific synthesis beyond this limited composition was established.",
+  "path": {
+    "answer": "The candidate evidence separates into these roles: condensation has the candidate relation aspect_of to hydrologic cycle. hydrologic cycle has the candidate relation also_named_as to the water cycle. A component_of_terminological_alias_candidate composition is available as a candidate inference, supported by premises e3b29c03-ebbd-5206-98bc-9516f6c12930, 547be8b1-b321-5bb9-bf27-a726cb0e1cab; conditions are preserved. The included relations remain source-attributed candidates and are not independently validated.",
+    "answer_status": "explanation_composed_from_candidates",
+    "compositions": [
+      {
+        "compatible": true,
+        "conclusion_status": "candidate_inference",
+        "conditions": [],
+        "epistemic_limit": "terminological alias is source-attributed and not an identity merge",
+        "rule": "component_of_terminological_alias_candidate"
+      }
+    ],
+    "experience_id": "c3b26595-88d6-5a81-b64f-f42358c32df3",
+    "inferences": [
+      {
+        "conditions": [],
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "premise_ids": [
+          "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+          "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+        ],
+        "rule": "component_of_terminological_alias_candidate",
+        "status": "candidate_inference",
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb",
+        "verification": "structural argument continuity only; domain truth not independently verified"
+      }
+    ],
+    "meaning_flow_ids": [
+      "7200d287-ef72-5ddd-b77f-e249c470112f",
+      "344a50f7-d7d3-5a6b-9f81-f8f905959267"
+    ],
+    "path_closed_in_scope": true,
+    "path_status": "CANDIDATE_PATH",
+    "question": "What relations link condensation and the water cycle?",
+    "scientific_validation": null,
+    "semantic_closure": {
+      "checks": {
+        "goal_satisfied_in_candidate_graph": true,
+        "no_recorded_open_dependencies": true,
+        "recorded_conditions_preserved": true,
+        "selected_relations_have_grounded_endpoints": true,
+        "selected_relations_have_resolved_references": true
+      },
+      "open_dependencies": [],
+      "scientific_truth_established": false,
+      "scope": "structural candidate closure; not independent scientific validation",
+      "status": "RESOLVED_IN_SCOPE",
+      "ungrounded_endpoints": [],
+      "unresolved_reference_relation_ids": []
+    },
+    "steps": [
+      {
+        "conditions": [],
+        "domain": "earth_science",
+        "duplicate_source_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "duplicate_support_ids": [
+          "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+        ],
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "index": 1,
+        "meaning_flow_epistemic_status": "source_attributed_nested_relation_candidate",
+        "meaning_flow_family": "EPISTEMIC_STATE",
+        "meaning_flow_id": "7200d287-ef72-5ddd-b77f-e249c470112f",
+        "memory_reference_expansion": false,
+        "modality": "asserted",
+        "object": "hydrologic cycle",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "relation_type": "part_whole_relation_candidate",
+        "selection_basis": {
+          "phrases": [],
+          "tokens": [
+            "condensation",
+            "cycle"
+          ]
+        },
+        "selection_score": 4.35,
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "subject": "condensation",
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb"
+      },
+      {
+        "conditions": [],
+        "domain": "hydrology",
+        "duplicate_source_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "duplicate_support_ids": [
+          "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+        ],
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "index": 2,
+        "meaning_flow_epistemic_status": "source_attributed_terminology_candidate",
+        "meaning_flow_family": "EPISTEMIC_STATE",
+        "meaning_flow_id": "344a50f7-d7d3-5a6b-9f81-f8f905959267",
+        "memory_reference_expansion": false,
+        "modality": "asserted",
+        "object": "the water cycle",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "relation_type": "identity_relation_candidate",
+        "selection_basis": {
+          "phrases": [
+            "the water",
+            "water cycle"
+          ],
+          "tokens": [
+            "cycle",
+            "water"
+          ]
+        },
+        "selection_score": 6.45,
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "subject": "hydrologic cycle",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc"
+      }
+    ]
+  },
+  "restart": {
+    "attempt_count": 2,
+    "meaning_flow_ids": [
+      "7200d287-ef72-5ddd-b77f-e249c470112f",
+      "344a50f7-d7d3-5a6b-9f81-f8f905959267"
+    ],
+    "path_status": "CANDIDATE_PATH",
+    "persisted": true,
+    "problem_id": "58b077c7-39b0-5404-84ce-20fde57cb02c",
+    "same_identity_preserved": true,
+    "scientific_truth_verified": false,
+    "semantic_closure": {
+      "checks": {
+        "goal_satisfied_in_candidate_graph": true,
+        "no_recorded_open_dependencies": true,
+        "recorded_conditions_preserved": true,
+        "selected_relations_have_grounded_endpoints": true,
+        "selected_relations_have_resolved_references": true
+      },
+      "open_dependencies": [],
+      "scientific_truth_established": false,
+      "scope": "structural candidate closure; not independent scientific validation",
+      "status": "RESOLVED_IN_SCOPE",
+      "ungrounded_endpoints": [],
+      "unresolved_reference_relation_ids": []
+    },
+    "status": "CANDIDATE_PATH_BUILT"
+  },
+  "runtime": "canonical RuntimeEngine"
+}

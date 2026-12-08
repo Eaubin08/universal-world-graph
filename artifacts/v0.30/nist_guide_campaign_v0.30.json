@@ -1,0 +1,63 @@
+{
+  "version": "V0.30",
+  "campaign_id": "v030-nist-thermochemistry-guide-20261208",
+  "status": "COMPLETED_IN_SCOPE",
+  "job": {
+    "id": "e394c6cb-93fb-5ac2-8dd3-7b41633a2f9f",
+    "url": "https://webbook.nist.gov/chemistry/guide/",
+    "domain": "chemistry_and_thermochemistry",
+    "title": "NIST Chemistry WebBook guide: Shomate equations and thermochemical units",
+    "section": "",
+    "status": "COMPLETED_IN_SCOPE",
+    "attempts": 1,
+    "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1",
+    "summary_id": "f345453c-799a-5a43-91ca-df8cdbf44163",
+    "error": ""
+  },
+  "acquisition": {
+    "status": "COMPLETED_IN_SCOPE",
+    "campaign_id": "v030-nist-thermochemistry-guide-20261208",
+    "processed_count": 1,
+    "results": [
+      {
+        "job_id": "e394c6cb-93fb-5ac2-8dd3-7b41633a2f9f",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1",
+        "summary_id": "f345453c-799a-5a43-91ca-df8cdbf44163",
+        "proposition_count": 75,
+        "assertion_count": 76,
+        "knowledge_record_count": 82,
+        "characters_processed": 38195,
+        "limitation_count": 15,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "COMPLETED_IN_SCOPE": 1
+    },
+    "source_body_persisted": false
+  },
+  "reconciliation": {
+    "campaign_id": "v030-nist-thermochemistry-guide-20261208",
+    "status": "COMPLETED_IN_SCOPE",
+    "reconciled": [
+      {
+        "job_id": "e394c6cb-93fb-5ac2-8dd3-7b41633a2f9f",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1",
+        "summary_count": 2,
+        "proposition_count": 75,
+        "assertion_count": 76,
+        "knowledge_record_count": 82,
+        "characters_processed": 38195,
+        "characters_available": 38195
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 1
+    }
+  },
+  "raw_source_persisted": false,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

@@ -1,0 +1,38 @@
+{
+  "pass": "mission_recentered_construction_2026-12-03",
+  "status": "TESTED_PASS",
+  "regression": {
+    "command": ".venv/Scripts/python.exe -m pytest -q",
+    "status": "TESTED_PASS",
+    "passed": 227,
+    "skipped": 1,
+    "failed": 0
+  },
+  "database": {
+    "integrity_check": "ok",
+    "node_count": 101557,
+    "edge_count": 52202,
+    "typed_world_representation_count": 14,
+    "bytes": 1208946688,
+    "sha256": "8a1f49c137a00cfdae4a18cb2264b35b8049a38acdabd27ceaf49a239cd06b78"
+  },
+  "acquisition": {
+    "domain_count_completed": 12,
+    "completed_source_jobs": 12,
+    "source_text_persisted": false,
+    "original_failed_attempts_preserved": true,
+    "primary_campaign": "v029-universal-knowledge-domain-expansion-20261203",
+    "supplement_campaign": "v029-biology-ecology-supplement-dependency-enabled-20261203",
+    "candidate_propositions": 551
+  },
+  "reconstruction": {
+    "proposition_and_source_lineage_errors": [],
+    "all_references_resolve_to_persisted_source_records": true,
+    "exact_reconstruction_claimed": false
+  },
+  "science_truth_promotion": false,
+  "cross_domain_deduplication": false,
+  "donor_engine_reconstruction": false,
+  "freeze": "HOLD",
+  "release": "HOLD"
+}

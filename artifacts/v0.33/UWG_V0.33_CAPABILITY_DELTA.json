@@ -1,0 +1,98 @@
+{
+  "baseline_v031_capabilities": 200,
+  "baseline_v032_capabilities": 214,
+  "v031_capabilities_preserved": 200,
+  "v032_capabilities_preserved": 214,
+  "existing_capabilities_deepened": 0,
+  "new_substantial_capabilities_v033": 100,
+  "new_capability_ids_exact_match": true,
+  "total_runtime_connected_capabilities": 314,
+  "target_global_capabilities": 1000,
+  "target_v033_range": [
+    300,
+    334
+  ],
+  "v033_total_within_target_range": true,
+  "indicative_remaining_to_1000": 686,
+  "new_capabilities_exercised_synthetic": 100,
+  "new_capabilities_with_synthetic_receipt": 100,
+  "new_capabilities_returning_without_exception": 100,
+  "new_capabilities_exercised_on_persisted_candidate": 13,
+  "candidate_data_not_synthetic": true,
+  "family_count_total": 18,
+  "families_with_new_operators": 9,
+  "families_with_new_operator_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F14",
+    "F17"
+  ],
+  "family_operator_counts": {
+    "F01": 17,
+    "F02": 11,
+    "F03": 14,
+    "F05": 16,
+    "F06": 15,
+    "F07": 15,
+    "F08": 8,
+    "F14": 2,
+    "F17": 2
+  },
+  "transversal_compositions_exercised": 12,
+  "new_capability_lifecycle_counts": {
+    "IMPLEMENTED": 100,
+    "RUNTIME_CONNECTED": 100,
+    "EXECUTED": 100,
+    "TESTED_PASS": 100,
+    "PARTIAL": 100,
+    "BLOCKED": 0,
+    "EXTERNAL_DEPENDENCY_REQUIRED": 0
+  },
+  "module_function_class_census": {
+    "discovered_source_modules": 63,
+    "importable_modules": 62,
+    "module_level_functions": 343,
+    "all_function_and_async_definitions": 904,
+    "class_definitions": 98,
+    "module_level_runtime_classes": 113,
+    "async_function_definitions": 0,
+    "module_import_failures": [
+      {
+        "module": "worldgraph._donor_grammar.clause_scope",
+        "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+      },
+      {
+        "module": "worldgraph._donor_grammar.occurrence_projection",
+        "error": "ModuleNotFoundError: No module named 'brody'"
+      }
+    ]
+  },
+  "synthetic_exercise_outcomes": {
+    "CANDIDATE_COMPOSED": 1,
+    "COMPLETED": 1,
+    "EXECUTED": 81,
+    "LINKED": 1,
+    "PARSED": 4,
+    "PERSISTED": 2,
+    "PERSISTED_CANDIDATE": 1,
+    "PROJECTED": 1,
+    "STRUCTURED_CONTENT_CONSUMED": 1,
+    "VALID": 2,
+    "VERIFIED_NOOP": 1,
+    "abstention_no_source_linked_definition": 1,
+    "summarized": 3
+  },
+  "test_counts": {
+    "tests": 250,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 249,
+    "status": "TESTED_PASS"
+  }
+}

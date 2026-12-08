@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.usgs.gov/water-science-school/science/water-density",
+    "status": "error",
+    "answer": "GET failed: The read operation timed out",
+    "limitations": [
+      "Request failed; inspect persisted event log."
+    ],
+    "record_count": 0,
+    "journey": {}
+  },
+  {
+    "url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle",
+    "status": "error",
+    "answer": "GET failed: The read operation timed out",
+    "limitations": [
+      "Request failed; inspect persisted event log."
+    ],
+    "record_count": 0,
+    "journey": {}
+  },
+  {
+    "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water",
+    "status": "error",
+    "answer": "GET failed with HTTP 504",
+    "limitations": [
+      "Request failed; inspect persisted event log."
+    ],
+    "record_count": 0,
+    "journey": {}
+  }
+]

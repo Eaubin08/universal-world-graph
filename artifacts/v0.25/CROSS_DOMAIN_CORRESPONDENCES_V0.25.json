@@ -1,0 +1,149 @@
+{
+  "comparisons": [
+    {
+      "pattern": "citizen_science_foodweb",
+      "host": "marine_foodweb",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "host_id": "c42b3395-f0c2-564a-830b-570d24311906",
+        "pattern_domains": [
+          "biology"
+        ],
+        "host_domains": [
+          "biology"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    },
+    {
+      "pattern": "sympy_calculus",
+      "host": "nist_si",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "host_id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+        "pattern_domains": [
+          "mathematics"
+        ],
+        "host_domains": [
+          "physics"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "11018e86-5e99-5812-90ce-78d258078798",
+          "155d87c5-520b-5746-aafe-6de04d2b5112",
+          "189d4455-60f7-5aa3-a15c-a04968cf0402",
+          "197defce-4903-58da-ada2-2131e837de19",
+          "1ac28401-0aaf-511a-bb53-f0a3c35e0a4a",
+          "2324b1a3-ed0e-51ad-bbc0-6552f36652b0",
+          "2921d3f5-f2ef-5a88-9350-5dddc95bbcd9",
+          "57a71d53-88fc-5538-ae42-ad0870a56949",
+          "7566ec45-8aad-5846-ab91-67e144d95e3b",
+          "75e4cbd9-7efb-5627-b860-93566d719a3e",
+          "89f1764b-bfa7-58da-879b-6e0e755a2d61",
+          "8b241afc-085e-50bd-a249-bbf97812683d",
+          "9fd8afd4-c613-5d04-a2f1-ec18467383b9",
+          "a4cf1fc5-7b0f-555e-8594-5d1379923c7d",
+          "adb851a1-8ff4-5c2b-a0c3-488f92f7af03",
+          "b4378de6-6941-5904-9036-5df43c91fb68",
+          "bcbbea72-fdb6-51a9-81d8-933291332f40",
+          "c3a179e2-8883-5c3e-98b5-23f0e5b7c9f7",
+          "c7db3960-e900-550d-8187-247e8f77eee6",
+          "d5a9d8fc-72e6-5b2a-8d82-565d07881343",
+          "f2331da9-b700-5c56-ad65-53e109f35db2",
+          "fe028d7c-ebf0-5c8f-b54c-da7d753c7218"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    },
+    {
+      "pattern": "sympy_calculus",
+      "host": "citizen_science_foodweb",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "host_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "pattern_domains": [
+          "mathematics"
+        ],
+        "host_domains": [
+          "biology"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "161909ad-3653-5a29-836f-d5ff3b36b386",
+          "20d23502-49e9-5eb1-ade0-e731fd2debed",
+          "30c6e3f5-78fa-585c-9a39-ea824d54fadd",
+          "40ec7a75-6f1f-50a9-b6d4-6f07271bbf63",
+          "496a11cc-37d7-5f15-af6a-4262cdc2b646",
+          "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+          "649f8e38-eefd-52d8-8338-75f124b6c25b",
+          "668ebb5d-9c6f-53da-afb3-150ac33258cc",
+          "6ae5c2ee-9dae-5a2c-a721-e67d36069dff",
+          "75e56c65-dee4-5bd9-96a3-96e5895f60f8",
+          "8de1daef-97e4-5d3d-ba3e-29bc8f2855e2",
+          "967636ce-f979-5d26-925f-d6775e35f67d",
+          "9bac94a1-0927-5828-8fa1-9fc983c4f6d9",
+          "a266ca11-8fe8-5c2d-a915-1cb98d4b9c13",
+          "b2d82690-f67e-5db8-9667-ceb20a60d6e6",
+          "c9d1617f-5093-5152-bc30-cfaf6853148d",
+          "d9418e1a-60e4-53d7-a1f2-f91af714f0fb",
+          "e3bd898e-b50c-517c-a921-074a452e167e",
+          "f966b2d0-7e21-53cf-ab8b-8554779bc894",
+          "f9edac49-2c70-5a19-8b9f-166b28fa62cb",
+          "fa93d8b9-910f-5b63-9f01-8709bc43f78f",
+          "fade7720-e787-5983-81a9-ee0edd4ef3ad",
+          "fca0c9a7-ffcd-5717-883c-651f4f9fa858"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    }
+  ],
+  "mapped_candidate_count": 0,
+  "scientific_equivalence_asserted": false,
+  "method_transfer_authorized": false,
+  "status": "PARTIAL"
+}

@@ -1,0 +1,40 @@
+{
+  "measured_at_utc": "2026-12-02T09:58:27.547213+00:00",
+  "python_version": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "venv_prefix": "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv",
+  "venv_isolated": true,
+  "spacy_version": "3.8.18",
+  "en_model": "en_core_web_sm 3.8.0",
+  "fr_model": "fr_core_news_sm 3.8.0",
+  "source_python_files": 36,
+  "production_modules": 36,
+  "production_physical_lines": 6943,
+  "ast_classes": 75,
+  "ast_functions_and_methods": 446,
+  "test_files": 14,
+  "test_functions_collected_by_ast": 149,
+  "test_result": {
+    "passed": 150,
+    "skipped": 1,
+    "failed": 0,
+    "command": ".venv\\Scripts\\python.exe -m pytest -q",
+    "status": "TESTED_PASS"
+  },
+  "direct_dependencies": [
+    "pypdf==7.2.0",
+    "Pillow==13.0.0",
+    "certifi==2026.11.20",
+    "spacy==3.8.18",
+    "sympy==1.14.0",
+    "Pint==0.26.2"
+  ],
+  "dependency_check": "pip check clean in .venv",
+  "capabilities_registered": 112,
+  "database_nodes": 2450,
+  "database_relations": 1555,
+  "sqlite_bytes": 8577024,
+  "repository_footprint_bytes_excluding_venv_git_data_and_caches": null,
+  "footprint_note": "Measured by os.walk over workspace files; excludes .git, .venv and Python/tool caches; includes data and generated report/archive files.",
+  "count_method": "Production Python files are direct worldgraph/*.py; physical lines via splitlines; AST classes/functions include nested definitions; dependencies parsed from pyproject.toml; graph counts from isolated V0.17 SQLite.",
+  "repository_footprint_bytes_excluding_venv_git_and_caches": 154152520
+}

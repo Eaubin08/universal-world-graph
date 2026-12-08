@@ -1,0 +1,3198 @@
+{
+  "status": "EXERCISED",
+  "problem_traces": [
+    {
+      "problem_id": "030754f7-343f-565a-936e-97df125d19e0",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "7b29ab24-a1b3-56ff-b478-5e651e0e9fbd"
+      }
+    },
+    {
+      "problem_id": "06bc3bea-3f93-511e-bdbf-6943709ef782",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "f514b7a3-9f1d-50c1-95a7-1538416a99cf"
+      }
+    },
+    {
+      "problem_id": "0b0cd6f9-9de0-5161-8300-1e0eaa1f880f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "675bf10e-372b-5182-b03d-657051f35ecd"
+      }
+    },
+    {
+      "problem_id": "0ce46ffd-2793-5e37-ab3e-b7e1d411c44e",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "bbc9a600-938d-54a5-b27f-1f814e9f4cd4"
+      }
+    },
+    {
+      "problem_id": "0cfdd435-8da9-54f5-bffa-d0d1ef755483",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "12746807-e97a-56b4-8ef5-a8a9f956e843"
+      }
+    },
+    {
+      "problem_id": "0ea4610f-ed8d-5476-bddb-e2cad4ef7412",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "0820a489-ec09-534c-b6e4-d8a55bf50f46"
+      }
+    },
+    {
+      "problem_id": "106ad2d2-dd99-52fa-85c7-6dc071d8b5f5",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "b1212075-b481-5814-ad8b-08a40c4d8f50"
+      }
+    },
+    {
+      "problem_id": "12321ecb-f8e2-58bd-a6e5-7466db4883bc",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "3d012f52-16fd-55ab-81d9-9e19978cdd6b"
+      }
+    },
+    {
+      "problem_id": "14fe336b-2596-53f5-9069-2f092fba9de8",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "12e1554e-dd8e-586a-8baf-957d2185c603"
+      }
+    },
+    {
+      "problem_id": "1b6c104d-abac-5b35-a321-1b8af0ecabb3",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "7dcad93a-56a0-55df-bf09-8bafc91584ca"
+      }
+    },
+    {
+      "problem_id": "1fe1353c-16b1-5a4a-9e46-8cf3111105e7",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "dc24dc2d-5f54-5c3e-8861-7979484ac364"
+      }
+    },
+    {
+      "problem_id": "235dedf5-38a1-570e-b9e4-18063442a8eb",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "0ed88e04-22b1-56a9-a513-7acde061b725"
+      }
+    },
+    {
+      "problem_id": "27c97f58-2ec1-586d-9977-4a3ea0a8676f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "82a3a229-679f-5dde-9c82-f3bbb3760e9a"
+      }
+    },
+    {
+      "problem_id": "2934e6ea-ae36-5e53-9299-c3886948a5ae",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4f558c31-b448-530f-a335-376d600e1d9b"
+      }
+    },
+    {
+      "problem_id": "30850cbc-4493-5307-b28a-c322385d02dc",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "63a3d128-a8e3-56ac-9106-4cdf5a3256c7"
+      }
+    },
+    {
+      "problem_id": "3104a89b-6ff6-59b7-a5bf-4389495c5831",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "fb0c20cd-d0ee-5c1d-9d9e-bdc94fa28e2c"
+      }
+    },
+    {
+      "problem_id": "3524ac99-6cc9-5670-a3d8-d1cdc0fd89cf",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "69b3d947-cd72-5b32-86f8-4999c63abcca"
+      }
+    },
+    {
+      "problem_id": "355081ea-f313-5483-bbb2-d9eec2299bec",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "179ed75b-d6fe-593e-bef8-a21f31f29f76"
+      }
+    },
+    {
+      "problem_id": "36e7c52e-bdfa-5db7-b1da-6599710e3637",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4beddfb6-f0a4-5e8e-b7fd-caa0e8182c62"
+      }
+    },
+    {
+      "problem_id": "3d4f289a-5645-56ab-b58e-f01eb69d0ae0",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "3822476f-20ea-5e56-b740-ea3b3cd46738"
+      }
+    },
+    {
+      "problem_id": "4115cb11-5cf1-57bc-9021-c0ab366b5edf",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "794dfb17-abb1-586d-8d33-3c41b294aa04"
+      }
+    },
+    {
+      "problem_id": "435515ca-24a9-5411-97bf-ab87d4edb8bc",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d1d5dbe2-139e-5c7a-8b48-b4a844e4c1d0"
+      }
+    },
+    {
+      "problem_id": "4408cfdb-5c5f-511b-9d90-65fac162926f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d67dbdf1-df7a-5c31-a71f-3ef4b6e9d161"
+      }
+    },
+    {
+      "problem_id": "4410a24a-003e-5943-a719-41600738c027",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "fa84144a-f4c6-5e80-a228-249f842d3807"
+      }
+    },
+    {
+      "problem_id": "4606d4b6-60b9-5cc4-a1bc-97da25eaa3e1",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "fb2f8e7f-3715-5517-adab-1df3de77f0a4"
+      }
+    },
+    {
+      "problem_id": "47123e24-2023-5963-b2d2-497e6d40bac5",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "009f2de5-00ac-5e90-bf5a-2c7e14ce7691"
+      }
+    },
+    {
+      "problem_id": "475a6999-2e71-5862-904f-0e5de0554438",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "e901a500-90c6-5b44-bb27-0c4864ac0f82"
+      }
+    },
+    {
+      "problem_id": "53905e5e-b1b2-5a84-8d39-3eb2e0037bc0",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4bb70cec-a221-5b7f-8636-23a54ef34da2"
+      }
+    },
+    {
+      "problem_id": "53cd7b83-100c-568f-a196-5a54a5d3016d",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "858b7e62-a130-51f9-9195-c58efafe7c9d"
+      }
+    },
+    {
+      "problem_id": "54830387-e1e2-5ce1-9e7a-dfa3285f4056",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "b4c4b3bc-c5fa-5670-a808-2873f14b61d5"
+      }
+    },
+    {
+      "problem_id": "5674acde-3587-5f5c-ac4c-a751eb648c29",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "8e5cdb5e-adc9-595d-a5f7-9f60e85d6d5c"
+      }
+    },
+    {
+      "problem_id": "581e34ff-c7bf-50f9-a2ce-84d498d3746f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "f2fcf46b-036f-5886-9b3a-88f6e91c33dc"
+      }
+    },
+    {
+      "problem_id": "592f9bd4-edac-58ef-962d-ccb215e858d6",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 5,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "lexical",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d9cb05c9-4046-53a5-aa88-b8e24dd147bd"
+      }
+    },
+    {
+      "problem_id": "5ae524fd-cf31-51f6-8e26-f6d2c41ecfbc",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "8c2f046f-ddc1-5e23-9870-1e5c62c3c8b8"
+      }
+    },
+    {
+      "problem_id": "61273587-c52d-5320-b409-5f6f68ce41d4",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "fa0b6ed8-891a-538b-a19a-570d430306e5"
+      }
+    },
+    {
+      "problem_id": "68e9a602-91bf-5d1e-ba4e-8826d066a069",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "469eafb7-ecbb-517f-b681-7c7a69df5841"
+      }
+    },
+    {
+      "problem_id": "6b993e0e-4cc4-5bdc-b902-5cdf406627c0",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "938a0d74-43fc-58a9-ace2-a3c01fd9da0b"
+      }
+    },
+    {
+      "problem_id": "6c50b8d4-a346-5239-bc97-41dd30d1c72c",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "de101fbd-61ad-5024-8be0-4c5644856054"
+      }
+    },
+    {
+      "problem_id": "6c832d18-6d79-5c4d-b75b-273aac3323f2",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d4ab9c53-ac69-5384-93c9-0324c5634365"
+      }
+    },
+    {
+      "problem_id": "6d7076f0-f115-5319-9785-4becaf6f1d41",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "bc3c2a4c-3e12-5a31-8577-1d1a17079857"
+      }
+    },
+    {
+      "problem_id": "6d903c5b-2a71-560a-a9e6-aa627c01763e",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "86438a63-4169-511f-b98e-20851655c664"
+      }
+    },
+    {
+      "problem_id": "6d909c4f-2692-5fdd-9c04-9716d4afc04e",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "08a28e70-ee9e-56bd-b073-258a42b28948"
+      }
+    },
+    {
+      "problem_id": "707ad40d-6d05-537a-bd3f-a2343c871749",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "cf4a27b0-c95e-55b9-aeed-5e53869fde52"
+      }
+    },
+    {
+      "problem_id": "722f4161-5952-592a-a49f-67e682892e31",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "136918e1-e51f-548e-8a88-be87341404bb"
+      }
+    },
+    {
+      "problem_id": "7276a83e-101f-532f-b11f-ba83f7cb0aa4",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4272b8fa-e693-5e1a-aec8-89c505be9762"
+      }
+    },
+    {
+      "problem_id": "73a4441b-e5ce-583f-a769-334a0415278c",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "74396466-517b-5651-9a79-aeeecdcf978d"
+      }
+    },
+    {
+      "problem_id": "76f41b69-9aca-574b-bd0d-39411f3ea13d",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4127313d-05e2-5b9e-9828-3f41ca7dba3d"
+      }
+    },
+    {
+      "problem_id": "7aea7310-1b3c-5e6c-b0ad-62bd191f2cb1",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "cacc6dc7-eafe-5bdd-aa3f-a66f849896fe"
+      }
+    },
+    {
+      "problem_id": "7b10ec54-e51d-59ae-8a16-7d2b8aa34092",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "79473894-9fce-5015-a3db-c1ee2d3e1442"
+      }
+    },
+    {
+      "problem_id": "7bd602da-96c4-557a-ae2e-7b6182fe279c",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "104b7e98-bcf4-5b71-b860-cc239e4e9b7b"
+      }
+    },
+    {
+      "problem_id": "7d8ffca3-c09c-5d5f-a44b-644ced428310",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "92238c43-0a02-51e7-a5cd-e482ab61fe3f"
+      }
+    },
+    {
+      "problem_id": "895d1f17-d131-59b2-9c6f-4630ba77e40b",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "22e54342-0c9a-58b8-be5c-b674d752359f"
+      }
+    },
+    {
+      "problem_id": "8aa0bf4d-7847-5b0f-8ea2-d5c505005fc9",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "30548789-2381-5167-a46a-8d12125c1247"
+      }
+    },
+    {
+      "problem_id": "8cc3cc05-243c-5e8b-a446-82a86afd2bc5",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "fe47b6b5-bb18-5ea3-ab13-b8f00646a6ba"
+      }
+    },
+    {
+      "problem_id": "923874c9-2b67-5dab-94f3-59311a70a731",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "cf4bd183-5d09-5957-87c8-d317cc216696"
+      }
+    },
+    {
+      "problem_id": "9ce7fb5d-1be1-54d1-8285-4395387b5c02",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "ac5cbfd4-625d-523a-8583-1fd1397bad07"
+      }
+    },
+    {
+      "problem_id": "9e55a051-f179-526f-975a-7932bfdf35d1",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "b23cf31e-d139-513d-8b1e-a744b6893807"
+      }
+    },
+    {
+      "problem_id": "a527a05b-bd5f-57db-a1b4-764468684dee",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "700a3194-bb55-5386-ac18-28b0dee4ca64"
+      }
+    },
+    {
+      "problem_id": "a5b42163-b89f-5c3e-9b78-23f60d33852e",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "0b3f67a0-fe25-5207-af15-9f7d7654c264"
+      }
+    },
+    {
+      "problem_id": "a7b754f2-41a0-5c3f-9ed3-1cff2c496481",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4d6bbb59-2d04-5542-bc5e-e4b95bb53309"
+      }
+    },
+    {
+      "problem_id": "a8edcbd6-52f4-5eff-9274-2a9d337ed35b",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "6b8db8ee-9775-5189-8b19-f4ec13271c24"
+      }
+    },
+    {
+      "problem_id": "adb1e710-ca98-5823-b187-99243c60ba80",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "c90f95f5-a76d-57b7-96d0-7979159288dd"
+      }
+    },
+    {
+      "problem_id": "b578a01b-5559-5fec-8111-d2d17947a690",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "e35e90ca-0a9d-55b3-ae48-6b5565b08afc"
+      }
+    },
+    {
+      "problem_id": "bc019b32-f059-53f0-a098-c52895ded8bf",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "35fb6cd9-5ab1-56f7-88ab-0ce05d246c2b"
+      }
+    },
+    {
+      "problem_id": "bc15236a-2e5b-53e2-9af4-322b7d6ff62c",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "972da64b-b6f9-5d6d-88ed-4df2bd18a08c"
+      }
+    },
+    {
+      "problem_id": "bc729cf7-f7ef-58f2-a10c-2c2699c69b6d",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "5591d2a7-aacd-5cab-bb13-a5702bea65d4"
+      }
+    },
+    {
+      "problem_id": "be79a8cc-8adb-579e-bd4c-2e068673c376",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "2f615063-7f1d-5d99-be90-4f60da064a45"
+      }
+    },
+    {
+      "problem_id": "bffeed41-9dc5-5ba1-8e3b-05a30759c6c5",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "44139832-fda9-5b78-b50b-d0107c9c8045"
+      }
+    },
+    {
+      "problem_id": "c4e10cc6-d4a6-525f-baec-6bccc601df76",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "2464ae0f-708b-55b1-94a2-89428a7c8bd2"
+      }
+    },
+    {
+      "problem_id": "c53a7225-887e-573d-b842-d1e0708ef7f2",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "9bf0e451-6d6d-5eb0-94f3-56d9bd70b3f6"
+      }
+    },
+    {
+      "problem_id": "c98b3285-0204-55d4-ae5a-ef58748fd979",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "1553229d-f478-56da-80fd-e556f3dd0b12"
+      }
+    },
+    {
+      "problem_id": "cef6a040-554e-50af-b6e5-652dcbbd34c3",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "3521d5df-eb0a-5f46-ba6e-50dc2c5ee5e9"
+      }
+    },
+    {
+      "problem_id": "cfdf2928-fdb8-5ea0-bc1b-5be731fd1b88",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4d462472-c4f8-5492-b078-9fdbbca32912"
+      }
+    },
+    {
+      "problem_id": "d0c90e1a-53e6-5f2c-9613-32af96695c7a",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "e020bee0-13de-5255-b03f-ae2d6eabe67d"
+      }
+    },
+    {
+      "problem_id": "d2b86fad-7335-56f0-9138-d8f050ff47f7",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "133966e2-8c36-5b61-83f1-2b1db6d9aba3"
+      }
+    },
+    {
+      "problem_id": "d3ab218d-ba63-5a32-b83a-71e2f224186f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "b2d8ef98-61ba-5c3a-b782-c3c731a129d0"
+      }
+    },
+    {
+      "problem_id": "d4ff7c70-9df3-55ec-bb22-59273659ff21",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "548f612f-3cda-5ed2-af3e-e8ab421b4e20"
+      }
+    },
+    {
+      "problem_id": "daa33bba-ec5b-5053-ac80-70f98a973c26",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "03da11cc-d688-55fc-9151-f40565bbdce5"
+      }
+    },
+    {
+      "problem_id": "dc62dd64-1ce5-5ed0-b17e-8c3604acdfc1",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "f2fb222e-3a54-594f-b02a-89a73c367e51"
+      }
+    },
+    {
+      "problem_id": "df463f20-a18f-5271-b45f-70610451e858",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "a896e718-6655-5def-9c25-8c4c287e5a71"
+      }
+    },
+    {
+      "problem_id": "e002b61d-50ae-5d3d-a449-29b3f68af3fe",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "008cada7-e50e-5503-9316-52a5d0576dad"
+      }
+    },
+    {
+      "problem_id": "e35e3a4b-15db-5fb5-933b-a9e6d49c9e56",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "6f0bfffc-9b03-5c91-9aa6-62ea2c7af016"
+      }
+    },
+    {
+      "problem_id": "e443eecb-bcec-5e6d-adcc-a7c4f8c6307b",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d130e27e-cd80-5915-97ba-08f776cac39c"
+      }
+    },
+    {
+      "problem_id": "e4b9f93d-8088-52af-a775-5f51efe9c114",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "41001010-a6d9-5493-ab4d-13e00745ba7f"
+      }
+    },
+    {
+      "problem_id": "ecb9ef38-ecb1-5edc-b3d0-70882bc7543c",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "4077a530-9739-5804-8eae-c3000e514e8c"
+      }
+    },
+    {
+      "problem_id": "f0300ca8-2304-56d9-9437-102ad7a24386",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "15765561-24a9-597b-a886-32b65b0cc812"
+      }
+    },
+    {
+      "problem_id": "f0ecbb62-06ae-5b06-95e3-40ace47c4058",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "d07bc380-a1e3-5525-a833-b2ebd723ae45"
+      }
+    },
+    {
+      "problem_id": "f3b955d7-34bc-5c24-b270-df5ef2b483b8",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "65527a44-4ec1-5aa5-9ec8-fdbd08d11e11"
+      }
+    },
+    {
+      "problem_id": "f632485f-7b9c-55a3-9559-3f877f613b7f",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "b8585b9c-715e-50eb-ba9f-8afbfde6733c"
+      }
+    },
+    {
+      "problem_id": "f8302243-a500-5c37-a461-d3980dc7a311",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "99b53717-0d33-594c-84fc-95386c3a066e"
+      }
+    },
+    {
+      "problem_id": "fdd603d3-76ec-5ae2-89a6-e5f7333358ce",
+      "selected_operations": [
+        "problem.classify",
+        "memory.retrieve_for_problem",
+        "problem.reconstruct",
+        "problem.verify",
+        "problem.classify",
+        "memory.fractal_context",
+        "problem.reconstruct",
+        "problem.verify"
+      ],
+      "attempt_count": 2,
+      "outcome": "partial",
+      "reorientation": {
+        "status": "reoriented_and_executed",
+        "from_strategy": "lexical",
+        "to_strategy": "fractal",
+        "first_outcome": "partial",
+        "second_outcome": "partial",
+        "state_changed": false,
+        "anti_ouroboros_stagnation": true,
+        "trajectory_id": "aa18f167-b359-5782-ad31-8ccaa8da5f66"
+      }
+    }
+  ],
+  "acquired_data_method_execution": {
+    "status": "solved_or_abstained",
+    "selection": {
+      "status": "method_selected",
+      "plan": {
+        "id": "11bbee21-5c03-5eef-9641-04b85ed39397",
+        "label": "Dynamic method plan: describe the statistics of the acquired temperature observations",
+        "record_type": "dynamic_method_composition",
+        "objective": "describe the statistics of the acquired temperature observations",
+        "problem_id": null,
+        "problem_type": "statistics",
+        "family": "scientific",
+        "target_operations": [
+          "statistics.describe"
+        ],
+        "steps": [
+          {
+            "operation": "statistics.describe",
+            "inputs": {
+              "values": "values"
+            },
+            "outputs": [
+              "statistics"
+            ],
+            "family": "statistics",
+            "preconditions": "Describe a finite numeric sample using the existing native executor"
+          }
+        ],
+        "initial_inputs": {
+          "values": [
+            -0.2,
+            0.1,
+            0.8,
+            1.1,
+            1.5,
+            1.7,
+            2.3,
+            2.6,
+            2.8,
+            2.8,
+            2.6,
+            2.5,
+            1.8,
+            0.7,
+            -0.4,
+            -1.0,
+            -1.0,
+            -0.7,
+            -0.6,
+            -0.2,
+            0.6,
+            0.8,
+            0.8,
+            0.9,
+            1.6,
+            1.6,
+            1.5,
+            1.4,
+            1.6,
+            2.3,
+            2.8,
+            3.4,
+            4.4,
+            4.6,
+            4.1,
+            4.1,
+            4.5,
+            4.3,
+            4.0,
+            3.7,
+            3.8,
+            4.3,
+            5.0,
+            4.9,
+            4.9,
+            5.2,
+            5.3,
+            5.2,
+            9.7,
+            9.9,
+            10.2,
+            10.7,
+            11.1,
+            11.4,
+            11.6,
+            11.6,
+            11.5,
+            11.4,
+            11.1,
+            12.0,
+            11.6,
+            11.3,
+            11.5,
+            11.0,
+            11.0,
+            11.0,
+            10.9,
+            11.0,
+            11.1,
+            11.0,
+            11.0,
+            10.3,
+            9.8,
+            9.4,
+            8.7,
+            8.5,
+            8.6,
+            8.5,
+            8.2,
+            8.5,
+            9.6,
+            9.8,
+            9.5,
+            9.2,
+            8.5,
+            7.5,
+            6.5,
+            5.8,
+            6.1,
+            6.2,
+            6.5,
+            6.6,
+            6.9,
+            7.1,
+            7.1,
+            7.1
+          ],
+          "provenance_ids": [
+            "36efe7e6-9fee-5f77-a195-9407c454142e",
+            "b448f068-31a9-5d9d-96e1-c79b570fec30"
+          ]
+        },
+        "memory_strategy": "not_applicable",
+        "preconditions_satisfied_at_planning": true,
+        "epistemic_status": "candidate_plan",
+        "execution_status": "not_executed",
+        "experience": {
+          "compatible_count": 8,
+          "failed_count": 0,
+          "reused_experience_id": "b0b375c9-38da-5acb-8302-12907182f9b8",
+          "influenced_plan": true
+        },
+        "provenance_ids": [
+          "36efe7e6-9fee-5f77-a195-9407c454142e",
+          "b448f068-31a9-5d9d-96e1-c79b570fec30"
+        ],
+        "created_at": "2026-12-02T16:49:33.937341+00:00",
+        "context": {
+          "planner": "contract_dependency_graph_v022",
+          "arbitrary_source_instructions_executed": false
+        }
+      },
+      "candidate_methods": [
+        "statistics.describe"
+      ],
+      "reused_experience": {
+        "context": {
+          "external_code_execution": false,
+          "objective_signature": "describe the statistics of the acquired temperature observations"
+        },
+        "created_at": "2026-12-02T16:49:24.820678+00:00",
+        "epistemic_status": "observed_process",
+        "id": "b0b375c9-38da-5acb-8302-12907182f9b8",
+        "label": "Cognitive method experience: statistics",
+        "payload": {
+          "execution_id": "7ee0e17a-afd1-4157-8844-2cae8f64846c",
+          "family": "scientific",
+          "memory_strategy": "not_applicable",
+          "operations": [
+            "statistics.describe"
+          ],
+          "outcome": "success",
+          "problem_id": null,
+          "problem_type": "statistics",
+          "reusable_as_evidence": false,
+          "step_count": 1,
+          "target_operations": [
+            "statistics.describe"
+          ],
+          "task_result": {
+            "count": 96,
+            "max": 12.0,
+            "mean": 5.894791666666666,
+            "median": 5.55,
+            "min": -1.0,
+            "variance_population": 16.30403537326389,
+            "verified": true
+          },
+          "trajectory_id": "f6167c26-27a0-59ff-ba3d-1c0d3c4eee2d",
+          "verified": false
+        },
+        "provenance_ids": [
+          "36efe7e6-9fee-5f77-a195-9407c454142e",
+          "b448f068-31a9-5d9d-96e1-c79b570fec30"
+        ],
+        "record_type": "cognitive_method_experience"
+      },
+      "prior_failed_experiences": [],
+      "selection_basis": {
+        "objective_terms": [
+          "describe",
+          "the",
+          "statistics",
+          "of",
+          "the",
+          "acquired",
+          "temperature",
+          "observations"
+        ],
+        "problem_type": "statistics",
+        "contracts_checked": true,
+        "required_inputs": [
+          "provenance_ids",
+          "values"
+        ],
+        "produced_fields": [
+          "provenance_ids",
+          "statistics",
+          "values"
+        ]
+      }
+    },
+    "executions": [
+      {
+        "status": "executed",
+        "outcome": "success",
+        "plan": {
+          "context": {
+            "arbitrary_source_instructions_executed": false,
+            "planner": "contract_dependency_graph_v022"
+          },
+          "created_at": "2026-12-02T16:49:33.937341+00:00",
+          "epistemic_status": "candidate_plan",
+          "execution_status": "executed",
+          "experience": {
+            "compatible_count": 8,
+            "failed_count": 0,
+            "influenced_plan": true,
+            "reused_experience_id": "b0b375c9-38da-5acb-8302-12907182f9b8"
+          },
+          "family": "scientific",
+          "id": "11bbee21-5c03-5eef-9641-04b85ed39397",
+          "initial_inputs": {
+            "provenance_ids": [
+              "36efe7e6-9fee-5f77-a195-9407c454142e",
+              "b448f068-31a9-5d9d-96e1-c79b570fec30"
+            ],
+            "values": [
+              -0.2,
+              0.1,
+              0.8,
+              1.1,
+              1.5,
+              1.7,
+              2.3,
+              2.6,
+              2.8,
+              2.8,
+              2.6,
+              2.5,
+              1.8,
+              0.7,
+              -0.4,
+              -1.0,
+              -1.0,
+              -0.7,
+              -0.6,
+              -0.2,
+              0.6,
+              0.8,
+              0.8,
+              0.9,
+              1.6,
+              1.6,
+              1.5,
+              1.4,
+              1.6,
+              2.3,
+              2.8,
+              3.4,
+              4.4,
+              4.6,
+              4.1,
+              4.1,
+              4.5,
+              4.3,
+              4.0,
+              3.7,
+              3.8,
+              4.3,
+              5.0,
+              4.9,
+              4.9,
+              5.2,
+              5.3,
+              5.2,
+              9.7,
+              9.9,
+              10.2,
+              10.7,
+              11.1,
+              11.4,
+              11.6,
+              11.6,
+              11.5,
+              11.4,
+              11.1,
+              12.0,
+              11.6,
+              11.3,
+              11.5,
+              11.0,
+              11.0,
+              11.0,
+              10.9,
+              11.0,
+              11.1,
+              11.0,
+              11.0,
+              10.3,
+              9.8,
+              9.4,
+              8.7,
+              8.5,
+              8.6,
+              8.5,
+              8.2,
+              8.5,
+              9.6,
+              9.8,
+              9.5,
+              9.2,
+              8.5,
+              7.5,
+              6.5,
+              5.8,
+              6.1,
+              6.2,
+              6.5,
+              6.6,
+              6.9,
+              7.1,
+              7.1,
+              7.1
+            ]
+          },
+          "label": "Dynamic method plan: describe the statistics of the acquired temperature observations",
+          "memory_strategy": "not_applicable",
+          "objective": "describe the statistics of the acquired temperature observations",
+          "preconditions_satisfied_at_planning": true,
+          "problem_id": null,
+          "problem_type": "statistics",
+          "provenance_ids": [
+            "36efe7e6-9fee-5f77-a195-9407c454142e",
+            "b448f068-31a9-5d9d-96e1-c79b570fec30"
+          ],
+          "record_type": "dynamic_method_composition",
+          "steps": [
+            {
+              "family": "statistics",
+              "inputs": {
+                "values": "values"
+              },
+              "operation": "statistics.describe",
+              "outputs": [
+                "statistics"
+              ],
+              "preconditions": "Describe a finite numeric sample using the existing native executor"
+            }
+          ],
+          "target_operations": [
+            "statistics.describe"
+          ],
+          "last_execution_id": "d37f0286-fdf2-4c22-9f96-eaad52943a08"
+        },
+        "execution": {
+          "id": "d37f0286-fdf2-4c22-9f96-eaad52943a08",
+          "label": "Dynamic method plan: describe the statistics of the acquired temperature observations",
+          "record_type": "method_composition_execution",
+          "plan_id": "11bbee21-5c03-5eef-9641-04b85ed39397",
+          "trajectory_id": "317370f6-0ce1-582a-9f95-af3b2745cff8",
+          "experience_id": "f197279b-d3a1-58a4-82d4-8745b0c030d9",
+          "status": "executed",
+          "outcome": "success",
+          "steps": [
+            {
+              "operation": "statistics.describe",
+              "status": "executed_and_result_checked",
+              "execution_id": "feff20c9-15ec-47ca-aab7-c231cb1b8453",
+              "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+              "input_bindings": {
+                "values": "values"
+              },
+              "outputs": {
+                "statistics": {
+                  "count": 96,
+                  "mean": 5.894791666666666,
+                  "median": 5.55,
+                  "variance_population": 16.30403537326389,
+                  "min": -1.0,
+                  "max": 12.0,
+                  "verified": true
+                }
+              },
+              "details": {
+                "status": "executed_and_result_checked",
+                "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+                "native_result": {
+                  "count": 96,
+                  "mean": 5.894791666666666,
+                  "median": 5.55,
+                  "variance_population": 16.30403537326389,
+                  "min": -1.0,
+                  "max": 12.0,
+                  "verified": true
+                }
+              }
+            }
+          ],
+          "final_state": {
+            "provenance_ids": [
+              "36efe7e6-9fee-5f77-a195-9407c454142e",
+              "b448f068-31a9-5d9d-96e1-c79b570fec30"
+            ],
+            "values": [
+              -0.2,
+              0.1,
+              0.8,
+              1.1,
+              1.5,
+              1.7,
+              2.3,
+              2.6,
+              2.8,
+              2.8,
+              2.6,
+              2.5,
+              1.8,
+              0.7,
+              -0.4,
+              -1.0,
+              -1.0,
+              -0.7,
+              -0.6,
+              -0.2,
+              0.6,
+              0.8,
+              0.8,
+              0.9,
+              1.6,
+              1.6,
+              1.5,
+              1.4,
+              1.6,
+              2.3,
+              2.8,
+              3.4,
+              4.4,
+              4.6,
+              4.1,
+              4.1,
+              4.5,
+              4.3,
+              4.0,
+              3.7,
+              3.8,
+              4.3,
+              5.0,
+              4.9,
+              4.9,
+              5.2,
+              5.3,
+              5.2,
+              9.7,
+              9.9,
+              10.2,
+              10.7,
+              11.1,
+              11.4,
+              11.6,
+              11.6,
+              11.5,
+              11.4,
+              11.1,
+              12.0,
+              11.6,
+              11.3,
+              11.5,
+              11.0,
+              11.0,
+              11.0,
+              10.9,
+              11.0,
+              11.1,
+              11.0,
+              11.0,
+              10.3,
+              9.8,
+              9.4,
+              8.7,
+              8.5,
+              8.6,
+              8.5,
+              8.2,
+              8.5,
+              9.6,
+              9.8,
+              9.5,
+              9.2,
+              8.5,
+              7.5,
+              6.5,
+              5.8,
+              6.1,
+              6.2,
+              6.5,
+              6.6,
+              6.9,
+              7.1,
+              7.1,
+              7.1
+            ],
+            "statistics": {
+              "count": 96,
+              "mean": 5.894791666666666,
+              "median": 5.55,
+              "variance_population": 16.30403537326389,
+              "min": -1.0,
+              "max": 12.0,
+              "verified": true
+            }
+          },
+          "created_at": "2026-12-02T16:49:33.944068+00:00",
+          "epistemic_status": "computed",
+          "context": {
+            "all_steps_contract_checked": true,
+            "arbitrary_code_executed": false
+          }
+        },
+        "trajectory": {
+          "id": "317370f6-0ce1-582a-9f95-af3b2745cff8",
+          "label": "Method trajectory: describe the statistics of the acquired temperature observations",
+          "record_type": "method_trajectory",
+          "plan_id": "11bbee21-5c03-5eef-9641-04b85ed39397",
+          "problem_id": null,
+          "steps": [
+            {
+              "operation": "statistics.describe",
+              "status": "executed_and_result_checked",
+              "execution_id": "feff20c9-15ec-47ca-aab7-c231cb1b8453",
+              "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+              "input_bindings": {
+                "values": "values"
+              },
+              "outputs": {
+                "statistics": {
+                  "count": 96,
+                  "mean": 5.894791666666666,
+                  "median": 5.55,
+                  "variance_population": 16.30403537326389,
+                  "min": -1.0,
+                  "max": 12.0,
+                  "verified": true
+                }
+              },
+              "details": {
+                "status": "executed_and_result_checked",
+                "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+                "native_result": {
+                  "count": 96,
+                  "mean": 5.894791666666666,
+                  "median": 5.55,
+                  "variance_population": 16.30403537326389,
+                  "min": -1.0,
+                  "max": 12.0,
+                  "verified": true
+                }
+              }
+            }
+          ],
+          "state": "completed",
+          "final_state": {
+            "provenance_ids": [
+              "36efe7e6-9fee-5f77-a195-9407c454142e",
+              "b448f068-31a9-5d9d-96e1-c79b570fec30"
+            ],
+            "values": [
+              -0.2,
+              0.1,
+              0.8,
+              1.1,
+              1.5,
+              1.7,
+              2.3,
+              2.6,
+              2.8,
+              2.8,
+              2.6,
+              2.5,
+              1.8,
+              0.7,
+              -0.4,
+              -1.0,
+              -1.0,
+              -0.7,
+              -0.6,
+              -0.2,
+              0.6,
+              0.8,
+              0.8,
+              0.9,
+              1.6,
+              1.6,
+              1.5,
+              1.4,
+              1.6,
+              2.3,
+              2.8,
+              3.4,
+              4.4,
+              4.6,
+              4.1,
+              4.1,
+              4.5,
+              4.3,
+              4.0,
+              3.7,
+              3.8,
+              4.3,
+              5.0,
+              4.9,
+              4.9,
+              5.2,
+              5.3,
+              5.2,
+              9.7,
+              9.9,
+              10.2,
+              10.7,
+              11.1,
+              11.4,
+              11.6,
+              11.6,
+              11.5,
+              11.4,
+              11.1,
+              12.0,
+              11.6,
+              11.3,
+              11.5,
+              11.0,
+              11.0,
+              11.0,
+              10.9,
+              11.0,
+              11.1,
+              11.0,
+              11.0,
+              10.3,
+              9.8,
+              9.4,
+              8.7,
+              8.5,
+              8.6,
+              8.5,
+              8.2,
+              8.5,
+              9.6,
+              9.8,
+              9.5,
+              9.2,
+              8.5,
+              7.5,
+              6.5,
+              5.8,
+              6.1,
+              6.2,
+              6.5,
+              6.6,
+              6.9,
+              7.1,
+              7.1,
+              7.1
+            ],
+            "statistics": {
+              "count": 96,
+              "mean": 5.894791666666666,
+              "median": 5.55,
+              "variance_population": 16.30403537326389,
+              "min": -1.0,
+              "max": 12.0,
+              "verified": true
+            }
+          },
+          "outcome": "success",
+          "created_at": "2026-12-02T16:49:33.942164+00:00",
+          "epistemic_status": "observed_process",
+          "context": {
+            "resumable": false,
+            "source_instructions_executed": false,
+            "memory_strategy": "not_applicable"
+          }
+        },
+        "experience": {
+          "id": "f197279b-d3a1-58a4-82d4-8745b0c030d9",
+          "label": "Cognitive method experience: statistics",
+          "record_type": "cognitive_method_experience",
+          "payload": {
+            "family": "scientific",
+            "problem_type": "statistics",
+            "target_operations": [
+              "statistics.describe"
+            ],
+            "operations": [
+              "statistics.describe"
+            ],
+            "memory_strategy": "not_applicable",
+            "outcome": "success",
+            "verified": false,
+            "task_result": {
+              "count": 96,
+              "mean": 5.894791666666666,
+              "median": 5.55,
+              "variance_population": 16.30403537326389,
+              "min": -1.0,
+              "max": 12.0,
+              "verified": true
+            },
+            "step_count": 1,
+            "execution_id": "d37f0286-fdf2-4c22-9f96-eaad52943a08",
+            "trajectory_id": "317370f6-0ce1-582a-9f95-af3b2745cff8",
+            "problem_id": null,
+            "reusable_as_evidence": false
+          },
+          "created_at": "2026-12-02T16:49:33.943354+00:00",
+          "epistemic_status": "observed_process",
+          "provenance_ids": [
+            "36efe7e6-9fee-5f77-a195-9407c454142e",
+            "b448f068-31a9-5d9d-96e1-c79b570fec30"
+          ],
+          "context": {
+            "objective_signature": "describe the statistics of the acquired temperature observations",
+            "external_code_execution": false
+          }
+        },
+        "steps": [
+          {
+            "operation": "statistics.describe",
+            "status": "executed_and_result_checked",
+            "execution_id": "feff20c9-15ec-47ca-aab7-c231cb1b8453",
+            "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+            "input_bindings": {
+              "values": "values"
+            },
+            "outputs": {
+              "statistics": {
+                "count": 96,
+                "mean": 5.894791666666666,
+                "median": 5.55,
+                "variance_population": 16.30403537326389,
+                "min": -1.0,
+                "max": 12.0,
+                "verified": true
+              }
+            },
+            "details": {
+              "status": "executed_and_result_checked",
+              "native_execution_id": "b312f562-ecb5-5484-b6ab-665a3c04d099",
+              "native_result": {
+                "count": 96,
+                "mean": 5.894791666666666,
+                "median": 5.55,
+                "variance_population": 16.30403537326389,
+                "min": -1.0,
+                "max": 12.0,
+                "verified": true
+              }
+            }
+          }
+        ],
+        "final_state": {
+          "provenance_ids": [
+            "36efe7e6-9fee-5f77-a195-9407c454142e",
+            "b448f068-31a9-5d9d-96e1-c79b570fec30"
+          ],
+          "values": [
+            -0.2,
+            0.1,
+            0.8,
+            1.1,
+            1.5,
+            1.7,
+            2.3,
+            2.6,
+            2.8,
+            2.8,
+            2.6,
+            2.5,
+            1.8,
+            0.7,
+            -0.4,
+            -1.0,
+            -1.0,
+            -0.7,
+            -0.6,
+            -0.2,
+            0.6,
+            0.8,
+            0.8,
+            0.9,
+            1.6,
+            1.6,
+            1.5,
+            1.4,
+            1.6,
+            2.3,
+            2.8,
+            3.4,
+            4.4,
+            4.6,
+            4.1,
+            4.1,
+            4.5,
+            4.3,
+            4.0,
+            3.7,
+            3.8,
+            4.3,
+            5.0,
+            4.9,
+            4.9,
+            5.2,
+            5.3,
+            5.2,
+            9.7,
+            9.9,
+            10.2,
+            10.7,
+            11.1,
+            11.4,
+            11.6,
+            11.6,
+            11.5,
+            11.4,
+            11.1,
+            12.0,
+            11.6,
+            11.3,
+            11.5,
+            11.0,
+            11.0,
+            11.0,
+            10.9,
+            11.0,
+            11.1,
+            11.0,
+            11.0,
+            10.3,
+            9.8,
+            9.4,
+            8.7,
+            8.5,
+            8.6,
+            8.5,
+            8.2,
+            8.5,
+            9.6,
+            9.8,
+            9.5,
+            9.2,
+            8.5,
+            7.5,
+            6.5,
+            5.8,
+            6.1,
+            6.2,
+            6.5,
+            6.6,
+            6.9,
+            7.1,
+            7.1,
+            7.1
+          ],
+          "statistics": {
+            "count": 96,
+            "mean": 5.894791666666666,
+            "median": 5.55,
+            "variance_population": 16.30403537326389,
+            "min": -1.0,
+            "max": 12.0,
+            "verified": true
+          }
+        }
+      }
+    ],
+    "reorientation": null,
+    "outcome": "success"
+  },
+  "execution_count": 740,
+  "step_status_counts": {
+    "classified": 185,
+    "memory_activated": 185,
+    "UNRESOLVED": 106,
+    "verified_in_scope": 185,
+    "AMBIGUOUS": 79
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PARTIAL",
+  "fresh_acquisition_then_method_ms": null,
+  "campaign_seconds": 1.865,
+  "cold_warm_method_comparison": [
+    {
+      "configuration": "without_prior_experience",
+      "same_objective_and_new_expression": true,
+      "plan_operations": [
+        "math.simplify",
+        "math.differentiate",
+        "math.verify_derivative"
+      ],
+      "experience_influenced_plan": false,
+      "compatible_experience_count": 0,
+      "outcome": "success",
+      "verified": true,
+      "elapsed_ms_observed": 157.543,
+      "sympy_import_prewarmed": true,
+      "independence": "same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"
+    },
+    {
+      "configuration": "with_compatible_prior_experience",
+      "same_objective_and_new_expression": true,
+      "plan_operations": [
+        "math.simplify",
+        "math.differentiate",
+        "math.verify_derivative"
+      ],
+      "experience_influenced_plan": true,
+      "compatible_experience_count": 1,
+      "outcome": "success",
+      "verified": true,
+      "elapsed_ms_observed": 12.398,
+      "sympy_import_prewarmed": true,
+      "independence": "same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"
+    }
+  ],
+  "reusable_experience_influenced_selection": true,
+  "break_even_reuse_count": null,
+  "reason": "Only one controlled repeatable mathematical operation family was compared; SymPy import was prewarmed in both arms. No defensible amortization threshold across cognitive tasks."
+}

@@ -1,0 +1,938 @@
+{
+  "new_experiences_from_campaign": 1,
+  "persisted_experience_total": 396,
+  "experience_example": {
+    "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+    "initial_unsupported_function_attempt": {
+      "status": "solved_or_abstained",
+      "selection": {
+        "status": "method_selected",
+        "plan": {
+          "id": "159a2333-98f2-5e2d-9b03-80aab39320f9",
+          "label": "Dynamic method plan: integrate the documented trigonometric example and verify the antiderivative",
+          "record_type": "dynamic_method_composition",
+          "objective": "integrate the documented trigonometric example and verify the antiderivative",
+          "problem_id": null,
+          "problem_type": "mathematical",
+          "family": "scientific",
+          "target_operations": [
+            "math.integrate",
+            "math.verify_integral"
+          ],
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "inputs": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "outputs": [
+                "integral"
+              ],
+              "family": "mathematics",
+              "preconditions": "Integrate a safe symbolic expression using the native method executor"
+            },
+            {
+              "operation": "math.verify_integral",
+              "inputs": {
+                "expression": "expression",
+                "variable": "variable",
+                "integral": "integral"
+              },
+              "outputs": [
+                "verification"
+              ],
+              "family": "verification",
+              "preconditions": "Verify a candidate antiderivative by differentiating it"
+            }
+          ],
+          "initial_inputs": {
+            "expression": "cos(x)",
+            "variable": "x"
+          },
+          "memory_strategy": "not_applicable",
+          "preconditions_satisfied_at_planning": true,
+          "epistemic_status": "candidate_plan",
+          "execution_status": "not_executed",
+          "experience": {
+            "compatible_count": 0,
+            "failed_count": 1,
+            "reused_experience_id": null,
+            "influenced_plan": false
+          },
+          "provenance_ids": [],
+          "created_at": "2026-12-03T01:59:47.607905+00:00",
+          "context": {
+            "planner": "contract_dependency_graph_v023",
+            "arbitrary_source_instructions_executed": false
+          }
+        },
+        "candidate_methods": [
+          "math.integrate",
+          "math.verify_integral"
+        ],
+        "reused_experience": null,
+        "prior_failed_experiences": [
+          {
+            "context": {
+              "external_code_execution": false,
+              "objective_signature": "integrate the source-documented function and verify the antiderivative"
+            },
+            "created_at": "2026-12-03T01:59:02.927699+00:00",
+            "epistemic_status": "observed_process",
+            "id": "4c66a771-507a-53e5-ab0d-db439acb7281",
+            "label": "Cognitive method experience: mathematical",
+            "payload": {
+              "conditions": [],
+              "consumed_memory_ids": [],
+              "cost": {
+                "elapsed_ms": null,
+                "step_count": 1
+              },
+              "execution_id": "60517a46-e9c6-4e87-82fa-c9511b93fb40",
+              "failure_modes": [
+                "Unsupported expression syntax: Call"
+              ],
+              "family": "scientific",
+              "memory_representations": [],
+              "memory_strategy": "not_applicable",
+              "operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "outcome": "failure",
+              "preconditions": [
+                "Integrate a safe symbolic expression using the native method executor",
+                "Verify a candidate antiderivative by differentiating it"
+              ],
+              "problem_id": null,
+              "problem_type": "mathematical",
+              "reusable_as_evidence": false,
+              "step_count": 1,
+              "step_statuses": [
+                "failed_precondition_or_execution"
+              ],
+              "strategy_basis": {
+                "compatible_count": 0,
+                "failed_count": 0,
+                "influenced_plan": false,
+                "reused_experience_id": null
+              },
+              "target_operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "task_result": null,
+              "trajectory_id": "0c2ef0fa-b124-534b-a10a-6a6f8d1e5b70",
+              "verification_scope": "unverified process",
+              "verified": false
+            },
+            "provenance_ids": [],
+            "record_type": "cognitive_method_experience"
+          }
+        ],
+        "selection_basis": {
+          "objective_terms": [
+            "integrate",
+            "the",
+            "documented",
+            "trigonometric",
+            "example",
+            "and",
+            "verify",
+            "the",
+            "antiderivative"
+          ],
+          "problem_type": "mathematical",
+          "contracts_checked": true,
+          "required_inputs": [
+            "expression",
+            "variable"
+          ],
+          "produced_fields": [
+            "expression",
+            "integral",
+            "variable",
+            "verification"
+          ]
+        }
+      },
+      "executions": [
+        {
+          "status": "partial_or_failed",
+          "outcome": "failure",
+          "plan": {
+            "context": {
+              "arbitrary_source_instructions_executed": false,
+              "planner": "contract_dependency_graph_v023"
+            },
+            "created_at": "2026-12-03T01:59:47.607905+00:00",
+            "epistemic_status": "candidate_plan",
+            "execution_status": "partial_or_failed",
+            "experience": {
+              "compatible_count": 0,
+              "failed_count": 1,
+              "influenced_plan": false,
+              "reused_experience_id": null
+            },
+            "family": "scientific",
+            "id": "159a2333-98f2-5e2d-9b03-80aab39320f9",
+            "initial_inputs": {
+              "expression": "cos(x)",
+              "variable": "x"
+            },
+            "label": "Dynamic method plan: integrate the documented trigonometric example and verify the antiderivative",
+            "memory_strategy": "not_applicable",
+            "objective": "integrate the documented trigonometric example and verify the antiderivative",
+            "preconditions_satisfied_at_planning": true,
+            "problem_id": null,
+            "problem_type": "mathematical",
+            "provenance_ids": [],
+            "record_type": "dynamic_method_composition",
+            "steps": [
+              {
+                "family": "mathematics",
+                "inputs": {
+                  "expression": "expression",
+                  "variable": "variable"
+                },
+                "operation": "math.integrate",
+                "outputs": [
+                  "integral"
+                ],
+                "preconditions": "Integrate a safe symbolic expression using the native method executor"
+              },
+              {
+                "family": "verification",
+                "inputs": {
+                  "expression": "expression",
+                  "integral": "integral",
+                  "variable": "variable"
+                },
+                "operation": "math.verify_integral",
+                "outputs": [
+                  "verification"
+                ],
+                "preconditions": "Verify a candidate antiderivative by differentiating it"
+              }
+            ],
+            "target_operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "last_execution_id": "45d287c7-1b18-49d6-933e-7b64411e3ba7"
+          },
+          "execution": {
+            "id": "45d287c7-1b18-49d6-933e-7b64411e3ba7",
+            "label": "Dynamic method plan: integrate the documented trigonometric example and verify the antiderivative",
+            "record_type": "method_composition_execution",
+            "plan_id": "159a2333-98f2-5e2d-9b03-80aab39320f9",
+            "trajectory_id": "d21eeef4-245f-5d88-b52b-bbf76dc02f03",
+            "experience_id": "c3a7c844-aa2c-50ba-b269-eab21d3538b5",
+            "status": "partial_or_failed",
+            "outcome": "failure",
+            "steps": [
+              {
+                "operation": "math.integrate",
+                "status": "failed_precondition_or_execution",
+                "error_type": "ValueError",
+                "message": "Unsupported expression syntax: Call"
+              }
+            ],
+            "final_state": {
+              "expression": "cos(x)",
+              "variable": "x"
+            },
+            "created_at": "2026-12-03T01:59:48.953250+00:00",
+            "epistemic_status": "computed",
+            "context": {
+              "all_steps_contract_checked": true,
+              "arbitrary_code_executed": false
+            }
+          },
+          "trajectory": {
+            "id": "d21eeef4-245f-5d88-b52b-bbf76dc02f03",
+            "label": "Method trajectory: integrate the documented trigonometric example and verify the antiderivative",
+            "record_type": "method_trajectory",
+            "plan_id": "159a2333-98f2-5e2d-9b03-80aab39320f9",
+            "problem_id": null,
+            "steps": [
+              {
+                "operation": "math.integrate",
+                "status": "failed_precondition_or_execution",
+                "error_type": "ValueError",
+                "message": "Unsupported expression syntax: Call"
+              }
+            ],
+            "state": "interrupted",
+            "final_state": {
+              "expression": "cos(x)",
+              "variable": "x"
+            },
+            "outcome": "failure",
+            "created_at": "2026-12-03T01:59:48.951776+00:00",
+            "epistemic_status": "observed_process",
+            "context": {
+              "resumable": true,
+              "source_instructions_executed": false,
+              "memory_strategy": "not_applicable"
+            }
+          },
+          "experience": {
+            "id": "c3a7c844-aa2c-50ba-b269-eab21d3538b5",
+            "label": "Cognitive method experience: mathematical",
+            "record_type": "cognitive_method_experience",
+            "payload": {
+              "family": "scientific",
+              "problem_type": "mathematical",
+              "target_operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "memory_strategy": "not_applicable",
+              "outcome": "failure",
+              "verified": false,
+              "task_result": null,
+              "step_count": 1,
+              "execution_id": "45d287c7-1b18-49d6-933e-7b64411e3ba7",
+              "trajectory_id": "d21eeef4-245f-5d88-b52b-bbf76dc02f03",
+              "problem_id": null,
+              "reusable_as_evidence": false,
+              "conditions": [],
+              "preconditions": [
+                "Integrate a safe symbolic expression using the native method executor",
+                "Verify a candidate antiderivative by differentiating it"
+              ],
+              "consumed_memory_ids": [],
+              "memory_representations": [],
+              "failure_modes": [
+                "Unsupported expression syntax: Call"
+              ],
+              "verification_scope": "unverified process",
+              "step_statuses": [
+                "failed_precondition_or_execution"
+              ],
+              "strategy_basis": {
+                "compatible_count": 0,
+                "failed_count": 1,
+                "influenced_plan": false,
+                "reused_experience_id": null
+              },
+              "cost": {
+                "step_count": 1,
+                "elapsed_ms": null
+              }
+            },
+            "created_at": "2026-12-03T01:59:48.952579+00:00",
+            "epistemic_status": "observed_process",
+            "provenance_ids": [],
+            "context": {
+              "objective_signature": "integrate the documented trigonometric example and verify the antiderivative",
+              "external_code_execution": false
+            }
+          },
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "status": "failed_precondition_or_execution",
+              "error_type": "ValueError",
+              "message": "Unsupported expression syntax: Call"
+            }
+          ],
+          "final_state": {
+            "expression": "cos(x)",
+            "variable": "x"
+          }
+        }
+      ],
+      "reorientation": null,
+      "outcome": "failure"
+    },
+    "supported_symbolic_retry": {
+      "status": "solved_or_abstained",
+      "selection": {
+        "status": "method_selected",
+        "plan": {
+          "id": "08577757-0a07-5386-8403-dcb875bed5b2",
+          "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+          "record_type": "dynamic_method_composition",
+          "objective": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+          "problem_id": null,
+          "problem_type": "mathematical",
+          "family": "scientific",
+          "target_operations": [
+            "math.integrate",
+            "math.verify_integral"
+          ],
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "inputs": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "outputs": [
+                "integral"
+              ],
+              "family": "mathematics",
+              "preconditions": "Integrate a safe symbolic expression using the native method executor"
+            },
+            {
+              "operation": "math.verify_integral",
+              "inputs": {
+                "expression": "expression",
+                "variable": "variable",
+                "integral": "integral"
+              },
+              "outputs": [
+                "verification"
+              ],
+              "family": "verification",
+              "preconditions": "Verify a candidate antiderivative by differentiating it"
+            }
+          ],
+          "initial_inputs": {
+            "expression": "x",
+            "variable": "x"
+          },
+          "memory_strategy": "not_applicable",
+          "preconditions_satisfied_at_planning": true,
+          "epistemic_status": "candidate_plan",
+          "execution_status": "not_executed",
+          "experience": {
+            "compatible_count": 0,
+            "failed_count": 2,
+            "reused_experience_id": null,
+            "influenced_plan": false
+          },
+          "provenance_ids": [],
+          "created_at": "2026-12-03T01:59:48.971564+00:00",
+          "context": {
+            "planner": "contract_dependency_graph_v023",
+            "arbitrary_source_instructions_executed": false
+          }
+        },
+        "candidate_methods": [
+          "math.integrate",
+          "math.verify_integral"
+        ],
+        "reused_experience": null,
+        "prior_failed_experiences": [
+          {
+            "context": {
+              "external_code_execution": false,
+              "objective_signature": "integrate the documented trigonometric example and verify the antiderivative"
+            },
+            "created_at": "2026-12-03T01:59:48.952579+00:00",
+            "epistemic_status": "observed_process",
+            "id": "c3a7c844-aa2c-50ba-b269-eab21d3538b5",
+            "label": "Cognitive method experience: mathematical",
+            "payload": {
+              "conditions": [],
+              "consumed_memory_ids": [],
+              "cost": {
+                "elapsed_ms": null,
+                "step_count": 1
+              },
+              "execution_id": "45d287c7-1b18-49d6-933e-7b64411e3ba7",
+              "failure_modes": [
+                "Unsupported expression syntax: Call"
+              ],
+              "family": "scientific",
+              "memory_representations": [],
+              "memory_strategy": "not_applicable",
+              "operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "outcome": "failure",
+              "preconditions": [
+                "Integrate a safe symbolic expression using the native method executor",
+                "Verify a candidate antiderivative by differentiating it"
+              ],
+              "problem_id": null,
+              "problem_type": "mathematical",
+              "reusable_as_evidence": false,
+              "step_count": 1,
+              "step_statuses": [
+                "failed_precondition_or_execution"
+              ],
+              "strategy_basis": {
+                "compatible_count": 0,
+                "failed_count": 1,
+                "influenced_plan": false,
+                "reused_experience_id": null
+              },
+              "target_operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "task_result": null,
+              "trajectory_id": "d21eeef4-245f-5d88-b52b-bbf76dc02f03",
+              "verification_scope": "unverified process",
+              "verified": false
+            },
+            "provenance_ids": [],
+            "record_type": "cognitive_method_experience"
+          },
+          {
+            "context": {
+              "external_code_execution": false,
+              "objective_signature": "integrate the source-documented function and verify the antiderivative"
+            },
+            "created_at": "2026-12-03T01:59:02.927699+00:00",
+            "epistemic_status": "observed_process",
+            "id": "4c66a771-507a-53e5-ab0d-db439acb7281",
+            "label": "Cognitive method experience: mathematical",
+            "payload": {
+              "conditions": [],
+              "consumed_memory_ids": [],
+              "cost": {
+                "elapsed_ms": null,
+                "step_count": 1
+              },
+              "execution_id": "60517a46-e9c6-4e87-82fa-c9511b93fb40",
+              "failure_modes": [
+                "Unsupported expression syntax: Call"
+              ],
+              "family": "scientific",
+              "memory_representations": [],
+              "memory_strategy": "not_applicable",
+              "operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "outcome": "failure",
+              "preconditions": [
+                "Integrate a safe symbolic expression using the native method executor",
+                "Verify a candidate antiderivative by differentiating it"
+              ],
+              "problem_id": null,
+              "problem_type": "mathematical",
+              "reusable_as_evidence": false,
+              "step_count": 1,
+              "step_statuses": [
+                "failed_precondition_or_execution"
+              ],
+              "strategy_basis": {
+                "compatible_count": 0,
+                "failed_count": 0,
+                "influenced_plan": false,
+                "reused_experience_id": null
+              },
+              "target_operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "task_result": null,
+              "trajectory_id": "0c2ef0fa-b124-534b-a10a-6a6f8d1e5b70",
+              "verification_scope": "unverified process",
+              "verified": false
+            },
+            "provenance_ids": [],
+            "record_type": "cognitive_method_experience"
+          }
+        ],
+        "selection_basis": {
+          "objective_terms": [
+            "integrate",
+            "a",
+            "safe",
+            "symbolic",
+            "expression",
+            "using",
+            "the",
+            "documented",
+            "calculus",
+            "method",
+            "and",
+            "verify",
+            "the",
+            "antiderivative"
+          ],
+          "problem_type": "mathematical",
+          "contracts_checked": true,
+          "required_inputs": [
+            "expression",
+            "variable"
+          ],
+          "produced_fields": [
+            "expression",
+            "integral",
+            "variable",
+            "verification"
+          ]
+        }
+      },
+      "executions": [
+        {
+          "status": "executed",
+          "outcome": "success",
+          "plan": {
+            "context": {
+              "arbitrary_source_instructions_executed": false,
+              "planner": "contract_dependency_graph_v023"
+            },
+            "created_at": "2026-12-03T01:59:48.971564+00:00",
+            "epistemic_status": "candidate_plan",
+            "execution_status": "executed",
+            "experience": {
+              "compatible_count": 0,
+              "failed_count": 2,
+              "influenced_plan": false,
+              "reused_experience_id": null
+            },
+            "family": "scientific",
+            "id": "08577757-0a07-5386-8403-dcb875bed5b2",
+            "initial_inputs": {
+              "expression": "x",
+              "variable": "x"
+            },
+            "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+            "memory_strategy": "not_applicable",
+            "objective": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+            "preconditions_satisfied_at_planning": true,
+            "problem_id": null,
+            "problem_type": "mathematical",
+            "provenance_ids": [],
+            "record_type": "dynamic_method_composition",
+            "steps": [
+              {
+                "family": "mathematics",
+                "inputs": {
+                  "expression": "expression",
+                  "variable": "variable"
+                },
+                "operation": "math.integrate",
+                "outputs": [
+                  "integral"
+                ],
+                "preconditions": "Integrate a safe symbolic expression using the native method executor"
+              },
+              {
+                "family": "verification",
+                "inputs": {
+                  "expression": "expression",
+                  "integral": "integral",
+                  "variable": "variable"
+                },
+                "operation": "math.verify_integral",
+                "outputs": [
+                  "verification"
+                ],
+                "preconditions": "Verify a candidate antiderivative by differentiating it"
+              }
+            ],
+            "target_operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "last_execution_id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a"
+          },
+          "execution": {
+            "id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a",
+            "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+            "record_type": "method_composition_execution",
+            "plan_id": "08577757-0a07-5386-8403-dcb875bed5b2",
+            "trajectory_id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+            "experience_id": "5379d331-acae-594c-a619-139abd5be918",
+            "status": "executed",
+            "outcome": "success",
+            "steps": [
+              {
+                "operation": "math.integrate",
+                "status": "executed_and_result_checked",
+                "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+                "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                "input_bindings": {
+                  "expression": "expression",
+                  "variable": "variable"
+                },
+                "outputs": {
+                  "integral": "x**2/2"
+                },
+                "details": {
+                  "status": "executed_and_result_checked",
+                  "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                  "native_result": {
+                    "expression": "x",
+                    "variable": "x",
+                    "result": "x**2/2",
+                    "verified": true
+                  }
+                }
+              },
+              {
+                "operation": "math.verify_integral",
+                "status": "verified_in_scope",
+                "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+                "native_execution_id": null,
+                "input_bindings": {
+                  "expression": "expression",
+                  "integral": "integral",
+                  "variable": "variable"
+                },
+                "outputs": {
+                  "verification": {
+                    "verified": true,
+                    "expected_integrand": "x",
+                    "candidate_integral": "x**2/2",
+                    "verification_method": "differentiate_candidate_and_compare",
+                    "assumptions": []
+                  }
+                },
+                "details": {
+                  "status": "verified_in_scope",
+                  "verification": {
+                    "verified": true,
+                    "expected_integrand": "x",
+                    "candidate_integral": "x**2/2",
+                    "verification_method": "differentiate_candidate_and_compare",
+                    "assumptions": []
+                  }
+                }
+              }
+            ],
+            "final_state": {
+              "expression": "x",
+              "variable": "x",
+              "integral": "x**2/2",
+              "verification": {
+                "verified": true,
+                "expected_integrand": "x",
+                "candidate_integral": "x**2/2",
+                "verification_method": "differentiate_candidate_and_compare",
+                "assumptions": []
+              }
+            },
+            "created_at": "2026-12-03T01:59:49.134236+00:00",
+            "epistemic_status": "computed",
+            "context": {
+              "all_steps_contract_checked": true,
+              "arbitrary_code_executed": false
+            }
+          },
+          "trajectory": {
+            "id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+            "label": "Method trajectory: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+            "record_type": "method_trajectory",
+            "plan_id": "08577757-0a07-5386-8403-dcb875bed5b2",
+            "problem_id": null,
+            "steps": [
+              {
+                "operation": "math.integrate",
+                "status": "executed_and_result_checked",
+                "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+                "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                "input_bindings": {
+                  "expression": "expression",
+                  "variable": "variable"
+                },
+                "outputs": {
+                  "integral": "x**2/2"
+                },
+                "details": {
+                  "status": "executed_and_result_checked",
+                  "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                  "native_result": {
+                    "expression": "x",
+                    "variable": "x",
+                    "result": "x**2/2",
+                    "verified": true
+                  }
+                }
+              },
+              {
+                "operation": "math.verify_integral",
+                "status": "verified_in_scope",
+                "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+                "native_execution_id": null,
+                "input_bindings": {
+                  "expression": "expression",
+                  "integral": "integral",
+                  "variable": "variable"
+                },
+                "outputs": {
+                  "verification": {
+                    "verified": true,
+                    "expected_integrand": "x",
+                    "candidate_integral": "x**2/2",
+                    "verification_method": "differentiate_candidate_and_compare",
+                    "assumptions": []
+                  }
+                },
+                "details": {
+                  "status": "verified_in_scope",
+                  "verification": {
+                    "verified": true,
+                    "expected_integrand": "x",
+                    "candidate_integral": "x**2/2",
+                    "verification_method": "differentiate_candidate_and_compare",
+                    "assumptions": []
+                  }
+                }
+              }
+            ],
+            "state": "completed",
+            "final_state": {
+              "expression": "x",
+              "variable": "x",
+              "integral": "x**2/2",
+              "verification": {
+                "verified": true,
+                "expected_integrand": "x",
+                "candidate_integral": "x**2/2",
+                "verification_method": "differentiate_candidate_and_compare",
+                "assumptions": []
+              }
+            },
+            "outcome": "success",
+            "created_at": "2026-12-03T01:59:49.131791+00:00",
+            "epistemic_status": "observed_process",
+            "context": {
+              "resumable": false,
+              "source_instructions_executed": false,
+              "memory_strategy": "not_applicable"
+            }
+          },
+          "experience": {
+            "id": "5379d331-acae-594c-a619-139abd5be918",
+            "label": "Cognitive method experience: mathematical",
+            "record_type": "cognitive_method_experience",
+            "payload": {
+              "family": "scientific",
+              "problem_type": "mathematical",
+              "target_operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "operations": [
+                "math.integrate",
+                "math.verify_integral"
+              ],
+              "memory_strategy": "not_applicable",
+              "outcome": "success",
+              "verified": true,
+              "task_result": {
+                "verified": true,
+                "expected_integrand": "x",
+                "candidate_integral": "x**2/2",
+                "verification_method": "differentiate_candidate_and_compare",
+                "assumptions": []
+              },
+              "step_count": 2,
+              "execution_id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a",
+              "trajectory_id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+              "problem_id": null,
+              "reusable_as_evidence": false,
+              "conditions": [],
+              "preconditions": [
+                "Integrate a safe symbolic expression using the native method executor",
+                "Verify a candidate antiderivative by differentiating it"
+              ],
+              "consumed_memory_ids": [],
+              "memory_representations": [],
+              "failure_modes": [],
+              "verification_scope": "native mathematical verifier",
+              "step_statuses": [
+                "executed_and_result_checked",
+                "verified_in_scope"
+              ],
+              "strategy_basis": {
+                "compatible_count": 0,
+                "failed_count": 2,
+                "influenced_plan": false,
+                "reused_experience_id": null
+              },
+              "cost": {
+                "step_count": 2,
+                "elapsed_ms": null
+              }
+            },
+            "created_at": "2026-12-03T01:59:49.132998+00:00",
+            "epistemic_status": "observed_process",
+            "provenance_ids": [],
+            "context": {
+              "objective_signature": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+              "external_code_execution": false
+            }
+          },
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "status": "executed_and_result_checked",
+              "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+              "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+              "input_bindings": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "outputs": {
+                "integral": "x**2/2"
+              },
+              "details": {
+                "status": "executed_and_result_checked",
+                "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                "native_result": {
+                  "expression": "x",
+                  "variable": "x",
+                  "result": "x**2/2",
+                  "verified": true
+                }
+              }
+            },
+            {
+              "operation": "math.verify_integral",
+              "status": "verified_in_scope",
+              "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+              "native_execution_id": null,
+              "input_bindings": {
+                "expression": "expression",
+                "integral": "integral",
+                "variable": "variable"
+              },
+              "outputs": {
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              },
+              "details": {
+                "status": "verified_in_scope",
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              }
+            }
+          ],
+          "final_state": {
+            "expression": "x",
+            "variable": "x",
+            "integral": "x**2/2",
+            "verification": {
+              "verified": true,
+              "expected_integrand": "x",
+              "candidate_integral": "x**2/2",
+              "verification_method": "differentiate_candidate_and_compare",
+              "assumptions": []
+            }
+          }
+        }
+      ],
+      "reorientation": null,
+      "outcome": "success"
+    }
+  },
+  "reused_on_new_scientific_task": false
+}

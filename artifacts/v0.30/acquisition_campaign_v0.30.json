@@ -1,0 +1,1349 @@
+{
+  "version": "V0.30",
+  "mission": "ENRICHISSEMENT SCIENTIFIQUE ET HISTORIQUE MASSIF",
+  "campaign_id": "v030-massive-open-knowledge-pass-20261208",
+  "status": "PARTIAL",
+  "status_counts": {
+    "PARTIAL": 27,
+    "COMPLETED_IN_SCOPE": 4,
+    "BLOCKED": 2
+  },
+  "job_count": 33,
+  "acquisition": {
+    "status": "PARTIAL",
+    "campaign_id": "v030-massive-open-knowledge-pass-20261208",
+    "processed_count": 33,
+    "results": [
+      {
+        "job_id": "8365e689-e0c5-5c78-90b8-48982eb4da16",
+        "status": "PARTIAL",
+        "source_id": "e07bc8c6-7a38-57de-a47d-0f54e207b85f",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "00e0fdcd-8d5a-5fab-9a10-5491dc4de63f",
+        "status": "PARTIAL",
+        "source_id": "4fa16224-72ae-5b4f-b6eb-4d691883d07e",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "f51703ed-a833-54e0-ab76-21fec505b5a1",
+        "status": "PARTIAL",
+        "source_id": "04f7d30f-99a3-551d-8719-38ef228602bd",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "ac53376f-d48d-59eb-8422-3ff641d8bfaa",
+        "status": "PARTIAL",
+        "source_id": "230f40fa-e724-5979-88a9-63c1d6779a82",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "52122475-99f1-5b74-9ec1-4b4978f3e822",
+        "status": "PARTIAL",
+        "source_id": "6c991560-1dd5-5c46-adaf-e425eb29aa69",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "1bd24e09-b6f9-5a19-ac64-9e63ecf73d0f",
+        "status": "PARTIAL",
+        "source_id": "de85d807-ac62-5ac9-b1b3-4ce916dfc983",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "d06f62aa-8a55-5c40-941a-4a4c9494f8a5",
+        "status": "PARTIAL",
+        "source_id": "fa446a49-ae32-53a6-90e3-ca466a40a1bc",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "a37fb508-e671-5e33-86d3-9242a8bd13b0",
+        "status": "PARTIAL",
+        "source_id": "d3a8c17f-9454-55f5-a7d2-757ec2d29f5c",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "a4cfd874-8ede-504c-b4c8-29578f2cbbf2",
+        "status": "PARTIAL",
+        "source_id": "4a76878b-086b-57aa-b070-1d8f9378267e",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "1292950b-e807-58f9-b2fb-e63333073a18",
+        "status": "PARTIAL",
+        "source_id": "aa45c5c6-5e55-5182-b518-6b0ed99d17f4",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "4d09e2b3-9dee-53f5-9897-7bd5bba285e7",
+        "status": "PARTIAL",
+        "source_id": "5368c6f2-8fe1-599b-ac62-c1aa8ea99873",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "223516a2-c6cc-5f31-b18f-38064235129e",
+        "status": "PARTIAL",
+        "source_id": "7c1146ed-bb6a-56eb-bf40-a37b8471b30f",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "42ed2d30-d5b2-5557-b867-69c1c9c77943",
+        "status": "PARTIAL",
+        "source_id": "9eb5c6e8-9c8c-5442-9348-3b208ab24270",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "6f97719c-bf58-5547-b87c-3bbb5c98c968",
+        "status": "PARTIAL",
+        "source_id": "fbdb81aa-fb65-5dc1-9c5e-99b02dc8b301",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "bb696e19-4daf-5a3b-8436-afbe2fbf9a71",
+        "status": "PARTIAL",
+        "source_id": "7beed95b-4ab6-5638-a489-762d9ed0cfaa",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "d12cbc38-015c-5002-b5ea-9be7d8fb1843",
+        "status": "PARTIAL",
+        "source_id": "81c37154-9eb2-59a4-b135-91b47f4a8c18",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "27094907-0317-5eef-861f-14c43aceb653",
+        "status": "PARTIAL",
+        "source_id": "0462de33-78e5-5387-8c11-5839ed3931e6",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 8,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "d7b3b562-f006-5cf4-b290-04ed297aa11d",
+        "status": "PARTIAL",
+        "source_id": "336d1068-078b-56cc-be90-bafe16285985",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "e1d86239-f788-5a36-9d73-b4fca175e77e",
+        "status": "PARTIAL",
+        "source_id": "8d3d2ca8-6bae-5c23-8346-317fc15495ef",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "362c5978-1475-5495-ad57-49ed05f7571b",
+        "status": "PARTIAL",
+        "source_id": "9c6f5a25-bcea-5b4f-8751-c98b8130da08",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "0a4deddf-7118-508a-a0fc-0e969522d96b",
+        "status": "PARTIAL",
+        "source_id": "6fa4ce42-86a5-59c9-a2e7-fdeddc0829e9",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "937c3d46-e701-5dc2-b890-ffb51bb06ea0",
+        "status": "PARTIAL",
+        "source_id": "edad7a94-ca75-5272-9014-ac1fbcb85076",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "6f63d768-5a38-582e-a258-6e2a87258900",
+        "status": "PARTIAL",
+        "source_id": "ca2bf192-3482-557f-9360-7799cb881ef3",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "d10bf947-ddcc-5239-a218-fd0a17aeeff4",
+        "status": "PARTIAL",
+        "source_id": "3d240cbd-69aa-5779-b411-a94a5bb58de2",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 8,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "6f03155d-ac87-5754-b46b-f19ec609e9b2",
+        "status": "PARTIAL",
+        "source_id": "3906e9a1-09a5-58d2-a6a4-a1e07da8fdad",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "d81cb67e-193d-5821-9ea9-7246dc431f2c",
+        "status": "PARTIAL",
+        "source_id": "0665c011-1dad-56fe-b49b-92ce2442c8c4",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "56413642-34aa-5902-8ab2-ac3c0d8d7ac9",
+        "status": "PARTIAL",
+        "source_id": "4ea235b6-5c52-586b-b1e4-9f9c456a6967",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 6,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "586c1978-e084-5ad3-890f-890c3f3ac7e8",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "4f5e4c34-0069-58e9-afd4-59fb125cf450",
+        "summary_id": "c4e75852-de8a-595d-a896-2be3314bb475",
+        "proposition_count": 3,
+        "assertion_count": 6,
+        "knowledge_record_count": 27,
+        "characters_processed": 5444,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "7a6ae94e-2931-51ce-a2c5-8d382532a90e",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "e731984b-221a-59f4-8ba4-81df1fcd2a99",
+        "summary_id": "8e3285f3-f64e-5334-85eb-cbcf33bddb0d",
+        "proposition_count": 4,
+        "assertion_count": 7,
+        "knowledge_record_count": 28,
+        "characters_processed": 4881,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "585e5fea-e7e8-5d4a-a436-996882125092",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "0431a946-c3de-5335-a050-fb8aee7ad30d",
+        "summary_id": "db7aa7d5-d6a2-58d6-9a2c-964640bdb72f",
+        "proposition_count": 7,
+        "assertion_count": 16,
+        "knowledge_record_count": 45,
+        "characters_processed": 9926,
+        "limitation_count": 17,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "313c0f25-092e-5f4d-a9d4-89571ef6b5cb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "4578d6f3-5a38-5e2e-b23b-cb8fe4629acf",
+        "summary_id": "6e63b17b-157c-588c-bb17-9049d93e7c63",
+        "proposition_count": 9,
+        "assertion_count": 13,
+        "knowledge_record_count": 36,
+        "characters_processed": 9606,
+        "limitation_count": 17,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "bf52803d-5491-5d5b-9624-7ff9407d49b4",
+        "status": "BLOCKED",
+        "source_id": "",
+        "summary_id": "",
+        "proposition_count": 33,
+        "assertion_count": 33,
+        "knowledge_record_count": 36,
+        "characters_processed": 23249,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "cc892365-33e7-56ae-af4a-566ee7e749c2",
+        "status": "BLOCKED",
+        "source_id": "",
+        "summary_id": "",
+        "proposition_count": 8,
+        "assertion_count": 8,
+        "knowledge_record_count": 34,
+        "characters_processed": 40801,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "PARTIAL": 27,
+      "COMPLETED_IN_SCOPE": 4,
+      "BLOCKED": 2
+    },
+    "source_body_persisted": false
+  },
+  "reconciliation": {
+    "campaign_id": "v030-massive-open-knowledge-pass-20261208",
+    "status": "PARTIAL",
+    "reconciled": [
+      {
+        "job_id": "8365e689-e0c5-5c78-90b8-48982eb4da16",
+        "status": "PARTIAL",
+        "source_id": "e07bc8c6-7a38-57de-a47d-0f54e207b85f",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "00e0fdcd-8d5a-5fab-9a10-5491dc4de63f",
+        "status": "PARTIAL",
+        "source_id": "4fa16224-72ae-5b4f-b6eb-4d691883d07e",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "f51703ed-a833-54e0-ab76-21fec505b5a1",
+        "status": "PARTIAL",
+        "source_id": "04f7d30f-99a3-551d-8719-38ef228602bd",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "ac53376f-d48d-59eb-8422-3ff641d8bfaa",
+        "status": "PARTIAL",
+        "source_id": "230f40fa-e724-5979-88a9-63c1d6779a82",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "52122475-99f1-5b74-9ec1-4b4978f3e822",
+        "status": "PARTIAL",
+        "source_id": "6c991560-1dd5-5c46-adaf-e425eb29aa69",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "1bd24e09-b6f9-5a19-ac64-9e63ecf73d0f",
+        "status": "PARTIAL",
+        "source_id": "de85d807-ac62-5ac9-b1b3-4ce916dfc983",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "d06f62aa-8a55-5c40-941a-4a4c9494f8a5",
+        "status": "PARTIAL",
+        "source_id": "fa446a49-ae32-53a6-90e3-ca466a40a1bc",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "a37fb508-e671-5e33-86d3-9242a8bd13b0",
+        "status": "PARTIAL",
+        "source_id": "d3a8c17f-9454-55f5-a7d2-757ec2d29f5c",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "a4cfd874-8ede-504c-b4c8-29578f2cbbf2",
+        "status": "PARTIAL",
+        "source_id": "4a76878b-086b-57aa-b070-1d8f9378267e",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "1292950b-e807-58f9-b2fb-e63333073a18",
+        "status": "PARTIAL",
+        "source_id": "aa45c5c6-5e55-5182-b518-6b0ed99d17f4",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "4d09e2b3-9dee-53f5-9897-7bd5bba285e7",
+        "status": "PARTIAL",
+        "source_id": "5368c6f2-8fe1-599b-ac62-c1aa8ea99873",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "223516a2-c6cc-5f31-b18f-38064235129e",
+        "status": "PARTIAL",
+        "source_id": "7c1146ed-bb6a-56eb-bf40-a37b8471b30f",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "42ed2d30-d5b2-5557-b867-69c1c9c77943",
+        "status": "PARTIAL",
+        "source_id": "9eb5c6e8-9c8c-5442-9348-3b208ab24270",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "6f97719c-bf58-5547-b87c-3bbb5c98c968",
+        "status": "PARTIAL",
+        "source_id": "fbdb81aa-fb65-5dc1-9c5e-99b02dc8b301",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "bb696e19-4daf-5a3b-8436-afbe2fbf9a71",
+        "status": "PARTIAL",
+        "source_id": "7beed95b-4ab6-5638-a489-762d9ed0cfaa",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "d12cbc38-015c-5002-b5ea-9be7d8fb1843",
+        "status": "PARTIAL",
+        "source_id": "81c37154-9eb2-59a4-b135-91b47f4a8c18",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "27094907-0317-5eef-861f-14c43aceb653",
+        "status": "PARTIAL",
+        "source_id": "0462de33-78e5-5387-8c11-5839ed3931e6",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 8,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "d7b3b562-f006-5cf4-b290-04ed297aa11d",
+        "status": "PARTIAL",
+        "source_id": "336d1068-078b-56cc-be90-bafe16285985",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "e1d86239-f788-5a36-9d73-b4fca175e77e",
+        "status": "PARTIAL",
+        "source_id": "8d3d2ca8-6bae-5c23-8346-317fc15495ef",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "362c5978-1475-5495-ad57-49ed05f7571b",
+        "status": "PARTIAL",
+        "source_id": "9c6f5a25-bcea-5b4f-8751-c98b8130da08",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "0a4deddf-7118-508a-a0fc-0e969522d96b",
+        "status": "PARTIAL",
+        "source_id": "6fa4ce42-86a5-59c9-a2e7-fdeddc0829e9",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "937c3d46-e701-5dc2-b890-ffb51bb06ea0",
+        "status": "PARTIAL",
+        "source_id": "edad7a94-ca75-5272-9014-ac1fbcb85076",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "6f63d768-5a38-582e-a258-6e2a87258900",
+        "status": "PARTIAL",
+        "source_id": "ca2bf192-3482-557f-9360-7799cb881ef3",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "d10bf947-ddcc-5239-a218-fd0a17aeeff4",
+        "status": "PARTIAL",
+        "source_id": "3d240cbd-69aa-5779-b411-a94a5bb58de2",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 8,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "6f03155d-ac87-5754-b46b-f19ec609e9b2",
+        "status": "PARTIAL",
+        "source_id": "3906e9a1-09a5-58d2-a6a4-a1e07da8fdad",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "d81cb67e-193d-5821-9ea9-7246dc431f2c",
+        "status": "PARTIAL",
+        "source_id": "0665c011-1dad-56fe-b49b-92ce2442c8c4",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "56413642-34aa-5902-8ab2-ac3c0d8d7ac9",
+        "status": "PARTIAL",
+        "source_id": "4ea235b6-5c52-586b-b1e4-9f9c456a6967",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "586c1978-e084-5ad3-890f-890c3f3ac7e8",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "4f5e4c34-0069-58e9-afd4-59fb125cf450",
+        "summary_count": 3,
+        "proposition_count": 3,
+        "assertion_count": 6,
+        "knowledge_record_count": 27,
+        "characters_processed": 5444,
+        "characters_available": 5444
+      },
+      {
+        "job_id": "7a6ae94e-2931-51ce-a2c5-8d382532a90e",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "e731984b-221a-59f4-8ba4-81df1fcd2a99",
+        "summary_count": 3,
+        "proposition_count": 4,
+        "assertion_count": 7,
+        "knowledge_record_count": 28,
+        "characters_processed": 4881,
+        "characters_available": 4881
+      },
+      {
+        "job_id": "585e5fea-e7e8-5d4a-a436-996882125092",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "0431a946-c3de-5335-a050-fb8aee7ad30d",
+        "summary_count": 3,
+        "proposition_count": 7,
+        "assertion_count": 16,
+        "knowledge_record_count": 45,
+        "characters_processed": 9926,
+        "characters_available": 9926
+      },
+      {
+        "job_id": "313c0f25-092e-5f4d-a9d4-89571ef6b5cb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "4578d6f3-5a38-5e2e-b23b-cb8fe4629acf",
+        "summary_count": 3,
+        "proposition_count": 9,
+        "assertion_count": 13,
+        "knowledge_record_count": 36,
+        "characters_processed": 9606,
+        "characters_available": 9606
+      }
+    ],
+    "status_counts": {
+      "PARTIAL": 27,
+      "COMPLETED_IN_SCOPE": 4,
+      "BLOCKED": 2
+    }
+  },
+  "provider_interpretation_totals": {
+    "edges": 0,
+    "origins": 313,
+    "records": 777,
+    "semantic_text_segments": 240
+  },
+  "jobs": [
+    {
+      "job_id": "8365e689-e0c5-5c78-90b8-48982eb4da16",
+      "title": "Wikidata historical entity search: Hittite Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "e07bc8c6-7a38-57de-a47d-0f54e207b85f",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 2,
+        "records": 2,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "00e0fdcd-8d5a-5fab-9a10-5491dc4de63f",
+      "title": "Wikidata historical entity search: Phoenicia",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "4fa16224-72ae-5b4f-b6eb-4d691883d07e",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "f51703ed-a833-54e0-ab76-21fec505b5a1",
+      "title": "Wikidata historical entity search: Carthage",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "04f7d30f-99a3-551d-8719-38ef228602bd",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "ac53376f-d48d-59eb-8422-3ff641d8bfaa",
+      "title": "Wikidata historical entity search: Han dynasty",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "230f40fa-e724-5979-88a9-63c1d6779a82",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "52122475-99f1-5b74-9ec1-4b4978f3e822",
+      "title": "Wikidata historical entity search: Maurya Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "6c991560-1dd5-5c46-adaf-e425eb29aa69",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "1bd24e09-b6f9-5a19-ac64-9e63ecf73d0f",
+      "title": "Wikidata historical entity search: Gupta Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "de85d807-ac62-5ac9-b1b3-4ce916dfc983",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "d06f62aa-8a55-5c40-941a-4a4c9494f8a5",
+      "title": "Wikidata historical entity search: Aztec Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "fa446a49-ae32-53a6-90e3-ca466a40a1bc",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 5,
+        "records": 5,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "a37fb508-e671-5e33-86d3-9242a8bd13b0",
+      "title": "Wikidata historical entity search: Mississippian culture",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "d3a8c17f-9454-55f5-a7d2-757ec2d29f5c",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 4,
+        "records": 4,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "a4cfd874-8ede-504c-b4c8-29578f2cbbf2",
+      "title": "Wikidata historical entity search: Aksumite Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "4a76878b-086b-57aa-b070-1d8f9378267e",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "1292950b-e807-58f9-b2fb-e63333073a18",
+      "title": "Wikidata historical entity search: Srivijaya",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "aa45c5c6-5e55-5182-b518-6b0ed99d17f4",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 6,
+        "records": 6,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "4d09e2b3-9dee-53f5-9897-7bd5bba285e7",
+      "title": "Wikidata historical entity search: Songhai Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "5368c6f2-8fe1-599b-ac62-c1aa8ea99873",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "223516a2-c6cc-5f31-b18f-38064235129e",
+      "title": "Wikidata historical entity search: Ottoman Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "7c1146ed-bb6a-56eb-bf40-a37b8471b30f",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "42ed2d30-d5b2-5557-b867-69c1c9c77943",
+      "title": "GBIF taxonomic match: Gorilla gorilla",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "9eb5c6e8-9c8c-5442-9348-3b208ab24270",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "6f97719c-bf58-5547-b87c-3bbb5c98c968",
+      "title": "GBIF taxonomic match: Pan paniscus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "fbdb81aa-fb65-5dc1-9c5e-99b02dc8b301",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "bb696e19-4daf-5a3b-8436-afbe2fbf9a71",
+      "title": "GBIF taxonomic match: Felis catus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "7beed95b-4ab6-5638-a489-762d9ed0cfaa",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "d12cbc38-015c-5002-b5ea-9be7d8fb1843",
+      "title": "GBIF taxonomic match: Balaenoptera musculus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "81c37154-9eb2-59a4-b135-91b47f4a8c18",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "27094907-0317-5eef-861f-14c43aceb653",
+      "title": "GBIF taxonomic match: Chelonia mydas",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "0462de33-78e5-5387-8c11-5839ed3931e6",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 18,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "d7b3b562-f006-5cf4-b290-04ed297aa11d",
+      "title": "GBIF taxonomic match: Gallus gallus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "336d1068-078b-56cc-be90-bafe16285985",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "e1d86239-f788-5a36-9d73-b4fca175e77e",
+      "title": "GBIF taxonomic match: Arabidopsis thaliana",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "8d3d2ca8-6bae-5c23-8346-317fc15495ef",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "362c5978-1475-5495-ad57-49ed05f7571b",
+      "title": "GBIF taxonomic match: Zea mays",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "9c6f5a25-bcea-5b4f-8751-c98b8130da08",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "0a4deddf-7118-508a-a0fc-0e969522d96b",
+      "title": "GBIF taxonomic match: Triticum aestivum",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "6fa4ce42-86a5-59c9-a2e7-fdeddc0829e9",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "937c3d46-e701-5dc2-b890-ffb51bb06ea0",
+      "title": "GBIF taxonomic match: Saccharomyces cerevisiae",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "edad7a94-ca75-5272-9014-ac1fbcb85076",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "6f63d768-5a38-582e-a258-6e2a87258900",
+      "title": "GBIF taxonomic match: Agaricus bisporus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "ca2bf192-3482-557f-9360-7799cb881ef3",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "d10bf947-ddcc-5239-a218-fd0a17aeeff4",
+      "title": "GBIF taxonomic match: Thunnus thynnus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "3d240cbd-69aa-5779-b411-a94a5bb58de2",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 1,
+        "records": 18,
+        "semantic_text_segments": 0
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "6f03155d-ac87-5754-b46b-f19ec609e9b2",
+      "title": "PBDB fossil occurrences: Australopithecus",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "3906e9a1-09a5-58d2-a6a4-a1e07da8fdad",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "d81cb67e-193d-5821-9ea9-7246dc431f2c",
+      "title": "PBDB fossil occurrences: Equus",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "0665c011-1dad-56fe-b49b-92ce2442c8c4",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "56413642-34aa-5902-8ab2-ac3c0d8d7ac9",
+      "title": "PBDB fossil occurrences: Mammalia",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "4ea235b6-5c52-586b-b1e4-9f9c456a6967",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80
+      },
+      "interpretation_status": "interpreted",
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "586c1978-e084-5ad3-890f-890c3f3ac7e8",
+      "title": "NIST Chemistry WebBook selected species page: water",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "4f5e4c34-0069-58e9-afd4-59fb125cf450",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "7a6ae94e-2931-51ce-a2c5-8d382532a90e",
+      "title": "NIST Chemistry WebBook selected species page: carbon dioxide",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "e731984b-221a-59f4-8ba4-81df1fcd2a99",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "585e5fea-e7e8-5d4a-a436-996882125092",
+      "title": "NIST Chemistry WebBook selected species page: methane",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "0431a946-c3de-5335-a050-fb8aee7ad30d",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "313c0f25-092e-5f4d-a9d4-89571ef6b5cb",
+      "title": "NIST Chemistry WebBook selected species page: ethanol",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "4578d6f3-5a38-5e2e-b23b-cb8fe4629acf",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "bf52803d-5491-5d5b-9624-7ff9407d49b4",
+      "title": "NIST SI unit conversion guidance",
+      "domain": "physics_and_metrology",
+      "status": "BLOCKED",
+      "source_id": "",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    },
+    {
+      "job_id": "cc892365-33e7-56ae-af4a-566ee7e749c2",
+      "title": "NIST Fundamental Physical Constants: ASCII table",
+      "domain": "physics_and_metrology",
+      "status": "BLOCKED",
+      "source_id": "",
+      "response_status": null,
+      "characters_processed": 0,
+      "error": "",
+      "provider_interpretation": {},
+      "interpretation_status": null,
+      "raw_source_persisted": false
+    }
+  ],
+  "raw_source_persisted": false,
+  "scientific_truth_promoted": false,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

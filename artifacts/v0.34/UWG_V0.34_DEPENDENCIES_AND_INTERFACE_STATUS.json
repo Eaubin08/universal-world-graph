@@ -1,0 +1,22 @@
+{
+  "version": "V0.34",
+  "runtime": "single existing RuntimeEngine, descriptor registry and shared SQLite candidate",
+  "optional_local_dependencies": {
+    "Pillow": "13.0.0",
+    "Pint": "0.26.2",
+    "SymPy": "1.14.0",
+    "NumPy": "2.5.5"
+  },
+  "network_services_used": false,
+  "paid_cloud_services_used": false,
+  "image_extraction": "Pillow byte decode, dimensions, RGB histogram, global grayscale dispersion and consumer-supplied masks; no image recognition engine rebuilt",
+  "symbolic_evaluation": "bounded AST parser plus SymPy whitelisted tree; Python source is never executed",
+  "unit_conversion": "Pint dimensional conversion; incompatible dimensions refused",
+  "spatial_reference": "same-reference Euclidean geometry; EPSG:4326 spherical-distance approximation and explicit EPSG:3857 projection only",
+  "interfaces": [
+    "capability registry / shared runtime"
+  ],
+  "obsidia_engines_rebuilt": false,
+  "kx108_authority": "UNCHANGED",
+  "external_blockers": []
+}

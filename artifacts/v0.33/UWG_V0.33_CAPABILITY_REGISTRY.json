@@ -1,0 +1,5294 @@
+{
+  "version": "V0.33",
+  "status": "IMPLEMENTED_PARTIAL",
+  "baseline_v031": 200,
+  "baseline_v032": 214,
+  "preserved_v031": 200,
+  "preserved_v032": 214,
+  "new_v033": 100,
+  "runtime_callable_total": 314,
+  "new_capabilities": [
+    {
+      "name": "source.format.detect_v033",
+      "version": "0.33",
+      "description": "Detect a supplied resource format using content markers, media type and suffix; return competing signals.",
+      "status": "implemented",
+      "inputs": [
+        "content",
+        "filename?",
+        "media_type?"
+      ],
+      "outputs": [
+        "format candidates and detection basis"
+      ]
+    },
+    {
+      "name": "source.json.decode_v033",
+      "version": "0.33",
+      "description": "Decode bounded JSON and report the produced root type and parse location on failure.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "byte_limit?"
+      ],
+      "outputs": [
+        "decoded structured value"
+      ]
+    },
+    {
+      "name": "source.csv.decode_v033",
+      "version": "0.33",
+      "description": "Parse CSV or TSV while preserving column names, row order and cell strings.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "delimiter?"
+      ],
+      "outputs": [
+        "headers",
+        "rows",
+        "malformed row report"
+      ]
+    },
+    {
+      "name": "source.xml.decode_v033",
+      "version": "0.33",
+      "description": "Parse XML into a namespace-aware tree and reject DTD/entity declarations.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "byte_limit?"
+      ],
+      "outputs": [
+        "tree",
+        "namespaces",
+        "element paths"
+      ]
+    },
+    {
+      "name": "source.jsonl.decode_v033",
+      "version": "0.33",
+      "description": "Decode JSON Lines independently by line and retain line-indexed failures.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "records and invalid line numbers"
+      ]
+    },
+    {
+      "name": "source.fields.discover_v033",
+      "version": "0.33",
+      "description": "Enumerate observed nested paths and value-type distributions in structured records.",
+      "status": "implemented",
+      "inputs": [
+        "records"
+      ],
+      "outputs": [
+        "field path profile"
+      ]
+    },
+    {
+      "name": "source.schema.infer_v033",
+      "version": "0.33",
+      "description": "Infer a candidate field schema from records without assigning undocumented meanings.",
+      "status": "implemented",
+      "inputs": [
+        "records"
+      ],
+      "outputs": [
+        "candidate schema with observed coverage"
+      ]
+    },
+    {
+      "name": "source.schema.map_v033",
+      "version": "0.33",
+      "description": "Apply an explicit source-to-target field map and preserve unmapped source fields.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "mapping"
+      ],
+      "outputs": [
+        "mapped record and unmapped fields"
+      ]
+    },
+    {
+      "name": "source.schema.validate_v033",
+      "version": "0.33",
+      "description": "Validate records against declared required fields and types.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "schema"
+      ],
+      "outputs": [
+        "per-record violations and validity"
+      ]
+    },
+    {
+      "name": "source.records.page_v033",
+      "version": "0.33",
+      "description": "Page an ordered record array with a stable numeric cursor and bounded page size.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "offset",
+        "limit"
+      ],
+      "outputs": [
+        "page",
+        "next offset",
+        "completion"
+      ]
+    },
+    {
+      "name": "source.snapshots.diff_v033",
+      "version": "0.33",
+      "description": "Compare two acquired structured snapshots by stable record key and field path.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right",
+        "key_field"
+      ],
+      "outputs": [
+        "added",
+        "removed and changed records"
+      ]
+    },
+    {
+      "name": "source.records.duplicates_v033",
+      "version": "0.33",
+      "description": "Group exact duplicate structured rows by canonical content hash.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "key_fields?"
+      ],
+      "outputs": [
+        "exact duplicate groups only"
+      ]
+    },
+    {
+      "name": "source.access.qualify_v033",
+      "version": "0.33",
+      "description": "Separate documented access conditions, internal reuse and redistribution permissions.",
+      "status": "implemented",
+      "inputs": [
+        "source metadata"
+      ],
+      "outputs": [
+        "permission dimensions with unknowns"
+      ]
+    },
+    {
+      "name": "source.cache.search_v033",
+      "version": "0.33",
+      "description": "Search persisted source metadata by token overlap and optional domain without network access.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "domain?",
+        "limit?"
+      ],
+      "outputs": [
+        "ranked cached source records"
+      ]
+    },
+    {
+      "name": "source.versions.compare_v033",
+      "version": "0.33",
+      "description": "Compare acquired source versions and identify changed metadata/content digests.",
+      "status": "implemented",
+      "inputs": [
+        "source_ids"
+      ],
+      "outputs": [
+        "ordered version chain and differences"
+      ]
+    },
+    {
+      "name": "source.interpretation.coverage_v033",
+      "version": "0.33",
+      "description": "Summarize persisted source interpretation coverage and unresolved technical paths.",
+      "status": "implemented",
+      "inputs": [
+        "source_id"
+      ],
+      "outputs": [
+        "coverage counts and unresolved paths"
+      ]
+    },
+    {
+      "name": "source.structured.consume_v033",
+      "version": "0.33",
+      "description": "Detect, parse and profile a supplied structured resource in one bounded pipeline without fetching or asserting domain meaning.",
+      "status": "implemented",
+      "inputs": [
+        "content",
+        "filename?",
+        "media_type?"
+      ],
+      "outputs": [
+        "format",
+        "parsed records",
+        "candidate schema and parse status"
+      ]
+    },
+    {
+      "name": "domain.type.register_v033",
+      "version": "0.33",
+      "description": "Register a versioned domain record type with required and optional properties.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "properties"
+      ],
+      "outputs": [
+        "persisted type contract"
+      ]
+    },
+    {
+      "name": "domain.record.validate_v033",
+      "version": "0.33",
+      "description": "Validate an instance against a declared domain type, retaining unrecognized values.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "record"
+      ],
+      "outputs": [
+        "errors",
+        "unknown fields",
+        "validity"
+      ]
+    },
+    {
+      "name": "domain.constraint.evaluate_v033",
+      "version": "0.33",
+      "description": "Evaluate a bounded declarative constraint vocabulary over an instance.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "constraints"
+      ],
+      "outputs": [
+        "constraint outcomes without code execution"
+      ]
+    },
+    {
+      "name": "domain.membership.propose_v033",
+      "version": "0.33",
+      "description": "Propose simultaneous domain memberships from explicit evidence or declared record context.",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "domain_ids"
+      ],
+      "outputs": [
+        "candidate memberships and missing evidence"
+      ]
+    },
+    {
+      "name": "domain.membership.list_v033",
+      "version": "0.33",
+      "description": "List persisted explicit domain memberships for a graph record.",
+      "status": "implemented",
+      "inputs": [
+        "record_id"
+      ],
+      "outputs": [
+        "membership records"
+      ]
+    },
+    {
+      "name": "domain.unknown_fields.list_v033",
+      "version": "0.33",
+      "description": "Identify fields that a declared domain schema does not interpret.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "schema"
+      ],
+      "outputs": [
+        "unknown field paths preserved"
+      ]
+    },
+    {
+      "name": "domain.schema.compatibility_v033",
+      "version": "0.33",
+      "description": "Compare type, property and relation contracts across versioned schemas.",
+      "status": "implemented",
+      "inputs": [
+        "schema_ids"
+      ],
+      "outputs": [
+        "compatible",
+        "conditional and incompatible paths"
+      ]
+    },
+    {
+      "name": "domain.schema.requirements_v033",
+      "version": "0.33",
+      "description": "Compute required property coverage for a domain schema instance.",
+      "status": "implemented",
+      "inputs": [
+        "schema",
+        "record"
+      ],
+      "outputs": [
+        "satisfied and missing requirements"
+      ]
+    },
+    {
+      "name": "domain.relation.validate_v033",
+      "version": "0.33",
+      "description": "Check relation endpoints and declared relation target constraints.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "relation_name",
+        "subject",
+        "object"
+      ],
+      "outputs": [
+        "validation status and violations"
+      ]
+    },
+    {
+      "name": "domain.record.project_v033",
+      "version": "0.33",
+      "description": "Project a record into the union of explicitly declared domain views without merging meanings.",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "schema_ids"
+      ],
+      "outputs": [
+        "per-domain views and uncovered fields"
+      ]
+    },
+    {
+      "name": "document.headings.extract_v033",
+      "version": "0.33",
+      "description": "Extract Markdown heading spans and nesting while preserving source character offsets.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "heading tree with source spans"
+      ]
+    },
+    {
+      "name": "document.sections.segment_v033",
+      "version": "0.33",
+      "description": "Segment text by supplied section spans or extracted headings, retaining unassigned text.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "sections?"
+      ],
+      "outputs": [
+        "segments and coverage"
+      ]
+    },
+    {
+      "name": "document.sections.hierarchy_v033",
+      "version": "0.33",
+      "description": "Validate section parentage and produce an ordered section tree.",
+      "status": "implemented",
+      "inputs": [
+        "sections"
+      ],
+      "outputs": [
+        "hierarchy and orphan report"
+      ]
+    },
+    {
+      "name": "document.crossrefs.extract_v033",
+      "version": "0.33",
+      "description": "Extract explicit internal section and figure references from supplied text.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "known_ids?"
+      ],
+      "outputs": [
+        "resolved and unresolved cross references"
+      ]
+    },
+    {
+      "name": "document.citations.extract_v033",
+      "version": "0.33",
+      "description": "Extract citation-shaped references without treating them as verified bibliographic records.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "citation strings and source spans"
+      ]
+    },
+    {
+      "name": "document.tables.extract_v033",
+      "version": "0.33",
+      "description": "Extract simple Markdown tables into rectangular rows and report ragged rows.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "tables with source spans"
+      ]
+    },
+    {
+      "name": "document.equations.locate_v033",
+      "version": "0.33",
+      "description": "Locate delimited math expressions and record their exact text spans.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "equation spans",
+        "not evaluated results"
+      ]
+    },
+    {
+      "name": "document.dependencies.infer_v033",
+      "version": "0.33",
+      "description": "Build candidate concept dependencies from explicit prerequisite phrases and supplied concept IDs.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "concept map"
+      ],
+      "outputs": [
+        "source-linked candidate dependencies"
+      ]
+    },
+    {
+      "name": "document.summary.multiscale_v033",
+      "version": "0.33",
+      "description": "Build extractive summaries at requested granularities from supplied segments.",
+      "status": "implemented",
+      "inputs": [
+        "segments",
+        "levels"
+      ],
+      "outputs": [
+        "referenced summaries and coverage"
+      ]
+    },
+    {
+      "name": "document.scope.report_v033",
+      "version": "0.33",
+      "description": "Report which source spans were processed, skipped or truncated.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "processed_spans"
+      ],
+      "outputs": [
+        "auditable coverage report"
+      ]
+    },
+    {
+      "name": "document.concept.reverse_search_v033",
+      "version": "0.33",
+      "description": "Search persisted document segments by concept ID or explicit term and return source spans.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "limit?"
+      ],
+      "outputs": [
+        "matching segments and provenance"
+      ]
+    },
+    {
+      "name": "document.comprehend.source_v033",
+      "version": "0.33",
+      "description": "Run the existing source-linked segmentation and comprehension consumers on authorized transient content.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "typed fragments",
+        "source-linked concepts/propositions and coverage"
+      ]
+    },
+    {
+      "name": "document.comprehend.sections_v033",
+      "version": "0.33",
+      "description": "Segment a retrieved document and run source-linked comprehension per section with separate coverage.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "per-section candidate results and coverage"
+      ]
+    },
+    {
+      "name": "document.citations.resolve_cached_v033",
+      "version": "0.33",
+      "description": "Resolve extracted citation candidates against persisted source metadata by exact title/year tokens.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "limit?"
+      ],
+      "outputs": [
+        "resolved candidates and unresolved citations"
+      ]
+    },
+    {
+      "name": "concept.definition.validate_v033",
+      "version": "0.33",
+      "description": "Assess whether a definition record contains scoped meaning, properties, conditions and provenance.",
+      "status": "implemented",
+      "inputs": [
+        "definition"
+      ],
+      "outputs": [
+        "field coverage and missing elements"
+      ]
+    },
+    {
+      "name": "concept.properties.classify_v033",
+      "version": "0.33",
+      "description": "Classify explicitly supplied concept properties by declared roles; unknown roles remain unclassified.",
+      "status": "implemented",
+      "inputs": [
+        "properties"
+      ],
+      "outputs": [
+        "role-grouped properties"
+      ]
+    },
+    {
+      "name": "concept.requirements.check_v033",
+      "version": "0.33",
+      "description": "Evaluate declared necessary properties against a contextual instance.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "instance"
+      ],
+      "outputs": [
+        "necessary property outcomes"
+      ]
+    },
+    {
+      "name": "concept.constituents.compare_v033",
+      "version": "0.33",
+      "description": "Compare explicit constituent lists while distinguishing order, identity and missing data.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "shared and differing constituents"
+      ]
+    },
+    {
+      "name": "concept.context.partition_v033",
+      "version": "0.33",
+      "description": "Partition definitions by domain, time, language and reference frame without merging them.",
+      "status": "implemented",
+      "inputs": [
+        "definitions"
+      ],
+      "outputs": [
+        "context groups and conflicts"
+      ]
+    },
+    {
+      "name": "concept.homonyms.group_v033",
+      "version": "0.33",
+      "description": "Group records with equal labels but report context and definition divergence.",
+      "status": "implemented",
+      "inputs": [
+        "concept_ids"
+      ],
+      "outputs": [
+        "homonym candidates"
+      ]
+    },
+    {
+      "name": "concept.senses.enumerate_v033",
+      "version": "0.33",
+      "description": "Enumerate persisted contextual definitions as distinct senses for a concept label.",
+      "status": "implemented",
+      "inputs": [
+        "concept_ids"
+      ],
+      "outputs": [
+        "sense set with provenance"
+      ]
+    },
+    {
+      "name": "concept.generalization.compare_v033",
+      "version": "0.33",
+      "description": "Check explicit property inclusion for a directional generalization candidate.",
+      "status": "implemented",
+      "inputs": [
+        "specific",
+        "general"
+      ],
+      "outputs": [
+        "candidate direction and counterconditions"
+      ]
+    },
+    {
+      "name": "concept.specialization.propose_v033",
+      "version": "0.33",
+      "description": "Construct a specialization candidate by adding explicitly declared distinguishing conditions.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "conditions"
+      ],
+      "outputs": [
+        "candidate definition delta"
+      ]
+    },
+    {
+      "name": "concept.definition.diff_v033",
+      "version": "0.33",
+      "description": "Compute path-level changes between two definitions.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "added",
+        "removed and changed fields"
+      ]
+    },
+    {
+      "name": "concept.dependencies.closure_v033",
+      "version": "0.33",
+      "description": "Traverse explicit concept dependency relations with cycle-safe bounded closure.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id",
+        "depth?"
+      ],
+      "outputs": [
+        "dependency graph and unresolved edges"
+      ]
+    },
+    {
+      "name": "concept.examples.coverage_v033",
+      "version": "0.33",
+      "description": "Compare examples and counterexamples against declared defining properties.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "examples"
+      ],
+      "outputs": [
+        "property coverage and unassessed examples"
+      ]
+    },
+    {
+      "name": "concept.counterexample.assess_v033",
+      "version": "0.33",
+      "description": "Identify which explicitly declared defining conditions a counterexample violates.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "case"
+      ],
+      "outputs": [
+        "condition-level conflict report"
+      ]
+    },
+    {
+      "name": "concept.definition.revise_candidate_v033",
+      "version": "0.33",
+      "description": "Create an append-only definition revision linked to its previous version and evidence.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id",
+        "changes",
+        "evidence_ids"
+      ],
+      "outputs": [
+        "persisted revision candidate"
+      ]
+    },
+    {
+      "name": "concept.characterize.persisted_v033",
+      "version": "0.33",
+      "description": "Run the existing evidence-backed concept characterization and return its open dimensions.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id"
+      ],
+      "outputs": [
+        "native characterization result"
+      ]
+    },
+    {
+      "name": "concept.extract.from_source_v033",
+      "version": "0.33",
+      "description": "Extract source-linked concept candidates by invoking UWG comprehension on retrieved transient text.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "created concept/proposition candidate IDs and source coverage"
+      ]
+    },
+    {
+      "name": "relation.record.validate_v033",
+      "version": "0.33",
+      "description": "Validate relation endpoints, predicate, epistemic status and provenance fields.",
+      "status": "implemented",
+      "inputs": [
+        "relation"
+      ],
+      "outputs": [
+        "field validation report"
+      ]
+    },
+    {
+      "name": "relation.inverse.view_v033",
+      "version": "0.33",
+      "description": "Return the inverse traversal view of a directed edge without asserting a reciprocal world relation.",
+      "status": "implemented",
+      "inputs": [
+        "relation_id"
+      ],
+      "outputs": [
+        "navigation view with direction preserved"
+      ]
+    },
+    {
+      "name": "relation.adjacency.build_v033",
+      "version": "0.33",
+      "description": "Build a bounded adjacency index with direction and predicate preserved.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids"
+      ],
+      "outputs": [
+        "directed adjacency index"
+      ]
+    },
+    {
+      "name": "relation.path.search_v033",
+      "version": "0.33",
+      "description": "Search shortest bounded directed paths using persisted edges and an optional predicate allowlist.",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "target_id",
+        "depth?"
+      ],
+      "outputs": [
+        "paths with edge IDs"
+      ]
+    },
+    {
+      "name": "relation.path.reverse_search_v033",
+      "version": "0.33",
+      "description": "Search directed paths ending at a target, preserving original edge orientation.",
+      "status": "implemented",
+      "inputs": [
+        "target_id",
+        "depth?"
+      ],
+      "outputs": [
+        "incoming paths"
+      ]
+    },
+    {
+      "name": "relation.compatibility.evaluate_v033",
+      "version": "0.33",
+      "description": "Compare relation declarations for endpoint and condition compatibility.",
+      "status": "implemented",
+      "inputs": [
+        "relations"
+      ],
+      "outputs": [
+        "compatible pairs and conditions"
+      ]
+    },
+    {
+      "name": "relation.compose.execute_v033",
+      "version": "0.33",
+      "description": "Execute an explicitly permitted two-edge composition rule and persist only a candidate relation.",
+      "status": "implemented",
+      "inputs": [
+        "edge_ids",
+        "rule"
+      ],
+      "outputs": [
+        "composed candidate with lineage"
+      ]
+    },
+    {
+      "name": "relation.conditions.evaluate_v033",
+      "version": "0.33",
+      "description": "Compare relation preconditions against an explicit context using exact declared values.",
+      "status": "implemented",
+      "inputs": [
+        "relation",
+        "context"
+      ],
+      "outputs": [
+        "satisfied",
+        "missing and conflicting conditions"
+      ]
+    },
+    {
+      "name": "relation.temporal.order_v033",
+      "version": "0.33",
+      "description": "Order records only when their explicit temporal intervals are comparable.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "temporal relation or UNKNOWN"
+      ]
+    },
+    {
+      "name": "relation.part_whole.validate_v033",
+      "version": "0.33",
+      "description": "Check explicit part-whole declarations for self-loops and contradictory containment paths.",
+      "status": "implemented",
+      "inputs": [
+        "edges"
+      ],
+      "outputs": [
+        "validation findings without edge deletion"
+      ]
+    },
+    {
+      "name": "relation.reciprocity.assess_v033",
+      "version": "0.33",
+      "description": "Assess whether a reverse edge is explicitly present and classify reciprocal evidence.",
+      "status": "implemented",
+      "inputs": [
+        "relation_id"
+      ],
+      "outputs": [
+        "reverse-edge status",
+        "no inferred symmetry"
+      ]
+    },
+    {
+      "name": "relation.cycles.classify_v033",
+      "version": "0.33",
+      "description": "Find bounded directed cycles and classify them as graph structure without treating them as errors.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "depth?"
+      ],
+      "outputs": [
+        "cycle paths and predicates"
+      ]
+    },
+    {
+      "name": "relation.invariants.compare_v033",
+      "version": "0.33",
+      "description": "Compare edge-label and degree invariants of two supplied subgraphs.",
+      "status": "implemented",
+      "inputs": [
+        "left_ids",
+        "right_ids"
+      ],
+      "outputs": [
+        "structural invariant comparison"
+      ]
+    },
+    {
+      "name": "relation.evidence.qualify_v033",
+      "version": "0.33",
+      "description": "Resolve evidence and provenance references for a relation and report missing references.",
+      "status": "implemented",
+      "inputs": [
+        "relation"
+      ],
+      "outputs": [
+        "evidence qualification report"
+      ]
+    },
+    {
+      "name": "relation.extract.from_source_v033",
+      "version": "0.33",
+      "description": "Extract source-linked relation candidates through the existing comprehension consumer and return their graph relations.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "relation candidate IDs and provenance"
+      ]
+    },
+    {
+      "name": "world.state.validate_v033",
+      "version": "0.33",
+      "description": "Validate a state representation has typed variables, context and temporal role fields.",
+      "status": "implemented",
+      "inputs": [
+        "state"
+      ],
+      "outputs": [
+        "state completeness report"
+      ]
+    },
+    {
+      "name": "world.state.compare_v033",
+      "version": "0.33",
+      "description": "Compare two states across shared variables while retaining unit and context mismatches.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "shared and non-comparable variables"
+      ]
+    },
+    {
+      "name": "world.state.delta.compute_v033",
+      "version": "0.33",
+      "description": "Compute a variable-level delta between compatible state records.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "typed state delta"
+      ]
+    },
+    {
+      "name": "world.transition.validate_v033",
+      "version": "0.33",
+      "description": "Check transition source/target state references, conditions and declared transformation.",
+      "status": "implemented",
+      "inputs": [
+        "transition"
+      ],
+      "outputs": [
+        "transition validation"
+      ]
+    },
+    {
+      "name": "world.transition.project_v033",
+      "version": "0.33",
+      "description": "Apply explicitly supplied assignments to a copied state and report untouched variables.",
+      "status": "implemented",
+      "inputs": [
+        "state",
+        "assignments",
+        "conditions"
+      ],
+      "outputs": [
+        "projected state",
+        "no observation claim"
+      ]
+    },
+    {
+      "name": "world.phenomenon.decompose_v033",
+      "version": "0.33",
+      "description": "Decompose a phenomenon using supplied component and interaction records and validate references.",
+      "status": "implemented",
+      "inputs": [
+        "phenomenon_id",
+        "components"
+      ],
+      "outputs": [
+        "component graph with unresolved references"
+      ]
+    },
+    {
+      "name": "world.system.compose_v033",
+      "version": "0.33",
+      "description": "Compose referenced subsystems and their declared interfaces into a system projection.",
+      "status": "implemented",
+      "inputs": [
+        "subsystem_ids"
+      ],
+      "outputs": [
+        "system representation and unconnected ports"
+      ]
+    },
+    {
+      "name": "world.system.interfaces.compare_v033",
+      "version": "0.33",
+      "description": "Compare declared input/output ports between systems without inferring physical compatibility.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "matching and incompatible ports"
+      ]
+    },
+    {
+      "name": "world.interaction.record_v033",
+      "version": "0.33",
+      "description": "Record a sourced or candidate interaction with participants, roles and conditions.",
+      "status": "implemented",
+      "inputs": [
+        "participants",
+        "interaction",
+        "evidence?"
+      ],
+      "outputs": [
+        "persisted interaction record"
+      ]
+    },
+    {
+      "name": "world.feedback.classify_v033",
+      "version": "0.33",
+      "description": "Classify a feedback loop from explicitly directed influence edges and mark loop closure.",
+      "status": "implemented",
+      "inputs": [
+        "edge_ids"
+      ],
+      "outputs": [
+        "feedback topology classification"
+      ]
+    },
+    {
+      "name": "world.observation.attach_state_v033",
+      "version": "0.33",
+      "description": "Link an existing observation to an explicit state and retain measurement context.",
+      "status": "implemented",
+      "inputs": [
+        "observation_id",
+        "state_id"
+      ],
+      "outputs": [
+        "sourced attachment relation"
+      ]
+    },
+    {
+      "name": "world.object.describe_v033",
+      "version": "0.33",
+      "description": "Build a typed world-object view from a persisted record and its direct relations.",
+      "status": "implemented",
+      "inputs": [
+        "record_id"
+      ],
+      "outputs": [
+        "object",
+        "properties and relation view"
+      ]
+    },
+    {
+      "name": "world.properties.compare_v033",
+      "version": "0.33",
+      "description": "Compare typed property values with exact unit and context compatibility checks.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right",
+        "property_paths"
+      ],
+      "outputs": [
+        "comparable and unresolved property values"
+      ]
+    },
+    {
+      "name": "world.state.from_observation_v033",
+      "version": "0.33",
+      "description": "Construct a measured state from fields explicitly present in an existing observation record.",
+      "status": "implemented",
+      "inputs": [
+        "observation_id",
+        "frame_id?"
+      ],
+      "outputs": [
+        "persisted state with measurement provenance and no inferred variables"
+      ]
+    },
+    {
+      "name": "world.transition.from_states_v033",
+      "version": "0.33",
+      "description": "Compute and persist a descriptive transition candidate from two compatible persisted states.",
+      "status": "implemented",
+      "inputs": [
+        "source_state_id",
+        "target_state_id"
+      ],
+      "outputs": [
+        "variable deltas",
+        "unmet conditions and non-causal transition status"
+      ]
+    },
+    {
+      "name": "representation.fields.project_v033",
+      "version": "0.33",
+      "description": "Create a selected-field projection and record omitted fields as information loss.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "field_paths"
+      ],
+      "outputs": [
+        "projected record and loss list"
+      ]
+    },
+    {
+      "name": "representation.edges.reify_v033",
+      "version": "0.33",
+      "description": "Convert directed edge records into first-class relation rows with endpoint roles.",
+      "status": "implemented",
+      "inputs": [
+        "edges"
+      ],
+      "outputs": [
+        "reified relation nodes"
+      ]
+    },
+    {
+      "name": "representation.loss.assess_v033",
+      "version": "0.33",
+      "description": "Compare a source and transformed representation by field-path coverage.",
+      "status": "implemented",
+      "inputs": [
+        "source",
+        "transformed"
+      ],
+      "outputs": [
+        "retained",
+        "changed and lost paths"
+      ]
+    },
+    {
+      "name": "representation.transforms.compose_v033",
+      "version": "0.33",
+      "description": "Execute a sequence of declared field mappings over a record and detect mapping conflicts.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "transformations"
+      ],
+      "outputs": [
+        "transformed record and conflict report"
+      ]
+    },
+    {
+      "name": "representation.transforms.compare_v033",
+      "version": "0.33",
+      "description": "Compare two transformations by input, output, mapping and declared invariants.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "structural compatibility report"
+      ]
+    },
+    {
+      "name": "representation.expand.references_v033",
+      "version": "0.33",
+      "description": "Expand explicit reference fields from persisted graph records with a strict depth and record budget.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "reference_paths",
+        "depth?"
+      ],
+      "outputs": [
+        "expanded graph with unresolved references"
+      ]
+    },
+    {
+      "name": "representation.records.filter_v033",
+      "version": "0.33",
+      "description": "Filter records by exact typed field predicates and return included/excluded IDs.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "predicates"
+      ],
+      "outputs": [
+        "filtered set and predicate outcomes"
+      ]
+    },
+    {
+      "name": "representation.jsonld.project_v033",
+      "version": "0.33",
+      "description": "Project records into JSON-LD using caller-declared context terms and preserve unmapped properties.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "context"
+      ],
+      "outputs": [
+        "JSON-LD projection",
+        "semantic completeness unknown"
+      ]
+    },
+    {
+      "name": "paths.reuse.find_v033",
+      "version": "0.33",
+      "description": "Find stored research paths linked to a source, concept or question without executing them.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "target_id?"
+      ],
+      "outputs": [
+        "ranked path records and requirements"
+      ]
+    },
+    {
+      "name": "paths.coverage.assess_v033",
+      "version": "0.33",
+      "description": "Assess whether a stored path has source, operation, outcome and verification references.",
+      "status": "implemented",
+      "inputs": [
+        "path_id"
+      ],
+      "outputs": [
+        "path coverage and missing steps"
+      ]
+    },
+    {
+      "name": "patrimony.bundle.build_v033",
+      "version": "0.33",
+      "description": "Build a bounded reusable bundle of records and their exact graph dependencies.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "depth?"
+      ],
+      "outputs": [
+        "bundle with external references"
+      ]
+    },
+    {
+      "name": "patrimony.bundle.restore_v033",
+      "version": "0.33",
+      "description": "Restore bundle records only when absent and verify content hashes before persistence.",
+      "status": "implemented",
+      "inputs": [
+        "bundle"
+      ],
+      "outputs": [
+        "restored",
+        "already present and conflict IDs"
+      ]
+    },
+    {
+      "name": "domain.record.ingest_v033",
+      "version": "0.33",
+      "description": "Validate and persist an instance with its declared schema version while retaining all unknown fields.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "record"
+      ],
+      "outputs": [
+        "persisted domain instance or validation refusal"
+      ]
+    }
+  ],
+  "all_capabilities": [
+    {
+      "name": "vision.perceive",
+      "version": "1.0",
+      "description": "Run bounded local-only candidate image perception and return shared graph records",
+      "status": "implemented",
+      "inputs": [
+        "authorized image source"
+      ],
+      "outputs": [
+        "EntityRecord",
+        "ObservationRecord",
+        "RelationRecord",
+        "EvidenceRecord",
+        "ProvenanceRecord"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "world.query",
+      "version": "1.0",
+      "description": "Search graph and optionally acquire allowlisted sources",
+      "status": "implemented",
+      "inputs": [
+        "WorldGraphRequest"
+      ],
+      "outputs": [
+        "WorldGraphResponse"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.add",
+      "version": "1.0",
+      "description": "Persist a versioned knowledge candidate",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "assertion.add",
+      "version": "1.0",
+      "description": "Persist a structured claim without automatic promotion",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.search",
+      "version": "1.0",
+      "description": "Search persisted graph nodes",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.records",
+      "version": "1.0",
+      "description": "Read typed records from the canonical graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.relations.search",
+      "version": "1.0",
+      "description": "Query typed, temporal, spatial and symbolic graph relations",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.traverse",
+      "version": "1.0",
+      "description": "Traverse typed multidimensional relations",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.revise",
+      "version": "1.0",
+      "description": "Revise while preserving historical version",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "graph.revision_history",
+      "version": "1.0",
+      "description": "Read persisted revision records without changing the graph",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "limit"
+      ],
+      "outputs": [
+        "revision history"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "verification.propose_revision",
+      "version": "1.0",
+      "description": "Persist a provenance-backed assertion revision candidate without replacing its predecessor",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "changes",
+        "reason",
+        "evidence_ids"
+      ],
+      "outputs": [
+        "RevisionRecord",
+        "revision candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "human.review",
+      "version": "1.0",
+      "description": "Persist an explicit human review request",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "human.review.respond",
+      "version": "1.0",
+      "description": "Record a human decision while retaining request history",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "verification.contradictions",
+      "version": "1.0",
+      "description": "Find explicit opposing evidence stances for one claim",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "verification.compare_assertions",
+      "version": "1.0",
+      "description": "Compare structured assertions by subject, value, units, period, context and conditions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.align_assertions",
+      "version": "1.0",
+      "description": "Align contextual assertion identities and persist only candidate relations",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "semantic alignment candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.align_concepts",
+      "version": "1.0",
+      "description": "Align contextual concepts without merging records",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "candidate concept relation"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "verification.confront_sources",
+      "version": "1.0",
+      "description": "Confront persisted assertions with source lineage and evidence relations",
+      "status": "implemented",
+      "inputs": [
+        "assertion_ids"
+      ],
+      "outputs": [
+        "typed comparisons",
+        "source independence candidates",
+        "graph evidence relations"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "methods.compatibility",
+      "version": "1.0",
+      "description": "Screen method preconditions against an explicit target context",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "methods.evaluate_transfer",
+      "version": "1.0",
+      "description": "Evaluate method assumptions and target conditions before proposing cross-domain reuse",
+      "status": "implemented",
+      "inputs": [
+        "method",
+        "target_context"
+      ],
+      "outputs": [
+        "conditional applicability candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "methods.select_transfer",
+      "version": "1.0",
+      "description": "Retrieve prior methods from the shared graph and evaluate them against target-domain conditions",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "target_context"
+      ],
+      "outputs": [
+        "contextual transfer assessment"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "synthesis.build",
+      "version": "1.0",
+      "description": "Build provenance-linked descriptive or structural candidate synthesis",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.transversal",
+      "version": "1.0",
+      "description": "Compare cross-domain concept and method contexts and create only justified candidate links",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "concepts.compare",
+      "version": "1.0",
+      "description": "Compare contextual concept meanings without automatic identity or merging",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "candidate comparison"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "sources.select",
+      "version": "1.0",
+      "description": "Rank retrieved sources and explicitly allowlisted research paths without fetching",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "domain"
+      ],
+      "outputs": [
+        "cached source candidates",
+        "allowlisted host candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.record",
+      "version": "1.0",
+      "description": "Persist bounded research paths and open questions in the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.propose",
+      "version": "1.0",
+      "description": "Suggest bounded next searches only on authorized source paths",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "paths.rank",
+      "version": "1.0",
+      "description": "Rank previously observed source paths by recorded utility",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "paths.feedback",
+      "version": "1.0",
+      "description": "Record observed utility and verification for a source path",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.remember",
+      "version": "1.0",
+      "description": "Store a memory record as a node in the canonical graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.recall",
+      "version": "1.0",
+      "description": "Recall memory-layer candidates from the canonical graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.forget",
+      "version": "1.0",
+      "description": "Soft-hide memory while preserving revision history",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "models.status",
+      "version": "1.0",
+      "description": "Inspect optional loopback-only local model availability",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.start",
+      "version": "1.0",
+      "description": "Start a structured exploration in the shared graph",
+      "status": "implemented",
+      "inputs": [
+        "objective",
+        "domain",
+        "start_record_ids",
+        "directions"
+      ],
+      "outputs": [
+        "ExplorationRecord",
+        "ExplorationPath"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.trace",
+      "version": "1.0",
+      "description": "Retrieve structured exploration trajectories and dependencies",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id"
+      ],
+      "outputs": [
+        "OuroborosTrace",
+        "paths",
+        "steps",
+        "outcomes",
+        "obstacles"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.hypothesis",
+      "version": "1.0",
+      "description": "Persist a scoped hypothesis without promotion",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id",
+        "statement",
+        "basis_ids",
+        "source_ids"
+      ],
+      "outputs": [
+        "HypothesisRecord"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.obstacle",
+      "version": "1.0",
+      "description": "Record exploration barriers and repeated blockers in the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.step",
+      "version": "1.0",
+      "description": "Append a graph-linked exploration step and classify its observed contribution",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id",
+        "operation",
+        "direction",
+        "query",
+        "input_ids",
+        "output_ids"
+      ],
+      "outputs": [
+        "ExplorationStep",
+        "ExplorationOutcome"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.dependencies",
+      "version": "1.0",
+      "description": "Record explicit reasoning dependencies between steps with revision history",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.reciprocal",
+      "version": "1.0",
+      "description": "Explore a typed relation from its opposite endpoint without assuming symmetry",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id",
+        "relation_id"
+      ],
+      "outputs": [
+        "directional reciprocal candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.fractal",
+      "version": "1.0",
+      "description": "Compare explicitly supplied structures across levels without assuming invariance",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id",
+        "from_record_ids",
+        "to_record_ids",
+        "from_scale",
+        "to_scale"
+      ],
+      "outputs": [
+        "multiscale comparison candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "anti_ouroboros.analyze",
+      "version": "1.0",
+      "description": "Analyze source ancestry, exploration dependency cycles, relational cycles and repeated exploration patterns",
+      "status": "implemented",
+      "inputs": [
+        "exploration_id",
+        "source_ids",
+        "edge_limit"
+      ],
+      "outputs": [
+        "AntiOuroborosFinding",
+        "lineage",
+        "cycle analysis"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.evaluate",
+      "version": "1.0",
+      "description": "Evaluate exploration contribution categories without a universal progress score",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "anti_ouroboros.reorient",
+      "version": "1.0",
+      "description": "Propose bounded alternate exploration directions from persisted findings",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.request_orientation",
+      "version": "1.0",
+      "description": "Pause an exploration and request a human direction while preserving its trace",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.resume",
+      "version": "1.0",
+      "description": "Resume a paused exploration from persisted trace and a recorded orientation",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.stop",
+      "version": "1.0",
+      "description": "Persist a reasoned exploration stop without deleting its trajectory",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.list",
+      "version": "1.0",
+      "description": "Retrieve resumable exploration records from the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "provenance.lineage",
+      "version": "1.0",
+      "description": "Trace declared source ancestry without asserting independent corroboration",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "ouroboros.obstacles.search",
+      "version": "1.0",
+      "description": "Search prior exploration obstacles and their recorded options",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "doctrine.materialize",
+      "version": "1.0",
+      "description": "Load sourced historical method descriptions and the optional question repertoire into the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "doctrine.dimensions",
+      "version": "1.0",
+      "description": "Return the exact fifteen optional exploration questions from UWG Director V1",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "doctrine.methods.search",
+      "version": "1.0",
+      "description": "Retrieve sourced method records and limitations from the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.open_paths",
+      "version": "1.0",
+      "description": "Expand relationship-derived, persistent exploration branches under an explicit execution budget without a conceptual branch ceiling",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.record",
+      "version": "0.10",
+      "description": "Persist typed native-memory representations in the canonical graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.get",
+      "version": "0.10",
+      "description": "Retrieve a native-memory representation by stable ID",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.list",
+      "version": "0.10",
+      "description": "List persisted records by typed representation",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.project",
+      "version": "0.10",
+      "description": "Create a named-axis point-cloud projection in the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.neighbors",
+      "version": "0.10",
+      "description": "Measure geometric proximity only within a declared coordinate space",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.compare_points",
+      "version": "0.10",
+      "description": "Compare compatible persisted quantitative observations and record an attributed delta without causal or temporal promotion",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.clusters",
+      "version": "0.10",
+      "description": "Group points by bounded geometric proximity without semantic claims",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.compare_fractal",
+      "version": "0.10",
+      "description": "Compare explicit shared membership across structures without asserting equivalence",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.validate_fractal_hierarchy",
+      "version": "0.10",
+      "description": "Check explicit nested member sets against the historical fractal subset contract",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.continuum_transition",
+      "version": "0.10",
+      "description": "Persist a context transition while retaining prior state",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.compare_continuum",
+      "version": "0.10",
+      "description": "Compare persisted context states and event references without replay or invented divergence scoring",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.signal",
+      "version": "0.10",
+      "description": "Record a bio-inspired route preference signal; it cannot change truth status",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.signal_rank",
+      "version": "0.10",
+      "description": "Rank route preferences from accumulated signals without scoring truth",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "native_memory.reactivate",
+      "version": "0.10",
+      "description": "Create a traceable active revision from an older memory record",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.validate_fractal_links",
+      "version": "0.18",
+      "description": "Validate and persist evidence-linked multiscale relation candidates without pruning knowledge",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.project_ars_ard_candidates",
+      "version": "0.18",
+      "description": "Project provenance-linked symbolic and temporal candidates into UWG relations without activating donor snapshots",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.project_swarm_signals",
+      "version": "0.18",
+      "description": "Persist distinct-actor route preference traces without consensus or truth claims",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.session_reload_verify",
+      "version": "1.0",
+      "description": "Verify an SRL-style reload packet against current canonical records and return bounded resume anchors without writing memory",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.cross_retrieve",
+      "version": "0.11",
+      "description": "Retrieve typed records from specialized memories and traverse their shared graph relations",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.retrieve",
+      "version": "0.11",
+      "description": "Retrieve representations from all applicable shared-graph memories",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.cross_reason",
+      "version": "0.11",
+      "description": "Compare retrieved representations by explicit shared anchors and contexts without merging them",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.synthesize",
+      "version": "0.11",
+      "description": "Build a provenance-linked synthesis from retrieved cross-memory representations",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.activate",
+      "version": "0.11",
+      "description": "Run shared retrieval, cross-memory reasoning, synthesis, persistence and Ouroboros trace",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.fractal_traverse",
+      "version": "0.11",
+      "description": "Retrieve multiscale structures and graph-connected world/concept records",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.pointcloud_query",
+      "version": "0.11",
+      "description": "Retrieve points/projections and optionally return declared-space geometric neighbors",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.symbolic_query",
+      "version": "0.11",
+      "description": "Retrieve contextual symbols plus distinct ARS/ARD structures",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.context_reactivate",
+      "version": "0.11",
+      "description": "Retrieve prior Continuum contexts without replaying prior actions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.continuum_resume",
+      "version": "0.11",
+      "description": "Append an explicit current context to a prior Continuum node, compare state and preserve history without replay",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.method_retrieve",
+      "version": "0.11",
+      "description": "Retrieve methods and method-use records through the common graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.path_retrieve",
+      "version": "0.11",
+      "description": "Retrieve source paths and exploration trajectories through the common graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.compare",
+      "version": "0.11",
+      "description": "Compare persisted representations without overwriting either side",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.revise",
+      "version": "0.11",
+      "description": "Propose a revision through the existing verification capability",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.provenance",
+      "version": "0.11",
+      "description": "Resolve provenance/evidence references and revision history for graph records",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.memzum_assess",
+      "version": "0.11",
+      "description": "Assess an explicit upstream memory-activation signal without retrieving or mutating memory",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.memzum_navigate",
+      "version": "0.11",
+      "description": "Route a positive explicit MemZum activation through the shared-graph retriever and return consumed candidate records",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.session_reload_pack",
+      "version": "0.11",
+      "description": "Build a read-only context reload packet from a persisted exploration and shared-graph records",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "anti_ouroboros.reroute_executor",
+      "version": "0.29",
+      "description": "Execute a Brody/caller-authorized reroute using registered UWG method, dimension, fractal, graph and point-cloud operations; preserves source records and rejects unmet preconditions",
+      "status": "implemented",
+      "inputs": [
+        "exploration",
+        "action",
+        "operation-specific inputs"
+      ],
+      "outputs": [
+        "operation receipt",
+        "canonical record IDs",
+        "applicability status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.discover",
+      "version": "0.12",
+      "description": "Identify graph knowledge gaps, optional questioning dimensions, methods and bounded source/path candidates",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.run",
+      "version": "0.12",
+      "description": "Plan and optionally execute bounded allowlisted source acquisitions through the canonical research pipeline",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.progress",
+      "version": "0.12",
+      "description": "Retrieve persisted dynamic exploration progress, gaps and candidate paths",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.reorient",
+      "version": "0.12",
+      "description": "Request a contextual human orientation while preserving the exploration history",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.resume",
+      "version": "0.12",
+      "description": "Resume a persisted exploration using verified SRL anchors; optionally consume an explicitly selected prior ContinuumContext",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "dynamic_exploration.perspective",
+      "version": "0.12",
+      "description": "Create a provenance-linked explicit field projection without inventing mathematical transformations",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "acquisition.interpret",
+      "version": "0.13",
+      "description": "Interpret supported structured source schemas into typed shared-graph records without persisting raw payloads",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "structured_payload",
+        "provider"
+      ],
+      "outputs": [
+        "SourceInterpretationResult",
+        "typed records",
+        "origin records"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "epistemic.assess_independence",
+      "version": "0.13",
+      "description": "Trace declared provider-record origins and report independent dimensions without source-count scoring",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "source_ids"
+      ],
+      "outputs": [
+        "IndependenceAssessment",
+        "origins",
+        "dependencies"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "epistemic.corroborate",
+      "version": "0.13",
+      "description": "Compare assertions and assess provenance dependence without automatic promotion",
+      "status": "implemented",
+      "inputs": [
+        "assertion_ids"
+      ],
+      "outputs": [
+        "candidate corroboration",
+        "IndependenceAssessment"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "anti_ouroboros.semantic_repetition",
+      "version": "0.13",
+      "description": "Detect normalized exact assertion repetitions and common declared origins without treating similarity as equivalence",
+      "status": "implemented",
+      "inputs": [
+        "limit"
+      ],
+      "outputs": [
+        "repetition candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.answer_grounded",
+      "version": "0.13",
+      "description": "Compose a source-linked extractive answer from persisted assertions; abstain when no supported claims exist",
+      "status": "implemented",
+      "inputs": [
+        "question",
+        "record_ids",
+        "domain",
+        "limit"
+      ],
+      "outputs": [
+        "GroundedAnswer",
+        "source and evidence references"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.audit_legacy_graph",
+      "version": "0.13",
+      "description": "Audit old flattened JSON acquisitions without rewriting or deleting source-linked graph nodes",
+      "status": "implemented",
+      "inputs": [
+        "source_ids",
+        "limit"
+      ],
+      "outputs": [
+        "legacy source diagnostics"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "language.analyze",
+      "version": "0.15",
+      "description": "Analyze supported English and French clause patterns with explicit unresolved cases",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "domain",
+        "source_id"
+      ],
+      "outputs": [
+        "LinguisticAnalysis candidate",
+        "unresolved sentences"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantics.realize",
+      "version": "0.15",
+      "description": "Generate a source-linked proposition wording deterministically from persisted structured fields",
+      "status": "implemented",
+      "inputs": [
+        "proposition or proposition_id"
+      ],
+      "outputs": [
+        "rendered proposition"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.compose",
+      "version": "0.20",
+      "description": "Organize complete source-linked propositions into typed summary sections with a persisted loss register",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantics.compose",
+      "version": "0.15",
+      "description": "Compose supported source clauses into contextual propositions, assertions, mathematical and procedural records, then a summary in the shared graph",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "transient text",
+        "domain"
+      ],
+      "outputs": [
+        "LinguisticAnalysis",
+        "SemanticProposition",
+        "AssertionRecord",
+        "KnowledgeSummary",
+        "native memory records"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "content.comprehend",
+      "version": "0.15",
+      "description": "Analyze transient source text into source-linked lexical and semantic summaries plus typed proposition candidates in the shared graph",
+      "status": "implemented",
+      "inputs": [
+        "existing source_id",
+        "transient extracted text"
+      ],
+      "outputs": [
+        "lexical knowledge_summary",
+        "semantic propositions",
+        "semantic knowledge_summary",
+        "native representations",
+        "evidence",
+        "provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.retrieve",
+      "version": "0.14",
+      "description": "Retrieve persisted source-linked summaries from the shared graph",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "limit"
+      ],
+      "outputs": [
+        "summaries",
+        "source references",
+        "coverage"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.enrich",
+      "version": "0.14",
+      "description": "Create a cumulative summary revision from persisted source-linked summaries without overwriting prior versions",
+      "status": "implemented",
+      "inputs": [
+        "summary_ids"
+      ],
+      "outputs": [
+        "cumulative summary",
+        "source-linked claims"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantics.interpret_with_memory",
+      "version": "0.16",
+      "description": "Interpret supported clauses after retrieving contextual candidates from the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "language.observe_structure",
+      "version": "0.16",
+      "description": "Persist a provenance-linked observed syntax structure without changing parser code",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "language.learn_structure",
+      "version": "0.16",
+      "description": "Record and retrieve candidate structures from persisted supported analyses",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "language.learn_compositional_structure",
+      "version": "0.16",
+      "description": "Generalize dependency signatures across sourced parse examples without changing parser code",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.compose",
+      "version": "0.20",
+      "description": "Compose source-linked propositions through typed shared identities and explicit candidate relations, preserving scope and conditions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.transform",
+      "version": "0.16",
+      "description": "Create a traceable restricted representation transformation with loss accounting",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.construct_pointcloud",
+      "version": "0.16",
+      "description": "Construct native point records only from real persisted numeric observations with declared units",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.execute_native",
+      "version": "0.16",
+      "description": "Execute an allowlisted native operation, never instructions extracted from documents",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "exploration.acquire_for_gap",
+      "version": "0.16",
+      "description": "Turn an explicit knowledge gap into a resumable dynamic exploration, acquiring only when request authorization is true",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.execute",
+      "version": "0.17",
+      "description": "Run one allowlisted and input-validated mathematical, unit, geometry or descriptive-statistics operation",
+      "status": "implemented",
+      "inputs": [
+        "operation and typed values"
+      ],
+      "outputs": [
+        "persisted method execution record",
+        "checked result"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.registry",
+      "version": "0.17",
+      "description": "List allowlisted native operations and preconditions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [
+        "operation contracts"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.select",
+      "version": "0.18",
+      "description": "Rank compatible allowlisted operations using explicit inputs and persisted UWG experience; never execute during selection",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.compose",
+      "version": "0.18",
+      "description": "Execute a bounded sequence of allowlisted native operations and persist each result and the plan",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.record_experience",
+      "version": "0.18",
+      "description": "Persist a provenance-linked method execution experience in the shared graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.procedure.replay",
+      "version": "0.29",
+      "description": "Replay a referenced, fingerprint-checked allowlisted UWG operation from a persisted procedure record",
+      "status": "implemented",
+      "inputs": [
+        "bundle_id",
+        "optional typed inputs"
+      ],
+      "outputs": [
+        "checked execution and replay receipt"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.procedure.retrieve",
+      "version": "0.29",
+      "description": "Retrieve procedure references by required inputs and allowlist compatibility",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "required_inputs"
+      ],
+      "outputs": [
+        "ranked native procedure references"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.experience.intent_retrieve",
+      "version": "0.29",
+      "description": "Retrieve typed procedural and cognitive experience by historical meaning-query intent; returns bounded candidate contributions without execution",
+      "status": "implemented",
+      "inputs": [
+        "intent",
+        "objective",
+        "domain",
+        "required_operation",
+        "required_inputs"
+      ],
+      "outputs": [
+        "ranked experience contributions with compatibility and provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.experience.triage",
+      "version": "0.29",
+      "description": "Triage a persisted experience for reuse or review without promoting outcomes to knowledge",
+      "status": "implemented",
+      "inputs": [
+        "experience_id",
+        "relevant_to_intent",
+        "independent_evidence_refs",
+        "replay_confirmed"
+      ],
+      "outputs": [
+        "candidate reuse/review policy and failure avoidance flag"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "acquisition.weather_pointcloud",
+      "version": "0.17",
+      "description": "Acquire a bounded public Open-Meteo archive response and create provenance-linked reanalysis observations and native points",
+      "status": "implemented",
+      "inputs": [
+        "coordinates",
+        "completed date range"
+      ],
+      "outputs": [
+        "SourceRecord",
+        "ObservationRecord",
+        "native points"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "content.acquire_openstax_section",
+      "version": "0.17",
+      "description": "Acquire one explicitly authorized section from an exact OpenStax book URL and pass transient text to the canonical semantic composition capability",
+      "status": "implemented",
+      "inputs": [
+        "exact section URL",
+        "allow_acquisition=true"
+      ],
+      "outputs": [
+        "SourceRecord",
+        "propositions",
+        "summary candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "etymology.acquire",
+      "version": "0.17",
+      "description": "Retrieve one English Wiktionary etymology page through its public API and persist attributed source claims without raw text",
+      "status": "implemented",
+      "inputs": [
+        "term"
+      ],
+      "outputs": [
+        "SourceRecord",
+        "etymological_knowledge candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.model_build",
+      "version": "0.20",
+      "description": "Build evidence-linked candidate phenomenon, mechanism, process, cycle or structure models from persisted propositions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.world_representation_build",
+      "version": "0.20",
+      "description": "Build source-reconstructible typed G3 representations for quantities, units, equations, conditions, spatial and temporal mentions, and explicitly typed states",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantics.resolve_references",
+      "version": "0.21",
+      "description": "Use V0.21 reference typing and persistent reconstruction problems; preserve abstention and source propositions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.loss_report",
+      "version": "0.20",
+      "description": "Retrieve information included, excluded, unresolved or not recorded by a persisted summary",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantics.detect_references_v021",
+      "version": "0.21",
+      "description": "Distinguish candidate discourse references from ordinary named entities and noun phrases",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "cognitive.problems.ingest_losses",
+      "version": "0.21",
+      "description": "Convert persisted summary exclusions into a resumable cognitive problem queue",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "cognitive.problems.list",
+      "version": "0.21",
+      "description": "Retrieve persisted cognitive reconstruction problems by state",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "cognitive.reconstruct",
+      "version": "0.21",
+      "description": "Activate relevant graph memory, discriminate source-local antecedents, and persist candidate reconstruction without overwriting source",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "cognitive.reconstruct_resume",
+      "version": "0.21",
+      "description": "Resume unresolved cognitive reconstruction problems through the canonical runtime graph",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.select_problem",
+      "version": "0.23",
+      "description": "Select a method or contract-compatible operation path from a problem, objective and available inputs",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.compose_dynamic",
+      "version": "0.23",
+      "description": "Construct and persist a method composition by resolving declared input/output dependencies",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.execute_dynamic",
+      "version": "0.23",
+      "description": "Execute a persisted dynamic method plan through governed UWG capability adapters",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.solve_problem",
+      "version": "0.23",
+      "description": "Select, compose, execute, verify, learn from and when needed reorient a method for a problem",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.experience.retrieve",
+      "version": "0.23",
+      "description": "Retrieve persisted method-composition experiences for reuse",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.experience.compare",
+      "version": "0.23",
+      "description": "Compare multiple persisted experiences for shared paths and conditions",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.experience.generalize",
+      "version": "0.23",
+      "description": "Persist a governed candidate procedure from multiple compatible successes",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.registry.v022",
+      "version": "0.23",
+      "description": "Backward-compatible alias for the cognitive operation registry",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.registry.v023",
+      "version": "0.23",
+      "description": "List V0.23 cognitive operation contracts alongside the existing native method registry",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.create",
+      "version": "0.24",
+      "description": "Persist an allowlist-checked scientific acquisition queue in the shared UWG graph",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id",
+        "policy-identified source items"
+      ],
+      "outputs": [
+        "persistent campaign and acquisition jobs"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.status",
+      "version": "0.24",
+      "description": "Read resumable scientific acquisition state from the shared UWG graph",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id"
+      ],
+      "outputs": [
+        "job states and counts"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.run",
+      "version": "0.24",
+      "description": "Execute queued sources through the canonical world.query and content comprehension pipeline",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id",
+        "optional source and character bounds"
+      ],
+      "outputs": [
+        "persistent acquisition results and comprehension identifiers"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.resume",
+      "version": "0.24",
+      "description": "Resume incomplete scientific acquisition jobs through the canonical runtime",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id"
+      ],
+      "outputs": [
+        "updated persistent acquisition state"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.attach_local_file",
+      "version": "0.24",
+      "description": "Attach an authorized staged resource to a queued item so canonical UWG file acquisition and comprehension can run",
+      "status": "implemented",
+      "inputs": [
+        "job_id",
+        "authorized local file"
+      ],
+      "outputs": [
+        "queued job with source URI provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.reconcile",
+      "version": "0.24",
+      "description": "Reconcile campaign counters from persisted source-to-knowledge graph links",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id"
+      ],
+      "outputs": [
+        "source-derived job record counts and statuses"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific_campaign.resume_dependencies",
+      "version": "0.29",
+      "description": "Pass acquired canonical memory records into explicitly source-linked unresolved cognitive problems without automatic truth promotion",
+      "status": "implemented",
+      "inputs": [
+        "campaign_id",
+        "explicit job/problem dependency links"
+      ],
+      "outputs": [
+        "resumed reconstruction attempts with source and memory provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "patrimony.classify",
+      "version": "0.24",
+      "description": "Classify a shared-graph node as world, conceptual, methodological, experiential or operational without rewriting it",
+      "status": "implemented",
+      "inputs": [
+        "node_id"
+      ],
+      "outputs": [
+        "logical heritage category"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "patrimony.metrics",
+      "version": "0.24",
+      "description": "Aggregate node counts and payload sizes by logical heritage category",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [
+        "category counts and payload bytes"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "concept.characterize",
+      "version": "1.0",
+      "description": "Assess concept definition and source-backed structure without inferring meaning from frequency or label",
+      "status": "implemented",
+      "inputs": [
+        "concept_id"
+      ],
+      "outputs": [
+        "grounded characterization and missing dimensions"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.extract",
+      "version": "1.0",
+      "description": "Extract a bounded, provenance-linked structural view from the canonical graph by reference",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "depth"
+      ],
+      "outputs": [
+        "canonical structure with graph object references"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.from_propositions",
+      "version": "1.0",
+      "description": "Build a candidate graph from stored source-linked propositions and existing concept identities without upgrading their epistemic status",
+      "status": "implemented",
+      "inputs": [
+        "proposition_ids",
+        "label"
+      ],
+      "outputs": [
+        "proposition-derived structure with evidence and omissions"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.identify_invariants",
+      "version": "1.0",
+      "description": "Compute directed graph invariants while preserving the distinction between topology and scientific meaning",
+      "status": "implemented",
+      "inputs": [
+        "structure_id"
+      ],
+      "outputs": [
+        "deterministic invariant candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.compare",
+      "version": "1.0",
+      "description": "Find a bounded vertex mapping and separately report topology and relation-label agreement",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "mapping candidate, verified graph properties, differences"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.compare_subgraphs",
+      "version": "1.0",
+      "description": "Search for a provenance-linked directed substructure mapping and report its limited scope",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id",
+        "preserve_edge_labels"
+      ],
+      "outputs": [
+        "subgraph mapping, unmatched host material, and epistemic limits"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.compose_structure",
+      "version": "1.0",
+      "description": "Compose a structured graph description from stored relations and deterministically computed properties",
+      "status": "implemented",
+      "inputs": [
+        "structure_id"
+      ],
+      "outputs": [
+        "provenance-linked structural summary candidate with explicit limits"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.compose_transversal",
+      "version": "1.0",
+      "description": "Summarize a stored structure mapping with explicit shared differences and non-transfer limits",
+      "status": "implemented",
+      "inputs": [
+        "comparison"
+      ],
+      "outputs": [
+        "provenance-linked transversal synthesis candidate with differences"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.find_correspondence",
+      "version": "1.0",
+      "description": "Search persisted structure candidates for topology mappings without lexical matching",
+      "status": "implemented",
+      "inputs": [
+        "limit",
+        "domain"
+      ],
+      "outputs": [
+        "cross-structure correspondence candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "structure.transform",
+      "version": "1.0",
+      "description": "Apply explicit bijective vertex relabeling and verify graph invariants; no domain science is inferred",
+      "status": "implemented",
+      "inputs": [
+        "structure_id",
+        "mapping",
+        "conditions"
+      ],
+      "outputs": [
+        "persisted transformation and invariant checks"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "mathematics.interpret_explicit",
+      "version": "1.0",
+      "description": "Parse only an explicitly supplied mathematical expression through the allowlisted AST; never interpret from a name",
+      "status": "implemented",
+      "inputs": [
+        "expression",
+        "conditions",
+        "units",
+        "domain"
+      ],
+      "outputs": [
+        "structured expression with explicit non-validation status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.answer_structural",
+      "version": "1.0",
+      "description": "Answer by retrieving explicitly grounded internal records and abstain when none are found",
+      "status": "implemented",
+      "inputs": [
+        "question"
+      ],
+      "outputs": [
+        "grounded records or justified abstention"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "content.segment_mixed",
+      "version": "1.0",
+      "description": "Separate source prose, assignments, prompts, and safe symbolic-expression candidates without executing acquired code",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "source_id"
+      ],
+      "outputs": [
+        "typed source fragments"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.g1_to_g2",
+      "version": "1.0",
+      "description": "Construct provenance-linked G2 relation candidates from stored G1 propositions without promoting parser claims to verified knowledge",
+      "status": "implemented",
+      "inputs": [
+        "proposition_ids"
+      ],
+      "outputs": [
+        "typed G2 knowledge candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.relation.classify_v027",
+      "version": "0.27",
+      "description": "Compare relation-family hypotheses using grammatical roles, arguments, predicate construction, conditions, domain and provenance",
+      "status": "implemented",
+      "inputs": [
+        "proposition_id"
+      ],
+      "outputs": [
+        "ranked relation hypotheses with evidence and ambiguity"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.meaning_flow.from_proposition",
+      "version": "0.29",
+      "description": "Adapt an existing source-linked proposition into a persisted ordered meaning flow while preserving ambiguity and causal epistemic limits",
+      "status": "implemented",
+      "inputs": [
+        "proposition_id"
+      ],
+      "outputs": [
+        "typed persisted flow candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.meaning_flow.temporal_path",
+      "version": "0.29",
+      "description": "Compose only explicitly typed directed temporal flows; does not traverse causal claims",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "target_id"
+      ],
+      "outputs": [
+        "bounded temporal path or explicit no-path result"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.causal_level.validate",
+      "version": "0.29",
+      "description": "Check evidence-reference prerequisites for a historical causal epistemic level without asserting truth",
+      "status": "implemented",
+      "inputs": [
+        "level",
+        "evidence_refs"
+      ],
+      "outputs": [
+        "prerequisite validation and explicit epistemic limit"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.proposition.reconstruct_v027",
+      "version": "0.27",
+      "description": "Recover explicitly recorded conditions and source-local reference candidates while preserving the original proposition",
+      "status": "implemented",
+      "inputs": [
+        "proposition_id"
+      ],
+      "outputs": [
+        "candidate reconstruction and exact provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.proposition.decompose_v027",
+      "version": "0.27",
+      "description": "Create source-located relation candidates only from explicitly structured parser subclauses, preserving the original proposition",
+      "status": "implemented",
+      "inputs": [
+        "proposition_id"
+      ],
+      "outputs": [
+        "bounded clause candidates or explicit abstention"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.relation.learn_structures_v027",
+      "version": "0.27",
+      "description": "Compare multiple source-linked relation examples by grammar, argument roles, domain, conditions and candidate interpretation",
+      "status": "implemented",
+      "inputs": [
+        "proposition_ids"
+      ],
+      "outputs": [
+        "repeated relation-structure generalization candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "semantic.g2_to_g3",
+      "version": "1.0",
+      "description": "Build a source-linked phenomenon-model candidate from selected typed G2 relations; never imply completeness or real-world identity",
+      "status": "implemented",
+      "inputs": [
+        "knowledge_ids",
+        "label"
+      ],
+      "outputs": [
+        "G3 phenomenon structure candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "concept.characterize_from_evidence",
+      "version": "1.0",
+      "description": "Construct a source-linked definition characterization from a concept's stored semantic propositions, preserving candidate status and missing conditions",
+      "status": "implemented",
+      "inputs": [
+        "concept_id"
+      ],
+      "outputs": [
+        "definition candidates, supporting relations, and gaps"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "reasoning.explanatory_path.build",
+      "version": "0.27",
+      "description": "Select source-linked relations from an objective, construct candidate paths, test licensed compositions and persist their conditions and gaps",
+      "status": "implemented",
+      "inputs": [
+        "question",
+        "domain",
+        "source_id",
+        "use_memories"
+      ],
+      "outputs": [
+        "explanatory path candidate with selections, conditions, compositions, memory contributions and gaps"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "memory.type_registry.v027",
+      "version": "0.27",
+      "description": "Report the existing canonical native-memory type registry and adapt historical type labels without rewriting stored IDs",
+      "status": "implemented",
+      "inputs": [],
+      "outputs": [
+        "canonical memory type map, aliases, and actual persisted counts"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "reasoning.problem.solve",
+      "version": "0.27",
+      "description": "Resolve a question, persist its explanatory dependencies, optionally acquire only explicit policy-checked sources, then resume the same problem",
+      "status": "implemented",
+      "inputs": [
+        "question",
+        "allow_acquisition",
+        "acquisition_items"
+      ],
+      "outputs": [
+        "persisted problem, candidate path, open gaps, acquisition and resumed path"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "summary.explain_g3",
+      "version": "1.0",
+      "description": "Compose a provenance-linked explanation from a stored G3 structure and its G2 relations",
+      "status": "implemented",
+      "inputs": [
+        "structure_id"
+      ],
+      "outputs": [
+        "native explanation candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "knowledge.answer_composed",
+      "version": "1.0",
+      "description": "Compose a cautious response from source-linked G2 records and expose evidence and candidate status",
+      "status": "implemented",
+      "inputs": [
+        "question"
+      ],
+      "outputs": [
+        "composed candidate answer or abstention"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "method.execute_from_math_segment",
+      "version": "1.0",
+      "description": "Select and execute an allowlisted native symbolic operation from a persisted safe math segment, preserving source and conditions",
+      "status": "implemented",
+      "inputs": [
+        "expression_id",
+        "variable"
+      ],
+      "outputs": [
+        "method selection and persisted symbolic execution"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.frame.create",
+      "version": "1.0",
+      "description": "Create or recover a versioned temporal reference frame in the canonical UWG graph",
+      "status": "implemented",
+      "inputs": [
+        "name",
+        "kind",
+        "direction",
+        "calendar",
+        "unit",
+        "origin",
+        "reference_epoch",
+        "source_ids"
+      ],
+      "outputs": [
+        "temporal_frame"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.event.record",
+      "version": "1.0",
+      "description": "Persist a sourced world event or period with uncertainty and distinct knowledge-time fields",
+      "status": "implemented",
+      "inputs": [
+        "title",
+        "frame_id",
+        "start",
+        "end",
+        "uncertainty",
+        "entity_ids",
+        "source_ids"
+      ],
+      "outputs": [
+        "world_event or world_period",
+        "canonical temporal relations"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.compare",
+      "version": "1.0",
+      "description": "Compare temporal intervals only within the same canonical frame; otherwise return UNKNOWN",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "PRECEDES",
+        "FOLLOWS",
+        "SAME_INTERVAL",
+        "OVERLAP_OR_UNRESOLVED",
+        "UNKNOWN"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.relate",
+      "version": "1.0",
+      "description": "Persist a provenance-linked temporal-order or overlap candidate from compatible source-backed intervals without inferring causality",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id"
+      ],
+      "outputs": [
+        "candidate temporal relation or UNKNOWN"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.search",
+      "version": "1.0",
+      "description": "Retrieve sourced world events and periods inside a frame interval, including uncertainty overlap",
+      "status": "implemented",
+      "inputs": [
+        "frame_id",
+        "start",
+        "end",
+        "limit"
+      ],
+      "outputs": [
+        "world events and periods with source and epistemic time fields"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "timeline.import_ics_chart",
+      "version": "0.29",
+      "description": "Acquire and materialize the versioned CC BY 4.0 ICS chronostratigraphic RDF units and hierarchy in the shared UWG graph",
+      "status": "implemented",
+      "inputs": [
+        "explicit raw.githubusercontent.com allowlist"
+      ],
+      "outputs": [
+        "versioned source record",
+        "temporal frame",
+        "world periods",
+        "stratigraphic hierarchy relations"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "taxonomy.tree34.import_versioned",
+      "version": "1.0",
+      "description": "Import the pinned documentary Tree34 registry, definitions, image-transcription variant, categories and separate runtime-registry identities into the shared UWG graph",
+      "status": "implemented",
+      "inputs": [
+        "pinned local source bundle"
+      ],
+      "outputs": [
+        "versioned taxonomy registries",
+        "34 tree identities",
+        "8 categories",
+        "source-provenance relations"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "taxonomy.tree_membership.record",
+      "version": "1.0",
+      "description": "Record a provenance-backed, non-decisional membership between an existing UWG object and one versioned Tree34 identity; rejects uncalibrated weights",
+      "status": "implemented",
+      "inputs": [
+        "object_id",
+        "tree_id",
+        "justification",
+        "source_ids",
+        "membership_context"
+      ],
+      "outputs": [
+        "provenance-backed membership relation; no intensity"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "taxonomy.tree_membership.for_object",
+      "version": "1.0",
+      "description": "Retrieve the versioned Tree34 memberships recorded for one UWG object",
+      "status": "implemented",
+      "inputs": [
+        "object_id"
+      ],
+      "outputs": [
+        "memberships and provenance"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.model.register_v031",
+      "version": "0.31",
+      "description": "Construct a source-grounded scientific model with explicit equations, variables, coefficients, conditions, units and typed graph relations; never imply empirical validation",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "equations",
+        "variables",
+        "parameters",
+        "conditions"
+      ],
+      "outputs": [
+        "persisted model, equations, variables, parameters, conditions and relations"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.calculation.evaluate_v031",
+      "version": "0.31",
+      "description": "Evaluate a source-linked explicit expression from complete numeric inputs, separately recording calculation and optional Pint unit conversion",
+      "status": "implemented",
+      "inputs": [
+        "expression_id",
+        "values",
+        "output_unit",
+        "optional target_unit"
+      ],
+      "outputs": [
+        "computed result with provenance and explicit non-observation/non-simulation status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.observation.record_v031",
+      "version": "0.31",
+      "description": "Record only an explicitly source-located measured/reported observation; never infer observations from calculations or model parameters",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "locator",
+        "observation_type",
+        "attributes",
+        "conditions"
+      ],
+      "outputs": [
+        "typed observation with source locator and non-model activity status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.simulation.integrate_euler_v031",
+      "version": "0.31",
+      "description": "Integrate a single explicit source-grounded model derivative with bounded forward Euler steps and clearly separated synthetic simulation status",
+      "status": "implemented",
+      "inputs": [
+        "model_id",
+        "derivative_expression",
+        "state_variable",
+        "parameters",
+        "initial_value",
+        "time_step",
+        "start_time",
+        "end_time",
+        "units"
+      ],
+      "outputs": [
+        "persisted numerical trajectory distinct from observation, calculation and model definition"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "sources.cache.reuse_v032",
+      "version": "0.32",
+      "description": "Reuse a permitted, previously retrieved source and its graph links without a network request; report staleness and license boundary",
+      "status": "implemented",
+      "inputs": [
+        "source_id or uri",
+        "ttl_days"
+      ],
+      "outputs": [
+        "source reuse status, linked records, freshness and no-fetch receipt"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "representation.convert_v032",
+      "version": "0.32",
+      "description": "Convert bounded shared-graph records into compatible graph, adjacency, tabular, timeline, or scientific-bundle forms while retaining exact source snapshots and unknown fields",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "representation_type"
+      ],
+      "outputs": [
+        "persisted reversible knowledge representation with loss report"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "representation.reconstruct_v032",
+      "version": "0.32",
+      "description": "Reconstruct and hash-check the exact source snapshot retained by a persisted representation",
+      "status": "implemented",
+      "inputs": [
+        "representation_id"
+      ],
+      "outputs": [
+        "snapshot and exactness report"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "representation.compare_v032",
+      "version": "0.32",
+      "description": "Compare persisted source snapshots across representations without promoting structural agreement to semantic equivalence",
+      "status": "implemented",
+      "inputs": [
+        "left_representation_id",
+        "right_representation_id"
+      ],
+      "outputs": [
+        "record-level exact comparison and explicit unknown semantic status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "domain.schema.register_v032",
+      "version": "0.32",
+      "description": "Register a versioned open-domain schema with typed properties/relations and explicit preservation of unknown fields",
+      "status": "implemented",
+      "inputs": [
+        "domain",
+        "version",
+        "properties",
+        "relations"
+      ],
+      "outputs": [
+        "persisted versioned domain schema"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "domain.schema.extend_v032",
+      "version": "0.32",
+      "description": "Create a non-destructive versioned extension of an existing domain schema and preserve its predecessor",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "version",
+        "properties",
+        "relations",
+        "reason"
+      ],
+      "outputs": [
+        "new schema version and predecessor link"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "domain.schema.compare_v032",
+      "version": "0.32",
+      "description": "Compare declared schemas by typed fields and report differences without automatic mapping or merging",
+      "status": "implemented",
+      "inputs": [
+        "left_schema_id",
+        "right_schema_id"
+      ],
+      "outputs": [
+        "version-aware structural compatibility candidate"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "relations.compose_candidate_v032",
+      "version": "0.32",
+      "description": "Compose only an explicit connected relation path under a named, conditioned rule; output remains a candidate",
+      "status": "implemented",
+      "inputs": [
+        "relation_ids",
+        "predicate_sequence",
+        "composition_rule_id",
+        "output_predicate",
+        "conditions"
+      ],
+      "outputs": [
+        "provenance-linked candidate relation"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "spatial.bounds.compare_v032",
+      "version": "0.32",
+      "description": "Compare explicit axis-aligned bounds only within an identical declared frame; keep geographic meaning and metric distance unknown",
+      "status": "implemented",
+      "inputs": [
+        "left_id",
+        "right_id",
+        "left_bounds",
+        "right_bounds",
+        "left_frame",
+        "right_frame",
+        "axes"
+      ],
+      "outputs": [
+        "computed frame-relative topology or explicit UNKNOWN"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "multimodal.science_chain_v032",
+      "version": "0.32",
+      "description": "Connect explicitly identified visual, object, concept, phenomenon, spatial and scientific-model records while preserving missing knowledge as UNKNOWN",
+      "status": "implemented",
+      "inputs": [
+        "visual_record_id",
+        "object_id",
+        "concept_id",
+        "phenomenon_id",
+        "spatial_context_id",
+        "scientific_model_id",
+        "explicit_links"
+      ],
+      "outputs": [
+        "persisted multimodal chain with unknown stages and evidence-bound candidate links"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.model.readiness_v032",
+      "version": "0.32",
+      "description": "Check model equations, symbols, units, conditions, source and parse gaps before calculation without executing or validating the model",
+      "status": "implemented",
+      "inputs": [
+        "model_id"
+      ],
+      "outputs": [
+        "persisted readiness report with unresolved requirements"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "scientific.result.compare_observation_v032",
+      "version": "0.32",
+      "description": "Compare a stored calculation with a separately stored numeric observation using Pint-compatible units and retain UNKNOWN temporal/condition alignment",
+      "status": "implemented",
+      "inputs": [
+        "calculation_id",
+        "observation_id"
+      ],
+      "outputs": [
+        "persisted unit-normalized residual and epistemic comparison status"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "revision.impact.discover_v032",
+      "version": "0.32",
+      "description": "Map bounded graph dependencies that may be affected by a revision without applying changes or propagating them automatically",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "max_depth"
+      ],
+      "outputs": [
+        "persisted candidate impact map and untouched-record declaration"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "patrimony.exact_duplicates.assess_v032",
+      "version": "0.32",
+      "description": "Find byte-structure-equivalent persisted records in an explicit bounded set without deletion, merging, or semantic similarity claims",
+      "status": "implemented",
+      "inputs": [
+        "record_ids"
+      ],
+      "outputs": [
+        "hash-backed exact duplicate candidates"
+      ],
+      "classification": "preserved_existing"
+    },
+    {
+      "name": "source.format.detect_v033",
+      "version": "0.33",
+      "description": "Detect a supplied resource format using content markers, media type and suffix; return competing signals.",
+      "status": "implemented",
+      "inputs": [
+        "content",
+        "filename?",
+        "media_type?"
+      ],
+      "outputs": [
+        "format candidates and detection basis"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.json.decode_v033",
+      "version": "0.33",
+      "description": "Decode bounded JSON and report the produced root type and parse location on failure.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "byte_limit?"
+      ],
+      "outputs": [
+        "decoded structured value"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.csv.decode_v033",
+      "version": "0.33",
+      "description": "Parse CSV or TSV while preserving column names, row order and cell strings.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "delimiter?"
+      ],
+      "outputs": [
+        "headers",
+        "rows",
+        "malformed row report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.xml.decode_v033",
+      "version": "0.33",
+      "description": "Parse XML into a namespace-aware tree and reject DTD/entity declarations.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "byte_limit?"
+      ],
+      "outputs": [
+        "tree",
+        "namespaces",
+        "element paths"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.jsonl.decode_v033",
+      "version": "0.33",
+      "description": "Decode JSON Lines independently by line and retain line-indexed failures.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "records and invalid line numbers"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.fields.discover_v033",
+      "version": "0.33",
+      "description": "Enumerate observed nested paths and value-type distributions in structured records.",
+      "status": "implemented",
+      "inputs": [
+        "records"
+      ],
+      "outputs": [
+        "field path profile"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.schema.infer_v033",
+      "version": "0.33",
+      "description": "Infer a candidate field schema from records without assigning undocumented meanings.",
+      "status": "implemented",
+      "inputs": [
+        "records"
+      ],
+      "outputs": [
+        "candidate schema with observed coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.schema.map_v033",
+      "version": "0.33",
+      "description": "Apply an explicit source-to-target field map and preserve unmapped source fields.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "mapping"
+      ],
+      "outputs": [
+        "mapped record and unmapped fields"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.schema.validate_v033",
+      "version": "0.33",
+      "description": "Validate records against declared required fields and types.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "schema"
+      ],
+      "outputs": [
+        "per-record violations and validity"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.records.page_v033",
+      "version": "0.33",
+      "description": "Page an ordered record array with a stable numeric cursor and bounded page size.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "offset",
+        "limit"
+      ],
+      "outputs": [
+        "page",
+        "next offset",
+        "completion"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.snapshots.diff_v033",
+      "version": "0.33",
+      "description": "Compare two acquired structured snapshots by stable record key and field path.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right",
+        "key_field"
+      ],
+      "outputs": [
+        "added",
+        "removed and changed records"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.records.duplicates_v033",
+      "version": "0.33",
+      "description": "Group exact duplicate structured rows by canonical content hash.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "key_fields?"
+      ],
+      "outputs": [
+        "exact duplicate groups only"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.access.qualify_v033",
+      "version": "0.33",
+      "description": "Separate documented access conditions, internal reuse and redistribution permissions.",
+      "status": "implemented",
+      "inputs": [
+        "source metadata"
+      ],
+      "outputs": [
+        "permission dimensions with unknowns"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.cache.search_v033",
+      "version": "0.33",
+      "description": "Search persisted source metadata by token overlap and optional domain without network access.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "domain?",
+        "limit?"
+      ],
+      "outputs": [
+        "ranked cached source records"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.versions.compare_v033",
+      "version": "0.33",
+      "description": "Compare acquired source versions and identify changed metadata/content digests.",
+      "status": "implemented",
+      "inputs": [
+        "source_ids"
+      ],
+      "outputs": [
+        "ordered version chain and differences"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.interpretation.coverage_v033",
+      "version": "0.33",
+      "description": "Summarize persisted source interpretation coverage and unresolved technical paths.",
+      "status": "implemented",
+      "inputs": [
+        "source_id"
+      ],
+      "outputs": [
+        "coverage counts and unresolved paths"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "source.structured.consume_v033",
+      "version": "0.33",
+      "description": "Detect, parse and profile a supplied structured resource in one bounded pipeline without fetching or asserting domain meaning.",
+      "status": "implemented",
+      "inputs": [
+        "content",
+        "filename?",
+        "media_type?"
+      ],
+      "outputs": [
+        "format",
+        "parsed records",
+        "candidate schema and parse status"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.type.register_v033",
+      "version": "0.33",
+      "description": "Register a versioned domain record type with required and optional properties.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "properties"
+      ],
+      "outputs": [
+        "persisted type contract"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.record.validate_v033",
+      "version": "0.33",
+      "description": "Validate an instance against a declared domain type, retaining unrecognized values.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "record"
+      ],
+      "outputs": [
+        "errors",
+        "unknown fields",
+        "validity"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.constraint.evaluate_v033",
+      "version": "0.33",
+      "description": "Evaluate a bounded declarative constraint vocabulary over an instance.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "constraints"
+      ],
+      "outputs": [
+        "constraint outcomes without code execution"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.membership.propose_v033",
+      "version": "0.33",
+      "description": "Propose simultaneous domain memberships from explicit evidence or declared record context.",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "domain_ids"
+      ],
+      "outputs": [
+        "candidate memberships and missing evidence"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.membership.list_v033",
+      "version": "0.33",
+      "description": "List persisted explicit domain memberships for a graph record.",
+      "status": "implemented",
+      "inputs": [
+        "record_id"
+      ],
+      "outputs": [
+        "membership records"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.unknown_fields.list_v033",
+      "version": "0.33",
+      "description": "Identify fields that a declared domain schema does not interpret.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "schema"
+      ],
+      "outputs": [
+        "unknown field paths preserved"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.schema.compatibility_v033",
+      "version": "0.33",
+      "description": "Compare type, property and relation contracts across versioned schemas.",
+      "status": "implemented",
+      "inputs": [
+        "schema_ids"
+      ],
+      "outputs": [
+        "compatible",
+        "conditional and incompatible paths"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.schema.requirements_v033",
+      "version": "0.33",
+      "description": "Compute required property coverage for a domain schema instance.",
+      "status": "implemented",
+      "inputs": [
+        "schema",
+        "record"
+      ],
+      "outputs": [
+        "satisfied and missing requirements"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.relation.validate_v033",
+      "version": "0.33",
+      "description": "Check relation endpoints and declared relation target constraints.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "relation_name",
+        "subject",
+        "object"
+      ],
+      "outputs": [
+        "validation status and violations"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.record.project_v033",
+      "version": "0.33",
+      "description": "Project a record into the union of explicitly declared domain views without merging meanings.",
+      "status": "implemented",
+      "inputs": [
+        "record_id",
+        "schema_ids"
+      ],
+      "outputs": [
+        "per-domain views and uncovered fields"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.headings.extract_v033",
+      "version": "0.33",
+      "description": "Extract Markdown heading spans and nesting while preserving source character offsets.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "heading tree with source spans"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.sections.segment_v033",
+      "version": "0.33",
+      "description": "Segment text by supplied section spans or extracted headings, retaining unassigned text.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "sections?"
+      ],
+      "outputs": [
+        "segments and coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.sections.hierarchy_v033",
+      "version": "0.33",
+      "description": "Validate section parentage and produce an ordered section tree.",
+      "status": "implemented",
+      "inputs": [
+        "sections"
+      ],
+      "outputs": [
+        "hierarchy and orphan report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.crossrefs.extract_v033",
+      "version": "0.33",
+      "description": "Extract explicit internal section and figure references from supplied text.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "known_ids?"
+      ],
+      "outputs": [
+        "resolved and unresolved cross references"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.citations.extract_v033",
+      "version": "0.33",
+      "description": "Extract citation-shaped references without treating them as verified bibliographic records.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "citation strings and source spans"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.tables.extract_v033",
+      "version": "0.33",
+      "description": "Extract simple Markdown tables into rectangular rows and report ragged rows.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "tables with source spans"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.equations.locate_v033",
+      "version": "0.33",
+      "description": "Locate delimited math expressions and record their exact text spans.",
+      "status": "implemented",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "equation spans",
+        "not evaluated results"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.dependencies.infer_v033",
+      "version": "0.33",
+      "description": "Build candidate concept dependencies from explicit prerequisite phrases and supplied concept IDs.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "concept map"
+      ],
+      "outputs": [
+        "source-linked candidate dependencies"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.summary.multiscale_v033",
+      "version": "0.33",
+      "description": "Build extractive summaries at requested granularities from supplied segments.",
+      "status": "implemented",
+      "inputs": [
+        "segments",
+        "levels"
+      ],
+      "outputs": [
+        "referenced summaries and coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.scope.report_v033",
+      "version": "0.33",
+      "description": "Report which source spans were processed, skipped or truncated.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "processed_spans"
+      ],
+      "outputs": [
+        "auditable coverage report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.concept.reverse_search_v033",
+      "version": "0.33",
+      "description": "Search persisted document segments by concept ID or explicit term and return source spans.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "limit?"
+      ],
+      "outputs": [
+        "matching segments and provenance"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.comprehend.source_v033",
+      "version": "0.33",
+      "description": "Run the existing source-linked segmentation and comprehension consumers on authorized transient content.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "typed fragments",
+        "source-linked concepts/propositions and coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.comprehend.sections_v033",
+      "version": "0.33",
+      "description": "Segment a retrieved document and run source-linked comprehension per section with separate coverage.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "per-section candidate results and coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "document.citations.resolve_cached_v033",
+      "version": "0.33",
+      "description": "Resolve extracted citation candidates against persisted source metadata by exact title/year tokens.",
+      "status": "implemented",
+      "inputs": [
+        "text",
+        "limit?"
+      ],
+      "outputs": [
+        "resolved candidates and unresolved citations"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.definition.validate_v033",
+      "version": "0.33",
+      "description": "Assess whether a definition record contains scoped meaning, properties, conditions and provenance.",
+      "status": "implemented",
+      "inputs": [
+        "definition"
+      ],
+      "outputs": [
+        "field coverage and missing elements"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.properties.classify_v033",
+      "version": "0.33",
+      "description": "Classify explicitly supplied concept properties by declared roles; unknown roles remain unclassified.",
+      "status": "implemented",
+      "inputs": [
+        "properties"
+      ],
+      "outputs": [
+        "role-grouped properties"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.requirements.check_v033",
+      "version": "0.33",
+      "description": "Evaluate declared necessary properties against a contextual instance.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "instance"
+      ],
+      "outputs": [
+        "necessary property outcomes"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.constituents.compare_v033",
+      "version": "0.33",
+      "description": "Compare explicit constituent lists while distinguishing order, identity and missing data.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "shared and differing constituents"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.context.partition_v033",
+      "version": "0.33",
+      "description": "Partition definitions by domain, time, language and reference frame without merging them.",
+      "status": "implemented",
+      "inputs": [
+        "definitions"
+      ],
+      "outputs": [
+        "context groups and conflicts"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.homonyms.group_v033",
+      "version": "0.33",
+      "description": "Group records with equal labels but report context and definition divergence.",
+      "status": "implemented",
+      "inputs": [
+        "concept_ids"
+      ],
+      "outputs": [
+        "homonym candidates"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.senses.enumerate_v033",
+      "version": "0.33",
+      "description": "Enumerate persisted contextual definitions as distinct senses for a concept label.",
+      "status": "implemented",
+      "inputs": [
+        "concept_ids"
+      ],
+      "outputs": [
+        "sense set with provenance"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.generalization.compare_v033",
+      "version": "0.33",
+      "description": "Check explicit property inclusion for a directional generalization candidate.",
+      "status": "implemented",
+      "inputs": [
+        "specific",
+        "general"
+      ],
+      "outputs": [
+        "candidate direction and counterconditions"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.specialization.propose_v033",
+      "version": "0.33",
+      "description": "Construct a specialization candidate by adding explicitly declared distinguishing conditions.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "conditions"
+      ],
+      "outputs": [
+        "candidate definition delta"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.definition.diff_v033",
+      "version": "0.33",
+      "description": "Compute path-level changes between two definitions.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "added",
+        "removed and changed fields"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.dependencies.closure_v033",
+      "version": "0.33",
+      "description": "Traverse explicit concept dependency relations with cycle-safe bounded closure.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id",
+        "depth?"
+      ],
+      "outputs": [
+        "dependency graph and unresolved edges"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.examples.coverage_v033",
+      "version": "0.33",
+      "description": "Compare examples and counterexamples against declared defining properties.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "examples"
+      ],
+      "outputs": [
+        "property coverage and unassessed examples"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.counterexample.assess_v033",
+      "version": "0.33",
+      "description": "Identify which explicitly declared defining conditions a counterexample violates.",
+      "status": "implemented",
+      "inputs": [
+        "concept",
+        "case"
+      ],
+      "outputs": [
+        "condition-level conflict report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.definition.revise_candidate_v033",
+      "version": "0.33",
+      "description": "Create an append-only definition revision linked to its previous version and evidence.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id",
+        "changes",
+        "evidence_ids"
+      ],
+      "outputs": [
+        "persisted revision candidate"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.characterize.persisted_v033",
+      "version": "0.33",
+      "description": "Run the existing evidence-backed concept characterization and return its open dimensions.",
+      "status": "implemented",
+      "inputs": [
+        "concept_id"
+      ],
+      "outputs": [
+        "native characterization result"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "concept.extract.from_source_v033",
+      "version": "0.33",
+      "description": "Extract source-linked concept candidates by invoking UWG comprehension on retrieved transient text.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "created concept/proposition candidate IDs and source coverage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.record.validate_v033",
+      "version": "0.33",
+      "description": "Validate relation endpoints, predicate, epistemic status and provenance fields.",
+      "status": "implemented",
+      "inputs": [
+        "relation"
+      ],
+      "outputs": [
+        "field validation report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.inverse.view_v033",
+      "version": "0.33",
+      "description": "Return the inverse traversal view of a directed edge without asserting a reciprocal world relation.",
+      "status": "implemented",
+      "inputs": [
+        "relation_id"
+      ],
+      "outputs": [
+        "navigation view with direction preserved"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.adjacency.build_v033",
+      "version": "0.33",
+      "description": "Build a bounded adjacency index with direction and predicate preserved.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids"
+      ],
+      "outputs": [
+        "directed adjacency index"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.path.search_v033",
+      "version": "0.33",
+      "description": "Search shortest bounded directed paths using persisted edges and an optional predicate allowlist.",
+      "status": "implemented",
+      "inputs": [
+        "source_id",
+        "target_id",
+        "depth?"
+      ],
+      "outputs": [
+        "paths with edge IDs"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.path.reverse_search_v033",
+      "version": "0.33",
+      "description": "Search directed paths ending at a target, preserving original edge orientation.",
+      "status": "implemented",
+      "inputs": [
+        "target_id",
+        "depth?"
+      ],
+      "outputs": [
+        "incoming paths"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.compatibility.evaluate_v033",
+      "version": "0.33",
+      "description": "Compare relation declarations for endpoint and condition compatibility.",
+      "status": "implemented",
+      "inputs": [
+        "relations"
+      ],
+      "outputs": [
+        "compatible pairs and conditions"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.compose.execute_v033",
+      "version": "0.33",
+      "description": "Execute an explicitly permitted two-edge composition rule and persist only a candidate relation.",
+      "status": "implemented",
+      "inputs": [
+        "edge_ids",
+        "rule"
+      ],
+      "outputs": [
+        "composed candidate with lineage"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.conditions.evaluate_v033",
+      "version": "0.33",
+      "description": "Compare relation preconditions against an explicit context using exact declared values.",
+      "status": "implemented",
+      "inputs": [
+        "relation",
+        "context"
+      ],
+      "outputs": [
+        "satisfied",
+        "missing and conflicting conditions"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.temporal.order_v033",
+      "version": "0.33",
+      "description": "Order records only when their explicit temporal intervals are comparable.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "temporal relation or UNKNOWN"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.part_whole.validate_v033",
+      "version": "0.33",
+      "description": "Check explicit part-whole declarations for self-loops and contradictory containment paths.",
+      "status": "implemented",
+      "inputs": [
+        "edges"
+      ],
+      "outputs": [
+        "validation findings without edge deletion"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.reciprocity.assess_v033",
+      "version": "0.33",
+      "description": "Assess whether a reverse edge is explicitly present and classify reciprocal evidence.",
+      "status": "implemented",
+      "inputs": [
+        "relation_id"
+      ],
+      "outputs": [
+        "reverse-edge status",
+        "no inferred symmetry"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.cycles.classify_v033",
+      "version": "0.33",
+      "description": "Find bounded directed cycles and classify them as graph structure without treating them as errors.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "depth?"
+      ],
+      "outputs": [
+        "cycle paths and predicates"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.invariants.compare_v033",
+      "version": "0.33",
+      "description": "Compare edge-label and degree invariants of two supplied subgraphs.",
+      "status": "implemented",
+      "inputs": [
+        "left_ids",
+        "right_ids"
+      ],
+      "outputs": [
+        "structural invariant comparison"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.evidence.qualify_v033",
+      "version": "0.33",
+      "description": "Resolve evidence and provenance references for a relation and report missing references.",
+      "status": "implemented",
+      "inputs": [
+        "relation"
+      ],
+      "outputs": [
+        "evidence qualification report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "relation.extract.from_source_v033",
+      "version": "0.33",
+      "description": "Extract source-linked relation candidates through the existing comprehension consumer and return their graph relations.",
+      "status": "implemented",
+      "inputs": [
+        "retrieved source_id",
+        "text",
+        "domain?"
+      ],
+      "outputs": [
+        "relation candidate IDs and provenance"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.state.validate_v033",
+      "version": "0.33",
+      "description": "Validate a state representation has typed variables, context and temporal role fields.",
+      "status": "implemented",
+      "inputs": [
+        "state"
+      ],
+      "outputs": [
+        "state completeness report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.state.compare_v033",
+      "version": "0.33",
+      "description": "Compare two states across shared variables while retaining unit and context mismatches.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "shared and non-comparable variables"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.state.delta.compute_v033",
+      "version": "0.33",
+      "description": "Compute a variable-level delta between compatible state records.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "typed state delta"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.transition.validate_v033",
+      "version": "0.33",
+      "description": "Check transition source/target state references, conditions and declared transformation.",
+      "status": "implemented",
+      "inputs": [
+        "transition"
+      ],
+      "outputs": [
+        "transition validation"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.transition.project_v033",
+      "version": "0.33",
+      "description": "Apply explicitly supplied assignments to a copied state and report untouched variables.",
+      "status": "implemented",
+      "inputs": [
+        "state",
+        "assignments",
+        "conditions"
+      ],
+      "outputs": [
+        "projected state",
+        "no observation claim"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.phenomenon.decompose_v033",
+      "version": "0.33",
+      "description": "Decompose a phenomenon using supplied component and interaction records and validate references.",
+      "status": "implemented",
+      "inputs": [
+        "phenomenon_id",
+        "components"
+      ],
+      "outputs": [
+        "component graph with unresolved references"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.system.compose_v033",
+      "version": "0.33",
+      "description": "Compose referenced subsystems and their declared interfaces into a system projection.",
+      "status": "implemented",
+      "inputs": [
+        "subsystem_ids"
+      ],
+      "outputs": [
+        "system representation and unconnected ports"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.system.interfaces.compare_v033",
+      "version": "0.33",
+      "description": "Compare declared input/output ports between systems without inferring physical compatibility.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "matching and incompatible ports"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.interaction.record_v033",
+      "version": "0.33",
+      "description": "Record a sourced or candidate interaction with participants, roles and conditions.",
+      "status": "implemented",
+      "inputs": [
+        "participants",
+        "interaction",
+        "evidence?"
+      ],
+      "outputs": [
+        "persisted interaction record"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.feedback.classify_v033",
+      "version": "0.33",
+      "description": "Classify a feedback loop from explicitly directed influence edges and mark loop closure.",
+      "status": "implemented",
+      "inputs": [
+        "edge_ids"
+      ],
+      "outputs": [
+        "feedback topology classification"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.observation.attach_state_v033",
+      "version": "0.33",
+      "description": "Link an existing observation to an explicit state and retain measurement context.",
+      "status": "implemented",
+      "inputs": [
+        "observation_id",
+        "state_id"
+      ],
+      "outputs": [
+        "sourced attachment relation"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.object.describe_v033",
+      "version": "0.33",
+      "description": "Build a typed world-object view from a persisted record and its direct relations.",
+      "status": "implemented",
+      "inputs": [
+        "record_id"
+      ],
+      "outputs": [
+        "object",
+        "properties and relation view"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.properties.compare_v033",
+      "version": "0.33",
+      "description": "Compare typed property values with exact unit and context compatibility checks.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right",
+        "property_paths"
+      ],
+      "outputs": [
+        "comparable and unresolved property values"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.state.from_observation_v033",
+      "version": "0.33",
+      "description": "Construct a measured state from fields explicitly present in an existing observation record.",
+      "status": "implemented",
+      "inputs": [
+        "observation_id",
+        "frame_id?"
+      ],
+      "outputs": [
+        "persisted state with measurement provenance and no inferred variables"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "world.transition.from_states_v033",
+      "version": "0.33",
+      "description": "Compute and persist a descriptive transition candidate from two compatible persisted states.",
+      "status": "implemented",
+      "inputs": [
+        "source_state_id",
+        "target_state_id"
+      ],
+      "outputs": [
+        "variable deltas",
+        "unmet conditions and non-causal transition status"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.fields.project_v033",
+      "version": "0.33",
+      "description": "Create a selected-field projection and record omitted fields as information loss.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "field_paths"
+      ],
+      "outputs": [
+        "projected record and loss list"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.edges.reify_v033",
+      "version": "0.33",
+      "description": "Convert directed edge records into first-class relation rows with endpoint roles.",
+      "status": "implemented",
+      "inputs": [
+        "edges"
+      ],
+      "outputs": [
+        "reified relation nodes"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.loss.assess_v033",
+      "version": "0.33",
+      "description": "Compare a source and transformed representation by field-path coverage.",
+      "status": "implemented",
+      "inputs": [
+        "source",
+        "transformed"
+      ],
+      "outputs": [
+        "retained",
+        "changed and lost paths"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.transforms.compose_v033",
+      "version": "0.33",
+      "description": "Execute a sequence of declared field mappings over a record and detect mapping conflicts.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "transformations"
+      ],
+      "outputs": [
+        "transformed record and conflict report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.transforms.compare_v033",
+      "version": "0.33",
+      "description": "Compare two transformations by input, output, mapping and declared invariants.",
+      "status": "implemented",
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "structural compatibility report"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.expand.references_v033",
+      "version": "0.33",
+      "description": "Expand explicit reference fields from persisted graph records with a strict depth and record budget.",
+      "status": "implemented",
+      "inputs": [
+        "record",
+        "reference_paths",
+        "depth?"
+      ],
+      "outputs": [
+        "expanded graph with unresolved references"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.records.filter_v033",
+      "version": "0.33",
+      "description": "Filter records by exact typed field predicates and return included/excluded IDs.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "predicates"
+      ],
+      "outputs": [
+        "filtered set and predicate outcomes"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "representation.jsonld.project_v033",
+      "version": "0.33",
+      "description": "Project records into JSON-LD using caller-declared context terms and preserve unmapped properties.",
+      "status": "implemented",
+      "inputs": [
+        "records",
+        "context"
+      ],
+      "outputs": [
+        "JSON-LD projection",
+        "semantic completeness unknown"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "paths.reuse.find_v033",
+      "version": "0.33",
+      "description": "Find stored research paths linked to a source, concept or question without executing them.",
+      "status": "implemented",
+      "inputs": [
+        "query",
+        "target_id?"
+      ],
+      "outputs": [
+        "ranked path records and requirements"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "paths.coverage.assess_v033",
+      "version": "0.33",
+      "description": "Assess whether a stored path has source, operation, outcome and verification references.",
+      "status": "implemented",
+      "inputs": [
+        "path_id"
+      ],
+      "outputs": [
+        "path coverage and missing steps"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "patrimony.bundle.build_v033",
+      "version": "0.33",
+      "description": "Build a bounded reusable bundle of records and their exact graph dependencies.",
+      "status": "implemented",
+      "inputs": [
+        "record_ids",
+        "depth?"
+      ],
+      "outputs": [
+        "bundle with external references"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "patrimony.bundle.restore_v033",
+      "version": "0.33",
+      "description": "Restore bundle records only when absent and verify content hashes before persistence.",
+      "status": "implemented",
+      "inputs": [
+        "bundle"
+      ],
+      "outputs": [
+        "restored",
+        "already present and conflict IDs"
+      ],
+      "classification": "new_v033"
+    },
+    {
+      "name": "domain.record.ingest_v033",
+      "version": "0.33",
+      "description": "Validate and persist an instance with its declared schema version while retaining all unknown fields.",
+      "status": "implemented",
+      "inputs": [
+        "schema_id",
+        "type_name",
+        "record"
+      ],
+      "outputs": [
+        "persisted domain instance or validation refusal"
+      ],
+      "classification": "new_v033"
+    }
+  ],
+  "module_function_class_census": {
+    "discovered_source_modules": 63,
+    "importable_modules": 62,
+    "module_level_functions": 343,
+    "all_function_and_async_definitions": 904,
+    "class_definitions": 98,
+    "module_level_runtime_classes": 113,
+    "async_function_definitions": 0,
+    "module_import_failures": [
+      {
+        "module": "worldgraph._donor_grammar.clause_scope",
+        "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+      },
+      {
+        "module": "worldgraph._donor_grammar.occurrence_projection",
+        "error": "ModuleNotFoundError: No module named 'brody'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "classification": "live_https_read_only_public_sources",
+  "consulted_at": "2026-12-01T14:03:57.507644+00:00",
+  "runtime_status": "ok",
+  "sources": [
+    {
+      "id": "69e924f9-e8b3-5339-a633-86dd02b862cc",
+      "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+      "title": "CODATA Value:    speed of light in vacuum",
+      "status": "retrieved",
+      "provider": "NIST CODATA",
+      "author": "",
+      "independence_group": "nist-codata",
+      "source_role": "primary",
+      "published_at": "",
+      "retrieved_at": "2026-12-01T14:03:55.288056+00:00",
+      "content_hash": "afeebf6136316b8f4fc97125fe45e819f5b0d9a0f28798fad2901425068a60a2",
+      "access_conditions": {
+        "mode": "read_only",
+        "authentication": "none",
+        "retained_original": false,
+        "allowlist_host": "physics.nist.gov",
+        "access_method": "https_get",
+        "requests_per_minute": 30,
+        "source_policy": {
+          "license": "Public institutional reference; item-level reuse terms not assessed",
+          "terms_url": null,
+          "attribution": null,
+          "provider": "NIST CODATA",
+          "independence_group": "nist-codata",
+          "source_role": "primary",
+          "parent_source_uris": []
+        }
+      },
+      "source_policy": {
+        "license": "Public institutional reference; item-level reuse terms not assessed",
+        "terms_url": null,
+        "attribution": null,
+        "provider": "NIST CODATA",
+        "independence_group": "nist-codata",
+        "source_role": "primary",
+        "parent_source_uris": []
+      }
+    },
+    {
+      "id": "a19f469d-7a25-57b0-8310-51a72ce76e49",
+      "uri": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "title": "Defining constants - BIPM",
+      "status": "retrieved",
+      "provider": "BIPM",
+      "author": "",
+      "independence_group": "bipm-si",
+      "source_role": "primary",
+      "published_at": "",
+      "retrieved_at": "2026-12-01T14:03:55.750360+00:00",
+      "content_hash": "36ef78ff7222991f294600f3002c4e66944338df3fab539b7e08ac746abb6266",
+      "access_conditions": {
+        "mode": "read_only",
+        "authentication": "none",
+        "retained_original": false,
+        "allowlist_host": "www.bipm.org",
+        "access_method": "https_get",
+        "requests_per_minute": 30,
+        "source_policy": {
+          "license": "Public institutional reference; item-level reuse terms not assessed",
+          "terms_url": null,
+          "attribution": null,
+          "provider": "BIPM",
+          "independence_group": "bipm-si",
+          "source_role": "primary",
+          "parent_source_uris": []
+        }
+      },
+      "source_policy": {
+        "license": "Public institutional reference; item-level reuse terms not assessed",
+        "terms_url": null,
+        "attribution": null,
+        "provider": "BIPM",
+        "independence_group": "bipm-si",
+        "source_role": "primary",
+        "parent_source_uris": []
+      }
+    },
+    {
+      "id": "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+      "uri": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "title": "Earth Fact Sheet",
+      "status": "retrieved",
+      "provider": "NASA NSSDC",
+      "author": "",
+      "independence_group": "nasa-nssdc",
+      "source_role": "primary",
+      "published_at": "",
+      "retrieved_at": "2026-12-01T14:03:56.786822+00:00",
+      "content_hash": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef",
+      "access_conditions": {
+        "mode": "read_only",
+        "authentication": "none",
+        "retained_original": false,
+        "allowlist_host": "nssdc.gsfc.nasa.gov",
+        "access_method": "https_get",
+        "requests_per_minute": 30,
+        "source_policy": {
+          "license": "Public institutional reference; item-level reuse terms not assessed",
+          "terms_url": null,
+          "attribution": null,
+          "provider": "NASA NSSDC",
+          "independence_group": "nasa-nssdc",
+          "source_role": "primary",
+          "parent_source_uris": []
+        }
+      },
+      "source_policy": {
+        "license": "Public institutional reference; item-level reuse terms not assessed",
+        "terms_url": null,
+        "attribution": null,
+        "provider": "NASA NSSDC",
+        "independence_group": "nasa-nssdc",
+        "source_role": "primary",
+        "parent_source_uris": []
+      }
+    },
+    {
+      "id": "b9965200-a47d-5db7-8bbd-238391782350",
+      "uri": "https://ghsc.code-pages.usgs.gov/nshmp/nshmp-lib/gov/usgs/earthquake/nshmp/geo/Coordinates.html",
+      "title": "Coordinates (nshmp-lib)",
+      "status": "retrieved",
+      "provider": "USGS NSHMP",
+      "author": "",
+      "independence_group": "usgs-nshmp",
+      "source_role": "primary",
+      "published_at": "",
+      "retrieved_at": "2026-12-01T14:03:57.322916+00:00",
+      "content_hash": "be2e124fe8b7c0425a05534d1e938941fac816f1de014a48b68bb147b2da2d99",
+      "access_conditions": {
+        "mode": "read_only",
+        "authentication": "none",
+        "retained_original": false,
+        "allowlist_host": "ghsc.code-pages.usgs.gov",
+        "access_method": "https_get",
+        "requests_per_minute": 30,
+        "source_policy": {
+          "license": "Public institutional reference; item-level reuse terms not assessed",
+          "terms_url": null,
+          "attribution": null,
+          "provider": "USGS NSHMP",
+          "independence_group": "usgs-nshmp",
+          "source_role": "primary",
+          "parent_source_uris": []
+        }
+      },
+      "source_policy": {
+        "license": "Public institutional reference; item-level reuse terms not assessed",
+        "terms_url": null,
+        "attribution": null,
+        "provider": "USGS NSHMP",
+        "independence_group": "usgs-nshmp",
+        "source_role": "primary",
+        "parent_source_uris": []
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "id": "2034791e-9f2f-5ae3-8dbb-7e1a1ba71daa",
+      "subject": "speed of light in vacuum",
+      "canonical_subject_candidate": "speed_of_light_in_vacuum",
+      "predicate": "speed",
+      "value": 299792458.0,
+      "original_unit": "m s\n-1",
+      "normalized": {
+        "status": "normalized",
+        "original_value": 299792458.0,
+        "original_unit": "m s\n-1",
+        "normalized_value": 299792458.0,
+        "normalized_unit": "m/s",
+        "dimension": "speed",
+        "conversion": {
+          "factor": 1.0,
+          "offset": 0.0,
+          "basis": "SI affine conversion"
+        }
+      },
+      "context": {
+        "extraction": "explicit_measurement_phrase",
+        "canonical_property_candidate": "speed",
+        "raw_content_retained": false,
+        "reference_frame": "vacuum"
+      },
+      "conditions": [],
+      "excerpt": "ertainty\nhome page\nspeed of light in vacuum\nNumerical value\n299 792 458  \t m s\n-1\nStandard uncertainty\n(exact)\nRelative standard uncertainty\n(exact)\nConcise form",
+      "source_ids": [
+        "69e924f9-e8b3-5339-a633-86dd02b862cc"
+      ],
+      "evidence_ids": [
+        "5ebd30ec-1d17-5f16-9eeb-b36b0c13db93"
+      ],
+      "location": {
+        "source_id": "69e924f9-e8b3-5339-a633-86dd02b862cc",
+        "locator": "sentence:1"
+      }
+    },
+    {
+      "id": "4ca7eb76-ce2e-5082-8153-e9b7277ef395",
+      "subject": "speed of light in vacuum",
+      "canonical_subject_candidate": "speed_of_light_in_vacuum",
+      "predicate": "speed",
+      "value": 299792458.0,
+      "original_unit": "m s\n–1",
+      "normalized": {
+        "status": "normalized",
+        "original_value": 299792458.0,
+        "original_unit": "m s\n–1",
+        "normalized_value": 299792458.0,
+        "normalized_unit": "m/s",
+        "dimension": "speed",
+        "conversion": {
+          "factor": 1.0,
+          "offset": 0.0,
+          "basis": "SI affine conversion"
+        }
+      },
+      "context": {
+        "extraction": "explicit_measurement_phrase",
+        "canonical_property_candidate": "speed",
+        "raw_content_retained": false,
+        "reference_frame": "vacuum"
+      },
+      "conditions": [],
+      "excerpt": "fining constant\nNumerical value\nUnit\nΔν\nCs\n9 192 631 770\nHz\nc\n299 792 458\nm s\n–1\nh\n6.626 070 15 x 10\n–34\nJ s\ne\n1.602 176 634 x 10\n–19\nC\nk\n1.380 649 x 10\n–23\nJ K",
+      "source_ids": [
+        "a19f469d-7a25-57b0-8310-51a72ce76e49"
+      ],
+      "evidence_ids": [
+        "60fb67e6-40ce-561e-85c6-5fd44b79a008"
+      ],
+      "location": {
+        "source_id": "a19f469d-7a25-57b0-8310-51a72ce76e49",
+        "locator": "source:constant-table"
+      }
+    },
+    {
+      "id": "91098c89-f67d-5d4b-9bf8-b82f17417725",
+      "subject": "Earth",
+      "canonical_subject_candidate": "earth",
+      "predicate": "radius",
+      "value": 6378.137,
+      "original_unit": "km",
+      "normalized": {
+        "status": "normalized",
+        "original_value": 6378.137,
+        "original_unit": "km",
+        "normalized_value": 6378137.0,
+        "normalized_unit": "m",
+        "dimension": "length",
+        "conversion": {
+          "factor": 1000.0,
+          "offset": 0.0,
+          "basis": "SI affine conversion"
+        }
+      },
+      "context": {
+        "extraction": "explicit_measurement_phrase",
+        "canonical_property_candidate": "radius",
+        "raw_content_retained": false,
+        "radius_definition": "equatorial"
+      },
+      "conditions": [],
+      "excerpt": "s (10\n24\nkg)                 5.9722\nVolume (10\n10\nkm\n3\n)             108.321   \nEquatorial radius (km)\t        6378.137    \nPolar radius (km)               6356.752         \nVolumetric mean radius (k",
+      "source_ids": [
+        "93675473-c7ed-5aa2-9236-c48db04cf4d0"
+      ],
+      "evidence_ids": [
+        "201b92de-3024-528f-b99e-4342abc8d36c"
+      ],
+      "location": {
+        "source_id": "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+        "locator": "sentence:1"
+      }
+    },
+    {
+      "id": "c1e1c654-3738-542c-abf6-22ca93de9e68",
+      "subject": "Earth",
+      "canonical_subject_candidate": "earth",
+      "predicate": "radius",
+      "value": 6371.0072,
+      "original_unit": "km",
+      "normalized": {
+        "status": "normalized",
+        "original_value": 6371.0072,
+        "original_unit": "km",
+        "normalized_value": 6371007.2,
+        "normalized_unit": "m",
+        "dimension": "length",
+        "conversion": {
+          "factor": 1000.0,
+          "offset": 0.0,
+          "basis": "SI affine conversion"
+        }
+      },
+      "context": {
+        "extraction": "explicit_measurement_phrase",
+        "canonical_property_candidate": "radius",
+        "raw_content_retained": false,
+        "radius_definition": "authalic mean"
+      },
+      "conditions": [],
+      "excerpt": "static final double\nEARTH_RADIUS_MEAN\nThe Authalic mean radius (A\nr\n) of the earth:\n6371.0072 km\n.",
+      "source_ids": [
+        "b9965200-a47d-5db7-8bbd-238391782350"
+      ],
+      "evidence_ids": [
+        "f2c939fc-bfb6-5c3a-a33e-4cdb2e867252"
+      ],
+      "location": {
+        "source_id": "b9965200-a47d-5db7-8bbd-238391782350",
+        "locator": "sentence:4"
+      }
+    }
+  ],
+  "confrontations": [
+    {
+      "assertion_ids": [
+        "91098c89-f67d-5d4b-9bf8-b82f17417725",
+        "c1e1c654-3738-542c-abf6-22ca93de9e68"
+      ],
+      "source_ids": [
+        "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+        "b9965200-a47d-5db7-8bbd-238391782350"
+      ],
+      "classification": "CONTEXT_DIFFERENCE",
+      "alignment": {
+        "decision": "EQUIVALENCE_CANDIDATE",
+        "left_identity_candidate": [
+          "earth",
+          "radius"
+        ],
+        "right_identity_candidate": [
+          "earth",
+          "radius"
+        ],
+        "shared_dimensions": [
+          "subject",
+          "property",
+          "domain"
+        ],
+        "differences": [],
+        "identity_asserted": false,
+        "automatic_merge": false,
+        "evidence_ids": [
+          "201b92de-3024-528f-b99e-4342abc8d36c",
+          "f2c939fc-bfb6-5c3a-a33e-4cdb2e867252"
+        ],
+        "source_ids": [
+          "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+          "b9965200-a47d-5db7-8bbd-238391782350"
+        ]
+      },
+      "comparison": {
+        "assertion_ids": [
+          "91098c89-f67d-5d4b-9bf8-b82f17417725",
+          "c1e1c654-3738-542c-abf6-22ca93de9e68"
+        ],
+        "automatic_resolution": false,
+        "status": "context_difference",
+        "reason": "Context values differ for: radius_definition",
+        "alignment": {
+          "decision": "EQUIVALENCE_CANDIDATE",
+          "left_identity_candidate": [
+            "earth",
+            "radius"
+          ],
+          "right_identity_candidate": [
+            "earth",
+            "radius"
+          ],
+          "shared_dimensions": [
+            "subject",
+            "property",
+            "domain"
+          ],
+          "differences": [],
+          "identity_asserted": false,
+          "automatic_merge": false,
+          "evidence_ids": [
+            "201b92de-3024-528f-b99e-4342abc8d36c",
+            "f2c939fc-bfb6-5c3a-a33e-4cdb2e867252"
+          ],
+          "source_ids": [
+            "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+            "b9965200-a47d-5db7-8bbd-238391782350"
+          ]
+        },
+        "differing_fields": [
+          "radius_definition"
+        ]
+      },
+      "source_independence": {
+        "status": "independent_candidate",
+        "left_source_ids": [
+          "93675473-c7ed-5aa2-9236-c48db04cf4d0"
+        ],
+        "right_source_ids": [
+          "b9965200-a47d-5db7-8bbd-238391782350"
+        ],
+        "pairs": [
+          {
+            "left_source_id": "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+            "right_source_id": "b9965200-a47d-5db7-8bbd-238391782350",
+            "status": "independent_candidate",
+            "reason": "distinct declared groups without a known dependency; independence is not proven"
+          }
+        ],
+        "independent_support_count": 2
+      },
+      "relation_id": "7b6a9341-b44d-50a3-9ea8-188744e8da80"
+    },
+    {
+      "assertion_ids": [
+        "4ca7eb76-ce2e-5082-8153-e9b7277ef395",
+        "2034791e-9f2f-5ae3-8dbb-7e1a1ba71daa"
+      ],
+      "source_ids": [
+        "a19f469d-7a25-57b0-8310-51a72ce76e49",
+        "69e924f9-e8b3-5339-a633-86dd02b862cc"
+      ],
+      "classification": "AGREEMENT_CANDIDATE",
+      "alignment": {
+        "decision": "EQUIVALENCE_CANDIDATE",
+        "left_identity_candidate": [
+          "speed_of_light_in_vacuum",
+          "speed"
+        ],
+        "right_identity_candidate": [
+          "speed_of_light_in_vacuum",
+          "speed"
+        ],
+        "shared_dimensions": [
+          "subject",
+          "property",
+          "domain"
+        ],
+        "differences": [],
+        "identity_asserted": false,
+        "automatic_merge": false,
+        "evidence_ids": [
+          "60fb67e6-40ce-561e-85c6-5fd44b79a008",
+          "5ebd30ec-1d17-5f16-9eeb-b36b0c13db93"
+        ],
+        "source_ids": [
+          "a19f469d-7a25-57b0-8310-51a72ce76e49",
+          "69e924f9-e8b3-5339-a633-86dd02b862cc"
+        ]
+      },
+      "comparison": {
+        "assertion_ids": [
+          "4ca7eb76-ce2e-5082-8153-e9b7277ef395",
+          "2034791e-9f2f-5ae3-8dbb-7e1a1ba71daa"
+        ],
+        "automatic_resolution": false,
+        "status": "agreement_candidate",
+        "reason": "Values agree under the compared context and normalized units; this is not proof of truth.",
+        "alignment": {
+          "decision": "EQUIVALENCE_CANDIDATE",
+          "left_identity_candidate": [
+            "speed_of_light_in_vacuum",
+            "speed"
+          ],
+          "right_identity_candidate": [
+            "speed_of_light_in_vacuum",
+            "speed"
+          ],
+          "shared_dimensions": [
+            "subject",
+            "property",
+            "domain"
+          ],
+          "differences": [],
+          "identity_asserted": false,
+          "automatic_merge": false,
+          "evidence_ids": [
+            "60fb67e6-40ce-561e-85c6-5fd44b79a008",
+            "5ebd30ec-1d17-5f16-9eeb-b36b0c13db93"
+          ],
+          "source_ids": [
+            "a19f469d-7a25-57b0-8310-51a72ce76e49",
+            "69e924f9-e8b3-5339-a633-86dd02b862cc"
+          ]
+        },
+        "normalization": {
+          "left": {
+            "status": "normalized",
+            "original_value": 299792458.0,
+            "original_unit": "m s\n–1",
+            "normalized_value": 299792458.0,
+            "normalized_unit": "m/s",
+            "dimension": "speed",
+            "conversion": {
+              "factor": 1.0,
+              "offset": 0.0,
+              "basis": "SI affine conversion"
+            }
+          },
+          "right": {
+            "status": "normalized",
+            "original_value": 299792458.0,
+            "original_unit": "m s\n-1",
+            "normalized_value": 299792458.0,
+            "normalized_unit": "m/s",
+            "dimension": "speed",
+            "conversion": {
+              "factor": 1.0,
+              "offset": 0.0,
+              "basis": "SI affine conversion"
+            }
+          },
+          "tolerance": {
+            "absolute": 1e-12,
+            "relative": 0.0,
+            "basis": "floating-point conversion epsilon only"
+          }
+        }
+      },
+      "source_independence": {
+        "status": "independent_candidate",
+        "left_source_ids": [
+          "a19f469d-7a25-57b0-8310-51a72ce76e49"
+        ],
+        "right_source_ids": [
+          "69e924f9-e8b3-5339-a633-86dd02b862cc"
+        ],
+        "pairs": [
+          {
+            "left_source_id": "a19f469d-7a25-57b0-8310-51a72ce76e49",
+            "right_source_id": "69e924f9-e8b3-5339-a633-86dd02b862cc",
+            "status": "independent_candidate",
+            "reason": "distinct declared groups without a known dependency; independence is not proven"
+          }
+        ],
+        "independent_support_count": 2
+      },
+      "relation_id": "1df553c6-ce4e-5da5-ae28-0ab8d7c6c452"
+    }
+  ],
+  "counts": {
+    "AGREEMENT_CANDIDATE": 1,
+    "CONTEXT_DIFFERENCE": 1
+  },
+  "after_restart": {
+    "verified": true,
+    "persisted_source_count": 4,
+    "persisted_assertion_count": 4,
+    "persisted_relation_count": 2,
+    "replay_comparison_count": 2,
+    "synthesis_status": "ok",
+    "synthesis_references": [
+      "07857f34-6b0d-59c0-82b0-ba5cfa9ef464",
+      "10ecef32-3b5f-5279-8906-5df81eddd02b",
+      "149fc2ef-d645-5ff3-bdc7-9c5fd1b07956",
+      "1dfb6cb8-af20-5231-9720-a269da38bd6e",
+      "201b92de-3024-528f-b99e-4342abc8d36c",
+      "22a71a55-9551-50fc-ba2e-2faa250f9d45",
+      "2675f514-2b35-5231-869c-64aa537a9169",
+      "28ffb1db-a7c5-5dfc-8f1b-67f83192d162",
+      "2b4f20db-5d37-5f80-80ea-0c470fb5a1a0",
+      "2cd5e8a8-6b88-5daf-a9fe-debde870e654",
+      "3480d345-48dc-53bd-9f17-b72d9516ce70",
+      "396e3fc1-3847-5152-ab84-c64c9d763727",
+      "39cfc607-8d2e-5010-98df-44467771f523",
+      "412471fc-70de-582d-8e73-b34b1177c0da",
+      "42aa276e-9beb-5494-96f6-1a25a8b497fe",
+      "43079a73-67cc-5cc7-9814-211fc4310226",
+      "4ac26f10-5a64-5052-98c9-83f628eedf33",
+      "5181b8be-9dd4-5d02-a53c-ea7ef4c93963",
+      "59f31b41-5e48-5f2f-b246-98840d2dc7ba",
+      "5cfc9a9f-d4ee-5d35-b313-6e9f05499c5e",
+      "5d5634da-20de-4e2b-aae2-97f654f02f43",
+      "5ebd30ec-1d17-5f16-9eeb-b36b0c13db93",
+      "60fb67e6-40ce-561e-85c6-5fd44b79a008",
+      "64a83a51-4b82-5a63-b74a-b6fdcdf75911",
+      "69e924f9-e8b3-5339-a633-86dd02b862cc",
+      "70edcde9-aa51-4e5d-a99b-8f0f1a878417",
+      "7193a735-fe7e-55f6-b510-dd3996b45d12",
+      "7465e0f4-4164-5c86-b651-9f57f518f15d",
+      "7c5e35ce-589a-5c58-ac15-ed11c723ffdb",
+      "82561c02-3651-5ed7-84b0-40b3b02e6988",
+      "8609c389-76ff-5353-ad14-499a36192f69",
+      "8ba90721-9d89-5e9a-bac7-110900e93c0a",
+      "8c3c3116-887f-5060-93af-61b778220e06",
+      "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+      "a1517b63-06e9-50bf-bd76-f25692233bae",
+      "a19f469d-7a25-57b0-8310-51a72ce76e49",
+      "a58ced74-7805-553e-804e-304ca129f315",
+      "ad934570-bd69-5d9f-bfde-ec4d8feeab22",
+      "b3004c8e-0786-529f-a29a-38fd14d9be11",
+      "b3b9aa58-d19c-5c44-b941-a2a0792f8f65",
+      "b64dda91-1335-503c-bcec-db5b918aa250",
+      "b684e918-3154-59f4-8849-c8e802dc453d",
+      "b78de617-b905-5312-b6e5-3b9df931b08e",
+      "b9965200-a47d-5db7-8bbd-238391782350",
+      "b9f73742-0429-533c-b8f9-7ea8ad4b46ab",
+      "bc22f568-4c56-5c58-980f-a1612bcc5c5a",
+      "bee88957-affe-5b42-ab8c-2c95c31a84b6",
+      "e1ead7d7-8d2f-5dd5-90f5-ba37629ba8ce",
+      "ed1b1443-40ba-52cc-9845-bd670cb1e30d",
+      "f22ed6a0-7009-44b2-b9bd-fdf1b6ab6c58",
+      "f2c939fc-bfb6-5c3a-a33e-4cdb2e867252",
+      "f51cc9ea-1b2d-5f69-a5f3-a6d071f56a32",
+      "f76abdea-232e-562f-9fa3-022b3b232111",
+      "f7d7fecf-ed3b-5b6d-8021-c033a0345520",
+      "fc837247-2b3a-41d4-b381-c551e4b68016",
+      "fe81ad76-21ab-5281-bd34-fa83e3319923",
+      "ff803a50-e312-5980-98a8-a9f714f2cc88"
+    ]
+  },
+  "limitations": [
+    "Source content was processed transiently and not retained.",
+    "Extraction produces candidates and does not establish truth.",
+    "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+    "Local semantic model is disabled; deterministic candidate extraction was used.",
+    "Multisource comparisons are candidate classifications; source independence and truth are not automatically established.",
+    "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved.",
+    "Provider-group differences are candidates for independent support only, not proof of independent upstream research.",
+    "Source excerpts are bounded passages; they do not certify legal reuse or factual truth.",
+    "Extraction covers a bounded explicit set of physical quantities; other source claims may be missed."
+  ],
+  "all_sources_retrieved": true,
+  "has_real_agreement_candidate": true,
+  "has_real_context_difference": true,
+  "automatic_resolution": false,
+  "automatic_merge": false
+}

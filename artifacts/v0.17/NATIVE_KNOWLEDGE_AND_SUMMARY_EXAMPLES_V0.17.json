@@ -1,0 +1,55 @@
+{
+  "source_attribution": "OpenStax, University Physics Volume 1, CC BY-NC-SA 4.0 as stated in the book preface; preserve contributor attribution and license notices.",
+  "summaries": [
+    {
+      "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+      "source_url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+      "title": "14.1 Fluids, Density, and Pressure - University Physics Volume 1 | OpenStax",
+      "license": "Check book-specific preface; University Physics Volume 1 is CC BY-NC-SA per its preface",
+      "summary_id": "a3016b60-230b-57ce-a459-8577a9371b86",
+      "summary": "The atoms or molecules in a solid are in close proximity to each other, and there is a significant force between these molecules. Under some cases, the source marks this relation as modal (can): the force between molecules — causes → the molecules to organize into a lattice as shown in Figure 14. The source proposes a causal link from Even a large force to only small displacements in the atoms or molecules of the lattice, and the solid maintains its shape. Density is a important characteristic of substances. The average density of a substance or object is defined as its mass per unit volume. The source relates an increase in The density of water to decreasing temperature, reaching a maximum at 4. A solid iron bar is a example of a homogeneous substance. A chunk of Swiss cheese is a example of a heterogeneous material containing both the solid cheese and gas-filled voids. Density is a dimensional property; therefore, when comparing the densities of two substances, the units must be taken into consideration. Specific gravity is defined as the ratio of the density of the material to the density of water at 4. Specific gravity is a particularly useful quantity with regard to buoyancy, which we will discuss later in this chapter. To define the pressure at a specific point, the pressure is defined as the force dF exerted by a fluid over an infinitesimal element of area dA containing the point, resulting in p = d F d A p = d F d A. Note that although force is a vector, pressure is a scalar. Pressure is a scalar quantity because it is defined to be proportional to the magnitude of the force acting perpendicular to the surface area. The area of the dam is a = 80. A static fluid is a fluid that is not in motion. The source records the relation As discussed, pressure in a fluid near Earth — varies with → depth due to the weight of fluid above a particular level. The pressure drops by a factor of 1 e 1 e when the height is 1 α , 1 α , which gives us a physical interpretation for α α : The constant 1 α 1 α is a length scale that characterizes how pressure varies with height and is often referred to as the pressure scale height.",
+      "proposition_count": 20,
+      "limitations": [
+        "Finite deterministic pattern coverage; not a general grammar or semantic parser.",
+        "Causal predicates remain source-attributed candidates, not verified causes.",
+        "Pronoun/reference ambiguity and unsupported clause structures remain unresolved.",
+        "Summary includes only propositions parsed by the documented finite grammar.",
+        "All source relations remain attributed assertions; composition does not verify their truth."
+      ]
+    },
+    {
+      "source_id": "f568c5b2-c27b-5a92-994c-5a3b37a57a56",
+      "source_url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "title": "14.5 Fluid Dynamics - University Physics Volume 1 | OpenStax",
+      "license": "Check book-specific preface; University Physics Volume 1 is CC BY-NC-SA per its preface",
+      "summary_id": "1126519c-fcf2-5d3c-bbbf-b11e1032a87f",
+      "summary": "An ideal fluid is a fluid with negligible viscosity. Viscosity is a measure of the internal friction in a fluid; we examine it in more detail in Viscosity and Turbulence. Another method for representing fluid motion is a streamline. The first fluid exhibits a laminar flow (sometimes described as a steady flow), represented by smooth, parallel streamlines. But flow rate also depends on the size and shape of the river. The source states that The relationship tells us that flow rate is is proportional to both the average speed of the fluid and the cross-sectional area of a river, pipe, or other conduit. The source proposes a causal link from The nozzle to a considerably faster stream merely by constricting the flow to a narrower tube. The source states that The solution to the last part of the example shows that speed is inversely proportional to the square of the radius of the tube, making for large effects when radius varies. The mass flow rate is a important quantity in fluid dynamics and can be used to solve many problems.",
+      "proposition_count": 10,
+      "limitations": [
+        "Finite deterministic pattern coverage; not a general grammar or semantic parser.",
+        "Causal predicates remain source-attributed candidates, not verified causes.",
+        "Pronoun/reference ambiguity and unsupported clause structures remain unresolved.",
+        "Summary includes only propositions parsed by the documented finite grammar.",
+        "All source relations remain attributed assertions; composition does not verify their truth."
+      ]
+    },
+    {
+      "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+      "source_url": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "title": "14.7 Viscosity and Turbulence - University Physics Volume 1 | OpenStax",
+      "license": "Check book-specific preface; University Physics Volume 1 is CC BY-NC-SA per its preface",
+      "summary_id": "1f9ff0da-f798-5464-b7df-d0a291205cc8",
+      "summary": "The source states that Friction depends on the types of materials in contact and is proportional to the normal force. The source states that We explained that at low speeds, the drag is proportional to the velocity, whereas at high speeds, drag is proportional to the velocity squared. The source proposes a causal link from viscosity to drag between layers as well as with the fixed surface. Turbulence is a fluid flow in which layers mix together via eddies and swirls. The source proposes a causal link from high speeds to turbulence. The source states that F is proportional to the area A of the plate. The source states that F is inversely proportional to the distance between the plates L. The source states that Fourth, F is is proportional to the coefficient of viscosity , η η. As you might expect, the viscosities of gases are much less than those of liquids, and these viscosities often depends on temperature. The answer, not surprisingly is a pressure difference. The source states that We see that resistance is is proportional to both fluid viscosity η η and the length l of a tube. The source states that Flow rate Q is is proportional to the pressure difference p 2 − p 1 p 2 − p 1 , and inversely proportional to the length l of the tube and viscosity η η of the fluid. The Reynolds number is a dimensionless quantity. Under fact, the flow of a fluid with a Reynolds number between 2000 and 3000 is a good example of chaotic behavior. The source proposes a causal link from Turbulence to wasted energy, as some of the energy intended to move the fluid is dissipated when eddies are formed.",
+      "proposition_count": 19,
+      "limitations": [
+        "Finite deterministic pattern coverage; not a general grammar or semantic parser.",
+        "Causal predicates remain source-attributed candidates, not verified causes.",
+        "Pronoun/reference ambiguity and unsupported clause structures remain unresolved.",
+        "Summary includes only propositions parsed by the documented finite grammar.",
+        "All source relations remain attributed assertions; composition does not verify their truth."
+      ]
+    }
+  ],
+  "native_summary_count": 3,
+  "source_text_persisted": false
+}

@@ -1,0 +1,165 @@
+{
+  "campaign_id": "uwg-v025-foodweb-structures-20261203",
+  "created": {
+    "status": "QUEUED",
+    "campaign_id": "uwg-v025-foodweb-structures-20261203",
+    "job_ids": [
+      "99736577-127f-54e8-89b0-580f417b7d82",
+      "f23ed7c9-4630-5a6b-b112-fd790db97bcb"
+    ],
+    "source_count": 2
+  },
+  "staged_manifest": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.25\\acquisition_work\\STAGING_MANIFEST.json",
+  "attachments": [
+    {
+      "status": "QUEUED",
+      "job_id": "99736577-127f-54e8-89b0-580f417b7d82",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198217",
+      "local_file_attached": true
+    },
+    {
+      "status": "QUEUED",
+      "job_id": "f23ed7c9-4630-5a6b-b112-fd790db97bcb",
+      "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988",
+      "local_file_attached": true
+    }
+  ],
+  "runs": [
+    {
+      "status": "PARTIAL",
+      "campaign_id": "uwg-v025-foodweb-structures-20261203",
+      "processed_count": 1,
+      "results": [
+        {
+          "job_id": "99736577-127f-54e8-89b0-580f417b7d82",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+          "summary_id": "9b007926-a3f9-5450-9999-db37cf5624c0",
+          "proposition_count": 70,
+          "assertion_count": 78,
+          "knowledge_record_count": 87,
+          "characters_processed": 0,
+          "limitation_count": 16,
+          "runtime_journey_mode": "research"
+        }
+      ],
+      "remaining_counts": {
+        "COMPLETED_IN_SCOPE": 1,
+        "QUEUED": 1
+      },
+      "source_body_persisted": false
+    },
+    {
+      "status": "COMPLETED_IN_SCOPE",
+      "campaign_id": "uwg-v025-foodweb-structures-20261203",
+      "processed_count": 1,
+      "results": [
+        {
+          "job_id": "f23ed7c9-4630-5a6b-b112-fd790db97bcb",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+          "summary_id": "ff274e21-f059-5ca5-8388-8c0e7eb0b164",
+          "proposition_count": 67,
+          "assertion_count": 68,
+          "knowledge_record_count": 34,
+          "characters_processed": 0,
+          "limitation_count": 15,
+          "runtime_journey_mode": "research"
+        }
+      ],
+      "remaining_counts": {
+        "COMPLETED_IN_SCOPE": 2
+      },
+      "source_body_persisted": false
+    }
+  ],
+  "reconciliation": {
+    "campaign_id": "uwg-v025-foodweb-structures-20261203",
+    "status": "COMPLETED_IN_SCOPE",
+    "reconciled": [
+      {
+        "job_id": "99736577-127f-54e8-89b0-580f417b7d82",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+        "summary_count": 2,
+        "proposition_count": 70,
+        "assertion_count": 78,
+        "knowledge_record_count": 87,
+        "characters_processed": 45395
+      },
+      {
+        "job_id": "f23ed7c9-4630-5a6b-b112-fd790db97bcb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+        "summary_count": 2,
+        "proposition_count": 67,
+        "assertion_count": 68,
+        "knowledge_record_count": 34,
+        "characters_processed": 14484
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 2
+    }
+  },
+  "final": {
+    "status": "COMPLETED_IN_SCOPE",
+    "campaign_id": "uwg-v025-foodweb-structures-20261203",
+    "job_count": 2,
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 2
+    },
+    "jobs": [
+      {
+        "id": "99736577-127f-54e8-89b0-580f417b7d82",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198217",
+        "domain": "biology",
+        "title": "Architecture of marine food webs: To be or not be a small-world",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+        "summary_id": "9b007926-a3f9-5450-9999-db37cf5624c0",
+        "error": ""
+      },
+      {
+        "id": "f23ed7c9-4630-5a6b-b112-fd790db97bcb",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988",
+        "domain": "biology",
+        "title": "Who Eats Whom? A global food web derived from citizen science",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+        "summary_id": "ff274e21-f059-5ca5-8388-8c0e7eb0b164",
+        "error": ""
+      }
+    ]
+  },
+  "source_policy_profiles": [
+    {
+      "host": "journals.plos.org",
+      "domains": [
+        "biology",
+        "ecology",
+        "graph science"
+      ],
+      "access_method": "https_get",
+      "source_type": "web",
+      "requests_per_minute": 8,
+      "license": "CC BY 4.0; checked on article pages",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Article-specific authors, title and DOI recorded per job",
+      "provider": "PLOS",
+      "independence_group": "plos-publisher",
+      "source_role": "primary",
+      "parent_source_uris": []
+    }
+  ],
+  "claims": {
+    "content_acquired_via": "canonical UWG world.query/comprehension pipeline",
+    "source_bodies_in_persisted_campaign": false,
+    "independent_source_diversity": false,
+    "scientific_validity_of_extracted_claims": "not independently established"
+  }
+}

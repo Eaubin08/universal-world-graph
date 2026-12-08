@@ -1,0 +1,40 @@
+{
+  "status": "PARTIAL",
+  "campaign_id": "uwg.v031.massive.open-science.multidomain.retry1",
+  "processed_count": 4,
+  "results": [
+    {
+      "job_id": "aef34322-21af-51b1-95b3-3355b735e721",
+      "status": "BLOCKED",
+      "error": "AcquisitionError"
+    },
+    {
+      "job_id": "321bc9f8-87ed-59e8-9a82-56d690784aa0",
+      "status": "PARTIAL",
+      "source_id": "0eec65d3-c365-5db1-81d1-decda04d3270",
+      "summary_id": "",
+      "proposition_count": 0,
+      "assertion_count": 0,
+      "knowledge_record_count": 1,
+      "characters_processed": 0,
+      "limitation_count": 5,
+      "runtime_journey_mode": "research"
+    },
+    {
+      "job_id": "9a7ea95f-5ca5-5856-9af9-f57be54fbe70",
+      "status": "BLOCKED",
+      "error": "AcquisitionError"
+    },
+    {
+      "job_id": "38452308-5fd4-5f25-8731-7ab88ca2123f",
+      "status": "BLOCKED",
+      "error": "AcquisitionError"
+    }
+  ],
+  "remaining_counts": {
+    "BLOCKED": 6,
+    "PARTIAL": 1,
+    "COMPLETED_IN_SCOPE": 5
+  },
+  "source_body_persisted": false
+}

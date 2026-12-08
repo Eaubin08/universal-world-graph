@@ -1,0 +1,11 @@
+{
+  "status": "PARTIAL",
+  "basis": "V0.21 candidate problem corpus; no global identity merges performed",
+  "occurrence_grouping": "not implemented in this pass",
+  "classification": "persisted problems were consumed by stable problem identity",
+  "counts": {
+    "cognitive_problems_consumed": 91,
+    "failures": 0
+  },
+  "limitation": "No full candidate-identity reconciliation was performed; historical objects were not destructively merged."
+}

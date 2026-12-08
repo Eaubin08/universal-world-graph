@@ -1,0 +1,241 @@
+{
+  "classification": "live_public_read_only_multi_provider_consultation",
+  "consulted_at": "2026-12-01T13:16:15.040412+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "93675473-c7ed-5aa2-9236-c48db04cf4d0",
+      "uri": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "title": "Earth Fact Sheet",
+      "status": "retrieved",
+      "provider": "NASA National Space Science Data Center",
+      "independence_group": "nasa:nssdc",
+      "source_role": "primary",
+      "published_at": "",
+      "content_sha256": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef",
+      "provenance_status": "observed_read"
+    },
+    {
+      "id": "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51",
+      "uri": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+      "title": "NIST Guide to the SI, Appendix B.9: Factors for units listed by kind of quantity or field of science | NIST Lock",
+      "status": "retrieved",
+      "provider": "NIST Physical Measurement Laboratory",
+      "independence_group": "nist:pml",
+      "source_role": "primary",
+      "published_at": "2016-02-01T14:56-05:00",
+      "content_sha256": "a0acc48e8470ba02064ba2052df69a2d1bb39f2e102c6760686472630a14fd0f",
+      "provenance_status": "observed_read"
+    }
+  ],
+  "assertion_count": 13,
+  "assertions": [
+    {
+      "id": "24963e6f-35a5-530a-b9ba-7e2f5ed3f708",
+      "subject": "",
+      "predicate": "",
+      "object_value": null,
+      "unit": "",
+      "epistemic_status": "source_summary_candidate",
+      "source_ids": [
+        "93675473-c7ed-5aa2-9236-c48db04cf4d0"
+      ],
+      "context": {
+        "source_locator": null,
+        "representation": null
+      }
+    },
+    {
+      "id": "2e9b121c-bfb1-550c-97c5-1c5f8bcb1b93",
+      "subject": "T",
+      "predicate": "equals",
+      "object_value": "Julian centuries from reference date\nTerrestrial Magnetosphere\nModel GSFC-1283\nD",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "93675473-c7ed-5aa2-9236-c48db04cf4d0"
+      ],
+      "context": {
+        "source_locator": "sentence:3",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "6b8437b7-4420-5573-8b3e-b6c0cba7276a",
+      "subject": "",
+      "predicate": "",
+      "object_value": null,
+      "unit": "",
+      "epistemic_status": "source_summary_candidate",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": null,
+        "representation": null
+      }
+    },
+    {
+      "id": "8904c2c2-a505-54fb-9293-c38dd768612a",
+      "subject": "",
+      "predicate": "",
+      "object_value": null,
+      "unit": "",
+      "epistemic_status": "source_summary_candidate",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": null,
+        "representation": null
+      }
+    },
+    {
+      "id": "a062b352-befb-564d-8edc-8e330e29a517",
+      "subject": "",
+      "predicate": "",
+      "object_value": null,
+      "unit": "",
+      "epistemic_status": "source_summary_candidate",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": null,
+        "representation": null
+      }
+    },
+    {
+      "id": "dd32121c-c233-5659-bc4a-d2cdbc426f2f",
+      "subject": "",
+      "predicate": "",
+      "object_value": null,
+      "unit": "",
+      "epistemic_status": "source_summary_candidate",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": null,
+        "representation": null
+      }
+    },
+    {
+      "id": "4b54680a-04bd-5474-9b29-2eb911fbc063",
+      "subject": "kip",
+      "predicate": "equals",
+      "object_value": "1000 lbf)\nnewton (N)\n4",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:4",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "89c5b807-f350-5cb6-aed2-7b7c12b448c1",
+      "subject": "kip",
+      "predicate": "equals",
+      "object_value": "1000 lbf)\nkilonewton (kN)\n4",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:4",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "b6351fc7-47b0-5c59-bd34-6d302a5635b7",
+      "subject": "K",
+      "predicate": "equals",
+      "object_value": "t\n/°C +\n273",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:15",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "1229d3a4-8769-5317-8265-59f9e50b8bfe",
+      "subject": "C",
+      "predicate": "equals",
+      "object_value": "(\nt\n/°F -\n32\n)/\n1",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:17",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "043cdf4d-962d-5d92-b3b3-609442368ca1",
+      "subject": "K",
+      "predicate": "equals",
+      "object_value": "(\nt\n/°F +\n459",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:17",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "01bd07b1-603f-5e42-8f5b-af7b14a2fe4d",
+      "subject": "K",
+      "predicate": "equals",
+      "object_value": "(\nT\n/°R)/\n1",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:17",
+        "representation": "mathematical_notation"
+      }
+    },
+    {
+      "id": "c3d0ffd2-cf1b-5401-8e2a-73280404156c",
+      "subject": "C",
+      "predicate": "equals",
+      "object_value": "T\n/K -\n273",
+      "unit": "",
+      "epistemic_status": "asserted_in_source",
+      "source_ids": [
+        "6ffc91e2-07c5-5ff0-8fa0-8aa92de2df51"
+      ],
+      "context": {
+        "source_locator": "segment:0002/sentence:17",
+        "representation": "mathematical_notation"
+      }
+    }
+  ],
+  "confrontation_count": 0,
+  "confrontation_classifications": {},
+  "confrontations": [],
+  "graph_change_count": 972,
+  "limitations": [
+    "Source content was processed transiently and not retained.",
+    "Extraction produces candidates and does not establish truth.",
+    "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+    "Local semantic model is disabled; deterministic candidate extraction was used."
+  ],
+  "source_policy_note": "Provider groups are configured from source publisher identity; they make independence a candidate only, not a proof. Text bodies are processed transiently.",
+  "all_sources_retrieved": true
+}

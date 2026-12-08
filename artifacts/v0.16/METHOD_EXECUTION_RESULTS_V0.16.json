@@ -1,0 +1,82 @@
+{
+  "status": "executed_not_validated",
+  "result": {
+    "status": "executed_not_validated",
+    "execution": {
+      "id": "02c620c3-be32-5070-a626-2efcbef83bb4",
+      "label": "Executed native operation math.parse",
+      "payload": {
+        "operation": "math.parse",
+        "inputs": {
+          "expression": "F = m * a"
+        },
+        "result": {
+          "variables": [
+            "F",
+            "a",
+            "m"
+          ],
+          "syntax_tree": {
+            "type": "equation",
+            "left": {
+              "type": "variable",
+              "name": "F"
+            },
+            "right": {
+              "type": "binary",
+              "operator": "*",
+              "left": {
+                "type": "variable",
+                "name": "m"
+              },
+              "right": {
+                "type": "variable",
+                "name": "a"
+              }
+            },
+            "parser": "restricted_python_ast_no_evaluation"
+          },
+          "evaluated": false,
+          "verified": false
+        },
+        "execution_status": "executed_not_validated",
+        "external_instructions_executed": false
+      },
+      "context": {
+        "epistemic_status": "computed",
+        "created_at": "2026-12-02T08:45:14.623592+00:00"
+      }
+    },
+    "result": {
+      "variables": [
+        "F",
+        "a",
+        "m"
+      ],
+      "syntax_tree": {
+        "type": "equation",
+        "left": {
+          "type": "variable",
+          "name": "F"
+        },
+        "right": {
+          "type": "binary",
+          "operator": "*",
+          "left": {
+            "type": "variable",
+            "name": "m"
+          },
+          "right": {
+            "type": "variable",
+            "name": "a"
+          }
+        },
+        "parser": "restricted_python_ast_no_evaluation"
+      },
+      "evaluated": false,
+      "verified": false
+    }
+  },
+  "validation_claimed": false,
+  "document_instructions_executed": false
+}

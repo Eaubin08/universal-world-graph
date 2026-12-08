@@ -1,0 +1,2000 @@
+{
+  "synthetic_isolated_graph": {
+    "version": "V0.33",
+    "status": "EXERCISED",
+    "new_capability_ids": [
+      "source.format.detect_v033",
+      "source.json.decode_v033",
+      "source.csv.decode_v033",
+      "source.xml.decode_v033",
+      "source.jsonl.decode_v033",
+      "source.fields.discover_v033",
+      "source.schema.infer_v033",
+      "source.schema.map_v033",
+      "source.schema.validate_v033",
+      "source.records.page_v033",
+      "source.snapshots.diff_v033",
+      "source.records.duplicates_v033",
+      "source.access.qualify_v033",
+      "source.cache.search_v033",
+      "source.versions.compare_v033",
+      "source.interpretation.coverage_v033",
+      "source.structured.consume_v033",
+      "domain.type.register_v033",
+      "domain.record.validate_v033",
+      "domain.constraint.evaluate_v033",
+      "domain.membership.propose_v033",
+      "domain.membership.list_v033",
+      "domain.unknown_fields.list_v033",
+      "domain.schema.compatibility_v033",
+      "domain.schema.requirements_v033",
+      "domain.relation.validate_v033",
+      "domain.record.project_v033",
+      "document.headings.extract_v033",
+      "document.sections.segment_v033",
+      "document.sections.hierarchy_v033",
+      "document.crossrefs.extract_v033",
+      "document.citations.extract_v033",
+      "document.tables.extract_v033",
+      "document.equations.locate_v033",
+      "document.dependencies.infer_v033",
+      "document.summary.multiscale_v033",
+      "document.scope.report_v033",
+      "document.concept.reverse_search_v033",
+      "document.comprehend.source_v033",
+      "document.comprehend.sections_v033",
+      "document.citations.resolve_cached_v033",
+      "concept.definition.validate_v033",
+      "concept.properties.classify_v033",
+      "concept.requirements.check_v033",
+      "concept.constituents.compare_v033",
+      "concept.context.partition_v033",
+      "concept.homonyms.group_v033",
+      "concept.senses.enumerate_v033",
+      "concept.generalization.compare_v033",
+      "concept.specialization.propose_v033",
+      "concept.definition.diff_v033",
+      "concept.dependencies.closure_v033",
+      "concept.examples.coverage_v033",
+      "concept.counterexample.assess_v033",
+      "concept.definition.revise_candidate_v033",
+      "concept.characterize.persisted_v033",
+      "concept.extract.from_source_v033",
+      "relation.record.validate_v033",
+      "relation.inverse.view_v033",
+      "relation.adjacency.build_v033",
+      "relation.path.search_v033",
+      "relation.path.reverse_search_v033",
+      "relation.compatibility.evaluate_v033",
+      "relation.compose.execute_v033",
+      "relation.conditions.evaluate_v033",
+      "relation.temporal.order_v033",
+      "relation.part_whole.validate_v033",
+      "relation.reciprocity.assess_v033",
+      "relation.cycles.classify_v033",
+      "relation.invariants.compare_v033",
+      "relation.evidence.qualify_v033",
+      "relation.extract.from_source_v033",
+      "world.state.validate_v033",
+      "world.state.compare_v033",
+      "world.state.delta.compute_v033",
+      "world.transition.validate_v033",
+      "world.transition.project_v033",
+      "world.phenomenon.decompose_v033",
+      "world.system.compose_v033",
+      "world.system.interfaces.compare_v033",
+      "world.interaction.record_v033",
+      "world.feedback.classify_v033",
+      "world.observation.attach_state_v033",
+      "world.object.describe_v033",
+      "world.properties.compare_v033",
+      "world.state.from_observation_v033",
+      "world.transition.from_states_v033",
+      "representation.fields.project_v033",
+      "representation.edges.reify_v033",
+      "representation.loss.assess_v033",
+      "representation.transforms.compose_v033",
+      "representation.transforms.compare_v033",
+      "representation.expand.references_v033",
+      "representation.records.filter_v033",
+      "representation.jsonld.project_v033",
+      "paths.reuse.find_v033",
+      "paths.coverage.assess_v033",
+      "patrimony.bundle.build_v033",
+      "patrimony.bundle.restore_v033",
+      "domain.record.ingest_v033"
+    ],
+    "new_capabilities_exercised": 100,
+    "contract_smoke_checks_passed": 100,
+    "synthetic_data_used": true,
+    "scientific_truth_claimed": false,
+    "functional_compositions": [
+      {
+        "capability": "source.structured.consume_v033",
+        "steps": [
+          "format.detect",
+          "format.decode",
+          "schema.infer"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "document.comprehend.source_v033",
+        "steps": [
+          "content.segment_mixed",
+          "content.comprehend"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "document.comprehend.sections_v033",
+        "steps": [
+          "document.sections.segment",
+          "content.comprehend(section*)"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "document.citations.resolve_cached_v033",
+        "steps": [
+          "document.citations.extract",
+          "persisted.source.lookup"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "concept.extract.from_source_v033",
+        "steps": [
+          "content.comprehend",
+          "candidate.concept.selection"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "relation.extract.from_source_v033",
+        "steps": [
+          "content.comprehend",
+          "candidate.relation.retrieval"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "relation.compose.execute_v033",
+        "steps": [
+          "graph.edge.connectivity",
+          "declared.composition.rule"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "domain.record.ingest_v033",
+        "steps": [
+          "domain.schema.validate",
+          "shared.graph.persist"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "world.state.from_observation_v033",
+        "steps": [
+          "observation.field.extract",
+          "state.representation.persist"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "world.transition.from_states_v033",
+        "steps": [
+          "world.state.delta.compute",
+          "transition.candidate.persist"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "patrimony.bundle.restore_v033",
+        "steps": [
+          "bundle.sha256.verify",
+          "idempotent.node.restore"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      },
+      {
+        "capability": "representation.edges.reify_v033",
+        "steps": [
+          "edge.endpoint.validate",
+          "relation.node.persist"
+        ],
+        "status": "EXECUTED",
+        "fixture_mode": "synthetic_isolated_graph"
+      }
+    ],
+    "functional_composition_count": 12,
+    "receipts": [
+      {
+        "capability": "source.format.detect_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "basis",
+          "formats",
+          "primary_candidate",
+          "semantic_interpretation"
+        ]
+      },
+      {
+        "capability": "source.json.decode_v033",
+        "family": "F01",
+        "status": "PARSED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "root_type",
+          "status",
+          "value"
+        ]
+      },
+      {
+        "capability": "source.csv.decode_v033",
+        "family": "F01",
+        "status": "PARSED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "cells_remain_strings",
+          "headers",
+          "ragged_rows",
+          "rows",
+          "status"
+        ]
+      },
+      {
+        "capability": "source.xml.decode_v033",
+        "family": "F01",
+        "status": "PARSED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "element_paths",
+          "namespaces",
+          "status",
+          "tree"
+        ]
+      },
+      {
+        "capability": "source.jsonl.decode_v033",
+        "family": "F01",
+        "status": "PARSED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "errors",
+          "records",
+          "status"
+        ]
+      },
+      {
+        "capability": "source.fields.discover_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "fields"
+        ]
+      },
+      {
+        "capability": "source.schema.infer_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "fields",
+          "record_count",
+          "required_fields_inferred",
+          "schema_status"
+        ]
+      },
+      {
+        "capability": "source.schema.map_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "mapped",
+          "mapping_was_explicit",
+          "unmapped_source_fields"
+        ]
+      },
+      {
+        "capability": "source.schema.validate_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "records",
+          "total",
+          "valid_count"
+        ]
+      },
+      {
+        "capability": "source.records.page_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "complete",
+          "next_offset",
+          "offset",
+          "records",
+          "total"
+        ]
+      },
+      {
+        "capability": "source.snapshots.diff_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "added",
+          "changed",
+          "removed"
+        ]
+      },
+      {
+        "capability": "source.records.duplicates_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "exact_duplicate_groups",
+          "similarity_inferred"
+        ]
+      },
+      {
+        "capability": "source.access.qualify_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "consultation",
+          "internal_reuse",
+          "permissions_conflated",
+          "redistribution",
+          "retention",
+          "retrieval_status"
+        ]
+      },
+      {
+        "capability": "source.cache.search_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "cached_sources",
+          "network_request_performed",
+          "ranking_is_semantic"
+        ]
+      },
+      {
+        "capability": "source.versions.compare_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "change_comparison",
+          "versions"
+        ]
+      },
+      {
+        "capability": "source.interpretation.coverage_v033",
+        "family": "F01",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "content_comprehension_claimed",
+          "interpretation_count",
+          "source_id",
+          "statuses",
+          "unresolved_paths"
+        ]
+      },
+      {
+        "capability": "source.structured.consume_v033",
+        "family": "F01",
+        "status": "STRUCTURED_CONTENT_CONSUMED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "candidate_schema",
+          "detection",
+          "parse",
+          "record_count",
+          "remote_fetch_performed",
+          "semantic_domain_assignment",
+          "status"
+        ]
+      },
+      {
+        "capability": "domain.type.register_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "schema_id",
+          "type",
+          "type_name"
+        ]
+      },
+      {
+        "capability": "domain.record.validate_v033",
+        "family": "F02",
+        "status": "VALID",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "missing",
+          "status",
+          "type_errors",
+          "unknown_fields_retained"
+        ]
+      },
+      {
+        "capability": "domain.constraint.evaluate_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "code_execution",
+          "results"
+        ]
+      },
+      {
+        "capability": "domain.membership.propose_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "exclusive_domain_assumed",
+          "memberships",
+          "record_id"
+        ]
+      },
+      {
+        "capability": "domain.membership.list_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "memberships",
+          "record_id"
+        ]
+      },
+      {
+        "capability": "domain.unknown_fields.list_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "unknown_field_paths",
+          "values_discarded"
+        ]
+      },
+      {
+        "capability": "domain.schema.compatibility_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "comparisons"
+        ]
+      },
+      {
+        "capability": "domain.schema.requirements_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "coverage",
+          "missing",
+          "present",
+          "required"
+        ]
+      },
+      {
+        "capability": "domain.relation.validate_v033",
+        "family": "F02",
+        "status": "VALID",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "actual_target_type",
+          "expected_target_type",
+          "object_id",
+          "status",
+          "subject_id"
+        ]
+      },
+      {
+        "capability": "domain.record.project_v033",
+        "family": "F02",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "record_id",
+          "views",
+          "views_are_semantically_equivalent"
+        ]
+      },
+      {
+        "capability": "document.headings.extract_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "headings",
+          "tree",
+          "unmarked_prose_retained_by_offsets"
+        ]
+      },
+      {
+        "capability": "document.sections.segment_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "complete_document_understanding",
+          "segments",
+          "unassigned_characters"
+        ]
+      },
+      {
+        "capability": "document.sections.hierarchy_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "ordered_ids",
+          "orphans",
+          "parent_cycles"
+        ]
+      },
+      {
+        "capability": "document.crossrefs.extract_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "references"
+        ]
+      },
+      {
+        "capability": "document.citations.extract_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "bibliographic_verification",
+          "citation_candidates"
+        ]
+      },
+      {
+        "capability": "document.tables.extract_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "tables"
+        ]
+      },
+      {
+        "capability": "document.equations.locate_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "equations",
+          "evaluation_performed"
+        ]
+      },
+      {
+        "capability": "document.dependencies.infer_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "causality_inferred",
+          "dependencies"
+        ]
+      },
+      {
+        "capability": "document.summary.multiscale_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "coverage_count",
+          "summaries"
+        ]
+      },
+      {
+        "capability": "document.scope.report_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "coverage_ratio",
+          "covered_characters",
+          "source_characters",
+          "truncated",
+          "unprocessed_spans"
+        ]
+      },
+      {
+        "capability": "document.concept.reverse_search_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "matches",
+          "ranking_basis",
+          "semantic_search_claimed"
+        ]
+      },
+      {
+        "capability": "document.comprehend.source_v033",
+        "family": "F03",
+        "status": "summarized",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "concept_ids",
+          "content_coverage",
+          "fragment_count",
+          "limitations",
+          "method_ids",
+          "proposition_ids",
+          "source_id",
+          "status",
+          "summary_id"
+        ]
+      },
+      {
+        "capability": "document.comprehend.sections_v033",
+        "family": "F03",
+        "status": "COMPLETED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "sections",
+          "sections_not_processed",
+          "sections_processed",
+          "source_id",
+          "source_text_retained",
+          "status",
+          "unassigned_characters"
+        ]
+      },
+      {
+        "capability": "document.citations.resolve_cached_v033",
+        "family": "F03",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "bibliographic_identity_verified",
+          "resolved_candidates",
+          "unresolved"
+        ]
+      },
+      {
+        "capability": "concept.definition.validate_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "missing",
+          "present",
+          "scientific_validation",
+          "substantive_definition_ready"
+        ]
+      },
+      {
+        "capability": "concept.properties.classify_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "properties_by_declared_role",
+          "roles_inferred"
+        ]
+      },
+      {
+        "capability": "concept.requirements.check_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "definition_completeness",
+          "outcomes",
+          "satisfied"
+        ]
+      },
+      {
+        "capability": "concept.constituents.compare_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "identity_established",
+          "left_only",
+          "order_sensitive",
+          "right_only",
+          "shared"
+        ]
+      },
+      {
+        "capability": "concept.context.partition_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "context_groups",
+          "cross_context_identity_inferred"
+        ]
+      },
+      {
+        "capability": "concept.homonyms.group_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "label_groups"
+        ]
+      },
+      {
+        "capability": "concept.senses.enumerate_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "senses"
+        ]
+      },
+      {
+        "capability": "concept.generalization.compare_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "candidate",
+          "conditions",
+          "direction",
+          "general_only",
+          "shared_required_properties",
+          "specific_only"
+        ]
+      },
+      {
+        "capability": "concept.specialization.propose_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "added_conditions",
+          "base_concept_id",
+          "base_definition",
+          "created_at",
+          "epistemic_status",
+          "id",
+          "not_equivalent_to_base"
+        ]
+      },
+      {
+        "capability": "concept.definition.diff_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "added",
+          "changed",
+          "removed"
+        ]
+      },
+      {
+        "capability": "concept.dependencies.closure_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "cycles",
+          "depth_limit",
+          "edges",
+          "record_ids",
+          "start"
+        ]
+      },
+      {
+        "capability": "concept.examples.coverage_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "coverage_by_required_property",
+          "examples"
+        ]
+      },
+      {
+        "capability": "concept.counterexample.assess_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "concept_refutation_inferred",
+          "conflicting_declared_conditions",
+          "counterexample_status"
+        ]
+      },
+      {
+        "capability": "concept.definition.revise_candidate_v033",
+        "family": "F05",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "automatic_replacement",
+          "changes",
+          "concept_id",
+          "created_at",
+          "epistemic_status",
+          "evidence_ids",
+          "id",
+          "previous_hash",
+          "record_type"
+        ]
+      },
+      {
+        "capability": "concept.characterize.persisted_v033",
+        "family": "F05",
+        "status": "abstention_no_source_linked_definition",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "characterization",
+          "concept_id",
+          "concept_label",
+          "definition_candidates",
+          "definition_groups",
+          "distinct_source_count",
+          "epistemic_status",
+          "excluded_as_non_definition",
+          "id",
+          "missing_dimensions",
+          "provenance_ids",
+          "record_type",
+          "same_source_repetitions_are_not_independent",
+          "scientific_validation",
+          "status",
+          "supporting_relations"
+        ]
+      },
+      {
+        "capability": "concept.extract.from_source_v033",
+        "family": "F05",
+        "status": "summarized",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "concept_ids",
+          "coverage",
+          "limitations",
+          "method_ids",
+          "proposition_ids",
+          "source_id",
+          "status",
+          "summary_id"
+        ]
+      },
+      {
+        "capability": "relation.record.validate_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "epistemic_status",
+          "issues",
+          "provenance_present",
+          "valid"
+        ]
+      },
+      {
+        "capability": "relation.inverse.view_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "edge_id",
+          "from",
+          "predicate",
+          "reverse_relation_asserted",
+          "to",
+          "view_only"
+        ]
+      },
+      {
+        "capability": "relation.adjacency.build_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "adjacency",
+          "directed",
+          "edge_count"
+        ]
+      },
+      {
+        "capability": "relation.path.search_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "max_depth",
+          "paths",
+          "search_direction"
+        ]
+      },
+      {
+        "capability": "relation.path.reverse_search_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "max_depth",
+          "paths",
+          "search_direction"
+        ]
+      },
+      {
+        "capability": "relation.compatibility.evaluate_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "comparisons"
+        ]
+      },
+      {
+        "capability": "relation.compose.execute_v033",
+        "family": "F06",
+        "status": "CANDIDATE_COMPOSED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "relation",
+          "status"
+        ]
+      },
+      {
+        "capability": "relation.conditions.evaluate_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "all_satisfied",
+          "outcomes"
+        ]
+      },
+      {
+        "capability": "relation.temporal.order_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "frame_id",
+          "relation",
+          "time_roles_preserved"
+        ]
+      },
+      {
+        "capability": "relation.part_whole.validate_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "cycles_are_world_error",
+          "edges_deleted",
+          "findings"
+        ]
+      },
+      {
+        "capability": "relation.reciprocity.assess_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "edge_id",
+          "explicit_reverse_edge_ids",
+          "reciprocity_status",
+          "reverse_edge_exists",
+          "symmetry_inferred"
+        ]
+      },
+      {
+        "capability": "relation.cycles.classify_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "classification",
+          "cycle_means_error",
+          "cycles",
+          "search_steps",
+          "search_truncated"
+        ]
+      },
+      {
+        "capability": "relation.invariants.compare_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "left",
+          "right",
+          "semantic_equivalence",
+          "structural_invariants_equal"
+        ]
+      },
+      {
+        "capability": "relation.evidence.qualify_v033",
+        "family": "F06",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "evidence_records",
+          "missing_evidence_ids",
+          "relation_id",
+          "support_strength_inferred"
+        ]
+      },
+      {
+        "capability": "relation.extract.from_source_v033",
+        "family": "F06",
+        "status": "summarized",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "assertion_ids",
+          "causality_inferred",
+          "coverage",
+          "proposition_ids",
+          "relations",
+          "source_id",
+          "status"
+        ]
+      },
+      {
+        "capability": "world.state.validate_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "issues",
+          "model_executable",
+          "temporal_role",
+          "valid"
+        ]
+      },
+      {
+        "capability": "world.state.compare_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "causality_inferred",
+          "comparison",
+          "operation",
+          "same_context",
+          "same_time_frame"
+        ]
+      },
+      {
+        "capability": "world.state.delta.compute_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "causality_inferred",
+          "comparison",
+          "operation",
+          "same_context",
+          "same_time_frame"
+        ]
+      },
+      {
+        "capability": "world.transition.validate_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "issues",
+          "observation_claimed",
+          "valid"
+        ]
+      },
+      {
+        "capability": "world.transition.project_v033",
+        "family": "F07",
+        "status": "PROJECTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "changed_variables",
+          "observation_or_simulation",
+          "projected_state",
+          "status",
+          "unsatisfied_conditions",
+          "untouched_variables"
+        ]
+      },
+      {
+        "capability": "world.phenomenon.decompose_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "causal_mechanism_established",
+          "components",
+          "created_at",
+          "epistemic_status",
+          "id",
+          "interactions",
+          "phenomenon",
+          "phenomenon_id",
+          "unresolved_record_ids"
+        ]
+      },
+      {
+        "capability": "world.system.compose_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "ambiguous_ports",
+          "created_at",
+          "id",
+          "interfaces",
+          "physical_system_validated",
+          "subsystem_ids",
+          "subsystems"
+        ]
+      },
+      {
+        "capability": "world.system.interfaces.compare_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "incompatible_or_unpaired_ports",
+          "matching_ports",
+          "physical_compatibility"
+        ]
+      },
+      {
+        "capability": "world.interaction.record_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "conditions",
+          "created_at",
+          "epistemic_status",
+          "evidence_ids",
+          "id",
+          "interaction",
+          "participants",
+          "record_type"
+        ]
+      },
+      {
+        "capability": "world.feedback.classify_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "cycle_nodes",
+          "dynamics_simulated",
+          "edge_ids",
+          "feedback_sign",
+          "topology"
+        ]
+      },
+      {
+        "capability": "world.observation.attach_state_v033",
+        "family": "F07",
+        "status": "LINKED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "causal_claim",
+          "relation_id",
+          "status"
+        ]
+      },
+      {
+        "capability": "world.object.describe_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "direct_relations",
+          "id",
+          "kind",
+          "record",
+          "unknown_fields_retained"
+        ]
+      },
+      {
+        "capability": "world.properties.compare_v033",
+        "family": "F07",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "results",
+          "unit_conversion_performed"
+        ]
+      },
+      {
+        "capability": "world.state.from_observation_v033",
+        "family": "F07",
+        "status": "PERSISTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "measured_variable_count",
+          "observation_id",
+          "state",
+          "status"
+        ]
+      },
+      {
+        "capability": "world.transition.from_states_v033",
+        "family": "F07",
+        "status": "PERSISTED_CANDIDATE",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "status",
+          "transition"
+        ]
+      },
+      {
+        "capability": "representation.fields.project_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "omitted_top_level_fields",
+          "projection",
+          "requested_missing_paths",
+          "transformation_executed"
+        ]
+      },
+      {
+        "capability": "representation.edges.reify_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "count",
+          "edge_semantics_preserved",
+          "relations"
+        ]
+      },
+      {
+        "capability": "representation.loss.assess_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "added_paths",
+          "changed_paths",
+          "exact_reconstruction",
+          "lost_paths",
+          "retained_paths"
+        ]
+      },
+      {
+        "capability": "representation.transforms.compose_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "applied_steps",
+          "conflicts",
+          "reversibility",
+          "transformed"
+        ]
+      },
+      {
+        "capability": "representation.transforms.compare_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "compatible_structure",
+          "differences",
+          "same_transformation_proven"
+        ]
+      },
+      {
+        "capability": "representation.expand.references_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "budget_exhausted",
+          "expanded_records",
+          "root",
+          "unresolved_references"
+        ]
+      },
+      {
+        "capability": "representation.records.filter_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "excluded_indexes",
+          "included",
+          "predicate_logic",
+          "predicate_outcomes_detailed"
+        ]
+      },
+      {
+        "capability": "representation.jsonld.project_v033",
+        "family": "F08",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "@context",
+          "@graph",
+          "semantic_completeness",
+          "unmapped_fields"
+        ]
+      },
+      {
+        "capability": "paths.reuse.find_v033",
+        "family": "F14",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "paths",
+          "paths_executed",
+          "ranking_semantic"
+        ]
+      },
+      {
+        "capability": "paths.coverage.assess_v033",
+        "family": "F14",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "coverage",
+          "missing",
+          "path_id",
+          "usable_without_revalidation"
+        ]
+      },
+      {
+        "capability": "patrimony.bundle.build_v033",
+        "family": "F17",
+        "status": "EXECUTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "bundle_complete",
+          "content_sha256",
+          "deleted_or_merged",
+          "depth",
+          "external_reference_ids",
+          "record_type",
+          "records"
+        ]
+      },
+      {
+        "capability": "patrimony.bundle.restore_v033",
+        "family": "F17",
+        "status": "VERIFIED_NOOP",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "already_identical_ids",
+          "bundle_hash_verified",
+          "conflict_ids",
+          "edges_restored",
+          "restored_ids",
+          "status"
+        ]
+      },
+      {
+        "capability": "domain.record.ingest_v033",
+        "family": "F02",
+        "status": "PERSISTED",
+        "contract_check": "TESTED_PASS",
+        "fixture_mode": "synthetic_isolated_graph",
+        "output_type": "dict",
+        "output_keys": [
+          "instance",
+          "status"
+        ]
+      }
+    ],
+    "outcomes": {
+      "EXECUTED": 81,
+      "PARSED": 4,
+      "STRUCTURED_CONTENT_CONSUMED": 1,
+      "VALID": 2,
+      "summarized": 3,
+      "COMPLETED": 1,
+      "abstention_no_source_linked_definition": 1,
+      "CANDIDATE_COMPOSED": 1,
+      "PROJECTED": 1,
+      "LINKED": 1,
+      "PERSISTED": 2,
+      "PERSISTED_CANDIDATE": 1,
+      "VERIFIED_NOOP": 1
+    }
+  },
+  "persisted_candidate": {
+    "version": "V0.33",
+    "status": "EXECUTED",
+    "candidate_data_used": true,
+    "synthetic_data_used": false,
+    "network_request_performed": false,
+    "receipts": [
+      {
+        "capability": "source.cache.search_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [],
+        "output_keys": [
+          "cached_sources",
+          "network_request_performed",
+          "ranking_is_semantic"
+        ],
+        "result_summary": {
+          "network_request_performed": false
+        }
+      },
+      {
+        "capability": "source.interpretation.coverage_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "d5e87510-9089-5853-ac47-1d96a34a68bd"
+        ],
+        "output_keys": [
+          "content_comprehension_claimed",
+          "interpretation_count",
+          "source_id",
+          "statuses",
+          "unresolved_paths"
+        ],
+        "result_summary": {
+          "interpretation_count": 0,
+          "statuses": [],
+          "unresolved_paths": []
+        }
+      },
+      {
+        "capability": "source.versions.compare_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [],
+        "output_keys": [
+          "change_comparison",
+          "versions"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "document.concept.reverse_search_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [],
+        "output_keys": [
+          "matches",
+          "ranking_basis",
+          "semantic_search_claimed"
+        ],
+        "result_summary": {
+          "matches": [
+            {
+              "id": "40517f71-4218-53fa-be47-5caf7f302bc5",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "a455f73e-bc4d-584c-be34-db9bed8e511f",
+              "kind": "knowledge_summary",
+              "score": 3,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "979458f3-a275-5d1d-ad6a-cbecc06fb4e1",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "6d819a66-3569-5664-abe5-490bc5625c4a",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "c88b638d-4a7f-5789-90c0-6982509d2057",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "5ec96317-722b-5396-8263-ebc1724e6fb2",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "03374caa-50fb-58ae-9567-9d3e29168582",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "9dd06112-8364-5fd3-b472-1e8e33ed09b7",
+              "kind": "knowledge_summary",
+              "score": 14,
+              "source_ids": [
+                "d5e87510-9089-5853-ac47-1d96a34a68bd"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "c5d5284f-fa97-5cb0-a38e-1b8a2e953529",
+              "kind": "knowledge",
+              "score": 1,
+              "source_ids": [
+                "2fb6dd68-8960-58b2-baac-dce8ca279b42"
+              ],
+              "source_locator": null,
+              "matched": true
+            },
+            {
+              "id": "6f5d83cf-a908-5bd0-b2f4-72b4be681341",
+              "kind": "knowledge_summary",
+              "score": 3,
+              "source_ids": [
+                "2fb6dd68-8960-58b2-baac-dce8ca279b42"
+              ],
+              "source_locator": null,
+              "matched": true
+            }
+          ]
+        }
+      },
+      {
+        "capability": "concept.characterize.persisted_v033",
+        "status": "abstention_no_source_linked_definition",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "c3affafd-0305-5f56-af2e-9c3fd0a3ef63"
+        ],
+        "output_keys": [
+          "characterization",
+          "concept_id",
+          "concept_label",
+          "definition_candidates",
+          "definition_groups",
+          "distinct_source_count",
+          "epistemic_status",
+          "excluded_as_non_definition",
+          "id",
+          "missing_dimensions",
+          "provenance_ids",
+          "record_type",
+          "same_source_repetitions_are_not_independent",
+          "scientific_validation",
+          "status",
+          "supporting_relations"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "concept.dependencies.closure_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "c3affafd-0305-5f56-af2e-9c3fd0a3ef63"
+        ],
+        "output_keys": [
+          "cycles",
+          "depth_limit",
+          "edges",
+          "record_ids",
+          "start"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "relation.path.search_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "80e9ba9e-1a52-5d37-b808-f6dcbfcaae92",
+          "77cee064-e571-5eec-a274-effa513754df"
+        ],
+        "output_keys": [
+          "max_depth",
+          "paths",
+          "search_direction"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "relation.adjacency.build_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [],
+        "output_keys": [
+          "adjacency",
+          "directed",
+          "edge_count"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "relation.evidence.qualify_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [],
+        "output_keys": [
+          "evidence_records",
+          "missing_evidence_ids",
+          "relation_id",
+          "support_strength_inferred"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "domain.record.project_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "c3affafd-0305-5f56-af2e-9c3fd0a3ef63"
+        ],
+        "output_keys": [
+          "record_id",
+          "views",
+          "views_are_semantically_equivalent"
+        ],
+        "result_summary": {}
+      },
+      {
+        "capability": "paths.reuse.find_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "7c36a541-8c14-447f-9ecb-7751a6a4315a"
+        ],
+        "output_keys": [
+          "paths",
+          "paths_executed",
+          "ranking_semantic"
+        ],
+        "result_summary": {
+          "paths_executed": false
+        }
+      },
+      {
+        "capability": "paths.coverage.assess_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "7c36a541-8c14-447f-9ecb-7751a6a4315a"
+        ],
+        "output_keys": [
+          "coverage",
+          "missing",
+          "path_id",
+          "usable_without_revalidation"
+        ],
+        "result_summary": {
+          "missing": [
+            "outcome",
+            "sources",
+            "steps",
+            "verification"
+          ]
+        }
+      },
+      {
+        "capability": "world.object.describe_v033",
+        "status": "EXECUTED",
+        "data_origin": "persisted_candidate",
+        "input_record_ids": [
+          "d5e87510-9089-5853-ac47-1d96a34a68bd"
+        ],
+        "output_keys": [
+          "direct_relations",
+          "id",
+          "kind",
+          "record",
+          "unknown_fields_retained"
+        ],
+        "result_summary": {}
+      }
+    ],
+    "capabilities_exercised": [
+      "concept.characterize.persisted_v033",
+      "concept.dependencies.closure_v033",
+      "document.concept.reverse_search_v033",
+      "domain.record.project_v033",
+      "paths.coverage.assess_v033",
+      "paths.reuse.find_v033",
+      "relation.adjacency.build_v033",
+      "relation.evidence.qualify_v033",
+      "relation.path.search_v033",
+      "source.cache.search_v033",
+      "source.interpretation.coverage_v033",
+      "source.versions.compare_v033",
+      "world.object.describe_v033"
+    ]
+  },
+  "scientific_validation_claimed": false,
+  "blocked_capabilities": [],
+  "intentional_unknown_or_abstention_responses": [
+    {
+      "capability": "concept.characterize.persisted_v033",
+      "family": "F05",
+      "status": "abstention_no_source_linked_definition",
+      "contract_check": "TESTED_PASS",
+      "fixture_mode": "synthetic_isolated_graph",
+      "output_type": "dict",
+      "output_keys": [
+        "characterization",
+        "concept_id",
+        "concept_label",
+        "definition_candidates",
+        "definition_groups",
+        "distinct_source_count",
+        "epistemic_status",
+        "excluded_as_non_definition",
+        "id",
+        "missing_dimensions",
+        "provenance_ids",
+        "record_type",
+        "same_source_repetitions_are_not_independent",
+        "scientific_validation",
+        "status",
+        "supporting_relations"
+      ]
+    }
+  ]
+}

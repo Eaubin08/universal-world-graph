@@ -1,0 +1,83 @@
+{
+  "protocol": "RETENTION_AND_CREATION_TASKS_FROM_PERSISTED_V028_EXPRESSION_RECORDS",
+  "source_code_executed": false,
+  "scientific_applicability": "not_established",
+  "results": [
+    {
+      "expression_id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+      "original_expression": "x ** 3 + 2 * x",
+      "reconstructed_expression": "x**3 + 2*x",
+      "problem_id": "v029-math-problem-1",
+      "operation": "math.differentiate",
+      "result": {
+        "expression": "x**3 + 2*x",
+        "variable": "x",
+        "result": "3*x**2 + 2",
+        "verified": true
+      },
+      "method_status": "executed_and_result_checked",
+      "result_record_id": "3742288b-1a17-5d9f-bfd0-500bdfac8c8c",
+      "reintegrated": true,
+      "problem_result_ids": [
+        "3742288b-1a17-5d9f-bfd0-500bdfac8c8c"
+      ]
+    },
+    {
+      "expression_id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+      "original_expression": "exp ( sin ( x ))",
+      "reconstructed_expression": "exp(sin(x))",
+      "problem_id": "v029-math-problem-2",
+      "operation": "math.differentiate",
+      "result": {
+        "expression": "exp(sin(x))",
+        "variable": "x",
+        "result": "exp(sin(x))*cos(x)",
+        "verified": true
+      },
+      "method_status": "executed_and_result_checked",
+      "result_record_id": "d6860356-62df-5d53-9354-716a14694543",
+      "reintegrated": true,
+      "problem_result_ids": [
+        "d6860356-62df-5d53-9354-716a14694543"
+      ]
+    },
+    {
+      "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+      "original_expression": "x ** 2 / exp ( x )",
+      "reconstructed_expression": "x**2*exp(-x)",
+      "problem_id": "v029-math-problem-3",
+      "operation": "math.differentiate",
+      "result": {
+        "expression": "x**2*exp(-x)",
+        "variable": "x",
+        "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+        "verified": true
+      },
+      "method_status": "executed_and_result_checked",
+      "result_record_id": "35e7a890-a84e-542f-8683-00cccafc3d57",
+      "reintegrated": true,
+      "problem_result_ids": [
+        "35e7a890-a84e-542f-8683-00cccafc3d57"
+      ]
+    },
+    {
+      "expression_id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+      "original_expression": "sin ( x ) * exp ( x )",
+      "reconstructed_expression": "exp(x)*sin(x)",
+      "problem_id": "v029-math-problem-4",
+      "operation": "math.differentiate",
+      "result": {
+        "expression": "exp(x)*sin(x)",
+        "variable": "x",
+        "result": "exp(x)*sin(x) + exp(x)*cos(x)",
+        "verified": true
+      },
+      "method_status": "executed_and_result_checked",
+      "result_record_id": "450a255f-3977-5a94-90e9-bba580662b26",
+      "reintegrated": true,
+      "problem_result_ids": [
+        "450a255f-3977-5a94-90e9-bba580662b26"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "status": "PARTIAL",
+  "fresh_acquisition": {
+    "source_count": 1,
+    "domains": [
+      "meteorology"
+    ],
+    "new_observations": 48,
+    "all_candidate_temperature_values_consumed": 96,
+    "source_ids": [
+      "36efe7e6-9fee-5f77-a195-9407c454142e",
+      "b448f068-31a9-5d9d-96e1-c79b570fec30"
+    ],
+    "raw_response_retained": false
+  },
+  "candidate_graph_counts_by_kind": [
+    {
+      "kind": "ARDState",
+      "count": 7
+    },
+    {
+      "kind": "ARSRepresentation",
+      "count": 7
+    },
+    {
+      "kind": "CollectiveSignal",
+      "count": 32
+    },
+    {
+      "kind": "ContinuumContext",
+      "count": 25
+    },
+    {
+      "kind": "ContinuumTransition",
+      "count": 12
+    },
+    {
+      "kind": "FractalStructure",
+      "count": 24
+    },
+    {
+      "kind": "LearnedLinguisticStructure",
+      "count": 1082
+    },
+    {
+      "kind": "MemoryRepresentation",
+      "count": 56
+    },
+    {
+      "kind": "PathMemoryRecord",
+      "count": 21
+    },
+    {
+      "kind": "PointCloudRecord",
+      "count": 97
+    },
+    {
+      "kind": "SymbolInterpretation",
+      "count": 118
+    },
+    {
+      "kind": "SymbolRecord",
+      "count": 119
+    },
+    {
+      "kind": "adaptive_acquisition",
+      "count": 1
+    },
+    {
+      "kind": "anti_ouroboros_finding",
+      "count": 2
+    },
+    {
+      "kind": "assertion",
+      "count": 585
+    },
+    {
+      "kind": "cognitive_method_experience",
+      "count": 195
+    },
+    {
+      "kind": "cognitive_method_step_execution",
+      "count": 755
+    },
+    {
+      "kind": "cognitive_reconstruction_problem",
+      "count": 91
+    },
+    {
+      "kind": "concept",
+      "count": 983
+    },
+    {
+      "kind": "contextual_reference_resolution",
+      "count": 32
+    },
+    {
+      "kind": "doctrine_source_reference",
+      "count": 42
+    },
+    {
+      "kind": "dynamic_method_composition",
+      "count": 186
+    },
+    {
+      "kind": "dynamic_path_candidate",
+      "count": 977
+    },
+    {
+      "kind": "entity",
+      "count": 4558
+    },
+    {
+      "kind": "etymological_knowledge",
+      "count": 1
+    },
+    {
+      "kind": "evidence",
+      "count": 6996
+    },
+    {
+      "kind": "explanatory_model",
+      "count": 1
+    },
+    {
+      "kind": "exploration",
+      "count": 66
+    },
+    {
+      "kind": "exploration_dimension",
+      "count": 30
+    },
+    {
+      "kind": "exploration_outcome",
+      "count": 103
+    },
+    {
+      "kind": "exploration_path",
+      "count": 2468
+    },
+    {
+      "kind": "exploration_step",
+      "count": 2138
+    },
+    {
+      "kind": "grounded_answer",
+      "count": 1
+    },
+    {
+      "kind": "independence_assessment",
+      "count": 205
+    },
+    {
+      "kind": "knowledge",
+      "count": 405
+    },
+    {
+      "kind": "knowledge_composition",
+      "count": 2
+    },
+    {
+      "kind": "knowledge_gap",
+      "count": 166
+    },
+    {
+      "kind": "knowledge_summary",
+      "count": 25
+    },
+    {
+      "kind": "knowledge_transformation",
+      "count": 1
+    },
+    {
+      "kind": "linguistic_analysis",
+      "count": 11
+    },
+    {
+      "kind": "linguistic_frame",
+      "count": 1831
+    },
+    {
+      "kind": "mathematical_expression",
+      "count": 247
+    },
+    {
+      "kind": "method",
+      "count": 246
+    },
+    {
+      "kind": "method_composition_execution",
+      "count": 195
+    },
+    {
+      "kind": "method_execution",
+      "count": 11
+    },
+    {
+      "kind": "method_experience",
+      "count": 6
+    },
+    {
+      "kind": "method_trajectory",
+      "count": 196
+    },
+    {
+      "kind": "observation",
+      "count": 128
+    },
+    {
+      "kind": "origin",
+      "count": 66
+    },
+    {
+      "kind": "path",
+      "count": 80
+    },
+    {
+      "kind": "phenomenon",
+      "count": 27
+    },
+    {
+      "kind": "provenance",
+      "count": 67
+    },
+    {
+      "kind": "semantic_proposition",
+      "count": 284
+    },
+    {
+      "kind": "semantic_repetition_audit",
+      "count": 13
+    },
+    {
+      "kind": "source",
+      "count": 57
+    },
+    {
+      "kind": "source_capability",
+      "count": 19
+    },
+    {
+      "kind": "source_interpretation",
+      "count": 6
+    }
+  ],
+  "candidate_edges": 16049,
+  "integrity": "ok"
+}

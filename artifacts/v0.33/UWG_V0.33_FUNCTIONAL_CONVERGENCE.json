@@ -1,0 +1,121 @@
+{
+  "version": "V0.33",
+  "families_with_new_operations": [
+    "F01",
+    "F02",
+    "F03",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F14",
+    "F17"
+  ],
+  "operation_counts": {
+    "F01": 17,
+    "F02": 11,
+    "F03": 14,
+    "F05": 16,
+    "F06": 15,
+    "F07": 15,
+    "F08": 8,
+    "F14": 2,
+    "F17": 2
+  },
+  "convergence_chains_exercised": [
+    {
+      "id": "C01",
+      "chain": [
+        "F01",
+        "F03",
+        "F05",
+        "F06",
+        "F07",
+        "F17"
+      ],
+      "exercise": "source structured parse; comprehension extraction; relation/world outputs; candidate reuse"
+    },
+    {
+      "id": "C02",
+      "chain": [
+        "F03",
+        "F05",
+        "F13",
+        "F14",
+        "F01"
+      ],
+      "exercise": "document comprehension + concept extraction; method/path/native source consumers reused; path search is retrieval only"
+    },
+    {
+      "id": "C04",
+      "chain": [
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "exercise": "definition/property/state and actual projection/transform operations"
+    },
+    {
+      "id": "C07",
+      "chain": [
+        "F01",
+        "F07",
+        "F15",
+        "F16",
+        "F17"
+      ],
+      "exercise": "source linked observation projection and state delta; no empirical model validation"
+    },
+    {
+      "id": "C08",
+      "chain": [
+        "F05",
+        "F14",
+        "F01",
+        "F03",
+        "F17"
+      ],
+      "exercise": "candidate path lookup and cache search; no network request"
+    },
+    {
+      "id": "C10",
+      "chain": [
+        "F17",
+        "F05",
+        "F06",
+        "F07",
+        "F18"
+      ],
+      "exercise": "bounded bundle construction, digest-gated restore, graph consumers"
+    },
+    {
+      "id": "C12",
+      "chain": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "exercise": "variable composition remains open; 9 families gained new V0.33 operators"
+    }
+  ],
+  "shared_runtime": true,
+  "semantic_truth_or_causality_inferred": false
+}

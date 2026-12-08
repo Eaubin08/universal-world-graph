@@ -1,0 +1,42 @@
+{
+  "status": "TESTED_PASS_FOR_FOCUSED_FIXTURES",
+  "paths": [
+    {
+      "language": "en",
+      "fixture_only": true,
+      "status": "composed",
+      "proposition_count": 1,
+      "stored_frame_count": 5,
+      "parse_comparison": {
+        "spacy_clause_count": 2,
+        "donor_frame_count": 1,
+        "candidate_count": 1,
+        "disagreements": []
+      },
+      "runtime_seconds": 7.9021,
+      "source_id": "controlled-en"
+    },
+    {
+      "language": "fr",
+      "fixture_only": true,
+      "status": "composed",
+      "proposition_count": 2,
+      "stored_frame_count": 5,
+      "parse_comparison": {
+        "spacy_clause_count": 1,
+        "donor_frame_count": 1,
+        "candidate_count": 2,
+        "disagreements": []
+      },
+      "runtime_seconds": 1.6934,
+      "source_id": "controlled-fr"
+    }
+  ],
+  "semantic_frame_source": "recovered candidate grammar + spaCy dependency clauses + legacy finite patterns",
+  "memory_and_truth_authority": "UWG shared graph and epistemic statuses",
+  "unresolved_or_unvalidated": [
+    "general scientific prose coverage",
+    "cross-paragraph reference accuracy outside focused cases",
+    "independent human fidelity evaluation"
+  ]
+}

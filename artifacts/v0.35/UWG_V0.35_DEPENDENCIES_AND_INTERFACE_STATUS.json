@@ -1,0 +1,19 @@
+{
+  "version": "V0.35",
+  "runtime": "single shared RuntimeEngine and candidate graph",
+  "optional_local_dependencies": [
+    "Pint",
+    "SymPy"
+  ],
+  "network_fetch_performed": false,
+  "paid_cloud_used": false,
+  "external_motors_rebuilt": false,
+  "Brody_adapter": "EXTERNAL_DEPENDENCY_REQUIRED; package brody not installed in this runtime",
+  "kx108_authority": "UNCHANGED",
+  "statuses": [
+    "IMPLEMENTED",
+    "TESTED_PASS",
+    "PARTIAL",
+    "BLOCKED"
+  ]
+}

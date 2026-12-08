@@ -1,0 +1,11 @@
+{
+  "triggered_by_reconstruction": 0,
+  "substantive_content_acquired": 0,
+  "status": "NOT_EXERCISED",
+  "existing_v020": {
+    "status": "NOT_EXERCISED",
+    "reference_gaps_created": 32,
+    "network_acquisition_triggered_by_gap": false,
+    "reason": "Reference candidate gaps were persisted; autonomous external acquisition was not invoked in this evaluation run."
+  }
+}

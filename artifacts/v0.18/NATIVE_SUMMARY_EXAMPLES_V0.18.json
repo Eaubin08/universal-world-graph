@@ -1,0 +1,360 @@
+{
+  "status": "HISTORICAL_ENGINE_OUTPUTS_RETAINED_AS_CANDIDATES",
+  "examples": [
+    {
+      "summary_id": "1f9ff0da-f798-5464-b7df-d0a291205cc8",
+      "label": "Semantic source summary: 14.7 Viscosity and Turbulence - University Physics Volume 1 | OpenStax",
+      "domain": "physics",
+      "epistemic_status": "derived_from_source",
+      "claim_count": 15,
+      "claims": [
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "88c83b4e-7f4b-5f46-be5f-3f1d9c5b3903"
+          ],
+          "proposition_ids": [
+            "a41d5ac4-9559-54b7-9e11-a5cbfde6d966"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source states that Friction depends on the types of materials in contact and is proportional to the normal force."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "3d683799-97f4-5a0c-8246-42fe329e81e6"
+          ],
+          "proposition_ids": [
+            "dac9d33c-fed7-5d98-91a0-5af204782e9d"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source states that We explained that at low speeds, the drag is proportional to the velocity, whereas at high speeds, drag is proportional to the velocity squared."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "174dc26b-d811-5bf3-a99f-d139d4844c40"
+          ],
+          "proposition_ids": [
+            "489a8451-d608-5abc-858e-c82901282975"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source proposes a causal link from viscosity to drag between layers as well as with the fixed surface."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "fa57f71d-c6cc-5ed6-a2c2-ff53b8131bab"
+          ],
+          "proposition_ids": [
+            "11852a16-4751-5498-8428-5b94ecd7a67a"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "Turbulence is a fluid flow in which layers mix together via eddies and swirls."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "f6d0626c-1c68-5865-8a7e-205bdbb5a596"
+          ],
+          "proposition_ids": [
+            "3c586d3f-6279-5614-8438-4d20da8602c8"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source proposes a causal link from high speeds to turbulence."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "2b7ec6b2-7d29-50c9-83e2-e06e3653f835"
+          ],
+          "proposition_ids": [
+            "4b04fa7d-436a-5c66-88f7-6fbdd5198f22"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source states that F is proportional to the area A of the plate."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "dd608d0d-66a7-5d22-a3ad-b899d29ca931"
+          ],
+          "proposition_ids": [
+            "3805d178-25d1-5244-8b38-560a57985c7c"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source states that F is inversely proportional to the distance between the plates L."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "5154672e-c3be-583a-8dc2-eeee18f79cd8"
+          ],
+          "proposition_ids": [
+            "1f4ffb30-e79f-5633-8c4c-61197797f403"
+          ],
+          "source_ids": [
+            "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+          ],
+          "text": "The source states that Fourth, F is is proportional to the coefficient of viscosity , η η."
+        }
+      ],
+      "source_ids": [
+        "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+      ],
+      "origin_database": "data\\v0.17_build_final2.sqlite3"
+    },
+    {
+      "summary_id": "1126519c-fcf2-5d3c-bbbf-b11e1032a87f",
+      "label": "Semantic source summary: 14.5 Fluid Dynamics - University Physics Volume 1 | OpenStax",
+      "domain": "physics",
+      "epistemic_status": "derived_from_source",
+      "claim_count": 9,
+      "claims": [
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "b1810d46-8539-5457-bf72-37eeadff5577"
+          ],
+          "proposition_ids": [
+            "25270099-c9c9-58ed-b443-a1450085dade"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "An ideal fluid is a fluid with negligible viscosity."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "9245c73a-afe4-5c7d-b330-30b6648335c2"
+          ],
+          "proposition_ids": [
+            "0e483241-c957-5811-94c8-8bceea50a174"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "Viscosity is a measure of the internal friction in a fluid; we examine it in more detail in Viscosity and Turbulence."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "4f2ad38d-115f-5fc1-b277-8993d4a3c94e"
+          ],
+          "proposition_ids": [
+            "8f22be93-1765-5720-aa11-b1d8951e64fc"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "Another method for representing fluid motion is a streamline."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "8da077b0-1fca-59fd-94de-b905614e2f79"
+          ],
+          "proposition_ids": [
+            "0d80afae-fdc9-55ab-a6b7-bf2c37413ed2"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "The first fluid exhibits a laminar flow (sometimes described as a steady flow), represented by smooth, parallel streamlines."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "7399fb5f-94fc-5636-9f3a-e0dcad23993d"
+          ],
+          "proposition_ids": [
+            "3e2a06c8-b39d-58f3-9153-8b5b5cd997b6"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "But flow rate also depends on the size and shape of the river."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "e101fa79-c90d-5ac2-962e-a34599b00275"
+          ],
+          "proposition_ids": [
+            "13ce5cdf-2dae-530e-9378-1db3c89b2bb0"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "The source states that The relationship tells us that flow rate is is proportional to both the average speed of the fluid and the cross-sectional area of a river, pipe, or other conduit."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "f3b95c6c-e644-541e-8cec-9d7fd612bf7f"
+          ],
+          "proposition_ids": [
+            "59946e52-ab9f-59b1-bbef-1605ca5ed46a"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "The source proposes a causal link from The nozzle to a considerably faster stream merely by constricting the flow to a narrower tube."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "f4f08720-525b-55a8-a714-be68c073cc37"
+          ],
+          "proposition_ids": [
+            "23ec8c9e-197d-52b3-9383-9fe875715165"
+          ],
+          "source_ids": [
+            "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+          ],
+          "text": "The source states that The solution to the last part of the example shows that speed is inversely proportional to the square of the radius of the tube, making for large effects when radius varies."
+        }
+      ],
+      "source_ids": [
+        "f568c5b2-c27b-5a92-994c-5a3b37a57a56"
+      ],
+      "origin_database": "data\\v0.17_build_final2.sqlite3"
+    },
+    {
+      "summary_id": "v0.17_build_final2::a3016b60-230b-57ce-a459-8577a9371b86",
+      "label": "Semantic source summary: 14.1 Fluids, Density, and Pressure - University Physics Volume 1 | OpenStax",
+      "domain": "physics",
+      "epistemic_status": "derived_from_source",
+      "claim_count": 18,
+      "claims": [
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "56d854bb-93b5-5de4-8e3a-cce35d9b378e"
+          ],
+          "proposition_ids": [
+            "9e1ffc37-8397-586c-aa41-98e72c85b12f"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "The atoms or molecules in a solid are in close proximity to each other, and there is a significant force between these molecules."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "46013440-0210-50cb-940c-ded19258b80e"
+          ],
+          "proposition_ids": [
+            "ee936c3e-7167-580e-9710-ca54bbb84266"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "Under some cases, the source marks this relation as modal (can): the force between molecules — causes → the molecules to organize into a lattice as shown in Figure 14."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "be8b2097-df66-5385-a7ce-97b30d33fc16"
+          ],
+          "proposition_ids": [
+            "1de534f3-758e-5a0f-8890-2a253ab1e7c9"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "The source proposes a causal link from Even a large force to only small displacements in the atoms or molecules of the lattice, and the solid maintains its shape."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "2966bf3c-784b-5ecb-bf29-15a8adc3c3cf"
+          ],
+          "proposition_ids": [
+            "a113ee1e-6bb4-5c2d-a20d-869c0e46deb0"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "Density is a important characteristic of substances."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "b9eca891-965b-5ee2-8c41-41e2720bfb25"
+          ],
+          "proposition_ids": [
+            "97c0606e-a055-5a06-a26f-cd45fa4981e3"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "The average density of a substance or object is defined as its mass per unit volume."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "c52021d9-877e-586f-8ca6-9f9aadccecb6"
+          ],
+          "proposition_ids": [
+            "de7c045b-8051-5686-a629-da16ef7ca8cf"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "The source relates an increase in The density of water to decreasing temperature, reaching a maximum at 4."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "980aa1a0-91ff-5b2d-902b-21dcbfa2e03d"
+          ],
+          "proposition_ids": [
+            "4ce86ab3-4081-57fc-b52d-2c1758c48768"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "A solid iron bar is a example of a homogeneous substance."
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "0c9f7541-9bd9-5c66-8518-190fdcb0e142"
+          ],
+          "proposition_ids": [
+            "35f48f58-abcf-5221-833b-9b5f9a3ac7ed"
+          ],
+          "source_ids": [
+            "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+          ],
+          "text": "A chunk of Swiss cheese is a example of a heterogeneous material containing both the solid cheese and gas-filled voids."
+        }
+      ],
+      "source_ids": [
+        "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+      ],
+      "origin_database": "data\\v0.17_build_final2.sqlite3"
+    }
+  ],
+  "limitations": [
+    "Examples were generated by earlier UWG runs and were not independently human-rated during V0.18.",
+    "Claims preserve source and proposition references where present."
+  ]
+}

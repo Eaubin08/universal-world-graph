@@ -1,0 +1,2809 @@
+{
+  "status": "EXERCISED",
+  "diverse_operation_sequences": [
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.context_expand",
+      "experience.retrieve",
+      "experience.compare",
+      "language.reconstruct_arguments",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.context_expand",
+      "experience.retrieve",
+      "experience.compare",
+      "semantics.compose_propositions",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.context_expand",
+      "memory.group_occurrences",
+      "experience.retrieve",
+      "experience.compare",
+      "semantics.reconstruct_from_memory",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.multidimensional_context",
+      "experience.retrieve",
+      "experience.compare",
+      "semantics.compose_propositions",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.retrieve_for_problem",
+      "experience.retrieve",
+      "experience.compare",
+      "language.reconstruct_arguments",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.retrieve_for_problem",
+      "memory.group_occurrences",
+      "experience.retrieve",
+      "experience.compare",
+      "semantics.reconstruct_from_memory",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.symbolic_context",
+      "experience.retrieve",
+      "experience.compare",
+      "language.reconstruct_arguments",
+      "problem.verify"
+    ],
+    [
+      "problem.classify",
+      "problem.decompose",
+      "memory.symbolic_context",
+      "memory.group_occurrences",
+      "experience.retrieve",
+      "experience.compare",
+      "semantics.reconstruct_from_memory",
+      "problem.verify"
+    ]
+  ],
+  "composition_count": 183,
+  "problem_traces": [
+    {
+      "problem_id": "030754f7-343f-565a-936e-97df125d19e0",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "06bc3bea-3f93-511e-bdbf-6943709ef782",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "0b0cd6f9-9de0-5161-8300-1e0eaa1f880f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "0ce46ffd-2793-5e37-ab3e-b7e1d411c44e",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "0cfdd435-8da9-54f5-bffa-d0d1ef755483",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "0ea4610f-ed8d-5476-bddb-e2cad4ef7412",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "106ad2d2-dd99-52fa-85c7-6dc071d8b5f5",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "12321ecb-f8e2-58bd-a6e5-7466db4883bc",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "14fe336b-2596-53f5-9069-2f092fba9de8",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "1b6c104d-abac-5b35-a321-1b8af0ecabb3",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "1fe1353c-16b1-5a4a-9e46-8cf3111105e7",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "235dedf5-38a1-570e-b9e4-18063442a8eb",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "27c97f58-2ec1-586d-9977-4a3ea0a8676f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "2934e6ea-ae36-5e53-9299-c3886948a5ae",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "30850cbc-4493-5307-b28a-c322385d02dc",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "3104a89b-6ff6-59b7-a5bf-4389495c5831",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "3524ac99-6cc9-5670-a3d8-d1cdc0fd89cf",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "355081ea-f313-5483-bbb2-d9eec2299bec",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "36e7c52e-bdfa-5db7-b1da-6599710e3637",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "3d4f289a-5645-56ab-b58e-f01eb69d0ae0",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "4115cb11-5cf1-57bc-9021-c0ab366b5edf",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "435515ca-24a9-5411-97bf-ab87d4edb8bc",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "4408cfdb-5c5f-511b-9d90-65fac162926f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "4410a24a-003e-5943-a719-41600738c027",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "4606d4b6-60b9-5cc4-a1bc-97da25eaa3e1",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "47123e24-2023-5963-b2d2-497e6d40bac5",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "475a6999-2e71-5862-904f-0e5de0554438",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "53905e5e-b1b2-5a84-8d39-3eb2e0037bc0",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "53cd7b83-100c-568f-a196-5a54a5d3016d",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "54830387-e1e2-5ce1-9e7a-dfa3285f4056",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "5674acde-3587-5f5c-ac4c-a751eb648c29",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "581e34ff-c7bf-50f9-a2ce-84d498d3746f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "592f9bd4-edac-58ef-962d-ccb215e858d6",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "5ae524fd-cf31-51f6-8e26-f6d2c41ecfbc",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "61273587-c52d-5320-b409-5f6f68ce41d4",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "68e9a602-91bf-5d1e-ba4e-8826d066a069",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6b993e0e-4cc4-5bdc-b902-5cdf406627c0",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6c50b8d4-a346-5239-bc97-41dd30d1c72c",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6c832d18-6d79-5c4d-b75b-273aac3323f2",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6d7076f0-f115-5319-9785-4becaf6f1d41",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6d903c5b-2a71-560a-a9e6-aa627c01763e",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "6d909c4f-2692-5fdd-9c04-9716d4afc04e",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "707ad40d-6d05-537a-bd3f-a2343c871749",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "722f4161-5952-592a-a49f-67e682892e31",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "7276a83e-101f-532f-b11f-ba83f7cb0aa4",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "73a4441b-e5ce-583f-a769-334a0415278c",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "76f41b69-9aca-574b-bd0d-39411f3ea13d",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "7aea7310-1b3c-5e6c-b0ad-62bd191f2cb1",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "7b10ec54-e51d-59ae-8a16-7d2b8aa34092",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "7bd602da-96c4-557a-ae2e-7b6182fe279c",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "7d8ffca3-c09c-5d5f-a44b-644ced428310",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "895d1f17-d131-59b2-9c6f-4630ba77e40b",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "8aa0bf4d-7847-5b0f-8ea2-d5c505005fc9",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "8cc3cc05-243c-5e8b-a446-82a86afd2bc5",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "923874c9-2b67-5dab-94f3-59311a70a731",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "9ce7fb5d-1be1-54d1-8285-4395387b5c02",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "9e55a051-f179-526f-975a-7932bfdf35d1",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "a527a05b-bd5f-57db-a1b4-764468684dee",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "a5b42163-b89f-5c3e-9b78-23f60d33852e",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "a7b754f2-41a0-5c3f-9ed3-1cff2c496481",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "a8edcbd6-52f4-5eff-9274-2a9d337ed35b",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "adb1e710-ca98-5823-b187-99243c60ba80",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "b578a01b-5559-5fec-8111-d2d17947a690",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "bc019b32-f059-53f0-a098-c52895ded8bf",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "bc15236a-2e5b-53e2-9af4-322b7d6ff62c",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "bc729cf7-f7ef-58f2-a10c-2c2699c69b6d",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "be79a8cc-8adb-579e-bd4c-2e068673c376",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "bffeed41-9dc5-5ba1-8e3b-05a30759c6c5",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "c4e10cc6-d4a6-525f-baec-6bccc601df76",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "c53a7225-887e-573d-b842-d1e0708ef7f2",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "c98b3285-0204-55d4-ae5a-ef58748fd979",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "cef6a040-554e-50af-b6e5-652dcbbd34c3",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "cfdf2928-fdb8-5ea0-bc1b-5be731fd1b88",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "d0c90e1a-53e6-5f2c-9613-32af96695c7a",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context"
+      ],
+      "outcomes": [
+        "verified_in_scope"
+      ],
+      "state_changed_after_reorientation": false,
+      "anti_ouroboros_stagnation": null
+    },
+    {
+      "problem_id": "d2b86fad-7335-56f0-9138-d8f050ff47f7",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "d3ab218d-ba63-5a32-b83a-71e2f224186f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "d4ff7c70-9df3-55ec-bb22-59273659ff21",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "daa33bba-ec5b-5053-ac80-70f98a973c26",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "dc62dd64-1ce5-5ed0-b17e-8c3604acdfc1",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "df463f20-a18f-5271-b45f-70610451e858",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "e002b61d-50ae-5d3d-a449-29b3f68af3fe",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "e35e3a4b-15db-5fb5-933b-a9e6d49c9e56",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "lexical"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "e443eecb-bcec-5e6d-adcc-a7c4f8c6307b",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "e4b9f93d-8088-52af-a775-5f51efe9c114",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "lexical"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "ecb9ef38-ecb1-5edc-b3d0-70882bc7543c",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "lexical"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": false
+    },
+    {
+      "problem_id": "f0300ca8-2304-56d9-9437-102ad7a24386",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "lexical"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "f0ecbb62-06ae-5b06-95e3-40ace47c4058",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "f3b955d7-34bc-5c24-b270-df5ef2b483b8",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "lexical"
+      ],
+      "outcomes": [
+        "verified_in_scope",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": false
+    },
+    {
+      "problem_id": "f632485f-7b9c-55a3-9559-3f877f613b7f",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.symbolic_context",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "memory.group_occurrences",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.reconstruct_from_memory",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "progressive_context",
+        "lexical"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "f8302243-a500-5c37-a461-d3980dc7a311",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.multidimensional_context",
+        "experience.retrieve",
+        "experience.compare",
+        "semantics.compose_propositions",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "multidimensional"
+      ],
+      "outcomes": [
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    },
+    {
+      "problem_id": "fdd603d3-76ec-5ae2-89a6-e5f7333358ce",
+      "operations": [
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.retrieve_for_problem",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify",
+        "problem.classify",
+        "problem.decompose",
+        "memory.context_expand",
+        "experience.retrieve",
+        "experience.compare",
+        "language.reconstruct_arguments",
+        "problem.verify"
+      ],
+      "strategies": [
+        "progressive_context",
+        "symbolic",
+        "progressive_context"
+      ],
+      "outcomes": [
+        "partial",
+        "partial",
+        "partial"
+      ],
+      "state_changed_after_reorientation": null,
+      "anti_ouroboros_stagnation": true
+    }
+  ]
+}

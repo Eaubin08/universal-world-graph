@@ -1,0 +1,93 @@
+{
+  "records": [
+    {
+      "context": {
+        "domain": "linguistics",
+        "epistemic_status": "asserted_in_source",
+        "license": "CC BY-SA/GFDL attribution required",
+        "provenance_ids": [
+          "c0153611-0f0c-5836-ae34-c38c90ab389b"
+        ]
+      },
+      "id": "7efa642c-d00a-57a7-9850-33f130bc7ba8",
+      "label": "Etymology candidate: viscosity",
+      "payload": {
+        "id": "7efa642c-d00a-57a7-9850-33f130bc7ba8",
+        "independent_validation": false,
+        "language": "en",
+        "license_attribution_required": true,
+        "origin_forms": [
+          {
+            "parameters": [
+              "en",
+              "frm",
+              "viscosité"
+            ],
+            "source_locator": "Wiktionary:parse/Etymology/template:5",
+            "template": "bor"
+          },
+          {
+            "parameters": [
+              "en",
+              "fro",
+              "viscosité"
+            ],
+            "source_locator": "Wiktionary:parse/Etymology/template:36",
+            "template": "der"
+          },
+          {
+            "parameters": [
+              "en",
+              "la-med",
+              "viscositas"
+            ],
+            "source_locator": "Wiktionary:parse/Etymology/template:67",
+            "template": "der"
+          }
+        ],
+        "page_id": 76079,
+        "raw_section_persisted": false,
+        "revision_id": null,
+        "section_hash": "880ca8550b81782dbbf2821186581c95e48117900bb04216635fa81ad868866f",
+        "section_present": true,
+        "source_id": "c0153611-0f0c-5836-ae34-c38c90ab389b",
+        "source_locator": "English/Etymology section",
+        "status": "source_attested_candidate",
+        "term": "viscosity"
+      },
+      "record_type": "etymological_knowledge"
+    }
+  ],
+  "symbol_records": [
+    {
+      "context": {
+        "domain": "linguistics",
+        "language": "en",
+        "source_id": "c0153611-0f0c-5836-ae34-c38c90ab389b"
+      },
+      "created_at": "2026-12-02T09:43:06.196661+00:00",
+      "epistemic_status": "asserted_in_source",
+      "id": "5fbd62e3-5672-525f-8d34-948e6d2eda22",
+      "label": "viscosity",
+      "payload": {
+        "etymology_status": "source_attested_candidate",
+        "form": "viscosity",
+        "language": "en",
+        "meaning_record_id": "7efa642c-d00a-57a7-9850-33f130bc7ba8",
+        "notation": "lexical_form"
+      },
+      "provenance_ids": [
+        "c0153611-0f0c-5836-ae34-c38c90ab389b"
+      ],
+      "referenced_ids": [
+        "7efa642c-d00a-57a7-9850-33f130bc7ba8"
+      ],
+      "representation_type": "symbol",
+      "revision_of": "",
+      "schema_version": "1.0",
+      "valid_time": {}
+    }
+  ],
+  "source_attribution": "English Wiktionary contributors; CC BY-SA/GFDL; preserve attribution and applicable share-alike conditions.",
+  "validation": "Source-attributed candidates; not independently validated."
+}

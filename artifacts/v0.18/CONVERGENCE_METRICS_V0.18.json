@@ -1,0 +1,16 @@
+{
+  "registered_capabilities": 118,
+  "directly_exercised_in_v018_trace": [
+    "method.compose",
+    "method.execute",
+    "method.select",
+    "semantics.compose"
+  ],
+  "new_adapters": [
+    "donor grammar to UWG semantic frames",
+    "method selection/composition/experience",
+    "fractal/symbolic-temporal/swarm candidates"
+  ],
+  "all_capabilities_exercised": false,
+  "isolated_capability_count": "not exhaustively traced"
+}

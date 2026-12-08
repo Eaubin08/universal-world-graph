@@ -1,0 +1,267 @@
+{
+  "memory_ablation": {
+    "question": "What relations link condensation and the water cycle?",
+    "baseline": {
+      "selected_relation_ids": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "status": "CANDIDATE_PATH",
+      "closed": true
+    },
+    "with_memory": {
+      "selected_relation_ids": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "status": "CANDIDATE_PATH",
+      "closed": true,
+      "retrieved_status": null,
+      "contributions": [],
+      "decision_modified": false
+    },
+    "selected_path_changed": false,
+    "quality_improvement_established": false,
+    "evaluation": "internal controlled ablation on the same persisted candidate graph"
+  },
+  "memory_contribution_status": "No relevant contribution extracted/consumed for F01; memory did not modify selected path or result",
+  "math_method_executions": {
+    "protocol": "RETENTION_AND_CREATION_TASKS_FROM_PERSISTED_V028_EXPRESSION_RECORDS",
+    "source_code_executed": false,
+    "scientific_applicability": "not_established",
+    "results": [
+      {
+        "expression_id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+        "original_expression": "x ** 3 + 2 * x",
+        "reconstructed_expression": "x**3 + 2*x",
+        "problem_id": "v029-math-problem-1",
+        "operation": "math.differentiate",
+        "result": {
+          "expression": "x**3 + 2*x",
+          "variable": "x",
+          "result": "3*x**2 + 2",
+          "verified": true
+        },
+        "method_status": "executed_and_result_checked",
+        "result_record_id": "3742288b-1a17-5d9f-bfd0-500bdfac8c8c",
+        "reintegrated": true,
+        "problem_result_ids": [
+          "3742288b-1a17-5d9f-bfd0-500bdfac8c8c"
+        ]
+      },
+      {
+        "expression_id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+        "original_expression": "exp ( sin ( x ))",
+        "reconstructed_expression": "exp(sin(x))",
+        "problem_id": "v029-math-problem-2",
+        "operation": "math.differentiate",
+        "result": {
+          "expression": "exp(sin(x))",
+          "variable": "x",
+          "result": "exp(sin(x))*cos(x)",
+          "verified": true
+        },
+        "method_status": "executed_and_result_checked",
+        "result_record_id": "d6860356-62df-5d53-9354-716a14694543",
+        "reintegrated": true,
+        "problem_result_ids": [
+          "d6860356-62df-5d53-9354-716a14694543"
+        ]
+      },
+      {
+        "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+        "original_expression": "x ** 2 / exp ( x )",
+        "reconstructed_expression": "x**2*exp(-x)",
+        "problem_id": "v029-math-problem-3",
+        "operation": "math.differentiate",
+        "result": {
+          "expression": "x**2*exp(-x)",
+          "variable": "x",
+          "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+          "verified": true
+        },
+        "method_status": "executed_and_result_checked",
+        "result_record_id": "35e7a890-a84e-542f-8683-00cccafc3d57",
+        "reintegrated": true,
+        "problem_result_ids": [
+          "35e7a890-a84e-542f-8683-00cccafc3d57"
+        ]
+      },
+      {
+        "expression_id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+        "original_expression": "sin ( x ) * exp ( x )",
+        "reconstructed_expression": "exp(x)*sin(x)",
+        "problem_id": "v029-math-problem-4",
+        "operation": "math.differentiate",
+        "result": {
+          "expression": "exp(x)*sin(x)",
+          "variable": "x",
+          "result": "exp(x)*sin(x) + exp(x)*cos(x)",
+          "verified": true
+        },
+        "method_status": "executed_and_result_checked",
+        "result_record_id": "450a255f-3977-5a94-90e9-bba580662b26",
+        "reintegrated": true,
+        "problem_result_ids": [
+          "450a255f-3977-5a94-90e9-bba580662b26"
+        ]
+      }
+    ]
+  },
+  "runtime": "canonical RuntimeEngine and shared candidate SQLite",
+  "source_code_execution": false,
+  "interpretation": "Symbolic operations used allowlisted native math execution; verified algebraically in scope, not interpreted as empirical scientific validation.",
+  "continuation_v029": {
+    "procedure_bundle_replay": {
+      "bundle_id": "614e1020-0209-5dcf-8440-91ac4c358fb9",
+      "problem_id": "v029-problem-exact-arithmetic-005",
+      "new_input": "0.25 + 3/8",
+      "exact_result": "5/8",
+      "status": "replayed",
+      "fingerprint_verified": true,
+      "reintegrated": true,
+      "arbitrary_code_executed": false
+    },
+    "exact_arithmetic": {
+      "problem_id": "v029-problem-exact-arithmetic-004",
+      "input": "0.1 + 1/5",
+      "exact_result": "3/10",
+      "status": "executed_and_checked",
+      "scope": "exact restricted AST arithmetic; no scientific applicability asserted"
+    },
+    "point_cloud_contribution": {
+      "comparison_id": "091a7830-a932-5947-9c91-62c6e681ec46",
+      "point_record_ids": [
+        "531d3094-01a6-5fdf-8618-daff3b46494a",
+        "ea58cfec-c072-50a0-a60d-119d0855e930"
+      ],
+      "source_id": "b448f068-31a9-5d9d-96e1-c79b570fec30",
+      "deltas": {
+        "temperature_2m": {
+          "value": 0.3,
+          "unit": "?C"
+        },
+        "pressure_msl": {
+          "value": -0.3,
+          "unit": "hPa"
+        }
+      },
+      "same_source_origin": true,
+      "temporal_order_established": false,
+      "causality_established": false,
+      "measurement_kind": "provider reanalysis estimate; not a direct local instrument reading"
+    },
+    "answer_consumption": {
+      "answer_id": "5bebc82d-a675-5f22-89c0-3268ce2ffe5a",
+      "status": "PARTIAL",
+      "consumed_contribution": "PointCloudComparisonV029 quantitative delta",
+      "consumer": "native_answer_composer",
+      "limitation": "No matching G2 endpoint; response reports difference but does not establish a scientific explanation."
+    },
+    "F01_memory_effect": "NOT_ESTABLISHED",
+    "construction_pass_2026-12-03": {
+      "date": "2026-12-03",
+      "global_regression": {
+        "status": "TESTED_PASS",
+        "passed": 226,
+        "skipped": 1,
+        "failed": 0,
+        "xml": "artifacts/v0.29/pytest-final.xml"
+      },
+      "focused_functional_campaigns": {
+        "status": "TESTED_PASS",
+        "passed": 107,
+        "failed": 0,
+        "suites": [
+          "dynamic exploration",
+          "native memory activation",
+          "native memory",
+          "Reverso method experience triage",
+          "method composition",
+          "scientific campaign",
+          "semantic closure",
+          "V0.29 historical flow",
+          "Ouroboros",
+          "doctrine dimensions",
+          "semantic composition"
+        ]
+      },
+      "anti_ouroboros_executors": {
+        "status": "IMPLEMENTED_TESTED_PASS",
+        "operations": [
+          "change_method",
+          "change_dimension",
+          "change_granularity",
+          "change_scale",
+          "change_angle",
+          "change_reference_frame"
+        ],
+        "selection_boundary": "Standing caller-supplied Brody action order selects first admissible action; declared authority is not authenticated by UWG.",
+        "preconditions_and_receipts": "Applicability and execution receipts expose canonical outputs; absent references, incompatible axes, unregistered operations or unavailable explicit levels refuse execution.",
+        "history": "Prior exploration steps/results preserved; reroute receipt links findings, executor output, prior/new steps and contribution comparison.",
+        "epistemic_limits": "No general science, equivalence, physical scale invariance or scientific validity inferred."
+      },
+      "scientific_acquisition": {
+        "status": "IMPLEMENTED_TESTED_PASS_CANDIDATE_COMPREHENSION",
+        "openstax": {
+          "provider": "OpenStax",
+          "section": "University Physics Volume 1, 14.1 Fluids, Density, and Pressure",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+          "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+          "transient_characters": 24238,
+          "semantic_propositions": 20,
+          "assertions": 71,
+          "knowledge_records": 46,
+          "summaries": 4,
+          "raw_text_persisted": false,
+          "status": "candidate comprehension; scientific quality not independently assessed"
+        },
+        "quantitative_data": {
+          "provider": "Open-Meteo archive API",
+          "source_id": "32176c88-c5d9-5abb-beee-9521755a9016",
+          "date_range": [
+            "2026-11-29",
+            "2026-12-01"
+          ],
+          "observations": 72,
+          "point_records": 72,
+          "status": "acquired and points constructed",
+          "data_kind": "provider reanalysis estimates, not direct instrument measurements"
+        },
+        "nonempty_rule": "Acquisition requires processed non-empty content and linked summary/proposition/assertion/knowledge records."
+      },
+      "restart_recall": {
+        "status": "TESTED_PASS",
+        "verification": "After candidate SQLite runtime restart, source-linked summaries were retrieved by native cross-memory search and the answer composer.",
+        "summary_candidates_consumed": 5,
+        "answer_status": "PARTIAL",
+        "source_provenance_preserved": true,
+        "scientific_validation": "not independently evaluated"
+      },
+      "storage_persistence": {
+        "status": "TESTED_PASS",
+        "sqlite_integrity": "ok",
+        "nodes": 87814,
+        "edges": 38891,
+        "database_bytes": 1182429184,
+        "sha256": "7596dd8b98638277d230a3586135eaf0f1a7731badae806976a5c3e20a4c61be",
+        "historical_databases_mutated": false,
+        "deduplication_performed": false
+      },
+      "architecture_boundary": {
+        "UWG": "Canonical knowledge/world objects, identities, relations, provenance, revisions and registered acquisition/memory/transformation/structural verification primitives.",
+        "Brody": "Cognitive objectives, method/dimension choice, reroute priority, learning and solution composition.",
+        "integration": "Caller-provided Brody policy may order UWG executor candidates; UWG records but does not authenticate declared authority. No permanent autonomous UWG cognitive authority claimed."
+      },
+      "governance": {
+        "freeze": "HOLD",
+        "release": "HOLD",
+        "push": false,
+        "merge": false,
+        "reset": false,
+        "new_version": false,
+        "v019_campaign_replayed": false
+      }
+    }
+  }
+}

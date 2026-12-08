@@ -1,0 +1,10 @@
+{
+  "status": "PARTIAL",
+  "native_method_engine_available": true,
+  "reconstruction_method_selection": "not connected to a compatible allowlisted operation",
+  "experience_records_consulted": false,
+  "notes": [
+    "Existing native math/unit/geometry/statistics executor operations are not semantic reference resolvers.",
+    "The reconstruction routine used explicit internal candidate-filtering steps; this is not reported as general method selection."
+  ]
+}

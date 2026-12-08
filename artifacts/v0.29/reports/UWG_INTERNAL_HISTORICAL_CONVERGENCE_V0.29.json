@@ -1,0 +1,925 @@
+{
+  "status": "PARTIAL",
+  "scope": "second convergence traversal for UWG V0.19 water-cycle material; held-out references used only for evaluation",
+  "historical_v019": {
+    "source_database": "artifacts\\v0.19\\usgs_water_cycle_quality_v5.sqlite3",
+    "proposition_count": 41,
+    "complete_candidate_count": 23,
+    "partial_candidate_count": 18,
+    "summary_ids": [
+      "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56",
+      "37028a44-49a6-5c6e-8703-b9a7af6ef887"
+    ],
+    "held_out_reference_count": 5,
+    "historical_exact_matches": 5,
+    "source_free_restart_recall": true
+  },
+  "version_identity_comparison": [
+    {
+      "version": "v0.19",
+      "database": "artifacts\\v0.19\\usgs_water_cycle_quality_v5.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.20",
+      "database": "artifacts\\v0.20\\uwg_v020_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.21",
+      "database": "artifacts\\v0.21\\uwg_v021_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.22",
+      "database": "artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.23",
+      "database": "artifacts\\v0.23\\uwg_v023_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.24",
+      "database": "artifacts\\v0.24\\uwg_v024_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.25",
+      "database": "artifacts\\v0.25\\uwg_v025_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.26",
+      "database": "artifacts\\v0.26\\uwg_v026_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.27",
+      "database": "artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.28",
+      "database": "artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    },
+    {
+      "version": "v0.29",
+      "database": "artifacts\\v0.29\\uwg_v029_candidate.sqlite3",
+      "available": true,
+      "v019_proposition_identity_retained": 41,
+      "v019_proposition_total": 41
+    }
+  ],
+  "g1_g2": {
+    "status": "candidate_construction",
+    "historical_proposition_ids_submitted": 41,
+    "g2_candidates_returned": 41,
+    "source_proposition_links": 41,
+    "relation_family_counts": {
+      "causal": 3,
+      "classification": 2,
+      "flow": 3,
+      "interaction": 12,
+      "location": 2,
+      "property": 6,
+      "transformation": 2,
+      "unclassified": 11
+    },
+    "persisted_g2_candidates": 41,
+    "g2_kind_counts": {
+      "semantic_knowledge_candidate": 41
+    },
+    "unclassified_relation_count": 11,
+    "held_out_reference_ids_represented": 5,
+    "candidate_identity_links_created_or_reused": 41,
+    "missing_historical_ids": []
+  },
+  "g3": {
+    "status": "candidate_structure_constructed",
+    "selected_g2_ids": 23,
+    "model_edge_count": 23,
+    "relation_families": [
+      "causal",
+      "classification",
+      "flow",
+      "interaction",
+      "location",
+      "property",
+      "transformation"
+    ],
+    "definition_candidate_edges": 1,
+    "property_candidate_edges": 6,
+    "transformation_or_flow_candidate_edges": 4,
+    "definitions_properties_and_conditions_are_source_linked_candidates": true,
+    "conditions_retained": 0,
+    "historical_propositions_with_explicit_conditions": 0,
+    "state_endpoint_exclusions": 4,
+    "omitted_relation_reasons": {
+      "reference_unresolved": 7,
+      "relation_not_semantically_classified": 11,
+      "state_endpoints_not_explicitly_established": 4
+    },
+    "state_typed_historical_endpoints": 0,
+    "historical_transformations_linked": 0,
+    "state_transitions_inferred": false,
+    "finding": "G3 retains typed source-linked definition, property, flow and transformation relations as a candidate model; no historical endpoint identity qualifies as an explicitly typed state, so no world-state transition is asserted."
+  },
+  "methods": {
+    "historical_method_records": 15,
+    "water_cycle_relevant_historical_methods": 0,
+    "cross_domain_method_candidates_without_domain_validation": 1,
+    "science_specific_method_association_found": false,
+    "native_transfer_experience_candidates": 10,
+    "experience_status": "INTENT_EXPERIENCE_CANDIDATES",
+    "method_execution_from_memory": false
+  },
+  "answer_and_experience": {
+    "question": "What relations link condensation and the water cycle?",
+    "answer_status": "explanation_composed_from_candidates",
+    "answer_id": "c13483e4-3f2f-5a43-940d-d967e82feb03",
+    "premise_count": 2,
+    "experience_id": "c3b26595-88d6-5a81-b64f-f42358c32df3",
+    "experience_reintegrated": true,
+    "memory_contributions_consumed": 0,
+    "experience_reuse_trace": {
+      "compatible_experiences": [
+        {
+          "experience_id": "693e511c-982d-5fb6-955a-f28d73b58127",
+          "score": 4.5,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "location",
+            "quantitative",
+            "temporal"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9fa5a70d-086a-5b8b-9cc0-7918b24e4beb",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "bf912ad3-99f8-5299-b20d-11afa406f660",
+            "c1bc73b1-3ce0-50a4-a14c-4f6efcce908d",
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "25ec9607-ea5d-5a0c-aec1-12db3f5df6ca",
+            "e0e43b25-e7ee-52d0-b8e2-281cbcce7f6c",
+            "ccf8cc4f-45df-50bb-b471-1542182a431a",
+            "77a2b713-fd81-5642-ac42-d1d245211ffb"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "ad3612b8-31ed-5d71-9aa8-9a5cc98b835b",
+          "score": 4.5,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "f857e455-07e0-5d9e-82ec-eec4f32c1aeb",
+          "score": 4.5,
+          "shared_relation_families": [
+            "classification",
+            "flow",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "7c369aec-10fa-5294-b741-cb0600ae4f78",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "f342a1fe-3e0e-5dde-b5f8-45c17bb80653"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "239bb544-cae4-5bca-9ec6-a130470455b9",
+          "score": 4.0,
+          "shared_relation_families": [
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "e0e43b25-e7ee-52d0-b8e2-281cbcce7f6c",
+            "f1d6d97f-d786-53ec-8bd8-4661e7218f3b",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "3d4c26f7-f3e4-597c-9017-b2253c2706a0",
+          "score": 4.0,
+          "shared_relation_families": [
+            "causal",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "38787548-910d-5262-8140-ed837d84f267",
+            "6820a2df-51d8-5e18-a367-38a307c72e81",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "89619274-5224-5bb2-808f-38dd0a443a48"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "523343b2-32e1-56a2-89df-864c5add4d4e",
+          "score": 4.0,
+          "shared_relation_families": [
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "603a738c-a7da-5dcf-a719-b3676dd750aa",
+          "score": 4.0,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "condition",
+            "identity",
+            "part_whole",
+            "temporal"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "cfff0fd7-f949-5561-8934-7c910d98cbc4",
+            "73e16383-42da-543d-bb3d-94474bdaf128",
+            "f61bc2d1-93e2-5444-ae84-957e3308a189",
+            "4fc2385c-d075-5bd2-bf6a-5d858904d796",
+            "9e76f04c-f00e-5f58-9308-acfc2ebdcab8",
+            "bb8cc17a-0b29-57ec-a7cc-35722a24b221",
+            "6b3bc86f-b7cb-5ac3-ac32-7c97ae42b6d0",
+            "ccd79077-d295-529d-81c8-d8425361d45e",
+            "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+            "8e577e98-98a7-5a1d-8cea-5647d55a582f",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "c10acc77-8450-5f13-b844-410f3eba1ddf"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "98906cd9-29c2-5290-a83e-c8df805a3b97",
+          "score": 4.0,
+          "shared_relation_families": [
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "a938b87b-9218-5d04-9851-1e5d46faf4d4",
+          "score": 4.0,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "part_whole",
+            "property"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "f1d8e8db-47fd-5033-a09b-f9e4850010fb",
+            "9f666885-f5cc-57fb-95cf-375a0aa28d05",
+            "d29b84df-27a1-5144-b952-7a43b258651c",
+            "e0e43b25-e7ee-52d0-b8e2-281cbcce7f6c",
+            "003ce957-4f21-5d86-b208-77419fc6ed6f",
+            "eed2f0cb-5c5c-5cc8-804c-6cf8fcd5cca5",
+            "3880e4bc-31de-5aeb-9a09-da4be3e18424",
+            "09b81a15-d558-5383-9c9a-afd6d1a41455",
+            "5298e109-8500-51de-9422-ef6e4b4b9b30",
+            "7abdbd20-f835-5807-bd89-6756ff23add1",
+            "f216ee10-e46d-565c-8bd9-32203b5444d3",
+            "64e645c0-c0a3-5335-a568-70b3623399a8"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "c3b26595-88d6-5a81-b64f-f42358c32df3",
+          "score": 4.0,
+          "shared_relation_families": [
+            "identity",
+            "part_whole"
+          ],
+          "outcome": "candidate_path",
+          "prior_relation_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "effect_class": "positive_preference",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "023d2884-15ae-5065-bc22-35ba7dafb8f5",
+          "score": 3.5,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "condition",
+            "flow",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "7abd7106-05c9-56ea-b204-b4e617a6c52c",
+            "92fae9be-6363-5b1b-802b-840582a7b51e",
+            "81a7012e-c465-5f06-879c-52f3ed3e1324",
+            "9f666885-f5cc-57fb-95cf-375a0aa28d05",
+            "89861902-2b20-5c7d-9d12-8222627ea840",
+            "d29b84df-27a1-5144-b952-7a43b258651c",
+            "7c369aec-10fa-5294-b741-cb0600ae4f78",
+            "022374e7-a457-59ce-83cc-78a2c69144d2",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "9fa5a70d-086a-5b8b-9cc0-7918b24e4beb",
+            "b6b87695-758a-5944-a126-270cee9dd9db"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "535d052b-c00d-540b-8fcd-2d0371d559e8",
+          "score": 3.5,
+          "shared_relation_families": [
+            "classification"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "365ddc09-9079-53ae-9717-7a18672c5a1d",
+          "score": 3.0,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "property",
+            "temporal"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "ccd79077-d295-529d-81c8-d8425361d45e",
+            "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+            "e4a6ff26-0038-59e1-8a94-3605a3cfe76c",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "9fa5a70d-086a-5b8b-9cc0-7918b24e4beb",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "afacf4af-5afc-5630-9493-5567e7d2f420",
+            "003ce957-4f21-5d86-b208-77419fc6ed6f",
+            "08c93649-087e-50f7-a904-e677080999b2",
+            "f742e20f-98b4-5ca8-8b36-1652b242ce55",
+            "5571a129-5e7c-5dac-8617-f2c6307e5b36"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "397af528-7601-542a-88a0-74d157e2d4c6",
+          "score": 3.0,
+          "shared_relation_families": [
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "cfff0fd7-f949-5561-8934-7c910d98cbc4",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "ccd79077-d295-529d-81c8-d8425361d45e",
+            "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+            "43525ef2-c236-523e-a7b3-eb5ac389598f",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "681f667b-ff68-50b1-8670-255ae8778dad",
+          "score": 3.0,
+          "shared_relation_families": [],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "330a572e-6e98-5602-960e-aae22da1ae14",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "64cce0f6-a6fd-5ba6-b911-dc3b3f3a8a64",
+            "80314a1f-63ea-5375-a55d-333422426c36",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "057aaf66-a50c-5b4c-89f7-409a603fbd63",
+            "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+            "316b3cac-bcbe-5056-b715-748fc72920fa",
+            "38787548-910d-5262-8140-ed837d84f267"
+          ],
+          "effect_class": "negative_path_feedback",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "91cde5ac-d6e8-5c60-b293-87468b35c69b",
+          "score": 3.0,
+          "shared_relation_families": [
+            "classification",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "0d1b940e-2e5c-5cad-8880-2a2e11c210f5",
+            "ef39dbfd-db60-553f-a149-2e023778d691",
+            "521cdaec-3cb8-5076-bea9-f1bfdc642a9c",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "c22c9aa8-b416-56ce-9f31-8d4630c3c0ba",
+            "fb386a88-6580-545d-8094-5da5ad7ee8b7",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "e34bb690-d065-5265-b886-28a470a60a88",
+          "score": 3.0,
+          "shared_relation_families": [
+            "classification",
+            "condition",
+            "identity",
+            "location",
+            "part_whole",
+            "property"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "6576a76a-7244-5c6e-802e-8733a6c41719",
+            "707a7a45-54dd-589e-a7cf-3aeae8385e4d",
+            "48fcb246-89cc-5e2b-933b-2c9f8f707d70",
+            "d2246a3b-202a-5aa4-a4f7-d04edbfa6d9c",
+            "0d1b940e-2e5c-5cad-8880-2a2e11c210f5",
+            "ef39dbfd-db60-553f-a149-2e023778d691",
+            "0f82319a-1038-5933-ab1b-50383b6df51c",
+            "8adb3c66-e761-5cc1-8a8a-eb5fab9205c4",
+            "ba85061a-6540-50fc-a70a-dafae199601a",
+            "6bebdab9-79f5-5c6b-bd28-56578bcee0e4",
+            "dffcabd0-8931-5210-b1ca-d463ad2af418",
+            "8027d017-6de3-5f32-a011-1e5606c9303c"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "ef9cf817-82c2-5eca-b4dd-fcf823ee0d2a",
+          "score": 3.0,
+          "shared_relation_families": [
+            "classification",
+            "condition",
+            "part_whole",
+            "property",
+            "quantitative",
+            "temporal"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "e0e43b25-e7ee-52d0-b8e2-281cbcce7f6c",
+            "bb1ca496-81b3-540b-aaa2-ccc19aadacd1",
+            "8e2f8259-c92d-501f-802c-1952c11c2baa",
+            "f1d8e8db-47fd-5033-a09b-f9e4850010fb",
+            "2c1a5988-6f62-53f1-abcb-fc54bbbbe559",
+            "bf912ad3-99f8-5299-b20d-11afa406f660",
+            "f1d6d97f-d786-53ec-8bd8-4661e7218f3b",
+            "6db8e9cd-ca9c-5442-9ffa-107e3c8c948f",
+            "25ec9607-ea5d-5a0c-aec1-12db3f5df6ca",
+            "12cf2e7a-2f39-5b8f-81c0-39665d374d96",
+            "a5eebaaf-51ad-56ff-9297-597d8c56ba55",
+            "ab6aab3c-5f9e-557b-9964-d2bc9201757a"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "fce506f0-0e61-506a-ab7f-2867487ccd91",
+          "score": 3.0,
+          "shared_relation_families": [
+            "causal",
+            "classification",
+            "condition",
+            "part_whole"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "9d83c699-e136-5c06-9dcc-3e092af94531",
+            "ab6aab3c-5f9e-557b-9964-d2bc9201757a",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "73e16383-42da-543d-bb3d-94474bdaf128",
+            "43525ef2-c236-523e-a7b3-eb5ac389598f",
+            "4fc2385c-d075-5bd2-bf6a-5d858904d796",
+            "9e76f04c-f00e-5f58-9308-acfc2ebdcab8",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "ed0c5854-7420-5d03-a3b8-cd05a67977b7",
+            "7abd7106-05c9-56ea-b204-b4e617a6c52c",
+            "ccd79077-d295-529d-81c8-d8425361d45e",
+            "7933c284-d0e2-53f2-82f1-e9a86a763523"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        },
+        {
+          "experience_id": "112710ce-f092-53b2-9fef-91a1cd616a5d",
+          "score": 2.5,
+          "shared_relation_families": [
+            "classification",
+            "condition",
+            "identity",
+            "part_whole",
+            "property"
+          ],
+          "outcome": "partial",
+          "prior_relation_ids": [
+            "0f82319a-1038-5933-ab1b-50383b6df51c",
+            "e1b5c8c4-dc0c-5307-bddb-6836e4a4c982",
+            "6576a76a-7244-5c6e-802e-8733a6c41719",
+            "707a7a45-54dd-589e-a7cf-3aeae8385e4d",
+            "48fcb246-89cc-5e2b-933b-2c9f8f707d70",
+            "0d1b940e-2e5c-5cad-8880-2a2e11c210f5",
+            "ef39dbfd-db60-553f-a149-2e023778d691",
+            "4cb4f45c-cbc2-5030-a314-805cccad2f9e",
+            "609e0707-19a4-54b6-aab6-93b05f44ae60",
+            "8adb3c66-e761-5cc1-8a8a-eb5fab9205c4",
+            "ba85061a-6540-50fc-a70a-dafae199601a",
+            "6bebdab9-79f5-5c6b-bd28-56578bcee0e4"
+          ],
+          "effect_class": "negative_path_feedback",
+          "retrieval_intent": "WHAT_DOES_THIS_RESEMBLE",
+          "epistemic_status": "experience_guidance_not_evidence"
+        }
+      ],
+      "preferences_used": [
+        "classification",
+        "identity",
+        "part_whole"
+      ],
+      "avoided_relation_ids": [
+        "003ce957-4f21-5d86-b208-77419fc6ed6f",
+        "022374e7-a457-59ce-83cc-78a2c69144d2",
+        "057aaf66-a50c-5b4c-89f7-409a603fbd63",
+        "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+        "08c93649-087e-50f7-a904-e677080999b2",
+        "09b81a15-d558-5383-9c9a-afd6d1a41455",
+        "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+        "0d1b940e-2e5c-5cad-8880-2a2e11c210f5",
+        "0f82319a-1038-5933-ab1b-50383b6df51c",
+        "12cf2e7a-2f39-5b8f-81c0-39665d374d96",
+        "16397ee2-0b92-5c37-8727-da2dca5d4ab3",
+        "169e5aed-06cb-5506-b89c-769db20444a4",
+        "1835fe1f-25d2-5301-8672-2ae606637e9f",
+        "25ec9607-ea5d-5a0c-aec1-12db3f5df6ca",
+        "28a10f99-277d-5ef7-b489-50e9dcc6c4ba",
+        "2b9e066d-3840-577b-9206-3e8fb2c53889",
+        "2c1a5988-6f62-53f1-abcb-fc54bbbbe559",
+        "316b3cac-bcbe-5056-b715-748fc72920fa",
+        "330a572e-6e98-5602-960e-aae22da1ae14",
+        "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+        "3828b1e8-131c-54cc-a834-4d7fa9b9787e",
+        "38787548-910d-5262-8140-ed837d84f267",
+        "3880e4bc-31de-5aeb-9a09-da4be3e18424",
+        "4031b47d-b7e1-57ee-8891-735b2738d6f1",
+        "43525ef2-c236-523e-a7b3-eb5ac389598f",
+        "45f4fe96-281d-5573-8502-705b2db414cf",
+        "48fcb246-89cc-5e2b-933b-2c9f8f707d70",
+        "4cb4f45c-cbc2-5030-a314-805cccad2f9e",
+        "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+        "4efb4ac3-5cc0-502c-b361-5ccacc07ea58",
+        "4fc2385c-d075-5bd2-bf6a-5d858904d796",
+        "521cdaec-3cb8-5076-bea9-f1bfdc642a9c",
+        "5298e109-8500-51de-9422-ef6e4b4b9b30",
+        "5571a129-5e7c-5dac-8617-f2c6307e5b36",
+        "55e24ba4-fa19-5251-94d6-c3c08b0df9e3",
+        "609e0707-19a4-54b6-aab6-93b05f44ae60",
+        "64cce0f6-a6fd-5ba6-b911-dc3b3f3a8a64",
+        "64e645c0-c0a3-5335-a568-70b3623399a8",
+        "6576a76a-7244-5c6e-802e-8733a6c41719",
+        "6820a2df-51d8-5e18-a367-38a307c72e81",
+        "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+        "6b3bc86f-b7cb-5ac3-ac32-7c97ae42b6d0",
+        "6bebdab9-79f5-5c6b-bd28-56578bcee0e4",
+        "6db8e9cd-ca9c-5442-9ffa-107e3c8c948f",
+        "707a7a45-54dd-589e-a7cf-3aeae8385e4d",
+        "73e16383-42da-543d-bb3d-94474bdaf128",
+        "7525db8e-8fb5-59ab-92c6-f28666200ce6",
+        "77a2b713-fd81-5642-ac42-d1d245211ffb",
+        "7933c284-d0e2-53f2-82f1-e9a86a763523",
+        "7abd7106-05c9-56ea-b204-b4e617a6c52c",
+        "7abdbd20-f835-5807-bd89-6756ff23add1",
+        "7c369aec-10fa-5294-b741-cb0600ae4f78",
+        "8027d017-6de3-5f32-a011-1e5606c9303c",
+        "80314a1f-63ea-5375-a55d-333422426c36",
+        "81a7012e-c465-5f06-879c-52f3ed3e1324",
+        "82031e27-0bd5-5564-af5a-091ffc917206",
+        "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+        "89619274-5224-5bb2-808f-38dd0a443a48",
+        "89861902-2b20-5c7d-9d12-8222627ea840",
+        "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+        "8adb3c66-e761-5cc1-8a8a-eb5fab9205c4",
+        "8e2f8259-c92d-501f-802c-1952c11c2baa",
+        "8e577e98-98a7-5a1d-8cea-5647d55a582f",
+        "92fae9be-6363-5b1b-802b-840582a7b51e",
+        "9801b914-4ae5-5b65-af68-e794676f7b2a",
+        "98855569-b012-557e-8431-7d36d4619024",
+        "9d83c699-e136-5c06-9dcc-3e092af94531",
+        "9e76f04c-f00e-5f58-9308-acfc2ebdcab8",
+        "9f666885-f5cc-57fb-95cf-375a0aa28d05",
+        "9fa5a70d-086a-5b8b-9cc0-7918b24e4beb",
+        "a5eebaaf-51ad-56ff-9297-597d8c56ba55",
+        "aa30048b-ee2f-5e9a-947c-6521769f0bca",
+        "ab6aab3c-5f9e-557b-9964-d2bc9201757a",
+        "afacf4af-5afc-5630-9493-5567e7d2f420",
+        "b182732c-ff8a-5219-a6b0-5d650e91d993",
+        "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+        "b6b87695-758a-5944-a126-270cee9dd9db",
+        "b6cbe740-7618-58da-adc0-c22da773159e",
+        "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+        "ba85061a-6540-50fc-a70a-dafae199601a",
+        "bb1ca496-81b3-540b-aaa2-ccc19aadacd1",
+        "bb8cc17a-0b29-57ec-a7cc-35722a24b221",
+        "bf912ad3-99f8-5299-b20d-11afa406f660",
+        "c10acc77-8450-5f13-b844-410f3eba1ddf",
+        "c1bc73b1-3ce0-50a4-a14c-4f6efcce908d",
+        "c22c9aa8-b416-56ce-9f31-8d4630c3c0ba",
+        "ccd79077-d295-529d-81c8-d8425361d45e",
+        "ccf8cc4f-45df-50bb-b471-1542182a431a",
+        "cfff0fd7-f949-5561-8934-7c910d98cbc4",
+        "d2246a3b-202a-5aa4-a4f7-d04edbfa6d9c",
+        "d29b84df-27a1-5144-b952-7a43b258651c",
+        "dffcabd0-8931-5210-b1ca-d463ad2af418",
+        "e0e43b25-e7ee-52d0-b8e2-281cbcce7f6c",
+        "e1b5c8c4-dc0c-5307-bddb-6836e4a4c982",
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "e4a6ff26-0038-59e1-8a94-3605a3cfe76c",
+        "ed0c5854-7420-5d03-a3b8-cd05a67977b7",
+        "ee8611a2-4963-5580-8de4-9c7e76d6001f",
+        "eed2f0cb-5c5c-5cc8-804c-6cf8fcd5cca5",
+        "ef39dbfd-db60-553f-a149-2e023778d691",
+        "f1d6d97f-d786-53ec-8bd8-4661e7218f3b",
+        "f1d8e8db-47fd-5033-a09b-f9e4850010fb",
+        "f216ee10-e46d-565c-8bd9-32203b5444d3",
+        "f342a1fe-3e0e-5dde-b5f8-45c17bb80653",
+        "f61bc2d1-93e2-5444-ae84-957e3308a189",
+        "f742e20f-98b4-5ca8-8b36-1652b242ce55",
+        "fb386a88-6580-545d-8094-5da5ad7ee8b7"
+      ],
+      "intent_retrieval": {
+        "status": "INTENT_EXPERIENCE_CANDIDATES",
+        "candidate_count": 29,
+        "contributions_consumed": 18,
+        "truth_effect": false
+      },
+      "baseline_order": [
+        "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+        "b182732c-ff8a-5219-a6b0-5d650e91d993",
+        "78550184-b698-53d2-861f-beb1b7dd7345",
+        "b904a0e4-9f62-5626-a082-2b46539e7552",
+        "c89a8ece-6a34-5e62-81e8-54e603552a34",
+        "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+        "64e645c0-c0a3-5335-a568-70b3623399a8",
+        "82031e27-0bd5-5564-af5a-091ffc917206",
+        "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+        "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+        "89619274-5224-5bb2-808f-38dd0a443a48",
+        "13304560-17f8-53fd-a6b2-18d4b18d855a",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "5b68e178-4c86-56da-abde-b4f710b488cb",
+        "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+        "c2df9355-b527-5f86-9160-7e11945d80c6",
+        "d72453b1-627c-54db-b527-508768162bb7",
+        "dab12c85-248a-546c-b8e0-34095f7184b9",
+        "f7b51bba-dc33-513b-9d84-4447aa76deed",
+        "883f951b-e51c-5e8d-94d1-b19a0db1a4f5"
+      ],
+      "selected_order": [
+        "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+        "b182732c-ff8a-5219-a6b0-5d650e91d993",
+        "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+        "13304560-17f8-53fd-a6b2-18d4b18d855a",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "5b68e178-4c86-56da-abde-b4f710b488cb",
+        "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+        "c2df9355-b527-5f86-9160-7e11945d80c6",
+        "d72453b1-627c-54db-b527-508768162bb7",
+        "dab12c85-248a-546c-b8e0-34095f7184b9",
+        "f7b51bba-dc33-513b-9d84-4447aa76deed",
+        "78550184-b698-53d2-861f-beb1b7dd7345",
+        "b904a0e4-9f62-5626-a082-2b46539e7552",
+        "c89a8ece-6a34-5e62-81e8-54e603552a34",
+        "64e645c0-c0a3-5335-a568-70b3623399a8",
+        "82031e27-0bd5-5564-af5a-091ffc917206",
+        "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+        "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+        "89619274-5224-5bb2-808f-38dd0a443a48",
+        "883f951b-e51c-5e8d-94d1-b19a0db1a4f5"
+      ],
+      "ranking_changed": true,
+      "decision_modified": false,
+      "path_changed": false,
+      "truth_effect": false,
+      "outcome_replayed": false,
+      "baseline_path_relation_ids": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "selected_path_relation_ids": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "status": "EXPERIENCE_RETRIEVED"
+    },
+    "experience_ranking_changed": true,
+    "experience_changed_resolution_path": false,
+    "experience_truth_effect": false,
+    "experience_guidance_contributions_consumed": 18,
+    "persisted_answer_retrievable": true,
+    "historical_summary_ids_retrieved_by_native_consumer": [
+      "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56",
+      "37028a44-49a6-5c6e-8703-b9a7af6ef887"
+    ],
+    "historical_summary_recall_count": 2,
+    "summary_retrieval_contributed_to_answer": false
+  },
+  "comparison": {
+    "same_objective_as_v019": true,
+    "v019_scoped_recall": "5/5",
+    "v029_scoped_identity_recall": "5/5",
+    "capability_classification": {
+      "retained": [
+        "41 proposition identities",
+        "5/5 held-out proposition IDs"
+      ],
+      "deepened": [
+        "source-linked G2 relations",
+        "G3 candidate structure",
+        "same-objective answer composition",
+        "persisted answer experience"
+      ],
+      "unused": [
+        "retrieved source-free summaries were not consumed by the answer",
+        "no science-specific historical method was associated",
+        "no state transformation was available"
+      ],
+      "degradation": "No decrease observed on the narrow proposition-identity match metric; broader quality comparison was not evaluated."
+    },
+    "comparison_limit": "Identity-level recurrence shows retained propositions, not independent summary fidelity or scientific understanding."
+  },
+  "preservation": {
+    "v019_database_read_only": true,
+    "reference_atoms_written_to_graph": false,
+    "source_bodies_reacquired_or_persisted": false,
+    "runtime_count": 1,
+    "release": "HOLD",
+    "freeze": "HOLD",
+    "push": false
+  },
+  "required_statuses": {
+    "implemented": [
+      "explicit historical G2 selection into G3",
+      "hydrology predicate family adapters",
+      "same-objective source-free summary retrieval"
+    ],
+    "tested_pass": [
+      "explicit historical G3 selection: targeted test passed",
+      "hydrology predicate family classification: targeted tests passed",
+      "full suite: 217 passed, 1 skipped",
+      "compileall: passed"
+    ],
+    "tested_fail": [],
+    "blocked": [],
+    "missing_native_implementation": [
+      "science-specific V0.19 water-cycle method association",
+      "typed world-state endpoints for historical flow transformations"
+    ],
+    "not_implemented": [
+      "independent scientific truth evaluation",
+      "condition integration where V0.19 carries no explicit conditions"
+    ]
+  },
+  "post_report_consumer_update_2026-12-03": {
+    "status": "PARTIAL",
+    "v019_campaign_replayed": false,
+    "historical_summary_consumer": "Source-linked summaries now contribute as separately labeled candidates to the answer composer.",
+    "post_restart_summary_candidates_consumed": 5,
+    "same_objective_answer_status": "PARTIAL",
+    "scientific_quality_comparison": "not performed in this refresh"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PARTIAL",
+  "experience_influenced_plan_count": 34,
+  "per_problem_reorientation_uses_prior_strategy_history": true,
+  "native_method_exercise": {
+    "additional_run": {
+      "experience_id": "cd9bbbfc-26a4-526f-9a48-07e82d7fbc72",
+      "expression_sha256": "98c192459eb04335ad4fcb8ecbbdc752ddd3ca7620ff900198e6e811edb4c440",
+      "outcome": "success",
+      "verified": true
+    },
+    "experience_influenced_plan": true,
+    "generalization_id": "45d9be78-6ea5-53ee-8d3f-c557fea7220c",
+    "generalization_status": "generalized_candidate",
+    "initial_runs": [
+      {
+        "experience_id": "d794b926-24a8-5b38-b88d-3dadd5f53b23",
+        "expression_sha256": "829ac23cde462839f3e3d9b0474b0b1d0b60187a536c6e07e3647574554230a2",
+        "outcome": "success",
+        "verified": true
+      },
+      {
+        "experience_id": "81e3f8f6-d863-55d0-8918-6594f80d4faa",
+        "expression_sha256": "bd9919ee3593f5e15989967165c535cd7766710e4dfd8093a79ceec5ce8b8aaa",
+        "outcome": "success",
+        "verified": true
+      }
+    ],
+    "new_input_reuse_demonstrated": true,
+    "reused_execution_outcome": "success",
+    "reused_expression_sha256": "e0c88d88d6cf20aa770279fb900905df7170c3b109e1ae2c31333fc7c8d102f1",
+    "scope": "native symbolic differentiation and verification; no scientific domain-transfer claim",
+    "status": "EXERCISED"
+  },
+  "cognitive_reconstruction_experience_reuse": "PARTIAL; no verified held-out semantic reconstruction"
+}

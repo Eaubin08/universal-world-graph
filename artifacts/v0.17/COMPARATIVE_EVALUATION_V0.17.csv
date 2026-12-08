@@ -1,0 +1,6 @@
+﻿configuration,same_content_scope,output_count,quality_accuracy,status,interpretation
+V0.16 reported baseline,Not replayed on identical pages,Historical 22 propositions / 2 summaries / 4 content records (reported),not independently measured,NOT_REPLAYED,Reference report only; not a controlled comparison.
+V0.17 finite semantic patterns,3 OpenStax sections,49,not independently measured,TESTED_PASS for output generation,49 source-attributed candidate propositions; prose summaries reconstructed from finite patterns.
+V0.17 statistical dependency parser,Same 3 OpenStax sections,1006,not independently measured,PARTIAL,"1,006 frame candidates; counts measure output volume, not correctness."
+V0.17 dependency parser + graph persistence,Same three pages,1006,not independently measured,TESTED_PASS for persistence,Frame records and candidate templates survive graph reopen.
+V0.17 complete,Campaign plus one Open-Meteo and one Wiktionary request,1555,not independently measured,PARTIAL,Connected functional paths observed; broad cognitive improvement not established.

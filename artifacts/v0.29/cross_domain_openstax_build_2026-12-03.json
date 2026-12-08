@@ -1,0 +1,266 @@
+{
+  "acquisition": {
+    "campaign_id": "v029-cross-domain-openstax-build-20261203",
+    "processed_count": 4,
+    "remaining_counts": {
+      "BLOCKED": 1,
+      "COMPLETED_IN_SCOPE": 3
+    },
+    "results": [
+      {
+        "error": "ValueError",
+        "job_id": "dbd3e15f-23a7-5eff-bf5e-c104c0c3c697",
+        "status": "BLOCKED"
+      },
+      {
+        "assertion_count": 157,
+        "characters_processed": 24731,
+        "job_id": "84e0feab-c98b-5c4a-82d8-b65fcd10d1a0",
+        "knowledge_record_count": 50,
+        "limitation_count": 16,
+        "proposition_count": 157,
+        "runtime_journey_mode": "research",
+        "source_id": "5d0e16ce-f022-541a-b4b1-2a4110086014",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "5ce1f0d1-f5e1-559f-8893-9f7866047be1"
+      },
+      {
+        "assertion_count": 223,
+        "characters_processed": 41922,
+        "job_id": "5f89a925-8391-5f53-81db-2243beca0113",
+        "knowledge_record_count": 163,
+        "limitation_count": 17,
+        "proposition_count": 164,
+        "runtime_journey_mode": "research",
+        "source_id": "36bb47eb-1df0-52d2-a673-12f9670337d1",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "549b4fcb-eaf4-5f23-989e-1125c5dee571"
+      },
+      {
+        "assertion_count": 320,
+        "characters_processed": 36873,
+        "job_id": "77448936-b705-5842-997f-9dbddaaf1aa6",
+        "knowledge_record_count": 83,
+        "limitation_count": 16,
+        "proposition_count": 319,
+        "runtime_journey_mode": "research",
+        "source_id": "3a7a95f6-90ce-55e4-97f6-0c368739ada5",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "71e978e7-031a-5d35-bd60-02e3d0b321ac"
+      }
+    ],
+    "source_body_persisted": false,
+    "status": "PARTIAL"
+  },
+  "campaign_id": "v029-cross-domain-openstax-build-20261203",
+  "character_count_basis": "sum of the four current persisted scientific_acquisition_job records",
+  "characters_processed": 129847,
+  "license_limitations": [
+    "OpenStax is CC BY-NC-SA 4.0 and is noncommercial only.",
+    "Source attribution and ShareAlike obligations are retained in queue/source metadata.",
+    "Only attributed candidate knowledge and summaries are persisted; source bodies are transient."
+  ],
+  "prior_incomplete_summary_replaced": true,
+  "raw_prose_redistributed": false,
+  "reconciliation": {
+    "campaign_id": "v029-cross-domain-openstax-build-20261203",
+    "reconciled": [
+      {
+        "assertion_count": 0,
+        "characters_available": 26321,
+        "characters_processed": 26321,
+        "job_id": "dbd3e15f-23a7-5eff-bf5e-c104c0c3c697",
+        "knowledge_record_count": 57,
+        "proposition_count": 0,
+        "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_count": 3
+      },
+      {
+        "assertion_count": 157,
+        "characters_available": 24731,
+        "characters_processed": 24731,
+        "job_id": "84e0feab-c98b-5c4a-82d8-b65fcd10d1a0",
+        "knowledge_record_count": 50,
+        "proposition_count": 157,
+        "source_id": "5d0e16ce-f022-541a-b4b1-2a4110086014",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_count": 2
+      },
+      {
+        "assertion_count": 223,
+        "characters_available": 41922,
+        "characters_processed": 41922,
+        "job_id": "5f89a925-8391-5f53-81db-2243beca0113",
+        "knowledge_record_count": 163,
+        "proposition_count": 164,
+        "source_id": "36bb47eb-1df0-52d2-a673-12f9670337d1",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_count": 2
+      },
+      {
+        "assertion_count": 320,
+        "characters_available": 36873,
+        "characters_processed": 36873,
+        "job_id": "77448936-b705-5842-997f-9dbddaaf1aa6",
+        "knowledge_record_count": 83,
+        "proposition_count": 319,
+        "source_id": "3a7a95f6-90ce-55e4-97f6-0c368739ada5",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_count": 2
+      }
+    ],
+    "status": "COMPLETED_IN_SCOPE",
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 4
+    }
+  },
+  "source_bodies_persisted": false,
+  "sources": [
+    {
+      "characters_processed_persisted_job": 26321,
+      "composition_id": "a566d632-7b42-5115-8816-a0c79bb91e08",
+      "domain": "biology",
+      "g2_candidate_count": 211,
+      "g3_id": "64293597-d716-5f63-a6ae-8f3083958339",
+      "g3_state_count": 0,
+      "g3_transformation_count": 0,
+      "job_id": "dbd3e15f-23a7-5eff-bf5e-c104c0c3c697",
+      "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+      "native_summary_claims": 24,
+      "native_summary_id": "64e55990-e6da-5710-b4e3-046cf6c5fecb",
+      "proposition_count": 211,
+      "representation_components": {
+        "conditions": 6,
+        "entities_and_relations": 211,
+        "equations": 0,
+        "exceptions": 0,
+        "methods": 6,
+        "operations": 8,
+        "quantities": 2,
+        "spatial_mentions": 0,
+        "states": 0,
+        "temporal_mentions": 0,
+        "transformations": 0,
+        "units": 0
+      },
+      "representation_id": "e34acfdf-9d15-57bb-81d3-f07bc8457200",
+      "scientific_truth_promoted": false,
+      "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+      "source_text_persisted": false,
+      "status": "COMPLETED_IN_SCOPE",
+      "title": "Biology 2e, Understanding Evolution",
+      "uri": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+    },
+    {
+      "characters_processed_persisted_job": 24731,
+      "composition_id": "8886024f-e1ce-599d-87e6-60063a64d9d4",
+      "domain": "world_history",
+      "g2_candidate_count": 157,
+      "g3_id": "5c39d1fa-e05e-53c4-b497-39c7ad8c8eff",
+      "g3_state_count": 0,
+      "g3_transformation_count": 0,
+      "job_id": "84e0feab-c98b-5c4a-82d8-b65fcd10d1a0",
+      "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+      "native_summary_claims": 4,
+      "native_summary_id": "b7364abb-c0f7-52b2-bc3a-ec45631ab3a3",
+      "proposition_count": 157,
+      "representation_components": {
+        "conditions": 1,
+        "entities_and_relations": 157,
+        "equations": 0,
+        "exceptions": 0,
+        "methods": 0,
+        "operations": 2,
+        "quantities": 3,
+        "spatial_mentions": 0,
+        "states": 0,
+        "temporal_mentions": 0,
+        "transformations": 0,
+        "units": 0
+      },
+      "representation_id": "0703a9a9-efd6-5fe8-8802-b07dc8c28f36",
+      "scientific_truth_promoted": false,
+      "source_id": "5d0e16ce-f022-541a-b4b1-2a4110086014",
+      "source_text_persisted": false,
+      "status": "COMPLETED_IN_SCOPE",
+      "title": "World History Volume 1, The Neolithic Revolution",
+      "uri": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution"
+    },
+    {
+      "characters_processed_persisted_job": 41922,
+      "composition_id": "3dc47fa6-9f6e-55cc-aace-117f01c935ae",
+      "domain": "mathematics",
+      "g2_candidate_count": 164,
+      "g3_id": "ac89e3ee-00a8-5c5d-8c57-fe16f71422ce",
+      "g3_state_count": 0,
+      "g3_transformation_count": 0,
+      "job_id": "5f89a925-8391-5f53-81db-2243beca0113",
+      "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+      "native_summary_claims": 28,
+      "native_summary_id": "f1efd879-28d8-5ebc-ae8f-33f2f95d53cc",
+      "proposition_count": 164,
+      "representation_components": {
+        "conditions": 7,
+        "entities_and_relations": 164,
+        "equations": 0,
+        "exceptions": 0,
+        "methods": 1,
+        "operations": 1,
+        "quantities": 30,
+        "spatial_mentions": 0,
+        "states": 0,
+        "temporal_mentions": 0,
+        "transformations": 0,
+        "units": 0
+      },
+      "representation_id": "47c021e4-ab83-51b9-85ee-a67054aefeaf",
+      "scientific_truth_promoted": false,
+      "source_id": "36bb47eb-1df0-52d2-a673-12f9670337d1",
+      "source_text_persisted": false,
+      "status": "COMPLETED_IN_SCOPE",
+      "title": "Algebra and Trigonometry 2e, Real Numbers",
+      "uri": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-1-real-numbers-algebra-essentials"
+    },
+    {
+      "characters_processed_persisted_job": 36873,
+      "composition_id": "f4fc0c87-679f-5754-9c1f-40254aec3eea",
+      "domain": "biology_and_chemistry",
+      "g2_candidate_count": 319,
+      "g3_id": "5cf818de-27a4-5e19-b782-54bd5cf23360",
+      "g3_state_count": 0,
+      "g3_transformation_count": 0,
+      "job_id": "77448936-b705-5842-997f-9dbddaaf1aa6",
+      "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+      "native_summary_claims": 55,
+      "native_summary_id": "7e22f9f4-3bd1-564e-a8e1-1d8f962bff21",
+      "proposition_count": 319,
+      "representation_components": {
+        "conditions": 10,
+        "entities_and_relations": 319,
+        "equations": 0,
+        "exceptions": 0,
+        "methods": 1,
+        "operations": 2,
+        "quantities": 31,
+        "spatial_mentions": 0,
+        "states": 0,
+        "temporal_mentions": 0,
+        "transformations": 0,
+        "units": 0
+      },
+      "representation_id": "bbb09399-f729-5c6f-a977-5bb13abad28a",
+      "scientific_truth_promoted": false,
+      "source_id": "3a7a95f6-90ce-55e4-97f6-0c368739ada5",
+      "source_text_persisted": false,
+      "status": "COMPLETED_IN_SCOPE",
+      "title": "Biology 2e, Atoms, Isotopes, Ions, and Molecules",
+      "uri": "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+    }
+  ],
+  "status": "COMPLETED_IN_SCOPE",
+  "status_counts": {
+    "COMPLETED_IN_SCOPE": 4
+  },
+  "truth_promoted": false
+}

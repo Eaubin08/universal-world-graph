@@ -1,0 +1,2155 @@
+{
+  "models": [
+    {
+      "context": {
+        "candidate_only": true,
+        "independence_established": false,
+        "schema_version": "0.20",
+        "source_ids": [
+          "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+        ],
+        "truth_effect": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "candidate_model",
+      "id": "d49cba1a-3b4a-5c05-8397-053da2d49d48",
+      "label": "V0.24 source-derived explanatory model candidate",
+      "payload": {
+        "causal_claims_independently_verified": false,
+        "classification_method": "typed proposition relations and structural evidence",
+        "classifications": [
+          {
+            "basis": "three or more propositions linked by typed candidate relations",
+            "type": "phenomenon"
+          },
+          {
+            "basis": "definition-like proposition(s)",
+            "type": "conceptual_structure"
+          }
+        ],
+        "complete_proposition_ids_used_for_classification": [
+          "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+          "147450bd-fed3-5045-8597-52a3ca6e6968",
+          "1af259ee-6362-5c2d-9b19-7da560be59e9",
+          "1bd8dfd7-760c-593a-9eac-863313b13beb",
+          "2310566a-fc43-532f-81c7-4fb66f3f3e4e",
+          "32b3270d-9cff-57be-bbae-f744741f4df3",
+          "49438d9d-62d7-5c59-91ea-c4f7cbdb907d",
+          "4fb17b94-59e8-59df-b945-e62f9a0d84e9",
+          "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+          "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+          "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+          "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+          "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+          "8cdc6eed-eca3-58ab-a2f2-ecc68ca786a5",
+          "93f0f341-c076-57cb-918b-d7076a371cef",
+          "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+          "b4ffa48f-911b-545d-91a0-b6ca512788f1",
+          "ba4c1673-533f-5da2-ad39-045f9f330237",
+          "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+          "d02e8c07-879a-5538-9011-b0582e8713fb",
+          "e8d21837-5e75-50a8-9bfa-f34ceb58f3bf"
+        ],
+        "components": {
+          "conditions": [],
+          "entities": [
+            "96 % of all water on Earth",
+            "Circulation",
+            "Climate change",
+            "Downstream from these sources, contaminated water",
+            "Energy",
+            "Evapotranspiration",
+            "Fresh water",
+            "Gravity",
+            "Human water use",
+            "Humans",
+            "Oceans",
+            "Power plants",
+            "Runoff",
+            "The amount",
+            "The sun’s energy",
+            "Water",
+            "Water availability",
+            "Water vapor",
+            "a gas",
+            "atmospheric moisture over the ocean and land",
+            "chemicals sediment and sewage",
+            "form between liquid solid and gas",
+            "frozen water",
+            "harmful algal blooms , spread diseases, and harm habitats for wildlife",
+            "how clean the water is water quality",
+            "how much water there is in each pool water quantity",
+            "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+            "liquid water to evaporate into water vapor",
+            "soil moisture",
+            "solid frozen form in ice sheets and glaciers",
+            "the continual movement of water between pools",
+            "the main way water moves into the atmosphere from the land surface and oceans",
+            "the soil",
+            "the water cycle",
+            "water",
+            "water availability",
+            "water for life",
+            "water quality",
+            "water to flow downward on land",
+            "when and how fast water moves (water timing) through the water cycle"
+          ],
+          "equations": [],
+          "laws": [],
+          "methods": [],
+          "observations": [],
+          "relations": [
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "bb3e437e-cf63-5240-a2f3-2a586730572f"
+              ],
+              "source_proposition_id": "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "b4ffa48f-911b-545d-91a0-b6ca512788f1",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "74e6dc75-c3f7-5a87-81f6-d15a577b1b71"
+              ],
+              "source_proposition_id": "1af259ee-6362-5c2d-9b19-7da560be59e9",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "eef7467b-9319-5ed4-b4d2-81d7c2b5f7e3"
+              ],
+              "source_proposition_id": "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "147450bd-fed3-5045-8597-52a3ca6e6968",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+              ],
+              "source_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "85ea2781-1d94-5564-a813-72933ae24942"
+              ],
+              "source_proposition_id": "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+              "truth_effect": false
+            }
+          ],
+          "states": [],
+          "transitions": [],
+          "uncertainty": []
+        },
+        "composition_id": "9935214b-f687-5d7e-882d-870ec6ad016c",
+        "conservation_claimed": false,
+        "missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "proposition_ids": [
+          "2310566a-fc43-532f-81c7-4fb66f3f3e4e",
+          "93f0f341-c076-57cb-918b-d7076a371cef",
+          "846cad86-c1c5-5395-b4f4-40563085d479",
+          "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+          "1af259ee-6362-5c2d-9b19-7da560be59e9",
+          "49438d9d-62d7-5c59-91ea-c4f7cbdb907d",
+          "1bd8dfd7-760c-593a-9eac-863313b13beb",
+          "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+          "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+          "147450bd-fed3-5045-8597-52a3ca6e6968",
+          "8cdc6eed-eca3-58ab-a2f2-ecc68ca786a5",
+          "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+          "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+          "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+          "ba4c1673-533f-5da2-ad39-045f9f330237",
+          "d02e8c07-879a-5538-9011-b0582e8713fb",
+          "32b3270d-9cff-57be-bbae-f744741f4df3",
+          "4fb17b94-59e8-59df-b945-e62f9a0d84e9",
+          "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+          "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+          "e8d21837-5e75-50a8-9bfa-f34ceb58f3bf",
+          "8750581a-1e1a-5243-b406-4b269a013b6c",
+          "b4ffa48f-911b-545d-91a0-b6ca512788f1"
+        ],
+        "relation_counts": {
+          "SHARES_CONCEPT": 14,
+          "SOURCE_ATTRIBUTED_CAUSAL_PROPOSITION": 2
+        }
+      },
+      "provenance_ids": [
+        "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+      ],
+      "record_type": "explanatory_model",
+      "uncertainty": 0.45
+    },
+    {
+      "context": {
+        "candidate_only": true,
+        "independence_established": false,
+        "schema_version": "0.20",
+        "source_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "truth_effect": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "candidate_model",
+      "id": "1180dbce-3bfe-5872-9017-71be45a25811",
+      "label": "V0.24 source-derived explanatory model candidate",
+      "payload": {
+        "causal_claims_independently_verified": false,
+        "classification_method": "typed proposition relations and structural evidence",
+        "classifications": [
+          {
+            "basis": "definition-like proposition(s)",
+            "type": "conceptual_structure"
+          }
+        ],
+        "complete_proposition_ids_used_for_classification": [
+          "0bef0836-45fe-5123-8286-18e572523a0f",
+          "1704384a-35bc-5536-a514-7cd85a5e1e9d",
+          "3cd102ca-00e7-5787-a9d0-1234336d8611",
+          "4c209c41-29ea-518c-8b79-1381cc242524",
+          "59ced1d5-3979-5e72-881a-dfc78e2a3d51",
+          "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+          "6f3e8a01-4f94-53ff-9887-83314acab72a",
+          "8d026863-c30e-5666-b452-6368be390697",
+          "aced992c-c9e8-5b0b-8b98-5a7856c64821",
+          "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+          "ec7da0ab-ce03-5ae0-b480-924ac488b74d",
+          "ff0b8543-a09c-54a8-8a2a-cfd27c77a9b2"
+        ],
+        "components": {
+          "conditions": [
+            {
+              "conditions": [
+                "if it were to completely rain out"
+              ],
+              "proposition_id": "0cb3b5c2-8a80-5283-88b2-0e2fd30fa17f"
+            },
+            {
+              "conditions": [
+                "if they were not being replenished by additional means"
+              ],
+              "proposition_id": "48e15ab4-0468-53ff-907a-262ff2969bd9"
+            }
+          ],
+          "entities": [
+            "Almost all",
+            "Because gravity",
+            "Believed to have initially arrived on the surface through the emissions of ancient volcanoes, water",
+            "Earth",
+            "Even the wettest regions",
+            "Freshwater",
+            "Groundwater",
+            "Plants",
+            "Sea level",
+            "The Gravity Recovery and Climate Experiment (GRACE) is a unique mission that",
+            "The Palmer Drought Severity Index, which",
+            "The brightest white areas",
+            "The cloud data include the height and area of clouds, the liquid water they",
+            "The melting of glacial ice",
+            "The water",
+            "This map",
+            "This satellite image",
+            "Water",
+            "Water Water Everywhere \n\n A Multi - Phased Journey \n\n The Water Cycle and Climate Change \n\n the Water Cycle \n\n More Water Cycle Observations \n\n References \n Earth Observatory Topics \n Water Cycle \n Earth Observatory Collections \n Backgrounders \n\n from space one of the most striking features of our home planet the water",
+            "Water vapor",
+            "White areas",
+            "a huge influence on the planet",
+            "a layer of water",
+            "a powerful greenhouse gas",
+            "a very small portion",
+            "a vital substance that sets the Earth apart from the rest of the planets in our solar system",
+            "about 1.39 billion cubic kilometers 331 million cubic miles",
+            "all three states",
+            "almost all the water vapor in the atmosphere that is n’t inserted through human activities",
+            "approximately 75 % of the Earth ’s surface",
+            "atmospheric moisture",
+            "both",
+            "condenses and precipitates",
+            "evaporation",
+            "high concentrations of water vapor",
+            "human needs",
+            "lakes rivers groundwater and frozen as snow and ice",
+            "major contributor to sea level rise",
+            "mass, some of the changes in gravity over time signal a shift in water from one place on Earth to another",
+            "measure of soil moisture using precipitation measurements and rough estimates of changes in evaporation, has shown that from 1900 to 2002, the Sahel region of Africa has been experiencing harsher drought conditions",
+            "of",
+            "powerful greenhouse gas, and it is a major driver of the Earth’s weather and climate as it travels around the globe, transporting latent heat with it",
+            "precipitation",
+            "rivers and streams",
+            "some",
+            "the Earth ’s surface",
+            "the Earth ’s water content",
+            "the amount",
+            "the atmosphere the process by which water changes directly from a solid ice or snow to a gas",
+            "the continual excess",
+            "the cool air",
+            "the distribution of water vapor over Africa and the Atlantic Ocean",
+            "the distribution of water vapor throughout the depth of the atmosphere",
+            "the oceans",
+            "the oceans or other bodies of water where the cycle continues",
+            "the only common substance that can exist naturally as a gas liquid or solid at the relatively small range of temperatures and pressures found on the Earth ’s surface",
+            "the past century",
+            "the pilgrimage of water",
+            "the sizes of cloud droplets and ice particles",
+            "the sky",
+            "the total amount",
+            "this water vapor",
+            "this wintertime eruption of a geyser in Yellowstone National Park",
+            "three quarters",
+            "thunderclouds",
+            "two broadly defined layers of the soil",
+            "two spacecraft orbiting one behind the other; changes in the distance between the two provide information about the gravity field on the Earth below",
+            "vital substance that sets the Earth apart from the rest of the planets in our solar system",
+            "volume",
+            "water",
+            "water planet: three-quarters of the surface is covered by water, and water-rich clouds fill the sky",
+            "water rich clouds",
+            "water vapor"
+          ],
+          "equations": [],
+          "laws": [],
+          "methods": [],
+          "observations": [],
+          "relations": [
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "6ccef43c-8592-50fc-806b-b7e5eb74fe20"
+              ],
+              "source_proposition_id": "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+              "truth_effect": false
+            }
+          ],
+          "states": [],
+          "transitions": [],
+          "uncertainty": []
+        },
+        "composition_id": "0a1cb57f-1b82-5549-b9ac-1967962b4c16",
+        "conservation_claimed": false,
+        "missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "proposition_ids": [
+          "3cd102ca-00e7-5787-a9d0-1234336d8611",
+          "aced992c-c9e8-5b0b-8b98-5a7856c64821",
+          "a03d60a0-8766-5f48-a088-f242d7f206f9",
+          "4c209c41-29ea-518c-8b79-1381cc242524",
+          "6f3e8a01-4f94-53ff-9887-83314acab72a",
+          "59ced1d5-3979-5e72-881a-dfc78e2a3d51",
+          "0bef0836-45fe-5123-8286-18e572523a0f",
+          "b9653118-c5a3-5032-b4ea-fc27e8322d37",
+          "bc0d8188-acb7-51ab-973d-8822e7ff6dc0",
+          "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+          "308bcfa9-c148-51f5-9206-4cf54552b852",
+          "3dc29e3a-07f5-5bfb-b280-850ff1d2b4db",
+          "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+          "7bc4cf94-6ea8-555f-b501-7d1f4f04ee83",
+          "ec7da0ab-ce03-5ae0-b480-924ac488b74d",
+          "4c52431e-bbb7-5f36-8d90-e783b6674164",
+          "1704384a-35bc-5536-a514-7cd85a5e1e9d",
+          "55935d4a-7433-598a-957e-6a95a19d84a2",
+          "df16963e-9b73-586d-9f82-017c44c65ef3",
+          "4499f934-dbba-5267-a4bc-e1bd8d11dfb3",
+          "bec86403-bc7e-5809-95be-8385baa2e8a1",
+          "ff0b8543-a09c-54a8-8a2a-cfd27c77a9b2",
+          "28956877-3e93-5125-8c07-9583815466a4",
+          "f18f89ce-16f4-530c-97a7-d66d4e19fa10",
+          "8d026863-c30e-5666-b452-6368be390697",
+          "7c675be2-0ba9-50ec-9b9e-90b4c6aecc3f",
+          "4e0753a6-5a3d-5edf-8a4b-0a847b8c5432",
+          "af810ae2-0994-51f4-80ef-c5f9947bb4e9",
+          "0b7c8361-0f01-5449-b53e-986614844f17",
+          "bad1331c-4a81-5ad7-855c-b564e2535920",
+          "0cb3b5c2-8a80-5283-88b2-0e2fd30fa17f",
+          "1dd4d87f-5a7a-5123-8915-9d5fae307dc0",
+          "f14e977a-a0c7-5f90-b94a-eca4fc140a8f",
+          "7e98ffdf-724e-5ff0-b32d-d7032af33ffc",
+          "ea71e9ad-d25a-52f1-b07e-5520f7280bca",
+          "2973d367-3fb4-5679-8b73-d3b1c6d59478",
+          "48e15ab4-0468-53ff-907a-262ff2969bd9",
+          "df5c5ad1-d77c-53c3-9eae-b894963cf31f",
+          "288dba4a-7686-539b-afc7-990672406b68",
+          "6960ed3f-b6fa-5891-baca-d0ced6b77b1d"
+        ],
+        "relation_counts": {
+          "SHARES_CONCEPT": 1
+        }
+      },
+      "provenance_ids": [
+        "48b72272-baeb-539b-a368-39090cfa7f23"
+      ],
+      "record_type": "explanatory_model",
+      "uncertainty": 0.45
+    },
+    {
+      "context": {
+        "candidate_only": true,
+        "independence_established": false,
+        "schema_version": "0.20",
+        "source_ids": [
+          "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+        ],
+        "truth_effect": false
+      },
+      "domain": "physics",
+      "epistemic_status": "candidate_model",
+      "id": "ad5a2d92-993b-5502-8e22-a10805632801",
+      "label": "V0.24 source-derived explanatory model candidate",
+      "payload": {
+        "causal_claims_independently_verified": false,
+        "classification_method": "typed proposition relations and structural evidence",
+        "classifications": [
+          {
+            "basis": "definition-like proposition(s)",
+            "type": "conceptual_structure"
+          }
+        ],
+        "complete_proposition_ids_used_for_classification": [
+          "23e34089-5de1-5054-943c-c3488d4909f7",
+          "38696bf9-9dfc-5778-b832-9d5c482c2b7d",
+          "44ff84a5-a406-5ca7-93b8-f52a2bfcea52",
+          "5160f999-7e7f-51d9-9fe3-2b7d9505f501",
+          "5f16d5a5-ef27-57dc-a520-5593caf0818a",
+          "66528390-f5b0-58e1-a4f5-e8265ea17d92",
+          "666f6436-e60a-5412-bd12-5cd3db9fc6ed",
+          "721e33d0-f6bd-5109-b6d3-77ec8ecdd1dd",
+          "737415dc-5285-5075-866c-4c28b54fc36a",
+          "9704f1e6-b2f5-5ffc-92e4-38629128d9ce",
+          "bfa665b8-015e-5150-b759-e88cff9ce625",
+          "bfd4f4f9-68f0-5a76-bf6f-53354e1a3612",
+          "c36ade06-312f-5929-8e62-a511ec036d11"
+        ],
+        "components": {
+          "conditions": [],
+          "entities": [
+            "A physical quantity",
+            "A quantity",
+            "A quantity in the general sense",
+            "A quantity in the particular sense",
+            "A unit",
+            "All other SI units",
+            "Any",
+            "Credit",
+            "Familiarity",
+            "HTTPS",
+            "NIST",
+            "November 2018",
+            "Return to Top of Page \n Useful Definitions \n A quantity in the general sense",
+            "SI skills",
+            "SI writing style",
+            "STEM profession­als",
+            "Scientists",
+            "Secure .gov websites",
+            "The International Treaty",
+            "The SI",
+            "The value",
+            "This activity",
+            "Together the base units",
+            "Twenty four prefixes",
+            "a foundation of seven 7 defining constants",
+            "a fun way to enhance understanding of the International System of Units including the defining constants base units",
+            "a particular phenomenon body or substance",
+            "a property ascribed to phenomena bodies or substances that can be quantified for",
+            "a quantifiable or assignable property ascribed to a particular phenomenon body or substance",
+            "a revision of the SI that establishes a measurement system entirely based on physical constants of nature",
+            "an essential literacy skill used by STEM professionals and the public to interpret evaluate synthesize communicate and apply measurement information",
+            "an essential role in international commerce",
+            "combinations of some of these twenty - nine units",
+            "particular physical quantity, defined and adopted by convention, with which other particular quantities of the same kind are compared to express their value",
+            "property ascribed to phenomena, bodies, or substances that can be quantified for, or assigned to, a particular phenomenon, body, or substance",
+            "quantifiable or assignable property ascribed to a particular phenomenon, body, or substance",
+            "quantity that can be used in the mathematical equations of science and technology",
+            "scientific and technological research and development",
+            "students",
+            "the SI",
+            "the core set of SI units",
+            "the globe as World Metrology Day",
+            "the international standard for measurement",
+            "the numerical value of a particular physical quantity",
+            "the quantitative expression of a particular physical quantity as the product of a number and a unit",
+            "the seven defining constants",
+            "the unit in which it is expressed",
+            "the world ’s measurement experts",
+            "units with special names",
+            "units with special names and symbols and the seven traditional base units",
+            "use"
+          ],
+          "equations": [],
+          "laws": [],
+          "methods": [],
+          "observations": [],
+          "relations": [],
+          "states": [],
+          "transitions": [],
+          "uncertainty": []
+        },
+        "composition_id": "cdc75578-4f65-553c-8fb8-417e7f34ce43",
+        "conservation_claimed": false,
+        "missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "proposition_ids": [
+          "737415dc-5285-5075-866c-4c28b54fc36a",
+          "44ff84a5-a406-5ca7-93b8-f52a2bfcea52",
+          "bfd4f4f9-68f0-5a76-bf6f-53354e1a3612",
+          "5f16d5a5-ef27-57dc-a520-5593caf0818a",
+          "9704f1e6-b2f5-5ffc-92e4-38629128d9ce",
+          "721e33d0-f6bd-5109-b6d3-77ec8ecdd1dd",
+          "b6c4c516-6bbb-58e8-96c1-2a02a2b0a24e",
+          "a7e8b946-5832-5de7-af35-a2f5e583e417",
+          "5160f999-7e7f-51d9-9fe3-2b7d9505f501",
+          "b25442e8-d46f-51dc-8560-eef1e56136ae",
+          "3c506f84-862e-5620-b5c5-04b6542fd9f9",
+          "23e34089-5de1-5054-943c-c3488d4909f7",
+          "5e979b9d-52ed-53f9-8f46-6b313080c3f0",
+          "f997408b-fd2c-55fa-8ebd-4fe1d989330c",
+          "3683b3bb-53cb-5d81-ade5-8de8b8fdf4d5",
+          "66528390-f5b0-58e1-a4f5-e8265ea17d92",
+          "6a6b8e6e-4782-5770-89de-593f82b9dfc1",
+          "666f6436-e60a-5412-bd12-5cd3db9fc6ed",
+          "139d6c49-4d20-5cef-b690-d9aa825fe662",
+          "c36ade06-312f-5929-8e62-a511ec036d11",
+          "0d12a6d1-f07e-5935-a536-72eb3ffb6eb1",
+          "bfa665b8-015e-5150-b759-e88cff9ce625",
+          "38696bf9-9dfc-5778-b832-9d5c482c2b7d",
+          "eb7c3d3c-d2ac-567f-be46-b406309779df",
+          "dc62c1c3-91c8-5eac-aa4d-57f218c114dc",
+          "5646f29d-cc73-51c1-be6e-55144e29076d",
+          "ee303421-32e7-5702-98d3-ab7e5836f731",
+          "baffbb84-d54a-5b23-a988-590a2e37b120"
+        ],
+        "relation_counts": {}
+      },
+      "provenance_ids": [
+        "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+      ],
+      "record_type": "explanatory_model",
+      "uncertainty": 0.45
+    },
+    {
+      "context": {
+        "candidate_only": true,
+        "independence_established": false,
+        "schema_version": "0.20",
+        "source_ids": [
+          "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+          "ddee177b-3384-5b34-ace9-12f026a98acb"
+        ],
+        "truth_effect": false
+      },
+      "domain": "hydrology",
+      "epistemic_status": "candidate_model",
+      "id": "2d93896d-ac02-5d03-9883-51b542722948",
+      "label": "Water-cycle and groundwater-quality model candidate",
+      "payload": {
+        "causal_claims_independently_verified": false,
+        "classification_method": "typed proposition relations and structural evidence",
+        "classifications": [
+          {
+            "basis": "three or more propositions linked by typed candidate relations",
+            "type": "phenomenon"
+          },
+          {
+            "basis": "definition-like proposition(s)",
+            "type": "conceptual_structure"
+          }
+        ],
+        "complete_proposition_ids_used_for_classification": [
+          "051cd28b-88ab-5024-81a4-64a27111d7c2",
+          "149600e1-0930-59b8-87bc-38445d09bb90",
+          "2998982b-4467-5b60-8ec6-f53160578b94",
+          "3146a060-7fcf-540f-9037-1dfffef43d95",
+          "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+          "464218d3-ba5f-596e-a8be-b643e269b317",
+          "46c5d93d-2643-53ed-8ca8-af154514ae39",
+          "4d5f2b76-365b-5af9-8b2d-1ba28893dc37",
+          "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+          "58342a7d-65d6-5882-ad81-d4bf3a7ffd39",
+          "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+          "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+          "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+          "68c5d978-54b2-597c-b525-d7c1ebe10159",
+          "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+          "6e705599-1ba7-5f13-b953-fb40773c9b91",
+          "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+          "731e72c5-7df1-550b-8438-9edbb27826b1",
+          "7e29bc04-8bab-525d-a243-e19d1bbb2bbe",
+          "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+          "8a158936-44a9-520b-aaec-811816a592b8",
+          "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+          "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d",
+          "8ef905cd-4a89-57b4-a21d-3087cee08418",
+          "91fcd570-7986-5200-bb90-12eaccea6787",
+          "9438e546-d37f-5023-a19f-6f8382d04c27",
+          "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+          "a5e7a458-235b-5df3-822c-afc9c034bb60",
+          "acbe243b-2247-58c0-a562-9128d9960757",
+          "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+          "b9f81b24-f029-5a0e-99f1-46ba8f12218b",
+          "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+          "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+          "c466435d-f468-5466-bc22-b82e8b54c1f5",
+          "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+          "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+          "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+          "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+          "ee446cf6-5767-52c0-8722-3b3482bfca63",
+          "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+          "fd4c1595-d910-5877-8fbb-a0cc824ee37d"
+        ],
+        "components": {
+          "conditions": [
+            {
+              "conditions": [
+                "If you drive on a rural highway almost anywhere in the Nation"
+              ],
+              "proposition_id": "f988b00a-70ca-5c7e-946b-bd7b43bcbb99"
+            },
+            {
+              "conditions": [
+                "if the possible contamination of groundwater is of interest to them"
+              ],
+              "proposition_id": "9efe64a8-c56a-5f52-b5f3-a72251abf05e"
+            }
+          ],
+          "entities": [
+            "281 Bgal / d or 87 percent of total withdrawals",
+            "306 Bgal / d or",
+            "48.3 Bgal / d or 14 percent of total withdrawals",
+            "86 percent",
+            "96 % of all water on Earth",
+            "A huge amount",
+            "A septic tank",
+            "All water",
+            "As groundwater",
+            "Because water is such an excellent solvent it",
+            "Below",
+            "Circulation",
+            "Climate change",
+            "Contaminants",
+            "Contamination",
+            "Domestic water use",
+            "Downstream from these sources, contaminated water",
+            "Earth",
+            "Energy",
+            "Evapotranspiration",
+            "Even though the ground is an excellent mechanism for filtering out particulate matter, such as leaves, soil, and bugs, dissolved chemicals and gases can still occur in large enough concentrations in groundwater to",
+            "Fresh water",
+            "Freshwater withdrawals",
+            "Geological Survey (USGS), domestic water use",
+            "Gravity",
+            "Groundwater",
+            "How much",
+            "Human water use",
+            "Humans",
+            "Industrial discharges",
+            "It",
+            "Leakage",
+            "Measurements",
+            "Oceans",
+            "Power plants",
+            "Runoff",
+            "Salt",
+            "The 2010 estimates",
+            "The 2015 estimates",
+            "The Active Groundwater Level Network",
+            "The U.S. Geological Survey",
+            "The amount",
+            "The map",
+            "The most common water quality problem",
+            "The physical properties",
+            "The rest",
+            "The risk",
+            "The sun’s energy",
+            "There",
+            "This",
+            "Water",
+            "Water 's solvent properties",
+            "Water availability",
+            "Water vapor",
+            "WaterQualityWatch http://waterwatch.usgs.gov/wqwatch/",
+            "We",
+            "What",
+            "a USGS web site that provides access to real time water - quality data collected in surface waters throughout the United States as part of the USGS mission to describe water resources",
+            "a certain quality",
+            "a database / archive of about 850,000 wells across the Nation",
+            "a drink",
+            "a gas",
+            "a large part",
+            "a leaking storage tank",
+            "a liquid a solid or a gas",
+            "a lot of opportunity to dissolve substances as it moves",
+            "a public water supply",
+            "a reliable and ample supply of water for home uses irrigation and industries",
+            "a rural highway",
+            "a sewage - treatment system",
+            "a tomato plant",
+            "a well",
+            "a well that yields plenty of water",
+            "access to real time water - quality data collected in surface waters throughout the United States",
+            "all life on Earth",
+            "an aquifer",
+            "an excellent mechanism for filtering out particulate matter such as leaves soil and bugs dissolved chemicals and gases",
+            "an overlying confining layer",
+            "atmospheric moisture over the ocean and land",
+            "bacteria",
+            "bacterial contamination from septic tanks which are often used in rural areas that do n't have a sewage - treatment system",
+            "big cities where there was a public water supply or in small towns or on farms where the water came from wells",
+            "certain kinds",
+            "chemicals sediment and sewage",
+            "contaminants",
+            "crops",
+            "dams",
+            "everything",
+            "farmed soil",
+            "farming where certain kinds of chemicals are applied to crops or near a gas station that has a leaking storage tank",
+            "form between liquid solid and gas",
+            "fresh water",
+            "frozen water",
+            "gas and is stored as atmospheric moisture over the ocean and land",
+            "great use of it",
+            "groundwater",
+            "groundwater quality",
+            "harmful algal blooms , spread diseases, and harm habitats for wildlife",
+            "high concentrations in the water",
+            "how clean the water is water quality",
+            "how much water there is in each pool water quantity",
+            "hydrogen sulfide or other naturally occurring chemicals",
+            "information such as latitude and longitude well depth and aquifer",
+            "interest to them",
+            "it",
+            "just hydrogen and oxygen atoms",
+            "just looking",
+            "land",
+            "land that is used for farming where certain kinds of chemicals are applied to crops or near a gas station that has a leaking storage tank",
+            "land that was once used for something like a garbage or chemical dump site",
+            "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+            "liquid water",
+            "liquid water to evaporate into water vapor",
+            "list of some contaminants that can occur in groundwater",
+            "location data",
+            "lots of dissolved chemicals",
+            "major concern in northern areas of the United States",
+            "metals",
+            "monitoring the Nation 's groundwater supplies",
+            "more substances than any other liquid",
+            "natural and human induced chemicals",
+            "ocean acidification which damages the shells and skeletons of many marine organisms",
+            "one of our most valuable resources",
+            "particulate matter",
+            "people",
+            "pesticides",
+            "petroleum, organic compounds, or other chemicals introduced by humans' activities",
+            "plenty of water",
+            "precipitation",
+            "problems",
+            "rain, snow, and hail to fall from clouds",
+            "rivers",
+            "roads",
+            "rural areas that do n't have a sewage - treatment system",
+            "sediments",
+            "sediments, metals such as iron and manganese are dissolved and may later be found in high concentrations in the water",
+            "soil moisture",
+            "solid frozen form in ice sheets and glaciers",
+            "some people",
+            "some small doghouse - looking enclosures or some metal pipes and tubing",
+            "something like a garbage or chemical dump site",
+            "streamflow through WaterWatch water temperature specific conductance",
+            "such an excellent solvent",
+            "than for confined aquifers",
+            "that",
+            "that water",
+            "the USGS or USGS cooperators",
+            "the amount of water that is \"self-supplied\", or water withdrawn directly by users, such as from",
+            "the case with tens of millions of people across the country",
+            "the continual movement of water between pools",
+            "the ground",
+            "the ground below your feet",
+            "the groundwater",
+            "the main way water moves into the atmosphere from the land surface and oceans",
+            "the percentage of each State 's population that relies on their own well water for home use",
+            "the possible contamination",
+            "the shells and skeletons of many marine organisms",
+            "the soil",
+            "the universal solvent with a grain of salt pun intended",
+            "the water",
+            "the water cycle",
+            "the well",
+            "their own well water for home use",
+            "them",
+            "there",
+            "they",
+            "total withdrawals",
+            "us",
+            "water",
+            "water availability",
+            "water drawn from a well",
+            "water for life",
+            "water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once",
+            "water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once within the past 13 months",
+            "water quality",
+            "water quantity and timing",
+            "water to flow downward on land",
+            "water used for indoor and outdoor household purposes all the things you do at home drinking preparing food bathing washing clothes and dishes brushing your teeth watering the garden and even washing the dog",
+            "water vapor",
+            "wells",
+            "what",
+            "when and how fast water moves (water timing) through the water cycle",
+            "which",
+            "you"
+          ],
+          "equations": [],
+          "laws": [],
+          "methods": [],
+          "observations": [],
+          "relations": [
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "e528a1e8-1949-57d4-921b-69a3de5caedd"
+              ],
+              "source_proposition_id": "6e705599-1ba7-5f13-b953-fb40773c9b91",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "fd4c1595-d910-5877-8fbb-a0cc824ee37d",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "485045be-1525-595f-8bbb-a328b1c2e874"
+              ],
+              "source_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "ec8290fb-97ef-5a88-a3bb-1f0c5b059663"
+              ],
+              "source_proposition_id": "ee446cf6-5767-52c0-8722-3b3482bfca63",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "acbe243b-2247-58c0-a562-9128d9960757",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5"
+              ],
+              "source_proposition_id": "ee446cf6-5767-52c0-8722-3b3482bfca63",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "8e1b958e-b731-5437-ba20-c7d968443d80"
+              ],
+              "source_proposition_id": "46c5d93d-2643-53ed-8ca8-af154514ae39",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "52e53bef-802a-59ba-ab52-d6a64d225137"
+              ],
+              "source_proposition_id": "2998982b-4467-5b60-8ec6-f53160578b94",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "038892b1-f29b-510e-96ee-d4c8b96595ce"
+              ],
+              "source_proposition_id": "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "c466435d-f468-5466-bc22-b82e8b54c1f5",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "7302eb94-7965-5e48-88d5-7c7a1366114e"
+              ],
+              "source_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+              "truth_effect": false
+            },
+            {
+              "relation": "SHARES_CONCEPT",
+              "shared_concept_ids": [
+                "127add34-08e3-5a2e-b6e3-7695b3266d3f"
+              ],
+              "source_proposition_id": "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+              "status": "derived_structural_candidate",
+              "target_proposition_id": "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+              "truth_effect": false
+            }
+          ],
+          "states": [],
+          "transitions": [],
+          "uncertainty": [
+            "c9fd2ef0-4421-5d02-80cb-843a35445281",
+            "70b0832b-4b84-552c-905c-9200cc58cbd5",
+            "5d8e280c-4817-5503-a191-87045fe09281",
+            "d694f126-2d1d-5b2c-868b-6e7e6f3d178c",
+            "25f23089-1c23-5492-97ee-13396f9e600a",
+            "af842949-be87-55e6-b511-ca26272d77f2",
+            "7ba25edb-f74c-58a6-8bce-acaa4623e273",
+            "7c9fb7d6-2088-512e-95ea-3830d5d9adc9",
+            "ecd6e878-e006-5a72-b52d-dd3fd9127eb7",
+            "7e891ab3-9a35-5a1e-8aae-675176f11ab9",
+            "9db8e2a5-9aed-5697-9814-6751bd1123d5",
+            "d20946b5-c9a2-5e59-ab97-b95b711c6410",
+            "04d4ccd3-3a1d-50fa-a124-9328abc88bc4",
+            "095ae208-14ab-5b1a-8b89-5bf51168ecde",
+            "7611ea7f-14c9-5493-859a-3a8aba1c4f87",
+            "28a97aa4-9726-536d-ab14-b7ffa014800f",
+            "9622d796-7161-5fc1-bc6e-7c5eed8b9e81",
+            "8dfa87c2-90ba-5b6c-956b-0daaf721fbe6",
+            "38049066-b4ef-56a0-9274-eb184beb2033",
+            "5d548f8d-04a6-5d02-8fc1-9464695c0145",
+            "d952aed2-6025-50d6-9901-8ac2ffa7ac4b",
+            "877b3d59-6587-5fc0-acfa-886bfcaefdff",
+            "5089392e-38ac-5635-ad15-829df0b1cdba",
+            "38081fa3-2d10-5c31-a0a0-6029c4acc938",
+            "10dfec2d-b283-5859-8528-f5609bffe378",
+            "3acc6f4d-dacb-57a6-8134-abae0555cff6",
+            "404e74ad-66d9-55e2-a290-ec16fd1971bd",
+            "f823e532-5d4a-56ea-afc5-fd2c1d4730a3",
+            "3cea0fc8-70e7-582a-aae8-3774588d117e",
+            "76fcaf10-54b4-5f24-8694-3fb10b6ec15c",
+            "fdcf2da0-92a7-5424-9612-9ee85108fc95",
+            "f3bfeaf1-499b-51a0-89e4-ce162aa9ca61",
+            "a6075d1b-a567-5504-b58e-7176245d59ee",
+            "25b5c8fe-b35a-5878-8271-e0a185768fc8",
+            "ed78a0ab-39b8-5339-af6a-49f85a0b3ec1",
+            "2e3d46ba-71ef-5ea6-9114-39a70f203166",
+            "580f7ebe-b8d8-5c42-b75f-c4e059f82697",
+            "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+            "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+            "de6197a7-cfcf-5486-a5b7-cac1248cd336",
+            "bfd04ae8-d14a-5f48-b576-c0155b483559",
+            "ae2a5f6f-ac92-5549-8e82-f63cd75818e3",
+            "2175d425-3af3-5052-82f0-7be190cbf0b8",
+            "3b87c8b9-d624-525d-b28a-0078e120d55d",
+            "af3fb16e-b666-5e3a-9571-3c9d6e3841b2",
+            "f36b42d1-2bd8-5840-b698-1546fe75408c",
+            "70e2cbce-399e-5aec-a562-2954cca08475",
+            "e336a9de-d3a3-56da-b24c-f3b2f93d9d91",
+            "0be8aa86-4c23-540e-8a6f-9ddc8433c35e",
+            "64e8c853-161a-58ee-968c-a15d3c9f7a13",
+            "fb618b70-83dd-5cd5-978b-92fb10382f05",
+            "90e2f746-256c-5b3b-a44c-df6ffcec4bf4",
+            "3bca3c46-bfd0-57e7-8130-6f687cabf3ac",
+            "812c8ed2-a902-522d-ae99-6af92b8eb4ff",
+            "5bd51e26-175d-51d0-a2f4-b2a0e3d567a5",
+            "497bfad8-0d33-57aa-99a6-44b3316a3b78",
+            "a407da31-e6c8-5dd0-ad58-2dd73b69175f",
+            "25398e90-f8da-50b0-b328-f23fb08ade0c",
+            "401f742f-25de-5d1c-acde-938ad6a751a9",
+            "214e4810-728a-5da3-850c-13ebeb1c21e5",
+            "feccd9d3-2e86-56fe-bb3f-5f9d8134ba08",
+            "1eadf315-a7fe-5659-b6c2-ea0b7b4e7896"
+          ]
+        },
+        "composition_id": "caf221ca-3a34-5e78-a682-5ac5d7486167",
+        "conservation_claimed": false,
+        "missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "proposition_ids": [
+          "6e705599-1ba7-5f13-b953-fb40773c9b91",
+          "fd4c1595-d910-5877-8fbb-a0cc824ee37d",
+          "4d5f2b76-365b-5af9-8b2d-1ba28893dc37",
+          "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+          "8ef905cd-4a89-57b4-a21d-3087cee08418",
+          "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+          "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d",
+          "c9fd2ef0-4421-5d02-80cb-843a35445281",
+          "68c5d978-54b2-597c-b525-d7c1ebe10159",
+          "70b0832b-4b84-552c-905c-9200cc58cbd5",
+          "5d8e280c-4817-5503-a191-87045fe09281",
+          "d694f126-2d1d-5b2c-868b-6e7e6f3d178c",
+          "25f23089-1c23-5492-97ee-13396f9e600a",
+          "af842949-be87-55e6-b511-ca26272d77f2",
+          "7ba25edb-f74c-58a6-8bce-acaa4623e273",
+          "7c9fb7d6-2088-512e-95ea-3830d5d9adc9",
+          "ecd6e878-e006-5a72-b52d-dd3fd9127eb7",
+          "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+          "7e29bc04-8bab-525d-a243-e19d1bbb2bbe",
+          "ee446cf6-5767-52c0-8722-3b3482bfca63",
+          "7e891ab3-9a35-5a1e-8aae-675176f11ab9",
+          "acbe243b-2247-58c0-a562-9128d9960757",
+          "9db8e2a5-9aed-5697-9814-6751bd1123d5",
+          "d20946b5-c9a2-5e59-ab97-b95b711c6410",
+          "731e72c5-7df1-550b-8438-9edbb27826b1",
+          "6d0f304d-6c87-58ef-88ef-d54587a24100",
+          "46c5d93d-2643-53ed-8ca8-af154514ae39",
+          "04d4ccd3-3a1d-50fa-a124-9328abc88bc4",
+          "58342a7d-65d6-5882-ad81-d4bf3a7ffd39",
+          "a5e7a458-235b-5df3-822c-afc9c034bb60",
+          "095ae208-14ab-5b1a-8b89-5bf51168ecde",
+          "ff5d85da-9f5b-5bdc-a016-38a43cd1c920",
+          "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+          "7611ea7f-14c9-5493-859a-3a8aba1c4f87",
+          "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+          "28a97aa4-9726-536d-ab14-b7ffa014800f",
+          "9622d796-7161-5fc1-bc6e-7c5eed8b9e81",
+          "464218d3-ba5f-596e-a8be-b643e269b317",
+          "8dfa87c2-90ba-5b6c-956b-0daaf721fbe6",
+          "b9f81b24-f029-5a0e-99f1-46ba8f12218b",
+          "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+          "1febe604-b78c-512f-9007-1f297ac67f4f",
+          "cdcbf8a5-0df6-51b5-917d-656f8ecb4e29",
+          "f58754af-ff45-5c6b-963f-5303015cc45c",
+          "3146a060-7fcf-540f-9037-1dfffef43d95",
+          "9438e546-d37f-5023-a19f-6f8382d04c27",
+          "eb8420df-978e-58cf-aa54-0a4b52b1ed36",
+          "5148006a-0926-5753-a21c-69fab108027a",
+          "2998982b-4467-5b60-8ec6-f53160578b94",
+          "38049066-b4ef-56a0-9274-eb184beb2033",
+          "5d548f8d-04a6-5d02-8fc1-9464695c0145",
+          "d952aed2-6025-50d6-9901-8ac2ffa7ac4b",
+          "877b3d59-6587-5fc0-acfa-886bfcaefdff",
+          "5089392e-38ac-5635-ad15-829df0b1cdba",
+          "38081fa3-2d10-5c31-a0a0-6029c4acc938",
+          "10dfec2d-b283-5859-8528-f5609bffe378",
+          "759ebddb-6988-5ecf-91fd-340d520ede8a",
+          "bb3411c6-a6cd-5e9a-ae8a-03db6cb7667a",
+          "149600e1-0930-59b8-87bc-38445d09bb90",
+          "3acc6f4d-dacb-57a6-8134-abae0555cff6",
+          "404e74ad-66d9-55e2-a290-ec16fd1971bd",
+          "a8da1194-6689-5829-8f4f-bf916cc56ee5",
+          "f823e532-5d4a-56ea-afc5-fd2c1d4730a3",
+          "b3d292cb-fee2-5bf7-9398-904c6e9c30f7",
+          "051cd28b-88ab-5024-81a4-64a27111d7c2",
+          "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+          "c466435d-f468-5466-bc22-b82e8b54c1f5",
+          "3cea0fc8-70e7-582a-aae8-3774588d117e",
+          "76fcaf10-54b4-5f24-8694-3fb10b6ec15c",
+          "fdcf2da0-92a7-5424-9612-9ee85108fc95",
+          "f3bfeaf1-499b-51a0-89e4-ce162aa9ca61",
+          "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+          "3c8d49d8-dab5-5238-bc09-af94e5e3dca9",
+          "a6075d1b-a567-5504-b58e-7176245d59ee",
+          "8a158936-44a9-520b-aaec-811816a592b8",
+          "99889da1-7819-559d-96e6-c21e2ec68533",
+          "25b5c8fe-b35a-5878-8271-e0a185768fc8",
+          "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+          "ed78a0ab-39b8-5339-af6a-49f85a0b3ec1",
+          "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+          "2e3d46ba-71ef-5ea6-9114-39a70f203166",
+          "580f7ebe-b8d8-5c42-b75f-c4e059f82697",
+          "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+          "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+          "de6197a7-cfcf-5486-a5b7-cac1248cd336",
+          "bfd04ae8-d14a-5f48-b576-c0155b483559",
+          "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+          "ae2a5f6f-ac92-5549-8e82-f63cd75818e3",
+          "91fcd570-7986-5200-bb90-12eaccea6787",
+          "2175d425-3af3-5052-82f0-7be190cbf0b8",
+          "2a702cab-cb82-5509-bf2f-ff184ee8d660",
+          "3b87c8b9-d624-525d-b28a-0078e120d55d",
+          "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+          "af3fb16e-b666-5e3a-9571-3c9d6e3841b2",
+          "85f2f090-fe81-501c-9e66-3b99ba9120b6",
+          "091e21be-0e24-5d81-81f7-2d395b629296",
+          "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+          "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+          "1d178595-0edd-5ddc-b585-fa1cf64053dd",
+          "f36b42d1-2bd8-5840-b698-1546fe75408c",
+          "70e2cbce-399e-5aec-a562-2954cca08475",
+          "e336a9de-d3a3-56da-b24c-f3b2f93d9d91",
+          "0be8aa86-4c23-540e-8a6f-9ddc8433c35e",
+          "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+          "64e8c853-161a-58ee-968c-a15d3c9f7a13",
+          "fb618b70-83dd-5cd5-978b-92fb10382f05",
+          "90e2f746-256c-5b3b-a44c-df6ffcec4bf4",
+          "87b94c97-65f1-5932-974d-18369514d0cf",
+          "3bca3c46-bfd0-57e7-8130-6f687cabf3ac",
+          "812c8ed2-a902-522d-ae99-6af92b8eb4ff",
+          "5bd51e26-175d-51d0-a2f4-b2a0e3d567a5",
+          "497bfad8-0d33-57aa-99a6-44b3316a3b78",
+          "af691c18-81de-5193-aa69-776f224ccf7b",
+          "ed99ae5b-7ed6-5d77-9e8c-b8d65d63b5b6",
+          "a407da31-e6c8-5dd0-ad58-2dd73b69175f",
+          "6360e312-b4bb-5274-b62f-22c7f7be45c7",
+          "a6d1b724-7927-5451-8987-23737b9a41f6",
+          "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+          "25398e90-f8da-50b0-b328-f23fb08ade0c",
+          "f060e0a5-8695-5b34-9f92-4f698d56e48a",
+          "2c1f4346-ed74-50f2-907a-c71018e4e3f2",
+          "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+          "401f742f-25de-5d1c-acde-938ad6a751a9",
+          "214e4810-728a-5da3-850c-13ebeb1c21e5",
+          "feccd9d3-2e86-56fe-bb3f-5f9d8134ba08",
+          "1eadf315-a7fe-5659-b6c2-ea0b7b4e7896",
+          "2e20a5af-6ac4-564b-a52d-7a8a0e0fbdc9",
+          "62cbab38-4837-58a9-b56e-c42a1d05f601",
+          "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+          "28cd5697-bae7-5904-bae2-1a418792d6ca",
+          "f6745382-e5d3-5e41-9e82-95fa86eb22c5",
+          "7f491b3f-689f-53bc-8f42-bb0ba1517bd5"
+        ],
+        "relation_counts": {
+          "SHARES_CONCEPT": 27,
+          "SOURCE_ATTRIBUTED_CAUSAL_PROPOSITION": 2
+        }
+      },
+      "provenance_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "record_type": "explanatory_model",
+      "uncertainty": 0.45
+    }
+  ],
+  "new_models_from_campaign": [
+    {
+      "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+      "result": {
+        "status": "candidate_model_built",
+        "model": {
+          "id": "d49cba1a-3b4a-5c05-8397-053da2d49d48",
+          "label": "V0.24 source-derived explanatory model candidate",
+          "record_type": "explanatory_model",
+          "domain": "earth_science",
+          "provenance_ids": [
+            "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+          ],
+          "epistemic_status": "candidate_model",
+          "uncertainty": 0.45,
+          "payload": {
+            "classifications": [
+              {
+                "type": "phenomenon",
+                "basis": "three or more propositions linked by typed candidate relations"
+              },
+              {
+                "type": "conceptual_structure",
+                "basis": "definition-like proposition(s)"
+              }
+            ],
+            "proposition_ids": [
+              "2310566a-fc43-532f-81c7-4fb66f3f3e4e",
+              "93f0f341-c076-57cb-918b-d7076a371cef",
+              "846cad86-c1c5-5395-b4f4-40563085d479",
+              "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+              "1af259ee-6362-5c2d-9b19-7da560be59e9",
+              "49438d9d-62d7-5c59-91ea-c4f7cbdb907d",
+              "1bd8dfd7-760c-593a-9eac-863313b13beb",
+              "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+              "147450bd-fed3-5045-8597-52a3ca6e6968",
+              "8cdc6eed-eca3-58ab-a2f2-ecc68ca786a5",
+              "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "ba4c1673-533f-5da2-ad39-045f9f330237",
+              "d02e8c07-879a-5538-9011-b0582e8713fb",
+              "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "4fb17b94-59e8-59df-b945-e62f9a0d84e9",
+              "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+              "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+              "e8d21837-5e75-50a8-9bfa-f34ceb58f3bf",
+              "8750581a-1e1a-5243-b406-4b269a013b6c",
+              "b4ffa48f-911b-545d-91a0-b6ca512788f1"
+            ],
+            "composition_id": "9935214b-f687-5d7e-882d-870ec6ad016c",
+            "components": {
+              "entities": [
+                "96 % of all water on Earth",
+                "Circulation",
+                "Climate change",
+                "Downstream from these sources, contaminated water",
+                "Energy",
+                "Evapotranspiration",
+                "Fresh water",
+                "Gravity",
+                "Human water use",
+                "Humans",
+                "Oceans",
+                "Power plants",
+                "Runoff",
+                "The amount",
+                "The sun’s energy",
+                "Water",
+                "Water availability",
+                "Water vapor",
+                "a gas",
+                "atmospheric moisture over the ocean and land",
+                "chemicals sediment and sewage",
+                "form between liquid solid and gas",
+                "frozen water",
+                "harmful algal blooms , spread diseases, and harm habitats for wildlife",
+                "how clean the water is water quality",
+                "how much water there is in each pool water quantity",
+                "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+                "liquid water to evaporate into water vapor",
+                "soil moisture",
+                "solid frozen form in ice sheets and glaciers",
+                "the continual movement of water between pools",
+                "the main way water moves into the atmosphere from the land surface and oceans",
+                "the soil",
+                "the water cycle",
+                "water",
+                "water availability",
+                "water for life",
+                "water quality",
+                "water to flow downward on land",
+                "when and how fast water moves (water timing) through the water cycle"
+              ],
+              "conditions": [],
+              "states": [],
+              "transitions": [],
+              "laws": [],
+              "equations": [],
+              "observations": [],
+              "methods": [],
+              "relations": [
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "bb3e437e-cf63-5240-a2f3-2a586730572f"
+                  ],
+                  "source_proposition_id": "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "b4ffa48f-911b-545d-91a0-b6ca512788f1",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "74e6dc75-c3f7-5a87-81f6-d15a577b1b71"
+                  ],
+                  "source_proposition_id": "1af259ee-6362-5c2d-9b19-7da560be59e9",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "eef7467b-9319-5ed4-b4d2-81d7c2b5f7e3"
+                  ],
+                  "source_proposition_id": "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "147450bd-fed3-5045-8597-52a3ca6e6968",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "d9bfd385-e320-5514-aa2e-b6c7dda5992f"
+                  ],
+                  "source_proposition_id": "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "32b3270d-9cff-57be-bbae-f744741f4df3",
+                  "truth_effect": false
+                },
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "85ea2781-1d94-5564-a813-72933ae24942"
+                  ],
+                  "source_proposition_id": "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+                  "truth_effect": false
+                }
+              ],
+              "uncertainty": []
+            },
+            "missing_components": [
+              "conditions",
+              "states",
+              "transitions",
+              "laws",
+              "equations",
+              "observations",
+              "methods"
+            ],
+            "relation_counts": {
+              "SHARES_CONCEPT": 14,
+              "SOURCE_ATTRIBUTED_CAUSAL_PROPOSITION": 2
+            },
+            "complete_proposition_ids_used_for_classification": [
+              "0fc1d68f-8d91-5c78-8fe3-be1e9b4da5f4",
+              "147450bd-fed3-5045-8597-52a3ca6e6968",
+              "1af259ee-6362-5c2d-9b19-7da560be59e9",
+              "1bd8dfd7-760c-593a-9eac-863313b13beb",
+              "2310566a-fc43-532f-81c7-4fb66f3f3e4e",
+              "32b3270d-9cff-57be-bbae-f744741f4df3",
+              "49438d9d-62d7-5c59-91ea-c4f7cbdb907d",
+              "4fb17b94-59e8-59df-b945-e62f9a0d84e9",
+              "58fd20f8-b73b-5c4e-9fd7-4111e7505be7",
+              "597a70b7-9c96-5d7b-971d-ce1c76b2b226",
+              "76e395a1-e287-56f7-8a71-bdbc35b618d4",
+              "7a5587a5-f9a8-55d0-aa45-75893a2e4043",
+              "7c8069c7-59b0-5ad5-a8e5-abb383d80d99",
+              "8cdc6eed-eca3-58ab-a2f2-ecc68ca786a5",
+              "93f0f341-c076-57cb-918b-d7076a371cef",
+              "9edea821-8e93-594b-a5a6-f8f1d7daedd9",
+              "b4ffa48f-911b-545d-91a0-b6ca512788f1",
+              "ba4c1673-533f-5da2-ad39-045f9f330237",
+              "bdce435e-75cc-5a79-936a-8cd27f771a1e",
+              "d02e8c07-879a-5538-9011-b0582e8713fb",
+              "e8d21837-5e75-50a8-9bfa-f34ceb58f3bf"
+            ],
+            "causal_claims_independently_verified": false,
+            "conservation_claimed": false,
+            "classification_method": "typed proposition relations and structural evidence"
+          },
+          "context": {
+            "schema_version": "0.20",
+            "source_ids": [
+              "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+            ],
+            "independence_established": false,
+            "candidate_only": true,
+            "truth_effect": false
+          }
+        },
+        "classifications": [
+          {
+            "type": "phenomenon",
+            "basis": "three or more propositions linked by typed candidate relations"
+          },
+          {
+            "type": "conceptual_structure",
+            "basis": "definition-like proposition(s)"
+          }
+        ],
+        "missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "limitations": [
+          "The model is assembled from source-attributed candidates; it does not establish a scientific mechanism or cycle by itself."
+        ]
+      }
+    },
+    {
+      "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+      "result": {
+        "status": "candidate_model_built",
+        "model": {
+          "id": "1180dbce-3bfe-5872-9017-71be45a25811",
+          "label": "V0.24 source-derived explanatory model candidate",
+          "record_type": "explanatory_model",
+          "domain": "earth_science",
+          "provenance_ids": [
+            "48b72272-baeb-539b-a368-39090cfa7f23"
+          ],
+          "epistemic_status": "candidate_model",
+          "uncertainty": 0.45,
+          "payload": {
+            "classifications": [
+              {
+                "type": "conceptual_structure",
+                "basis": "definition-like proposition(s)"
+              }
+            ],
+            "proposition_ids": [
+              "3cd102ca-00e7-5787-a9d0-1234336d8611",
+              "aced992c-c9e8-5b0b-8b98-5a7856c64821",
+              "a03d60a0-8766-5f48-a088-f242d7f206f9",
+              "4c209c41-29ea-518c-8b79-1381cc242524",
+              "6f3e8a01-4f94-53ff-9887-83314acab72a",
+              "59ced1d5-3979-5e72-881a-dfc78e2a3d51",
+              "0bef0836-45fe-5123-8286-18e572523a0f",
+              "b9653118-c5a3-5032-b4ea-fc27e8322d37",
+              "bc0d8188-acb7-51ab-973d-8822e7ff6dc0",
+              "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+              "308bcfa9-c148-51f5-9206-4cf54552b852",
+              "3dc29e3a-07f5-5bfb-b280-850ff1d2b4db",
+              "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+              "7bc4cf94-6ea8-555f-b501-7d1f4f04ee83",
+              "ec7da0ab-ce03-5ae0-b480-924ac488b74d",
+              "4c52431e-bbb7-5f36-8d90-e783b6674164",
+              "1704384a-35bc-5536-a514-7cd85a5e1e9d",
+              "55935d4a-7433-598a-957e-6a95a19d84a2",
+              "df16963e-9b73-586d-9f82-017c44c65ef3",
+              "4499f934-dbba-5267-a4bc-e1bd8d11dfb3",
+              "bec86403-bc7e-5809-95be-8385baa2e8a1",
+              "ff0b8543-a09c-54a8-8a2a-cfd27c77a9b2",
+              "28956877-3e93-5125-8c07-9583815466a4",
+              "f18f89ce-16f4-530c-97a7-d66d4e19fa10",
+              "8d026863-c30e-5666-b452-6368be390697",
+              "7c675be2-0ba9-50ec-9b9e-90b4c6aecc3f",
+              "4e0753a6-5a3d-5edf-8a4b-0a847b8c5432",
+              "af810ae2-0994-51f4-80ef-c5f9947bb4e9",
+              "0b7c8361-0f01-5449-b53e-986614844f17",
+              "bad1331c-4a81-5ad7-855c-b564e2535920",
+              "0cb3b5c2-8a80-5283-88b2-0e2fd30fa17f",
+              "1dd4d87f-5a7a-5123-8915-9d5fae307dc0",
+              "f14e977a-a0c7-5f90-b94a-eca4fc140a8f",
+              "7e98ffdf-724e-5ff0-b32d-d7032af33ffc",
+              "ea71e9ad-d25a-52f1-b07e-5520f7280bca",
+              "2973d367-3fb4-5679-8b73-d3b1c6d59478",
+              "48e15ab4-0468-53ff-907a-262ff2969bd9",
+              "df5c5ad1-d77c-53c3-9eae-b894963cf31f",
+              "288dba4a-7686-539b-afc7-990672406b68",
+              "6960ed3f-b6fa-5891-baca-d0ced6b77b1d"
+            ],
+            "composition_id": "0a1cb57f-1b82-5549-b9ac-1967962b4c16",
+            "components": {
+              "entities": [
+                "Almost all",
+                "Because gravity",
+                "Believed to have initially arrived on the surface through the emissions of ancient volcanoes, water",
+                "Earth",
+                "Even the wettest regions",
+                "Freshwater",
+                "Groundwater",
+                "Plants",
+                "Sea level",
+                "The Gravity Recovery and Climate Experiment (GRACE) is a unique mission that",
+                "The Palmer Drought Severity Index, which",
+                "The brightest white areas",
+                "The cloud data include the height and area of clouds, the liquid water they",
+                "The melting of glacial ice",
+                "The water",
+                "This map",
+                "This satellite image",
+                "Water",
+                "Water Water Everywhere \n\n A Multi - Phased Journey \n\n The Water Cycle and Climate Change \n\n the Water Cycle \n\n More Water Cycle Observations \n\n References \n Earth Observatory Topics \n Water Cycle \n Earth Observatory Collections \n Backgrounders \n\n from space one of the most striking features of our home planet the water",
+                "Water vapor",
+                "White areas",
+                "a huge influence on the planet",
+                "a layer of water",
+                "a powerful greenhouse gas",
+                "a very small portion",
+                "a vital substance that sets the Earth apart from the rest of the planets in our solar system",
+                "about 1.39 billion cubic kilometers 331 million cubic miles",
+                "all three states",
+                "almost all the water vapor in the atmosphere that is n’t inserted through human activities",
+                "approximately 75 % of the Earth ’s surface",
+                "atmospheric moisture",
+                "both",
+                "condenses and precipitates",
+                "evaporation",
+                "high concentrations of water vapor",
+                "human needs",
+                "lakes rivers groundwater and frozen as snow and ice",
+                "major contributor to sea level rise",
+                "mass, some of the changes in gravity over time signal a shift in water from one place on Earth to another",
+                "measure of soil moisture using precipitation measurements and rough estimates of changes in evaporation, has shown that from 1900 to 2002, the Sahel region of Africa has been experiencing harsher drought conditions",
+                "of",
+                "powerful greenhouse gas, and it is a major driver of the Earth’s weather and climate as it travels around the globe, transporting latent heat with it",
+                "precipitation",
+                "rivers and streams",
+                "some",
+                "the Earth ’s surface",
+                "the Earth ’s water content",
+                "the amount",
+                "the atmosphere the process by which water changes directly from a solid ice or snow to a gas",
+                "the continual excess",
+                "the cool air",
+                "the distribution of water vapor over Africa and the Atlantic Ocean",
+                "the distribution of water vapor throughout the depth of the atmosphere",
+                "the oceans",
+                "the oceans or other bodies of water where the cycle continues",
+                "the only common substance that can exist naturally as a gas liquid or solid at the relatively small range of temperatures and pressures found on the Earth ’s surface",
+                "the past century",
+                "the pilgrimage of water",
+                "the sizes of cloud droplets and ice particles",
+                "the sky",
+                "the total amount",
+                "this water vapor",
+                "this wintertime eruption of a geyser in Yellowstone National Park",
+                "three quarters",
+                "thunderclouds",
+                "two broadly defined layers of the soil",
+                "two spacecraft orbiting one behind the other; changes in the distance between the two provide information about the gravity field on the Earth below",
+                "vital substance that sets the Earth apart from the rest of the planets in our solar system",
+                "volume",
+                "water",
+                "water planet: three-quarters of the surface is covered by water, and water-rich clouds fill the sky",
+                "water rich clouds",
+                "water vapor"
+              ],
+              "conditions": [
+                {
+                  "proposition_id": "0cb3b5c2-8a80-5283-88b2-0e2fd30fa17f",
+                  "conditions": [
+                    "if it were to completely rain out"
+                  ]
+                },
+                {
+                  "proposition_id": "48e15ab4-0468-53ff-907a-262ff2969bd9",
+                  "conditions": [
+                    "if they were not being replenished by additional means"
+                  ]
+                }
+              ],
+              "states": [],
+              "transitions": [],
+              "laws": [],
+              "equations": [],
+              "observations": [],
+              "methods": [],
+              "relations": [
+                {
+                  "relation": "SHARES_CONCEPT",
+                  "shared_concept_ids": [
+                    "6ccef43c-8592-50fc-806b-b7e5eb74fe20"
+                  ],
+                  "source_proposition_id": "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+                  "status": "derived_structural_candidate",
+                  "target_proposition_id": "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+                  "truth_effect": false
+                }
+              ],
+              "uncertainty": []
+            },
+            "missing_components": [
+              "states",
+              "transitions",
+              "laws",
+              "equations",
+              "observations",
+              "methods"
+            ],
+            "relation_counts": {
+              "SHARES_CONCEPT": 1
+            },
+            "complete_proposition_ids_used_for_classification": [
+              "0bef0836-45fe-5123-8286-18e572523a0f",
+              "1704384a-35bc-5536-a514-7cd85a5e1e9d",
+              "3cd102ca-00e7-5787-a9d0-1234336d8611",
+              "4c209c41-29ea-518c-8b79-1381cc242524",
+              "59ced1d5-3979-5e72-881a-dfc78e2a3d51",
+              "5e4f8f1b-4763-5cc8-be7a-fb43f7fa49b8",
+              "6f3e8a01-4f94-53ff-9887-83314acab72a",
+              "8d026863-c30e-5666-b452-6368be390697",
+              "aced992c-c9e8-5b0b-8b98-5a7856c64821",
+              "e38b2a9f-0847-58c4-a1c3-38899b2ca8f4",
+              "ec7da0ab-ce03-5ae0-b480-924ac488b74d",
+              "ff0b8543-a09c-54a8-8a2a-cfd27c77a9b2"
+            ],
+            "causal_claims_independently_verified": false,
+            "conservation_claimed": false,
+            "classification_method": "typed proposition relations and structural evidence"
+          },
+          "context": {
+            "schema_version": "0.20",
+            "source_ids": [
+              "48b72272-baeb-539b-a368-39090cfa7f23"
+            ],
+            "independence_established": false,
+            "candidate_only": true,
+            "truth_effect": false
+          }
+        },
+        "classifications": [
+          {
+            "type": "conceptual_structure",
+            "basis": "definition-like proposition(s)"
+          }
+        ],
+        "missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "limitations": [
+          "The model is assembled from source-attributed candidates; it does not establish a scientific mechanism or cycle by itself."
+        ]
+      }
+    },
+    {
+      "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+      "result": {
+        "status": "candidate_model_built",
+        "model": {
+          "id": "ad5a2d92-993b-5502-8e22-a10805632801",
+          "label": "V0.24 source-derived explanatory model candidate",
+          "record_type": "explanatory_model",
+          "domain": "physics",
+          "provenance_ids": [
+            "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+          ],
+          "epistemic_status": "candidate_model",
+          "uncertainty": 0.45,
+          "payload": {
+            "classifications": [
+              {
+                "type": "conceptual_structure",
+                "basis": "definition-like proposition(s)"
+              }
+            ],
+            "proposition_ids": [
+              "737415dc-5285-5075-866c-4c28b54fc36a",
+              "44ff84a5-a406-5ca7-93b8-f52a2bfcea52",
+              "bfd4f4f9-68f0-5a76-bf6f-53354e1a3612",
+              "5f16d5a5-ef27-57dc-a520-5593caf0818a",
+              "9704f1e6-b2f5-5ffc-92e4-38629128d9ce",
+              "721e33d0-f6bd-5109-b6d3-77ec8ecdd1dd",
+              "b6c4c516-6bbb-58e8-96c1-2a02a2b0a24e",
+              "a7e8b946-5832-5de7-af35-a2f5e583e417",
+              "5160f999-7e7f-51d9-9fe3-2b7d9505f501",
+              "b25442e8-d46f-51dc-8560-eef1e56136ae",
+              "3c506f84-862e-5620-b5c5-04b6542fd9f9",
+              "23e34089-5de1-5054-943c-c3488d4909f7",
+              "5e979b9d-52ed-53f9-8f46-6b313080c3f0",
+              "f997408b-fd2c-55fa-8ebd-4fe1d989330c",
+              "3683b3bb-53cb-5d81-ade5-8de8b8fdf4d5",
+              "66528390-f5b0-58e1-a4f5-e8265ea17d92",
+              "6a6b8e6e-4782-5770-89de-593f82b9dfc1",
+              "666f6436-e60a-5412-bd12-5cd3db9fc6ed",
+              "139d6c49-4d20-5cef-b690-d9aa825fe662",
+              "c36ade06-312f-5929-8e62-a511ec036d11",
+              "0d12a6d1-f07e-5935-a536-72eb3ffb6eb1",
+              "bfa665b8-015e-5150-b759-e88cff9ce625",
+              "38696bf9-9dfc-5778-b832-9d5c482c2b7d",
+              "eb7c3d3c-d2ac-567f-be46-b406309779df",
+              "dc62c1c3-91c8-5eac-aa4d-57f218c114dc",
+              "5646f29d-cc73-51c1-be6e-55144e29076d",
+              "ee303421-32e7-5702-98d3-ab7e5836f731",
+              "baffbb84-d54a-5b23-a988-590a2e37b120"
+            ],
+            "composition_id": "cdc75578-4f65-553c-8fb8-417e7f34ce43",
+            "components": {
+              "entities": [
+                "A physical quantity",
+                "A quantity",
+                "A quantity in the general sense",
+                "A quantity in the particular sense",
+                "A unit",
+                "All other SI units",
+                "Any",
+                "Credit",
+                "Familiarity",
+                "HTTPS",
+                "NIST",
+                "November 2018",
+                "Return to Top of Page \n Useful Definitions \n A quantity in the general sense",
+                "SI skills",
+                "SI writing style",
+                "STEM profession­als",
+                "Scientists",
+                "Secure .gov websites",
+                "The International Treaty",
+                "The SI",
+                "The value",
+                "This activity",
+                "Together the base units",
+                "Twenty four prefixes",
+                "a foundation of seven 7 defining constants",
+                "a fun way to enhance understanding of the International System of Units including the defining constants base units",
+                "a particular phenomenon body or substance",
+                "a property ascribed to phenomena bodies or substances that can be quantified for",
+                "a quantifiable or assignable property ascribed to a particular phenomenon body or substance",
+                "a revision of the SI that establishes a measurement system entirely based on physical constants of nature",
+                "an essential literacy skill used by STEM professionals and the public to interpret evaluate synthesize communicate and apply measurement information",
+                "an essential role in international commerce",
+                "combinations of some of these twenty - nine units",
+                "particular physical quantity, defined and adopted by convention, with which other particular quantities of the same kind are compared to express their value",
+                "property ascribed to phenomena, bodies, or substances that can be quantified for, or assigned to, a particular phenomenon, body, or substance",
+                "quantifiable or assignable property ascribed to a particular phenomenon, body, or substance",
+                "quantity that can be used in the mathematical equations of science and technology",
+                "scientific and technological research and development",
+                "students",
+                "the SI",
+                "the core set of SI units",
+                "the globe as World Metrology Day",
+                "the international standard for measurement",
+                "the numerical value of a particular physical quantity",
+                "the quantitative expression of a particular physical quantity as the product of a number and a unit",
+                "the seven defining constants",
+                "the unit in which it is expressed",
+                "the world ’s measurement experts",
+                "units with special names",
+                "units with special names and symbols and the seven traditional base units",
+                "use"
+              ],
+              "conditions": [],
+              "states": [],
+              "transitions": [],
+              "laws": [],
+              "equations": [],
+              "observations": [],
+              "methods": [],
+              "relations": [],
+              "uncertainty": []
+            },
+            "missing_components": [
+              "conditions",
+              "states",
+              "transitions",
+              "laws",
+              "equations",
+              "observations",
+              "methods"
+            ],
+            "relation_counts": {},
+            "complete_proposition_ids_used_for_classification": [
+              "23e34089-5de1-5054-943c-c3488d4909f7",
+              "38696bf9-9dfc-5778-b832-9d5c482c2b7d",
+              "44ff84a5-a406-5ca7-93b8-f52a2bfcea52",
+              "5160f999-7e7f-51d9-9fe3-2b7d9505f501",
+              "5f16d5a5-ef27-57dc-a520-5593caf0818a",
+              "66528390-f5b0-58e1-a4f5-e8265ea17d92",
+              "666f6436-e60a-5412-bd12-5cd3db9fc6ed",
+              "721e33d0-f6bd-5109-b6d3-77ec8ecdd1dd",
+              "737415dc-5285-5075-866c-4c28b54fc36a",
+              "9704f1e6-b2f5-5ffc-92e4-38629128d9ce",
+              "bfa665b8-015e-5150-b759-e88cff9ce625",
+              "bfd4f4f9-68f0-5a76-bf6f-53354e1a3612",
+              "c36ade06-312f-5929-8e62-a511ec036d11"
+            ],
+            "causal_claims_independently_verified": false,
+            "conservation_claimed": false,
+            "classification_method": "typed proposition relations and structural evidence"
+          },
+          "context": {
+            "schema_version": "0.20",
+            "source_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "independence_established": false,
+            "candidate_only": true,
+            "truth_effect": false
+          }
+        },
+        "classifications": [
+          {
+            "type": "conceptual_structure",
+            "basis": "definition-like proposition(s)"
+          }
+        ],
+        "missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "limitations": [
+          "The model is assembled from source-attributed candidates; it does not establish a scientific mechanism or cycle by itself."
+        ]
+      }
+    }
+  ],
+  "status": "candidate models; no independent scientific review"
+}

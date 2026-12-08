@@ -1,0 +1,32 @@
+{
+  "status": "IMPLEMENTED",
+  "source_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+  "source_title": "OpenStax Biology 2e, Population Evolution",
+  "g1_to_g2": {
+    "status": "candidate_construction",
+    "input_propositions": 88,
+    "relation_families": {
+      "unclassified_relation_candidate": 54,
+      "property_relation_candidate": 4,
+      "flow_relation_candidate": 5,
+      "classification_relation_candidate": 14,
+      "part_whole_relation_candidate": 4,
+      "location_relation_candidate": 3,
+      "temporal_relation_candidate": 3,
+      "interaction_relation_candidate": 1
+    },
+    "omitted_count": 0,
+    "derived_nested_candidate_count": 35
+  },
+  "g2_to_g3": {
+    "status": "candidate_structure_constructed",
+    "structure_id": "b13f4d1d-ec76-50ca-b7e9-065fec883959",
+    "graph_level": "G3",
+    "relation_count": 27,
+    "source_ids": [
+      "d5e87510-9089-5853-ac47-1d96a34a68bd"
+    ],
+    "candidate_only": true,
+    "completeness": "not_established"
+  }
+}

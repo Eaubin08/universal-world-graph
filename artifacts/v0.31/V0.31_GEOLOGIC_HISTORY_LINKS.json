@@ -1,0 +1,72 @@
+{
+  "status": "IMPLEMENTED",
+  "source_id": "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d",
+  "event_id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+  "frame_id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+  "organization_entity_id": "abfc4e55-4d64-5928-8552-a9a5533c6840",
+  "event": {
+    "id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+    "record_type": "world_event",
+    "title": "ICS geologic-time boundary-age update reported by USGS",
+    "description": "The USGS geologic-time bookmark states that its boundary age estimates were ratified by the International Commission on Stratigraphy in 2023.",
+    "domain": "history of geology and scientific standardization",
+    "temporal": {
+      "frame_id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+      "start": "2023",
+      "end": "2023",
+      "uncertainty": {
+        "lower": 0,
+        "upper": 0
+      },
+      "precision": "calendar year only; the month/day is not stated by this source",
+      "calendar": "proleptic Gregorian year",
+      "scale": "year CE",
+      "uncertainty_model": "exact"
+    },
+    "event_time": null,
+    "observation_time": null,
+    "description_time": null,
+    "theory_time": null,
+    "confirmation_or_revision_time": null,
+    "knowledge_times": {},
+    "uwg_acquisition_time": "2026-12-08T12:28:37.250883+00:00",
+    "spatial": {},
+    "entity_ids": [
+      "abfc4e55-4d64-5928-8552-a9a5533c6840"
+    ],
+    "related_record_ids": [
+      "abfc4e55-4d64-5928-8552-a9a5533c6840"
+    ],
+    "source_ids": [
+      "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d"
+    ],
+    "source_locator": "USGS GIP 141: 2023 geologic-time boundary-age note",
+    "epistemic_status": "asserted_in_source",
+    "assertion_kind": "revision",
+    "interpretation_id": null,
+    "revision": 1,
+    "created_at": "2026-12-08T12:28:37.250920+00:00",
+    "causality_inferred": false
+  },
+  "frame": {
+    "id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+    "record_type": "temporal_frame",
+    "name": "Scientific chronology (Common Era)",
+    "kind": "historical_year",
+    "direction": "ascending",
+    "calendar": "proleptic Gregorian year",
+    "unit": "year CE",
+    "origin": "1 CE",
+    "reference_epoch": "Common Era",
+    "precision": "calendar year",
+    "conversion_policy": "same_frame_only_unless_explicit_converter_registered",
+    "source_ids": [
+      "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d"
+    ],
+    "revision": 1,
+    "epistemic_status": "source_attributed_reference_frame",
+    "created_at": "2026-12-08T12:28:37.248183+00:00"
+  },
+  "tree34_membership": "not added; no supported Tree34 mapping was established for this event",
+  "causality_inferred": false
+}

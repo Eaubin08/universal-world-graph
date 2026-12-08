@@ -1,0 +1,76 @@
+{
+  "version": "V0.33",
+  "status": "PARTIAL_FUNCTIONAL_EXERCISE",
+  "synthetic_scenarios": [
+    {
+      "name": "structured source intake",
+      "origin": "synthetic isolated graph",
+      "operations": [
+        "source.format.detect_v033",
+        "source.json.decode_v033",
+        "source.schema.infer_v033"
+      ],
+      "outcome": "parsed and schema candidate returned; meaning unknown"
+    },
+    {
+      "name": "document extraction to source-linked concepts and relations",
+      "origin": "synthetic isolated graph plus canonical comprehension consumer",
+      "operations": [
+        "document.comprehend.source_v033",
+        "document.comprehend.sections_v033",
+        "concept.extract.from_source_v033",
+        "relation.extract.from_source_v033"
+      ],
+      "outcome": "source-linked candidates; summary and provenance coverage retained"
+    },
+    {
+      "name": "explicit relation composition",
+      "origin": "synthetic isolated graph",
+      "operations": [
+        "relation.compose.execute_v033"
+      ],
+      "outcome": "candidate relation persisted only under explicit ordered rule"
+    },
+    {
+      "name": "observation to state to descriptive transition",
+      "origin": "synthetic isolated graph",
+      "operations": [
+        "world.state.from_observation_v033",
+        "world.transition.from_states_v033"
+      ],
+      "outcome": "measurement fields retained; no causal or simulation claim"
+    },
+    {
+      "name": "multidomain schema and instance",
+      "origin": "synthetic isolated graph",
+      "operations": [
+        "domain.schema.compatibility_v033",
+        "domain.record.validate_v033",
+        "domain.record.ingest_v033"
+      ],
+      "outcome": "schema contract applied and instance persisted with unknown fields preserved"
+    },
+    {
+      "name": "existing candidate reuse and navigation",
+      "origin": "inherited V0.32 candidate",
+      "operations": [
+        "concept.characterize.persisted_v033",
+        "concept.dependencies.closure_v033",
+        "document.concept.reverse_search_v033",
+        "domain.record.project_v033",
+        "paths.coverage.assess_v033",
+        "paths.reuse.find_v033",
+        "relation.adjacency.build_v033",
+        "relation.evidence.qualify_v033",
+        "relation.path.search_v033",
+        "source.cache.search_v033",
+        "source.interpretation.coverage_v033",
+        "source.versions.compare_v033",
+        "world.object.describe_v033"
+      ],
+      "outcome": "13 operations invoked; no network access; one source had no interpretation record"
+    }
+  ],
+  "unknowns_preserved": true,
+  "synthetic_facts_mixed_into_candidate": false
+}

@@ -1,0 +1,1293 @@
+{
+  "new_source_method_records": [
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "ecef4dd5-ebb1-573a-adc4-5217c46c3d9b"
+      ],
+      "id": "5e5473e0-1120-5c29-9797-11896da47ac3",
+      "label": "Method candidate (finally) at sentence:63",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:63 before reuse."
+      ],
+      "provenance_ids": [
+        "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "1fc8b1f1-7001-5f63-b2df-043dedfe81e3"
+      ],
+      "id": "23450b72-eb38-5f32-95fd-99f611c2804e",
+      "label": "Method candidate (then) at sentence:33",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:33 before reuse."
+      ],
+      "provenance_ids": [
+        "48b72272-baeb-539b-a368-39090cfa7f23"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "346791b2-dbcb-55be-8953-a3582a981f3e"
+      ],
+      "id": "375972b7-f04d-51f8-9e66-1f4e0ba740ae",
+      "label": "Method candidate (first) at sentence:105",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:105 before reuse."
+      ],
+      "provenance_ids": [
+        "48b72272-baeb-539b-a368-39090cfa7f23"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "earth_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "ba8a66c4-1945-52c4-b954-e389dde91ee3"
+      ],
+      "id": "f68b98b3-165a-5973-b79d-7b4c78238e11",
+      "label": "Method candidate (first) at sentence:148",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:148 before reuse."
+      ],
+      "provenance_ids": [
+        "48b72272-baeb-539b-a368-39090cfa7f23"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "conditions_verified": false,
+        "extraction": "numbered_step_sequence",
+        "source_locator": "line:18",
+        "steps_count": 2
+      },
+      "domain": "physics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "9cfc5d80-d275-5118-a190-d0802e98ab86"
+      ],
+      "id": "f9030c2d-0dac-5771-84ce-0603f38df4a8",
+      "label": "Numbered procedure at line 18",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "1.2 Motivation for the use of defining constants to define the SI"
+      ],
+      "provenance_ids": [
+        "8cbfde30-3347-560b-bb06-0b28b7224b28"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "3 Implementation of the SI",
+        "The International System of Units"
+      ],
+      "uncertainty": 0.4
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "conditions_verified": false,
+        "extraction": "numbered_step_sequence",
+        "source_locator": "line:28",
+        "steps_count": 4
+      },
+      "domain": "physics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "98069760-2f7e-5129-8f21-dc8de2ad015d"
+      ],
+      "id": "6c1e60c6-881d-5ce5-947a-71fa9d82a145",
+      "label": "Numbered procedure at line 28",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [],
+      "provenance_ids": [
+        "8cbfde30-3347-560b-bb06-0b28b7224b28"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "3.6 SI units in the framework of the general theory of relativity",
+        "Decimal multiples and sub-multiples of SI units",
+        "Non-SI units that are accepted for use with the SI",
+        "Writing unit symbols and names, and expressing the values of quantities"
+      ],
+      "uncertainty": 0.4
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "fb629671-8287-530e-ad04-96860be8eebe"
+      ],
+      "id": "096045f2-4f8b-558e-a495-3ad87f0dc652",
+      "label": "Method candidate (method) at sentence:9",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:9 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "eae3f8c3-8995-57ef-b40a-6f12c5fa8a3d"
+      ],
+      "id": "f8a19624-01cc-52a9-8299-5477ffeb8ba2",
+      "label": "Method candidate (method) at sentence:14",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:14 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "c910e1e8-a74f-5a6c-88e4-02c831e790be"
+      ],
+      "id": "18383c79-3423-5d7c-8b5e-436b7bcefb97",
+      "label": "Method candidate (algorithm) at sentence:31",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:31 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "e7d94e19-11c7-5843-a32c-3df6b14acabe"
+      ],
+      "id": "d4dddd06-a414-514c-8c6b-c6c29e622218",
+      "label": "Method candidate (method) at sentence:37",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:37 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "a5f80c1d-e736-5390-8d67-1cf2e4d67709"
+      ],
+      "id": "2d960b05-637f-5145-866a-b4dd9152fa1a",
+      "label": "Method candidate (method) at sentence:43",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:43 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "9b469a74-b4d6-501d-b29b-9f6104b90cf5"
+      ],
+      "id": "a355622b-2714-5ec1-9fbe-a13773f8ca88",
+      "label": "Method candidate (method) at sentence:63",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:63 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "d6870e0c-adcb-56ac-af92-afc398127c7e"
+      ],
+      "id": "d59805a2-7f9e-55a0-af63-bf57b1c72645",
+      "label": "Method candidate (method) at sentence:70",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:70 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "bdf51697-f33a-5132-84aa-3e356334c0d1"
+      ],
+      "id": "3e71206c-d632-5392-bfa5-c77357e18f15",
+      "label": "Method candidate (first) at sentence:72",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:72 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "4016ea8a-39eb-588d-b8d8-10544d97447e"
+      ],
+      "id": "35ab9a4a-a495-50a5-9c02-abdf37cbb72b",
+      "label": "Method candidate (method) at sentence:77",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:77 before reuse."
+      ],
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "88b0eb79-0aa3-595a-9b95-84a310f3bbfd"
+      ],
+      "id": "c267e219-0515-5b5e-8186-3f21ef25d612",
+      "label": "Method candidate (method) at sentence:7",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:7 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "24047a13-7336-56cc-8a34-dac9cdc9e485"
+      ],
+      "id": "a8d7e43c-ad6c-5c52-bf41-c7cb4df123db",
+      "label": "Method candidate (method) at sentence:13",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:13 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "fc9c9d68-1530-5543-8db6-f4f41339f4ce"
+      ],
+      "id": "5eaaf43e-917a-522a-8099-e9b267baff6d",
+      "label": "Method candidate (method) at sentence:40",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:40 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "a834b3d5-964d-5ec7-a806-fda6654c9193"
+      ],
+      "id": "d11c3df7-0a07-57ab-95d6-747d7d2a38f1",
+      "label": "Method candidate (method) at sentence:45",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:45 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "3dbbdbe0-6293-57d2-8570-d34c5d6b46c1"
+      ],
+      "id": "4525002d-c224-5ede-b2ac-ca9a9396e8bd",
+      "label": "Method candidate (method) at sentence:51",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:51 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "683fecce-7046-55ca-9f7b-7689620dc5de"
+      ],
+      "id": "1cff27d2-d21a-5bff-a6ba-199d8ee41eea",
+      "label": "Method candidate (method) at sentence:52",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:52 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "68f27330-c609-5d8c-a97e-37cc99b34683"
+      ],
+      "id": "67dd0399-7d91-5038-b033-f5e014347898",
+      "label": "Method candidate (next) at sentence:69",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:69 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "4642f39f-6468-5c03-a9b6-325a8bbeba57"
+      ],
+      "id": "ece08cf0-3d9f-59d8-8e6a-ff44e4096ae9",
+      "label": "Method candidate (first) at sentence:70",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:70 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "f315242a-44e9-5c0f-b684-cbea17e5aba2"
+      ],
+      "id": "d82ca9c1-24c7-541f-b44f-f9d23261467a",
+      "label": "Method candidate (next) at sentence:71",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:71 before reuse."
+      ],
+      "provenance_ids": [
+        "c2ccd841-6b03-56ee-8d9a-1214f6a0af66"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "extraction": "lexical_marker",
+        "formal_proof_verified": false
+      },
+      "domain": "biology",
+      "epistemic_status": "method_proposal",
+      "evidence_ids": [
+        "5ca0f9f0-7bb5-5b4b-b71c-ff53e2752246"
+      ],
+      "id": "a052e65b-41fa-5101-b62f-8f8a7567b853",
+      "label": "Method candidate (first) at sentence:21",
+      "limitations": [],
+      "parameters": {},
+      "preconditions": [
+        "Consult source at sentence:21 before reuse."
+      ],
+      "provenance_ids": [
+        "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0"
+      ],
+      "result": "",
+      "schema_version": "1.0",
+      "steps": [
+        "Method/proof cue detected; complete steps and validity are not extracted by this rule."
+      ],
+      "uncertainty": 0.8
+    }
+  ],
+  "native_math_method_exercise": {
+    "status": "solved_or_abstained",
+    "selection": {
+      "status": "method_selected",
+      "plan": {
+        "id": "08577757-0a07-5386-8403-dcb875bed5b2",
+        "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+        "record_type": "dynamic_method_composition",
+        "objective": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+        "problem_id": null,
+        "problem_type": "mathematical",
+        "family": "scientific",
+        "target_operations": [
+          "math.integrate",
+          "math.verify_integral"
+        ],
+        "steps": [
+          {
+            "operation": "math.integrate",
+            "inputs": {
+              "expression": "expression",
+              "variable": "variable"
+            },
+            "outputs": [
+              "integral"
+            ],
+            "family": "mathematics",
+            "preconditions": "Integrate a safe symbolic expression using the native method executor"
+          },
+          {
+            "operation": "math.verify_integral",
+            "inputs": {
+              "expression": "expression",
+              "variable": "variable",
+              "integral": "integral"
+            },
+            "outputs": [
+              "verification"
+            ],
+            "family": "verification",
+            "preconditions": "Verify a candidate antiderivative by differentiating it"
+          }
+        ],
+        "initial_inputs": {
+          "expression": "x",
+          "variable": "x"
+        },
+        "memory_strategy": "not_applicable",
+        "preconditions_satisfied_at_planning": true,
+        "epistemic_status": "candidate_plan",
+        "execution_status": "not_executed",
+        "experience": {
+          "compatible_count": 0,
+          "failed_count": 2,
+          "reused_experience_id": null,
+          "influenced_plan": false
+        },
+        "provenance_ids": [],
+        "created_at": "2026-12-03T01:59:48.971564+00:00",
+        "context": {
+          "planner": "contract_dependency_graph_v023",
+          "arbitrary_source_instructions_executed": false
+        }
+      },
+      "candidate_methods": [
+        "math.integrate",
+        "math.verify_integral"
+      ],
+      "reused_experience": null,
+      "prior_failed_experiences": [
+        {
+          "context": {
+            "external_code_execution": false,
+            "objective_signature": "integrate the documented trigonometric example and verify the antiderivative"
+          },
+          "created_at": "2026-12-03T01:59:48.952579+00:00",
+          "epistemic_status": "observed_process",
+          "id": "c3a7c844-aa2c-50ba-b269-eab21d3538b5",
+          "label": "Cognitive method experience: mathematical",
+          "payload": {
+            "conditions": [],
+            "consumed_memory_ids": [],
+            "cost": {
+              "elapsed_ms": null,
+              "step_count": 1
+            },
+            "execution_id": "45d287c7-1b18-49d6-933e-7b64411e3ba7",
+            "failure_modes": [
+              "Unsupported expression syntax: Call"
+            ],
+            "family": "scientific",
+            "memory_representations": [],
+            "memory_strategy": "not_applicable",
+            "operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "outcome": "failure",
+            "preconditions": [
+              "Integrate a safe symbolic expression using the native method executor",
+              "Verify a candidate antiderivative by differentiating it"
+            ],
+            "problem_id": null,
+            "problem_type": "mathematical",
+            "reusable_as_evidence": false,
+            "step_count": 1,
+            "step_statuses": [
+              "failed_precondition_or_execution"
+            ],
+            "strategy_basis": {
+              "compatible_count": 0,
+              "failed_count": 1,
+              "influenced_plan": false,
+              "reused_experience_id": null
+            },
+            "target_operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "task_result": null,
+            "trajectory_id": "d21eeef4-245f-5d88-b52b-bbf76dc02f03",
+            "verification_scope": "unverified process",
+            "verified": false
+          },
+          "provenance_ids": [],
+          "record_type": "cognitive_method_experience"
+        },
+        {
+          "context": {
+            "external_code_execution": false,
+            "objective_signature": "integrate the source-documented function and verify the antiderivative"
+          },
+          "created_at": "2026-12-03T01:59:02.927699+00:00",
+          "epistemic_status": "observed_process",
+          "id": "4c66a771-507a-53e5-ab0d-db439acb7281",
+          "label": "Cognitive method experience: mathematical",
+          "payload": {
+            "conditions": [],
+            "consumed_memory_ids": [],
+            "cost": {
+              "elapsed_ms": null,
+              "step_count": 1
+            },
+            "execution_id": "60517a46-e9c6-4e87-82fa-c9511b93fb40",
+            "failure_modes": [
+              "Unsupported expression syntax: Call"
+            ],
+            "family": "scientific",
+            "memory_representations": [],
+            "memory_strategy": "not_applicable",
+            "operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "outcome": "failure",
+            "preconditions": [
+              "Integrate a safe symbolic expression using the native method executor",
+              "Verify a candidate antiderivative by differentiating it"
+            ],
+            "problem_id": null,
+            "problem_type": "mathematical",
+            "reusable_as_evidence": false,
+            "step_count": 1,
+            "step_statuses": [
+              "failed_precondition_or_execution"
+            ],
+            "strategy_basis": {
+              "compatible_count": 0,
+              "failed_count": 0,
+              "influenced_plan": false,
+              "reused_experience_id": null
+            },
+            "target_operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "task_result": null,
+            "trajectory_id": "0c2ef0fa-b124-534b-a10a-6a6f8d1e5b70",
+            "verification_scope": "unverified process",
+            "verified": false
+          },
+          "provenance_ids": [],
+          "record_type": "cognitive_method_experience"
+        }
+      ],
+      "selection_basis": {
+        "objective_terms": [
+          "integrate",
+          "a",
+          "safe",
+          "symbolic",
+          "expression",
+          "using",
+          "the",
+          "documented",
+          "calculus",
+          "method",
+          "and",
+          "verify",
+          "the",
+          "antiderivative"
+        ],
+        "problem_type": "mathematical",
+        "contracts_checked": true,
+        "required_inputs": [
+          "expression",
+          "variable"
+        ],
+        "produced_fields": [
+          "expression",
+          "integral",
+          "variable",
+          "verification"
+        ]
+      }
+    },
+    "executions": [
+      {
+        "status": "executed",
+        "outcome": "success",
+        "plan": {
+          "context": {
+            "arbitrary_source_instructions_executed": false,
+            "planner": "contract_dependency_graph_v023"
+          },
+          "created_at": "2026-12-03T01:59:48.971564+00:00",
+          "epistemic_status": "candidate_plan",
+          "execution_status": "executed",
+          "experience": {
+            "compatible_count": 0,
+            "failed_count": 2,
+            "influenced_plan": false,
+            "reused_experience_id": null
+          },
+          "family": "scientific",
+          "id": "08577757-0a07-5386-8403-dcb875bed5b2",
+          "initial_inputs": {
+            "expression": "x",
+            "variable": "x"
+          },
+          "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+          "memory_strategy": "not_applicable",
+          "objective": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+          "preconditions_satisfied_at_planning": true,
+          "problem_id": null,
+          "problem_type": "mathematical",
+          "provenance_ids": [],
+          "record_type": "dynamic_method_composition",
+          "steps": [
+            {
+              "family": "mathematics",
+              "inputs": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "operation": "math.integrate",
+              "outputs": [
+                "integral"
+              ],
+              "preconditions": "Integrate a safe symbolic expression using the native method executor"
+            },
+            {
+              "family": "verification",
+              "inputs": {
+                "expression": "expression",
+                "integral": "integral",
+                "variable": "variable"
+              },
+              "operation": "math.verify_integral",
+              "outputs": [
+                "verification"
+              ],
+              "preconditions": "Verify a candidate antiderivative by differentiating it"
+            }
+          ],
+          "target_operations": [
+            "math.integrate",
+            "math.verify_integral"
+          ],
+          "last_execution_id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a"
+        },
+        "execution": {
+          "id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a",
+          "label": "Dynamic method plan: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+          "record_type": "method_composition_execution",
+          "plan_id": "08577757-0a07-5386-8403-dcb875bed5b2",
+          "trajectory_id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+          "experience_id": "5379d331-acae-594c-a619-139abd5be918",
+          "status": "executed",
+          "outcome": "success",
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "status": "executed_and_result_checked",
+              "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+              "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+              "input_bindings": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "outputs": {
+                "integral": "x**2/2"
+              },
+              "details": {
+                "status": "executed_and_result_checked",
+                "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                "native_result": {
+                  "expression": "x",
+                  "variable": "x",
+                  "result": "x**2/2",
+                  "verified": true
+                }
+              }
+            },
+            {
+              "operation": "math.verify_integral",
+              "status": "verified_in_scope",
+              "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+              "native_execution_id": null,
+              "input_bindings": {
+                "expression": "expression",
+                "integral": "integral",
+                "variable": "variable"
+              },
+              "outputs": {
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              },
+              "details": {
+                "status": "verified_in_scope",
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              }
+            }
+          ],
+          "final_state": {
+            "expression": "x",
+            "variable": "x",
+            "integral": "x**2/2",
+            "verification": {
+              "verified": true,
+              "expected_integrand": "x",
+              "candidate_integral": "x**2/2",
+              "verification_method": "differentiate_candidate_and_compare",
+              "assumptions": []
+            }
+          },
+          "created_at": "2026-12-03T01:59:49.134236+00:00",
+          "epistemic_status": "computed",
+          "context": {
+            "all_steps_contract_checked": true,
+            "arbitrary_code_executed": false
+          }
+        },
+        "trajectory": {
+          "id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+          "label": "Method trajectory: integrate a safe symbolic expression using the documented calculus method and verify the antiderivat",
+          "record_type": "method_trajectory",
+          "plan_id": "08577757-0a07-5386-8403-dcb875bed5b2",
+          "problem_id": null,
+          "steps": [
+            {
+              "operation": "math.integrate",
+              "status": "executed_and_result_checked",
+              "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+              "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+              "input_bindings": {
+                "expression": "expression",
+                "variable": "variable"
+              },
+              "outputs": {
+                "integral": "x**2/2"
+              },
+              "details": {
+                "status": "executed_and_result_checked",
+                "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+                "native_result": {
+                  "expression": "x",
+                  "variable": "x",
+                  "result": "x**2/2",
+                  "verified": true
+                }
+              }
+            },
+            {
+              "operation": "math.verify_integral",
+              "status": "verified_in_scope",
+              "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+              "native_execution_id": null,
+              "input_bindings": {
+                "expression": "expression",
+                "integral": "integral",
+                "variable": "variable"
+              },
+              "outputs": {
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              },
+              "details": {
+                "status": "verified_in_scope",
+                "verification": {
+                  "verified": true,
+                  "expected_integrand": "x",
+                  "candidate_integral": "x**2/2",
+                  "verification_method": "differentiate_candidate_and_compare",
+                  "assumptions": []
+                }
+              }
+            }
+          ],
+          "state": "completed",
+          "final_state": {
+            "expression": "x",
+            "variable": "x",
+            "integral": "x**2/2",
+            "verification": {
+              "verified": true,
+              "expected_integrand": "x",
+              "candidate_integral": "x**2/2",
+              "verification_method": "differentiate_candidate_and_compare",
+              "assumptions": []
+            }
+          },
+          "outcome": "success",
+          "created_at": "2026-12-03T01:59:49.131791+00:00",
+          "epistemic_status": "observed_process",
+          "context": {
+            "resumable": false,
+            "source_instructions_executed": false,
+            "memory_strategy": "not_applicable"
+          }
+        },
+        "experience": {
+          "id": "5379d331-acae-594c-a619-139abd5be918",
+          "label": "Cognitive method experience: mathematical",
+          "record_type": "cognitive_method_experience",
+          "payload": {
+            "family": "scientific",
+            "problem_type": "mathematical",
+            "target_operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "operations": [
+              "math.integrate",
+              "math.verify_integral"
+            ],
+            "memory_strategy": "not_applicable",
+            "outcome": "success",
+            "verified": true,
+            "task_result": {
+              "verified": true,
+              "expected_integrand": "x",
+              "candidate_integral": "x**2/2",
+              "verification_method": "differentiate_candidate_and_compare",
+              "assumptions": []
+            },
+            "step_count": 2,
+            "execution_id": "15fafc15-82fd-46c6-b6ea-3450e5f38f1a",
+            "trajectory_id": "0a9a3b0a-c082-53c0-9309-f02d80fdbe68",
+            "problem_id": null,
+            "reusable_as_evidence": false,
+            "conditions": [],
+            "preconditions": [
+              "Integrate a safe symbolic expression using the native method executor",
+              "Verify a candidate antiderivative by differentiating it"
+            ],
+            "consumed_memory_ids": [],
+            "memory_representations": [],
+            "failure_modes": [],
+            "verification_scope": "native mathematical verifier",
+            "step_statuses": [
+              "executed_and_result_checked",
+              "verified_in_scope"
+            ],
+            "strategy_basis": {
+              "compatible_count": 0,
+              "failed_count": 2,
+              "influenced_plan": false,
+              "reused_experience_id": null
+            },
+            "cost": {
+              "step_count": 2,
+              "elapsed_ms": null
+            }
+          },
+          "created_at": "2026-12-03T01:59:49.132998+00:00",
+          "epistemic_status": "observed_process",
+          "provenance_ids": [],
+          "context": {
+            "objective_signature": "integrate a safe symbolic expression using the documented calculus method and verify the antiderivative",
+            "external_code_execution": false
+          }
+        },
+        "steps": [
+          {
+            "operation": "math.integrate",
+            "status": "executed_and_result_checked",
+            "execution_id": "f976080c-c036-4eaa-bebf-663c7ab8f6e5",
+            "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+            "input_bindings": {
+              "expression": "expression",
+              "variable": "variable"
+            },
+            "outputs": {
+              "integral": "x**2/2"
+            },
+            "details": {
+              "status": "executed_and_result_checked",
+              "native_execution_id": "22dc2d98-1c5a-56d4-bb4f-1cd750c7a69a",
+              "native_result": {
+                "expression": "x",
+                "variable": "x",
+                "result": "x**2/2",
+                "verified": true
+              }
+            }
+          },
+          {
+            "operation": "math.verify_integral",
+            "status": "verified_in_scope",
+            "execution_id": "38b46620-3394-4f07-a5a2-f5a42d8817a4",
+            "native_execution_id": null,
+            "input_bindings": {
+              "expression": "expression",
+              "integral": "integral",
+              "variable": "variable"
+            },
+            "outputs": {
+              "verification": {
+                "verified": true,
+                "expected_integrand": "x",
+                "candidate_integral": "x**2/2",
+                "verification_method": "differentiate_candidate_and_compare",
+                "assumptions": []
+              }
+            },
+            "details": {
+              "status": "verified_in_scope",
+              "verification": {
+                "verified": true,
+                "expected_integrand": "x",
+                "candidate_integral": "x**2/2",
+                "verification_method": "differentiate_candidate_and_compare",
+                "assumptions": []
+              }
+            }
+          }
+        ],
+        "final_state": {
+          "expression": "x",
+          "variable": "x",
+          "integral": "x**2/2",
+          "verification": {
+            "verified": true,
+            "expected_integrand": "x",
+            "candidate_integral": "x**2/2",
+            "verification_method": "differentiate_candidate_and_compare",
+            "assumptions": []
+          }
+        }
+      }
+    ],
+    "reorientation": null,
+    "outcome": "success"
+  },
+  "existing_method_statuses": "documented and executable records are not conflated",
+  "overall_method_record_count": 271
+}

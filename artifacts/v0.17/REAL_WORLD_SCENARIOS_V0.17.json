@@ -1,0 +1,68 @@
+[
+  {
+    "id": "P01",
+    "name": "three scientific textbook sections",
+    "status": "PARTIAL",
+    "evidence": "3 sections; 3 persisted summaries; 49 proposition records."
+  },
+  {
+    "id": "P03",
+    "name": "dependency template observation/grouping",
+    "status": "PARTIAL",
+    "evidence": "757 templates; 0 generalization candidates; no held-out accuracy measure."
+  },
+  {
+    "id": "P04",
+    "name": "active memory and context resume",
+    "status": "TESTED_PASS",
+    "evidence": "8 candidates activated after one Crossref acquisition."
+  },
+  {
+    "id": "P05",
+    "name": "multisource summary enrichment",
+    "status": "PARTIAL",
+    "evidence": "No multi-origin scientific summary evaluation; three pages share one OpenStax textbook origin."
+  },
+  {
+    "id": "P06",
+    "name": "etymology acquisition",
+    "status": "PARTIAL",
+    "evidence": "One Wiktionary English entry; template candidates preserved with page/revision metadata."
+  },
+  {
+    "id": "P07",
+    "name": "math and unit operations",
+    "status": "TESTED_PASS",
+    "evidence": "Differentiation checked; affine Celsius to Kelvin conversion exercised."
+  },
+  {
+    "id": "P08",
+    "name": "real point cloud",
+    "status": "TESTED_PASS",
+    "evidence": "48 native point records from 48 hourly reanalysis observations."
+  },
+  {
+    "id": "P09",
+    "name": "method selection/execution",
+    "status": "PARTIAL",
+    "evidence": "4 explicitly selected and executed native operations; automatic scientific method synthesis not demonstrated."
+  },
+  {
+    "id": "P10",
+    "name": "adaptive acquisition",
+    "status": "PARTIAL",
+    "evidence": "One Crossref acquisition; reported retrieval gaps 2 to 1; acquisition not equivalent to resolving question."
+  },
+  {
+    "id": "P14",
+    "name": "source-free memory reuse after restart",
+    "status": "TESTED_PASS",
+    "evidence": "A separate Python process reopened SQLite and retrieved 3 summaries, 48 points, 1 etymology and 4 method records."
+  },
+  {
+    "id": "P15",
+    "name": "cross-capability chain",
+    "status": "PARTIAL",
+    "evidence": "OpenStax acquisition→composition→summary; weather acquisition→observations→native points; adaptive acquisition→memory resume."
+  }
+]

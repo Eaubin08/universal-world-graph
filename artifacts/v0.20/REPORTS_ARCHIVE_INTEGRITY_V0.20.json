@@ -1,0 +1,14 @@
+{
+  "path": "artifacts\\v0.20\\UWG_V0.20_REPORTS_METRICS.zip",
+  "bytes": 181439,
+  "sha256": "8e83c92a7b1041a664d5e24fabbb85af7f6897a62e16f0166b3c8ce2b316784f",
+  "files": 31,
+  "testzip": null,
+  "integrity": "TESTED_PASS",
+  "exclusions": [
+    "SQLite databases",
+    "source code",
+    "virtual environments",
+    "private or raw source material"
+  ]
+}

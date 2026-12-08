@@ -1,0 +1,27 @@
+{
+  "version": "V0.35",
+  "baseline_callable_capabilities": 434,
+  "preserved_existing": 434,
+  "deepened_existing_count": 0,
+  "new_substantial_capabilities": 120,
+  "runtime_connected_total": 554,
+  "remaining_to_global_1000": 446,
+  "target_range": [
+    554,
+    584
+  ],
+  "within_target_range": true,
+  "families_with_new_operators": {
+    "CROSS": 8,
+    "F13": 18,
+    "F14": 18,
+    "F15": 24,
+    "F16": 18,
+    "F17": 18,
+    "F18": 16
+  },
+  "main_families_covered": 6,
+  "cross_family_operators": 8,
+  "aliases_or_stubs_counted": 0,
+  "status": "IMPLEMENTED_PARTIAL"
+}

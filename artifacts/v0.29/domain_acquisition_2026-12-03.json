@@ -1,0 +1,2105 @@
+{
+  "status": "PARTIAL",
+  "campaign_id": "v029-universal-knowledge-domain-expansion-20261203",
+  "domain_scope": [
+    "astronomy",
+    "biology",
+    "chemistry",
+    "computer_science",
+    "earth_sciences",
+    "ecology",
+    "geography",
+    "history",
+    "human_sciences",
+    "linguistics",
+    "mathematics",
+    "physics"
+  ],
+  "acquisition_result": {
+    "status": "REBUILD_ONLY",
+    "network_accessed": false
+  },
+  "reconciliation": {
+    "status": "SKIPPED_REBUILD_ONLY"
+  },
+  "job_status_counts": {
+    "COMPLETED_IN_SCOPE": 10,
+    "BLOCKED": 2
+  },
+  "source_results": [
+    {
+      "job_id": "b2e56e8e-77a9-545a-acec-d170215c5b88",
+      "domain": "mathematics",
+      "title": "How Streamflow is Measured — discharge, area and velocity",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "ce3abd6e-f801-5ee9-9139-237a0b1f7ccd",
+      "proposition_count": 77,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 77,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "5bd356b8-7298-5508-b0eb-f0552b106643",
+      "g3_relation_count": 16,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "ef44a3bd-35e8-5b63-8d58-f59a2410274d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d5769871-c415-5cad-bdce-b9d085a32b1d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "897419a9-5b2e-5c3a-a2ef-95fad32cfad3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6f493175-126b-5327-9211-466cf465e2c0",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "3da17b4b-fd07-5435-b0f0-5fec261e09dd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "361f9d6d-8ae2-5d63-a494-03ff6dda5389",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1edb6d8e-998b-5988-a2a9-a172594974c5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "275974de-5c91-54c7-ba34-f47b6116f013",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "87995e57-3f71-59e6-b8e4-7ed442608647",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3f52bc43-2938-564d-acc7-6c9fb90f95d8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c7766fba-1fdf-51fc-ac8c-17190e151998",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6bc34169-d810-514b-bc8b-d0fb7e54b58e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "54d2ff6b-687b-580f-be47-ee0557411819",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "56436d60-fc94-5e47-9a6f-c2aa1bd065e1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "31d6d39f-6479-54c1-a6ec-fecdbf562979",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c214a196-b13a-52ef-a129-2c797a271be2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "54622e11-d421-52a9-90e8-6b4b8087ed98",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "32956856-3226-5dc9-9fef-b1789d9fcac2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "66294a6f-5357-5e52-b451-ef5327774470",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a770715c-02ec-58b3-89ad-60d6dda2eff5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0a05bb2e-9576-5c21-a430-70b9cb06a374",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4730d791-4ccb-5da0-b5ad-3fa8c70924b9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b6e606e9-a913-5787-9430-f9bd817fdbb6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e2b87d36-3c7a-5423-b035-903268fdc8cf",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3ad20b4d-43f5-550a-b2b5-b1cca70c0afe",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "50c03fda-67a1-593a-8af9-c0d045f023a9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6933e4ee-9edc-5162-8178-7c7b4b3767c8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "08e5d941-2f34-51c6-9ccd-b93630e5b933",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "25cb1c64-08e1-5075-a463-56b7c961a19d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e0e31a64-86fb-58d9-b24a-432b3949d6b7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9d91a91a-19fd-5c34-98b1-00cd4aac4712",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2117c59e-9ed7-5b55-a947-3b0c9451da4e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "93f71533-35cf-5743-b446-421fca6744ed",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6be4b705-be1a-5802-ba76-d3d7d5840631",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2ace83ad-ada6-5b65-bc0c-1603085573af",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a209e08a-f838-5468-b977-186934773cbf",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a54f3ae2-1d1a-57ec-ab9e-45db94540ef2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bb913dae-cbef-52c8-a93f-992b62e24913",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "da43db6f-1632-597e-b6dd-8eb442579b09",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "03d75d7b-d526-5d4e-9d15-425496ad0346",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "30b741be-2c47-50ab-a9bf-0b698f61c1a6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4fd9ed6f-56b2-532e-af68-52022c49e92c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1fab03e7-07c8-5d06-beec-c2505dee769d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "633bc459-eae5-5d0c-b2f1-bf255b7353fd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "08fc8273-6566-592d-8d3c-11b8490cf605",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e7d66afa-e73b-55e7-8e32-42e869aa83e6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6bf60e88-b60b-5c17-b425-9c36d5dc61b6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "84d7dff2-5f61-5d37-9bc9-9872b66efa03",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "cb45deaa-ae5e-5b6c-a124-a6780c916af1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fed5dcfa-c32f-55fe-999a-91362c69b06d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8600a818-b64c-5e44-9140-0a2ab44749f6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a8238942-044d-5625-a3ca-d8bd86100052",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2bb29e5e-435b-5448-8584-50d9baa289d5",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "501d0a6b-b47d-551a-baa5-9608e8753df9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d122498d-68e4-5982-b5e9-157138f21e8f",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "ce28832f-778b-5eca-abfd-9957b77ee0f4",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "24c9f169-e925-5244-b74e-192c93be488e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8389da48-97c4-506b-b274-2c2ed4d45bdd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9a2ff2dd-ad06-593d-9f4d-bbf9edd05d31",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "592fceb3-4658-5bcf-ab10-6b10183b1755",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d8e41b6c-ce32-572a-a1c0-9ea72ec8d63c",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "22b1ff46-2480-5b4c-8d82-5a74b09872db",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "2d38a93c-13ce-5946-82e3-0df2c362771b",
+      "typed_world_representation_components": {
+        "entities_and_relations": 77,
+        "quantities": 3,
+        "units": 0,
+        "equations": 0,
+        "conditions": 1,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 8,
+        "states": 0,
+        "transformations": 0,
+        "methods": 5,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "states",
+        "transformations",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "05626e11-1d3d-5ee6-a595-fc9ef4eb568e",
+      "native_summary_claim_count": 13,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "248a18df-a787-58b9-858e-ad00744b9688",
+      "domain": "physics",
+      "title": "Orbits and Kepler's Laws — mechanics and orbital transformations",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "7c05ad13-c28e-5959-9aa8-49fca49450ef",
+      "proposition_count": 68,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 68,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "38231a48-263b-5807-b097-4a4340f1292c",
+      "g3_relation_count": 24,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "3b34805f-ea07-570c-b1f0-ba8d87416e01",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b10e239a-e98f-5765-90ac-6e2a9e2c6ee6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "48bf0ace-e488-52b4-9746-01a053bcd69c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1e02425f-3047-5fdb-b911-c1b7c2fc635b",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "f427437b-8fc3-51da-97a2-7299f4ae35b5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bf452a1d-f300-5f42-86fb-e0bc667fe1b3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c1788be8-722d-5602-8ec0-ed5d90703c4b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3eccb9a6-4f49-5e55-ac14-f58327a09341",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "10461b79-6b20-5250-8b3e-5c719397c288",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "383f98c8-1414-50f0-9e77-8e5776f48ccf",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "412cb64b-49f1-52bd-9b53-7b1f94c884d1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c6151cc5-a144-5865-8ab4-8cc36de92331",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "27120688-5d3e-55ac-bc00-7b7b21400c9d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "cd45dc5d-8115-5593-b0a8-3b93d65ac198",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f673c085-c967-5459-8501-2c99793a0545",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c7ddebd1-04f6-516d-ae37-c1ec95a3c998",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3e80ac11-e35b-54c1-baf0-3d4a65088d3a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "291f8be5-fce3-5aa2-bf2b-20f75f790cde",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fe9eed18-4cf6-5e46-aa1a-631e7631c5fc",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "65f72194-9f7d-540f-847c-be93ccc39b6b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c00fa9ee-4031-5234-b953-d1e7d4d79233",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "55c55cc7-304b-5966-b416-b95356cbaea7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "67b8a015-a2c7-5681-b6b9-14159cdbb834",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "b5a76cdf-6719-5b87-89db-7a3743529046",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "233c1d9e-97cd-5bfd-8fe1-0f90e2deaed8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7f00f3d0-7b55-501d-86af-6cc7e91527fb",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "aae61490-998a-5c44-81f1-317df6a04575",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8249ee4c-b22d-55a6-84bc-29d0a72f7d99",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "887c2aa9-04ce-5449-b30b-b0249f49d4d9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8ee4febd-790e-530d-b603-1cf6c4e60520",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e9b598dd-ee9b-5bfe-b24a-a30b09cdc696",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "81d98b2a-1744-5cfc-9db7-50de92261af1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "09c23e6e-619d-59e8-bb78-2f087cf4baa9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f2da6e07-f760-5a3e-9d62-dc003e1af8c2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "92937cac-d9ca-5ced-8984-503f5d1668a6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "01297d86-9b11-5e14-9feb-4ad7a1c465ce",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8c639963-3cc9-50eb-aae6-7b08d8c2949a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "335a11ec-f5a7-5a70-87a7-1fb47d219935",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "651293dd-ef5b-52bc-ad81-74b36bba8482",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a6142d23-6c9b-5435-a93c-c350a42a58c8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b829b8b5-6531-5951-970e-9dfb583ac54b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d34183a7-b14e-5dae-8b90-fccd3d007dfb",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5e03b153-29a4-5e8c-a058-97f41312825d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "79991088-1bb1-5728-a9dd-94a09941e43c",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "bc454b26-5f40-5ecb-a998-b7067ae63b47",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "e052aa2b-59dc-54be-8d91-e12c7e80a1ae",
+      "typed_world_representation_components": {
+        "entities_and_relations": 68,
+        "quantities": 3,
+        "units": 0,
+        "equations": 0,
+        "conditions": 4,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 1,
+        "states": 0,
+        "transformations": 0,
+        "methods": 1,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "states",
+        "transformations",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "63e6cf4b-e3f3-5584-bebb-b63d46939b1a",
+      "native_summary_claim_count": 9,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "cfdd1031-dab2-5c66-b8cf-e33f3806661d",
+      "domain": "chemistry",
+      "title": "Dissolved Oxygen and Water — concentration, solubility and reactions",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "5284fb00-976d-5326-b75b-365d4ecf1685",
+      "proposition_count": 92,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 92,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "7efcbaec-d2b0-5a67-b39f-0d07902fe0fe",
+      "g3_relation_count": 33,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "88ba85b3-668f-5a02-97d2-d7e9c603dbd1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "16e44747-7df4-57b2-8ef5-f2195179f7d9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d163beb3-19a9-5b7a-b517-9f6a1601fd16",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "31e80f11-c8c8-5d67-b56e-00b1a1db3c2a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4a384f84-5ead-5825-8e67-eb607b207cb5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0dcb368f-e5c2-5d23-a1e9-5ff188340aa3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "695756f8-cead-50c4-9f33-a2ca615af7a5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c3153600-0fdd-52af-9a0e-b97eaffda4ab",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "e3eeb437-df77-55eb-9d78-8c237b1e0843",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "18189f55-3ebb-524f-ae29-18d53460f6f4",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d293e0e9-003c-5038-aa3e-79a0e2bab54b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0bdb125d-7e59-5f4e-8045-8605123dbe3b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bbc01eac-93cb-5b02-aa4d-2d7403d1035f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c22f4aaf-9cf7-5a0d-ac69-c712920c9295",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a35142c8-db00-50b5-a72a-f091fca0c229",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a6f79e0a-f0fa-56f6-92c2-637ea219e9fa",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3f0d6f07-2235-5886-a64e-487669737c9c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "01f1f087-42ba-5cf1-bc78-74b54bb302c7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ddbed900-cc12-5943-b913-16499410b041",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "157e6f73-d8f6-5bff-904e-3197c85397fe",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fd7860ed-b9a0-5340-aeb4-017dbd3dda35",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "29540d4b-e53b-5a98-a42a-17be3d9d0ed5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "64445beb-0dfa-5c16-8eb1-84c414f7e2b7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "53a030ab-1054-52f9-9f7f-ad3a83d83ee0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9930ce29-e68b-5632-b290-cd0d6efcaea3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d5578447-4f95-5783-851e-3f0913923e2d",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "a4be1123-c264-58b6-9ba9-7565d2250e39",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5e15da5c-6a85-573e-b04a-1caaba4aa3f5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "015612e4-ae39-51bd-8b37-9e5b20cf8738",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7354807a-d056-5792-b0f4-2313a505d21b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6da0f18f-0302-5a63-ae07-5a8cfb83bc7b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "27303ba9-1ab2-5b6a-b3b5-42af9e887498",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1201329b-ed37-540c-a6f1-a75d242bf942",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e2db23ab-f53b-5c28-b6a0-449cfd6b6ff7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "cf23f20d-c809-5e9a-baec-9d7af4b13bc2",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "f814a9e3-610c-52d2-9864-ff5eefdd3a94",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c130c208-4d51-5d67-aea8-124a7a16ff7d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "39e2819a-e379-5d70-9d7f-7ba0ad02c102",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bb2024d6-af47-5e85-a0d2-15287fa8c19f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d88296bb-8782-56b5-827a-e52414c26604",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2931901d-d367-5211-8cb5-5059ad97e80b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "73ff6045-41c5-5fb3-9e45-8a5bc4cec11e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "86261c2f-7615-54d2-90f3-a07718cad877",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8c03b40f-2d49-5d6a-8aab-3e637daca2e2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "15988f9f-0fc0-5f8b-bcc8-9a62aff2157d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b7145008-362a-57db-8a28-114e417a8d6e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4f2ab4be-9a51-57e1-9e11-f9220ef000e6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3c564177-534b-55ab-9c90-46de255088af",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "337211da-5a3b-5cae-8fba-2860891a9e8f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8982c784-7e26-5400-ae84-7ecfaf56b9f5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "18767db5-9fde-573a-9e81-6afbc2424a9b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6bd921c8-f093-5877-a587-6046bd9366db",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7b0436a0-8e91-514c-8bce-b5c5245e3b87",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9a614723-f9f6-5c2a-8df2-2eed2dc9a8f8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "69767c76-adad-5c23-910e-d1e1b271fdfe",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "736a4d1b-a56d-5967-a1ba-3db0670ffbb4",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f3d94d6b-3b87-5a69-abc1-ab879a9d3904",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b55c72ab-2f13-57e9-82dc-4d874e221ebb",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5aa5a20f-8df8-504f-9589-e938bcfa3f35",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f96d9c42-73db-5ee2-afeb-d12e223164a8",
+          "reason": "state_endpoints_not_explicitly_established",
+          "source_state_id": "fa7ed87a-2f13-51a9-8243-162438e66acc",
+          "target_state_id": "816d8e2f-9cde-554e-b5ba-f671d27ac2fb"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "b28baa4c-b223-5c1e-b756-8607e1cf33b0",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "4ad73d14-74b6-51a3-aa6b-6d7e8eb706f0",
+      "typed_world_representation_components": {
+        "entities_and_relations": 92,
+        "quantities": 4,
+        "units": 0,
+        "equations": 0,
+        "conditions": 3,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 1,
+        "states": 0,
+        "transformations": 0,
+        "methods": 1,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "states",
+        "transformations",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "256169c1-3656-5d2d-9afa-7c820ec54309",
+      "native_summary_claim_count": 20,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "d8dcd1fb-d33a-5ee8-a404-a95969fc932d",
+      "domain": "biology",
+      "status": "BLOCKED",
+      "source_id": ""
+    },
+    {
+      "job_id": "72e80fd2-bf2c-5e32-92cc-484fed9e89b5",
+      "domain": "ecology",
+      "status": "BLOCKED",
+      "source_id": ""
+    },
+    {
+      "job_id": "1ef6b5c0-f02e-56a9-bea9-68c492aa3011",
+      "domain": "earth_sciences",
+      "title": "What is Hydrology? — water stores, flows and processes",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "e53b15fd-e5fc-5df0-bf35-b501f00586cf",
+      "proposition_count": 93,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 93,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "17b3fe02-8f0b-563e-b15a-1e6d462f37d1",
+      "g3_relation_count": 16,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "271ffb68-75fe-5209-9a31-dd3f6bec1856",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "19f8d7d3-3138-5525-a006-a92b7365fb36",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c4bba836-e279-5f8e-a4c1-3b6eff2a5682",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8b4d0a44-2bfd-5b56-8e04-4e9e795ecd33",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6628d1ad-bd3a-5047-8635-b1b13ed42f46",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e88207fb-fe54-5a1a-84f2-59f53070aabc",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d608b228-8c5e-5b56-be12-f2a97b613036",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "edd1a8eb-53b6-5c1e-97e1-a80c99b9e4b2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "887a98cc-acd1-51d2-97e5-72eeb3abe93a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8088c345-38d1-586e-94f4-36a3915ccb39",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "29af2069-252c-5294-9355-15913be946b3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7a621592-2fe1-5e10-a916-751818dde38f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b7f42476-8723-5745-8b68-a93a873401ac",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "23d436ec-c75f-5781-9db1-a2e3d4501296",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "ff3867da-e6b9-5d27-9450-205050063516",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "51224c2d-8c28-5d81-92f9-e0f0f1da1f8e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a268b646-1dee-5ff3-8a13-4a6caf400b4c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fffd9f13-e58d-5bb4-94e0-63df8b306f65",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "29bed4ad-ee8c-5616-b5cf-c1312c14c28c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a9ffcab2-94e5-5de5-a568-39adcbd9c1c6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7d642c56-b9fe-529d-a323-a5460c929758",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "caf08706-8d22-5d92-8671-0052bf78c70b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "dfd5ef12-4389-5ce1-9085-4980bdb07a0f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "03732e3b-769a-5ac8-a266-5a4bd670ca6e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "145bb4cc-5c2d-5ff1-a2af-975300730ded",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fe11d3a7-a04d-5c8c-a481-66431f3e9cf6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d4e36b68-4e41-5cfe-a0b3-48d62db19c21",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "675c62ce-b055-5faa-b761-c9005d5e3358",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a51fba13-a359-5eef-bb87-0f63683ede12",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "75aa574e-3e6b-5a91-8e91-065bb8b34e12",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "43f63059-14f7-50ef-b4ca-7e0f5078db27",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "61eb3bb4-a537-5a5e-be8d-94fcc7f8e2e5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f4a190a2-a7e8-522f-ad81-75f4709551be",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "02371ef8-2fb3-5a04-9674-4d33bf24386e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "07b55e6b-32eb-5d95-a119-15672977c501",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "502f162d-5a71-5679-9881-8419a1c2dd78",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "76a8d0ad-0012-58ea-bc1f-a208db69aa6c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6243977b-e8b1-585e-a199-7de818d5098c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "915f0371-56d1-50ba-9026-15697dca0373",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1f5af24c-3927-50f2-a4ec-e542c9f2a7b5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e01c91be-3d7a-5360-85c5-061eb5c5bf7f",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "6a66cde1-e2ad-5b42-a375-b86aa8457540",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "cfffd68e-ff6e-5849-9d41-a731142b727a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "75628f8f-4362-57f7-bf8e-eb1fe8729540",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8d061343-bdc4-5f8b-bbab-f09cec856c9e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c37a49d1-6117-5353-96e7-02a109b96714",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "809ec809-69b3-5e2c-9655-8615f71e97d9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "46126e53-de12-5820-a21f-78f820e216db",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d13e3f29-5fb3-5c87-a147-62cff0908b8c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ae04610e-8a0f-505b-936c-1f5d3d434995",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "dc7e3ad3-051e-526f-b010-f1cbd28cbd66",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "00aa13ed-8c46-5fdf-850e-d1e9dcf9da58",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "dc86d1d2-3756-5979-8691-6e1f00821e97",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2e8f5efb-d39d-511a-94f8-1a22239f7af7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "479207d0-6217-5fe9-827d-b475b7292d9a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bd4019c7-e308-50c1-99e1-04854e1d08d3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "79145312-82d4-5499-9d9c-5c60db784812",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "21b38c67-83bb-57a0-a6d8-c6b1691e13a3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3baedc15-1feb-5ddb-94fe-26c7683a0380",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3ee52be3-2467-5a93-a9fe-fda5ccf1811a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4059d1d5-d695-5373-996f-c8eff63c164f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9d7ae62a-e51e-5ebe-85ae-9566bef1aabd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c049b478-606f-5a04-91aa-ae5c4a052d4c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9bc08358-8a64-580c-9b7a-b74b26701c3f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e55d1472-0e9f-56e8-b11a-79c80a17760d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "00e4eead-b514-58c3-be90-f08ffc039fb7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "9d9f5840-313f-5299-a090-47154279969a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a34b009f-99ff-5368-b0b5-eb7e28f62671",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e52201f6-a023-5a63-90f9-25acd5ea1b7f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d6a4d7d6-c698-589e-a4d4-2328efdd9c92",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d14f49a9-1e84-5c8e-ab63-978cf76b76c1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a3552dec-9bc6-5208-bf55-942fd5a067ad",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "72ffb2f6-0bb0-59d1-bb78-9612388b56ed",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e3fd3bc4-0c4e-593a-8d5c-5b0339fc7a41",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b52f237d-d944-523b-ad08-97dfee52f067",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "16d5b9c8-4dfc-531c-87fa-4ee36690e206",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f5feb05e-8cd9-5d1a-a435-6854512e2a83",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "aee25d40-65b3-5a39-ac75-78308785700f",
+      "model_missing_components": [
+        "conditions",
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "d4b8112b-53c7-5adf-9a73-4999e893f75e",
+      "typed_world_representation_components": {
+        "entities_and_relations": 93,
+        "quantities": 5,
+        "units": 0,
+        "equations": 0,
+        "conditions": 0,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 9,
+        "states": 0,
+        "transformations": 0,
+        "methods": 3,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "conditions",
+        "temporal_mentions",
+        "spatial_mentions",
+        "states",
+        "transformations",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "a744a745-1b90-5b9a-ac40-b119e2f8106e",
+      "native_summary_claim_count": 17,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "f7d4cbd1-dfb1-57a1-90cc-e65f9450fe9e",
+      "domain": "astronomy",
+      "title": "Solar System Facts — bodies, scales and formation",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "a153291a-2759-5b6a-9a0d-b9dbff36faac",
+      "proposition_count": 31,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 31,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "b74950fc-4535-5f9d-934a-139f17626bdd",
+      "g3_relation_count": 4,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "8d181a84-9845-5a6c-9fb2-caf0f68993f1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "326631b3-4e87-5b02-a3f2-a9053bb47c68",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "df93a153-ed54-53d3-a81d-8706c7601a68",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fed2c3bf-f499-5979-8be9-8a2ea94724f0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4a2d508c-886e-5068-bbf1-a152cbca71dd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "60be2364-6f88-5897-9c2d-f120f5f5f616",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bd16f7c2-ed67-5b86-ac51-9297e200edd6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "22283293-93a7-5584-80c5-5e4c01d34b89",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5f307484-0280-5f96-8991-d985a341c01a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "da1e337b-66a1-59ee-b0a2-da34e7c87611",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b2952760-7aff-5cf1-869a-aad2b7299caf",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d8289ba1-1e4e-5d80-9447-d70a718e0deb",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5fc7821e-b410-59cd-b70b-ff7a5b1df127",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1135700a-d77b-5174-b4ec-f49ad762a115",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "fec9b61a-e77e-5787-bb37-65bab13ae97b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e3a2c6e0-055d-50f7-9966-5f99e27e781e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "572c9f6c-d713-5487-bb3e-4d2b7556d8f0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e444c13d-a4a3-593e-b6b5-655538984f20",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f46c7829-6aef-5ca0-bf16-d94866a80a2c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e4437be9-25e3-5ed3-a062-b15d4328cf40",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a8154c9d-89c8-5e27-901b-5ba5f25edcfb",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "062f5aac-c448-55ef-a7fe-dd945e1cf830",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "736bea53-f052-5859-9ccc-009592cf13ca",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "66c8cf70-c87d-5ee4-8b02-d9ea5913d935",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "89514d16-87c3-5b61-8715-8b293478703a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "579f1492-3b95-5166-98bb-8fa6761627a0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "3f49bec3-9419-5561-90b0-d60c3a817195",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "cad7783b-1a2c-5c2d-9a52-1e12d9168c56",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "502efcbb-b7c3-5530-86f0-e39d107248e2",
+      "typed_world_representation_components": {
+        "entities_and_relations": 31,
+        "quantities": 2,
+        "units": 0,
+        "equations": 0,
+        "conditions": 2,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "operations",
+        "states",
+        "transformations",
+        "methods",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "6f052c2f-db55-5b24-afea-def440bb8b17",
+      "native_summary_claim_count": 2,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "5e81d89b-5461-55c5-8ee7-5cae0cd9d533",
+      "domain": "computer_science",
+      "title": "IoT-Enabled Smart City Framework — architecture and systems",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "e5e2b2fc-56d1-5516-aa87-a08729d366f7",
+      "proposition_count": 8,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 8,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "c72e1d52-5c5f-5f8f-9936-cf2b76fff55e",
+      "g3_relation_count": 1,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "7b773526-72a9-5d08-b6b8-934e37691080",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "204d7a77-5eae-53ab-9700-e0bc1d3e82f6",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "89e611dd-17a6-599a-abab-5d75005edd05",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a8be8335-4ad2-5aae-afbc-18e9bd8d67a1",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "674adaf6-7aa2-5b9d-83a8-f34d18b66c91",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "856fea5a-bb4f-5898-8272-f8ddac770b18",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "e44280fc-772b-5b96-a3c7-763fa6a0e586",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "4d357023-fdcc-5fca-bae2-69e1f637c352",
+      "model_missing_components": [
+        "conditions",
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "c2734099-dbca-518a-851f-ddb6a10926b2",
+      "typed_world_representation_components": {
+        "entities_and_relations": 8,
+        "quantities": 0,
+        "units": 0,
+        "equations": 0,
+        "conditions": 0,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "quantities",
+        "units",
+        "equations",
+        "conditions",
+        "temporal_mentions",
+        "spatial_mentions",
+        "operations",
+        "states",
+        "transformations",
+        "methods",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "0d553580-49ec-5c4e-9d27-e9c4d8ed4759",
+      "native_summary_claim_count": 1,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "79b35d3e-4d21-59bd-8239-e65123480cd2",
+      "domain": "linguistics",
+      "title": "Census FAQs on language use — survey concepts and scope",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "cf2f9a7f-0e83-5680-9bc0-fdb2060faa31",
+      "proposition_count": 40,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 40,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "d2ea12cf-d85d-5ec3-8a5f-14736e9e7df0",
+      "g3_relation_count": 9,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "a30d1397-9a8d-584d-8768-2cf8b305541c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "395f4f96-1efd-5b59-8b5f-8eeb130e0399",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b41a661e-317b-58d9-ab6d-8ebd2b0b1fa2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b5380ab1-fc1c-5016-b992-bb7e8cc70568",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1c5ec495-a4c5-5000-a31d-c69edf27646f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6cc08bf7-2070-5874-98fd-3690183139fd",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1471a3f6-5956-5702-8260-41e140c9bb80",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5d21bfa2-d35b-5990-8115-9dfe090c46f8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2b863c33-69e5-5513-ab46-1dc392103acb",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c5d81cc8-4820-567f-8a6d-b0dec35d0f07",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "61ad6b81-5293-5e17-b14e-afda0b9dc9f8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0e24f8cb-19d0-55d0-9944-698264f9ef84",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "187dc19d-03e4-590b-b9fc-5c22da226641",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "eba13e28-75af-5c12-862a-e39d4e782997",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6881faf4-6f66-5b41-a3c9-a034d8140e7c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "02c91714-4c95-5a71-be3b-8c44833963eb",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "cf60101c-26e6-53d3-a16c-fc0ac46c1224",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "24413a08-42b0-570d-97c4-d73287b70426",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "1f37afdf-fd12-58aa-8f4b-8013c788dff8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "59b05d17-aa35-59b2-ace8-d0db102da273",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8320feaa-cc20-5cf2-a6e7-631704199b7b",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4b440b62-9b7f-53f2-bafe-4bf4c8794710",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "653876a3-414e-5648-85f4-c6646fe7de85",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "37d92761-f4e8-5963-aeed-4ac359be0cde",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a7f9ef43-6493-5ced-909b-8747fbafc800",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "dbf627e7-704b-54d5-8d0f-7774dd04259f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "24a09c5e-28c4-5feb-b564-63fad22f1d7c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "30ef520a-af06-55ff-95a0-1feeb81cdd2e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "32188cec-d9b2-532b-8158-e02529f511d2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "070fbd5d-37ef-5e58-85b9-9d864de79fe5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5157a4f5-91da-5ee7-8e70-5c5428a33793",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "76485e84-c30c-5cdc-876f-32e585d0292b",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "ee23952e-2fd3-5bd9-b298-a245beefbf61",
+      "typed_world_representation_components": {
+        "entities_and_relations": 40,
+        "quantities": 6,
+        "units": 0,
+        "equations": 0,
+        "conditions": 2,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "operations",
+        "states",
+        "transformations",
+        "methods",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "da10f17e-a4f2-50fa-8b70-de635e87224d",
+      "native_summary_claim_count": 8,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "7161e802-4def-59f5-847c-f8fa9d093ff6",
+      "domain": "history",
+      "title": "Declaration of Independence — National Archives transcription",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "98397bc9-ba62-51ce-8e9f-70d48531eb91",
+      "proposition_count": 31,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 31,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "bb898210-d236-50aa-a181-6f8fff2e60be",
+      "g3_relation_count": 3,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "3c0d95c0-edd5-5c74-ab15-6433adeac234",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2f1de91e-6c9b-5806-b371-5f3f68b5d1a8",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6bd0bb46-21b3-5c8f-8a36-acbee787f900",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "af217589-f48f-5b29-b90e-ba653e8acca3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6db28f04-003c-5c8d-9818-6404a045c79e",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0268e0ba-1bae-56e4-8289-adb49f4dca50",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b2184ce9-0a87-5add-a2cf-72d72f04691d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c6d13c74-0f22-5db5-be3d-4b7169b5cad3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "dc1e8d1c-3829-53f0-8ccd-e2e1d94e14fa",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "5551285d-5472-5d3a-83d7-86d5935ac102",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6c50db59-cb4a-52fb-a449-f4eba322af6f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "716cf76f-ad92-5d92-a180-43fbb892ef79",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "6b39c7e9-3cff-5580-ac5a-c9138ca8dace",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "4414ec08-7270-5ece-9ac5-dc1a73d9fc2c",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0726bfcb-f361-5950-89e1-fb11ed0825b9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "51ffd26f-4623-53e9-8bda-e40f2a01ada4",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "fbc713d4-0d73-5ed2-8da6-6cd8d8b1f9e9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ad4c4019-fb96-5cf3-93bc-74a8130b3c77",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a7daf8e1-59ff-5d2e-9b1c-34db1b803db2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "792d9839-fc84-5d73-a6bb-97bdf94dabec",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e613943a-ce8e-5e2f-847b-7e145d90109d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "95e72fdc-ce5f-5ce8-a195-ae3cb9bcc7b7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a150c6c9-1d3c-5fdd-ac87-555c2e919771",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "a8336b01-11b7-5e57-a210-bb19975d3133",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "e7c9a479-1434-57e0-b981-8c996197da3a",
+          "reason": "reference_unresolved"
+        },
+        {
+          "id": "e74ea41b-4f59-5aa8-9374-ebf991aeac55",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "f0b18f1d-6642-5338-88cd-6ec15b42d003",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "71fa67bd-531e-5a62-83dc-1d79db63cc25",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "c253d1d7-da17-5e86-8a99-2be483358029",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "b762996e-d802-55ca-9ddc-3f3bc1dc711f",
+      "typed_world_representation_components": {
+        "entities_and_relations": 31,
+        "quantities": 0,
+        "units": 0,
+        "equations": 0,
+        "conditions": 2,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "quantities",
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "operations",
+        "states",
+        "transformations",
+        "methods",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "4d0c1e91-2aee-584c-b6d8-42bbdda34f81",
+      "native_summary_claim_count": 5,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "45a1d557-900d-53de-88d5-a65cf5008382",
+      "domain": "geography",
+      "title": "Census Geography Program Glossary — entities and spatial hierarchy",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "4aa207d2-1b67-5020-958c-eb213b9a0e9d",
+      "proposition_count": 67,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 67,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "9742a54d-b66b-5be5-a678-a5074bdc0991",
+      "g3_relation_count": 45,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "f07eaee7-b22f-598e-ac8c-59f0b1ac81f2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "92a8727a-846b-50e7-ab03-81056174f723",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "bcf9a321-009f-5fcd-8377-0a2430f49a00",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "2a7fbbe9-9c13-51d7-8bd6-fc46abce85e7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7b729cb8-beb7-5ef8-ba83-0862bf153285",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "0629c9f9-eb9c-5159-89b9-e88f64e255e0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "58600d4c-17e0-5286-a26e-aacabbce4268",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "04b80a57-aca2-5ea2-975b-2ebd75447b2f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6e7d9f93-d0c7-5d40-bd88-46668c4bb80f",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "aa31dea7-4b97-5398-8929-867ea18462e7",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b5a52273-96d8-5728-a2cf-b10ac09e9c97",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "4238bba5-de56-5c6f-a007-2d0dbd017707",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "95b7cf23-ab99-505a-bbbc-22e60d82fec9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "28e88bce-ba57-5a2b-a4f2-414c884560e9",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "66551963-632b-55ca-b6de-1f4a4471c817",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "c1db2693-873b-5793-9b03-31a8b4cd6da2",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "d83b05b5-dfa4-51e3-96fe-e89d9cf9d4c5",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ed6d86b2-0e6b-50d4-a3d6-c44843c887b0",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "8156cefd-0e30-527a-9f56-db59d234bcbc",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "783c4836-2c71-5d66-b7a5-9cc253f10c01",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "96d794a3-5dcf-59d5-a399-68a85a43374a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "6ca109ac-e811-5f1d-b186-2139485079f9",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "5b309e0d-1291-5d39-902d-eeb5edbd5bb8",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "bb777cce-4a0d-5410-9a59-431795b4dca8",
+      "typed_world_representation_components": {
+        "entities_and_relations": 67,
+        "quantities": 5,
+        "units": 0,
+        "equations": 0,
+        "conditions": 1,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 1,
+        "states": 0,
+        "transformations": 0,
+        "methods": 1,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "states",
+        "transformations",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "1c82323c-8bc2-5703-b972-00128e86ce99",
+      "native_summary_claim_count": 43,
+      "knowledge_record_count": 0
+    },
+    {
+      "job_id": "f6f0ab01-465e-5c7a-9d54-dbeaae6064d5",
+      "domain": "human_sciences",
+      "title": "How the Census Bureau Measures Poverty — definitions and conditions",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "df89d2ac-6f71-51c2-9d8d-b281edfa92cf",
+      "proposition_count": 11,
+      "assertion_count": 0,
+      "concept_count": 0,
+      "g2_candidate_count": 11,
+      "g2_omitted_count": 0,
+      "g3_status": "candidate_structure_constructed",
+      "g3_id": "4346ca1c-7df8-5a17-be2c-b27fb92b3e00",
+      "g3_relation_count": 3,
+      "g3_typed_state_transition_count": 0,
+      "g3_omitted": [
+        {
+          "id": "c3874f9e-acad-506e-aed0-aa1352690d8d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "093e1372-39b7-5e14-bc28-7456ab4e7fd3",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b58e719c-2dda-54fb-9853-0d9a32e1cdda",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "7946f359-3e8b-5527-8e6d-b745f7473868",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ecf6f5bc-a772-5cb5-a4e3-9f0c7dd4eb38",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "b923e250-d00a-5379-a7dd-dc9128e9553d",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "aa6f41f5-365d-56d0-8cb5-1b92f5e5c81a",
+          "reason": "relation_not_semantically_classified"
+        },
+        {
+          "id": "ae10204b-6715-5694-a401-69646ebecad6",
+          "reason": "relation_not_semantically_classified"
+        }
+      ],
+      "composition_status": "composed_candidate",
+      "model_status": "candidate_model_built",
+      "model_id": "70bcad1c-9b9d-5d3a-a21c-abb639d81356",
+      "model_missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "typed_world_representation_status": "typed_world_representation_built",
+      "typed_world_representation_id": "796f54d5-a359-592d-98d7-7406023d8b93",
+      "typed_world_representation_components": {
+        "entities_and_relations": 11,
+        "quantities": 3,
+        "units": 0,
+        "equations": 0,
+        "conditions": 2,
+        "temporal_mentions": 0,
+        "spatial_mentions": 0,
+        "operations": 0,
+        "states": 0,
+        "transformations": 0,
+        "methods": 0,
+        "exceptions": 0
+      },
+      "typed_world_representation_absent": [
+        "units",
+        "equations",
+        "temporal_mentions",
+        "spatial_mentions",
+        "operations",
+        "states",
+        "transformations",
+        "methods",
+        "exceptions"
+      ],
+      "native_summary_status": "organized_candidate_summary",
+      "native_summary_id": "ba1e6717-d5bc-587e-bc39-2fd7f25e94a7",
+      "native_summary_claim_count": 1,
+      "knowledge_record_count": 0
+    }
+  ],
+  "source_text_persisted": false,
+  "truth_or_scientific_validation_promoted": false,
+  "cross_domain_identity_merge_performed": false,
+  "model_limit": "G1/G2/G3 outputs are source-linked candidates; typed states, measured values and transitions are only represented when explicitly present and typed in source records."
+}

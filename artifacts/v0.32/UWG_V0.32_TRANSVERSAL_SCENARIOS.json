@@ -1,0 +1,87 @@
+{
+  "version": "V0.32",
+  "status": "IMPLEMENTED_AND_EXERCISED_PARTIALLY",
+  "scenarios": [
+    {
+      "id": "C01",
+      "status": "PARTIAL_EXECUTED",
+      "evidence": "Permitted persisted source and linked record converted; no new source fetch."
+    },
+    {
+      "id": "C02",
+      "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+      "evidence": "Summary retrieval and method/path/source operations remain available; this chain was not exercised end-to-end."
+    },
+    {
+      "id": "C03",
+      "status": "PARTIAL_EXECUTED",
+      "evidence": "Available graph records passed through chain; absent visual identity remains UNKNOWN; no semantic links inferred."
+    },
+    {
+      "id": "C04",
+      "status": "EXECUTED_PARTIAL",
+      "evidence": "Same source snapshot converted to three forms, reconstructed exactly, then compared; semantic equivalence remains UNKNOWN."
+    },
+    {
+      "id": "C05",
+      "status": "PARTIAL_EXECUTED",
+      "evidence": "Persisted historical record projected to temporal form; unknown time roles retained, territorial/conceptual association not claimed."
+    },
+    {
+      "id": "C06",
+      "status": "PARTIAL_EXECUTED",
+      "evidence": "Model readiness inspected; no scientific validity or experiment is asserted."
+    },
+    {
+      "id": "C07",
+      "status": "PARTIAL_EXECUTED",
+      "evidence": "Calculation/observation confrontation capability invoked; result status and missing dimensional/time alignment retained."
+    },
+    {
+      "id": "C08",
+      "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+      "evidence": "Source/path capabilities are preserved; need-to-acquisition cycle not exercised end-to-end."
+    },
+    {
+      "id": "C09",
+      "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+      "evidence": "Method execution/compatibility primitives remain registered; transfer execution not exercised in this pass."
+    },
+    {
+      "id": "C10",
+      "status": "EXECUTED_PARTIAL",
+      "evidence": "Persisted representation recovered exactly after RuntimeEngine restart without a new acquisition."
+    },
+    {
+      "id": "C11",
+      "status": "EXECUTED_PARTIAL",
+      "evidence": "Bounded candidate impact map persisted; no linked record was automatically revised."
+    },
+    {
+      "id": "C12",
+      "status": "RUNTIME_AVAILABLE_NOT_FULLY_COMPOSED",
+      "evidence": "One runtime and shared store retained; dynamic composition remains available through existing method.compose, not a new engine."
+    }
+  ],
+  "case_capoeira": {
+    "status": "SCHEMA_SCAFFOLD_ONLY",
+    "facts_acquired": false
+  },
+  "case_unanticipated_domain": {
+    "domain": "urban acoustic ecology",
+    "status": "SCHEMA_SCAFFOLD_ONLY",
+    "facts_acquired": false
+  },
+  "case_tree_image": {
+    "status": "PARTIAL",
+    "visual_record_available_in_candidate": false,
+    "unknown_species_or_location_inferred": false
+  },
+  "synthetic_fixtures": [
+    "coordinate-bounds topology",
+    "declared relation composition",
+    "schema exercises"
+  ],
+  "source_backed_inputs_used": true,
+  "scientific_validation_claimed": false
+}

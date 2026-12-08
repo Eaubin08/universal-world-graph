@@ -1,0 +1,287 @@
+{
+  "status": "OBSERVED",
+  "runtime": "3.13.3",
+  "database": "artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+  "database_bytes": 157847552,
+  "registered_runtime_capabilities": 132,
+  "registered_method_operations": 15,
+  "nodes_by_kind": [
+    {
+      "kind": "ARDState",
+      "count": 7
+    },
+    {
+      "kind": "ARSRepresentation",
+      "count": 7
+    },
+    {
+      "kind": "CollectiveSignal",
+      "count": 32
+    },
+    {
+      "kind": "ContinuumContext",
+      "count": 25
+    },
+    {
+      "kind": "ContinuumTransition",
+      "count": 12
+    },
+    {
+      "kind": "FractalStructure",
+      "count": 24
+    },
+    {
+      "kind": "LearnedLinguisticStructure",
+      "count": 1082
+    },
+    {
+      "kind": "MemoryRepresentation",
+      "count": 56
+    },
+    {
+      "kind": "PathMemoryRecord",
+      "count": 21
+    },
+    {
+      "kind": "PointCloudRecord",
+      "count": 97
+    },
+    {
+      "kind": "SymbolInterpretation",
+      "count": 118
+    },
+    {
+      "kind": "SymbolRecord",
+      "count": 119
+    },
+    {
+      "kind": "adaptive_acquisition",
+      "count": 1
+    },
+    {
+      "kind": "anti_ouroboros_finding",
+      "count": 2
+    },
+    {
+      "kind": "assertion",
+      "count": 585
+    },
+    {
+      "kind": "cognitive_method_experience",
+      "count": 195
+    },
+    {
+      "kind": "cognitive_method_step_execution",
+      "count": 755
+    },
+    {
+      "kind": "cognitive_reconstruction_problem",
+      "count": 91
+    },
+    {
+      "kind": "concept",
+      "count": 983
+    },
+    {
+      "kind": "contextual_reference_resolution",
+      "count": 32
+    },
+    {
+      "kind": "doctrine_source_reference",
+      "count": 42
+    },
+    {
+      "kind": "dynamic_method_composition",
+      "count": 186
+    },
+    {
+      "kind": "dynamic_path_candidate",
+      "count": 977
+    },
+    {
+      "kind": "entity",
+      "count": 4558
+    },
+    {
+      "kind": "etymological_knowledge",
+      "count": 1
+    },
+    {
+      "kind": "evidence",
+      "count": 6996
+    },
+    {
+      "kind": "explanatory_model",
+      "count": 1
+    },
+    {
+      "kind": "exploration",
+      "count": 66
+    },
+    {
+      "kind": "exploration_dimension",
+      "count": 30
+    },
+    {
+      "kind": "exploration_outcome",
+      "count": 103
+    },
+    {
+      "kind": "exploration_path",
+      "count": 2468
+    },
+    {
+      "kind": "exploration_step",
+      "count": 2138
+    },
+    {
+      "kind": "grounded_answer",
+      "count": 1
+    },
+    {
+      "kind": "independence_assessment",
+      "count": 205
+    },
+    {
+      "kind": "knowledge",
+      "count": 405
+    },
+    {
+      "kind": "knowledge_composition",
+      "count": 2
+    },
+    {
+      "kind": "knowledge_gap",
+      "count": 166
+    },
+    {
+      "kind": "knowledge_summary",
+      "count": 25
+    },
+    {
+      "kind": "knowledge_transformation",
+      "count": 1
+    },
+    {
+      "kind": "linguistic_analysis",
+      "count": 11
+    },
+    {
+      "kind": "linguistic_frame",
+      "count": 1831
+    },
+    {
+      "kind": "mathematical_expression",
+      "count": 247
+    },
+    {
+      "kind": "method",
+      "count": 246
+    },
+    {
+      "kind": "method_composition_execution",
+      "count": 195
+    },
+    {
+      "kind": "method_execution",
+      "count": 11
+    },
+    {
+      "kind": "method_experience",
+      "count": 6
+    },
+    {
+      "kind": "method_trajectory",
+      "count": 196
+    },
+    {
+      "kind": "observation",
+      "count": 128
+    },
+    {
+      "kind": "origin",
+      "count": 66
+    },
+    {
+      "kind": "path",
+      "count": 80
+    },
+    {
+      "kind": "phenomenon",
+      "count": 27
+    },
+    {
+      "kind": "provenance",
+      "count": 67
+    },
+    {
+      "kind": "semantic_proposition",
+      "count": 284
+    },
+    {
+      "kind": "semantic_repetition_audit",
+      "count": 13
+    },
+    {
+      "kind": "source",
+      "count": 57
+    },
+    {
+      "kind": "source_capability",
+      "count": 19
+    },
+    {
+      "kind": "source_interpretation",
+      "count": 6
+    }
+  ],
+  "edges": 16049,
+  "sqlite_integrity": "ok",
+  "candidate_problem_count": 91,
+  "method_step_count": 740,
+  "successful_step_statuses": 555,
+  "resolved_reconstruction_outputs": 0,
+  "run_seconds": 1.865,
+  "event_counts": [
+    {
+      "event_type": "acquisition.real_quantitative_data_integrated",
+      "count": 1
+    },
+    {
+      "event_type": "cognitive.v021.problems_ingested",
+      "count": 6
+    },
+    {
+      "event_type": "cognitive.v021.reconstruction",
+      "count": 439
+    },
+    {
+      "event_type": "method.execution",
+      "count": 13
+    },
+    {
+      "event_type": "method.experience_recorded",
+      "count": 13
+    },
+    {
+      "event_type": "method.v022.composition_built",
+      "count": 196
+    },
+    {
+      "event_type": "method.v022.executed",
+      "count": 195
+    },
+    {
+      "event_type": "method.v022.reoriented",
+      "count": 92
+    },
+    {
+      "event_type": "native_memory.recorded",
+      "count": 49
+    },
+    {
+      "event_type": "summary.v020.composed",
+      "count": 1
+    }
+  ]
+}

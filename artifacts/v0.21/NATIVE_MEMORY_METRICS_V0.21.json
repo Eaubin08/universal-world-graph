@@ -1,0 +1,129 @@
+{
+  "v018_consolidation": {
+    "path": "artifacts/v0.18/historical_memory_candidate.sqlite3",
+    "nodes": 22509,
+    "edges": 13594,
+    "integrity": "ok",
+    "source_manifest_entries": 8,
+    "source_hash_checks": [
+      {
+        "path": "data\\v0.12_real_corpus.sqlite3",
+        "exists": true,
+        "recorded_sha256": "3e56ac59092adad094f17c5e2ce47364d09573c38f9f3ca3915c2020738eb32e",
+        "current_sha256": "3e56ac59092adad094f17c5e2ce47364d09573c38f9f3ca3915c2020738eb32e",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.13_live_corpus6.sqlite3",
+        "exists": true,
+        "recorded_sha256": "1aeda2c623e1556b13b8e41918ad021b9e54196bc5c9e425c155556cd773f2d1",
+        "current_sha256": "1aeda2c623e1556b13b8e41918ad021b9e54196bc5c9e425c155556cd773f2d1",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.13_real_corpus.sqlite3",
+        "exists": true,
+        "recorded_sha256": "8ec4c288d38fd015461ce8488393fe854e60eb137c1d0cac4929ebec527f5c30",
+        "current_sha256": "8ec4c288d38fd015461ce8488393fe854e60eb137c1d0cac4929ebec527f5c30",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.14_real_comprehension_v7.sqlite3",
+        "exists": true,
+        "recorded_sha256": "fb90a3ca5bb6306574844791e860c67f9bb20b13e79b1cdceb568edb3a84c43b",
+        "current_sha256": "fb90a3ca5bb6306574844791e860c67f9bb20b13e79b1cdceb568edb3a84c43b",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.15_real_semantic_composition_v9.sqlite3",
+        "exists": true,
+        "recorded_sha256": "5ff8bbd98badeb116d625c60624dec36b0069c008cd6bddb3232bbf18255e376",
+        "current_sha256": "5ff8bbd98badeb116d625c60624dec36b0069c008cd6bddb3232bbf18255e376",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.16_semantic_learning.sqlite3",
+        "exists": true,
+        "recorded_sha256": "74d5a6029c587e71878fee5455989f3a44d9009316db63a6bb8c92b9dcf61dde",
+        "current_sha256": "74d5a6029c587e71878fee5455989f3a44d9009316db63a6bb8c92b9dcf61dde",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\v0.17_build_final2.sqlite3",
+        "exists": true,
+        "recorded_sha256": "a7cf78dc6b24696f712b26cac5552bb8f3342ce108e7e2b879329ad822e35e83",
+        "current_sha256": "a7cf78dc6b24696f712b26cac5552bb8f3342ce108e7e2b879329ad822e35e83",
+        "matches_recorded_snapshot": true
+      },
+      {
+        "path": "data\\worldgraph.sqlite3",
+        "exists": true,
+        "recorded_sha256": "96fd795fdd257f324b3b4972c52ee8c72f70832ad2ea88f8eeb5156b49404256",
+        "current_sha256": "4c66ccd83f99995d7503b090b44ecd6ff305cafefce059c0138a669dea9bbf53",
+        "matches_recorded_snapshot": false
+      }
+    ]
+  },
+  "candidate_db_counts": {
+    "nodes": 24470,
+    "edges": 15768
+  },
+  "candidate_node_kinds": {
+    "ARDState": 7,
+    "ARSRepresentation": 7,
+    "CollectiveSignal": 32,
+    "ContinuumContext": 25,
+    "ContinuumTransition": 12,
+    "FractalStructure": 24,
+    "LearnedLinguisticStructure": 1082,
+    "MemoryRepresentation": 55,
+    "PathMemoryRecord": 21,
+    "PointCloudRecord": 49,
+    "SymbolInterpretation": 118,
+    "SymbolRecord": 119,
+    "adaptive_acquisition": 1,
+    "anti_ouroboros_finding": 2,
+    "assertion": 585,
+    "cognitive_reconstruction_problem": 91,
+    "concept": 983,
+    "contextual_reference_resolution": 32,
+    "doctrine_source_reference": 42,
+    "dynamic_path_candidate": 977,
+    "entity": 4558,
+    "etymological_knowledge": 1,
+    "evidence": 6996,
+    "explanatory_model": 1,
+    "exploration": 66,
+    "exploration_dimension": 30,
+    "exploration_outcome": 103,
+    "exploration_path": 2468,
+    "exploration_step": 2138,
+    "grounded_answer": 1,
+    "independence_assessment": 205,
+    "knowledge": 405,
+    "knowledge_composition": 2,
+    "knowledge_gap": 166,
+    "knowledge_summary": 25,
+    "knowledge_transformation": 1,
+    "linguistic_analysis": 11,
+    "linguistic_frame": 1831,
+    "mathematical_expression": 247,
+    "method": 246,
+    "method_execution": 6,
+    "method_experience": 1,
+    "observation": 80,
+    "origin": 66,
+    "path": 80,
+    "phenomenon": 27,
+    "provenance": 67,
+    "semantic_proposition": 284,
+    "semantic_repetition_audit": 13,
+    "source": 56,
+    "source_capability": 19,
+    "source_interpretation": 6
+  },
+  "memory_search_consumed": 1210,
+  "identity_merges": 0,
+  "source_mutation": false,
+  "status": "candidate_runtime_exercised_not_promoted"
+}

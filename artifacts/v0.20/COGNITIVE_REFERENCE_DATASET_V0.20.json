@@ -1,0 +1,74 @@
+{
+  "dataset_id": "uwg-v020-usgs-groundwater-quality-heldout",
+  "prepared_before_runtime_comprehension": true,
+  "not_written_to_graph": true,
+  "source_url": "https://www.usgs.gov/water-science-school/science/groundwater-quality",
+  "source_content_sha256": "e06e56dbbe836219a082bca277fc5a42b67b2eb705a7a057536d761015d1ac1d",
+  "source_attribution": "U.S. Geological Survey",
+  "source_conditions": {
+    "mode": "read_only",
+    "authentication": "none",
+    "retained_original": false
+  },
+  "extraction_limits": [
+    "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+    "HTML figures, captions and embedded-media attribution blocks were excluded from semantic text extraction; their contents were not interpreted."
+  ],
+  "claims": [
+    {
+      "id": "gwq-01",
+      "expected": "Groundwater quality can be affected by naturally occurring and human-introduced contaminants.",
+      "source_locator": "USGS page: groundwater quality / contaminants can be natural or human-induced",
+      "dimensions": [
+        "entities",
+        "relation"
+      ]
+    },
+    {
+      "id": "gwq-02",
+      "expected": "Aquifer properties influence whether surface contaminants reach groundwater.",
+      "source_locator": "USGS page: aquifer properties and contamination risk",
+      "dimensions": [
+        "properties",
+        "mechanism"
+      ]
+    },
+    {
+      "id": "gwq-03",
+      "expected": "Unconfined aquifers have greater contamination risk than confined aquifers under the described conditions.",
+      "source_locator": "USGS page: unconfined versus confined aquifer risk",
+      "dimensions": [
+        "comparison",
+        "conditions"
+      ]
+    },
+    {
+      "id": "gwq-04",
+      "expected": "Slow groundwater movement and contaminant sorption make aquifer restoration difficult and potentially prolonged.",
+      "source_locator": "USGS page: slow groundwater movement and restoration",
+      "dimensions": [
+        "mechanism",
+        "temporal_limit"
+      ]
+    },
+    {
+      "id": "gwq-05",
+      "expected": "USGS observation wells are used to measure groundwater levels and investigate water quality.",
+      "source_locator": "USGS page: national network of observation wells",
+      "dimensions": [
+        "method",
+        "measurement"
+      ]
+    },
+    {
+      "id": "gwq-06",
+      "expected": "Leaking septic tanks can carry effluent toward the water table and wells.",
+      "source_locator": "USGS page: septic tank effluent / water table / wells",
+      "dimensions": [
+        "process",
+        "condition"
+      ]
+    }
+  ],
+  "evaluation_policy": "Reference claims support coverage review only; they are not truth labels for every generated proposition. Independent expert scoring remains separate."
+}

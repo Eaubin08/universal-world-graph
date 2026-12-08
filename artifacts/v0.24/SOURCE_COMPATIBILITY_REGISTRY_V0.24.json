@@ -1,0 +1,937 @@
+{
+  "campaign": {
+    "ACQUISITION_CAMPAIGN_EXECUTION.json": {
+      "created": {
+        "status": "EXISTS",
+        "campaign_id": "uwg-v024-science-initial-20261203b"
+      },
+      "local_file_attachments": [
+        {
+          "status": "QUEUED",
+          "job_id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+          "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+          "source_url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "6a9501af-2331-564f-8f88-a915b62da547",
+          "source_url": "https://www.nist.gov/pml/special-publication-330",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+          "source_url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+          "source_url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+          "source_url": "https://docs.python.org/3/tutorial/datastructures.html",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+          "source_url": "https://docs.python.org/3/library/graphlib.html",
+          "local_file_attached": true
+        },
+        {
+          "status": "QUEUED",
+          "job_id": "67c01720-715e-5777-9422-2f18511a69e8",
+          "source_url": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+          "local_file_attached": true
+        }
+      ],
+      "batches": [
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+              "summary_id": "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56",
+              "proposition_count": 0,
+              "assertion_count": 86,
+              "knowledge_record_count": 0,
+              "characters_processed": 0,
+              "limitation_count": 15,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 1,
+            "QUEUED": 8
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+              "summary_id": "179bbab7-b3e9-551a-b146-99c02325bf6f",
+              "proposition_count": 0,
+              "assertion_count": 299,
+              "knowledge_record_count": 0,
+              "characters_processed": 0,
+              "limitation_count": 15,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 2,
+            "QUEUED": 7
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+              "summary_id": "a3016b60-230b-57ce-a459-8577a9371b86",
+              "proposition_count": 0,
+              "assertion_count": 89,
+              "knowledge_record_count": 1,
+              "characters_processed": 0,
+              "limitation_count": 15,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 3,
+            "QUEUED": 6
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "6a9501af-2331-564f-8f88-a915b62da547",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+              "summary_id": "1f25597e-f5c0-57d9-abf7-c2c50e78cab9",
+              "proposition_count": 0,
+              "assertion_count": 26,
+              "knowledge_record_count": 0,
+              "characters_processed": 0,
+              "limitation_count": 15,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 4,
+            "QUEUED": 5
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+              "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3",
+              "proposition_count": 0,
+              "assertion_count": 93,
+              "knowledge_record_count": 22,
+              "characters_processed": 0,
+              "limitation_count": 16,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 5,
+            "QUEUED": 4
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+              "status": "BLOCKED",
+              "error": "ContractError"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 5,
+            "BLOCKED": 1,
+            "QUEUED": 3
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+              "status": "BLOCKED",
+              "error": "ContractError"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 5,
+            "BLOCKED": 2,
+            "QUEUED": 2
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+              "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3",
+              "proposition_count": 0,
+              "assertion_count": 93,
+              "knowledge_record_count": 6,
+              "characters_processed": 0,
+              "limitation_count": 16,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 6,
+            "BLOCKED": 2,
+            "QUEUED": 1
+          },
+          "source_body_persisted": false
+        },
+        {
+          "status": "PARTIAL",
+          "campaign_id": "uwg-v024-science-initial-20261203b",
+          "processed_count": 1,
+          "results": [
+            {
+              "job_id": "67c01720-715e-5777-9422-2f18511a69e8",
+              "status": "COMPLETED_IN_SCOPE",
+              "source_id": "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0",
+              "summary_id": "89e4d539-d70d-5d6c-8f2a-41ca70b537e3",
+              "proposition_count": 0,
+              "assertion_count": 53,
+              "knowledge_record_count": 2,
+              "characters_processed": 0,
+              "limitation_count": 15,
+              "runtime_journey_mode": "research"
+            }
+          ],
+          "remaining_counts": {
+            "COMPLETED_IN_SCOPE": 7,
+            "BLOCKED": 2
+          },
+          "source_body_persisted": false
+        }
+      ],
+      "final": {
+        "status": "PARTIAL",
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "job_count": 9,
+        "status_counts": {
+          "COMPLETED_IN_SCOPE": 7,
+          "PARTIAL": 2
+        },
+        "jobs": [
+          {
+            "id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+            "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+            "domain": "earth_science",
+            "title": "The Water Cycle",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+            "summary_id": "5e96dd5e-8e56-5e22-882b-19a194d88b58",
+            "error": ""
+          },
+          {
+            "id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+            "url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+            "domain": "earth_science",
+            "title": "The Water Cycle",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+            "summary_id": "9d396fcb-cd8c-5873-b219-1a887517aac5",
+            "error": ""
+          },
+          {
+            "id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+            "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+            "domain": "physics",
+            "title": "SI Units",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+            "summary_id": "bd0ca645-c6cc-563f-b961-1dff9916fee3",
+            "error": ""
+          },
+          {
+            "id": "6a9501af-2331-564f-8f88-a915b62da547",
+            "url": "https://www.nist.gov/pml/special-publication-330",
+            "domain": "physics",
+            "title": "The International System of Units (SI), NIST SP 330",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+            "summary_id": "357ee6ba-ea5e-5148-8a86-3ea1bf8f892a",
+            "error": ""
+          },
+          {
+            "id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+            "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+            "domain": "mathematics",
+            "title": "SymPy calculus tutorial",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+            "summary_id": "a04ec3ed-f52f-5ae1-9ddb-6fbd8bffb426",
+            "error": ""
+          },
+          {
+            "id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+            "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+            "domain": "mathematics_computing",
+            "title": "NumPy absolute beginners guide",
+            "section": "",
+            "status": "PARTIAL",
+            "attempts": 1,
+            "source_id": "a2650344-2d6d-5de6-8db4-8e7e88e77f0e",
+            "summary_id": "3d1cd60e-e287-511c-a22b-fb720a04325e",
+            "error": "ContractError"
+          },
+          {
+            "id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html",
+            "domain": "computer_science",
+            "title": "Python data structures",
+            "section": "",
+            "status": "PARTIAL",
+            "attempts": 1,
+            "source_id": "06fd9122-87cc-5dc1-9f6d-77948d74aa2b",
+            "summary_id": "4a416f41-55c6-547a-9ee1-a48289675efa",
+            "error": "ContractError"
+          },
+          {
+            "id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+            "url": "https://docs.python.org/3/library/graphlib.html",
+            "domain": "computer_science",
+            "title": "graphlib — Functionality to operate with graph-like structures",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+            "summary_id": "1517dcf5-26fe-5133-bb5b-5d47151a2cbd",
+            "error": ""
+          },
+          {
+            "id": "67c01720-715e-5777-9422-2f18511a69e8",
+            "url": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+            "domain": "biology",
+            "title": "Ambiguous data licences undermine global ecosystem mapping efforts",
+            "section": "",
+            "status": "COMPLETED_IN_SCOPE",
+            "attempts": 1,
+            "source_id": "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0",
+            "summary_id": "53427b92-fc80-5a1c-b236-0fe84547d98a",
+            "error": ""
+          }
+        ]
+      },
+      "source_policy_profiles": [
+        {
+          "host": "www.nist.gov",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "U.S. government work; attribution retained",
+          "terms_url": "https://www.nist.gov/copyrights-disclaimers",
+          "attribution": "National Institute of Standards and Technology",
+          "provider": "www.nist.gov",
+          "independence_group": "www.nist.gov",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "numpy.org",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "BSD-3-Clause",
+          "terms_url": "https://numpy.org/doc/stable/license.html",
+          "attribution": "NumPy Developers",
+          "provider": "numpy.org",
+          "independence_group": "numpy.org",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "docs.python.org",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "Python documentation license",
+          "terms_url": "https://docs.python.org/3/license.html",
+          "attribution": "Python Software Foundation",
+          "provider": "docs.python.org",
+          "independence_group": "docs.python.org",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "journals.plos.org",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "CC BY 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "Article authors; CC BY 4.0",
+          "provider": "journals.plos.org",
+          "independence_group": "journals.plos.org",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "docs.sympy.org",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "BSD-3-Clause",
+          "terms_url": "https://github.com/sympy/sympy/blob/master/LICENSE",
+          "attribution": "SymPy Development Team",
+          "provider": "docs.sympy.org",
+          "independence_group": "docs.sympy.org",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "science.nasa.gov",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "NASA public information; third-party content excluded",
+          "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "attribution": "NASA Earth Observatory",
+          "provider": "science.nasa.gov",
+          "independence_group": "science.nasa.gov",
+          "source_role": "primary",
+          "parent_source_uris": []
+        },
+        {
+          "host": "www.usgs.gov",
+          "domains": [
+            "science"
+          ],
+          "access_method": "https_get",
+          "source_type": "web",
+          "requests_per_minute": 8,
+          "license": "USGS public domain text; item/page-level third-party media excluded",
+          "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "attribution": "U.S. Geological Survey",
+          "provider": "www.usgs.gov",
+          "independence_group": "www.usgs.gov",
+          "source_role": "primary",
+          "parent_source_uris": []
+        }
+      ],
+      "reconciliation": {
+        "campaign_id": "uwg-v024-science-initial-20261203b",
+        "status": "PARTIAL",
+        "reconciled": [
+          {
+            "job_id": "b3222f87-2ddc-5b9e-94b4-1a8db38df144",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+            "summary_count": 2,
+            "proposition_count": 41,
+            "assertion_count": 41,
+            "knowledge_record_count": 18,
+            "characters_processed": 5161
+          },
+          {
+            "job_id": "e26c9146-158e-5d9f-8829-fd4c3b6b94e2",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+            "summary_count": 2,
+            "proposition_count": 140,
+            "assertion_count": 141,
+            "knowledge_record_count": 33,
+            "characters_processed": 24859
+          },
+          {
+            "job_id": "c41389e8-87ab-59e9-ac7b-3be4dc266d0b",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+            "summary_count": 2,
+            "proposition_count": 39,
+            "assertion_count": 42,
+            "knowledge_record_count": 23,
+            "characters_processed": 8389
+          },
+          {
+            "job_id": "6a9501af-2331-564f-8f88-a915b62da547",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+            "summary_count": 2,
+            "proposition_count": 11,
+            "assertion_count": 11,
+            "knowledge_record_count": 19,
+            "characters_processed": 3198
+          },
+          {
+            "job_id": "61063104-970e-5d5e-a93b-fa1fb1405e5d",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+            "summary_count": 2,
+            "proposition_count": 20,
+            "assertion_count": 44,
+            "knowledge_record_count": 72,
+            "characters_processed": 11538
+          },
+          {
+            "job_id": "5666be87-9c6a-5ec5-92e1-a4c31bb03598",
+            "status": "PARTIAL",
+            "source_id": "a2650344-2d6d-5de6-8db4-8e7e88e77f0e",
+            "summary_count": 1,
+            "proposition_count": 0,
+            "assertion_count": 0,
+            "knowledge_record_count": 0,
+            "characters_processed": 0
+          },
+          {
+            "job_id": "5d28fbb0-a3ff-599d-aa0f-09680c2c9a98",
+            "status": "PARTIAL",
+            "source_id": "06fd9122-87cc-5dc1-9f6d-77948d74aa2b",
+            "summary_count": 1,
+            "proposition_count": 0,
+            "assertion_count": 0,
+            "knowledge_record_count": 0,
+            "characters_processed": 0
+          },
+          {
+            "job_id": "aec793d1-ce2f-57b9-8f12-dc4ff59e8bcb",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+            "summary_count": 2,
+            "proposition_count": 35,
+            "assertion_count": 43,
+            "knowledge_record_count": 40,
+            "characters_processed": 8133
+          },
+          {
+            "job_id": "67c01720-715e-5777-9422-2f18511a69e8",
+            "status": "COMPLETED_IN_SCOPE",
+            "source_id": "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0",
+            "summary_count": 2,
+            "proposition_count": 16,
+            "assertion_count": 16,
+            "knowledge_record_count": 34,
+            "characters_processed": 14241
+          }
+        ],
+        "status_counts": {
+          "COMPLETED_IN_SCOPE": 7,
+          "PARTIAL": 2
+        }
+      },
+      "patrimony_metrics": {
+        "categories": {
+          "world": {
+            "node_count": 5501,
+            "serialized_payload_bytes": 2897992,
+            "kinds": {
+              "entity": 5339,
+              "observation": 128,
+              "phenomenon": 34
+            }
+          },
+          "conceptual": {
+            "node_count": 4569,
+            "serialized_payload_bytes": 4962097,
+            "kinds": {
+              "assertion": 1082,
+              "concept": 1820,
+              "knowledge": 598,
+              "knowledge_composition": 2,
+              "knowledge_summary": 42,
+              "mathematical_expression": 273,
+              "semantic_proposition": 752
+            }
+          },
+          "methodological": {
+            "node_count": 642,
+            "serialized_payload_bytes": 1179883,
+            "kinds": {
+              "dynamic_method_composition": 371,
+              "method": 271
+            }
+          },
+          "experiential": {
+            "node_count": 5472,
+            "serialized_payload_bytes": 189415224,
+            "kinds": {
+              "cognitive_method_experience": 382,
+              "cognitive_reconstruction_problem": 91,
+              "exploration_path": 2468,
+              "exploration_step": 2138,
+              "method_experience": 10,
+              "method_trajectory": 383
+            }
+          },
+          "epistemic_support": {
+            "node_count": 8690,
+            "serialized_payload_bytes": 6428881,
+            "kinds": {
+              "evidence": 8606,
+              "provenance": 84
+            }
+          },
+          "documentary_source": {
+            "node_count": 68,
+            "serialized_payload_bytes": 171386,
+            "kinds": {
+              "source": 68
+            }
+          },
+          "operational": {
+            "node_count": 3503,
+            "serialized_payload_bytes": 499923399,
+            "kinds": {
+              "cognitive_method_step_execution": 2122,
+              "dynamic_path_candidate": 977,
+              "method_composition_execution": 382,
+              "scientific_acquisition_campaign": 2,
+              "scientific_acquisition_job": 20
+            }
+          },
+          "unclassified": {
+            "node_count": 10830,
+            "serialized_payload_bytes": 41218970,
+            "kinds": {
+              "ARDState": 10,
+              "ARSRepresentation": 10,
+              "CollectiveSignal": 32,
+              "ContinuumContext": 39,
+              "ContinuumTransition": 19,
+              "FractalStructure": 31,
+              "LearnedLinguisticStructure": 3043,
+              "MemoryRepresentation": 63,
+              "PathMemoryRecord": 35,
+              "PointCloudRecord": 97,
+              "SymbolInterpretation": 143,
+              "SymbolRecord": 145,
+              "adaptive_acquisition": 1,
+              "anti_ouroboros_finding": 2,
+              "contextual_reference_resolution": 32,
+              "doctrine_source_reference": 42,
+              "etymological_knowledge": 2,
+              "explanatory_model": 1,
+              "exploration": 66,
+              "exploration_dimension": 30,
+              "exploration_outcome": 103,
+              "grounded_answer": 1,
+              "independence_assessment": 668,
+              "knowledge_gap": 166,
+              "knowledge_transformation": 1,
+              "linguistic_analysis": 18,
+              "linguistic_frame": 5801,
+              "method_execution": 15,
+              "method_procedure_generalization": 1,
+              "origin": 66,
+              "path": 101,
+              "semantic_repetition_audit": 20,
+              "source_capability": 19,
+              "source_interpretation": 6,
+              "v023_campaign_evidence": 1
+            }
+          }
+        },
+        "edge_count": 24781,
+        "events_are_operational": true,
+        "classification": "logical by current node kind; historical record payloads are not rewritten"
+      }
+    },
+    "STAGING_MANIFEST.json": [
+      {
+        "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+        "final_url": "https://www.usgs.gov/water-science-school/water-cycle",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\usgs-water-cycle.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 146921,
+        "sha256": "2718a314a76fceb80cd3399f07540068c614bd33b1ad66f02d55f33f30b0b7b1",
+        "host": "www.usgs.gov"
+      },
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+        "final_url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nasa-water-cycle.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 367601,
+        "sha256": "5a23377fa41d3b1b883f8582f1807a2c5f0bae4a1ef3e7cee56ae405b0a9ec2d",
+        "host": "science.nasa.gov"
+      },
+      {
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "final_url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nist-si-units.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 121596,
+        "sha256": "139030a60865aee5890d5922154cb114bbac09a67ce383da3b37d0cc504d98c7",
+        "host": "www.nist.gov"
+      },
+      {
+        "url": "https://www.nist.gov/pml/special-publication-330",
+        "final_url": "https://www.nist.gov/pml/special-publication-330",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nist-sp330.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 88572,
+        "sha256": "4d5d9d79c78737d79dd5e4747c4984ed6d7e7b3e20d78401f595d34da3179e0d",
+        "host": "www.nist.gov"
+      },
+      {
+        "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+        "final_url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\sympy-calculus.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 131851,
+        "sha256": "694402d82c1aa082fc3302fdab4dc76757a90041d93311a730b29c79c8486e91",
+        "host": "docs.sympy.org"
+      },
+      {
+        "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "final_url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\numpy-intro.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 184370,
+        "sha256": "de15999620ddf1922988bfc13bfe6785af25a6ad91c50dacc5af8fc292c68edb",
+        "host": "numpy.org"
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "final_url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\python-data-structures.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 111116,
+        "sha256": "f6365fed9a7623e2ac299e59f9bdb36b4f9cbd4b9b5d8ac7238bee615bd5b912",
+        "host": "docs.python.org"
+      },
+      {
+        "url": "https://docs.python.org/3/library/graphlib.html",
+        "final_url": "https://docs.python.org/3/library/graphlib.html",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\python-graphlib.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 40989,
+        "sha256": "8ca99dcc6176735aa1629f7f2d94e69dd174c30d6b5dc7fb22199050d7d0f3fa",
+        "host": "docs.python.org"
+      },
+      {
+        "url": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+        "final_url": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+        "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\plos-ecosystem-licensing.html",
+        "status": "STAGED",
+        "http_status": 200,
+        "bytes": 121645,
+        "sha256": "a248e7b16d7d20e230a4e6b81d2f6d3a28eac6127d0d7d0cc5e0a6946366272d",
+        "host": "journals.plos.org"
+      }
+    ]
+  },
+  "staged_sources": [
+    {
+      "id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+      "uri": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+      "title": "Water cycle | U.S. Geological Survey",
+      "domain": "earth_science",
+      "provider": "U.S. Geological Survey",
+      "license": "USGS public domain text; third-party media excluded",
+      "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "attribution": "U.S. Geological Survey",
+      "hash": "2718a314a76fceb80cd3399f07540068c614bd33b1ad66f02d55f33f30b0b7b1",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "48b72272-baeb-539b-a368-39090cfa7f23",
+      "uri": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "title": "The Water Cycle - NASA Science",
+      "domain": "earth_science",
+      "provider": "NASA Earth Observatory",
+      "license": "NASA public information; third-party material excluded",
+      "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "attribution": "NASA Earth Observatory",
+      "hash": "5a23377fa41d3b1b883f8582f1807a2c5f0bae4a1ef3e7cee56ae405b0a9ec2d",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+      "uri": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "title": "SI Units | NIST Lock",
+      "domain": "physics",
+      "provider": "National Institute of Standards and Technology",
+      "license": "U.S. government work; attribution retained",
+      "terms_url": "https://www.nist.gov/copyrights-disclaimers",
+      "attribution": "National Institute of Standards and Technology",
+      "hash": "139030a60865aee5890d5922154cb114bbac09a67ce383da3b37d0cc504d98c7",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+      "uri": "https://www.nist.gov/pml/special-publication-330",
+      "title": "Special Publication 330 | NIST Lock",
+      "domain": "physics",
+      "provider": "National Institute of Standards and Technology",
+      "license": "U.S. government work; attribution retained",
+      "terms_url": "https://www.nist.gov/copyrights-disclaimers",
+      "attribution": "National Institute of Standards and Technology",
+      "hash": "4d5d9d79c78737d79dd5e4747c4984ed6d7e7b3e20d78401f595d34da3179e0d",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "uri": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+      "title": "Calculus - SymPy 1.14.0 documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+      "domain": "mathematics",
+      "provider": "SymPy Development Team",
+      "license": "BSD-3-Clause documentation project",
+      "terms_url": "https://github.com/sympy/sympy/blob/master/LICENSE",
+      "attribution": "SymPy Development Team",
+      "hash": "694402d82c1aa082fc3302fdab4dc76757a90041d93311a730b29c79c8486e91",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "a2650344-2d6d-5de6-8db4-8e7e88e77f0e",
+      "uri": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "title": "NumPy: the absolute basics for beginners — NumPy v2.5 Manual",
+      "domain": "mathematics_computing",
+      "provider": "NumPy Developers",
+      "license": "BSD-3-Clause documentation project",
+      "terms_url": "https://numpy.org/doc/stable/license.html",
+      "attribution": "NumPy Developers",
+      "hash": "de15999620ddf1922988bfc13bfe6785af25a6ad91c50dacc5af8fc292c68edb",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "06fd9122-87cc-5dc1-9f6d-77948d74aa2b",
+      "uri": "https://docs.python.org/3/tutorial/datastructures.html",
+      "title": "5. Data Structures — Python 3.15.2 documentation",
+      "domain": "computer_science",
+      "provider": "Python Software Foundation",
+      "license": "Python documentation license; attribution retained",
+      "terms_url": "https://docs.python.org/3/license.html",
+      "attribution": "Python Software Foundation",
+      "hash": "f6365fed9a7623e2ac299e59f9bdb36b4f9cbd4b9b5d8ac7238bee615bd5b912",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "uri": "https://docs.python.org/3/library/graphlib.html",
+      "title": "graphlib â Functionality to operate with graph-like structures — Python 3.15.2 documentation",
+      "domain": "computer_science",
+      "provider": "Python Software Foundation",
+      "license": "Python documentation license; attribution retained",
+      "terms_url": "https://docs.python.org/3/license.html",
+      "attribution": "Python Software Foundation",
+      "hash": "8ca99dcc6176735aa1629f7f2d94e69dd174c30d6b5dc7fb22199050d7d0f3fa",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    },
+    {
+      "id": "fcfa6e41-c63f-5ccf-b5ad-fc8c3cfb4ea0",
+      "uri": "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+      "title": "Ambiguous data licences undermine global ecosystem mapping efforts | PLOS Ecosystems",
+      "domain": "biology",
+      "provider": "Article authors; CC BY 4.0",
+      "license": "CC BY 4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Article authors; CC BY 4.0",
+      "hash": "a248e7b16d7d20e230a4e6b81d2f6d3a28eac6127d0d7d0cc5e0a6946366272d",
+      "status": "retrieved",
+      "raw_body_persisted": false
+    }
+  ],
+  "excluded": {
+    "OpenStax": "not ingested because the relevant resource notice excludes AI/LLM ingestion absent written permission",
+    "PMC article": "not ingested; endpoint returned a lock interstitial during transport check"
+  }
+}

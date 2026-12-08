@@ -1,0 +1,34 @@
+{
+  "new_acquired_sources": 9,
+  "domains": [
+    "biology",
+    "computer_science",
+    "earth_science",
+    "mathematics",
+    "mathematics_computing",
+    "physics"
+  ],
+  "providers": [
+    "Article authors; CC BY 4.0",
+    "NASA Earth Observatory",
+    "National Institute of Standards and Technology",
+    "NumPy Developers",
+    "Python Software Foundation",
+    "SymPy Development Team",
+    "U.S. Geological Survey"
+  ],
+  "source_linked_record_counts": {
+    "knowledge_summary": 16,
+    "knowledge": 61,
+    "semantic_proposition": 302,
+    "assertion": 338,
+    "linguistic_analysis": 7,
+    "entity": 757,
+    "concept": 120,
+    "method": 25,
+    "phenomenon": 7,
+    "mathematical_expression": 26
+  },
+  "source_linked_counts_include_candidates": true,
+  "raw_content_retained": false
+}

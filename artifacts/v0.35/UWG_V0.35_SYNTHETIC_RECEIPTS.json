@@ -1,0 +1,1606 @@
+{
+  "version": "V0.35",
+  "expected_new": 120,
+  "registered_new": 120,
+  "runtime_total": 554,
+  "executed": 120,
+  "errors": [],
+  "receipts": [
+    {
+      "family": "F13",
+      "capability": "method.procedure.decompose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "epistemic_status",
+        "method_id",
+        "step_count",
+        "steps"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.conditions.assess_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "applicable",
+        "checks",
+        "missing_count",
+        "unknowns_remain_explicit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.prerequisites.inspect_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "applicable",
+        "checks",
+        "missing_count",
+        "unknowns_remain_explicit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.io.validate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "inputs",
+        "outputs",
+        "undeclared_fields",
+        "valid"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.dependencies.graph_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "edges",
+        "nodes",
+        "unresolved"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.dependencies.order_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cycles_or_blocked",
+        "order",
+        "order_is_partial"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.compatibility.deep_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatibility_status",
+        "condition_differences",
+        "input_contract_compatible",
+        "same_domain",
+        "shared_conditions"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.complementarity.find_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "identity_or_equivalence_inferred",
+        "linkable",
+        "shared_contract_terms"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.alternatives.rank_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "candidates",
+        "ranking_basis"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.partial_order.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_only",
+        "right_only",
+        "shared_constraints",
+        "total_order_assumed"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.composition.plan_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "executable",
+        "execution_performed",
+        "plan",
+        "unresolved"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.phenomena.map_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "candidates",
+        "mapping_is_candidate",
+        "phenomenon_id"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.transfer.evaluate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "missing_or_unmet",
+        "status",
+        "transfer_is_proven"
+      ],
+      "result_status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "family": "F13",
+      "capability": "method.procedure.replay_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "complete",
+        "trace",
+        "values"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.results.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference_count",
+        "differences",
+        "numeric_unit_missing_count",
+        "same"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.limits.identify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "completeness",
+        "limitations",
+        "unsupported_conditions",
+        "valid_domains"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F13",
+      "capability": "method.experience.record_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "conditions",
+        "created_at",
+        "epistemic_status",
+        "id",
+        "input_hash",
+        "method_id",
+        "provenance_ids",
+        "result",
+        "status"
+      ],
+      "result_status": "experience_candidate"
+    },
+    {
+      "family": "F13",
+      "capability": "method.experience.retrieve_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "experiences"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.direct.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "complete",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations",
+        "unreachable_goal"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.indirect.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "complete",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.inverse.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "complete",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations",
+        "unreachable_goal"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.transversal.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "alternatives",
+        "complete",
+        "intermediate_kinds_enforced",
+        "intermediate_kinds_requested",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations",
+        "unreachable_goal"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.multidomain.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "complete",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.conditional.filter_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "filtered_count",
+        "paths"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.alternatives.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "alternatives",
+        "complete",
+        "network_access_performed",
+        "nodes",
+        "path_type",
+        "relations",
+        "unreachable_goal"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.dependencies.missing_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "complete",
+        "missing_ids"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.constraints.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_only",
+        "missing_terms",
+        "permission_or_optimality_inferred",
+        "right_only",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.cost.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_only",
+        "missing_terms",
+        "permission_or_optimality_inferred",
+        "right_only",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.qualify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "checks",
+        "qualification"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.history.reuse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "network_access_performed",
+        "paths"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.resume_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "completed_steps",
+        "history_preserved",
+        "path_id",
+        "remaining_steps",
+        "resumed_at"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F14",
+      "capability": "path.result.associate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "created_at",
+        "id",
+        "path_id",
+        "provenance_ids",
+        "status",
+        "target_ids",
+        "target_kind"
+      ],
+      "result_status": "association_candidate"
+    },
+    {
+      "family": "F14",
+      "capability": "path.knowledge.associate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "created_at",
+        "id",
+        "path_id",
+        "provenance_ids",
+        "status",
+        "target_ids",
+        "target_kind"
+      ],
+      "result_status": "association_candidate"
+    },
+    {
+      "family": "F14",
+      "capability": "path.method.associate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "created_at",
+        "id",
+        "path_id",
+        "provenance_ids",
+        "status",
+        "target_ids",
+        "target_kind"
+      ],
+      "result_status": "association_candidate"
+    },
+    {
+      "family": "F14",
+      "capability": "path.representation.associate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "created_at",
+        "id",
+        "path_id",
+        "provenance_ids",
+        "status",
+        "target_ids",
+        "target_kind"
+      ],
+      "result_status": "association_candidate"
+    },
+    {
+      "family": "F14",
+      "capability": "path.compose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "access_permission_inferred",
+        "compatible_endpoints",
+        "complete",
+        "nodes",
+        "open_endpoints",
+        "segments"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.equation.parse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left",
+        "residual",
+        "right",
+        "source_code_executed",
+        "symbols"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.system.solve_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "complete_for_declared_system",
+        "scientific_validity",
+        "solutions"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.domain.check_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "conditions_reviewed",
+        "declared_symbols",
+        "domain_proof",
+        "free_symbols",
+        "undeclared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.conditions.initial.validate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "checks",
+        "domain_sufficiency_proven",
+        "valid"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.conditions.boundary.validate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "checks",
+        "domain_sufficiency_proven",
+        "valid"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.units.validate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatible",
+        "dimensions",
+        "units"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.units.convert_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "measurements",
+        "values_fabricated"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.interval.propagate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "interval",
+        "operator",
+        "uncertainty_model"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.uncertainty.propagate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "assumption",
+        "covariance_used",
+        "nominal_value",
+        "standard_uncertainty"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.statistics.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_count",
+        "mean_absolute_difference",
+        "mean_difference",
+        "median_difference",
+        "metric",
+        "right_count",
+        "unit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.distributions.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_count",
+        "mean_absolute_difference",
+        "mean_difference",
+        "median_difference",
+        "metric",
+        "right_count",
+        "unit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.interpolate.methods_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "extrapolated",
+        "method",
+        "x",
+        "y"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.approximate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "order",
+        "polynomial",
+        "remainder_bound",
+        "value"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.solve.bisect_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "converged",
+        "iterations",
+        "method",
+        "residual",
+        "root"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.error.estimate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "absolute_error",
+        "reference_zero",
+        "relative_error",
+        "unit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.convergence.assess_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "convergence_proven",
+        "iterates",
+        "monotone_decrease",
+        "successive_differences",
+        "within_tolerance"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.sensitivity.analyze_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "baseline",
+        "causal_effect_inferred",
+        "method",
+        "perturbations"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.residuals.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "comparison_kind",
+        "mean_absolute_error",
+        "mean_residual",
+        "model_validation",
+        "paired",
+        "residuals",
+        "unit",
+        "unpaired_count"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.models.compare.deep_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "comparison_kind",
+        "mean_absolute_error",
+        "mean_residual",
+        "model_validation",
+        "paired",
+        "residuals",
+        "unit",
+        "unpaired_count"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.observations.compatible_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatibility_only_not_validation",
+        "compatible_ids",
+        "criteria",
+        "rejected_ids"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.observations.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "observations",
+        "searched_count",
+        "sort"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.measurements.aggregate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "maximum",
+        "mean",
+        "minimum",
+        "rejected_ids",
+        "unit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.calculation.record_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "created_at",
+        "epistemic_status",
+        "id",
+        "inputs",
+        "observation",
+        "operation",
+        "provenance_ids",
+        "result",
+        "simulation",
+        "unit"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F15",
+      "capability": "science.simulation.classify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "classification",
+        "classification_is_validation",
+        "declared_type_accepted",
+        "source_or_model_id"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.assertions.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "contradiction",
+        "differences",
+        "epistemic_status",
+        "relation"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.definitions.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference",
+        "equal",
+        "left",
+        "right",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.properties.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference",
+        "equal",
+        "left",
+        "right",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.models.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "common_fields",
+        "equivalence_inferred",
+        "field_differences"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.representations.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "common_fields",
+        "equivalence_inferred",
+        "field_differences"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.conditions.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference",
+        "equal",
+        "left",
+        "right",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.contradictions.classify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "automatic_resolution",
+        "differing_fields",
+        "status"
+      ],
+      "result_status": "contextual_difference"
+    },
+    {
+      "family": "F16",
+      "capability": "revision.temporal.check_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "comparable",
+        "ordering_inferred",
+        "status"
+      ],
+      "result_status": "COMPATIBLE_REFERENCE"
+    },
+    {
+      "family": "F16",
+      "capability": "revision.dimension.check_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatible",
+        "conversion_performed",
+        "status"
+      ],
+      "result_status": "DIMENSIONALLY_COMPATIBLE"
+    },
+    {
+      "family": "F16",
+      "capability": "revision.sources.independence_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "declared_independent_group_count",
+        "derived_sources_flagged",
+        "groups",
+        "independence_proven"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.dependencies.trace_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cycles",
+        "dependencies",
+        "world_cycle_equals_epistemic_cycle"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.derived_sources.find_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "declared_independent_group_count",
+        "derived_sources_flagged",
+        "groups",
+        "independence_proven"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.hypotheses.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference",
+        "equal",
+        "left",
+        "right",
+        "shared"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.objections.collect_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "objections"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.candidate.propose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "applied",
+        "created_at",
+        "evidence_ids",
+        "id",
+        "kx108_authority",
+        "rationale",
+        "replacement",
+        "status",
+        "target_id"
+      ],
+      "result_status": "candidate"
+    },
+    {
+      "family": "F16",
+      "capability": "revision.impact.identify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "reachable_candidate_ids",
+        "rebuild_plan",
+        "target_id",
+        "traversed_edges"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.representations.rebuild_plan_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "reachable_candidate_ids",
+        "rebuild_plan",
+        "target_id",
+        "traversed_edges"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F16",
+      "capability": "revision.cycles.classify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cycles",
+        "dependencies",
+        "world_cycle_equals_epistemic_cycle"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.canonical.identify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "exact_duplicate_groups",
+        "exact_identity_basis",
+        "record_count",
+        "variants_merged"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.variants.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "identity_merge_performed",
+        "lineage_basis",
+        "unlinked_records_excluded",
+        "variant_comparisons"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.reference.create_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "content_sha256",
+        "found",
+        "record_id",
+        "reference",
+        "snapshot_embedded",
+        "version"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.subgraph.reconstruct_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "edges",
+        "found_count",
+        "nodes",
+        "reconstruction_basis",
+        "requested_count"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.relations.reconstruct_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "edges",
+        "reconstruction_basis",
+        "requested_ids"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.dependencies.reconstruct_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "dependencies",
+        "missing_ids"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.summary.reuse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "inputs_found",
+        "inputs_requested",
+        "record"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.method.reuse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "experiences",
+        "record"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.path.reuse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "record",
+        "relations"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.representation.reuse_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "losses",
+        "reconstruction_basis",
+        "record"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.semantic.condense_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "exceptions_preserved",
+        "groups",
+        "source_records_deleted"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.summary.multigranular_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "input_payloads_preserved",
+        "levels",
+        "summary_text_generated"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.loss.report_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "omitted_fields",
+        "reconstruction_from_summary_complete",
+        "source_fields",
+        "summary_fields"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.reconstruction.compare_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "difference_fields",
+        "equal",
+        "reconstructed_hash",
+        "snapshot_fallback_used",
+        "source_hash"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.persisted.retrieve_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "found",
+        "persistent_store",
+        "record"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.temporary.classify_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "classification_basis",
+        "expiry",
+        "lifecycle",
+        "record_id",
+        "temporary"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.temporary.expire.plan_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "delete_performed",
+        "expiry_candidates",
+        "reconstruction_proof_required"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F17",
+      "capability": "memory.identity.resolve_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "resolutions"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.search.unified_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "results",
+        "runtime"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.concept.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.relations.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count_limit",
+        "relations"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.science.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.timeline.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.geography.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.methods.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.multidimensional.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "kind",
+        "missing_geometry_or_fields_not_invented",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.provenance.consult_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.subgraph.export_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "edges",
+        "found_count",
+        "nodes",
+        "reconstruction_basis",
+        "requested_count"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.model.export_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "assumptions",
+        "limits",
+        "model",
+        "variables"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.representation.export_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "losses",
+        "reconstruction_basis",
+        "record"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.method.contract.export_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "conditions",
+        "inputs",
+        "method",
+        "outputs",
+        "requirements"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.capabilities.discover_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "capabilities",
+        "total_registered"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.contracts.compatible_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatible",
+        "shared_types",
+        "type_check",
+        "unmatched_inputs"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "F18",
+      "capability": "api.composition.resume_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "record",
+        "replay_requires_explicit_confirmation",
+        "status",
+        "steps"
+      ],
+      "result_status": "RESUMABLE_CANDIDATE"
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.knowledge.extract_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "candidate_statements",
+        "extraction_method",
+        "understanding_or_verification_claimed"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.phenomenon.decompose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "components",
+        "extracted_from_source",
+        "interactions",
+        "phenomenon_id",
+        "unresolved"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.relations.compose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "composable",
+        "composition_rule",
+        "path",
+        "predicates",
+        "transitive_fact_inferred"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.invariants.search_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "invariant_candidates",
+        "representation_count",
+        "verified_domain_invariants"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.scale.transform_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "factor",
+        "fields",
+        "losses",
+        "operation",
+        "records"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.reference.transform_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "invertible",
+        "points",
+        "source_reference",
+        "target_reference"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.fractal.navigate_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "direction",
+        "fabricated_edges",
+        "node_id",
+        "related_ids",
+        "source"
+      ],
+      "result_status": null
+    },
+    {
+      "family": "CROSS",
+      "capability": "cross.synthesis.compose_v035",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "claims",
+        "created_at",
+        "epistemic_status",
+        "id",
+        "kinds",
+        "missing_ids",
+        "record_count",
+        "source_ids"
+      ],
+      "result_status": null
+    }
+  ],
+  "fixture_kind": "synthetic",
+  "source_acquisition_performed": false
+}

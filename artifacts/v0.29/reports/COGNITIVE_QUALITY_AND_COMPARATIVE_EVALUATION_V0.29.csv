@@ -1,0 +1,23 @@
+case_id,input_or_scope,evaluation_type,status,justification
+F01,Question: relations linking condensation and water cycle,Internal structured review,PARTIAL,Two candidate edges and candidate composition returned; source/provenance retained; no physical mechanism; no independent validation.
+G2?G3,Source-linked fluid-flow candidate,Deterministic structural check,PASS_IN_SCOPE,Candidate structure and descriptive transition emitted; endpoint states unestablished; not simulation or scientific validation.
+MATH-1,Differentiate x^3+2x,Deterministic symbolic verification,PASS_IN_SCOPE,Result 3*x**2+2 checked; problem reintegration true; no empirical applicability claim.
+MATH-2,Differentiate exp(sin(x)),Deterministic symbolic verification,PASS_IN_SCOPE,Result exp(sin(x))*cos(x) checked and reintegrated.
+MATH-3,Differentiate x^2/exp(x),Deterministic symbolic verification,PASS_IN_SCOPE,Result -x**2*exp(-x)+2*x*exp(-x) checked and reintegrated.
+MATH-4,Differentiate sin(x)*exp(x),Deterministic symbolic verification,PASS_IN_SCOPE,Result exp(x)*sin(x)+exp(x)*cos(x) checked and reintegrated.
+MEM-ABLATION,F01 with/without memory contribution,Internal controlled comparison,NO_EFFECT_ESTABLISHED,Same path; no contribution rows; no decision/result change; quality improvement not established.
+ACQ-SYMPY,Acquire calculus tutorial,Acquisition trace inspection,PARTIAL,0 characters processed; 0 propositions/assertions; placeholder knowledge only; correctly reconciled to PARTIAL.
+TEST-SUITE,Full isolated Python suite,Automated test suite,PASS,"204 passed, 1 skipped; not evidence of scientific competence."
+continuation_case,input_or_question,observed_output,evaluation_type,status,limitations
+exact_arithmetic,0.1 + 1/5,3/10,deterministic restricted AST arithmetic,VERIFIED_IN_SCOPE,Exact arithmetic only; no scientific applicability established
+procedure_replay,0.25 + 3/8,5/8; reintegrated into v029-problem-exact-arithmetic-005,deterministic replay and problem linkage,REUSED,Allowlisted arithmetic procedure; does not establish general scientific learning
+point_cloud_answer,Difference in temperature_2m between two persisted Open-Meteo point records,+0.3 ?C; temporal order and causality not established,deterministic record comparison plus internal answer review,PARTIAL,Provider reanalysis estimates; missing G2 explanatory endpoint
+F01_memory_ablation,What relations link condensation and the water cycle?,Same two candidate relations with and without memory; no contribution extracted,controlled internal ablation,NO_IMPROVEMENT_ESTABLISHED,Candidate structural path only; no scientific truth validation
+acquisition,SymPy calculus tutorial,0 characters understood,campaign trace review,PARTIAL,No scientific comprehension credit
+V029-ANTI-EXECUTORS-6,Six registered reroute operations with explicit applicability contracts,focused functional tests,TESTED_PASS,"Method, dimension, granularity, scale, angle and reference-frame operations ran through UWG allowlisted/canonical consumers; absent preconditions refuse execution."
+V029-BRODY-POLICY-AUTO,Repeated persisted exploration with standing caller-supplied Brody action order,focused functional test,TESTED_PASS,First admissible operation was selected and executed without per-event manual alternative selection; UWG does not authenticate declared Brody authority.
+V029-OPENSTAX-ACQUISITION,OpenStax University Physics Vol 1 section 14.1,source comprehension execution,CANDIDATE-COMPREHENSION,"24,238 transient characters produced 20 semantic propositions, 71 assertions, 46 knowledge records and four summaries; no independent scientific validation."
+V029-OPENMETEO-DATA,Paris 2026-11-29 through 2026-12-01 archive response,quantitative data acquisition,PERSISTED-REANALYSIS,72 source-linked hourly estimates and 72 point records persisted; provider reanalysis is not a direct instrument measurement.
+V029-SUMMARY-RESTART,Same pressure-at-depth question after runtime restart,consumer persistence test,TESTED_PASS-PARTIAL-ANSWER,Five source-linked summary candidates reached the answer composer; answer remains PARTIAL and scientific validation is not assessed.
+V029-GLOBAL-REGRESSION,Complete current UWG test suite,pytest regression,226-PASSED-1-SKIPPED,Final regression after construction; XML: artifacts/v0.29/pytest-final.xml.
+V029-FOCUSED-CAMPAIGNS,Eleven focused functional suites,pytest functional campaigns,107-PASSED,Includes Anti-Ouroboros executors acquisition same-problem resume and native consumers.

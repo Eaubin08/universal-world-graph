@@ -1,0 +1,176 @@
+{
+  "campaign_executions": [
+    {
+      "operation": "math.differentiate",
+      "status": "executed_and_result_checked",
+      "result": {
+        "expression": "x**3 + 2*x",
+        "variable": "x",
+        "result": "3*x**2 + 2",
+        "verified": true
+      },
+      "execution_id": "c7663bdb-9774-531a-bb2d-fa3c87eedf51",
+      "external_instructions_executed": false
+    },
+    {
+      "operation": "units.convert",
+      "status": "executed_and_result_checked",
+      "result": {
+        "value": 25.0,
+        "from_unit": "degC",
+        "converted_value": 298.15,
+        "to_unit": "kelvin",
+        "dimensionality": "[temperature]",
+        "verified": true
+      },
+      "execution_id": "8da1e7fb-9cbb-5a75-8218-e276753abfc4",
+      "external_instructions_executed": false
+    },
+    {
+      "operation": "statistics.describe",
+      "status": "executed_and_result_checked",
+      "result": {
+        "count": 4,
+        "mean": 2.6,
+        "median": 2.5999999999999996,
+        "variance_population": 1.0,
+        "min": 1.2,
+        "max": 4.0,
+        "verified": true
+      },
+      "execution_id": "929ce027-d87a-566d-8623-ec531093b91e",
+      "external_instructions_executed": false
+    },
+    {
+      "operation": "geometry.distance",
+      "status": "executed_and_result_checked",
+      "result": {
+        "distance": 5.0,
+        "dimension": 2,
+        "metric": "euclidean",
+        "verified": true
+      },
+      "execution_id": "b7466876-b911-52b2-a1eb-1959612aca5b",
+      "external_instructions_executed": false
+    }
+  ],
+  "persisted_execution_records": [
+    {
+      "context": {
+        "created_at": "2026-12-02T09:43:07.666916+00:00",
+        "epistemic_status": "computed"
+      },
+      "id": "b7466876-b911-52b2-a1eb-1959612aca5b",
+      "label": "Executed geometry.distance",
+      "payload": {
+        "conditions": [],
+        "inputs": {
+          "left": [
+            0,
+            0
+          ],
+          "right": [
+            3,
+            4
+          ]
+        },
+        "instructions_from_source_executed": false,
+        "operation": "geometry.distance",
+        "result": {
+          "dimension": 2,
+          "distance": 5.0,
+          "metric": "euclidean",
+          "verified": true
+        },
+        "status": "executed_and_result_checked"
+      },
+      "record_type": "method_execution"
+    },
+    {
+      "context": {
+        "created_at": "2026-12-02T09:43:07.665780+00:00",
+        "epistemic_status": "computed"
+      },
+      "id": "929ce027-d87a-566d-8623-ec531093b91e",
+      "label": "Executed statistics.describe",
+      "payload": {
+        "conditions": [],
+        "inputs": {
+          "values": [
+            1.2,
+            2.4,
+            2.8,
+            4.0
+          ]
+        },
+        "instructions_from_source_executed": false,
+        "operation": "statistics.describe",
+        "result": {
+          "count": 4,
+          "max": 4.0,
+          "mean": 2.6,
+          "median": 2.5999999999999996,
+          "min": 1.2,
+          "variance_population": 1.0,
+          "verified": true
+        },
+        "status": "executed_and_result_checked"
+      },
+      "record_type": "method_execution"
+    },
+    {
+      "context": {
+        "created_at": "2026-12-02T09:43:07.664085+00:00",
+        "epistemic_status": "computed"
+      },
+      "id": "8da1e7fb-9cbb-5a75-8218-e276753abfc4",
+      "label": "Executed units.convert",
+      "payload": {
+        "conditions": [],
+        "inputs": {
+          "from_unit": "degC",
+          "to_unit": "kelvin",
+          "value": 25
+        },
+        "instructions_from_source_executed": false,
+        "operation": "units.convert",
+        "result": {
+          "converted_value": 298.15,
+          "dimensionality": "[temperature]",
+          "from_unit": "degC",
+          "to_unit": "kelvin",
+          "value": 25.0,
+          "verified": true
+        },
+        "status": "executed_and_result_checked"
+      },
+      "record_type": "method_execution"
+    },
+    {
+      "context": {
+        "created_at": "2026-12-02T09:43:07.328220+00:00",
+        "epistemic_status": "computed"
+      },
+      "id": "c7663bdb-9774-531a-bb2d-fa3c87eedf51",
+      "label": "Executed math.differentiate",
+      "payload": {
+        "conditions": [],
+        "inputs": {
+          "expression": "x**3 + 2*x",
+          "variable": "x"
+        },
+        "instructions_from_source_executed": false,
+        "operation": "math.differentiate",
+        "result": {
+          "expression": "x**3 + 2*x",
+          "result": "3*x**2 + 2",
+          "variable": "x",
+          "verified": true
+        },
+        "status": "executed_and_result_checked"
+      },
+      "record_type": "method_execution"
+    }
+  ],
+  "external_instructions_executed": false
+}

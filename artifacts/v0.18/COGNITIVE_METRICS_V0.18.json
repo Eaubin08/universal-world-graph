@@ -1,0 +1,40 @@
+{
+  "language_fixture_runs": [
+    {
+      "language": "en",
+      "fixture_only": true,
+      "status": "composed",
+      "proposition_count": 1,
+      "stored_frame_count": 5,
+      "parse_comparison": {
+        "spacy_clause_count": 2,
+        "donor_frame_count": 1,
+        "candidate_count": 1,
+        "disagreements": []
+      },
+      "runtime_seconds": 7.9021,
+      "source_id": "controlled-en"
+    },
+    {
+      "language": "fr",
+      "fixture_only": true,
+      "status": "composed",
+      "proposition_count": 2,
+      "stored_frame_count": 5,
+      "parse_comparison": {
+        "spacy_clause_count": 1,
+        "donor_frame_count": 1,
+        "candidate_count": 2,
+        "disagreements": []
+      },
+      "runtime_seconds": 1.6934,
+      "source_id": "controlled-fr"
+    }
+  ],
+  "native_syntax_structures_generalized_in_new_evaluation": 0,
+  "method_experiences_recorded_in_runtime_trace": 2,
+  "method_plan_runs": 1,
+  "source_free_question_answer_evaluation": "NOT_RUN",
+  "summary_human_fidelity_evaluation": "NOT_RUN",
+  "comprehension_claim": "candidate semantic composition exercised; broad comprehension not established"
+}

@@ -1,0 +1,1514 @@
+{
+  "structures": [
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "6bb6acad-c898-5391-95b7-010b58b1aee9"
+        ]
+      },
+      "id": "cf7e45d2-08a4-5f18-b9cd-558dcdbc88c0",
+      "label": "Observed clause structure: en/flows_through",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:204:sentence:238",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "flows_through",
+            "proposition_id": "f23824bf-41f7-55f8-9394-8249f98e2532",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "1bdf5b10a1cd862e232173bd5377d13d3b6535abcd0578e84b0414b4edc4b29f",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "flows_through",
+        "relation_type": "functional",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "6bb6acad-c898-5391-95b7-010b58b1aee9"
+        ]
+      },
+      "id": "26596adb-a04c-55dc-bb4a-c48b7e6b37d9",
+      "label": "Observed clause structure: en/caused_by",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:161:sentence:177",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "caused_by",
+            "proposition_id": "a94725f5-23e4-596b-98db-3e67aff297cd",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "10127c8d4bfa2fa90492c929f39d25d39b1e37ff600777d971f60de3d8b72503",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "caused_by",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "6bb6acad-c898-5391-95b7-010b58b1aee9"
+        ]
+      },
+      "id": "64823063-c22a-52cf-9aff-a38bf0a3f2f0",
+      "label": "Observed clause structure: en/means",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:58:sentence:92",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "means",
+            "proposition_id": "fd59e227-db52-5ca2-a903-2794f14256ba",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "5715ad537663feab829d8c0f7907b2458bfcdf119114226d0788717a22444bfe",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:200:sentence:225",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "means",
+            "proposition_id": "a40af3f9-804d-5333-8930-e9331d4b9bde",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "1d14272736c7162d11887de1405400c70558888932c77e42097de3a4a34aad71",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "means",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "6bb6acad-c898-5391-95b7-010b58b1aee9"
+        ]
+      },
+      "id": "636d7044-33bb-5031-acb0-1b371a27d1e7",
+      "label": "Observed clause structure: en/is_characterized_by",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:25:sentence:20",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_characterized_by",
+            "proposition_id": "3dc7eaca-2308-5238-8929-d314ab139106",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "afdc7a2faef7bd668131e86fef657c74b8eba58bd06581750c3a5ae08dda2841",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:25:sentence:21",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_characterized_by",
+            "proposition_id": "3a6a3948-7a5f-548d-820b-cdcd0c7704da",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "ffe0e14c38cc00b8be1478318bdd24f48f280b03d50617b7a58bbde44e738f83",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_characterized_by",
+        "relation_type": "property",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "6bb6acad-c898-5391-95b7-010b58b1aee9",
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "ddbee2d4-1f3d-535f-906d-aee9b7c428aa",
+      "label": "Observed clause structure: en/causes",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [
+              {
+                "kind": "measurement_context_candidate",
+                "scope": "whole_clause",
+                "text": "some cases"
+              }
+            ],
+            "locator": "line:32:sentence:19",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "ee936c3e-7167-580e-9710-ca54bbb84266",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "221d0257ee76aff0863615f74485a3d42f07481c06ab955b1381ee1c1e25a5d4",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:27:sentence:36",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "ac3192f3-47b5-5b11-b861-a44f11a25dbd",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "6e6f9f8fb5793f648bcfacf9362b37917e0afb5c62aa0927a450f175a811b360",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:28:sentence:41",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "340ef29f-025d-5351-a5d7-fd2b42abd921",
+            "source_id": "6bb6acad-c898-5391-95b7-010b58b1aee9",
+            "source_sentence_sha256": "11a7eddcb6498be27085ae10e812e23926dccf66c52f80d20941271a08cdd33b",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 3,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "causes",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "a58e4734-ea68-5eb1-aa1a-8a0b62789de0",
+      "label": "Observed clause structure: en/is_defined_by",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:396:sentence:215",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_by",
+            "proposition_id": "e3a06324-9d54-5ada-bba5-ef15f4426cf5",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "cf7e1eefcc521563b465091bc36874cff2973c06328e1a74c6f0fdef71bfa6a5",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:396:sentence:216",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_by",
+            "proposition_id": "64a76f02-5f36-5496-9cf9-8a1b3b082901",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "f5a76a918b7fa69d6fabc2a76af3d127414c22ed0bf530f0257b3fa49a7e5195",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:396:sentence:215",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_by",
+            "proposition_id": "796dd28d-af3d-5890-8dad-0c04e2f47de5",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "cf7e1eefcc521563b465091bc36874cff2973c06328e1a74c6f0fdef71bfa6a5",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:396:sentence:216",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_by",
+            "proposition_id": "5c29e958-5556-5b3b-8b03-36a82c6a804b",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "f5a76a918b7fa69d6fabc2a76af3d127414c22ed0bf530f0257b3fa49a7e5195",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 4,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_defined_by",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "a0415a3a-e781-5c12-8627-2aea1a0d8680",
+      "label": "Observed clause structure: en/causes",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:342:sentence:169",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "a749e985-4af3-5bec-a3f7-f9181027e53c",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "7733cd990444d338b0e2d498101a077f15ab3f9f6278f2fc4dc7ceaa96a576f8",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:342:sentence:169",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "709f8f0c-e4fe-5b8a-9335-cf8ff68534db",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "7733cd990444d338b0e2d498101a077f15ab3f9f6278f2fc4dc7ceaa96a576f8",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "causes",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "c0e97c96-8146-5848-b34f-452f697ae753",
+      "label": "Observed clause structure: en/expressed_in",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:183:sentence:58",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "7c39f24a-b80e-50a3-9a3f-d8ed18db5436",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "b45e1d87a8e251fd3c318d065d080bfed0b3e42a63f0a638a00e06d06c53a8c2",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:402:sentence:225",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "f54a28dc-3e26-5806-9902-a2e5e2400808",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "643462c30f15134ab2a41e19bfdec7f9d1aca8e5059b0f23632af02c959fee37",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:408:sentence:229",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "8868cd37-0d88-5cb2-8de5-7e0d638af4f8",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "90adf0550cf19440ffc27bf3f89cd6843b86e3440ddbcda05cc022f47a98badd",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:183:sentence:58",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "f052e95a-d3ad-57b8-ac60-6f72afd1f88f",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "b45e1d87a8e251fd3c318d065d080bfed0b3e42a63f0a638a00e06d06c53a8c2",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:402:sentence:225",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "b7ab9ddb-2812-59ab-be1b-c65db6ea1ce6",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "643462c30f15134ab2a41e19bfdec7f9d1aca8e5059b0f23632af02c959fee37",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:408:sentence:229",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "expressed_in",
+            "proposition_id": "2c4bff6c-739d-5ea0-a812-efdd98e20971",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "90adf0550cf19440ffc27bf3f89cd6843b86e3440ddbcda05cc022f47a98badd",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 6,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "expressed_in",
+        "relation_type": "unit",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "b426fe95-0b85-5e13-8c85-e38858bd1508",
+      "label": "Observed clause structure: en/denotes",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:175:sentence:47",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "denotes",
+            "proposition_id": "cb30593d-ddd9-570a-901b-441a5de851bd",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "a182b16554951d9617b11cbaabdcba877e353ac22547c9b6d0af4e19ca0fbff8",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:175:sentence:47",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "denotes",
+            "proposition_id": "a19345ef-2f3b-5d8d-a81d-6e0a697dc49f",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "a182b16554951d9617b11cbaabdcba877e353ac22547c9b6d0af4e19ca0fbff8",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "denotes",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "86740512-8375-548d-9b7d-54bcb6a327d5",
+      "label": "Observed clause structure: en/is_a",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:161:sentence:34",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "b6f33247-f34f-580a-804a-7993041d9d14",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "c3aff414b999c2942aaf35dbe4db56809bebb152b650c9a62db0ca33b2bda5a8",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:179:sentence:52",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "2b26b3de-0504-578b-b2a1-6d6ff23f9713",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "b8f030b7966357f7fc71d22e147710a912b41decc3036dfeb57a3f5d86d54703",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:203:sentence:77",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "6309b45a-57e2-5c38-a49d-d0d6b48f5179",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "aa0b1eed1e3aeba6f19f4f4ee88cbb7f996127e44e2fecd39994331b2ccc20cb",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:161:sentence:34",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "07e598de-975a-5792-bd8b-7a819c0aa013",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "c3aff414b999c2942aaf35dbe4db56809bebb152b650c9a62db0ca33b2bda5a8",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:179:sentence:52",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "50c0a839-d7e3-532c-85d7-43fc292ba763",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "b8f030b7966357f7fc71d22e147710a912b41decc3036dfeb57a3f5d86d54703",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:203:sentence:77",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "b9e1cf4c-3193-5574-8ae6-2f03b1c003d4",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "aa0b1eed1e3aeba6f19f4f4ee88cbb7f996127e44e2fecd39994331b2ccc20cb",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 6,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_a",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "9123e50a-f0dd-5063-b9b1-c4ad2ed0ab88",
+      "label": "Observed clause structure: en/means",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:157:sentence:31",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "6c55a97b-e1a5-5fbf-83b4-eb3e27d7189f",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "0037bbd7c7f5efd3ca30df81e5ad3a6d8f06e87eaf7467c5de5d2ad886793a14",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:316:sentence:148",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "409d5269-5a44-562d-99d4-d11073f4f304",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "a02d59d29d562371dce2d3378d2ac94af4da767de4879877879693b8792fe86e",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:458:sentence:275",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "4a248d61-41af-539d-945a-1cab5bac6780",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "7cfec2a0a8e4989f1c0ca1fea69e0a5914c66895279fc66141fa5e2a5d378d7c",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:157:sentence:31",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "f51b705e-a18a-5608-9828-c2fe063b8693",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "0037bbd7c7f5efd3ca30df81e5ad3a6d8f06e87eaf7467c5de5d2ad886793a14",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:316:sentence:148",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "8cad4769-efa7-5e61-884d-488752fdea19",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "a02d59d29d562371dce2d3378d2ac94af4da767de4879877879693b8792fe86e",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:458:sentence:275",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "means",
+            "proposition_id": "fa3a8c39-56da-5648-9538-dbf9ac3db192",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "7cfec2a0a8e4989f1c0ca1fea69e0a5914c66895279fc66141fa5e2a5d378d7c",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 6,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "means",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "metrology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+          "ee5b98ed-f8b3-5dea-9048-1db383aa1025"
+        ]
+      },
+      "id": "88877f7e-ef05-505b-a929-f7c9ceccb2bd",
+      "label": "Observed clause structure: en/consists_of",
+      "payload": {
+        "domain": "metrology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:155:sentence:28",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "consists_of",
+            "proposition_id": "c82cc01d-c19f-5648-a6f0-7e641e06d34c",
+            "source_id": "ee5b98ed-f8b3-5dea-9048-1db383aa1025",
+            "source_sentence_sha256": "892078796713517e2d926c4eb9b8db4e7246c7c65f061475eebf1497344c4373",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:155:sentence:28",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "consists_of",
+            "proposition_id": "4480f9d4-ff45-51d7-8ac0-624e1425227c",
+            "source_id": "18d6aa7d-95e7-5116-bc6b-90d5681ad3d3",
+            "source_sentence_sha256": "892078796713517e2d926c4eb9b8db4e7246c7c65f061475eebf1497344c4373",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "consists_of",
+        "relation_type": "composition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "3905c25e-2e09-5187-a4ca-1e22d902707b",
+      "label": "Observed clause structure: en/results_in",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:146:sentence:206",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "results_in",
+            "proposition_id": "160ef098-bfbc-5610-b2ac-db167bf486f0",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "f010e5787ba1420186abb19be1d63b53d0154e3ac187e0dcb92c4a63b87ca90a",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:146:sentence:207",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "results_in",
+            "proposition_id": "cceaf018-f4e6-5b03-97a8-e5ffed5422a0",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "16e508ac58d785aa53bee0cb9bbfe4cb282f595e806d4ec82c1946638ed0eb8d",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 2,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "results_in",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "983bc7b6-1e0b-5334-9777-bb5dce86778e",
+      "label": "Observed clause structure: en/exhibits",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:93:sentence:158",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "exhibits",
+            "proposition_id": "acdc0a0f-cbd1-5ff5-8572-07c76cc383d4",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "9ab97a73d3dd0f8f5377a4df307e6d1d91cab0511322d03c65d74c61cfe46e68",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "exhibits",
+        "relation_type": "descriptive",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "469ce14e-4f46-5fa1-86ae-4b62dce70408",
+      "label": "Observed clause structure: en/acts_on",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:65:sentence:125",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "acts_on",
+            "proposition_id": "deff50ce-ed92-5091-9ca2-c8ab697db8a0",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "2c4c2eadea3f1aff2f584b6609755cee348a9e079165bc8a2daddf78098b264b",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "acts_on",
+        "relation_type": "functional",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "04ec6414-369d-595c-91c5-06d034878f0e",
+      "label": "Observed clause structure: en/depends_on",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:59:sentence:105",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "depends_on",
+            "proposition_id": "f18969e5-e702-5e24-8d9e-1573c18f5ab6",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "9044b3284b50cd8b74af17af7cbaae517dfa1a359ddf6310ff91d912b2d1bcf3",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "depends_on",
+        "relation_type": "dependence",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "e847ff2c-b25b-5557-a356-97018fe9d4fc",
+      "label": "Observed clause structure: en/refers_to",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:44:sentence:79",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "refers_to",
+            "proposition_id": "dd29d98e-50cc-555f-8f84-392d42bd204f",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "9ec956eb28df52055dc5b7d4d8cdbf99dd55d6e98f9cd77075baa83c85240ad6",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "refers_to",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "06507474-8682-54b8-8e72-069360221b64",
+      "label": "Observed clause structure: en/is_a",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:38:sentence:72",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "23d0229a-7baf-5502-a6b1-ba62430cc256",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "71f4e99ce773d07808785b5d9f17da67b0442258c52af69bfe06f76ee9733272",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:57:sentence:103",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "c2d672f3-d86e-5e3d-8f25-bad05b22cf6b",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "aa37a3255a5628bd2d878b901a582166b16b70e3e358eb7cb368ddf2d5afc662",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:57:sentence:104",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "c1cbdf47-c2b3-5518-af0b-1c9a1a81c571",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "2099065394c9191919941f116259fd7ac24eadf1094bcf294d1bc610e2f338cf",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:84:sentence:146",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "8401515b-43c6-5706-851f-5ecc5a8840dc",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "568a557dc60d6f7c920b1ad258eeb5c1822accf1dcc1a0e4f33f1fab6839648a",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:116:sentence:176",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "9ba49003-4871-568d-b493-653c5211bf4a",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "06dcea0479c8f79645fcdb8e32c80e951028cdcce99cec4b95f44ebd0c990ac7",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:126:sentence:186",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "is_a",
+            "proposition_id": "05381bdf-1232-59d2-9001-079546e0d479",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "62a514d1ae123e0dc86e748d08e0f8956354749f7ec1166c78a49b25e4547c97",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:138:sentence:193",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "is_a",
+            "proposition_id": "ae3e4586-b0e6-58c5-9ac1-6b3bece4286e",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "058b4b72590aa16ee53e33fe46274cd8b300f49f009b604c588af9b8f8cc76fc",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 7,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_a",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "475da8c6-47c6-53fe-91a0-0cbe1c2d5e09",
+      "label": "Observed clause structure: en/leads_to",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:30:sentence:41",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "leads_to",
+            "proposition_id": "8e90cd99-2c96-584f-aa5f-f51f99e0c878",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "857d2ae38afb0f8e94c465cc17ce3bcb156cf9814b7a0621ec76ad8eaf825730",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:34:sentence:58",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "leads_to",
+            "proposition_id": "7de2b635-ac1c-5e13-91f4-a6bcbcac22d9",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "33a6cd5a1cef42609ae2e92e793eac65e75aaf1e2624e7ddd8e6779c9571808c",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:55:sentence:99",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "leads_to",
+            "proposition_id": "6d701e1f-e9f3-5365-a132-3c13388aa05a",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "973527a9de81e6b9373a43dadb91365986aad000148a225f6227eca3b08a3749",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:132:sentence:190",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "leads_to",
+            "proposition_id": "9d4509ad-06dc-5c2e-ba48-e95ccaf22b45",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "3e427672e848b941c85e5a60dfd496dd7a718c593a16a6a857e0070a57a3e608",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 4,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "leads_to",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "biology",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+        ]
+      },
+      "id": "643abe86-2c59-53f4-b51e-b55f9a90096c",
+      "label": "Observed clause structure: en/causes",
+      "payload": {
+        "domain": "biology",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:23:sentence:21",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "543002c9-2f12-51cf-84f4-399c72853e0d",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "60bb8811eef6f553c01942a02bc65137e1cb46b9bd6775fe4b5a67d769ef559e",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:53:sentence:90",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "causes",
+            "proposition_id": "2f2b4e32-aa77-5767-bb2f-4d425d932064",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "dd6724732fd8785eaecfab5af39f0eadb70dcbe0fe977736f862c76aed33d6e5",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:55:sentence:93",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "4a75cbcc-8c26-5702-a91c-096db79417ef",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "fa7a72b04062aca4950c8108fc05b5e403d9fc205cd8ca146e173a20c6b956dc",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:148:sentence:210",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "causes",
+            "proposition_id": "0ba7af30-411a-55bc-bf4c-94970f3061dc",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "source_sentence_sha256": "579f8579e5196bea144f8fe9c3895e772480a1d6a02c90f1209b609bbed58652",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 4,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "causes",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "9c6b3091-2547-5fb0-844d-46c373e1cdc3",
+      "label": "Observed clause structure: en/characterizes",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:263:sentence:379",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "characterizes",
+            "proposition_id": "444365af-015e-548b-bed2-4df1200f2468",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "b784faedb5228e2c2bae620541ea7337edea9f81b1e8d498f658b59942e97160",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "characterizes",
+        "relation_type": "property",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "8217657e-cf18-5af7-a1df-15f511dd5fd6",
+      "label": "Observed clause structure: en/proportional_to",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:233:sentence:344",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "proportional_to",
+            "proposition_id": "ea51768e-2452-59d6-9f69-510fd0e2fc21",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "7e64ad0716ba5394605c1b68d4522e3394dd47f04b48b021da706a9bddb248fd",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "proportional_to",
+        "relation_type": "quantitative",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "df325c68-de57-5afc-b346-6273606bc7c6",
+      "label": "Observed clause structure: en/varies_with",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:217:sentence:314",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "varies_with",
+            "proposition_id": "d6327610-dfdb-56fc-a843-df0c6b8e374b",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "16b8a335f09a0901b64d7f72a002382bc20af618fcc2d06f403fe8b4c04b7166",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "varies_with",
+        "relation_type": "quantitative",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "8c3e3457-728c-534a-a458-874c15043563",
+      "label": "Observed clause structure: en/increases_with",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:111:sentence:178",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "increases_with",
+            "proposition_id": "de7c045b-8051-5686-a629-da16ef7ca8cf",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "c84b974b451139f0e37c78d75b26b68f69f2192af74c37dda42e751aa5a155de",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "increases_with",
+        "relation_type": "quantitative",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "616619aa-82a0-515a-933f-3510721c9cd6",
+      "label": "Observed clause structure: en/is_defined_as",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:57:sentence:55",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_as",
+            "proposition_id": "97c0606e-a055-5a06-a26f-cd45fa4981e3",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "56311218532773d7330885fa79bd4ef8ca8d3c1237f001c8662b8b867c9fe26b",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:140:sentence:225",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_as",
+            "proposition_id": "24a86f91-c601-5bc7-aa6e-db07a0983860",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "9dc1451c7f21b79a5050066665862671c3bf00eb1a7674b7612250401d45b2e8",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:154:sentence:241",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_defined_as",
+            "proposition_id": "220885d5-f284-5cc1-b1d8-aaaec3c85480",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "509ef2d2b5b033d89aebf931becaae3b5861912b19fd6b3e2780a60c20961319",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 3,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_defined_as",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "260e0aa1-86c1-52d1-b165-f6602eb57fd0",
+      "label": "Observed clause structure: en/produces",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:32:sentence:21",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "produces",
+            "proposition_id": "1de534f3-758e-5a0f-8890-2a253ab1e7c9",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "4000a3794bf66880cc064e40262b11c3cc1cc5fe4e9127fb9136c77de66c0d14",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "observed_candidate",
+        "language": "en",
+        "observation_count": 1,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "produces",
+        "relation_type": "causal_candidate",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    },
+    {
+      "context": {
+        "domain": "physics",
+        "epistemic_status": "candidate",
+        "provenance_ids": [
+          "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+        ]
+      },
+      "id": "03a90042-cb9b-5b1e-91b0-2264a8c6e3fe",
+      "label": "Observed clause structure: en/is_a",
+      "payload": {
+        "domain": "physics",
+        "examples": [
+          {
+            "conditions": [],
+            "locator": "line:32:sentence:16",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "9e1ffc37-8397-586c-aa41-98e72c85b12f",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "55b1ff44cb1c4b01e34b1ffcafc2bd480a1e72f6e86678f3c8f49077fa08195c",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:53:sentence:53",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "a113ee1e-6bb4-5c2d-a20d-869c0e46deb0",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "e18ce30e31d6171bf391abc8a40a291af4c532f6e75688c823bb79d1fbf0dcb5",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:130:sentence:211",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "4ce86ab3-4081-57fc-b52d-2c1758c48768",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "d7b3e7c5ccd65960580fe57f03362443d2e2758fef025d57f992cfbe251b6504",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:130:sentence:214",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "35f48f58-abcf-5221-833b-9b5f9a3ac7ed",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "a37c3de28e0749def8a56ac39e196d667f0ce2a892e1a516360b518008f6bb84",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:140:sentence:223",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "f7834c6e-a76f-551a-978f-06b54b35a05f",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "764fddc29db93845644e599823da6505e1136d49244fe01d6e7f25cd7a17686a",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:142:sentence:235",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "6d666dd5-c4e3-58f6-a722-584669d4f2d1",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "474397fa1565099389a04da15d5b5a5d1fcb4d0809d28cd4f2f5c187c2ca843d",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:159:sentence:248",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "862a6482-da75-5c12-b1f4-07ec98ac2d33",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "66288c1d1bf57b9455d3d6669aef2a79c7e3c65d3d68c8c9d49f3c394df63833",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:159:sentence:249",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "9b66bfb7-d730-5773-89c7-5e1bf2e074ee",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "c98ab901f6e8800b2109a5f5c7dad85faa4e45d5b7065fa0aa9c7af7ddb009ed",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:197:sentence:296",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "5c4eacfc-08a4-5ae1-b547-463d38599fc8",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "1760b03699f7174ae1e050c9b83e0f4993eaa9651dcd383e7a5fe811496b0c5d",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:215:sentence:311",
+            "object_role": "right_argument",
+            "parse_status": "candidate",
+            "predicate": "is_a",
+            "proposition_id": "297445d2-04fb-5339-ae8d-6c9cd49c1d8e",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "0b25816bf37815cfdb9b636fa3105887612891ff7b0d2baa16654ee7af6219d3",
+            "subject_role": "left_argument"
+          },
+          {
+            "conditions": [],
+            "locator": "line:217:sentence:316",
+            "object_role": "right_argument",
+            "parse_status": "partially_resolved",
+            "predicate": "is_a",
+            "proposition_id": "bb4288ea-dd78-5d2c-8a24-b55a851b64fa",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "source_sentence_sha256": "d4b6c5b1df431624e40841862296f45e8bf615267a3ff1d3b551b813707cf5af",
+            "subject_role": "left_argument"
+          }
+        ],
+        "generalization_status": "repeated_candidate",
+        "language": "en",
+        "observation_count": 11,
+        "pattern_origin": "observed_from_v0.15_supported_parse",
+        "predicate": "is_a",
+        "relation_type": "definition",
+        "runtime_code_mutation": false,
+        "validated_for_unseen_forms": false
+      }
+    }
+  ],
+  "interpretation": "Observed finite-parser structures persisted with source-linked examples; not a generalized grammar."
+}

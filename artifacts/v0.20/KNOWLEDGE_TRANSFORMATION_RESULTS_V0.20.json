@@ -1,0 +1,37 @@
+{
+  "status": "transformed",
+  "transformation": {
+    "id": "0a12b398-ee83-5bf9-9b09-6ba09fd32deb",
+    "label": "realize transformation of 1febe604-b78c-512f-9007-1f297ac67f4f",
+    "payload": {
+      "source_record_id": "1febe604-b78c-512f-9007-1f297ac67f4f",
+      "target_representation": "natural_language_view",
+      "operation": "realize",
+      "result": {
+        "text": "The source states that even though the ground is an excellent mechanism for filtering out particulate matter, such as leaves, soil, and bugs, dissolved chemicals and gases can still occur in large enough concentrations in groundwater to causes problems.",
+        "proposition_id": "1febe604-b78c-512f-9007-1f297ac67f4f",
+        "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+        "conditions": [],
+        "epistemic_status": "asserted_in_source"
+      },
+      "conditions": [],
+      "information_lost": [],
+      "reversible": false
+    },
+    "context": {
+      "epistemic_status": "derived_representation",
+      "provenance_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ]
+    }
+  },
+  "result": {
+    "text": "The source states that even though the ground is an excellent mechanism for filtering out particulate matter, such as leaves, soil, and bugs, dissolved chemicals and gases can still occur in large enough concentrations in groundwater to causes problems.",
+    "proposition_id": "1febe604-b78c-512f-9007-1f297ac67f4f",
+    "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+    "conditions": [],
+    "epistemic_status": "asserted_in_source"
+  },
+  "reversible": false,
+  "information_lost": []
+}

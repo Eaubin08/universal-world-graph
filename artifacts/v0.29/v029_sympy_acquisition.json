@@ -1,0 +1,163 @@
+{
+  "campaign_id": "uwg-v024-science-initial-20261203",
+  "result": {
+    "status": "PARTIAL",
+    "campaign_id": "uwg-v024-science-initial-20261203",
+    "processed_count": 1,
+    "results": [
+      {
+        "job_id": "21f68241-c403-5864-a004-b8e1f1c3fb7e",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "2d403b17-633d-5b9b-8c4f-80b6c2b0ef2a",
+        "summary_id": "",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "limitation_count": 5,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "ACQUIRING": 1,
+      "QUEUED": 9,
+      "COMPLETED_IN_SCOPE": 1
+    },
+    "source_body_persisted": false
+  },
+  "persisted_job": {
+    "id": "21f68241-c403-5864-a004-b8e1f1c3fb7e",
+    "url": "https://docs.sympy.org/latest/tutorial/calculus.html",
+    "title": "SymPy calculus tutorial",
+    "host": "docs.sympy.org",
+    "status": "COMPLETED_IN_SCOPE",
+    "attempts": 1,
+    "source_id": "2d403b17-633d-5b9b-8c4f-80b6c2b0ef2a",
+    "summary_id": "",
+    "proposition_ids": null,
+    "knowledge_record_ids": [
+      "d6daff8f-dcbb-5e94-b7b6-12f74706016c"
+    ],
+    "characters_processed": 0,
+    "error": "",
+    "source_policy": {
+      "attribution": "SymPy Development Team",
+      "license": "BSD-3-Clause documentation project",
+      "source_role": "primary",
+      "terms_url": "https://github.com/sympy/sympy/blob/master/LICENSE"
+    }
+  },
+  "host_allowlist": [
+    "docs.sympy.org"
+  ],
+  "policy": "BSD-3-Clause documentation project; attribution retained",
+  "raw_source_body_persisted": false,
+  "post_reconciliation": {
+    "campaign_status": "PARTIAL",
+    "job_status": "PARTIAL",
+    "characters_processed": 0,
+    "knowledge_record_ids": [
+      "d6daff8f-dcbb-5e94-b7b6-12f74706016c"
+    ],
+    "reconcile": {
+      "campaign_id": "uwg-v024-science-initial-20261203",
+      "status": "PARTIAL",
+      "reconciled": [
+        {
+          "job_id": "5df86ddb-f9b0-5c15-806a-dc54af511207",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+          "summary_count": 2,
+          "proposition_count": 41,
+          "assertion_count": 41,
+          "knowledge_record_count": 18,
+          "characters_processed": 5204,
+          "characters_available": 5204
+        },
+        {
+          "job_id": "3d103553-e864-5ca4-a7f4-28f6875be20f",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+          "summary_count": 2,
+          "proposition_count": 140,
+          "assertion_count": 141,
+          "knowledge_record_count": 33,
+          "characters_processed": 25032,
+          "characters_available": 25032
+        },
+        {
+          "job_id": "9865c8c8-40a5-58e9-add8-141b1cce1ff9",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+          "summary_count": 2,
+          "proposition_count": 39,
+          "assertion_count": 42,
+          "knowledge_record_count": 23,
+          "characters_processed": 8495,
+          "characters_available": 8495
+        },
+        {
+          "job_id": "b8f45e23-defd-532f-8449-59e7fa53edb9",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "8cbfde30-3347-560b-bb06-0b28b7224b28",
+          "summary_count": 2,
+          "proposition_count": 11,
+          "assertion_count": 11,
+          "knowledge_record_count": 19,
+          "characters_processed": 3304,
+          "characters_available": 3304
+        },
+        {
+          "job_id": "21f68241-c403-5864-a004-b8e1f1c3fb7e",
+          "status": "PARTIAL",
+          "source_id": "2d403b17-633d-5b9b-8c4f-80b6c2b0ef2a",
+          "summary_count": 0,
+          "proposition_count": 0,
+          "assertion_count": 0,
+          "knowledge_record_count": 1,
+          "characters_processed": 0,
+          "characters_available": 0
+        },
+        {
+          "job_id": "7ea19cec-3fef-57a3-b824-c965fb7d86be",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "a2650344-2d6d-5de6-8db4-8e7e88e77f0e",
+          "summary_count": 1,
+          "proposition_count": 0,
+          "assertion_count": 0,
+          "knowledge_record_count": 0,
+          "characters_processed": 47612,
+          "characters_available": 47612
+        },
+        {
+          "job_id": "9fbe1b05-33f7-5589-9193-79ec71b641c1",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "06fd9122-87cc-5dc1-9f6d-77948d74aa2b",
+          "summary_count": 1,
+          "proposition_count": 0,
+          "assertion_count": 0,
+          "knowledge_record_count": 0,
+          "characters_processed": 26284,
+          "characters_available": 26284
+        },
+        {
+          "job_id": "92f81742-7ac2-5ca9-9227-274c8c13be38",
+          "status": "COMPLETED_IN_SCOPE",
+          "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+          "summary_count": 2,
+          "proposition_count": 35,
+          "assertion_count": 43,
+          "knowledge_record_count": 40,
+          "characters_processed": 8266,
+          "characters_available": 8266
+        }
+      ],
+      "status_counts": {
+        "COMPLETED_IN_SCOPE": 7,
+        "QUEUED": 3,
+        "PARTIAL": 1
+      }
+    },
+    "interpretation": "source was fetched but zero characters were processed; it remains PARTIAL and does not count as scientific comprehension"
+  }
+}

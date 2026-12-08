@@ -1,0 +1,7 @@
+configuration,same_input,propositions,activated_memory_candidates,status,limitation
+A_V015_finite_parser,Viscosity depends on temperature. Pressure is measured in pascals.,2,0,mechanism_count_only,No accuracy or comprehension benchmark
+B_V016_active_memory,Viscosity depends on temperature. Pressure is measured in pascals.,2,14,mechanism_count_only,Retrieval candidates do not prove disambiguation
+C_V016_native_memory,Viscosity depends on temperature. Pressure is measured in pascals.,2,14,partial_not_isolated,No independent isolated database comparison
+D_V016_structure_learning,Viscosity depends on temperature. Pressure is measured in pascals.,2,0,partial_retrieval_only,No unseen grammar generalization demonstrated
+E_V016_transform_method,Viscosity depends on temperature. Pressure is measured in pascals.,2,1,partial,Native parser and graph lookup are not a general method executor
+F_V016_complete,Viscosity depends on temperature. Pressure is measured in pascals.,2,14,partial,Same-process bounded mechanics only

@@ -1,0 +1,331 @@
+{
+  "status": "IMPLEMENTED_AND_EXERCISED",
+  "operation_count": 26,
+  "operations": {
+    "problem.classify": {
+      "inputs": [
+        "problem_id"
+      ],
+      "outputs": [
+        "problem_context"
+      ],
+      "preconditions": "Load and classify a persisted problem record",
+      "family": "cognitive",
+      "execution": "registered_v0.23_adapter"
+    },
+    "problem.decompose": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "problem_decomposition"
+      ],
+      "preconditions": "Identify typed missing dependencies and bounded subproblems",
+      "family": "cognitive",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.retrieve_for_problem": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Retrieve relevant UWG graph memory from a classified problem",
+      "family": "memory",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.fractal_context": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Traverse UWG fractal memory for a scale or context expansion",
+      "family": "memory",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.context_expand": {
+      "inputs": [
+        "problem_context",
+        "problem_decomposition"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Expand retrieval across increasing graph depths and retain scale-specific deltas",
+      "family": "memory",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.symbolic_context": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Retrieve typed ARS/ARD and symbol records when representation cues apply",
+      "family": "symbolic",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.multidimensional_context": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Retrieve compatible declared spaces, points, units and quantitative records",
+      "family": "multidimensional",
+      "execution": "registered_v0.23_adapter"
+    },
+    "memory.group_occurrences": {
+      "inputs": [
+        "memory_context"
+      ],
+      "outputs": [
+        "identity_groups"
+      ],
+      "preconditions": "Group occurrences only by stable identity and preserve contextual variants",
+      "family": "memory",
+      "execution": "registered_v0.23_adapter"
+    },
+    "experience.retrieve": {
+      "inputs": [
+        "problem_context",
+        "problem_decomposition"
+      ],
+      "outputs": [
+        "experience_context"
+      ],
+      "preconditions": "Retrieve prior method experiences by problem structure and preconditions",
+      "family": "learning",
+      "execution": "registered_v0.23_adapter"
+    },
+    "experience.compare": {
+      "inputs": [
+        "experience_context"
+      ],
+      "outputs": [
+        "experience_comparison"
+      ],
+      "preconditions": "Compare compatible and incompatible prior procedure traces",
+      "family": "learning",
+      "execution": "registered_v0.23_adapter"
+    },
+    "problem.reconstruct": {
+      "inputs": [
+        "problem_context",
+        "memory_context"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Reconstruct a persisted cognitive problem using activated graph memory",
+      "family": "cognitive",
+      "execution": "registered_v0.23_adapter"
+    },
+    "semantics.reconstruct_from_memory": {
+      "inputs": [
+        "problem_context",
+        "memory_context",
+        "identity_groups",
+        "experience_comparison"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Resolve a source-local reference with structured memory anchors and prior attempts",
+      "family": "semantic",
+      "execution": "registered_v0.23_adapter"
+    },
+    "language.reconstruct_arguments": {
+      "inputs": [
+        "problem_context",
+        "memory_context",
+        "experience_comparison"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Recover explicitly represented predicate roles and preserve absent arguments",
+      "family": "linguistic",
+      "execution": "registered_v0.23_adapter"
+    },
+    "semantics.compose_propositions": {
+      "inputs": [
+        "problem_context",
+        "memory_context",
+        "experience_comparison"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Compose linked source propositions while preserving scope and conditions",
+      "family": "semantic",
+      "execution": "registered_v0.23_adapter"
+    },
+    "language.reformulate_proposition": {
+      "inputs": [
+        "problem_context",
+        "experience_comparison"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Realize a persisted proposition through the existing trusted realizer",
+      "family": "linguistic",
+      "execution": "registered_v0.23_adapter"
+    },
+    "problem.verify": {
+      "inputs": [
+        "problem_context",
+        "reconstruction"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Check source identity, antecedent scope and safe abstention; not scientific truth",
+      "family": "verification",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.simplify": {
+      "inputs": [
+        "expression"
+      ],
+      "outputs": [
+        "simplified_expression"
+      ],
+      "preconditions": "Simplify a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.differentiate": {
+      "inputs": [
+        "simplified_expression|expression",
+        "variable"
+      ],
+      "outputs": [
+        "derivative"
+      ],
+      "preconditions": "Differentiate a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.integrate": {
+      "inputs": [
+        "expression",
+        "variable"
+      ],
+      "outputs": [
+        "integral"
+      ],
+      "preconditions": "Integrate a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.substitute": {
+      "inputs": [
+        "expression",
+        "substitutions"
+      ],
+      "outputs": [
+        "substituted_expression"
+      ],
+      "preconditions": "Substitute safe symbolic values in a supported expression",
+      "family": "mathematics",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.solve": {
+      "inputs": [
+        "expression",
+        "variable"
+      ],
+      "outputs": [
+        "solutions"
+      ],
+      "preconditions": "Solve a single-variable symbolic expression interpreted as equal to zero",
+      "family": "mathematics",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.verify_derivative": {
+      "inputs": [
+        "simplified_expression|expression",
+        "variable",
+        "derivative"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Independently compare a candidate derivative against SymPy differentiation",
+      "family": "verification",
+      "execution": "registered_v0.23_adapter"
+    },
+    "math.verify_integral": {
+      "inputs": [
+        "expression",
+        "variable",
+        "integral"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Verify a candidate antiderivative by differentiating it",
+      "family": "verification",
+      "execution": "registered_v0.23_adapter"
+    },
+    "units.convert": {
+      "inputs": [
+        "value",
+        "from_unit",
+        "to_unit"
+      ],
+      "outputs": [
+        "converted_quantity"
+      ],
+      "preconditions": "Convert compatible units with the existing Pint-backed executor",
+      "family": "physical",
+      "execution": "registered_v0.23_adapter"
+    },
+    "geometry.distance": {
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "distance"
+      ],
+      "preconditions": "Compute Euclidean distance for compatible coordinate vectors",
+      "family": "geometry",
+      "execution": "registered_v0.23_adapter"
+    },
+    "statistics.describe": {
+      "inputs": [
+        "values"
+      ],
+      "outputs": [
+        "statistics"
+      ],
+      "preconditions": "Describe a finite numeric sample using the existing native executor",
+      "family": "statistics",
+      "execution": "registered_v0.23_adapter"
+    }
+  },
+  "cognitive_operations_exercised": [
+    "experience.compare",
+    "experience.retrieve",
+    "language.reconstruct_arguments",
+    "memory.context_expand",
+    "memory.group_occurrences",
+    "memory.multidimensional_context",
+    "memory.retrieve_for_problem",
+    "memory.symbolic_context",
+    "problem.classify",
+    "problem.decompose",
+    "problem.verify",
+    "semantics.compose_propositions",
+    "semantics.reconstruct_from_memory"
+  ],
+  "not_all_historical_method_records_are_executable": true
+}

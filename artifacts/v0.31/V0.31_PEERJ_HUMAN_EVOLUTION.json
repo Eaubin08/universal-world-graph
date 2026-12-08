@@ -1,0 +1,29 @@
+{
+  "queue": {
+    "status": "QUEUED",
+    "campaign_id": "uwg.v031.human-evolution.peerj.14148",
+    "job_ids": [
+      "15296575-b3e2-51dc-93f9-51af28fe08f8"
+    ],
+    "source_count": 1
+  },
+  "run": {
+    "status": "PARTIAL",
+    "campaign_id": "uwg.v031.human-evolution.peerj.14148",
+    "processed_count": 1,
+    "results": [
+      {
+        "job_id": "15296575-b3e2-51dc-93f9-51af28fe08f8",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      }
+    ],
+    "remaining_counts": {
+      "BLOCKED": 1
+    },
+    "source_body_persisted": false
+  },
+  "source": "https://peerj.com/articles/14148/",
+  "rights_basis": "PeerJ article page/publisher policy and article citation; CC BY 4.0",
+  "raw_body_persisted": false
+}

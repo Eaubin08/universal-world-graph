@@ -1,0 +1,721 @@
+{
+  "schema": "uwg.historical_tree_taxonomy_source_bundle.v1",
+  "source_status": "recovered_versioned_documents_all_34_definitions",
+  "primary_document": {
+    "title": "LES 34 ARBRES : Architecture et Structure Cognitive Globale",
+    "google_doc_id": "1xTpUYcFApja-OjGNY2joTktnbeApxrNetN4RBh8l3zU",
+    "revision_id": "AHj4eMQV6PuvK1eA6ZtYT6rKFhgTeoFeUOVbTdt9VjGuAy140wGk-OsdGt7-YECrPLjQkZ_ODXvxT1Dx2dYA2Qj_nrW2O-pZ7PKN1tUpuS8",
+    "role": "documentary nomenclature and definitions; not scientific or runtime validation"
+  },
+  "canonical_repository": {
+    "repository": "Eaubin08/obsidia-x108-proofs",
+    "commit": "48f0c2fbcfe097c213b2783bc7b4d0fba78e6621",
+    "registry_path": "periphery/OBSIDIA_MMONDE_REVERSE_OS_34ARBRES_AGENTS_P2PLUS_V1/04_ARBRES_34_TENSOR_MATRIX/arbres_34.canon.json",
+    "registry_blob_sha": "c3aebdf90bfe9d069966cc50de6f0237819b7fa8",
+    "tree_count": 34,
+    "provisional_source_of_truth": true,
+    "needs_human_validation": false
+  },
+  "raw_image_variant": {
+    "path": "periphery/OBSIDIA_MMONDE_REVERSE_OS_34ARBRES_AGENTS_P2PLUS_V1/04_ARBRES_34_TENSOR_MATRIX/arbres_34.raw_image.json",
+    "blob_sha": "5603fb3c15c5b00b395dd83f762ea847741ada9a",
+    "entry_count": 41,
+    "status": "RAW_TRANSCRIPTION_NEEDS_HUMAN_VALIDATION",
+    "raw_entries": [
+      {
+        "section": "I",
+        "raw_number": "1",
+        "name": "Arbre de l’Humain",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "I",
+        "raw_number": "2",
+        "name": "Arbre de la Conscience",
+        "status": "VISIBLE_DUPLICATE_NUMBER_OR_NAME"
+      },
+      {
+        "section": "I",
+        "raw_number": "3",
+        "name": "Arbre du Sens",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "I",
+        "raw_number": "2",
+        "name": "Arbre de la Conscience",
+        "status": "DUPLICATE_VISIBLE"
+      },
+      {
+        "section": "I",
+        "raw_number": "4",
+        "name": "Arbre de la Perception",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "I",
+        "raw_number": "5",
+        "name": "Arbre de l’Identité",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "II",
+        "raw_number": "6",
+        "name": "Arbre de la Compréhension",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "II",
+        "raw_number": "7",
+        "name": "Arbre de l’Organisation",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "II",
+        "raw_number": "8",
+        "name": "Arbre de l’Organisation",
+        "status": "DUPLICATE_NAME_WITH_DIFFERENT_NUMBER"
+      },
+      {
+        "section": "II",
+        "raw_number": "8",
+        "name": "Arbre de la Pensée",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "II",
+        "raw_number": "9",
+        "name": "Arbre de la Pensée",
+        "status": "DUPLICATE_NAME_WITH_DIFFERENT_NUMBER"
+      },
+      {
+        "section": "II",
+        "raw_number": "10",
+        "name": "Arbre de l’Intelligence",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "III",
+        "raw_number": "11",
+        "name": "Arbre de la Science",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "III",
+        "raw_number": "12",
+        "name": "Arbre de la Science",
+        "status": "DUPLICATE_NAME"
+      },
+      {
+        "section": "III",
+        "raw_number": "12",
+        "name": "Arbre de la Technique",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "III",
+        "raw_number": "13",
+        "name": "Arbre de la Technique",
+        "status": "DUPLICATE_NAME"
+      },
+      {
+        "section": "III",
+        "raw_number": "13",
+        "name": "Arbre de l’Art",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "III",
+        "raw_number": "14",
+        "name": "Arbre de la Spiritualité",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "IV",
+        "raw_number": "16",
+        "name": "Arbre de la Relation",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "IV",
+        "raw_number": "17",
+        "name": "Arbre de la Relation",
+        "status": "DUPLICATE_NAME"
+      },
+      {
+        "section": "IV",
+        "raw_number": "17",
+        "name": "Arbre du Collectif",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "IV",
+        "raw_number": "18",
+        "name": "Arbre de la Transmission",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "IV",
+        "raw_number": "18",
+        "name": "Arbre de la Culture",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "IV",
+        "raw_number": "19",
+        "name": "Arbre de la Culture",
+        "status": "DUPLICATE_NAME"
+      },
+      {
+        "section": "V",
+        "raw_number": "20",
+        "name": "Arbre de l’Action",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "V",
+        "raw_number": "21",
+        "name": "Arbre de l’Action",
+        "status": "DUPLICATE_NAME"
+      },
+      {
+        "section": "V",
+        "raw_number": "21",
+        "name": "Arbre de la Mémoire",
+        "status": "DUPLICATE_NUMBER_VISIBLE"
+      },
+      {
+        "section": "V",
+        "raw_number": "22",
+        "name": "Arbre de la Transformation",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VI",
+        "raw_number": "23",
+        "name": "Arbre du Temps",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VI",
+        "raw_number": "23",
+        "name": "Arbre du Temps",
+        "status": "DUPLICATE_VISIBLE"
+      },
+      {
+        "section": "VI",
+        "raw_number": "24",
+        "name": "Arbre de la Mémoire",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VI",
+        "raw_number": "25",
+        "name": "Arbre de l’Histoire",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VII",
+        "raw_number": "26",
+        "name": "Arbre de la Cohérence",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VII",
+        "raw_number": "26",
+        "name": "Arbre de la Cohérence",
+        "status": "DUPLICATE_VISIBLE"
+      },
+      {
+        "section": "VII",
+        "raw_number": "27",
+        "name": "Arbre de la Vérité",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VII",
+        "raw_number": "22",
+        "name": "Arbre de la Valeur",
+        "status": "NUMBER_CONFLICT_VISIBLE"
+      },
+      {
+        "section": "VII",
+        "raw_number": "29",
+        "name": "Arbre de la Finalité",
+        "status": "VISIBLE_DUPLICATE"
+      },
+      {
+        "section": "VIII",
+        "raw_number": "30",
+        "name": "Arbre Cognitif Global",
+        "status": "VISIBLE_DUPLICATE"
+      },
+      {
+        "section": "VIII",
+        "raw_number": "31",
+        "name": "Arbre des Flux",
+        "status": "VISIBLE_DUPLICATE"
+      },
+      {
+        "section": "VIII",
+        "raw_number": "32",
+        "name": "Arbre des Connexions",
+        "status": "VISIBLE"
+      },
+      {
+        "section": "VIII",
+        "raw_number": "33",
+        "name": "Arbre de l’Optimisation",
+        "status": "VISIBLE"
+      }
+    ],
+    "do_not_merge_automatically": true,
+    "human_validation_required": true
+  },
+  "reconciliation": {
+    "path": "periphery/OBSIDIA_MMONDE_REVERSE_OS_34ARBRES_AGENTS_P2PLUS_V1/04_ARBRES_34_TENSOR_MATRIX/arbres_34.diff.json",
+    "blob_sha": "18328c23d4a978b90960c065a3d6c85c4a63ff99",
+    "status": "NEEDS_HUMAN_VALIDATION",
+    "doc_canon_count": 34,
+    "raw_image_entries_count": 41,
+    "anomalies": [
+      "Image shows duplicated numbers and names.",
+      "Image does not clearly present a clean 1..34 unique list.",
+      "Canonical doc registry is used as provisional source of truth.",
+      "Raw image is preserved as secondary evidence and must be human-validated."
+    ],
+    "kept_strategy": "Keep 34 canonical doc trees; do not use image numbering as final registry.",
+    "non_decision": true,
+    "raw_image_entry_count": 41
+  },
+  "contracts_and_execution": {
+    "non_decision_contract": "specs/04_AGI_TREE34_FLUX/TREE34_NON_DECISION_CONTRACT_SPEC.md",
+    "contract_status": "SOURCE_ORGANIZED; DOC_ONLY per file; output is context, no decision, no ACT",
+    "historical_formal_report": "docs/runtime/OBSIDIA_F5A_34_TREES_FORMAL_AUDIT_REPORT_20260527_214458.md",
+    "report_claims": "F5A audit reports existing periphery cognitive_trees components and 17/17 tree tests; historical report is not a rerun in this UWG task.",
+    "tree_space_schema_status": "placeholder schema",
+    "tensor_activation_status": "placeholder returning zero vector",
+    "tree_space_status": "thin wrapper",
+    "cognitive_reduction_status": "simple threshold reduction",
+    "source_shas": {
+      "Tree.schema.json": "0865d15e2f689dbf2971f47ca3213c247ce37745",
+      "TreeSpace34.schema.json": "bdecc8b3e1df668552f2248e8f61b60d4462612a",
+      "cognitive_reduction.py": "12cc8b186d8722f994812351096deb3be2e36030",
+      "tensor_activation.py": "5fd2fe883526b85c119d619372925d9dcfeb583c",
+      "tree_space.py": "3fbf07c5e778b740536a292a3c46986458b91c53"
+    },
+    "non_decision_rule": "Context-only; no decision, verdict, ACT, authority, memory write or kernel mutation."
+  },
+  "trees": [
+    {
+      "id": "01",
+      "name": "Arbre de l’Humain",
+      "folder": "ARBRE_01__Arbre_de_l_Humain",
+      "family": "I_FONDAMENTAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Définit l’ontologie de base et les paramètres biologiques ou structurels inhérents à l’entité",
+      "documentary_name": "Arbre de l’Humain",
+      "documentary_locator": "paragraph:6",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "02",
+      "name": "Arbre de la Conscience",
+      "folder": "ARBRE_02__Arbre_de_la_Conscience",
+      "family": "I_FONDAMENTAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Régule les dynamiques de l'espace de travail global et le monitoring récursif des états internes",
+      "documentary_name": "Arbre de la Conscience",
+      "documentary_locator": "paragraph:7",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "03",
+      "name": "Arbre de la Perception",
+      "folder": "ARBRE_03__Arbre_de_la_Perception",
+      "family": "I_FONDAMENTAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Gère l'encodage des stimuli sensoriels et la transduction des flux externes en données exploitables",
+      "documentary_name": "Arbre de la Perception",
+      "documentary_locator": "paragraph:8",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "04",
+      "name": "Arbre du Sens",
+      "folder": "ARBRE_04__Arbre_du_Sens",
+      "family": "I_FONDAMENTAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Assure le mapping sémantique initial, attribuant une direction et une intentionnalité aux signaux perçus",
+      "documentary_name": "Arbre du Sens",
+      "documentary_locator": "paragraph:9",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "05",
+      "name": "Arbre de l’Identité",
+      "folder": "ARBRE_05__Arbre_de_l_Identite",
+      "family": "I_FONDAMENTAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Maintient la persistance de l’auto-référence et la continuité du « soi » à travers les cycles de traitement",
+      "documentary_name": "Arbre de l’Identité",
+      "documentary_locator": "paragraph:10",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "06",
+      "name": "Arbre de la Compréhension",
+      "folder": "ARBRE_06__Arbre_de_la_Comprehension",
+      "family": "II_COGNITIFS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Décodage des structures logiques internes et parsing sémantique des informations",
+      "documentary_name": "Arbre de la Compréhension",
+      "documentary_locator": "paragraph:12",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "07",
+      "name": "Arbre de l’Organisation",
+      "folder": "ARBRE_07__Arbre_de_l_Organisation",
+      "family": "II_COGNITIFS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Taxonomie et hi?rarchisation syst?mique des donn?es pour une optimisation du stockage",
+      "documentary_name": "Arbre de l’Organisation",
+      "documentary_locator": "paragraph:4/table-row:07",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "08",
+      "name": "Arbre de la Pensée",
+      "folder": "ARBRE_08__Arbre_de_la_Pensee",
+      "family": "II_COGNITIFS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Simulation abstraite, mod?lisation conceptuelle et g?n?ration d?hypoth?ses internes",
+      "documentary_name": "Arbre de la Pensée",
+      "documentary_locator": "paragraph:4/table-row:08",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "09",
+      "name": "Arbre de l’Intelligence",
+      "folder": "ARBRE_09__Arbre_de_l_Intelligence",
+      "family": "II_COGNITIFS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Optimisation heuristique, adaptation computationnelle et r?solution algorithmique de probl?mes",
+      "documentary_name": "Arbre de l’Intelligence",
+      "documentary_locator": "paragraph:4/table-row:09",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "10",
+      "name": "Arbre du Langage",
+      "folder": "ARBRE_10__Arbre_du_Langage",
+      "family": "II_COGNITIFS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Encodage symbolique et protocoles de communication inter-modules ou externes",
+      "documentary_name": "Arbre du Langage",
+      "documentary_locator": "paragraph:4/table-row:10",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "11",
+      "name": "Arbre de la Science",
+      "folder": "ARBRE_11__Arbre_de_la_Science",
+      "family": "III_CONNAISSANCE",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Systématisation de la connaissance par l'observation empirique, la validation expérimentale et la modélisation mathématique du réel",
+      "documentary_name": "Arbre de la Science",
+      "documentary_locator": "paragraphs:16-17",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "12",
+      "name": "Arbre de la Technique",
+      "folder": "ARBRE_12__Arbre_de_la_Technique",
+      "family": "III_CONNAISSANCE",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Opérationnalisation du savoir par la maîtrise des outils, des procédés et des protocoles d'intervention sur la matière",
+      "documentary_name": "Arbre de la Technique",
+      "documentary_locator": "paragraphs:18-19",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "13",
+      "name": "Arbre de l’Art",
+      "folder": "ARBRE_13__Arbre_de_l_Art",
+      "family": "III_CONNAISSANCE",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Exploration des vecteurs esthétiques et des capacités de génération symbolique non-linéaires",
+      "documentary_name": "Arbre de l’Art",
+      "documentary_locator": "paragraphs:20-21",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "14",
+      "name": "Arbre de la Philosophie",
+      "folder": "ARBRE_14__Arbre_de_la_Philosophie",
+      "family": "III_CONNAISSANCE",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Examen critique des structures de pensée, des fondements de la logique et des architectures de valeurs",
+      "documentary_name": "Arbre de la Philosophie",
+      "documentary_locator": "paragraphs:22-23",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "15",
+      "name": "Arbre de la Spiritualité",
+      "folder": "ARBRE_15__Arbre_de_la_Spiritualite",
+      "family": "III_CONNAISSANCE",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Modélisation des dimensions métaphysiques et des quêtes de sens dépassant les limites du cadre matériel",
+      "documentary_name": "Arbre de la Spiritualité",
+      "documentary_locator": "paragraphs:24-25",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "16",
+      "name": "Arbre de la Relation",
+      "folder": "ARBRE_16__Arbre_de_la_Relation",
+      "family": "IV_RELATIONNELS_SOCIAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Interface gérant les interactions duales et les protocoles de connexion entre deux unités",
+      "documentary_name": "Arbre de la Relation",
+      "documentary_locator": "paragraph:28",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "17",
+      "name": "Arbre du Collectif",
+      "folder": "ARBRE_17__Arbre_du_Collectif",
+      "family": "IV_RELATIONNELS_SOCIAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Modélise les dynamiques de réseau, les structures sociales et les comportements émergents des groupes",
+      "documentary_name": "Arbre du Collectif",
+      "documentary_locator": "paragraph:29",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "18",
+      "name": "Arbre de la Transmission",
+      "folder": "ARBRE_18__Arbre_de_la_Transmission",
+      "family": "IV_RELATIONNELS_SOCIAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Le conduit critique assurant le transfert asynchrone des savoirs entre les générations ou les systèmes",
+      "documentary_name": "Arbre de la Transmission",
+      "documentary_locator": "paragraph:30",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "19",
+      "name": "Arbre de la Culture",
+      "folder": "ARBRE_19__Arbre_de_la_Culture",
+      "family": "IV_RELATIONNELS_SOCIAUX",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Réceptacle des acquis collectifs, des normes et des héritages symboliques stabilisant le groupe",
+      "documentary_name": "Arbre de la Culture",
+      "documentary_locator": "paragraph:31",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "20",
+      "name": "Arbre de l’Action",
+      "folder": "ARBRE_20__Arbre_de_l_Action",
+      "family": "V_ACTION_TRANSFORMATION",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "L’implémentation exécutive des commandes et la gestion de la sortie motrice ou logicielle",
+      "documentary_name": "Arbre de l’Action",
+      "documentary_locator": "paragraph:34",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "21",
+      "name": "Arbre de la Création",
+      "folder": "ARBRE_21__Arbre_de_la_Creation",
+      "family": "V_ACTION_TRANSFORMATION",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Capacité de synthèse originale générant de nouvelles configurations informationnelles à partir de ressources préexistantes",
+      "documentary_name": "Arbre de la Création",
+      "documentary_locator": "paragraph:35",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "22",
+      "name": "Arbre de la Transformation",
+      "folder": "ARBRE_22__Arbre_de_la_Transformation",
+      "family": "V_ACTION_TRANSFORMATION",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Processus de mutation profonde visant à altérer la structure du système ou de son environnement pour répondre à de nouveaux besoins",
+      "documentary_name": "Arbre de la Transformation",
+      "documentary_locator": "paragraph:36",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "23",
+      "name": "Arbre du Temps",
+      "folder": "ARBRE_23__Arbre_du_Temps",
+      "family": "VI_TEMPORELS_MEMORIELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Gestion du cadre chronologique, de la séquentialité et de l'allocation des ressources temporelles",
+      "documentary_name": "Arbre du Temps",
+      "documentary_locator": "paragraph:39",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "24",
+      "name": "Arbre de la Mémoire",
+      "folder": "ARBRE_24__Arbre_de_la_Memoire",
+      "family": "VI_TEMPORELS_MEMORIELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Indexation, stockage et récupération sélective des données passées pour alimenter les cycles de décision",
+      "documentary_name": "Arbre de la Mémoire",
+      "documentary_locator": "paragraph:40",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "25",
+      "name": "Arbre de l’Histoire",
+      "folder": "ARBRE_25__Arbre_de_l_Histoire",
+      "family": "VI_TEMPORELS_MEMORIELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Synthèse narrative et structurelle des événements, permettant de comprendre les trajectoires d'évolution à long terme",
+      "documentary_name": "Arbre de l’Histoire",
+      "documentary_locator": "paragraph:41",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "26",
+      "name": "Arbre de la Cohérence",
+      "folder": "ARBRE_26__Arbre_de_la_Coherence",
+      "family": "VII_META_STRUCTURELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Vérifie l'absence de dissonance logique et la compatibilité des informations entre les différents arbres",
+      "documentary_name": "Arbre de la Cohérence",
+      "documentary_locator": "paragraph:44",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "27",
+      "name": "Arbre de la Vérité",
+      "folder": "ARBRE_27__Arbre_de_la_Verite",
+      "family": "VII_META_STRUCTURELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Algorithme de validation confrontant les représentations internes avec la réalité factuelle et les preuves empiriques",
+      "documentary_name": "Arbre de la Vérité",
+      "documentary_locator": "paragraph:45",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "28",
+      "name": "Arbre de la Valeur",
+      "folder": "ARBRE_28__Arbre_de_la_Valeur",
+      "family": "VII_META_STRUCTURELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Hiérarchise l’importance relative des informations et définit les priorités de traitement selon des critères d'utilité",
+      "documentary_name": "Arbre de la Valeur",
+      "documentary_locator": "paragraph:46",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "29",
+      "name": "Arbre de la Finalité",
+      "folder": "ARBRE_29__Arbre_de_la_Finalite",
+      "family": "VII_META_STRUCTURELS",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Définit le vecteur d'intention global et les objectifs de terminaison des processus du système",
+      "documentary_name": "Arbre de la Finalité",
+      "documentary_locator": "paragraph:47",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "30",
+      "name": "Arbre Cognitif Global",
+      "folder": "ARBRE_30__Arbre_Cognitif_Global",
+      "family": "VIII_OBSIDIA_AGI",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Architecture de synthèse intégrant l'ensemble des capacités de traitement en une interface unifiée",
+      "documentary_name": "Arbre Cognitif Global",
+      "documentary_locator": "paragraph:50",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "31",
+      "name": "Arbre des Flux",
+      "folder": "ARBRE_31__Arbre_des_Flux",
+      "family": "VIII_OBSIDIA_AGI",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Gestionnaire de la circulation dynamique de l'information entre les modules, prévenant les goulots d'étranglement",
+      "documentary_name": "Arbre des Flux",
+      "documentary_locator": "paragraph:51",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "32",
+      "name": "Arbre des Connexions",
+      "folder": "ARBRE_32__Arbre_des_Connexions",
+      "family": "VIII_OBSIDIA_AGI",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Cartographie des interfaces et des liens synaptiques ou logiques unissant les 34 arbres",
+      "documentary_name": "Arbre des Connexions",
+      "documentary_locator": "paragraph:52",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "33",
+      "name": "Arbre de l’Optimisation",
+      "folder": "ARBRE_33__Arbre_de_l_Optimisation",
+      "family": "VIII_OBSIDIA_AGI",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Heuristique de recherche d'efficience maximale, visant la réduction des coûts computationnels et l'amélioration des performances",
+      "documentary_name": "Arbre de l’Optimisation",
+      "documentary_locator": "paragraph:53",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    },
+    {
+      "id": "34",
+      "name": "Arbre de la Stabilité",
+      "folder": "ARBRE_34__Arbre_de_la_Stabilite",
+      "family": "VIII_OBSIDIA_AGI",
+      "non_decision": true,
+      "needs_human_validation": false,
+      "documentary_definition": "Mécanisme d'homéostasie garantissant l'équilibre du système face aux perturbations externes et internes",
+      "documentary_name": "Arbre de la Stabilité",
+      "documentary_locator": "paragraph:54",
+      "definition_status": "SOURCE_TEXT_RETRIEVED"
+    }
+  ],
+  "runtime_registry_variant_ref": "TREE34_RUNTIME_REGISTRY_VARIANT_V0.29.json",
+  "runtime_registry_variant_semantics": "Separate periphery/cognitive_trees domain registry; same ID/name pairs are correspondences only and do not replace the canonical documentary categories."
+}

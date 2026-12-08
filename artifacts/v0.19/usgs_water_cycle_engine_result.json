@@ -1,0 +1,1669 @@
+{
+  "status": "persisted_after_runtime_request",
+  "counts": {
+    "LearnedLinguisticStructure": 100,
+    "assertion": 35,
+    "concept": 51,
+    "doctrine_source_reference": 6,
+    "evidence": 50,
+    "exploration_dimension": 15,
+    "knowledge_summary": 1,
+    "linguistic_frame": 191,
+    "method": 15,
+    "provenance": 1,
+    "semantic_proposition": 35,
+    "source": 1,
+    "source_capability": 12
+  },
+  "sources": [
+    {
+      "access_conditions": {
+        "access_method": "https_get",
+        "allowlist_host": "www.usgs.gov",
+        "authentication": "none",
+        "mode": "read_only",
+        "requests_per_minute": 30,
+        "retained_original": false,
+        "source_policy": {
+          "attribution": "U.S. Geological Survey, Water Science School; page may contain separately credited third-party material",
+          "independence_group": "USGS-WaterScience",
+          "license": "USGS public domain for USGS-authored text; third-party credits/content must remain separately attributed",
+          "parent_source_uris": [],
+          "provider": "USGS Water Science School",
+          "source_role": "primary",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        }
+      },
+      "allowed": true,
+      "author": "",
+      "content_hash": "837515325115e19dc36f99fb849140a1490735703e89bc407c0da773bd3da656",
+      "declared_reliability": "unassessed",
+      "domain": "hydrology",
+      "extraction_limits": [
+        "Source body was processed transiently; only extracted representations and metadata may be persisted."
+      ],
+      "extraction_status": "extracted",
+      "id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+      "independence_group": "USGS-WaterScience",
+      "media_type": "text/html",
+      "metadata": {
+        "extractor": "html.parser",
+        "main_content_selected": true,
+        "meta": {
+          "description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+          "generator": "Drupal 11 (https://www.drupal.org)",
+          "handheldfriendly": "true",
+          "mobileoptimized": "width",
+          "og:description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+          "og:site_name": "USGS",
+          "og:title": "Water cycle",
+          "og:type": "website",
+          "og:url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle",
+          "viewport": "width=device-width, initial-scale=1.0"
+        },
+        "provenance_fields": {
+          "author": "unknown",
+          "independence_group": "declared",
+          "parent_source_uris": [],
+          "provider": "registered",
+          "published_at": "unknown",
+          "source_role": "declared",
+          "unresolved_parent_source_uris": []
+        },
+        "source_policy": {
+          "attribution": "U.S. Geological Survey, Water Science School; page may contain separately credited third-party material",
+          "independence_group": "USGS-WaterScience",
+          "license": "USGS public domain for USGS-authored text; third-party credits/content must remain separately attributed",
+          "parent_source_uris": [],
+          "provider": "USGS Water Science School",
+          "source_role": "primary",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        },
+        "structured_data": [],
+        "title": "Water cycle | U.S. Geological Survey",
+        "validated_address_attempts": 1
+      },
+      "parent_source_ids": [],
+      "provenance_status": "observed_read",
+      "provenance_uncertainty": 0.45,
+      "provider": "USGS Water Science School",
+      "published_at": "",
+      "retrieved_at": "2026-12-02T12:29:48.796602+00:00",
+      "schema_version": "1.0",
+      "source_role": "primary",
+      "source_type": "web",
+      "status": "retrieved",
+      "title": "Water cycle | U.S. Geological Survey",
+      "uri": "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+    }
+  ],
+  "summaries": [
+    {
+      "id": "514274b9-c661-5fc4-9adf-16299525429c",
+      "content": "Source lexical themes: water, cycle, science, school, describes, earth, how, moves\nSource lexical themes: water, use, human, land, climate, change, all, impact, cycle\nSource lexical themes: what, water, cycle\nSource lexical themes: water, credit, nasa, cycle, describes, earth, how, moves\nSource lexical themes: water, stored, atmosphere, land, surface, below, ground\nSource lexical themes: water, moves, between, places, stored\nSource lexical themes: water, how, human, activities, impact, cycle, affecting, stored, moves, clean\nSource lexical themes: pools, store, water\nSource lexical themes: oceans, store, all, water, earth\nSource lexical themes: saline, land, water, stored, lakes\nSource lexical themes: water, moves, between, atmosphere, surface, through, evaporation, evapotranspiration, precipitation\nSource lexical themes: what, drives, water, cycle\nSource lexical themes: use, water, rivers, lakes, reservoirs, groundwater, aquifers\nSource lexical themes: water, cycle, climate, change\nSource lexical themes: water, availability, also, depends, how, fast, moves, timing, through, cycle",
+      "claims": [
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "1ac532b0-b782-5898-aab0-8eb1b07c62dc"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "cycle",
+            "science",
+            "school",
+            "describes",
+            "earth",
+            "how",
+            "moves"
+          ],
+          "text": "Source lexical themes: water, cycle, science, school, describes, earth, how, moves"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "936ea6d2-70a6-5414-830f-8b13538e70f5"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "use",
+            "human",
+            "land",
+            "climate",
+            "change",
+            "all",
+            "impact",
+            "cycle"
+          ],
+          "text": "Source lexical themes: water, use, human, land, climate, change, all, impact, cycle"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "d1e39426-fe4d-5734-a49f-b5afc378fee6"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "what",
+            "water",
+            "cycle"
+          ],
+          "text": "Source lexical themes: what, water, cycle"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "0abc5b50-0968-5db5-aac5-a9062068df5a"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "credit",
+            "nasa",
+            "cycle",
+            "describes",
+            "earth",
+            "how",
+            "moves"
+          ],
+          "text": "Source lexical themes: water, credit, nasa, cycle, describes, earth, how, moves"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "c49122be-f23c-5cae-a9f1-2ed9ed746668"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "stored",
+            "atmosphere",
+            "land",
+            "surface",
+            "below",
+            "ground"
+          ],
+          "text": "Source lexical themes: water, stored, atmosphere, land, surface, below, ground"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "ee221e96-fd78-5204-b7f8-f27d7161bfcf"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "moves",
+            "between",
+            "places",
+            "stored"
+          ],
+          "text": "Source lexical themes: water, moves, between, places, stored"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "3442a5be-292a-5aa3-9461-6d2a151f103a"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "how",
+            "human",
+            "activities",
+            "impact",
+            "cycle",
+            "affecting",
+            "stored",
+            "moves",
+            "clean"
+          ],
+          "text": "Source lexical themes: water, how, human, activities, impact, cycle, affecting, stored, moves, clean"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "86a3b604-314f-5d5e-9a6c-382f755a9b7e"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "pools",
+            "store",
+            "water"
+          ],
+          "text": "Source lexical themes: pools, store, water"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "e573cc22-26d8-52e9-ba06-977fb432cbe9"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "oceans",
+            "store",
+            "all",
+            "water",
+            "earth"
+          ],
+          "text": "Source lexical themes: oceans, store, all, water, earth"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "2d26d205-fc98-5dbb-be4c-e69516660ea4"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "saline",
+            "land",
+            "water",
+            "stored",
+            "lakes"
+          ],
+          "text": "Source lexical themes: saline, land, water, stored, lakes"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "0923ae92-1bb6-5cc1-9271-bd5905960d17"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "moves",
+            "between",
+            "atmosphere",
+            "surface",
+            "through",
+            "evaporation",
+            "evapotranspiration",
+            "precipitation"
+          ],
+          "text": "Source lexical themes: water, moves, between, atmosphere, surface, through, evaporation, evapotranspiration, precipitation"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "fd68ee1b-0f94-50f3-964f-43a9becc2a94"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "what",
+            "drives",
+            "water",
+            "cycle"
+          ],
+          "text": "Source lexical themes: what, drives, water, cycle"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "3c0cde0f-0d4c-537d-9234-55f87151af2c"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "use",
+            "water",
+            "rivers",
+            "lakes",
+            "reservoirs",
+            "groundwater",
+            "aquifers"
+          ],
+          "text": "Source lexical themes: use, water, rivers, lakes, reservoirs, groundwater, aquifers"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "dda041c2-47f5-56e6-944f-dee709128e40"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "cycle",
+            "climate",
+            "change"
+          ],
+          "text": "Source lexical themes: water, cycle, climate, change"
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "98968019-7639-5377-9b31-c9e3ab23a5e6"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "terms": [
+            "water",
+            "availability",
+            "also",
+            "depends",
+            "how",
+            "fast",
+            "moves",
+            "timing",
+            "through",
+            "cycle"
+          ],
+          "text": "Source lexical themes: water, availability, also, depends, how, fast, moves, timing, through, cycle"
+        }
+      ],
+      "coverage": {
+        "accessible_characters": 6233,
+        "content_hash": "837515325115e19dc36f99fb849140a1490735703e89bc407c0da773bd3da656",
+        "coverage_status": "bounded_extractive_coverage",
+        "domain": "hydrology",
+        "interpreted_characters": 6233,
+        "processed_text_sha256": "bb2596f36ad25a7c80117e99abf5af21a6d729745437ff11577bdfa2205475ef",
+        "retained_raw_content": false,
+        "schema_version": "1.0",
+        "section_count": 8,
+        "sentence_count": 76,
+        "source_id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+        "summarized_sentence_count": 14,
+        "title": "Water cycle | U.S. Geological Survey",
+        "truncated": false
+      }
+    }
+  ],
+  "propositions": [
+    {
+      "id": "ecd6e878-e006-5a72-b52d-dd3fd9127eb7",
+      "subject": "We",
+      "predicate": "affect",
+      "object_value": "water quality",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 879
+          },
+          {
+            "dependency": "dobj",
+            "head": "quality",
+            "role": "object",
+            "text": "water quality",
+            "token_index": 883
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [
+          {
+            "dependency": "advmod",
+            "lemma": "also",
+            "pos": "ADV",
+            "text": "also"
+          }
+        ],
+        "predicate_surface": "affect",
+        "source_sentence_start": 4355,
+        "structure_signature": "ROOT:VERB|advmod:ADV|dobj:NOUN|nsubj:PRON"
+      },
+      "source_locator": "sentence:64:token:881",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "7e29bc04-8bab-525d-a243-e19d1bbb2bbe",
+      "subject": "Runoff",
+      "predicate": "carry",
+      "object_value": "chemicals sediment and sewage",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "Runoff",
+            "role": "subject",
+            "text": "Runoff",
+            "token_index": 915
+          },
+          {
+            "dependency": "dobj",
+            "head": "chemical",
+            "role": "object",
+            "text": "chemicals sediment and sewage",
+            "token_index": 917
+          },
+          {
+            "dependency": "prep",
+            "head": "rivers and lakes",
+            "marker": "into",
+            "role": "oblique",
+            "text": "into rivers and lakes"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "carries",
+        "source_sentence_start": 4584,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PROPN|prep:ADP"
+      },
+      "source_locator": "sentence:67:token:916",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "42357a9f-35ee-5aa0-8cfa-7394bd431694",
+      "subject": "The water cycle",
+      "predicate": "affect",
+      "object_value": "the water cycle",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "cycle",
+            "role": "subject",
+            "text": "The water cycle",
+            "token_index": 955
+          },
+          {
+            "dependency": "dobj",
+            "head": "cycle",
+            "role": "object",
+            "text": "the water cycle",
+            "token_index": 967
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [
+          {
+            "dependency": "advmod",
+            "lemma": "actively",
+            "pos": "ADV",
+            "text": "actively"
+          }
+        ],
+        "predicate_surface": "affecting",
+        "source_sentence_start": 4793,
+        "structure_signature": "ROOT:VERB|advmod:ADV|aux:AUX|dobj:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:70:token:964",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "04d4ccd3-3a1d-50fa-a124-9328abc88bc4",
+      "subject": "Water vapor",
+      "predicate": "is_a",
+      "object_value": "gas and is stored as atmospheric moisture over the ocean and land",
+      "relation_type": "definition",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 83,
+        "surface_relation": "is a"
+      },
+      "source_locator": "line:17:sentence:28",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "58342a7d-65d6-5882-ad81-d4bf3a7ffd39",
+      "subject": "The sun’s energy",
+      "predicate": "causes",
+      "object_value": "liquid water to evaporate into water vapor",
+      "relation_type": "causal_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 67,
+        "surface_relation": "causes"
+      },
+      "source_locator": "line:29:sentence:46",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "a5e7a458-235b-5df3-822c-afc9c034bb60",
+      "subject": "Gravity",
+      "predicate": "causes",
+      "object_value": "water to flow downward on land",
+      "relation_type": "causal_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 46,
+        "surface_relation": "causes"
+      },
+      "source_locator": "line:29:sentence:48",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "095ae208-14ab-5b1a-8b89-5bf51168ecde",
+      "subject": "It",
+      "predicate": "causes",
+      "object_value": "rain, snow, and hail to fall from clouds",
+      "relation_type": "causal_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "unresolved_pronoun",
+        "scope_status": "unresolved_reference",
+        "source_clause_length": 51,
+        "surface_relation": "causes"
+      },
+      "source_locator": "line:29:sentence:49",
+      "parse_status": "partially_resolved",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "64e7d910-e371-5e95-8889-db3da9c677d5",
+      "subject": "View Media Details A reservoir",
+      "predicate": "is_a",
+      "object_value": "human-made lake",
+      "relation_type": "definition",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 52,
+        "surface_relation": "is a"
+      },
+      "source_locator": "line:33:sentence:51",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "ff5d85da-9f5b-5bdc-a016-38a43cd1c920",
+      "subject": "Downstream from these sources, contaminated water",
+      "predicate": "causes",
+      "object_value": "harmful algal blooms , spread diseases, and harm habitats for wildlife",
+      "relation_type": "causal_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "permitted",
+      "qualifiers": {
+        "modal_surface": "can",
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 131,
+        "surface_relation": "cause"
+      },
+      "source_locator": "line:38:sentence:66",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "09b315ec-4527-5b59-a578-dfac775f35e3",
+      "subject": "Water availability also",
+      "predicate": "depends_on",
+      "object_value": "when and how fast water moves (water timing) through the water cycle",
+      "relation_type": "dependence",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "reference_status": "not_applicable",
+        "scope_status": "resolved_for_pattern",
+        "source_clause_length": 104,
+        "surface_relation": "depends on"
+      },
+      "source_locator": "line:48:sentence:77",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+      "subject": "Human water use",
+      "predicate": "impact",
+      "object_value": "the water cycle",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "use",
+            "role": "subject",
+            "text": "Human water use",
+            "token_index": 27
+          },
+          {
+            "dependency": "dobj",
+            "head": "cycle",
+            "role": "object",
+            "text": "the water cycle",
+            "token_index": 39
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "impact",
+        "source_sentence_start": 110,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:3:token:36",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "cdc34d80-1d84-5ac6-9cae-729405f385ed",
+      "subject": "View Media Details",
+      "predicate": "view_from",
+      "object_value": "space",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "detail",
+            "role": "subject",
+            "text": "View Media Details",
+            "token_index": 97
+          },
+          {
+            "dependency": "prep",
+            "head": "space",
+            "marker": "from",
+            "role": "oblique",
+            "text": "from space"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "Viewed",
+        "source_sentence_start": 449,
+        "structure_signature": "advcl:VERB|nsubj:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:8:token:98",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "fa42348f-812f-5f20-8827-d84cdf4719af",
+      "subject": "it",
+      "predicate": "cover",
+      "object_value": "75 of the Earth 's surface",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "it",
+            "role": "subject",
+            "text": "it",
+            "token_index": 120
+          },
+          {
+            "dependency": "dobj",
+            "head": "%",
+            "role": "object",
+            "text": "75 of the Earth 's surface",
+            "token_index": 123
+          },
+          {
+            "dependency": "prep",
+            "head": "both liquid and frozen form",
+            "marker": "in",
+            "role": "oblique",
+            "text": "In both liquid and frozen form"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "covers",
+        "source_sentence_start": 541,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:9:token:121",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "8e900b98-3555-55e3-9d98-51ed59e7f55c",
+      "subject": "It",
+      "predicate": "fill",
+      "object_value": "the sky",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "it",
+            "role": "subject",
+            "text": "It",
+            "token_index": 130
+          },
+          {
+            "dependency": "dobj",
+            "head": "sky",
+            "role": "object",
+            "text": "the sky",
+            "token_index": 133
+          },
+          {
+            "dependency": "prep",
+            "head": "clouds",
+            "marker": "with",
+            "role": "oblique",
+            "text": "with clouds"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "fills",
+        "source_sentence_start": 611,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:10:token:131",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "10fd5042-8dda-522d-9183-d7465ee04927",
+      "subject": "Water",
+      "predicate": "be_from",
+      "object_value": "from inside the planet 's rocky crust to inside the cells of the human body NASA",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "water",
+            "role": "subject",
+            "text": "Water",
+            "token_index": 137
+          },
+          {
+            "dependency": "prep",
+            "head": "from inside the planet 's rocky crust to inside the cells of the human body NASA",
+            "marker": "from",
+            "role": "oblique",
+            "text": "from inside the planet 's rocky crust to inside the cells of the human body NASA"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [
+          {
+            "dependency": "advmod",
+            "lemma": "everywhere",
+            "pos": "ADV",
+            "text": "everywhere"
+          }
+        ],
+        "predicate_surface": "is",
+        "source_sentence_start": 641,
+        "structure_signature": "ROOT:AUX|advmod:ADV|nsubj:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:11:token:138",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "5aa03e72-0c18-5a95-bb27-e1c9248220c9",
+      "subject": "It",
+      "predicate": "be",
+      "object_value": "a liquid a solid or a gas",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "possible",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "it",
+            "role": "subject",
+            "text": "It",
+            "token_index": 220
+          },
+          {
+            "dependency": "attr",
+            "head": "liquid",
+            "role": "complement",
+            "text": "a liquid a solid or a gas",
+            "token_index": 224
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "be",
+        "source_sentence_start": 1028,
+        "structure_signature": "ROOT:AUX|attr:NOUN|aux:AUX|nsubj:PRON"
+      },
+      "source_locator": "sentence:16:token:222",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "9622d796-7161-5fc1-bc6e-7c5eed8b9e81",
+      "subject": "It",
+      "predicate": "be_in",
+      "object_value": "us",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "it",
+            "role": "subject",
+            "text": "It",
+            "token_index": 280
+          },
+          {
+            "dependency": "prep",
+            "head": "us",
+            "marker": "in",
+            "role": "oblique",
+            "text": "in us"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "is",
+        "source_sentence_start": 1291,
+        "structure_signature": "ROOT:AUX|conj:NOUN|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:21:token:281",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "3682090d-df57-5815-9af1-515b2bcc7ec4",
+      "subject": "Pools store water \n\n Oceans",
+      "predicate": "store",
+      "object_value": "96 of all water on Earth",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "Oceans",
+            "role": "subject",
+            "text": "Pools store water \n\n Oceans",
+            "token_index": 322
+          },
+          {
+            "dependency": "dobj",
+            "head": "%",
+            "role": "object",
+            "text": "96 of all water on Earth",
+            "token_index": 325
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "store",
+        "source_sentence_start": 1445,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PROPN"
+      },
+      "source_locator": "sentence:23:token:323",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "63c42fd0-cbbe-5800-a2d7-7433f3076619",
+      "subject": "The rest",
+      "predicate": "be",
+      "object_value": "fresh water",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "rest",
+            "role": "subject",
+            "text": "The rest",
+            "token_index": 354
+          },
+          {
+            "dependency": "attr",
+            "head": "water",
+            "role": "complement",
+            "text": "fresh water",
+            "token_index": 362
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "is",
+        "source_sentence_start": 1600,
+        "structure_signature": "ROOT:AUX|attr:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:26:token:360",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "b9f81b24-f029-5a0e-99f1-46ba8f12218b",
+      "subject": "Fresh water",
+      "predicate": "store_in",
+      "object_value": "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubjpass",
+            "head": "water",
+            "role": "subject",
+            "text": "Fresh water",
+            "token_index": 365
+          },
+          {
+            "dependency": "prep",
+            "head": "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+            "marker": "in",
+            "role": "oblique",
+            "text": "in liquid form in freshwater lakes artificial reservoirs rivers and wetlands"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "stored",
+        "source_sentence_start": 1647,
+        "structure_signature": "ROOT:VERB|auxpass:AUX|nsubjpass:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:27:token:367",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+      "subject": "Water",
+      "predicate": "store_in",
+      "object_value": "solid frozen form in ice sheets and glaciers",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubjpass",
+            "head": "water",
+            "role": "subject",
+            "text": "Water",
+            "token_index": 383
+          },
+          {
+            "dependency": "prep",
+            "head": "solid frozen form in ice sheets and glaciers",
+            "marker": "in",
+            "role": "oblique",
+            "text": "in solid frozen form in ice sheets and glaciers"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "stored",
+        "source_sentence_start": 1752,
+        "structure_signature": "ROOT:VERB|auxpass:AUX|cc:CCONJ|conj:ADP|nsubjpass:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:28:token:385",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "f6399574-1cea-51d6-927b-b526ec04cad3",
+      "subject": "Water vapor",
+      "predicate": "be",
+      "object_value": "a gas",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "vapor",
+            "role": "subject",
+            "text": "Water vapor",
+            "token_index": 410
+          },
+          {
+            "dependency": "attr",
+            "head": "gas",
+            "role": "complement",
+            "text": "a gas",
+            "token_index": 413
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "is",
+        "source_sentence_start": 1876,
+        "structure_signature": "ROOT:AUX|attr:NOUN|cc:CCONJ|conj:VERB|nsubj:NOUN"
+      },
+      "source_locator": "sentence:29:token:411",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "4d5f2b76-365b-5af9-8b2d-1ba28893dc37",
+      "subject": "frozen water",
+      "predicate": "store_in",
+      "object_value": "the soil",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubjpass",
+            "head": "water",
+            "role": "subject",
+            "text": "frozen water",
+            "token_index": 431
+          },
+          {
+            "dependency": "prep",
+            "head": "the soil",
+            "marker": "in",
+            "role": "oblique",
+            "text": "In the soil"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [
+          {
+            "dependency": "advmod",
+            "lemma": "permafrost",
+            "pos": "ADV",
+            "text": "permafrost"
+          }
+        ],
+        "predicate_surface": "stored",
+        "source_sentence_start": 1960,
+        "structure_signature": "ROOT:VERB|advmod:ADV|auxpass:AUX|conj:VERB|nsubjpass:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:30:token:433",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "af34ba1d-ebb1-5595-9b35-78e4ad06a41a",
+      "subject": "Fluxes",
+      "predicate": "move",
+      "object_value": "water between pools \n Media Sources Usage",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "flux",
+            "role": "subject",
+            "text": "Fluxes",
+            "token_index": 475
+          },
+          {
+            "dependency": "dobj",
+            "head": "water",
+            "role": "object",
+            "text": "water between pools \n Media Sources Usage",
+            "token_index": 477
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "move",
+        "source_sentence_start": 2206,
+        "structure_signature": "ccomp:VERB|dobj:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:33:token:476",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "4e648970-192c-5211-a64e-8528d7758e28",
+      "subject": "View Media Details Clouds",
+      "predicate": "form_by",
+      "object_value": "water in the atmosphere",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubjpass",
+            "head": "Clouds",
+            "role": "subject",
+            "text": "View Media Details Clouds",
+            "token_index": 495
+          },
+          {
+            "dependency": "agent",
+            "head": "water in the atmosphere",
+            "marker": "by",
+            "role": "oblique",
+            "text": "by water in the atmosphere"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "formed",
+        "source_sentence_start": 2299,
+        "structure_signature": "ROOT:VERB|agent:ADP|auxpass:AUX|nsubjpass:PROPN"
+      },
+      "source_locator": "sentence:34:token:497",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+      "subject": "Circulation",
+      "predicate": "mix",
+      "object_value": "water",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "circulation",
+            "role": "subject",
+            "text": "Circulation",
+            "token_index": 556
+          },
+          {
+            "dependency": "dobj",
+            "head": "water",
+            "role": "object",
+            "text": "water",
+            "token_index": 558
+          },
+          {
+            "dependency": "prep",
+            "head": "the oceans and transports water vapor in the atmosphere",
+            "marker": "in",
+            "role": "oblique",
+            "text": "in the oceans and transports water vapor in the atmosphere"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "mixes",
+        "source_sentence_start": 2638,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:NOUN|prep:ADP"
+      },
+      "source_locator": "sentence:39:token:557",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d",
+      "subject": "Energy",
+      "predicate": "drive",
+      "object_value": "the continual movement of water between pools",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "energy",
+            "role": "subject",
+            "text": "Energy",
+            "token_index": 655
+          },
+          {
+            "dependency": "dobj",
+            "head": "movement",
+            "role": "object",
+            "text": "the continual movement of water between pools",
+            "token_index": 667
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "drive",
+        "source_sentence_start": 3231,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:47:token:664",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "913b56f8-695d-5391-afa5-0f51188d15bd",
+      "subject": "Evapotranspiration",
+      "predicate": "be",
+      "object_value": "the main way water into the atmosphere from the land surface and oceans",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "Evapotranspiration",
+            "role": "subject",
+            "text": "Evapotranspiration",
+            "token_index": 686
+          },
+          {
+            "dependency": "attr",
+            "head": "way",
+            "role": "complement",
+            "text": "the main way water into the atmosphere from the land surface and oceans",
+            "token_index": 690
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "is",
+        "source_sentence_start": 3397,
+        "structure_signature": "ROOT:AUX|attr:NOUN|nsubj:PROPN"
+      },
+      "source_locator": "sentence:49:token:687",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "722438db-d0e1-5865-b273-abdb7f5262ff",
+      "subject": "A reservoir",
+      "predicate": "be",
+      "object_value": "a   human made lake",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "reservoir",
+            "role": "subject",
+            "text": "A reservoir",
+            "token_index": 749
+          },
+          {
+            "dependency": "attr",
+            "head": "lake",
+            "role": "complement",
+            "text": "a   human made lake",
+            "token_index": 756
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "is",
+        "source_sentence_start": 3709,
+        "structure_signature": "ROOT:AUX|attr:NOUN|nsubj:NOUN"
+      },
+      "source_locator": "sentence:53:token:750",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "5d8e280c-4817-5503-a191-87045fe09281",
+      "subject": "We",
+      "predicate": "redirect",
+      "object_value": "rivers",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 808
+          },
+          {
+            "dependency": "dobj",
+            "head": "river",
+            "role": "object",
+            "text": "rivers",
+            "token_index": 810
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "redirect",
+        "source_sentence_start": 3968,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON"
+      },
+      "source_locator": "sentence:57:token:809",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "d694f126-2d1d-5b2c-868b-6e7e6f3d178c",
+      "subject": "We",
+      "predicate": "build",
+      "object_value": "dams",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [
+        "to store water"
+      ],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 812
+          },
+          {
+            "dependency": "dobj",
+            "head": "dam",
+            "role": "object",
+            "text": "dams",
+            "token_index": 814
+          },
+          {
+            "dependency": "xcomp",
+            "head": "store",
+            "role": "predicate_complement",
+            "text": "to store water",
+            "token_index": 816
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "build",
+        "source_sentence_start": 3988,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|xcomp:VERB"
+      },
+      "source_locator": "sentence:58:token:813",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "25f23089-1c23-5492-97ee-13396f9e600a",
+      "subject": "We",
+      "predicate": "drain",
+      "object_value": "water",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 819
+          },
+          {
+            "dependency": "dobj",
+            "head": "water",
+            "role": "object",
+            "text": "water",
+            "token_index": 821
+          },
+          {
+            "dependency": "prep",
+            "head": "wetlands for development",
+            "marker": "from",
+            "role": "oblique",
+            "text": "from wetlands for development"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "drain",
+        "source_sentence_start": 4018,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:59:token:820",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "af842949-be87-55e6-b511-ca26272d77f2",
+      "subject": "We",
+      "predicate": "use",
+      "object_value": "water",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 827
+          },
+          {
+            "dependency": "dobj",
+            "head": "water",
+            "role": "object",
+            "text": "water",
+            "token_index": 829
+          },
+          {
+            "dependency": "prep",
+            "head": "rivers lakes reservoirs and groundwater aquifers",
+            "marker": "from",
+            "role": "oblique",
+            "text": "from rivers lakes reservoirs and groundwater aquifers"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "use",
+        "source_sentence_start": 4064,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:60:token:828",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "7ba25edb-f74c-58a6-8bce-acaa4623e273",
+      "subject": "We",
+      "predicate": "use",
+      "object_value": "that water",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [
+        "to supply our homes and communities"
+      ],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 841
+          },
+          {
+            "dependency": "dobj",
+            "head": "water",
+            "role": "object",
+            "text": "that water",
+            "token_index": 844
+          },
+          {
+            "dependency": "xcomp",
+            "head": "supply",
+            "role": "predicate_complement",
+            "text": "to supply our homes and communities",
+            "token_index": 846
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "use",
+        "source_sentence_start": 4135,
+        "structure_signature": "ROOT:VERB|dobj:NOUN|nsubj:PRON|xcomp:VERB"
+      },
+      "source_locator": "sentence:61:token:842",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    },
+    {
+      "id": "7c9fb7d6-2088-512e-95ea-3830d5d9adc9",
+      "subject": "We",
+      "predicate": "use",
+      "object_value": "it",
+      "relation_type": "syntactic_predicate_candidate",
+      "conditions": [],
+      "polarity": "positive",
+      "modality": "asserted",
+      "qualifiers": {
+        "arguments": [
+          {
+            "dependency": "nsubj",
+            "head": "we",
+            "role": "subject",
+            "text": "We",
+            "token_index": 852
+          },
+          {
+            "dependency": "dobj",
+            "head": "it",
+            "role": "object",
+            "text": "it",
+            "token_index": 854
+          },
+          {
+            "dependency": "prep",
+            "head": "agricultural irrigation and grazing livestock",
+            "marker": "for",
+            "role": "oblique",
+            "text": "for agricultural irrigation and grazing livestock"
+          }
+        ],
+        "parser": "uwg_spacy_dependency",
+        "parser_comparison_pending": true,
+        "parser_qualifiers": [],
+        "predicate_surface": "use",
+        "source_sentence_start": 4191,
+        "structure_signature": "ROOT:VERB|dobj:PRON|nsubj:PRON|prep:ADP"
+      },
+      "source_locator": "sentence:62:token:853",
+      "parse_status": "candidate",
+      "epistemic_status": "asserted_in_source"
+    }
+  ],
+  "analyses": []
+}

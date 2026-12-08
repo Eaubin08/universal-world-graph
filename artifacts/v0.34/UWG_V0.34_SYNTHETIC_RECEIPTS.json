@@ -1,0 +1,1455 @@
+{
+  "version": "V0.34",
+  "registry_total": 434,
+  "receipts": [
+    {
+      "family": "F04",
+      "capability": "image.inspect_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "bands",
+        "extraction",
+        "format",
+        "height",
+        "mode",
+        "status",
+        "width"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.color_histogram_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "bands",
+        "bins_per_channel",
+        "channels",
+        "extraction",
+        "format",
+        "height",
+        "histogram",
+        "mode",
+        "status",
+        "width"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.region.bounds_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "bounds",
+        "point_count",
+        "provenance"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.region.area_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "area",
+        "basis",
+        "unit"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.region.centroid_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "centroid",
+        "point_count",
+        "source"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.contour.measure_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "closed",
+        "perimeter",
+        "signed_area",
+        "unit"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.shape.descriptor_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "aspect_ratio",
+        "centroid",
+        "extent",
+        "point_count",
+        "semantic_shape"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.texture.summary_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "bands",
+        "extraction",
+        "format",
+        "height",
+        "mean",
+        "mode",
+        "status",
+        "stddev",
+        "texture_method",
+        "width"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.spatial.relate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinate_reference",
+        "intersection_area",
+        "intersects",
+        "left_contains_right"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "diagram.connections.build_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "adjacency",
+        "directed"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "diagram.components.connected_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "basis",
+        "components",
+        "directed"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "table.structure.profile_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "columns",
+        "rows"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "table.column.statistics_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "missing",
+        "stdev_sample",
+        "unit"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "table.rows.filter_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "matched",
+        "operator",
+        "rows"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "chart.axes.validate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "unit_conversion",
+        "valid"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "chart.series.statistics_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "series"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "chart.series.align_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "series",
+        "x"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "sequence.order_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "ordered",
+        "time_field",
+        "unknown_time"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "sequence.correspond_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "matching",
+        "tracks",
+        "unmatched_counts"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "trajectory.measure_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality",
+        "distance_unit",
+        "duration",
+        "endpoint_uncertainties",
+        "mean_speed",
+        "path_length",
+        "reference_system",
+        "segment_lengths",
+        "speed_unit",
+        "time_unit",
+        "uncertainty_propagated"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "trajectory.resample_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "extrapolation",
+        "samples"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "motion.state_changes_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "changes"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "rhythm.periods_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "durations",
+        "mean_interval",
+        "rhythm_classification",
+        "unit"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "modality.link_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "link",
+        "semantic_equivalence"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "identity.uncertainty_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "basis",
+        "candidates",
+        "selected",
+        "status",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "image.mask.components_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "components",
+        "connectivity",
+        "image_semantics",
+        "source"
+      ]
+    },
+    {
+      "family": "F04",
+      "capability": "representation.field.provenance_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "consumer_supplied_fields",
+        "extracted_fields",
+        "fields"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.select_fields_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "omitted_fields",
+        "records",
+        "retained_fields"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.aggregate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "aggregation",
+        "groups"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.decompose_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "components"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.coordinate_affine_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.scale_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.rotate_2d_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.change_reference_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.granularity.bucket_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "edges",
+        "records",
+        "upper_edge_inclusive"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "added",
+        "changed",
+        "field_change_count",
+        "removed"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.invariants_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "invariants",
+        "unmatched_after",
+        "unmatched_before"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.loss.assess_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "added",
+        "changed",
+        "field_change_count",
+        "removed"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.reconstruct.fields_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "available_fields",
+        "original_snapshot_fallback",
+        "reconstruction",
+        "records",
+        "unavailable_fields"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.compose_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "executed",
+        "execution_trace",
+        "records"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.project.pca_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "components",
+        "coordinates",
+        "method",
+        "record_ids",
+        "source_fields"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.aggregate.spatial_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "aggregation",
+        "groups"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.aggregate.temporal_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "aggregation",
+        "groups"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.decompose.graph_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "adjacency",
+        "degree",
+        "nodes"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.reconstruct.graph_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "directed",
+        "edges",
+        "reconstructed_from_adjacency"
+      ]
+    },
+    {
+      "family": "F08",
+      "capability": "transform.orientation.change_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.parents_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "memberships"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.children_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "ids"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.memberships_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "identity_collapsed",
+        "memberships",
+        "multiple_membership_ids"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.expand.local_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.reduce.local_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.zoom.concept_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.zoom.scientific_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.zoom.temporal_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.zoom.spatial_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "depth",
+        "direction",
+        "ids",
+        "method",
+        "scale_kind"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_count",
+        "left_only",
+        "properties",
+        "right_count",
+        "right_only",
+        "shared"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.recurrence_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "criterion",
+        "identity_asserted",
+        "recurrent_structures",
+        "unassessed_ids"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.assemble_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "assembly",
+        "missing_child_ids",
+        "reconstruction_from_children"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.invariants_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "invariants"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.dependencies_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cross_branch_edges"
+      ]
+    },
+    {
+      "family": "F09",
+      "capability": "scale.navigate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "found",
+        "path",
+        "search"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.axes.declare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "historical_dimensions15_separate",
+        "tree34_separate",
+        "valid"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.dimension.qualify_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axis_definitions",
+        "qualified"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.coordinates.compatible_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "automatic_conversion",
+        "compatible",
+        "signatures"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.project_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "normalization",
+        "points",
+        "unit_preserved"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.normalize_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "normalization",
+        "points",
+        "unit_preserved"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.neighbors_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "metric",
+        "neighbors",
+        "unit"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.differences_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "differences"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.profiles.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "missingness_reported",
+        "profile_differences"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.density.grid_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cells",
+        "grid_widths"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.cluster.radius_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "clusters",
+        "metric",
+        "radius",
+        "unit"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.outliers.iqr_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "bounds",
+        "outliers",
+        "q1",
+        "q3",
+        "unit"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatible_axes",
+        "incompatible_axes",
+        "left_count",
+        "right_count",
+        "shared_axes"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.coordinates.transform_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "points",
+        "semantic_inference",
+        "transformation"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.memberships_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "memberships",
+        "multiple_membership_preserved",
+        "spatial_coordinates"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.projections.relate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "left_only",
+        "relation",
+        "right_only",
+        "shared_source_ids"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.tree34.link_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "categories",
+        "links",
+        "registry",
+        "unknown_tree_ids",
+        "weights_added"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.dimensions15.link_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "invalid_dimension_indices",
+        "links",
+        "register",
+        "tree34_conflated"
+      ]
+    },
+    {
+      "family": "F10",
+      "capability": "cloud.axis.distance_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "axes",
+        "distance",
+        "metric",
+        "unit"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.interval.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality",
+        "left",
+        "relation",
+        "right",
+        "uncertainty",
+        "uncertainty_used_in_bounds"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.interval.overlap_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "duration",
+        "overlaps",
+        "reference",
+        "uncertainty",
+        "uncertainty_used_in_bounds"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.contemporaneous_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality_inferred",
+        "indeterminate_count",
+        "invalid_intervals",
+        "records"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.successors_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality_inferred",
+        "cross_scale_ordering",
+        "ordered",
+        "ordered_by_reference_and_scale",
+        "unknown_time"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.hierarchy_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "valid",
+        "violations"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.navigate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "records",
+        "temporal_relations"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.parallel_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "automatic_calendar_conversion",
+        "shared_reference",
+        "timelines"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.state.reconstruct_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "assertions",
+        "snapshot_fallback",
+        "status",
+        "time"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.entity.evolution_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality_inferred",
+        "comparison",
+        "evolution"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.concept.evolution_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality_inferred",
+        "comparison",
+        "evolution"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.knowledge.evolution_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality_inferred",
+        "comparison",
+        "evolution"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.project_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "buckets",
+        "invalid_intervals",
+        "reference",
+        "source_intervals",
+        "width"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.multiscale.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coarse_count",
+        "coarse_interval",
+        "fine_count",
+        "fine_interval",
+        "relation"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.period.members_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "event_interval",
+        "periods",
+        "uncertainty_used_in_relation"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.observation.roles_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "acquisition_time",
+        "observation_time",
+        "phenomenon_time",
+        "record_time",
+        "roles_distinct",
+        "valid_time"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.causal.guard_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "additional_evidence_required",
+        "reason",
+        "status",
+        "succession"
+      ]
+    },
+    {
+      "family": "F11",
+      "capability": "timeline.trajectory.project_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "records",
+        "source_records",
+        "time_role",
+        "time_uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.coordinate.validate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "errors",
+        "points",
+        "valid"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.distance_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "distance",
+        "metric",
+        "reference_system",
+        "uncertainty",
+        "unit"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.orientation_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "degrees",
+        "radians",
+        "reference_system"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.extent_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "extent",
+        "point_count",
+        "reference"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.contains_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "boundary_inclusive",
+        "contains",
+        "reference_system"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.intersection_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "extent",
+        "intersects",
+        "reference_system"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.neighbors_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "neighbors",
+        "radius",
+        "reference_system",
+        "unit"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.aggregate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "cell_size",
+        "cells",
+        "reference"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.project.affine_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "coordinates",
+        "inverse_established",
+        "records",
+        "reference_system",
+        "source_reference",
+        "source_snapshot_returned",
+        "transform",
+        "uncertainty_preserved"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.spacetime.relate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "causality",
+        "spatial_distance",
+        "spatial_unit",
+        "temporal_overlap",
+        "temporal_overlap_duration"
+      ]
+    },
+    {
+      "family": "F12",
+      "capability": "space.territories.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "intersection_area",
+        "left_area",
+        "reference_system",
+        "right_area",
+        "union_area"
+      ]
+    },
+    {
+      "family": "F13",
+      "capability": "method.requirements.check_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "applicable",
+        "conditions",
+        "missing_instruments",
+        "missing_prerequisites"
+      ]
+    },
+    {
+      "family": "F13",
+      "capability": "method.compatibility.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "constraints_conflict",
+        "domain_compatible",
+        "equivalence_claimed",
+        "sequentially_compatible",
+        "shared_output_input_types"
+      ]
+    },
+    {
+      "family": "F13",
+      "capability": "method.compose.execute_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "result",
+        "result_record_id",
+        "status",
+        "trace"
+      ]
+    },
+    {
+      "family": "F13",
+      "capability": "method.results.reuse_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "execution_hash",
+        "external_freshness",
+        "result",
+        "reused"
+      ]
+    },
+    {
+      "family": "F13",
+      "capability": "method.dependencies.order_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "acyclic",
+        "cycle_nodes",
+        "missing_dependencies",
+        "order"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.units.compatible_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "compatible",
+        "converted_value",
+        "engine",
+        "target_unit"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.interval.calculate_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "interval",
+        "operator",
+        "outward_ordering_applied"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.statistics.describe_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "count",
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "missing",
+        "stdev_sample",
+        "unit"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.interpolate.linear_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "extrapolated",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.models.compare_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "mean_absolute_error",
+        "mean_residual",
+        "missing_pairs",
+        "model_validation",
+        "paired",
+        "residuals",
+        "units"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.residuals.analyze_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "mean_absolute_error",
+        "mean_residual",
+        "missing_pairs",
+        "model_validation",
+        "paired",
+        "residuals",
+        "units"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.sensitivity.finite_difference_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "at",
+        "derivative_estimate",
+        "method",
+        "step"
+      ]
+    },
+    {
+      "family": "F15",
+      "capability": "science.symbolic.transform_v034",
+      "status": "EXECUTED",
+      "result_type": "dict",
+      "result_keys": [
+        "domain_validity",
+        "engine",
+        "expression",
+        "operation",
+        "source_code_executed",
+        "srepr"
+      ]
+    }
+  ],
+  "errors": [],
+  "synthetic_fixture_only": true
+}

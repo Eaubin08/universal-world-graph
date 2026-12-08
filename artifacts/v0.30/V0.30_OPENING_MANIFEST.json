@@ -1,0 +1,30 @@
+{
+  "record_type": "version_opening_manifest",
+  "version": "V0.30",
+  "opened_at": "2026-12-08T10:16:53.322209+00:00",
+  "mission": "ENRICHISSEMENT SCIENTIFIQUE ET HISTORIQUE MASSIF",
+  "parent_checkpoint": "artifacts/v0.29 (closed administratively as partial)",
+  "candidate_path": "artifacts/v0.30/uwg_v030_candidate.sqlite3",
+  "candidate_origin": "byte-for-byte Copy-Item from artifacts/v0.29/uwg_v029_candidate.sqlite3 before V0.30 writes",
+  "inherited_baseline_metrics": {
+    "nodes": 137781,
+    "relations": 93459,
+    "concepts": 7287,
+    "entities": 11062,
+    "knowledge": 1061,
+    "assertions": 5048,
+    "semantic_propositions": 3798,
+    "methods": 478,
+    "summaries": 135,
+    "world_events": 58,
+    "world_periods": 255,
+    "trees": 34,
+    "tests_reported_passed": 233,
+    "test_source": "artifacts/v0.29/pytest-final.xml",
+    "integrity_at_last_consolidation": "ok"
+  },
+  "scope": "Continue unfinished LOT A-R responsibilities; preserve all inherited UWG functionality and source provenance.",
+  "parallel_obscidia_engines": "out of scope; do not reconstruct",
+  "freeze": "HOLD",
+  "release": "HOLD"
+}

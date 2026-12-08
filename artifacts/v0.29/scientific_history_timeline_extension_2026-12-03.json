@@ -1,0 +1,122 @@
+{
+  "status": "BUILT_CANDIDATE",
+  "event_ids": [
+    "bab53eb9-958a-59f7-8a5e-cb6d92606409",
+    "d1982121-111e-5bb3-99f7-782bb93832db",
+    "686ad843-20c6-5bf6-a9fa-3bc1761322c8",
+    "af56fc86-5a84-55bd-b660-e6cf73fdff61",
+    "80259e47-32a8-5f15-9de1-15a5669b0cb2"
+  ],
+  "events": [
+    {
+      "id": "bab53eb9-958a-59f7-8a5e-cb6d92606409",
+      "title": "Agriculture adopted by some human populations (approximate 12,000 years before present)",
+      "frame_id": "389a0fcc-4052-5dd3-9415-8388117e5d77",
+      "interval": [
+        "12000",
+        "12000"
+      ],
+      "uncertainty_model": "unquantified",
+      "source_ids": [
+        "5d0e16ce-f022-541a-b4b1-2a4110086014"
+      ],
+      "related_record_ids": [
+        "a89e9d51-c6e6-5d6f-8210-2a43682625f9",
+        "df444e54-d137-553f-9687-0bc937fa8908",
+        "2e567887-6bdb-5c19-b4f1-0966c237ba3d",
+        "9f9f2352-537a-5007-b3ea-5c619fdffdf2"
+      ]
+    },
+    {
+      "id": "d1982121-111e-5bb3-99f7-782bb93832db",
+      "title": "Darwin and Wallace present papers on natural selection",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "interval": [
+        "1858",
+        "1858"
+      ],
+      "uncertainty_model": "exact",
+      "source_ids": [
+        "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+      ],
+      "related_record_ids": [
+        "138d4bb8-2305-553a-aad5-83c0c3c591ba",
+        "7c6813e5-c2f9-5bbe-bee1-4f9fe9c7418e",
+        "cbc70fef-c02c-5082-9954-85d5670248a0",
+        "562cc65e-6cb0-5bc0-abfc-51063d08ec77"
+      ]
+    },
+    {
+      "id": "686ad843-20c6-5bf6-a9fa-3bc1761322c8",
+      "title": "Darwin's On the Origin of Species published",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "interval": [
+        "1859",
+        "1859"
+      ],
+      "uncertainty_model": "exact",
+      "source_ids": [
+        "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+      ],
+      "related_record_ids": []
+    },
+    {
+      "id": "af56fc86-5a84-55bd-b660-e6cf73fdff61",
+      "title": "Zero used as a numeral in calculations in India (source-reported fifth century CE)",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "interval": [
+        "400",
+        "499"
+      ],
+      "uncertainty_model": "unquantified",
+      "source_ids": [
+        "36bb47eb-1df0-52d2-a673-12f9670337d1"
+      ],
+      "related_record_ids": [
+        "86154837-01b7-5239-96d7-d420957c33db",
+        "99fb5abb-3fe3-5d5f-af66-f5162d6bf993",
+        "1523cc2e-9668-5335-a38d-1ebcb9851faf",
+        "68b8ac80-b797-5e31-9512-0fd05bd2e8a4"
+      ]
+    },
+    {
+      "id": "80259e47-32a8-5f15-9de1-15a5669b0cb2",
+      "title": "Negative numbers used for equations and debts in India (source-reported seventh century CE)",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "interval": [
+        "600",
+        "699"
+      ],
+      "uncertainty_model": "unquantified",
+      "source_ids": [
+        "36bb47eb-1df0-52d2-a673-12f9670337d1"
+      ],
+      "related_record_ids": []
+    }
+  ],
+  "darwin_wallace_to_publication_comparison": {
+    "status": "PRECEDES",
+    "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+    "uncertainty_applied": false,
+    "causality_inferred": false,
+    "left_id": "d1982121-111e-5bb3-99f7-782bb93832db",
+    "right_id": "686ad843-20c6-5bf6-a9fa-3bc1761322c8"
+  },
+  "darwin_wallace_to_publication_relation": {
+    "status": "PRECEDES",
+    "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+    "uncertainty_applied": false,
+    "causality_inferred": false,
+    "left_id": "d1982121-111e-5bb3-99f7-782bb93832db",
+    "right_id": "686ad843-20c6-5bf6-a9fa-3bc1761322c8",
+    "persisted": true,
+    "relation_id": "f0de2287-97f0-528d-aae8-efea41fde412",
+    "predicate": "PRECEDES",
+    "subject_id": "d1982121-111e-5bb3-99f7-782bb93832db",
+    "object_id": "686ad843-20c6-5bf6-a9fa-3bc1761322c8",
+    "epistemic_status": "candidate"
+  },
+  "agriculture_date_calendar_conversion": "not performed; source age retained in BP frame",
+  "science_truth_promoted": false,
+  "causality_inferred": false
+}

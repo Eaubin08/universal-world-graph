@@ -1,0 +1,1579 @@
+{
+  "summary": {
+    "schema_version": "1.0",
+    "id": "67f4b949-f173-5e7f-b3ee-826fd0f079bf",
+    "label": "Water-cycle summary enriched with groundwater quality",
+    "content": "The source states that the sun’s energy causes liquid water to evaporate into water vapor.\nThe source states that gravity causes water to flow downward on land.\nThe source says that downstream from these sources, contaminated water may cause harmful algal blooms , spread diseases, and harm habitats for wildlife.\nWater availability depends on when and how fast water moves (water timing) through the water cycle.\nHuman water use impacts the water cycle.\nOceans store 96 % of all water on Earth.\nFresh water is stored in liquid form in freshwater lakes artificial reservoirs rivers and wetlands.\nWater is stored in solid frozen form in ice sheets and glaciers.\nWater vapor is a gas.\nWater vapor is stored as atmospheric moisture over the ocean and land.\nfrozen water is stored in the soil.\nwater is stored as soil moisture.\nThe source says that water may change form between liquid solid and gas.\nCirculation mixes water.\nEnergy drives the continual movement of water between pools.\nEvapotranspiration is the main way water moves into the atmosphere from the land surface and oceans.\nPower plants contaminate water.\nRunoff carries chemicals sediment and sewage.\nClimate change affects the water cycle.\nClimate change impacts water quality.\nHumans rely on water for life.\nThe amount depends on how much water there is in each pool (water quantity).\nwater availability depends on how clean the water is (water quality).\nThe most common water quality problem is a bacterial contamination from septic tanks which are often used in rural areas that do n't have a sewage - treatment system.\nGroundwater is one of our most valuable resources.\nWater is the universal solvent with a grain of salt pun intended.\nWaterQualityWatch http://waterwatch.usgs.gov/wqwatch/ is a USGS web site that provides access to real time water - quality data collected in surface waters throughout the United States as part of the USGS mission to describe water resources.\nThe source reports Freshwater withdrawals at 281 Bgal / d or 87 percent of total withdrawals.\nThe source reports that Groundwater may contain hydrogen sulfide or other naturally occurring chemicals.\nThe source reports that Groundwater may contain petroleum, organic compounds, or other chemicals introduced by humans' activities.\nThe Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once within the past 13 months.\nAccording to the source, industrial discharges may affect groundwater quality.\nAccording to the source, contaminants may enter the groundwater.\nContaminants contaminate an aquifer.\nAccording to the source, leakage may contaminate groundwater.\nAccording to the source, pesticides may end up in water drawn from a well.\nThe physical properties play a large part in determining whether contaminants from the land surface will reach the groundwater.\nThe source compares the risk: greater for unconfined water - table aquifers than for confined aquifers.\nThe map shows the percentage of each State 's population that relies on their own well water for home use.\nGroundwater starts as precipitation.\nWater exists in the ground.\nWells provide a reliable and ample supply of water for home uses irrigation and industries.\nThe Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once.",
+    "domain": "hydrology",
+    "epistemic_status": "derived_from_sources",
+    "uncertainty": 0.4,
+    "provenance_ids": [
+      "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+      "ddee177b-3384-5b34-ace9-12f026a98acb"
+    ],
+    "record_type": "cumulative_knowledge_summary",
+    "context": {
+      "summary_type": "cumulative_extracts",
+      "input_summary_ids": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56",
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ],
+      "claims": [
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "ee485eac-2c68-5c50-a715-aae7c8be59b0"
+          ],
+          "proposition_ids": [
+            "58342a7d-65d6-5882-ad81-d4bf3a7ffd39"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "The source states that the sun’s energy causes liquid water to evaporate into water vapor.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "9e957ad5-cb4e-52cf-918e-8a95f96d7d4c"
+          ],
+          "proposition_ids": [
+            "a5e7a458-235b-5df3-822c-afc9c034bb60"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "The source states that gravity causes water to flow downward on land.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "5ce8858d-f9e8-50a8-bb74-d85f9a9b598b"
+          ],
+          "proposition_ids": [
+            "ff5d85da-9f5b-5bdc-a016-38a43cd1c920"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "The source says that downstream from these sources, contaminated water may cause harmful algal blooms , spread diseases, and harm habitats for wildlife.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "3d57bcbf-f26a-567a-ba54-49dbd8bcf2e4"
+          ],
+          "proposition_ids": [
+            "bd4f0061-8675-562a-913d-77b2c1dd3c6b"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Water availability depends on when and how fast water moves (water timing) through the water cycle.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "ec02c7f4-ccd0-5ea1-9e75-dae16d359d33"
+          ],
+          "proposition_ids": [
+            "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Human water use impacts the water cycle.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "ca714c41-8398-5ee8-bc41-c820eebc04d7"
+          ],
+          "proposition_ids": [
+            "464218d3-ba5f-596e-a8be-b643e269b317"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Oceans store 96 % of all water on Earth.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "13d60df2-d480-5a01-946f-51b492986054"
+          ],
+          "proposition_ids": [
+            "b9f81b24-f029-5a0e-99f1-46ba8f12218b"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Fresh water is stored in liquid form in freshwater lakes artificial reservoirs rivers and wetlands.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "883005e5-0a73-5bde-937b-7400f6f847ee"
+          ],
+          "proposition_ids": [
+            "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Water is stored in solid frozen form in ice sheets and glaciers.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "27ceb4c5-b64a-5972-8b30-c3b1024e4e59"
+          ],
+          "proposition_ids": [
+            "6e705599-1ba7-5f13-b953-fb40773c9b91"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Water vapor is a gas.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "42e9478f-ff23-5843-a48e-677742c6cb79"
+          ],
+          "proposition_ids": [
+            "fd4c1595-d910-5877-8fbb-a0cc824ee37d"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Water vapor is stored as atmospheric moisture over the ocean and land.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "1299fac2-832c-54de-ae69-eb1aaf25d193"
+          ],
+          "proposition_ids": [
+            "4d5f2b76-365b-5af9-8b2d-1ba28893dc37"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "frozen water is stored in the soil.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "2767a710-1b1e-54f7-9b00-1200f01da730"
+          ],
+          "proposition_ids": [
+            "3e24d212-b98e-5b3b-8fe1-4983375e6d2e"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "water is stored as soil moisture.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "7e731e4b-2349-557b-b4ce-2adfb5c5ad9e"
+          ],
+          "proposition_ids": [
+            "8ef905cd-4a89-57b4-a21d-3087cee08418"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "The source says that water may change form between liquid solid and gas.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "852d1b10-f5de-57f9-b106-35990a0b7c61"
+          ],
+          "proposition_ids": [
+            "714b4d1a-21c2-57c0-a200-76a7ec54bf8e"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Circulation mixes water.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "f43f703e-2bd8-5288-95d3-8edee3c7fdad"
+          ],
+          "proposition_ids": [
+            "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Energy drives the continual movement of water between pools.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "b05b135a-2da4-5614-bcfc-70bc875bdfca"
+          ],
+          "proposition_ids": [
+            "68c5d978-54b2-597c-b525-d7c1ebe10159"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Evapotranspiration is the main way water moves into the atmosphere from the land surface and oceans.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "a71bc238-3fed-5e0e-a008-27abf29a6ab7"
+          ],
+          "proposition_ids": [
+            "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Power plants contaminate water.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "76dc67f8-fddb-569e-ad92-9f5e3c636691"
+          ],
+          "proposition_ids": [
+            "7e29bc04-8bab-525d-a243-e19d1bbb2bbe"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Runoff carries chemicals sediment and sewage.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "9c9e1dd8-e5ee-517e-97ba-e2b97e59101b"
+          ],
+          "proposition_ids": [
+            "ee446cf6-5767-52c0-8722-3b3482bfca63"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Climate change affects the water cycle.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "4890f233-2628-5048-9f40-53db6df7c836"
+          ],
+          "proposition_ids": [
+            "acbe243b-2247-58c0-a562-9128d9960757"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Climate change impacts water quality.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "b1fe24e8-7588-571b-b2cc-750f42c1ca90"
+          ],
+          "proposition_ids": [
+            "731e72c5-7df1-550b-8438-9edbb27826b1"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "Humans rely on water for life.",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "48e65c30-a3c3-5b0b-b22a-d1d7d335378c"
+          ],
+          "proposition_ids": [
+            "6d0f304d-6c87-58ef-88ef-d54587a24100"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "The amount depends on how much water there is in each pool (water quantity).",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "epistemic_status": "asserted_in_source",
+          "evidence_ids": [
+            "8315e6c5-1073-5966-943e-d235fa150358"
+          ],
+          "proposition_ids": [
+            "46c5d93d-2643-53ed-8ca8-af154514ae39"
+          ],
+          "source_ids": [
+            "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+          ],
+          "text": "water availability depends on how clean the water is (water quality).",
+          "occurrences": [
+            "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "243f1111-f352-57be-9d03-253620fbee79"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "149600e1-0930-59b8-87bc-38445d09bb90",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:18:token:320",
+          "status": "source_attributed_candidate",
+          "text": "The most common water quality problem is a bacterial contamination from septic tanks which are often used in rural areas that do n't have a sewage - treatment system.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "a1a27a17-85f4-572d-9571-36c23ea2de1c"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:50:token:1052",
+          "status": "source_attributed_candidate",
+          "text": "Groundwater is one of our most valuable resources.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "108b6c67-51a7-518e-9907-429a91df284e"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:84:token:1634",
+          "status": "source_attributed_candidate",
+          "text": "Water is the universal solvent with a grain of salt pun intended.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "746f2933-051d-5d50-be4a-335d5f019683"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:121:token:2349",
+          "status": "source_attributed_candidate",
+          "text": "WaterQualityWatch http://waterwatch.usgs.gov/wqwatch/ is a USGS web site that provides access to real time water - quality data collected in surface waters throughout the United States as part of the USGS mission to describe water resources.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "12218e21-04a8-5e60-a8f8-23f337f1dfa5"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:139:token:2749",
+          "status": "source_attributed_candidate",
+          "text": "The source reports Freshwater withdrawals at 281 Bgal / d or 87 percent of total withdrawals.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "62304671-7397-5aac-b32e-b7c9d916e090"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "line:54:sentence:35",
+          "status": "source_attributed_candidate",
+          "text": "The source reports that Groundwater may contain hydrogen sulfide or other naturally occurring chemicals.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "6a0022bc-7c42-5e18-887b-55d82d5daa6c"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "line:54:sentence:36",
+          "status": "source_attributed_candidate",
+          "text": "The source reports that Groundwater may contain petroleum, organic compounds, or other chemicals introduced by humans' activities.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "e3a0fc62-0a3b-53f9-8018-7ccba11d3d75"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "2998982b-4467-5b60-8ec6-f53160578b94",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "line:117:sentence:139",
+          "status": "source_attributed_candidate",
+          "text": "The Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once within the past 13 months.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "bf7367c8-fc4e-57b3-b41e-1bd74aa662e9"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "051cd28b-88ab-5024-81a4-64a27111d7c2",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:26:token:509",
+          "status": "source_attributed_candidate",
+          "text": "According to the source, industrial discharges may affect groundwater quality.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "8040e2f4-963f-5ff8-9589-565c575f7882"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:27:token:525",
+          "status": "source_attributed_candidate",
+          "text": "According to the source, contaminants may enter the groundwater.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "75f6809e-188c-563f-8368-3f55e5da2c69"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "c466435d-f468-5466-bc22-b82e8b54c1f5",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:27:token:529",
+          "status": "source_attributed_candidate",
+          "text": "Contaminants contaminate an aquifer.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "257039a7-5374-5261-a2d4-41e0dd5e1e5a"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:32:token:629",
+          "status": "source_attributed_candidate",
+          "text": "According to the source, leakage may contaminate groundwater.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "24e1716b-c3da-5413-badc-3c8225a3cc0e"
+          ],
+          "modality": "possible",
+          "polarity": "positive",
+          "proposition_id": "8a158936-44a9-520b-aaec-811816a592b8",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:33:token:653",
+          "status": "source_attributed_candidate",
+          "text": "According to the source, pesticides may end up in water drawn from a well.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "f70ff75c-5221-58dc-93a6-9b681739dbeb"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:36:token:724",
+          "status": "source_attributed_candidate",
+          "text": "The physical properties play a large part in determining whether contaminants from the land surface will reach the groundwater.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "a018ad45-5c35-58b7-82bc-80553c825b42"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:37:token:745",
+          "status": "source_attributed_candidate",
+          "text": "The source compares the risk: greater for unconfined water - table aquifers than for confined aquifers.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "0543e2f4-9abc-54f9-9ca7-6ba30c95ba17"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:43:token:917",
+          "status": "source_attributed_candidate",
+          "text": "The map shows the percentage of each State 's population that relies on their own well water for home use.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "99373114-4919-5269-b044-67d25a890625"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:52:token:1090",
+          "status": "source_attributed_candidate",
+          "text": "Groundwater starts as precipitation.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "ce698aeb-1b03-5397-9014-2f8a197aa90e"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:62:token:1270",
+          "status": "source_attributed_candidate",
+          "text": "Water exists in the ground.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "7c2aeab0-7ac4-543c-b92c-41ce50ebb91f"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:69:token:1366",
+          "status": "source_attributed_candidate",
+          "text": "Wells provide a reliable and ample supply of water for home uses irrigation and industries.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        },
+        {
+          "conditions": [],
+          "evidence_ids": [
+            "3b73030d-fcc6-5e28-bfbc-109dcf5ab093"
+          ],
+          "modality": "asserted",
+          "polarity": "positive",
+          "proposition_id": "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+          "quantifier": "unspecified",
+          "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+          "source_ids": [
+            "ddee177b-3384-5b34-ace9-12f026a98acb"
+          ],
+          "source_locator": "sentence:125:token:2437",
+          "status": "source_attributed_candidate",
+          "text": "The Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once.",
+          "occurrences": [
+            "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+          ]
+        }
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "versions_preserved": true,
+      "independence_not_implied": true,
+      "production_method": "merge_source_linked_extractive_claims"
+    }
+  },
+  "claims": [
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "ee485eac-2c68-5c50-a715-aae7c8be59b0"
+      ],
+      "proposition_ids": [
+        "58342a7d-65d6-5882-ad81-d4bf3a7ffd39"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "The source states that the sun’s energy causes liquid water to evaporate into water vapor.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "9e957ad5-cb4e-52cf-918e-8a95f96d7d4c"
+      ],
+      "proposition_ids": [
+        "a5e7a458-235b-5df3-822c-afc9c034bb60"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "The source states that gravity causes water to flow downward on land.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "5ce8858d-f9e8-50a8-bb74-d85f9a9b598b"
+      ],
+      "proposition_ids": [
+        "ff5d85da-9f5b-5bdc-a016-38a43cd1c920"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "The source says that downstream from these sources, contaminated water may cause harmful algal blooms , spread diseases, and harm habitats for wildlife.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "3d57bcbf-f26a-567a-ba54-49dbd8bcf2e4"
+      ],
+      "proposition_ids": [
+        "bd4f0061-8675-562a-913d-77b2c1dd3c6b"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Water availability depends on when and how fast water moves (water timing) through the water cycle.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "ec02c7f4-ccd0-5ea1-9e75-dae16d359d33"
+      ],
+      "proposition_ids": [
+        "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Human water use impacts the water cycle.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "ca714c41-8398-5ee8-bc41-c820eebc04d7"
+      ],
+      "proposition_ids": [
+        "464218d3-ba5f-596e-a8be-b643e269b317"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Oceans store 96 % of all water on Earth.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "13d60df2-d480-5a01-946f-51b492986054"
+      ],
+      "proposition_ids": [
+        "b9f81b24-f029-5a0e-99f1-46ba8f12218b"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Fresh water is stored in liquid form in freshwater lakes artificial reservoirs rivers and wetlands.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "883005e5-0a73-5bde-937b-7400f6f847ee"
+      ],
+      "proposition_ids": [
+        "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Water is stored in solid frozen form in ice sheets and glaciers.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "27ceb4c5-b64a-5972-8b30-c3b1024e4e59"
+      ],
+      "proposition_ids": [
+        "6e705599-1ba7-5f13-b953-fb40773c9b91"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Water vapor is a gas.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "42e9478f-ff23-5843-a48e-677742c6cb79"
+      ],
+      "proposition_ids": [
+        "fd4c1595-d910-5877-8fbb-a0cc824ee37d"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Water vapor is stored as atmospheric moisture over the ocean and land.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "1299fac2-832c-54de-ae69-eb1aaf25d193"
+      ],
+      "proposition_ids": [
+        "4d5f2b76-365b-5af9-8b2d-1ba28893dc37"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "frozen water is stored in the soil.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "2767a710-1b1e-54f7-9b00-1200f01da730"
+      ],
+      "proposition_ids": [
+        "3e24d212-b98e-5b3b-8fe1-4983375e6d2e"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "water is stored as soil moisture.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "7e731e4b-2349-557b-b4ce-2adfb5c5ad9e"
+      ],
+      "proposition_ids": [
+        "8ef905cd-4a89-57b4-a21d-3087cee08418"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "The source says that water may change form between liquid solid and gas.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "852d1b10-f5de-57f9-b106-35990a0b7c61"
+      ],
+      "proposition_ids": [
+        "714b4d1a-21c2-57c0-a200-76a7ec54bf8e"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Circulation mixes water.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "f43f703e-2bd8-5288-95d3-8edee3c7fdad"
+      ],
+      "proposition_ids": [
+        "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Energy drives the continual movement of water between pools.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "b05b135a-2da4-5614-bcfc-70bc875bdfca"
+      ],
+      "proposition_ids": [
+        "68c5d978-54b2-597c-b525-d7c1ebe10159"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Evapotranspiration is the main way water moves into the atmosphere from the land surface and oceans.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "a71bc238-3fed-5e0e-a008-27abf29a6ab7"
+      ],
+      "proposition_ids": [
+        "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Power plants contaminate water.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "76dc67f8-fddb-569e-ad92-9f5e3c636691"
+      ],
+      "proposition_ids": [
+        "7e29bc04-8bab-525d-a243-e19d1bbb2bbe"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Runoff carries chemicals sediment and sewage.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "9c9e1dd8-e5ee-517e-97ba-e2b97e59101b"
+      ],
+      "proposition_ids": [
+        "ee446cf6-5767-52c0-8722-3b3482bfca63"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Climate change affects the water cycle.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "4890f233-2628-5048-9f40-53db6df7c836"
+      ],
+      "proposition_ids": [
+        "acbe243b-2247-58c0-a562-9128d9960757"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Climate change impacts water quality.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "b1fe24e8-7588-571b-b2cc-750f42c1ca90"
+      ],
+      "proposition_ids": [
+        "731e72c5-7df1-550b-8438-9edbb27826b1"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "Humans rely on water for life.",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "48e65c30-a3c3-5b0b-b22a-d1d7d335378c"
+      ],
+      "proposition_ids": [
+        "6d0f304d-6c87-58ef-88ef-d54587a24100"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "The amount depends on how much water there is in each pool (water quantity).",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "epistemic_status": "asserted_in_source",
+      "evidence_ids": [
+        "8315e6c5-1073-5966-943e-d235fa150358"
+      ],
+      "proposition_ids": [
+        "46c5d93d-2643-53ed-8ca8-af154514ae39"
+      ],
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+      ],
+      "text": "water availability depends on how clean the water is (water quality).",
+      "occurrences": [
+        "2f2f481f-77a3-51c7-a1e6-3cc4a530ca56"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "243f1111-f352-57be-9d03-253620fbee79"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "149600e1-0930-59b8-87bc-38445d09bb90",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:18:token:320",
+      "status": "source_attributed_candidate",
+      "text": "The most common water quality problem is a bacterial contamination from septic tanks which are often used in rural areas that do n't have a sewage - treatment system.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "a1a27a17-85f4-572d-9571-36c23ea2de1c"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:50:token:1052",
+      "status": "source_attributed_candidate",
+      "text": "Groundwater is one of our most valuable resources.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "108b6c67-51a7-518e-9907-429a91df284e"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:84:token:1634",
+      "status": "source_attributed_candidate",
+      "text": "Water is the universal solvent with a grain of salt pun intended.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "746f2933-051d-5d50-be4a-335d5f019683"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:121:token:2349",
+      "status": "source_attributed_candidate",
+      "text": "WaterQualityWatch http://waterwatch.usgs.gov/wqwatch/ is a USGS web site that provides access to real time water - quality data collected in surface waters throughout the United States as part of the USGS mission to describe water resources.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "12218e21-04a8-5e60-a8f8-23f337f1dfa5"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:139:token:2749",
+      "status": "source_attributed_candidate",
+      "text": "The source reports Freshwater withdrawals at 281 Bgal / d or 87 percent of total withdrawals.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "62304671-7397-5aac-b32e-b7c9d916e090"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "line:54:sentence:35",
+      "status": "source_attributed_candidate",
+      "text": "The source reports that Groundwater may contain hydrogen sulfide or other naturally occurring chemicals.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "6a0022bc-7c42-5e18-887b-55d82d5daa6c"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "line:54:sentence:36",
+      "status": "source_attributed_candidate",
+      "text": "The source reports that Groundwater may contain petroleum, organic compounds, or other chemicals introduced by humans' activities.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "e3a0fc62-0a3b-53f9-8018-7ccba11d3d75"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "2998982b-4467-5b60-8ec6-f53160578b94",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "line:117:sentence:139",
+      "status": "source_attributed_candidate",
+      "text": "The Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once within the past 13 months.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "bf7367c8-fc4e-57b3-b41e-1bd74aa662e9"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "051cd28b-88ab-5024-81a4-64a27111d7c2",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:26:token:509",
+      "status": "source_attributed_candidate",
+      "text": "According to the source, industrial discharges may affect groundwater quality.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "8040e2f4-963f-5ff8-9589-565c575f7882"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:27:token:525",
+      "status": "source_attributed_candidate",
+      "text": "According to the source, contaminants may enter the groundwater.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "75f6809e-188c-563f-8368-3f55e5da2c69"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "c466435d-f468-5466-bc22-b82e8b54c1f5",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:27:token:529",
+      "status": "source_attributed_candidate",
+      "text": "Contaminants contaminate an aquifer.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "257039a7-5374-5261-a2d4-41e0dd5e1e5a"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:32:token:629",
+      "status": "source_attributed_candidate",
+      "text": "According to the source, leakage may contaminate groundwater.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "24e1716b-c3da-5413-badc-3c8225a3cc0e"
+      ],
+      "modality": "possible",
+      "polarity": "positive",
+      "proposition_id": "8a158936-44a9-520b-aaec-811816a592b8",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:33:token:653",
+      "status": "source_attributed_candidate",
+      "text": "According to the source, pesticides may end up in water drawn from a well.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "f70ff75c-5221-58dc-93a6-9b681739dbeb"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:36:token:724",
+      "status": "source_attributed_candidate",
+      "text": "The physical properties play a large part in determining whether contaminants from the land surface will reach the groundwater.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "a018ad45-5c35-58b7-82bc-80553c825b42"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:37:token:745",
+      "status": "source_attributed_candidate",
+      "text": "The source compares the risk: greater for unconfined water - table aquifers than for confined aquifers.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "0543e2f4-9abc-54f9-9ca7-6ba30c95ba17"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:43:token:917",
+      "status": "source_attributed_candidate",
+      "text": "The map shows the percentage of each State 's population that relies on their own well water for home use.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "99373114-4919-5269-b044-67d25a890625"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:52:token:1090",
+      "status": "source_attributed_candidate",
+      "text": "Groundwater starts as precipitation.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "ce698aeb-1b03-5397-9014-2f8a197aa90e"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:62:token:1270",
+      "status": "source_attributed_candidate",
+      "text": "Water exists in the ground.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "7c2aeab0-7ac4-543c-b92c-41ce50ebb91f"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:69:token:1366",
+      "status": "source_attributed_candidate",
+      "text": "Wells provide a reliable and ample supply of water for home uses irrigation and industries.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    },
+    {
+      "conditions": [],
+      "evidence_ids": [
+        "3b73030d-fcc6-5e28-bfbc-109dcf5ab093"
+      ],
+      "modality": "asserted",
+      "polarity": "positive",
+      "proposition_id": "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+      "quantifier": "unspecified",
+      "source_id": "ddee177b-3384-5b34-ace9-12f026a98acb",
+      "source_ids": [
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "source_locator": "sentence:125:token:2437",
+      "status": "source_attributed_candidate",
+      "text": "The Active Groundwater Level Network contains water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once.",
+      "occurrences": [
+        "d8b4bc99-3fc4-517f-b533-9a22859e7bdf"
+      ]
+    }
+  ],
+  "source_ids": [
+    "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+    "ddee177b-3384-5b34-ace9-12f026a98acb"
+  ],
+  "prior_versions_preserved": true,
+  "independence_established": false,
+  "limitations": [
+    "Cumulative summary combines source-linked extracts; repeated passages are deduplicated and are not independent corroboration."
+  ]
+}

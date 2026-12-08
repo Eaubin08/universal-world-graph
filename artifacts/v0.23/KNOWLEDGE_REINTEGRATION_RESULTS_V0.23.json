@@ -1,0 +1,585 @@
+{
+  "excluded_entries_examined": 71,
+  "per_entry_associations": [
+    {
+      "proposition_id": "1febe604-b78c-512f-9007-1f297ac67f4f",
+      "reason": "clause_or_document_structure_misread_as_entity",
+      "problem_ids": [
+        "7bd602da-96c4-557a-ae2e-7b6182fe279c"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "cdcbf8a5-0df6-51b5-917d-656f8ecb4e29",
+      "reason": "clause_or_document_structure_misread_as_entity",
+      "problem_ids": [
+        "61273587-c52d-5320-b409-5f6f68ce41d4"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f58754af-ff45-5c6b-963f-5303015cc45c",
+      "reason": "clause_or_document_structure_misread_as_entity",
+      "problem_ids": [
+        "5ae524fd-cf31-51f6-8e26-f6d2c41ecfbc"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "eb8420df-978e-58cf-aa54-0a4b52b1ed36",
+      "reason": "clause_or_document_structure_misread_as_entity",
+      "problem_ids": [
+        "722f4161-5952-592a-a49f-67e682892e31"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "5148006a-0926-5753-a21c-69fab108027a",
+      "reason": "pronoun_or_discourse_reference_not_resolved",
+      "problem_ids": [
+        "0cfdd435-8da9-54f5-bffa-d0d1ef755483"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "38049066-b4ef-56a0-9274-eb184beb2033",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "5674acde-3587-5f5c-ac4c-a751eb648c29"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "5d548f8d-04a6-5d02-8fc1-9464695c0145",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6b993e0e-4cc4-5bdc-b902-5cdf406627c0"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "d952aed2-6025-50d6-9901-8ac2ffa7ac4b",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "4115cb11-5cf1-57bc-9021-c0ab366b5edf"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "877b3d59-6587-5fc0-acfa-886bfcaefdff",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "9e55a051-f179-526f-975a-7932bfdf35d1"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "5089392e-38ac-5635-ad15-829df0b1cdba",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "cef6a040-554e-50af-b6e5-652dcbbd34c3"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "38081fa3-2d10-5c31-a0a0-6029c4acc938",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "bc729cf7-f7ef-58f2-a10c-2c2699c69b6d"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "10dfec2d-b283-5859-8528-f5609bffe378",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "bc15236a-2e5b-53e2-9af4-322b7d6ff62c"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "759ebddb-6988-5ecf-91fd-340d520ede8a",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "106ad2d2-dd99-52fa-85c7-6dc071d8b5f5"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "bb3411c6-a6cd-5e9a-ae8a-03db6cb7667a",
+      "reason": "passive_voice_roles_not_reconstructed",
+      "problem_ids": [
+        "355081ea-f313-5483-bbb2-d9eec2299bec"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "3acc6f4d-dacb-57a6-8134-abae0555cff6",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "a527a05b-bd5f-57db-a1b4-764468684dee"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "404e74ad-66d9-55e2-a290-ec16fd1971bd",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "235dedf5-38a1-570e-b9e4-18063442a8eb"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "a8da1194-6689-5829-8f4f-bf916cc56ee5",
+      "reason": "passive_voice_roles_not_reconstructed",
+      "problem_ids": [
+        "a8edcbd6-52f4-5eff-9274-2a9d337ed35b"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f823e532-5d4a-56ea-afc5-fd2c1d4730a3",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "a5b42163-b89f-5c3e-9b78-23f60d33852e"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "b3d292cb-fee2-5bf7-9398-904c6e9c30f7",
+      "reason": "passive_voice_roles_not_reconstructed",
+      "problem_ids": [
+        "bffeed41-9dc5-5ba1-8e3b-05a30759c6c5"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "3cea0fc8-70e7-582a-aae8-3774588d117e",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "7d8ffca3-c09c-5d5f-a44b-644ced428310"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "76fcaf10-54b4-5f24-8694-3fb10b6ec15c",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "bc019b32-f059-53f0-a098-c52895ded8bf"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "fdcf2da0-92a7-5424-9612-9ee85108fc95",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "3d4f289a-5645-56ab-b58e-f01eb69d0ae0"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f3bfeaf1-499b-51a0-89e4-ce162aa9ca61",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6d903c5b-2a71-560a-a9e6-aa627c01763e"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "3c8d49d8-dab5-5238-bc09-af94e5e3dca9",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "53905e5e-b1b2-5a84-8d39-3eb2e0037bc0"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "a6075d1b-a567-5504-b58e-7176245d59ee",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6d909c4f-2692-5fdd-9c04-9716d4afc04e"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "99889da1-7819-559d-96e6-c21e2ec68533",
+      "reason": "passive_voice_roles_not_reconstructed",
+      "problem_ids": [
+        "2934e6ea-ae36-5e53-9299-c3886948a5ae"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "25b5c8fe-b35a-5878-8271-e0a185768fc8",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "435515ca-24a9-5411-97bf-ab87d4edb8bc"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "ed78a0ab-39b8-5339-af6a-49f85a0b3ec1",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "707ad40d-6d05-537a-bd3f-a2343c871749"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "2e3d46ba-71ef-5ea6-9114-39a70f203166",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "0b0cd6f9-9de0-5161-8300-1e0eaa1f880f"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "580f7ebe-b8d8-5c42-b75f-c4e059f82697",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6c50b8d4-a346-5239-bc97-41dd30d1c72c"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "4408cfdb-5c5f-511b-9d90-65fac162926f"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "adb1e710-ca98-5823-b187-99243c60ba80"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "de6197a7-cfcf-5486-a5b7-cac1248cd336",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "d2b86fad-7335-56f0-9138-d8f050ff47f7"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "bfd04ae8-d14a-5f48-b576-c0155b483559",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "3524ac99-6cc9-5670-a3d8-d1cdc0fd89cf"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "ae2a5f6f-ac92-5549-8e82-f63cd75818e3",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "14fe336b-2596-53f5-9069-2f092fba9de8"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "2175d425-3af3-5052-82f0-7be190cbf0b8",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "27c97f58-2ec1-586d-9977-4a3ea0a8676f"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "2a702cab-cb82-5509-bf2f-ff184ee8d660",
+      "reason": "incomplete_or_exophoric_subject",
+      "problem_ids": [
+        "cfdf2928-fdb8-5ea0-bc1b-5be731fd1b88"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "3b87c8b9-d624-525d-b28a-0078e120d55d",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "12321ecb-f8e2-58bd-a6e5-7466db4883bc"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "af3fb16e-b666-5e3a-9571-3c9d6e3841b2",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "b578a01b-5559-5fec-8111-d2d17947a690"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "85f2f090-fe81-501c-9e66-3b99ba9120b6",
+      "reason": "unresolved_quantitative_referent",
+      "problem_ids": [
+        "7aea7310-1b3c-5e6c-b0ad-62bd191f2cb1"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "091e21be-0e24-5d81-81f7-2d395b629296",
+      "reason": "unresolved_anaphor_or_interrogative_object",
+      "problem_ids": [
+        "d4ff7c70-9df3-55ec-bb22-59273659ff21"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "1d178595-0edd-5ddc-b585-fa1cf64053dd",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "a7b754f2-41a0-5c3f-9ed3-1cff2c496481"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f36b42d1-2bd8-5840-b698-1546fe75408c",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "f0300ca8-2304-56d9-9437-102ad7a24386"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "70e2cbce-399e-5aec-a562-2954cca08475",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "47123e24-2023-5963-b2d2-497e6d40bac5"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "e336a9de-d3a3-56da-b24c-f3b2f93d9d91",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "06bc3bea-3f93-511e-bdbf-6943709ef782"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "0be8aa86-4c23-540e-8a6f-9ddc8433c35e",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "e35e3a4b-15db-5fb5-933b-a9e6d49c9e56"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "64e8c853-161a-58ee-968c-a15d3c9f7a13",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "c53a7225-887e-573d-b842-d1e0708ef7f2"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "fb618b70-83dd-5cd5-978b-92fb10382f05",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6c832d18-6d79-5c4d-b75b-273aac3323f2"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "90e2f746-256c-5b3b-a44c-df6ffcec4bf4",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "73a4441b-e5ce-583f-a769-334a0415278c"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "87b94c97-65f1-5932-974d-18369514d0cf",
+      "reason": "pronoun_or_discourse_reference_not_resolved",
+      "problem_ids": [
+        "68e9a602-91bf-5d1e-ba4e-8826d066a069"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "3bca3c46-bfd0-57e7-8130-6f687cabf3ac",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "8aa0bf4d-7847-5b0f-8ea2-d5c505005fc9"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "812c8ed2-a902-522d-ae99-6af92b8eb4ff",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "1b6c104d-abac-5b35-a321-1b8af0ecabb3"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "5bd51e26-175d-51d0-a2f4-b2a0e3d567a5",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "7276a83e-101f-532f-b11f-ba83f7cb0aa4"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "497bfad8-0d33-57aa-99a6-44b3316a3b78",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "d3ab218d-ba63-5a32-b83a-71e2f224186f"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "af691c18-81de-5193-aa69-776f224ccf7b",
+      "reason": "unresolved_anaphor_or_interrogative_object",
+      "problem_ids": [
+        "daa33bba-ec5b-5053-ac80-70f98a973c26"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "ed99ae5b-7ed6-5d77-9e8c-b8d65d63b5b6",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "e443eecb-bcec-5e6d-adcc-a7c4f8c6307b"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "a407da31-e6c8-5dd0-ad58-2dd73b69175f",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "0ea4610f-ed8d-5476-bddb-e2cad4ef7412"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "6360e312-b4bb-5274-b62f-22c7f7be45c7",
+      "reason": "malformed_definition_candidate",
+      "problem_ids": [
+        "e002b61d-50ae-5d3d-a449-29b3f68af3fe"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "a6d1b724-7927-5451-8987-23737b9a41f6",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "030754f7-343f-565a-936e-97df125d19e0"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "25398e90-f8da-50b0-b328-f23fb08ade0c",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "6d7076f0-f115-5319-9785-4becaf6f1d41"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f060e0a5-8695-5b34-9f92-4f698d56e48a",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "76f41b69-9aca-574b-bd0d-39411f3ea13d"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "2c1f4346-ed74-50f2-907a-c71018e4e3f2",
+      "reason": "no_trusted_deterministic_realizer_for_predicate",
+      "problem_ids": [
+        "9ce7fb5d-1be1-54d1-8285-4395387b5c02"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "401f742f-25de-5d1c-acde-938ad6a751a9",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "e4b9f93d-8088-52af-a775-5f51efe9c114"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "214e4810-728a-5da3-850c-13ebeb1c21e5",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "c98b3285-0204-55d4-ae5a-ef58748fd979"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "feccd9d3-2e86-56fe-bb3f-5f9d8134ba08",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "53cd7b83-100c-568f-a196-5a54a5d3016d"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "1eadf315-a7fe-5659-b6c2-ea0b7b4e7896",
+      "reason": "partial_or_unresolved_structure",
+      "problem_ids": [
+        "dc62dd64-1ce5-5ed0-b17e-8c3604acdfc1"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "2e20a5af-6ac4-564b-a52d-7a8a0e0fbdc9",
+      "reason": "incomplete_or_exophoric_subject",
+      "problem_ids": [
+        "4606d4b6-60b9-5cc4-a1bc-97da25eaa3e1"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "62cbab38-4837-58a9-b56e-c42a1d05f601",
+      "reason": "incomplete_or_misparsed_predicate_arguments",
+      "problem_ids": [
+        "3104a89b-6ff6-59b7-a5bf-4389495c5831"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "28cd5697-bae7-5904-bae2-1a418792d6ca",
+      "reason": "incomplete_or_misparsed_predicate_arguments",
+      "problem_ids": [
+        "fdd603d3-76ec-5ae2-89a6-e5f7333358ce"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "f6745382-e5d3-5e41-9e82-95fa86eb22c5",
+      "reason": "truncated_or_clause_dependent_object",
+      "problem_ids": [
+        "f0ecbb62-06ae-5b06-95e3-40ace47c4058"
+      ],
+      "associated": true
+    },
+    {
+      "proposition_id": "7f491b3f-689f-53bc-8f42-bb0ba1517bd5",
+      "reason": "orphaned_quantitative_fragment",
+      "problem_ids": [
+        "f8302243-a500-5c37-a461-d3980dc7a311"
+      ],
+      "associated": true
+    }
+  ],
+  "unassociated_entries": [],
+  "candidate_reconstructed_problem_ids": [
+    "1fe1353c-16b1-5a4a-9e46-8cf3111105e7",
+    "235dedf5-38a1-570e-b9e4-18063442a8eb",
+    "30850cbc-4493-5307-b28a-c322385d02dc",
+    "923874c9-2b67-5dab-94f3-59311a70a731",
+    "cef6a040-554e-50af-b6e5-652dcbbd34c3",
+    "d0c90e1a-53e6-5f2c-9613-32af96695c7a",
+    "f3b955d7-34bc-5c24-b270-df5ef2b483b8"
+  ],
+  "verified_scientific_reintegrations": 0,
+  "association_method": "each exclusion matched against persisted original_proposition_id and exact defect; no global counter subtraction"
+}

@@ -1,0 +1,9 @@
+{
+  "initial_campaign_processing_seconds": 678.688,
+  "problem_count": 91,
+  "average_campaign_seconds_per_problem_including_startup_and_memory_retrieval": 7.4581,
+  "report_regeneration_seconds": 5.191,
+  "recovery_after_restart": "not measured separately",
+  "amortization_threshold": null,
+  "reason": "per-operation durations and a quality-matched no-experience control were not recorded"
+}

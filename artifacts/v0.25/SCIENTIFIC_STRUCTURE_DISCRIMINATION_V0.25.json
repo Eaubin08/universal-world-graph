@@ -1,0 +1,137 @@
+{
+  "status": "PARTIAL",
+  "source_linked_kinds": {
+    "semantic_proposition": 889,
+    "method": 298,
+    "mathematical_expression": 275,
+    "knowledge_summary": 46
+  },
+  "safe_math_attempts": {
+    "attempts": [
+      {
+        "record_id": "17fdc131-6dca-5729-809e-4e1ac6d9a1b3",
+        "candidate_expression": "expr = x ** 2 / exp ( x ) >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "1f0997be-9c27-5067-b17a-4cff3819efe9",
+        "candidate_expression": "integ = Integral ( sin ( x ** 2 ), x ) >>> integ ⌠ ⎮ ⎛ 2⎞ ⎮ sin⎝x ⎠ dx ⌡ >>> integ",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "30b3e092-20d3-54e7-83c9-1110deaa553d",
+        "candidate_expression": "expr = integrate ( x ** x , x ) >>> print ( expr ) Integral(x**x, x) >>> expr ⌠ ⎮ x ⎮ x dx ⌡",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "3d29b02a-d863-5695-8798-e143adcb9ba3",
+        "candidate_expression": "f = Function ( 'f' ) >>> d2fdx2 = f ( x )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "45b76ae2-8e63-551e-87a2-6d49f10f31d0",
+        "candidate_expression": "x = x_0\\) terms of order \\(x^n\\) , use f(x)",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "725a96bd-ea7a-56f1-ac14-84a368e79f7f",
+        "candidate_expression": "b = symbols ( 'm n a b' ) >>> expr = ( a * x + b ) ** m >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "7449b2e6-df3c-5e78-86ad-33527f0f04d9",
+        "candidate_expression": "expr = Limit (( cos ( x ) - 1 ) / x , x , 0 ) >>> expr ⎛cos(x) - 1⎞ lim ⎜──────────⎟ x─→0⁺⎝ x ⎠ >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "751dec07-7d3a-5e40-98c5-55163cfd7abb",
+        "candidate_expression": "z = symbols ( 'x y z' ) >>> init_printing ( use_unicode = True )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "7d99454a-4684-5e0d-b286-055b0148caf5",
+        "candidate_expression": "expr = exp ( sin ( x )) >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "913a2119-02ee-57e4-876c-1eac98f8e5c5",
+        "candidate_expression": "f = Function ( 'f' ) >>> dfdx = f ( x )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "9687a325-a861-542a-9dd1-fde559ea00a4",
+        "candidate_expression": "expr = exp ( x * y * z ) >>> diff ( expr , x , y , y , z , z , z , z ) 3 2 ⎛ 3 3 3 2 2 2 ⎞ x⋅y⋅z x ⋅",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "97a37177-8eb1-5e6d-8bcf-2d063146fe43",
+        "candidate_expression": "integ = Integral ( x ** y * exp ( - x ), ( x , 0 , oo )) >>> integ ∞ ⌠ ⎮ y -x ⎮ x ⋅ℯ dx ⌡ 0 >>> integ",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "c6bf6b68-a43b-5d69-b858-06c628c6f2cc",
+        "candidate_expression": "x0 = 6 ) 2 3 4 5 (x - 6) (x - 6) (x - 6) (x - 6) ⎛ 6 ⎞ -5 + ────────",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "d3afbcb0-77d2-580d-85ab-cdc236dc0889",
+        "candidate_expression": "x = Symbol ( 'x' ) >>> integral = Integral ( sqrt ( 2 ) * x , ( x , 0 , 1 )) >>> integral 1 ⌠ ⎮ √2⋅x dx ⌡ 0 >>> integral",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "d4e649ad-91c8-5107-b2fc-2cec6bad4b01",
+        "candidate_expression": "x_list = [ - 3 , 1 , 2 ] >>> y_list = symbols ( 'a b c' ) >>> apply_finite_diff ( 1 , x_list , y_list , 0 ) 3⋅a b 2⋅c - ─── -",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "da478119-e5d9-5d73-b12e-d51a31e8dfc6",
+        "candidate_expression": "deriv = Derivative ( expr , x , y , y , z , 4 ) >>> deriv 7 ∂ ⎛ x⋅y⋅z⎞ ──────────⎝ℯ ⎠ 4 2 ∂z ∂y ∂x",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "e3da6232-d64c-5be8-83f4-4793dbbf5c6f",
+        "candidate_expression": "x0=0 and n=6 will be used",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "ea928e98-82eb-58c5-903c-01abc15aae1b",
+        "candidate_expression": "h = Symbol ( 'h' ) >>> d2fdx2",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "f10780de-64f7-56df-8a68-51a49205ec99",
+        "candidate_expression": "expr = Integral ( log ( x ) ** 2 , x ) >>> expr ⌠ ⎮ 2 ⎮ log (x) dx ⌡ >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "f7fac9ea-476c-5875-96e3-145c7d942e07",
+        "candidate_expression": "g = symbols ( 'f g' , cls = Function ) >>> differentiate_finite ( f ( x ) * g ( x )) -f(x - 1/2)⋅g(x - 1/2) + f(x + 1/2)⋅g(x",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      }
+    ],
+    "successful_parses": 0,
+    "interpretation_from_name": false,
+    "arbitrary_code_executed": false
+  },
+  "rule": "supplied expression only; syntax acceptance does not imply scientific correctness"
+}

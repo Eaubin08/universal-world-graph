@@ -1,0 +1,8 @@
+﻿case_id,reference_scope,criterion,observed,status,evaluation_method
+unit_v025_labeled_isomorphism,deterministic graph test fixture,labeled graph isomorphism,verified by test,TESTED_PASS,deterministic; synthetic graph fixture
+unit_v025_relation_label_difference,deterministic graph test fixture,topology with differing predicates,mismatch exposed,TESTED_PASS,deterministic; synthetic graph fixture
+unit_v025_subgraph_mapping,deterministic graph test fixture,labeled subgraph mapping,mapping found; equivalence false,TESTED_PASS,deterministic; synthetic graph fixture
+unit_v025_math_allowlist,explicit supplied expression,safe parser accepts/rejects allowlisted syntax,arbitrary call rejected,TESTED_PASS,deterministic; parser is not scientific validation
+unit_v025_lexical_abstention,unresolved concept candidate,no definition promotion,candidate left uncharacterized,TESTED_PASS,deterministic; no positive deep definition evaluated
+PLOS source propositions,two PLOS articles,scientific proposition fidelity,not independently evaluated,QUALITY_NOT_EVALUATED,source-derived proposition parse status remains candidate
+V0.25 source summaries,PLOS source-linked summaries,summary fidelity and coverage,not independently evaluated,QUALITY_NOT_EVALUATED,source attribution retained

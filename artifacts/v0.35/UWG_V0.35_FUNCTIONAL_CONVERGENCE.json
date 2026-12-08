@@ -1,0 +1,615 @@
+{
+  "version": "V0.35",
+  "runtime": "single canonical RuntimeEngine, descriptor registry and shared SQLite candidate",
+  "chains": [
+    {
+      "chain_id": "A_knowledge_need_path_source_knowledge_representation_capitalization",
+      "fixture_kind": "persisted_with_path_fixture_steps",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "need_search",
+          "capability": "api.search.unified_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "results",
+            "runtime"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "path",
+          "capability": "path.direct.search_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "access_permission_inferred",
+            "complete",
+            "network_access_performed",
+            "nodes",
+            "path_type",
+            "relations",
+            "unreachable_goal"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "source",
+          "capability": "memory.persisted.retrieve_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "found",
+            "persistent_store",
+            "record"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "knowledge",
+          "capability": "memory.persisted.retrieve_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "found",
+            "persistent_store",
+            "record"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "representation",
+          "capability": "api.representation.export_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "losses",
+            "reconstruction_basis",
+            "record"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "capitalized_reference",
+          "capability": "memory.reference.create_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "content_sha256",
+            "found",
+            "record_id",
+            "reference",
+            "snapshot_embedded",
+            "version"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "associated_path",
+          "capability": "path.knowledge.associate_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "created_at",
+            "id",
+            "path_id",
+            "provenance_ids",
+            "status",
+            "target_ids",
+            "target_kind"
+          ],
+          "result_status": "association_candidate"
+        }
+      ],
+      "step_count": 7,
+      "limits": [
+        "Search and retrieval use persisted records; a discovered path does not grant remote access."
+      ],
+      "receipt": "v035-chain-A_knowledge_need_path_source_knowledge_representation_capitalization",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "B_concept_method_conditions_operation_result_confrontation",
+      "fixture_kind": "synthetic-operation_with_persisted-method-contract",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "method_contract",
+          "capability": "method.procedure.decompose_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "epistemic_status",
+            "method_id",
+            "step_count",
+            "steps"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "conditions",
+          "capability": "method.conditions.assess_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "applicable",
+            "checks",
+            "missing_count",
+            "unknowns_remain_explicit"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "operation",
+          "capability": "method.compose.execute_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "result",
+            "result_record_id",
+            "status",
+            "trace"
+          ],
+          "result_status": "EXECUTED"
+        },
+        {
+          "label": "result_confrontation",
+          "capability": "revision.models.compare_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "common_fields",
+            "equivalence_inferred",
+            "field_differences"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "experience",
+          "capability": "method.experience.record_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "conditions",
+            "created_at",
+            "epistemic_status",
+            "id",
+            "input_hash",
+            "method_id",
+            "provenance_ids",
+            "result",
+            "status"
+          ],
+          "result_status": "experience_candidate"
+        }
+      ],
+      "step_count": 5,
+      "limits": [
+        "The scientific operation uses synthetic measurements; the method record comes from the inherited candidate."
+      ],
+      "receipt": "v035-chain-B_concept_method_conditions_operation_result_confrontation",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "C_observation_state_model_calculation_comparison_residual",
+      "fixture_kind": "synthetic_chain_plus_persisted-observation-query",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "persisted_observations",
+          "capability": "science.observations.compatible_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "compatibility_only_not_validation",
+            "compatible_ids",
+            "criteria",
+            "rejected_ids"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "state",
+          "capability": "method.procedure.replay_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "complete",
+            "trace",
+            "values"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "model_domain",
+          "capability": "science.domain.check_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "conditions_reviewed",
+            "declared_symbols",
+            "domain_proof",
+            "free_symbols",
+            "undeclared"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "calculation",
+          "capability": "science.solve.bisect_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "converged",
+            "iterations",
+            "method",
+            "residual",
+            "root"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "comparison",
+          "capability": "science.residuals.compare_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "comparison_kind",
+            "mean_absolute_error",
+            "mean_residual",
+            "model_validation",
+            "paired",
+            "residuals",
+            "unit",
+            "unpaired_count"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "residual",
+          "capability": "science.error.estimate_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "absolute_error",
+            "reference_zero",
+            "relative_error",
+            "unit"
+          ],
+          "result_status": null
+        }
+      ],
+      "step_count": 6,
+      "limits": [
+        "Inherited observation records are searched as stored; the numerical model/calculation steps use explicit synthetic fixtures and do not validate those observations."
+      ],
+      "receipt": "v035-chain-C_observation_state_model_calculation_comparison_residual",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "D_knowledge_fractal_projection_granularity_reconstruction",
+      "fixture_kind": "synthetic-hierarchy_and-representation",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "expand",
+          "capability": "scale.children_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "depth",
+            "ids"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "navigate",
+          "capability": "cross.fractal.navigate_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "direction",
+            "fabricated_edges",
+            "node_id",
+            "related_ids",
+            "source"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "project",
+          "capability": "cloud.dimension.qualify_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "axis_definitions",
+            "qualified"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "granularity",
+          "capability": "transform.select_fields_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "omitted_fields",
+            "records",
+            "retained_fields"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "reconstruct",
+          "capability": "transform.reconstruct.fields_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "available_fields",
+            "original_snapshot_fallback",
+            "reconstruction",
+            "records",
+            "unavailable_fields"
+          ],
+          "result_status": null
+        }
+      ],
+      "step_count": 5,
+      "limits": [
+        "The hierarchy and projection use a synthetic domain fixture; no scientific fractality is asserted."
+      ],
+      "receipt": "v035-chain-D_knowledge_fractal_projection_granularity_reconstruction",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "E_event_period_territory_concepts_relations_tree34",
+      "fixture_kind": "persisted-event-period-tree-registry_plus-synthetic-spatial-fixture",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "event",
+          "capability": "memory.persisted.retrieve_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "found",
+            "persistent_store",
+            "record"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "period",
+          "capability": "timeline.period.members_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "event_interval",
+            "periods",
+            "uncertainty_used_in_relation"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "territory",
+          "capability": "space.territories.compare_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "intersection_area",
+            "left_area",
+            "reference_system",
+            "right_area",
+            "union_area"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "concepts",
+          "capability": "api.search.unified_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "results",
+            "runtime"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "relations",
+          "capability": "api.relations.consult_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "count_limit",
+            "relations"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "tree_registry",
+          "capability": "cloud.tree34.link_v034",
+          "status": "EXECUTED",
+          "result_keys": [
+            "categories",
+            "links",
+            "registry",
+            "unknown_tree_ids",
+            "weights_added"
+          ],
+          "result_status": null
+        }
+      ],
+      "step_count": 6,
+      "limits": [
+        "No inherited event-to-territory geometry or justified Tree34 membership was asserted; territory comparison is a separate synthetic fixture, and Tree34 step consults an identity only."
+      ],
+      "receipt": "v035-chain-E_event_period_territory_concepts_relations_tree34",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "F_contradiction_dependencies_revision_impact_plan",
+      "fixture_kind": "persisted-assertions_plus-unapplied-revision-candidate",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "classification",
+          "capability": "revision.contradictions.classify_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "automatic_resolution",
+            "differing_fields",
+            "status"
+          ],
+          "result_status": "insufficient_information"
+        },
+        {
+          "label": "dependencies",
+          "capability": "revision.dependencies.trace_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "cycles",
+            "dependencies",
+            "world_cycle_equals_epistemic_cycle"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "revision",
+          "capability": "revision.candidate.propose_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "applied",
+            "created_at",
+            "evidence_ids",
+            "id",
+            "kx108_authority",
+            "rationale",
+            "replacement",
+            "status",
+            "target_id"
+          ],
+          "result_status": "candidate"
+        },
+        {
+          "label": "impact",
+          "capability": "revision.impact.identify_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "reachable_candidate_ids",
+            "rebuild_plan",
+            "target_id",
+            "traversed_edges"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "rebuild_plan",
+          "capability": "revision.representations.rebuild_plan_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "reachable_candidate_ids",
+            "rebuild_plan",
+            "target_id",
+            "traversed_edges"
+          ],
+          "result_status": null
+        }
+      ],
+      "step_count": 5,
+      "limits": [
+        "Revision remains unapplied; impacts are graph reachability candidates, not an automatic rewrite."
+      ],
+      "receipt": "v035-chain-F_contradiction_dependencies_revision_impact_plan",
+      "receipt_persisted_before_close": true
+    },
+    {
+      "chain_id": "G_patrimony_search_subgraph_export_consumer_interface",
+      "fixture_kind": "persisted-candidate",
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "label": "search",
+          "capability": "api.search.unified_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "results",
+            "runtime"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "subgraph",
+          "capability": "api.subgraph.export_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "edges",
+            "found_count",
+            "nodes",
+            "reconstruction_basis",
+            "requested_count"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "representation",
+          "capability": "api.representation.export_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "losses",
+            "reconstruction_basis",
+            "record"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "capability_contracts",
+          "capability": "api.capabilities.discover_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "capabilities",
+            "total_registered"
+          ],
+          "result_status": null
+        },
+        {
+          "label": "consumer_contract",
+          "capability": "api.contracts.compatible_v035",
+          "status": "EXECUTED",
+          "result_keys": [
+            "compatible",
+            "shared_types",
+            "type_check",
+            "unmatched_inputs"
+          ],
+          "result_status": null
+        }
+      ],
+      "step_count": 5,
+      "limits": [
+        "The exported subgraph is bounded and contains only persisted records; consumer contract checks compare declared descriptor strings."
+      ],
+      "receipt": "v035-chain-G_patrimony_search_subgraph_export_consumer_interface",
+      "receipt_persisted_before_close": true
+    }
+  ],
+  "chain_status_counts": {
+    "EXECUTED": 7
+  },
+  "process_reopen_reuse": [
+    {
+      "id": "A_knowledge_need_path_source_knowledge_representation_capitalization",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "B_concept_method_conditions_operation_result_confrontation",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "C_observation_state_model_calculation_comparison_residual",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "D_knowledge_fractal_projection_granularity_reconstruction",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "E_event_period_territory_concepts_relations_tree34",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "F_contradiction_dependencies_revision_impact_plan",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    },
+    {
+      "id": "G_patrimony_search_subgraph_export_consumer_interface",
+      "found_after_reopen": true,
+      "status": "EXECUTED"
+    }
+  ],
+  "persisted_observation_records_searched": 754,
+  "event_period_data": "persisted event/period records; temporal relationship only, no causality inferred",
+  "geography": "inherited regions lack geometry; synthetic territory exercise is separate",
+  "tree34": "registry identities read; no unsupported event membership created",
+  "cross_repository_or_obsidia_engine_rebuild": false,
+  "kx108_authority": "UNCHANGED"
+}

@@ -1,0 +1,85 @@
+{
+  "source_candidate": "artifacts/v0.28/uwg_v028_candidate.sqlite3",
+  "v029_candidate": "artifacts/v0.29/uwg_v029_candidate.sqlite3",
+  "preexisting_node_count": 86002,
+  "proposition_id": "0012f011-c3fd-50a3-8933-89e2fef035de",
+  "surface": {
+    "subject": "the flow of a fluid with a Reynolds number between 2000 and 3000",
+    "predicate": "is_a",
+    "object": "good example of chaotic behavior"
+  },
+  "result": {
+    "status": "flow_persisted_candidate",
+    "flow": {
+      "id": "458767f8-1241-5cec-a84a-3ff98087abe4",
+      "record_type": "ordered_meaning_flow",
+      "family": "EPISTEMIC_STATE",
+      "source_object": "cf590372-9988-5b2d-a9bd-93e5363032b7",
+      "target_object": "6d379655-720b-57f7-a0f4-216447991a76",
+      "relation_type": "is_a",
+      "state": "source_attributed_candidate",
+      "conditions": [
+        {
+          "text": "fact",
+          "kind": "source_condition_candidate",
+          "scope": "proposition",
+          "epistemic_status": "source_condition_candidate",
+          "source_locator": "line:181:sentence:256"
+        }
+      ],
+      "provenance_ids": [
+        "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+      ],
+      "source_record_id": "da702527-25fa-521b-a059-eb630e1bf142",
+      "epistemic_status": "source_attributed_candidate",
+      "evidence_refs": [],
+      "source_proposition_id": "0012f011-c3fd-50a3-8933-89e2fef035de",
+      "domain": "physics",
+      "source_locator": "line:181:sentence:256",
+      "context": {
+        "adapter": "historical_ordered_meaning_flow",
+        "identity_merge": false,
+        "causal_proof_inferred": false
+      }
+    },
+    "relation_interpretation": {
+      "selected_family": "classification",
+      "relation_type": "classification_relation_candidate",
+      "status": "relation_type_candidate",
+      "candidates": [
+        {
+          "family": "classification",
+          "relation_type": "classification_relation_candidate",
+          "score": 2.4,
+          "evidence": [
+            {
+              "type": "lexical_construction",
+              "cue": "is a"
+            }
+          ]
+        }
+      ],
+      "confidence_margin": 2.4,
+      "argument_roles": {},
+      "conditions": [
+        {
+          "text": "fact",
+          "kind": "source_condition_candidate",
+          "scope": "proposition",
+          "epistemic_status": "source_condition_candidate",
+          "source_locator": "line:181:sentence:256"
+        }
+      ],
+      "polarity": "positive",
+      "modality": "asserted",
+      "quantifier": "unspecified",
+      "domain": "physics",
+      "source_locator": "line:181:sentence:256",
+      "rationale": "multi-signal candidate from predicate construction, syntactic roles, argument form, conditions, and domain context; lexical cue alone is insufficient"
+    },
+    "causal_claim_level": null,
+    "scientific_truth_established": false
+  },
+  "runtime": "canonical RuntimeEngine",
+  "source_code_executed": false
+}

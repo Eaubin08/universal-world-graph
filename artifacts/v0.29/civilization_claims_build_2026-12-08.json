@@ -1,0 +1,79 @@
+{
+  "campaign_id": "v029-civilization-entity-claims-20261208",
+  "status": "PARTIAL",
+  "job": {
+    "id": "36570f13-b6a2-5e83-a4a5-561025832fe2",
+    "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q33296|Q19728697|Q209217|Q201705|Q184536|Q389688|Q128938|Q23760009|Q28573|Q28567|Q42534|Q11768&props=labels|descriptions|aliases|claims&languages=en&format=json",
+    "domain": "world_history",
+    "title": "Wikidata civilization entity claims: mughal empire; majapahit; great zimbabwe; khmer empire; mali empire; achaemenid empire; shang dynasty; olmec; inca empire; maya civilization; indus valley civilization; ancient egypt",
+    "section": "",
+    "status": "PARTIAL",
+    "attempts": 2,
+    "source_id": "d4d8761c-a155-5901-b1f2-85fe3718d980",
+    "summary_id": "",
+    "error": ""
+  },
+  "selected_civilizations": [
+    "mali empire",
+    "achaemenid empire",
+    "shang dynasty",
+    "olmec",
+    "inca empire",
+    "maya civilization",
+    "indus valley civilization",
+    "ancient egypt",
+    "khmer empire",
+    "great zimbabwe",
+    "majapahit",
+    "mughal empire"
+  ],
+  "selected_qids": [
+    "Q184536",
+    "Q389688",
+    "Q128938",
+    "Q23760009",
+    "Q28573",
+    "Q28567",
+    "Q42534",
+    "Q11768",
+    "Q201705",
+    "Q209217",
+    "Q19728697",
+    "Q33296"
+  ],
+  "source_interpreter_counts": {
+    "entity": 270,
+    "assertion": 742,
+    "observation": 0,
+    "evidence": 742,
+    "unique_entities": 12
+  },
+  "acquisition": {
+    "status": "NOT_RERUN_EXISTING_CAMPAIGN",
+    "reason": "Existing partial job left untouched."
+  },
+  "reconciliation": {
+    "campaign_id": "v029-civilization-entity-claims-20261208",
+    "status": "PARTIAL",
+    "reconciled": [
+      {
+        "job_id": "36570f13-b6a2-5e83-a4a5-561025832fe2",
+        "status": "PARTIAL",
+        "source_id": "d4d8761c-a155-5901-b1f2-85fe3718d980",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 742,
+        "knowledge_record_count": 53,
+        "characters_processed": 0,
+        "characters_available": 0
+      }
+    ],
+    "status_counts": {
+      "PARTIAL": 1
+    }
+  },
+  "scope": "Structured claims materialized as source-attributed assertions; descriptions and claims are aggregator records, not independent historical validation.",
+  "raw_source_persisted": false,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

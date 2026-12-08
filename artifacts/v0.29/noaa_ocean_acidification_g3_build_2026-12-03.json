@@ -1,0 +1,54 @@
+{
+  "status": "BUILT_CANDIDATE",
+  "source_id": "97314054-6423-515f-9da0-aaa39dc819ae",
+  "source_url": "https://oceanacidification.noaa.gov/what-is-ocean-acidification/",
+  "source_proposition_anchor_ids": [
+    "9d78600a-e8d1-5975-bdd0-b8ae0a15abff",
+    "ebab1986-7188-5df8-88bb-679749f1c5bc",
+    "0b257f02-c38d-5e1f-8cb4-76077e7dcb84",
+    "731a10f6-3874-52a4-8d48-79201a74485e"
+  ],
+  "state_ids": [
+    "0d2e7d26-d373-5017-876d-02e3041f35d4",
+    "e18eda0f-d8e1-58db-9270-f5aefa2a9ebf",
+    "046ae63c-f4b9-5384-bf0f-c1a6d42c741d",
+    "91b988d6-5949-5cff-b99f-914469eab9ea",
+    "ff35f946-a02e-51c5-9e29-36537a1b7fed"
+  ],
+  "state_count": 5,
+  "transformation_ids": [
+    "eb7c07ee-906f-5840-8d87-ef663aaaeb28",
+    "fa23598e-49fa-5d16-88b9-01ba5c69efea",
+    "64dd9d8d-da14-5d69-99e1-3b44e23317ce",
+    "92c55feb-10a1-52b5-95ad-a5636845cd4a"
+  ],
+  "transformation_count": 4,
+  "g3_structure_id": "4aab71e5-1a08-5381-b2d4-097a6e8f58f2",
+  "g3_status": "candidate_structure_constructed",
+  "g3_knowledge_edge_count": 4,
+  "g3_omitted_count": 0,
+  "typed_representation_id": "952e44ec-f55b-5a26-bf9a-d478461b6321",
+  "typed_components": {
+    "entities_and_relations": 93,
+    "quantities": 5,
+    "units": 0,
+    "equations": 0,
+    "conditions": 3,
+    "temporal_mentions": 0,
+    "spatial_mentions": 0,
+    "operations": 2,
+    "states": 5,
+    "transformations": 4,
+    "methods": 2,
+    "exceptions": 0
+  },
+  "source_text_persisted": false,
+  "scientific_truth_promoted": false,
+  "simulation_executed": false,
+  "quantities_invented": false,
+  "limitations": [
+    "States and transformations are candidate normalizations of NOAA source statements.",
+    "No chemical equilibrium, reaction kinetics, quantitative units or physical simulation are asserted.",
+    "Parser proposition anchors are fragments; the source URL and section locator remain the authoritative attribution."
+  ]
+}

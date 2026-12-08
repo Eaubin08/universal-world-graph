@@ -1,0 +1,25 @@
+{
+  "question": "What relations link condensation and the water cycle?",
+  "baseline": {
+    "selected_relation_ids": [
+      "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+      "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+    ],
+    "status": "CANDIDATE_PATH",
+    "closed": true
+  },
+  "with_memory": {
+    "selected_relation_ids": [
+      "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+      "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+    ],
+    "status": "CANDIDATE_PATH",
+    "closed": true,
+    "retrieved_status": null,
+    "contributions": [],
+    "decision_modified": false
+  },
+  "selected_path_changed": false,
+  "quality_improvement_established": false,
+  "evaluation": "internal controlled ablation on the same persisted candidate graph"
+}

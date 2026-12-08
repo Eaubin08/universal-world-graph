@@ -1,0 +1,270 @@
+{
+  "schema": "uwg.tree34.runtime_registry_variant.v1",
+  "source": {
+    "repository": "Eaubin08/obsidia-x108-proofs",
+    "commit": "48f0c2fbcfe097c213b2783bc7b4d0fba78e6621",
+    "path": "periphery/cognitive_trees/tree_registry.py",
+    "role": "historical readonly runtime registry; preserve as separate taxonomy variant"
+  },
+  "contract": {
+    "space": "R^34",
+    "activation_values": "[0,1]",
+    "default_threshold": 0.15,
+    "output": "context signal only",
+    "can_decide": false,
+    "can_emit_act": false,
+    "tree_ids": "1-based canonical ids; activation dimensions are 0-based and map dimension + 1 to tree_id"
+  },
+  "runtime_domains": [
+    "I_FONDAMENTAUX",
+    "COGNITION",
+    "EPISTEMICS",
+    "SOCIAL",
+    "PLANNING",
+    "TEMPORAL",
+    "GOVERNANCE",
+    "META",
+    "INFRASTRUCTURE"
+  ],
+  "tree_count": 34,
+  "trees": [
+    {
+      "id": "01",
+      "name": "ARBRE_01__Arbre_de_l_Humain",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "02",
+      "name": "ARBRE_02__Arbre_de_la_Conscience",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "03",
+      "name": "ARBRE_03__Arbre_de_la_Perception",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "04",
+      "name": "ARBRE_04__Arbre_du_Sens",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "05",
+      "name": "ARBRE_05__Arbre_de_l_Identite",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "06",
+      "name": "ARBRE_06__Arbre_de_la_Comprehension",
+      "runtime_domain": "COGNITION",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "07",
+      "name": "ARBRE_07__Arbre_de_l_Organisation",
+      "runtime_domain": "COGNITION",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "08",
+      "name": "ARBRE_08__Arbre_de_la_Pensee",
+      "runtime_domain": "COGNITION",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "09",
+      "name": "ARBRE_09__Arbre_de_l_Intelligence",
+      "runtime_domain": "COGNITION",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "10",
+      "name": "ARBRE_10__Arbre_du_Langage",
+      "runtime_domain": "COGNITION",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "11",
+      "name": "ARBRE_11__Arbre_de_la_Science",
+      "runtime_domain": "EPISTEMICS",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "12",
+      "name": "ARBRE_12__Arbre_de_la_Technique",
+      "runtime_domain": "EPISTEMICS",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "13",
+      "name": "ARBRE_13__Arbre_de_l_Art",
+      "runtime_domain": "EPISTEMICS",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "14",
+      "name": "ARBRE_14__Arbre_de_la_Philosophie",
+      "runtime_domain": "EPISTEMICS",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "15",
+      "name": "ARBRE_15__Arbre_de_la_Spiritualite",
+      "runtime_domain": "EPISTEMICS",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "16",
+      "name": "ARBRE_16__Arbre_de_la_Relation",
+      "runtime_domain": "SOCIAL",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "17",
+      "name": "ARBRE_17__Arbre_du_Collectif",
+      "runtime_domain": "SOCIAL",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "18",
+      "name": "ARBRE_18__Arbre_de_la_Transmission",
+      "runtime_domain": "SOCIAL",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "19",
+      "name": "ARBRE_19__Arbre_de_la_Culture",
+      "runtime_domain": "SOCIAL",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "20",
+      "name": "ARBRE_20__Arbre_de_l_Action",
+      "runtime_domain": "PLANNING",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "21",
+      "name": "ARBRE_21__Arbre_de_la_Creation",
+      "runtime_domain": "PLANNING",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "22",
+      "name": "ARBRE_22__Arbre_de_la_Transformation",
+      "runtime_domain": "PLANNING",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "23",
+      "name": "ARBRE_23__Arbre_du_Temps",
+      "runtime_domain": "TEMPORAL",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "24",
+      "name": "ARBRE_24__Arbre_de_la_Memoire",
+      "runtime_domain": "TEMPORAL",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "25",
+      "name": "ARBRE_25__Arbre_de_l_Histoire",
+      "runtime_domain": "TEMPORAL",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "26",
+      "name": "ARBRE_26__Arbre_de_la_Coherence",
+      "runtime_domain": "GOVERNANCE",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "27",
+      "name": "ARBRE_27__Arbre_de_la_Verite",
+      "runtime_domain": "GOVERNANCE",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "28",
+      "name": "ARBRE_28__Arbre_de_la_Valeur",
+      "runtime_domain": "GOVERNANCE",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "29",
+      "name": "ARBRE_29__Arbre_de_la_Finalite",
+      "runtime_domain": "GOVERNANCE",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "30",
+      "name": "ARBRE_30__Arbre_Cognitif_Global",
+      "runtime_domain": "META",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "31",
+      "name": "ARBRE_31__Arbre_des_Flux",
+      "runtime_domain": "INFRASTRUCTURE",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "32",
+      "name": "ARBRE_32__Arbre_des_Connexions",
+      "runtime_domain": "INFRASTRUCTURE",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    },
+    {
+      "id": "33",
+      "name": "ARBRE_33__Arbre_de_l_Optimisation",
+      "runtime_domain": "INFRASTRUCTURE",
+      "partial_compilation": false,
+      "historical_provenance_fields": false
+    },
+    {
+      "id": "34",
+      "name": "ARBRE_34__Arbre_de_la_Stabilite",
+      "runtime_domain": "INFRASTRUCTURE",
+      "partial_compilation": true,
+      "historical_provenance_fields": true
+    }
+  ]
+}

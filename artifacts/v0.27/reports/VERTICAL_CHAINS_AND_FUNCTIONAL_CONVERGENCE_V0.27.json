@@ -1,0 +1,508 @@
+{
+  "C11_relation_construction": {
+    "examples": 500,
+    "state": "candidate_implemented"
+  },
+  "C12_characterization": {
+    "definitions": 10,
+    "state": "candidate_implemented"
+  },
+  "C13_reconstruction": {
+    "decompositions": 0,
+    "reconstructed": 21,
+    "state": "partial"
+  },
+  "C14_G3": {
+    "cases": 4,
+    "state": "candidate_implemented"
+  },
+  "C15_paths": {
+    "complete_hydrology_anchor_path": false,
+    "paths": 20,
+    "state": "candidate_partial"
+  },
+  "C16_memories": {
+    "state": "candidate_context_contributions",
+    "types": {
+      "ARDState": 11,
+      "ARSRepresentation": 11,
+      "CognitiveBranch": 0,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 45,
+      "ContinuumTransition": 22,
+      "DimensionDefinition": 0,
+      "FractalLevel": 0,
+      "FractalStructure": 34,
+      "MemoryRepresentation": 66,
+      "MemoryRetentionDecision": 0,
+      "MemoryRevision": 0,
+      "MethodMemoryRecord": 0,
+      "NativeMemoryActivationRecord": 0,
+      "PathMemoryRecord": 41,
+      "PointCloudProjection": 0,
+      "PointCloudRecord": 97,
+      "SymbolInterpretation": 149,
+      "SymbolRecord": 151
+    }
+  },
+  "C17_acquisition": {
+    "campaign_jobs": [
+      {
+        "attempts": 1,
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): GET failed with transient HTTP 504",
+        "id": "556146a8-14c1-5232-abc4-fbad771a473e",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "BLOCKED",
+        "title": "Water cycle",
+        "url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+      },
+      {
+        "attempts": 1,
+        "error": "",
+        "id": "fdc76395-a542-597b-ab3d-3b683d81f252",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "ACQUIRING",
+        "title": "Hydrologic Cycle",
+        "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/hydrologic-cycle"
+      },
+      {
+        "attempts": 1,
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): The read operation timed out",
+        "id": "bc0f4aad-7b1a-59ad-b41b-f29a621bcf7a",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "BLOCKED",
+        "title": "Condensation and the Water Cycle",
+        "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "33e5583d-3e5d-5940-9293-15656720b232",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "Water Cycle Processes",
+        "url": "https://pubs.usgs.gov/publication/gip235"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "2af0a0db-5337-5753-98bc-1ff9d0401882",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "The water cycle",
+        "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "00f758eb-be41-57c3-8f75-114ad9e94947",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "The Hydrologic Cycle",
+        "url": "https://www.nwrfc.noaa.gov/info/water_cycle/hydrology.cgi"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "fe42d9b3-a85f-56e0-b199-d45a0c04a6ed",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "How does the water cycle work?",
+        "url": "https://gpm.nasa.gov/resources/faq/how-does-water-cycle-work"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "ea78472b-c0b0-5490-9362-66aea06b12c5",
+        "license_status": "public_domain_claimed",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "Hydrologic Cycle",
+        "url": "https://gpm.nasa.gov/education/water-cycle/hydrologic-cycle"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "f503dcca-d309-5025-8498-b273c52740a3",
+        "license_status": "open_license_identified",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "Who Eats Whom? A global food web derived from citizen science",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988"
+      },
+      {
+        "attempts": 0,
+        "error": "",
+        "id": "dfd8ec88-7fd3-5f2c-bfb2-5519d0d00a25",
+        "license_status": "open_license_identified",
+        "source_id": "",
+        "status": "QUEUED",
+        "title": "Food Web Topology in High Mountain Lakes",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0143016"
+      }
+    ],
+    "state": "partial"
+  },
+  "C18_answers": {
+    "outputs": 20,
+    "state": "candidate_implemented"
+  },
+  "C19_experience": {
+    "experiences": 20,
+    "state": "preference_only_experience_reuse"
+  },
+  "C19_experience_reuse": {
+    "answer_replayed_as_evidence": false,
+    "controlled_ablation": false,
+    "limitation": "Current with/without comparison is temporally unbalanced because experience records predate the no-memory rerun.",
+    "prior_experiences_persisted": 20,
+    "reuse_policy": "preference_only"
+  },
+  "C20_storage": {
+    "status": "not_run"
+  },
+  "candidate_runtime": "existing RuntimeEngine; shared candidate SQLite; no parallel runtime",
+  "functional_chain": [
+    "question",
+    "objective",
+    "candidate relations",
+    "path",
+    "gap",
+    "optional policy-checked acquisition",
+    "recovery",
+    "answer",
+    "experience"
+  ],
+  "math_v026_preservation_and_new_exercises": [
+    {
+      "input": "expr = x ** 2 / exp ( x ) >>> expr",
+      "method_results": [],
+      "scientific_applicability": "not_established",
+      "segmentation": {
+        "execution_of_acquired_content": false,
+        "fragments": [
+          {
+            "content": "expr =",
+            "executable": false,
+            "id": "c64d37c5-4481-5726-a793-9c8bd19c83fa",
+            "line": 1,
+            "original": "expr = x ** 2 / exp ( x ) >>> expr",
+            "reason": "assignment is document syntax; source code is never executed",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "code_assignment",
+            "variable": "expr"
+          },
+          {
+            "consumer": "document_structure",
+            "content": ">>> expr",
+            "executable": false,
+            "id": "590a0788-a5ee-5b4f-a355-6b82e621d890",
+            "line": 1,
+            "original": "expr = x ** 2 / exp ( x ) >>> expr",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "console_prompt_or_output"
+          },
+          {
+            "assignment_target": "expr",
+            "consumer": "method.execute",
+            "executable": false,
+            "functions": [
+              "exp"
+            ],
+            "id": "5c422216-ee9c-5881-9383-621a0b2b7e2b",
+            "line": 1,
+            "original": "expr = x ** 2 / exp ( x ) >>> expr",
+            "original_expression": "x ** 2 / exp ( x )",
+            "parsed_expression": "x**2*exp(-x)",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "parsed_not_scientifically_validated",
+            "symbols": [
+              "x"
+            ],
+            "type": "mathematical_expression_candidate"
+          }
+        ],
+        "status": "segmented"
+      },
+      "user_supplied_for_exercise": true
+    },
+    {
+      "input": "expr = exp ( sin ( x )) >>> expr",
+      "method_results": [],
+      "scientific_applicability": "not_established",
+      "segmentation": {
+        "execution_of_acquired_content": false,
+        "fragments": [
+          {
+            "content": "expr =",
+            "executable": false,
+            "id": "00644936-e688-53aa-9dba-07a460f90e43",
+            "line": 1,
+            "original": "expr = exp ( sin ( x )) >>> expr",
+            "reason": "assignment is document syntax; source code is never executed",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "code_assignment",
+            "variable": "expr"
+          },
+          {
+            "consumer": "document_structure",
+            "content": ">>> expr",
+            "executable": false,
+            "id": "5a9b47ef-ae24-559a-8494-178ba5ebff9a",
+            "line": 1,
+            "original": "expr = exp ( sin ( x )) >>> expr",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "console_prompt_or_output"
+          },
+          {
+            "assignment_target": "expr",
+            "consumer": "method.execute",
+            "executable": false,
+            "functions": [
+              "exp",
+              "sin"
+            ],
+            "id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+            "line": 1,
+            "original": "expr = exp ( sin ( x )) >>> expr",
+            "original_expression": "exp ( sin ( x ))",
+            "parsed_expression": "exp(sin(x))",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "parsed_not_scientifically_validated",
+            "symbols": [
+              "x"
+            ],
+            "type": "mathematical_expression_candidate"
+          }
+        ],
+        "status": "segmented"
+      },
+      "user_supplied_for_exercise": true
+    },
+    {
+      "input": "expr = x ** 3 + 2 * x >>> expr",
+      "method_results": [],
+      "scientific_applicability": "not_established",
+      "segmentation": {
+        "execution_of_acquired_content": false,
+        "fragments": [
+          {
+            "content": "expr =",
+            "executable": false,
+            "id": "dd906347-3523-5df2-8d45-be331cda4a2d",
+            "line": 1,
+            "original": "expr = x ** 3 + 2 * x >>> expr",
+            "reason": "assignment is document syntax; source code is never executed",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "code_assignment",
+            "variable": "expr"
+          },
+          {
+            "consumer": "document_structure",
+            "content": ">>> expr",
+            "executable": false,
+            "id": "9c062f86-8591-5697-8740-f14b031e162f",
+            "line": 1,
+            "original": "expr = x ** 3 + 2 * x >>> expr",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "console_prompt_or_output"
+          },
+          {
+            "assignment_target": "expr",
+            "consumer": "method.execute",
+            "executable": false,
+            "functions": [],
+            "id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+            "line": 1,
+            "original": "expr = x ** 3 + 2 * x >>> expr",
+            "original_expression": "x ** 3 + 2 * x",
+            "parsed_expression": "x**3 + 2*x",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "parsed_not_scientifically_validated",
+            "symbols": [
+              "x"
+            ],
+            "type": "mathematical_expression_candidate"
+          }
+        ],
+        "status": "segmented"
+      },
+      "user_supplied_for_exercise": true
+    },
+    {
+      "input": "expr = sin ( x ) * exp ( x ) >>> expr",
+      "method_results": [],
+      "scientific_applicability": "not_established",
+      "segmentation": {
+        "execution_of_acquired_content": false,
+        "fragments": [
+          {
+            "content": "expr =",
+            "executable": false,
+            "id": "bfaa18a8-f2ee-5738-91bd-e7cd8d720a8f",
+            "line": 1,
+            "original": "expr = sin ( x ) * exp ( x ) >>> expr",
+            "reason": "assignment is document syntax; source code is never executed",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "code_assignment",
+            "variable": "expr"
+          },
+          {
+            "consumer": "document_structure",
+            "content": ">>> expr",
+            "executable": false,
+            "id": "e0a0b35d-3190-5484-b9aa-145fde22a09e",
+            "line": 1,
+            "original": "expr = sin ( x ) * exp ( x ) >>> expr",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "classified",
+            "type": "console_prompt_or_output"
+          },
+          {
+            "assignment_target": "expr",
+            "consumer": "method.execute",
+            "executable": false,
+            "functions": [
+              "exp",
+              "sin"
+            ],
+            "id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+            "line": 1,
+            "original": "expr = sin ( x ) * exp ( x ) >>> expr",
+            "original_expression": "sin ( x ) * exp ( x )",
+            "parsed_expression": "exp(x)*sin(x)",
+            "source_id": null,
+            "source_locator": "line:1",
+            "status": "parsed_not_scientifically_validated",
+            "symbols": [
+              "x"
+            ],
+            "type": "mathematical_expression_candidate"
+          }
+        ],
+        "status": "segmented"
+      },
+      "user_supplied_for_exercise": true
+    }
+  ],
+  "restart_persistence": {
+    "all_present_after_restart": true,
+    "candidate_db": "artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+    "path_ids_checked": 20,
+    "paths": [
+      {
+        "path_id": "487b7290-3f8a-5b1d-ae2a-6fa970fce90b",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "33a64119-7bbb-5e89-985a-12f671b31007",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "f459a39e-17ff-57c4-842c-a116bc067458",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "70964f76-8d72-531e-85a6-6e18d014634e",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "1acefd1b-3de6-58fb-aa5f-ac6691acf4c4",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "05ff2aa1-4eea-5c82-aa8e-7a2241bfd52c",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "079c0f34-70f6-5632-8cb5-437bd09550f1",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "363565e8-3536-5cdb-b826-78f1ffb14d72",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "faeb311d-c41f-5204-8c45-42989bd0f4ab",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "13bace91-8c07-5dae-bda2-16360da6666f",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "3d6e098b-4bac-5410-b679-5a6fe36cadef",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "7e713629-46a7-5294-ac39-ce3dd1690608",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "4e312531-504e-5beb-8a17-7b2e830e79a6",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "4de4fc2b-7d71-579d-a9df-2f569728dd1d",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "3ab55ce8-a71f-55ab-a759-7f09e2746285",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "b3215b1e-015d-5937-84d6-d1d0e308850e",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "2554aabc-352c-5404-9498-57c2721f842e",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "7318dfd0-32a6-5ed6-a6b6-239a66cfc20f",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "e13a726f-5386-5d9b-a14b-893687fe8993",
+        "present_after_restart": true
+      },
+      {
+        "path_id": "65478b00-3493-5c91-91d7-e7c304089eee",
+        "present_after_restart": true
+      }
+    ],
+    "restart_scope": "new RuntimeEngine process, same candidate SQLite graph",
+    "source_databases_modified": false
+  },
+  "sqlite_integrity": "ok",
+  "unproved": [
+    "scientific correctness at independent-expert level",
+    "PLOS trophic edge coverage",
+    "adaptive external acquisition completion"
+  ]
+}

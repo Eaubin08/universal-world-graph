@@ -1,0 +1,95 @@
+{
+  "version": "V0.34",
+  "archive": "UWG_V0.34_REPORTS_METRICS.zip",
+  "report_files": [
+    {
+      "path": "artifacts/v0.34/pytest-final.xml",
+      "bytes": 37308,
+      "sha256": "b1450961137724bc4f1c19b8eefb4321ad86f80f2e970f6c6538a2159666f9d9"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_FUNCTIONAL_EXPANSION_QUEUE_V0.34.json",
+      "bytes": 330237,
+      "sha256": "0e85a409334159e140b577b2a10b60f750e1c420dc71d255f8b231b73c83fbbd"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_CAPABILITY_DELTA.json",
+      "bytes": 4784,
+      "sha256": "3ff4150c87ede5df84a1990694fa5a0ede035a93865e382d939b95c90c03b5ad"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_CAPABILITY_REGISTRY.json",
+      "bytes": 246295,
+      "sha256": "c7552849960481943f87e24b8ed1a2b0971dc115cc0ddb875cf5e6265246d484"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_CONVERGENCE_HARNESS.py",
+      "bytes": 12431,
+      "sha256": "9176741c04f298558e4e0f69741e756a1275325ddcf79eec6d1a1e7bc52d8bcb"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_DEPENDENCIES_AND_INTERFACE_STATUS.json",
+      "bytes": 1005,
+      "sha256": "d0cebe1064eba823456ca41196053d099ae5629ee426878d50b399aa0fecec58"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_EXECUTION_RECEIPTS.json",
+      "bytes": 8032,
+      "sha256": "a77a52191e17a2c0bbeed9514327f70c8b54ca38e4884f376714f64a5353c3fa"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_EXERCISE_HARNESS.py",
+      "bytes": 11806,
+      "sha256": "411def74d1f207a2f152a6f81f0a0d5269251cbb295ac3cba86b4134aa78bfbd"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_FINAL_METRICS.json",
+      "bytes": 23163,
+      "sha256": "52d2005c06f61f56850f13a98edfee08a3de66e57a3fa1e75da3c95282d6e9f2"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_FUNCTIONAL_CONVERGENCE.json",
+      "bytes": 5353,
+      "sha256": "3e366d1187b765e74b2762857a27df55a07c0d741397f91380b03738d0c8f874"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_IMPLEMENTATION_REPORT.md",
+      "bytes": 4349,
+      "sha256": "12ccfa5ad7a4e6925eafb5f92516253e4c93c88ad86377deca8ad25f8e0cf820"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_KNOWLEDGE_AND_REPRESENTATION_METRICS.json",
+      "bytes": 943,
+      "sha256": "9054a921b83ea3d28b37612e6fb80d0473203a86fcf5f85c3e2858d764ff99a5"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_NEXT_BUILD.md",
+      "bytes": 1012,
+      "sha256": "1fb096b44776974f389f041e3b1b900561a02f9cd30e4eb7935bc679ec5a7422"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_RUNTIME_IMPLEMENTATION.py",
+      "bytes": 89036,
+      "sha256": "9020618270f15aa29e918d2be94476c3a0f2dfcf7d3d1a9b8c82657cc0be8367"
+    },
+    {
+      "path": "artifacts/v0.34/UWG_V0.34_SYNTHETIC_RECEIPTS.json",
+      "bytes": 33437,
+      "sha256": "8a98da10374e87f67f996cc8044f4058bdc92c658b890f063b7c3dd8fa5a23fb"
+    },
+    {
+      "path": "artifacts/v0.34/V0.34_OPENING_MANIFEST.json",
+      "bytes": 4199,
+      "sha256": "0376de4f96b7db582e3e1da9c162334cc52afaffb73ac03101861ec9255a5627"
+    }
+  ],
+  "candidate_database_included": false,
+  "historical_archives_overwritten": false,
+  "release": "HOLD",
+  "freeze": "HOLD",
+  "archive_integrity": {
+    "crc_check": "TESTED_PASS",
+    "entries": 17,
+    "sha256_embedded": false
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "version": "V0.30",
+  "campaign_id": "v030-nist-shomate-thermochemistry-20261208",
+  "status": "COMPLETED_IN_SCOPE",
+  "status_counts": {
+    "COMPLETED_IN_SCOPE": 4
+  },
+  "jobs": [
+    {
+      "id": "5f8a4d9a-7852-5b18-b197-13bd83f2d9bc",
+      "title": "NIST Shomate thermochemistry table: water",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "characters_available": null,
+      "g1_propositions": 6,
+      "native_summaries": 3,
+      "raw_source_persisted": false
+    },
+    {
+      "id": "7701f5ed-e924-5989-9fa0-345c29f1d421",
+      "title": "NIST Shomate thermochemistry table: carbon dioxide",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "characters_available": null,
+      "g1_propositions": 3,
+      "native_summaries": 3,
+      "raw_source_persisted": false
+    },
+    {
+      "id": "41a678c6-5257-591d-9a12-a3000eee7712",
+      "title": "NIST Shomate thermochemistry table: methane",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "3a4375df-7963-551d-9e04-18a34c59aaac",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "characters_available": null,
+      "g1_propositions": 5,
+      "native_summaries": 3,
+      "raw_source_persisted": false
+    },
+    {
+      "id": "fb13f314-e5e7-55a7-a8f9-09407c96385b",
+      "title": "NIST Shomate thermochemistry table: ethanol",
+      "domain": "chemistry_and_thermochemistry",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "416e0689-e4f3-58bb-819d-406653c9c86d",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "characters_available": null,
+      "g1_propositions": 0,
+      "native_summaries": 2,
+      "raw_source_persisted": false
+    }
+  ],
+  "acquisition": {
+    "status": "COMPLETED_IN_SCOPE",
+    "campaign_id": "v030-nist-shomate-thermochemistry-20261208",
+    "processed_count": 4,
+    "results": [
+      {
+        "job_id": "5f8a4d9a-7852-5b18-b197-13bd83f2d9bc",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+        "summary_id": "04ebfe22-b16c-52b2-8f05-9ad9bbdbe235",
+        "proposition_count": 6,
+        "assertion_count": 9,
+        "knowledge_record_count": 26,
+        "characters_processed": 6715,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "7701f5ed-e924-5989-9fa0-345c29f1d421",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+        "summary_id": "b2612df0-0a69-5c20-9ba9-a13df6108c61",
+        "proposition_count": 3,
+        "assertion_count": 6,
+        "knowledge_record_count": 27,
+        "characters_processed": 6237,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "41a678c6-5257-591d-9a12-a3000eee7712",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "3a4375df-7963-551d-9e04-18a34c59aaac",
+        "summary_id": "b49ee368-1920-5a73-abf1-0e69d8d2edc2",
+        "proposition_count": 5,
+        "assertion_count": 8,
+        "knowledge_record_count": 27,
+        "characters_processed": 5980,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "fb13f314-e5e7-55a7-a8f9-09407c96385b",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "416e0689-e4f3-58bb-819d-406653c9c86d",
+        "summary_id": "a8df9b31-ecef-5fcb-9939-4867a0df0751",
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 6,
+        "characters_processed": 274,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "COMPLETED_IN_SCOPE": 4
+    },
+    "source_body_persisted": false
+  },
+  "reconciliation": {
+    "campaign_id": "v030-nist-shomate-thermochemistry-20261208",
+    "status": "COMPLETED_IN_SCOPE",
+    "reconciled": [
+      {
+        "job_id": "5f8a4d9a-7852-5b18-b197-13bd83f2d9bc",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+        "summary_count": 3,
+        "proposition_count": 6,
+        "assertion_count": 9,
+        "knowledge_record_count": 26,
+        "characters_processed": 6715,
+        "characters_available": 6715
+      },
+      {
+        "job_id": "7701f5ed-e924-5989-9fa0-345c29f1d421",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+        "summary_count": 3,
+        "proposition_count": 3,
+        "assertion_count": 6,
+        "knowledge_record_count": 27,
+        "characters_processed": 6237,
+        "characters_available": 6237
+      },
+      {
+        "job_id": "41a678c6-5257-591d-9a12-a3000eee7712",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "3a4375df-7963-551d-9e04-18a34c59aaac",
+        "summary_count": 3,
+        "proposition_count": 5,
+        "assertion_count": 8,
+        "knowledge_record_count": 27,
+        "characters_processed": 5980,
+        "characters_available": 5980
+      },
+      {
+        "job_id": "fb13f314-e5e7-55a7-a8f9-09407c96385b",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "416e0689-e4f3-58bb-819d-406653c9c86d",
+        "summary_count": 2,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 6,
+        "characters_processed": 274,
+        "characters_available": 274
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 4
+    }
+  },
+  "raw_source_persisted": false,
+  "source_copyright_respected": true,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

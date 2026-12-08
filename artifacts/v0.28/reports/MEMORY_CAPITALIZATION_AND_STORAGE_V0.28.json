@@ -1,0 +1,480 @@
+{
+  "destructive_compaction_performed": false,
+  "existing_versioned_memory_objects": {
+    "canonical_payload_objects": 6015,
+    "versioned_references": 25817
+  },
+  "node_count_by_kind": {
+    "ARDState": 13,
+    "ARSRepresentation": 13,
+    "CollectiveSignal": 32,
+    "ContinuumContext": 56,
+    "ContinuumTransition": 28,
+    "FractalStructure": 39,
+    "LearnedLinguisticStructure": 4810,
+    "MemoryRepresentation": 71,
+    "PathMemoryRecord": 51,
+    "PointCloudRecord": 97,
+    "SymbolInterpretation": 152,
+    "SymbolRecord": 154,
+    "adaptive_acquisition": 1,
+    "anti_ouroboros_finding": 2,
+    "assertion": 1695,
+    "canonical_structure": 8,
+    "cognitive_method_experience": 385,
+    "cognitive_method_step_execution": 2124,
+    "cognitive_reconstruction_problem": 102,
+    "concept": 2938,
+    "concept_characterization_candidate": 55,
+    "contextual_reference_resolution": 32,
+    "doctrine_source_reference": 42,
+    "dynamic_method_composition": 374,
+    "dynamic_path_candidate": 977,
+    "entity": 6758,
+    "etymological_knowledge": 2,
+    "evidence": 11269,
+    "explanatory_model": 4,
+    "explanatory_path_candidate": 29,
+    "explanatory_path_experience": 28,
+    "explanatory_problem": 2,
+    "exploration": 66,
+    "exploration_dimension": 30,
+    "exploration_outcome": 103,
+    "exploration_path": 2468,
+    "exploration_step": 2138,
+    "grounded_answer": 1,
+    "independence_assessment": 725,
+    "knowledge": 683,
+    "knowledge_composition": 7,
+    "knowledge_gap": 179,
+    "knowledge_summary": 59,
+    "knowledge_transformation": 1,
+    "linguistic_analysis": 26,
+    "linguistic_frame": 10776,
+    "math_expression_segment": 6,
+    "math_segment_result": 4,
+    "mathematical_expression": 276,
+    "memory_payload_canonical_v027": 6015,
+    "memory_payload_reference_v027": 25817,
+    "method": 314,
+    "method_composition_execution": 385,
+    "method_execution": 21,
+    "method_experience": 16,
+    "method_procedure_generalization": 1,
+    "method_trajectory": 386,
+    "native_answer_candidate": 28,
+    "native_explanation_candidate": 2,
+    "observation": 128,
+    "origin": 66,
+    "path": 128,
+    "phenomenon": 59,
+    "phenomenon_structure_candidate": 33,
+    "provenance": 105,
+    "scientific_acquisition_campaign": 5,
+    "scientific_acquisition_job": 33,
+    "semantic_knowledge_candidate": 1060,
+    "semantic_proposition": 1349,
+    "semantic_relation_structure_candidate": 20,
+    "semantic_repetition_audit": 29,
+    "source": 76,
+    "source_capability": 19,
+    "source_interpretation": 6,
+    "structural_summary_candidate": 8,
+    "structure_transformation": 1,
+    "v023_campaign_evidence": 1
+  },
+  "payload_bytes_by_kind": [
+    {
+      "kind": "cognitive_method_step_execution",
+      "node_count": 2124,
+      "payload_bytes": 320087379
+    },
+    {
+      "kind": "method_trajectory",
+      "node_count": 386,
+      "payload_bytes": 178371831
+    },
+    {
+      "kind": "method_composition_execution",
+      "node_count": 385,
+      "payload_bytes": 178178252
+    },
+    {
+      "kind": "linguistic_frame",
+      "node_count": 10776,
+      "payload_bytes": 72035071
+    },
+    {
+      "kind": "native_answer_candidate",
+      "node_count": 28,
+      "payload_bytes": 34413847
+    },
+    {
+      "kind": "explanatory_path_candidate",
+      "node_count": 29,
+      "payload_bytes": 32799870
+    },
+    {
+      "kind": "memory_payload_canonical_v027",
+      "node_count": 6015,
+      "payload_bytes": 26152983
+    },
+    {
+      "kind": "memory_payload_reference_v027",
+      "node_count": 25817,
+      "payload_bytes": 15265135
+    },
+    {
+      "kind": "evidence",
+      "node_count": 11269,
+      "payload_bytes": 7601571
+    },
+    {
+      "kind": "cognitive_reconstruction_problem",
+      "node_count": 102,
+      "payload_bytes": 6027336
+    },
+    {
+      "kind": "LearnedLinguisticStructure",
+      "node_count": 4810,
+      "payload_bytes": 4811573
+    },
+    {
+      "kind": "linguistic_analysis",
+      "node_count": 26,
+      "payload_bytes": 4354126
+    },
+    {
+      "kind": "entity",
+      "node_count": 6758,
+      "payload_bytes": 3344671
+    },
+    {
+      "kind": "semantic_proposition",
+      "node_count": 1349,
+      "payload_bytes": 2411967
+    },
+    {
+      "kind": "exploration_step",
+      "node_count": 2138,
+      "payload_bytes": 2113800
+    },
+    {
+      "kind": "semantic_knowledge_candidate",
+      "node_count": 1060,
+      "payload_bytes": 1956658
+    },
+    {
+      "kind": "phenomenon_structure_candidate",
+      "node_count": 33,
+      "payload_bytes": 1938849
+    },
+    {
+      "kind": "exploration_path",
+      "node_count": 2468,
+      "payload_bytes": 1924650
+    },
+    {
+      "kind": "assertion",
+      "node_count": 1695,
+      "payload_bytes": 1608660
+    },
+    {
+      "kind": "concept",
+      "node_count": 2938,
+      "payload_bytes": 1595657
+    },
+    {
+      "kind": "dynamic_path_candidate",
+      "node_count": 977,
+      "payload_bytes": 1592247
+    },
+    {
+      "kind": "cognitive_method_experience",
+      "node_count": 385,
+      "payload_bytes": 1178390
+    },
+    {
+      "kind": "dynamic_method_composition",
+      "node_count": 374,
+      "payload_bytes": 929671
+    },
+    {
+      "kind": "knowledge_summary",
+      "node_count": 59,
+      "payload_bytes": 901927
+    },
+    {
+      "kind": "independence_assessment",
+      "node_count": 725,
+      "payload_bytes": 741081
+    },
+    {
+      "kind": "knowledge",
+      "node_count": 683,
+      "payload_bytes": 661298
+    },
+    {
+      "kind": "provenance",
+      "node_count": 105,
+      "payload_bytes": 546144
+    },
+    {
+      "kind": "concept_characterization_candidate",
+      "node_count": 55,
+      "payload_bytes": 360226
+    },
+    {
+      "kind": "knowledge_gap",
+      "node_count": 179,
+      "payload_bytes": 346254
+    },
+    {
+      "kind": "knowledge_composition",
+      "node_count": 7,
+      "payload_bytes": 325374
+    },
+    {
+      "kind": "semantic_repetition_audit",
+      "node_count": 29,
+      "payload_bytes": 284076
+    },
+    {
+      "kind": "method",
+      "node_count": 314,
+      "payload_bytes": 282856
+    },
+    {
+      "kind": "path",
+      "node_count": 128,
+      "payload_bytes": 219369
+    },
+    {
+      "kind": "source",
+      "node_count": 76,
+      "payload_bytes": 207292
+    },
+    {
+      "kind": "mathematical_expression",
+      "node_count": 276,
+      "payload_bytes": 200557
+    },
+    {
+      "kind": "contextual_reference_resolution",
+      "node_count": 32,
+      "payload_bytes": 183501
+    },
+    {
+      "kind": "exploration",
+      "node_count": 66,
+      "payload_bytes": 177323
+    },
+    {
+      "kind": "scientific_acquisition_job",
+      "node_count": 33,
+      "payload_bytes": 174875
+    },
+    {
+      "kind": "adaptive_acquisition",
+      "node_count": 1,
+      "payload_bytes": 163478
+    },
+    {
+      "kind": "FractalStructure",
+      "node_count": 39,
+      "payload_bytes": 156047
+    },
+    {
+      "kind": "canonical_structure",
+      "node_count": 8,
+      "payload_bytes": 147694
+    },
+    {
+      "kind": "SymbolInterpretation",
+      "node_count": 152,
+      "payload_bytes": 126070
+    },
+    {
+      "kind": "observation",
+      "node_count": 128,
+      "payload_bytes": 113545
+    },
+    {
+      "kind": "SymbolRecord",
+      "node_count": 154,
+      "payload_bytes": 111429
+    },
+    {
+      "kind": "semantic_relation_structure_candidate",
+      "node_count": 20,
+      "payload_bytes": 106302
+    },
+    {
+      "kind": "PointCloudRecord",
+      "node_count": 97,
+      "payload_bytes": 101845
+    },
+    {
+      "kind": "exploration_outcome",
+      "node_count": 103,
+      "payload_bytes": 101470
+    },
+    {
+      "kind": "MemoryRepresentation",
+      "node_count": 71,
+      "payload_bytes": 101073
+    },
+    {
+      "kind": "ContinuumContext",
+      "node_count": 56,
+      "payload_bytes": 89699
+    },
+    {
+      "kind": "PathMemoryRecord",
+      "node_count": 51,
+      "payload_bytes": 84912
+    },
+    {
+      "kind": "doctrine_source_reference",
+      "node_count": 42,
+      "payload_bytes": 59267
+    },
+    {
+      "kind": "explanatory_path_experience",
+      "node_count": 28,
+      "payload_bytes": 46209
+    },
+    {
+      "kind": "explanatory_model",
+      "node_count": 4,
+      "payload_bytes": 46166
+    },
+    {
+      "kind": "phenomenon",
+      "node_count": 59,
+      "payload_bytes": 45058
+    },
+    {
+      "kind": "origin",
+      "node_count": 66,
+      "payload_bytes": 39312
+    },
+    {
+      "kind": "structural_summary_candidate",
+      "node_count": 8,
+      "payload_bytes": 25875
+    },
+    {
+      "kind": "CollectiveSignal",
+      "node_count": 32,
+      "payload_bytes": 25000
+    },
+    {
+      "kind": "ContinuumTransition",
+      "node_count": 28,
+      "payload_bytes": 20653
+    },
+    {
+      "kind": "ARSRepresentation",
+      "node_count": 13,
+      "payload_bytes": 20038
+    },
+    {
+      "kind": "exploration_dimension",
+      "node_count": 30,
+      "payload_bytes": 17010
+    },
+    {
+      "kind": "source_capability",
+      "node_count": 19,
+      "payload_bytes": 15869
+    },
+    {
+      "kind": "method_execution",
+      "node_count": 21,
+      "payload_bytes": 12927
+    },
+    {
+      "kind": "method_experience",
+      "node_count": 16,
+      "payload_bytes": 11144
+    },
+    {
+      "kind": "ARDState",
+      "node_count": 13,
+      "payload_bytes": 10833
+    },
+    {
+      "kind": "source_interpretation",
+      "node_count": 6,
+      "payload_bytes": 7733
+    },
+    {
+      "kind": "structure_transformation",
+      "node_count": 1,
+      "payload_bytes": 4910
+    },
+    {
+      "kind": "scientific_acquisition_campaign",
+      "node_count": 5,
+      "payload_bytes": 3448
+    },
+    {
+      "kind": "math_segment_result",
+      "node_count": 4,
+      "payload_bytes": 3275
+    },
+    {
+      "kind": "native_explanation_candidate",
+      "node_count": 2,
+      "payload_bytes": 3190
+    },
+    {
+      "kind": "anti_ouroboros_finding",
+      "node_count": 2,
+      "payload_bytes": 2864
+    },
+    {
+      "kind": "explanatory_problem",
+      "node_count": 2,
+      "payload_bytes": 2709
+    },
+    {
+      "kind": "math_expression_segment",
+      "node_count": 6,
+      "payload_bytes": 2673
+    },
+    {
+      "kind": "etymological_knowledge",
+      "node_count": 2,
+      "payload_bytes": 2439
+    },
+    {
+      "kind": "grounded_answer",
+      "node_count": 1,
+      "payload_bytes": 1247
+    },
+    {
+      "kind": "v023_campaign_evidence",
+      "node_count": 1,
+      "payload_bytes": 1230
+    },
+    {
+      "kind": "knowledge_transformation",
+      "node_count": 1,
+      "payload_bytes": 898
+    },
+    {
+      "kind": "method_procedure_generalization",
+      "node_count": 1,
+      "payload_bytes": 810
+    }
+  ],
+  "preservation": "V0.27 candidate retained and unchanged; V0.28 is a SQLite backup-derived candidate.",
+  "source_candidate": "artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+  "source_candidate_sha256": "3f3e5ab6b096fcc4e90ba38848b28ecd812a49e4bb89f3b8707501552e0ab8a3",
+  "source_candidate_size_bytes": 1182429184,
+  "storage_reduction_demonstrated": false,
+  "target_candidate": "artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+  "target_candidate_size_bytes_at_report_generation": 1182429184
+}

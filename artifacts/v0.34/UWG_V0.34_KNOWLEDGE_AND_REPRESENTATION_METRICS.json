@@ -1,0 +1,31 @@
+{
+  "version": "V0.34",
+  "candidate_opening": {
+    "nodes": 166089,
+    "relations": 125351,
+    "integrity": "ok",
+    "sha256": "ad2e882cb1238a6c2f31e74756ee9b799f8aae246ec861cba29b126b892acde7"
+  },
+  "candidate_final": {
+    "nodes": 166101,
+    "relations": 125351,
+    "integrity": "ok",
+    "sha256": "04313d19a6793eb5261bc8bbdb93f32bd817201b14936bf41adfa299fd52165b"
+  },
+  "historical_kinds": {
+    "world_event": 66,
+    "world_period": 363,
+    "observation": 754,
+    "PointCloudRecord": 169,
+    "FractalStructure": 87,
+    "taxonomy_tree": 34
+  },
+  "v034_persisted_method_results": 12,
+  "multimodal_extraction_receipts": 3,
+  "consumer_supplied_image_representation_contracts": true,
+  "time_uncertainty_retained": true,
+  "time_uncertainty_propagation_claimed": false,
+  "tree34_identity_count": 34,
+  "historical_dimensions15_registry_preserved": true,
+  "noncausality_guard_exercised": true
+}

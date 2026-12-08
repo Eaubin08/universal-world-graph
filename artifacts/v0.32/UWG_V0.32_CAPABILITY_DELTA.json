@@ -1,0 +1,109 @@
+{
+  "baseline_v031": 200,
+  "baseline_target": 1000,
+  "target_is_indicative_not_completion_claim": true,
+  "v031_callable_capabilities_preserved": 200,
+  "existing_capabilities_deepened": 0,
+  "new_substantial_capabilities": 14,
+  "total_runtime_connected_capabilities": 214,
+  "new_capabilities_invoked_through_runtime": 14,
+  "new_capabilities_returning_recorded_outputs": 13,
+  "new_capabilities_with_only_blocked_or_missing_receipts": [
+    "scientific.result.compare_observation_v032"
+  ],
+  "indicative_remaining_to_1000": 786,
+  "family_responsibilities_mapped_in_queue": 18,
+  "families_with_new_runtime_operations": 14,
+  "family_ids_with_new_runtime_operations": [
+    "F01",
+    "F02",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F15",
+    "F16",
+    "F17"
+  ],
+  "families_reusing_existing_capabilities_without_new_operation": [
+    "F03",
+    "F13",
+    "F14",
+    "F18"
+  ],
+  "transversal_composition_scenarios_exercised": 8,
+  "module_function_class_census": {
+    "discovered_source_modules": 62,
+    "importable_modules": 61,
+    "module_level_functions": 327,
+    "all_function_and_async_definitions": 882,
+    "class_definitions": 98,
+    "module_level_runtime_classes": 113,
+    "async_function_definitions": 0,
+    "module_import_failures": [
+      {
+        "module": "worldgraph._donor_grammar.clause_scope",
+        "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+      },
+      {
+        "module": "worldgraph._donor_grammar.occurrence_projection",
+        "error": "ModuleNotFoundError: No module named 'brody'"
+      }
+    ]
+  },
+  "operation_outcomes": {
+    "domain.schema.compare_v032": [
+      "EXECUTED"
+    ],
+    "domain.schema.extend_v032": [
+      "EXECUTED"
+    ],
+    "domain.schema.register_v032": [
+      "EXECUTED",
+      "EXECUTED"
+    ],
+    "multimodal.science_chain_v032": [
+      "EXECUTED"
+    ],
+    "patrimony.exact_duplicates.assess_v032": [
+      "EXECUTED"
+    ],
+    "relations.compose_candidate_v032": [
+      "EXECUTED"
+    ],
+    "representation.compare_v032": [
+      "EXECUTED"
+    ],
+    "representation.convert_v032": [
+      "EXECUTED",
+      "EXECUTED",
+      "EXECUTED",
+      "EXECUTED"
+    ],
+    "representation.reconstruct_v032": [
+      "TESTED_PASS",
+      "TESTED_PASS"
+    ],
+    "revision.impact.discover_v032": [
+      "EXECUTED"
+    ],
+    "scientific.model.readiness_v032": [
+      "EXECUTED"
+    ],
+    "scientific.result.compare_observation_v032": [
+      "BLOCKED"
+    ],
+    "sources.cache.reuse_v032": [
+      "FRESH"
+    ],
+    "spatial.bounds.compare_v032": [
+      "EXECUTED",
+      "BLOCKED"
+    ]
+  }
+}

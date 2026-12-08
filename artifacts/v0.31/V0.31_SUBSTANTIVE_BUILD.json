@@ -1,0 +1,375 @@
+{
+  "version": "V0.31",
+  "campaign_creation": {
+    "status": "QUEUED",
+    "campaign_id": "uwg.v031.massive.open-science.multidomain.retry1",
+    "job_ids": [
+      "aef34322-21af-51b1-95b3-3355b735e721",
+      "321bc9f8-87ed-59e8-9a82-56d690784aa0",
+      "9a7ea95f-5ca5-5856-9af9-f57be54fbe70",
+      "725f0836-93ac-562f-8d6d-2028a53617dc",
+      "303365a4-b0ea-50d2-8161-c1576a3728b0",
+      "70c1b1d4-ade5-52b3-9243-eee49f8c044b",
+      "550d036f-8913-51d9-bf20-bba8004f2cb0",
+      "66cda6f3-aa7d-5e71-b14e-6325cb42c733",
+      "38452308-5fd4-5f25-8731-7ab88ca2123f",
+      "004edc77-54d3-5709-a7c7-574d2485c399",
+      "8a013988-2e11-5453-a8ad-a65ed51a8749",
+      "593f1a5f-b990-5c93-874f-5a562da860a4"
+    ],
+    "source_count": 12
+  },
+  "campaign_run": {
+    "status": "PARTIAL",
+    "campaign_id": "uwg.v031.massive.open-science.multidomain.retry1",
+    "processed_count": 12,
+    "results": [
+      {
+        "job_id": "aef34322-21af-51b1-95b3-3355b735e721",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "321bc9f8-87ed-59e8-9a82-56d690784aa0",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "9a7ea95f-5ca5-5856-9af9-f57be54fbe70",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "725f0836-93ac-562f-8d6d-2028a53617dc",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "303365a4-b0ea-50d2-8161-c1576a3728b0",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+        "summary_id": "73d85165-56ef-5dd6-8cbe-b223b77c7d60",
+        "proposition_count": 346,
+        "assertion_count": 356,
+        "knowledge_record_count": 207,
+        "characters_processed": 59968,
+        "limitation_count": 17,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "70c1b1d4-ade5-52b3-9243-eee49f8c044b",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "550d036f-8913-51d9-bf20-bba8004f2cb0",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+        "summary_id": "b039821d-6534-5ac1-ad21-a5d40432bba9",
+        "proposition_count": 268,
+        "assertion_count": 276,
+        "knowledge_record_count": 85,
+        "characters_processed": 58511,
+        "limitation_count": 17,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "66cda6f3-aa7d-5e71-b14e-6325cb42c733",
+        "status": "BLOCKED",
+        "error": "AcquisitionError"
+      },
+      {
+        "job_id": "38452308-5fd4-5f25-8731-7ab88ca2123f",
+        "status": "BLOCKED",
+        "error": "AttributeError"
+      },
+      {
+        "job_id": "004edc77-54d3-5709-a7c7-574d2485c399",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+        "summary_id": "5ed4c9fd-8d49-5ef2-ac3b-d40f2ba6eaa5",
+        "proposition_count": 336,
+        "assertion_count": 349,
+        "knowledge_record_count": 154,
+        "characters_processed": 56902,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "8a013988-2e11-5453-a8ad-a65ed51a8749",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "91b96382-68eb-5b10-b317-c7de5e8af8e7",
+        "summary_id": "1453907d-316d-5254-8489-121c4de2b004",
+        "proposition_count": 12,
+        "assertion_count": 12,
+        "knowledge_record_count": 21,
+        "characters_processed": 1992,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "593f1a5f-b990-5c93-874f-5a562da860a4",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d",
+        "summary_id": "d5274b64-f1ad-5537-856a-4c223ba7396b",
+        "proposition_count": 9,
+        "assertion_count": 9,
+        "knowledge_record_count": 20,
+        "characters_processed": 1855,
+        "limitation_count": 15,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "BLOCKED": 7,
+      "COMPLETED_IN_SCOPE": 5
+    },
+    "source_body_persisted": false
+  },
+  "campaign_status": {
+    "status": "PARTIAL",
+    "campaign_id": "uwg.v031.massive.open-science.multidomain.retry1",
+    "job_count": 12,
+    "status_counts": {
+      "BLOCKED": 7,
+      "COMPLETED_IN_SCOPE": 5
+    },
+    "jobs": [
+      {
+        "id": "aef34322-21af-51b1-95b3-3355b735e721",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104237/fullTextXML",
+        "domain": "biophysics and thermodynamics",
+        "title": "Thermodynamically consistent determination of free energies and rates in kinetic cycle models",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "id": "321bc9f8-87ed-59e8-9a82-56d690784aa0",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "domain": "human evolution and archaeology",
+        "title": "Computer vision supports primary access to meat by early Homo 1.84 million years ago",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "id": "9a7ea95f-5ca5-5856-9af9-f57be54fbe70",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11981921/fullTextXML",
+        "domain": "human evolution and palaeoecology",
+        "title": "Humans in Africa’s wet tropical forests 150 thousand years ago",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "id": "725f0836-93ac-562f-8d6d-2028a53617dc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134251/fullTextXML",
+        "domain": "ecology and environmental science",
+        "title": "Navigating ecosystem services trade-offs: a global comprehensive review",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed with HTTP 500"
+      },
+      {
+        "id": "303365a4-b0ea-50d2-8161-c1576a3728b0",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13522536/fullTextXML",
+        "domain": "biodiversity and palaeontology",
+        "title": "Marine biodiversity and Phanerozoic change",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+        "summary_id": "73d85165-56ef-5dd6-8cbe-b223b77c7d60",
+        "error": ""
+      },
+      {
+        "id": "70c1b1d4-ade5-52b3-9243-eee49f8c044b",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12749314/fullTextXML",
+        "domain": "palaeoclimate and earth science",
+        "title": "A 500-year paleoclimate record",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "id": "550d036f-8913-51d9-bf20-bba8004f2cb0",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575924/fullTextXML",
+        "domain": "climate science",
+        "title": "Paleoclimate evidence and future climate simulations",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+        "summary_id": "b039821d-6534-5ac1-ad21-a5d40432bba9",
+        "error": ""
+      },
+      {
+        "id": "66cda6f3-aa7d-5e71-b14e-6325cb42c733",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13467184/fullTextXML",
+        "domain": "systems biology",
+        "title": "Mathematical and computational models of biochemical reactions and cell signaling",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "id": "38452308-5fd4-5f25-8731-7ab88ca2123f",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13514465/fullTextXML",
+        "domain": "planetary science and geochemistry",
+        "title": "Planetary geochemical metabolism: a thermodynamic model",
+        "section": "",
+        "status": "BLOCKED",
+        "attempts": 1,
+        "source_id": "",
+        "summary_id": "",
+        "error": "AttributeError:'dict' object has no attribute 'id'"
+      },
+      {
+        "id": "004edc77-54d3-5709-a7c7-574d2485c399",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117730/fullTextXML",
+        "domain": "chemical kinetics and mathematical modelling",
+        "title": "Thermodynamically consistent model calibration in chemical kinetics",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+        "summary_id": "5ed4c9fd-8d49-5ef2-ac3b-d40f2ba6eaa5",
+        "error": ""
+      },
+      {
+        "id": "8a013988-2e11-5453-a8ad-a65ed51a8749",
+        "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "domain": "cosmology and universal chronology",
+        "title": "Big Bang and evolution of the universe",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "91b96382-68eb-5b10-b317-c7de5e8af8e7",
+        "summary_id": "1453907d-316d-5254-8489-121c4de2b004",
+        "error": ""
+      },
+      {
+        "id": "593f1a5f-b990-5c93-874f-5a562da860a4",
+        "url": "https://pubs.usgs.gov/gip/141/index.html",
+        "domain": "geological history and geochronology",
+        "title": "Geologic Time: The Story of a Changing Earth",
+        "section": "",
+        "status": "COMPLETED_IN_SCOPE",
+        "attempts": 1,
+        "source_id": "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d",
+        "summary_id": "d5274b64-f1ad-5537-856a-4c223ba7396b",
+        "error": ""
+      }
+    ]
+  },
+  "science_pipeline_exercise": {
+    "status": "EXERCISED",
+    "model": {
+      "status": "source_attributed_model_candidate_built",
+      "model_id": "2ffbcc38-814e-5f0b-9814-7f30c8ff63e8",
+      "equation_ids": [
+        "5c8df5ed-6da0-52a3-99a1-fce36ab16cd6"
+      ],
+      "variable_ids": [
+        "5df938c3-00dd-5c56-b9a6-8194a1593a1c"
+      ],
+      "parameter_ids": [
+        "9fc74343-8719-5831-ad8a-a4714f705c2d"
+      ],
+      "condition_ids": [
+        "d5b0e28f-1e47-50f8-b438-e515a05d8f31",
+        "12e12aa3-cd29-5d94-b12e-fa2eeeb9cd7b",
+        "79cd8f65-7ec2-5d05-919d-3bbdccba1eea"
+      ],
+      "relation_ids": [
+        "0ee24731-165d-570c-895e-a01f68cccccc",
+        "3e18682f-3cac-5a6d-8a5f-726b2f8a7a48",
+        "faae346b-45e9-5c04-97a0-b69bca7d1d15",
+        "101b99ac-2fec-5950-aec2-fab023015922",
+        "b8b40b1b-e639-53c2-b535-d692692a232b",
+        "cd2a0f15-cd65-573c-b211-50fa387d1222"
+      ],
+      "validation_status": "NOT_VALIDATED",
+      "simulation_status": "NOT_RUN"
+    },
+    "calculation": {
+      "status": "calculation_completed_not_empirically_validated",
+      "id": "6b7fec2f-64a6-5240-a13d-c3dabb834e05",
+      "record_type": "scientific_calculation_candidate",
+      "activity_type": "CALCULATION",
+      "expression_id": "5c8df5ed-6da0-52a3-99a1-fce36ab16cd6",
+      "expression": "k*x",
+      "values": {
+        "k": {
+          "value": -0.5,
+          "unit": "1/second",
+          "role": "unclassified_input"
+        },
+        "x": {
+          "value": 4.0,
+          "unit": "dimensionless",
+          "role": "unclassified_input"
+        }
+      },
+      "value": -2.0,
+      "unit": "1/second",
+      "calculation_engine": "SymPy through allowlisted UWG expression parser",
+      "unit_normalization": {
+        "engine": "Pint",
+        "from_unit": "1/second",
+        "to_unit": "1/second",
+        "factor": 1.0,
+        "dimension": "1 / [time]",
+        "conversion_checked": true
+      },
+      "source_ids": [
+        "2a2025e8-3511-5be7-8cef-2a89dd21621c"
+      ],
+      "epistemic_status": "computed_from_explicit_inputs",
+      "context": {
+        "is_observation": false,
+        "is_model": false,
+        "is_simulation": false,
+        "empirical_validation": false,
+        "dimensional_consistency": "not_assessed",
+        "calculation_reproducible": true
+      },
+      "provenance_ids": [
+        "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+        "5c8df5ed-6da0-52a3-99a1-fce36ab16cd6"
+      ]
+    },
+    "simulation": {
+      "id": "c3acd1a4-47ed-50ef-8c50-45729f27994a",
+      "status": "simulation_completed_as_candidate",
+      "step_count": 20,
+      "trajectory_points": 21
+    },
+    "observation_guard": "PASS_REJECTED_SYNTHETIC_AS_OBSERVATION",
+    "note": "Synthetic capability exercise; no empirical scientific claim or fake observation persisted."
+  },
+  "source_policy": {
+    "Europe PMC": "individual article license required; raw full text transient only",
+    "NASA": "text-only source; page-specific terms and third-party media excluded",
+    "USGS": "retain government publication attribution and notice"
+  }
+}

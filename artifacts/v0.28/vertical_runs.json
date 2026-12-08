@@ -1,0 +1,3194 @@
+{
+  "acquisition_before": {
+    "campaign_id": "uwg-v027-scientific-tranche-20261203",
+    "counts": {
+      "ACQUIRING": 1,
+      "BLOCKED": 2,
+      "QUEUED": 7
+    },
+    "jobs": [
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): The read operation timed out",
+        "host": "www.usgs.gov",
+        "id": "bc0f4aad-7b1a-59ad-b41b-f29a621bcf7a",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "U.S. Geological Survey",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "www.usgs.gov",
+          "independence_group": "U.S. Geological Survey",
+          "license": "US public domain; item credit retained",
+          "parent_source_uris": [],
+          "provider": "U.S. Geological Survey",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        },
+        "status": "BLOCKED",
+        "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): GET failed with transient HTTP 504",
+        "host": "www.usgs.gov",
+        "id": "556146a8-14c1-5232-abc4-fbad771a473e",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "U.S. Geological Survey",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "www.usgs.gov",
+          "independence_group": "U.S. Geological Survey",
+          "license": "US public domain; item credit retained",
+          "parent_source_uris": [],
+          "provider": "U.S. Geological Survey",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        },
+        "status": "BLOCKED",
+        "url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "www.usgs.gov",
+        "id": "fdc76395-a542-597b-ab3d-3b683d81f252",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "U.S. Geological Survey",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "www.usgs.gov",
+          "independence_group": "U.S. Geological Survey",
+          "license": "US public domain; item credit retained",
+          "parent_source_uris": [],
+          "provider": "U.S. Geological Survey",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        },
+        "status": "ACQUIRING",
+        "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/hydrologic-cycle"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "pubs.usgs.gov",
+        "id": "33e5583d-3e5d-5940-9293-15656720b232",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "U.S. Geological Survey",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "pubs.usgs.gov",
+          "independence_group": "U.S. Geological Survey",
+          "license": "US public domain; item credit retained",
+          "parent_source_uris": [],
+          "provider": "U.S. Geological Survey",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+        },
+        "status": "QUEUED",
+        "url": "https://pubs.usgs.gov/publication/gip235"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "www.noaa.gov",
+        "id": "2af0a0db-5337-5753-98bc-1ff9d0401882",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "National Oceanic and Atmospheric Administration",
+          "domains": [
+            "hydrology",
+            "earth_science",
+            "climate"
+          ],
+          "host": "www.noaa.gov",
+          "independence_group": "National Oceanic and Atmospheric Administration",
+          "license": "US public domain unless annotated otherwise",
+          "parent_source_uris": [],
+          "provider": "National Oceanic and Atmospheric Administration",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://oceanservice.noaa.gov/about/faq.html"
+        },
+        "status": "QUEUED",
+        "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "www.nwrfc.noaa.gov",
+        "id": "00f758eb-be41-57c3-8f75-114ad9e94947",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "National Oceanic and Atmospheric Administration",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "www.nwrfc.noaa.gov",
+          "independence_group": "National Oceanic and Atmospheric Administration",
+          "license": "US public domain unless annotated otherwise",
+          "parent_source_uris": [],
+          "provider": "National Oceanic and Atmospheric Administration",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://oceanservice.noaa.gov/about/faq.html"
+        },
+        "status": "QUEUED",
+        "url": "https://www.nwrfc.noaa.gov/info/water_cycle/hydrology.cgi"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "gpm.nasa.gov",
+        "id": "fe42d9b3-a85f-56e0-b199-d45a0c04a6ed",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "NASA Global Precipitation Measurement Mission",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "gpm.nasa.gov",
+          "independence_group": "NASA Global Precipitation Measurement Mission",
+          "license": "US federal government work; public domain unless third-party notice",
+          "parent_source_uris": [],
+          "provider": "NASA Global Precipitation Measurement Mission",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        },
+        "status": "QUEUED",
+        "url": "https://gpm.nasa.gov/resources/faq/how-does-water-cycle-work"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "gpm.nasa.gov",
+        "id": "ea78472b-c0b0-5490-9362-66aea06b12c5",
+        "license_status": "public_domain_claimed",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "NASA Global Precipitation Measurement Mission",
+          "domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "host": "gpm.nasa.gov",
+          "independence_group": "NASA Global Precipitation Measurement Mission",
+          "license": "US federal government work; public domain unless third-party notice",
+          "parent_source_uris": [],
+          "provider": "NASA Global Precipitation Measurement Mission",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        },
+        "status": "QUEUED",
+        "url": "https://gpm.nasa.gov/education/water-cycle/hydrologic-cycle"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "journals.plos.org",
+        "id": "f503dcca-d309-5025-8498-b273c52740a3",
+        "license_status": "open_license_identified",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "domains": [
+            "ecology",
+            "biology"
+          ],
+          "host": "journals.plos.org",
+          "independence_group": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "license": "CC BY 4.0, confirmed per article",
+          "parent_source_uris": [],
+          "provider": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://journals.plos.org/plosbiology/s/licenses-and-copyright"
+        },
+        "status": "QUEUED",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988"
+      },
+      {
+        "acquisition_compatible": true,
+        "ai_ingestion_restriction": false,
+        "error": "",
+        "host": "journals.plos.org",
+        "id": "dfd8ec88-7fd3-5f2c-bfb2-5519d0d00a25",
+        "license_status": "open_license_identified",
+        "source_policy": {
+          "access_method": "https_get",
+          "attribution": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "domains": [
+            "ecology",
+            "biology"
+          ],
+          "host": "journals.plos.org",
+          "independence_group": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "license": "CC BY 4.0, confirmed per article",
+          "parent_source_uris": [],
+          "provider": "Allf et al. (2026), PLOS Biology, DOI 10.1371/journal.pbio.3003988",
+          "requests_per_minute": 30,
+          "source_role": "primary",
+          "source_type": "web",
+          "terms_url": "https://journals.plos.org/plosbiology/s/licenses-and-copyright"
+        },
+        "status": "QUEUED",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0143016"
+      }
+    ]
+  },
+  "acquisitions": [],
+  "campaign_status": {
+    "campaign_id": "uwg-v027-scientific-tranche-20261203",
+    "job_count": 10,
+    "jobs": [
+      {
+        "attempts": 1,
+        "domain": "hydrology",
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): The read operation timed out",
+        "id": "bc0f4aad-7b1a-59ad-b41b-f29a621bcf7a",
+        "section": "full publicly accessible article/page",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "status": "PARTIAL",
+        "summary_id": "455fcf13-ba39-525a-81f3-2558c1019fa6",
+        "title": "Condensation and the Water Cycle",
+        "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+      },
+      {
+        "attempts": 1,
+        "domain": "hydrology",
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): GET failed with transient HTTP 504",
+        "id": "556146a8-14c1-5232-abc4-fbad771a473e",
+        "section": "full publicly accessible article/page",
+        "source_id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+        "status": "PARTIAL",
+        "summary_id": "37028a44-49a6-5c6e-8703-b9a7af6ef887",
+        "title": "Water cycle",
+        "url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+      },
+      {
+        "attempts": 2,
+        "domain": "hydrology",
+        "error": "AcquisitionError:GET failed after 12 validated public address(es): GET failed with transient HTTP 504",
+        "id": "fdc76395-a542-597b-ab3d-3b683d81f252",
+        "section": "full publicly accessible article/page",
+        "source_id": "",
+        "status": "BLOCKED",
+        "summary_id": "",
+        "title": "Hydrologic Cycle",
+        "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/hydrologic-cycle"
+      },
+      {
+        "attempts": 1,
+        "domain": "hydrology",
+        "error": "",
+        "id": "33e5583d-3e5d-5940-9293-15656720b232",
+        "section": "full publicly accessible article/page",
+        "source_id": "713030c6-793d-53aa-887c-b2182e5e5a1a",
+        "status": "PARTIAL",
+        "summary_id": "1fa18f02-cb9b-5534-812d-65a9eac66cdb",
+        "title": "Water Cycle Processes",
+        "url": "https://pubs.usgs.gov/publication/gip235"
+      },
+      {
+        "attempts": 1,
+        "domain": "hydrology",
+        "error": "AcquisitionError:GET failed with HTTP 403",
+        "id": "2af0a0db-5337-5753-98bc-1ff9d0401882",
+        "section": "full publicly accessible article/page",
+        "source_id": "",
+        "status": "BLOCKED",
+        "summary_id": "",
+        "title": "The water cycle",
+        "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      },
+      {
+        "attempts": 1,
+        "domain": "hydrology",
+        "error": "",
+        "id": "00f758eb-be41-57c3-8f75-114ad9e94947",
+        "section": "full publicly accessible article/page",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "f6b8c297-024d-5198-9da7-63f0f6244c42",
+        "title": "The Hydrologic Cycle",
+        "url": "https://www.nwrfc.noaa.gov/info/water_cycle/hydrology.cgi"
+      },
+      {
+        "attempts": 3,
+        "domain": "hydrology",
+        "error": "",
+        "id": "fe42d9b3-a85f-56e0-b199-d45a0c04a6ed",
+        "section": "full publicly accessible article/page",
+        "source_id": "fab82eb6-06e1-526d-825b-ca160b734c46",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "4568272e-195d-54ce-91cd-034b8a1bd99a",
+        "title": "How does the water cycle work?",
+        "url": "https://gpm.nasa.gov/resources/faq/how-does-water-cycle-work"
+      },
+      {
+        "attempts": 2,
+        "domain": "hydrology",
+        "error": "",
+        "id": "ea78472b-c0b0-5490-9362-66aea06b12c5",
+        "section": "full publicly accessible article/page",
+        "source_id": "b18ac4ad-ff05-5a39-b88a-192ad6afd191",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "2b5105de-53f4-5c27-a583-a400334b63a3",
+        "title": "Hydrologic Cycle",
+        "url": "https://gpm.nasa.gov/education/water-cycle/hydrologic-cycle"
+      },
+      {
+        "attempts": 0,
+        "domain": "ecology",
+        "error": "",
+        "id": "f503dcca-d309-5025-8498-b273c52740a3",
+        "section": "full publicly accessible article/page",
+        "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "eb3a30e0-9e3a-58a3-af16-2c9c086a77cb",
+        "title": "Who Eats Whom? A global food web derived from citizen science",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988"
+      },
+      {
+        "attempts": 2,
+        "domain": "ecology",
+        "error": "",
+        "id": "dfd8ec88-7fd3-5f2c-bfb2-5519d0d00a25",
+        "section": "full publicly accessible article/page",
+        "source_id": "b97e7743-8ae9-59d7-aefb-4f443b120d6c",
+        "status": "COMPLETED_IN_SCOPE",
+        "summary_id": "1aa781cd-7663-59ba-8ae4-3ee8d6add568",
+        "title": "Food Web Topology in High Mountain Lakes",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0143016"
+      }
+    ],
+    "status": "PARTIAL",
+    "status_counts": {
+      "BLOCKED": 2,
+      "COMPLETED_IN_SCOPE": 5,
+      "PARTIAL": 3
+    }
+  },
+  "candidate_db": "artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+  "final_store_counts": {
+    "ARDState": 13,
+    "ARSRepresentation": 13,
+    "CollectiveSignal": 32,
+    "ContinuumContext": 56,
+    "ContinuumTransition": 28,
+    "FractalStructure": 39,
+    "LearnedLinguisticStructure": 4810,
+    "MemoryRepresentation": 71,
+    "PathMemoryRecord": 51,
+    "PointCloudRecord": 97,
+    "SymbolInterpretation": 152,
+    "SymbolRecord": 154,
+    "adaptive_acquisition": 1,
+    "anti_ouroboros_finding": 2,
+    "assertion": 1695,
+    "canonical_structure": 8,
+    "cognitive_method_experience": 385,
+    "cognitive_method_step_execution": 2124,
+    "cognitive_reconstruction_problem": 102,
+    "concept": 2938,
+    "concept_characterization_candidate": 55,
+    "contextual_reference_resolution": 32,
+    "doctrine_source_reference": 42,
+    "dynamic_method_composition": 374,
+    "dynamic_path_candidate": 977,
+    "entity": 6758,
+    "etymological_knowledge": 2,
+    "evidence": 11269,
+    "explanatory_model": 4,
+    "explanatory_path_candidate": 29,
+    "explanatory_path_experience": 28,
+    "explanatory_problem": 2,
+    "exploration": 66,
+    "exploration_dimension": 30,
+    "exploration_outcome": 103,
+    "exploration_path": 2468,
+    "exploration_step": 2138,
+    "grounded_answer": 1,
+    "independence_assessment": 725,
+    "knowledge": 683,
+    "knowledge_composition": 7,
+    "knowledge_gap": 179,
+    "knowledge_summary": 59,
+    "knowledge_transformation": 1,
+    "linguistic_analysis": 26,
+    "linguistic_frame": 10776,
+    "math_expression_segment": 6,
+    "math_segment_result": 4,
+    "mathematical_expression": 276,
+    "memory_payload_canonical_v027": 6015,
+    "memory_payload_reference_v027": 25817,
+    "method": 314,
+    "method_composition_execution": 385,
+    "method_execution": 21,
+    "method_experience": 16,
+    "method_procedure_generalization": 1,
+    "method_trajectory": 386,
+    "native_answer_candidate": 28,
+    "native_explanation_candidate": 2,
+    "observation": 128,
+    "origin": 66,
+    "path": 128,
+    "phenomenon": 59,
+    "phenomenon_structure_candidate": 33,
+    "provenance": 105,
+    "scientific_acquisition_campaign": 5,
+    "scientific_acquisition_job": 33,
+    "semantic_knowledge_candidate": 1060,
+    "semantic_proposition": 1349,
+    "semantic_relation_structure_candidate": 20,
+    "semantic_repetition_audit": 29,
+    "source": 76,
+    "source_capability": 19,
+    "source_interpretation": 6,
+    "structural_summary_candidate": 8,
+    "structure_transformation": 1,
+    "v023_campaign_evidence": 1
+  },
+  "math_executions": [
+    {
+      "expression_id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+      "operation": "integrate",
+      "original_expression": "x ** 3 + 2 * x",
+      "reconstructed_expression": "x**3 + 2*x",
+      "reintegrated_problem_id": null,
+      "result_record": {
+        "conditions": [],
+        "epistemic_status": "computed_candidate",
+        "execution_id": "94333d29-bba6-599b-8c2f-97b795f46ebf",
+        "expression_id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+        "id": "741f89a5-0692-599a-a6f2-7a787de0fa6d",
+        "label": "Result of math.integrate on x ** 3 + 2 * x",
+        "objective": "integrate",
+        "operation": "math.integrate",
+        "original_expression": "x ** 3 + 2 * x",
+        "provenance_ids": [],
+        "reconstructed_expression": "x**3 + 2*x",
+        "record_type": "math_segment_result",
+        "result": {
+          "expression": "x**3 + 2*x",
+          "result": "x**4/4 + x**2",
+          "variable": "x",
+          "verified": true
+        },
+        "source_code_executed": false,
+        "source_locator": "line:1",
+        "variable": "x",
+        "verification": {
+          "assumptions_preserved": [],
+          "deterministic_result_check": true,
+          "scientific_applicability": "not_established"
+        }
+      },
+      "source_code_executed": false,
+      "status": "executed_and_result_checked"
+    },
+    {
+      "expression_id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+      "operation": "differentiate",
+      "original_expression": "exp ( sin ( x ))",
+      "reconstructed_expression": "exp(sin(x))",
+      "reintegrated_problem_id": null,
+      "result_record": {
+        "conditions": [],
+        "epistemic_status": "computed_candidate",
+        "execution_id": "7d363d42-39cc-55b5-8e81-3dad2b664b95",
+        "expression_id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+        "id": "d6860356-62df-5d53-9354-716a14694543",
+        "label": "Result of math.differentiate on exp ( sin ( x ))",
+        "objective": "differentiate",
+        "operation": "math.differentiate",
+        "original_expression": "exp ( sin ( x ))",
+        "provenance_ids": [],
+        "reconstructed_expression": "exp(sin(x))",
+        "record_type": "math_segment_result",
+        "result": {
+          "expression": "exp(sin(x))",
+          "result": "exp(sin(x))*cos(x)",
+          "variable": "x",
+          "verified": true
+        },
+        "source_code_executed": false,
+        "source_locator": "line:1",
+        "variable": "x",
+        "verification": {
+          "assumptions_preserved": [],
+          "deterministic_result_check": true,
+          "scientific_applicability": "not_established"
+        }
+      },
+      "source_code_executed": false,
+      "status": "executed_and_result_checked"
+    },
+    {
+      "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+      "operation": "differentiate",
+      "original_expression": "x ** 2 / exp ( x )",
+      "reconstructed_expression": "x**2*exp(-x)",
+      "reintegrated_problem_id": null,
+      "result_record": {
+        "conditions": [],
+        "epistemic_status": "computed_candidate",
+        "execution_id": "ae58fb0a-6bbb-55a7-9ad2-d5502d9a60d7",
+        "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+        "id": "35e7a890-a84e-542f-8683-00cccafc3d57",
+        "label": "Result of math.differentiate on x ** 2 / exp ( x )",
+        "objective": "differentiate",
+        "operation": "math.differentiate",
+        "original_expression": "x ** 2 / exp ( x )",
+        "provenance_ids": [
+          "4360bf02-507d-5905-81c4-e0e0667fd849"
+        ],
+        "reconstructed_expression": "x**2*exp(-x)",
+        "record_type": "math_segment_result",
+        "result": {
+          "expression": "x**2*exp(-x)",
+          "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+          "variable": "x",
+          "verified": true
+        },
+        "source_code_executed": false,
+        "source_locator": "line:1",
+        "variable": "x",
+        "verification": {
+          "assumptions_preserved": [],
+          "deterministic_result_check": true,
+          "scientific_applicability": "not_established"
+        }
+      },
+      "source_code_executed": false,
+      "status": "executed_and_result_checked"
+    },
+    {
+      "expression_id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+      "operation": "differentiate",
+      "original_expression": "sin ( x ) * exp ( x )",
+      "reconstructed_expression": "exp(x)*sin(x)",
+      "reintegrated_problem_id": null,
+      "result_record": {
+        "conditions": [],
+        "epistemic_status": "computed_candidate",
+        "execution_id": "2328e608-4afd-5747-b2af-8854f788681b",
+        "expression_id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+        "id": "450a255f-3977-5a94-90e9-bba580662b26",
+        "label": "Result of math.differentiate on sin ( x ) * exp ( x )",
+        "objective": "differentiate",
+        "operation": "math.differentiate",
+        "original_expression": "sin ( x ) * exp ( x )",
+        "provenance_ids": [],
+        "reconstructed_expression": "exp(x)*sin(x)",
+        "record_type": "math_segment_result",
+        "result": {
+          "expression": "exp(x)*sin(x)",
+          "result": "exp(x)*sin(x) + exp(x)*cos(x)",
+          "variable": "x",
+          "verified": true
+        },
+        "source_code_executed": false,
+        "source_locator": "line:1",
+        "variable": "x",
+        "verification": {
+          "assumptions_preserved": [],
+          "deterministic_result_check": true,
+          "scientific_applicability": "not_established"
+        }
+      },
+      "source_code_executed": false,
+      "status": "executed_and_result_checked"
+    }
+  ],
+  "math_segment_count": 6,
+  "math_unique_expression_count": 4,
+  "post_acquisition_semantic_expansion": {
+    "derived_nested_candidates": [
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "label": "condensation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "condensation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "dcce8eec-3150-51f0-bd9c-a63ab1c40507",
+        "label": "Runoff is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "Runoff"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "05c692bb-3b3f-54b0-9bc4-cc823354a73b",
+        "label": "precipitation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "precipitation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "7a5bd05b-a935-5593-9fbb-5a9d234b6c4b",
+        "label": "Evaporation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "c153c1b1-a1f3-5d8b-878c-6858db083319",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "Evaporation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "dab12c85-248a-546c-b8e0-34095f7184b9",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "13304560-17f8-53fd-a6b2-18d4b18d855a",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "74e6dc75-c3f7-5a87-81f6-d15a577b1b71",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "c2df9355-b527-5f86-9160-7e11945d80c6",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "9e267852-8a6e-555f-b460-3629deaadb9c",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "1adda853-1e7e-5f56-8981-272796718b20",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "dbdfb558-e84c-56d1-960d-03c8a87e8c97",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "d72453b1-627c-54db-b527-508768162bb7",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "f7b51bba-dc33-513b-9d84-4447aa76deed",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "74e6dc75-c3f7-5a87-81f6-d15a577b1b71",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "5b68e178-4c86-56da-abde-b4f710b488cb",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "9e267852-8a6e-555f-b460-3629deaadb9c",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "fae22d8a-a763-5928-8711-6b482d4fc6c3",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "dbdfb558-e84c-56d1-960d-03c8a87e8c97",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      }
+    ],
+    "direct_candidates": [
+      {
+        "conditions": [],
+        "context": {
+          "not_independently_verified": true,
+          "reference_status": "not_applicable",
+          "selection_origin": "multi_signal_relation_characterization",
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48
+        },
+        "domain": "earth_science",
+        "epistemic_status": "semantic_relation_candidate",
+        "graph_level": "G2",
+        "id": "a7ab6d10-1823-5d33-b2b4-977b813a210d",
+        "label": "Orbiting satellites collect data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff",
+        "modality": "asserted",
+        "object_id": "fd8d5a93-e240-5cc7-9316-c05498de1112",
+        "polarity": "positive",
+        "predicate": "collect",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "quantifier": "unspecified",
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "argument_roles": {
+            "object": "dobj",
+            "subject": "csubj"
+          },
+          "candidates": [],
+          "conditions": [],
+          "confidence_margin": 0.0,
+          "domain": "earth_science",
+          "modality": "asserted",
+          "polarity": "positive",
+          "quantifier": "unspecified",
+          "rationale": "multi-signal candidate from predicate construction, syntactic roles, argument form, conditions, and domain context; lexical cue alone is insufficient",
+          "relation_type": "unclassified_relation_candidate",
+          "selected_family": "unclassified",
+          "source_locator": "sentence:102:token:2613",
+          "status": "unclassified_relation_candidate"
+        },
+        "relation_type": "unclassified_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "421e293e-8e02-5cef-8b5f-adad9b86e183",
+        "surface_object": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff",
+        "surface_predicate": "collecting",
+        "surface_subject": "Orbiting satellites"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "not_independently_verified": true,
+          "reference_status": "not_applicable",
+          "selection_origin": "multi_signal_relation_characterization",
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48
+        },
+        "domain": "hydrology",
+        "epistemic_status": "semantic_relation_candidate",
+        "graph_level": "G2",
+        "id": "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+        "label": "the water cycle call the hydrologic cycle in many scientific textbooks and educational materials",
+        "modality": "asserted",
+        "object_id": "7352d902-35ea-5dcb-9075-a06e1852f0c3",
+        "polarity": "positive",
+        "predicate": "call",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "quantifier": "unspecified",
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "argument_roles": {
+            "complement": "oprd",
+            "subject": "nsubjpass"
+          },
+          "candidates": [
+            {
+              "evidence": [
+                {
+                  "cue": "called",
+                  "type": "lexical_construction"
+                }
+              ],
+              "family": "identity",
+              "relation_type": "identity_relation_candidate",
+              "score": 2.4
+            }
+          ],
+          "conditions": [],
+          "confidence_margin": 2.4,
+          "domain": "hydrology",
+          "modality": "asserted",
+          "polarity": "positive",
+          "quantifier": "unspecified",
+          "rationale": "multi-signal candidate from predicate construction, syntactic roles, argument form, conditions, and domain context; lexical cue alone is insufficient",
+          "relation_type": "identity_relation_candidate",
+          "selected_family": "identity",
+          "source_locator": "sentence:5:token:91",
+          "status": "relation_type_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "surface_object": "the hydrologic cycle in many scientific textbooks and educational materials",
+        "surface_predicate": "called",
+        "surface_subject": "the water cycle"
+      }
+    ],
+    "omitted": [],
+    "source_proposition_ids": [
+      "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+      "18e16cde-82c0-5112-b11d-14073fde93c0"
+    ],
+    "status": "candidate_construction"
+  },
+  "restart": {
+    "integrity_check": "ok",
+    "math_results": {
+      "35e7a890-a84e-542f-8683-00cccafc3d57": true,
+      "450a255f-3977-5a94-90e9-bba580662b26": true,
+      "741f89a5-0692-599a-a6f2-7a787de0fa6d": true,
+      "d6860356-62df-5d53-9354-716a14694543": true
+    },
+    "paths": {
+      "1bfe967c-40d9-5011-91bf-58c0920e7de8": true,
+      "e8cc0750-dca2-54ed-8138-76f08333011c": true
+    }
+  },
+  "runs": [
+    {
+      "answer": "The candidate evidence separates into these roles: condensation has the candidate relation aspect_of to hydrologic cycle. hydrologic cycle has the candidate relation also_named_as to the water cycle. A component_of_terminological_alias_candidate composition is available as a candidate inference, supported by premises e3b29c03-ebbd-5206-98bc-9516f6c12930, 547be8b1-b321-5bb9-bf27-a726cb0e1cab; conditions are preserved. The included relations remain source-attributed candidates and are not independently validated.",
+      "case": "F01_without_memory",
+      "evidence": [
+        {
+          "conditions": [],
+          "domain": "earth_science",
+          "duplicate_source_ids": [
+            "48b72272-baeb-539b-a368-39090cfa7f23"
+          ],
+          "duplicate_support_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "epistemic_status": "source_attributed_nested_relation_candidate",
+          "index": 1,
+          "memory_reference_expansion": false,
+          "modality": "asserted",
+          "object": "hydrologic cycle",
+          "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+          "polarity": "positive",
+          "predicate": "aspect_of",
+          "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+          "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+          "relation_type": "part_whole_relation_candidate",
+          "selection_basis": {
+            "phrases": [],
+            "tokens": [
+              "condensation",
+              "cycle"
+            ]
+          },
+          "selection_score": 4.35,
+          "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+          "source_locator": "sentence:102:token:2613",
+          "subject": "condensation",
+          "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb"
+        },
+        {
+          "conditions": [],
+          "domain": "hydrology",
+          "duplicate_source_ids": [
+            "d3728e57-7f54-57ef-9147-54179b22ade5"
+          ],
+          "duplicate_support_ids": [
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "epistemic_status": "source_attributed_terminology_candidate",
+          "index": 2,
+          "memory_reference_expansion": false,
+          "modality": "asserted",
+          "object": "the water cycle",
+          "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+          "polarity": "positive",
+          "predicate": "also_named_as",
+          "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+          "relation_type": "identity_relation_candidate",
+          "selection_basis": {
+            "phrases": [
+              "the water",
+              "water cycle"
+            ],
+            "tokens": [
+              "cycle",
+              "water"
+            ]
+          },
+          "selection_score": 5.7,
+          "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+          "source_locator": "sentence:5:token:91",
+          "subject": "hydrologic cycle",
+          "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc"
+        }
+      ],
+      "path": {
+        "compositions": [
+          {
+            "compatible": true,
+            "conclusion_status": "candidate_inference",
+            "conditions": [],
+            "epistemic_limit": "terminological alias is source-attributed and not an identity merge",
+            "rule": "component_of_terminological_alias_candidate"
+          }
+        ],
+        "dependency_details": [],
+        "epistemic_status": null,
+        "experience_reuse": {
+          "avoided_relation_ids": [],
+          "baseline_order": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "13304560-17f8-53fd-a6b2-18d4b18d855a",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "5b68e178-4c86-56da-abde-b4f710b488cb",
+            "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+            "c2df9355-b527-5f86-9160-7e11945d80c6",
+            "d72453b1-627c-54db-b527-508768162bb7",
+            "dab12c85-248a-546c-b8e0-34095f7184b9",
+            "f7b51bba-dc33-513b-9d84-4447aa76deed",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "baseline_path_relation_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "compatible_experiences": [],
+          "decision_modified": false,
+          "outcome_replayed": false,
+          "path_changed": false,
+          "preferences_used": [],
+          "ranking_changed": false,
+          "selected_order": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "13304560-17f8-53fd-a6b2-18d4b18d855a",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "5b68e178-4c86-56da-abde-b4f710b488cb",
+            "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+            "c2df9355-b527-5f86-9160-7e11945d80c6",
+            "d72453b1-627c-54db-b527-508768162bb7",
+            "dab12c85-248a-546c-b8e0-34095f7184b9",
+            "f7b51bba-dc33-513b-9d84-4447aa76deed",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "selected_path_relation_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "status": "NO_COMPATIBLE_EXPERIENCE",
+          "truth_effect": false
+        },
+        "id": "0c6f45c3-4c72-50fc-88ad-f43df5b0f739",
+        "inference_performed": null,
+        "inferences": null,
+        "memory_activation": {
+          "anchor_selection": {
+            "baseline_anchor_keys": [
+              "condensation|earth_science",
+              "the water cycle|earth_science"
+            ],
+            "contributing_memory_ids": [],
+            "decision_modified": false,
+            "memory_referenced_anchor_ids": [],
+            "selected_anchor_keys": [
+              "condensation|earth_science",
+              "the water cycle|earth_science"
+            ],
+            "status": "examined"
+          },
+          "contributions": [],
+          "decision_modified": false,
+          "records": [],
+          "status": "not_requested"
+        },
+        "missing_dependencies": [],
+        "path_closed_in_scope": true,
+        "path_found_between_anchors": true,
+        "scientific_validation": null,
+        "search_budget": null,
+        "search_status": "connected_bidirectional",
+        "status": "CANDIDATE_PATH",
+        "steps": [
+          {
+            "conditions": [],
+            "domain": "earth_science",
+            "duplicate_source_ids": [
+              "48b72272-baeb-539b-a368-39090cfa7f23"
+            ],
+            "duplicate_support_ids": [
+              "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+            ],
+            "epistemic_status": "source_attributed_nested_relation_candidate",
+            "index": 1,
+            "memory_reference_expansion": false,
+            "modality": "asserted",
+            "object": "hydrologic cycle",
+            "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+            "polarity": "positive",
+            "predicate": "aspect_of",
+            "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+            "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "relation_type": "part_whole_relation_candidate",
+            "selection_basis": {
+              "phrases": [],
+              "tokens": [
+                "condensation",
+                "cycle"
+              ]
+            },
+            "selection_score": 4.35,
+            "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+            "source_locator": "sentence:102:token:2613",
+            "subject": "condensation",
+            "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb"
+          },
+          {
+            "conditions": [],
+            "domain": "hydrology",
+            "duplicate_source_ids": [
+              "d3728e57-7f54-57ef-9147-54179b22ade5"
+            ],
+            "duplicate_support_ids": [
+              "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+            ],
+            "epistemic_status": "source_attributed_terminology_candidate",
+            "index": 2,
+            "memory_reference_expansion": false,
+            "modality": "asserted",
+            "object": "the water cycle",
+            "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+            "polarity": "positive",
+            "predicate": "also_named_as",
+            "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+            "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "relation_type": "identity_relation_candidate",
+            "selection_basis": {
+              "phrases": [
+                "the water",
+                "water cycle"
+              ],
+              "tokens": [
+                "cycle",
+                "water"
+              ]
+            },
+            "selection_score": 5.7,
+            "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+            "source_locator": "sentence:5:token:91",
+            "subject": "hydrologic cycle",
+            "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc"
+          }
+        ]
+      },
+      "premises": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "question": "What relations link condensation and the water cycle?",
+      "status": "explanation_composed_from_candidates"
+    },
+    {
+      "answer": "The candidate evidence separates into these roles: condensation has the candidate relation aspect_of to hydrologic cycle. hydrologic cycle has the candidate relation also_named_as to the water cycle. A component_of_terminological_alias_candidate composition is available as a candidate inference, supported by premises e3b29c03-ebbd-5206-98bc-9516f6c12930, 547be8b1-b321-5bb9-bf27-a726cb0e1cab; conditions are preserved. The included relations remain source-attributed candidates and are not independently validated.",
+      "case": "F01_with_memory",
+      "evidence": [
+        {
+          "conditions": [],
+          "domain": "earth_science",
+          "duplicate_source_ids": [
+            "48b72272-baeb-539b-a368-39090cfa7f23"
+          ],
+          "duplicate_support_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "epistemic_status": "source_attributed_nested_relation_candidate",
+          "index": 1,
+          "memory_reference_expansion": false,
+          "modality": "asserted",
+          "object": "hydrologic cycle",
+          "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+          "polarity": "positive",
+          "predicate": "aspect_of",
+          "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+          "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+          "relation_type": "part_whole_relation_candidate",
+          "selection_basis": {
+            "phrases": [],
+            "tokens": [
+              "condensation",
+              "cycle"
+            ]
+          },
+          "selection_score": 4.35,
+          "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+          "source_locator": "sentence:102:token:2613",
+          "subject": "condensation",
+          "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb"
+        },
+        {
+          "conditions": [],
+          "domain": "hydrology",
+          "duplicate_source_ids": [
+            "d3728e57-7f54-57ef-9147-54179b22ade5"
+          ],
+          "duplicate_support_ids": [
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "epistemic_status": "source_attributed_terminology_candidate",
+          "index": 2,
+          "memory_reference_expansion": false,
+          "modality": "asserted",
+          "object": "the water cycle",
+          "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+          "polarity": "positive",
+          "predicate": "also_named_as",
+          "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+          "relation_type": "identity_relation_candidate",
+          "selection_basis": {
+            "phrases": [
+              "the water",
+              "water cycle"
+            ],
+            "tokens": [
+              "cycle",
+              "water"
+            ]
+          },
+          "selection_score": 6.45,
+          "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+          "source_locator": "sentence:5:token:91",
+          "subject": "hydrologic cycle",
+          "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc"
+        }
+      ],
+      "path": {
+        "compositions": [
+          {
+            "compatible": true,
+            "conclusion_status": "candidate_inference",
+            "conditions": [],
+            "epistemic_limit": "terminological alias is source-attributed and not an identity merge",
+            "rule": "component_of_terminological_alias_candidate"
+          }
+        ],
+        "dependency_details": [],
+        "epistemic_status": null,
+        "experience_reuse": {
+          "avoided_relation_ids": [
+            "057aaf66-a50c-5b4c-89f7-409a603fbd63",
+            "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+            "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+            "169e5aed-06cb-5506-b89c-769db20444a4",
+            "316b3cac-bcbe-5056-b715-748fc72920fa",
+            "330a572e-6e98-5602-960e-aae22da1ae14",
+            "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+            "38787548-910d-5262-8140-ed837d84f267",
+            "43525ef2-c236-523e-a7b3-eb5ac389598f",
+            "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+            "64cce0f6-a6fd-5ba6-b911-dc3b3f3a8a64",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "6820a2df-51d8-5e18-a367-38a307c72e81",
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "80314a1f-63ea-5375-a55d-333422426c36",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "ccd79077-d295-529d-81c8-d8425361d45e",
+            "cfff0fd7-f949-5561-8934-7c910d98cbc4",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "baseline_order": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "13304560-17f8-53fd-a6b2-18d4b18d855a",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "5b68e178-4c86-56da-abde-b4f710b488cb",
+            "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+            "c2df9355-b527-5f86-9160-7e11945d80c6",
+            "d72453b1-627c-54db-b527-508768162bb7",
+            "dab12c85-248a-546c-b8e0-34095f7184b9",
+            "f7b51bba-dc33-513b-9d84-4447aa76deed",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+          ],
+          "baseline_path_relation_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "compatible_experiences": [
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "ad3612b8-31ed-5d71-9aa8-9a5cc98b835b",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+                "b182732c-ff8a-5219-a6b0-5d650e91d993",
+                "64e645c0-c0a3-5335-a568-70b3623399a8",
+                "82031e27-0bd5-5564-af5a-091ffc917206",
+                "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+                "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+                "169e5aed-06cb-5506-b89c-769db20444a4",
+                "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+                "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+                "89619274-5224-5bb2-808f-38dd0a443a48",
+                "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+                "883f951b-e51c-5e8d-94d1-b19a0db1a4f5"
+              ],
+              "score": 4.5,
+              "shared_relation_families": [
+                "causal",
+                "classification",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "3d4c26f7-f3e4-597c-9017-b2253c2706a0",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+                "b182732c-ff8a-5219-a6b0-5d650e91d993",
+                "38787548-910d-5262-8140-ed837d84f267",
+                "6820a2df-51d8-5e18-a367-38a307c72e81",
+                "64e645c0-c0a3-5335-a568-70b3623399a8",
+                "82031e27-0bd5-5564-af5a-091ffc917206",
+                "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+                "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+                "169e5aed-06cb-5506-b89c-769db20444a4",
+                "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+                "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+                "89619274-5224-5bb2-808f-38dd0a443a48"
+              ],
+              "score": 4.0,
+              "shared_relation_families": [
+                "causal",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "523343b2-32e1-56a2-89df-864c5add4d4e",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "64e645c0-c0a3-5335-a568-70b3623399a8",
+                "169e5aed-06cb-5506-b89c-769db20444a4",
+                "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+                "9801b914-4ae5-5b65-af68-e794676f7b2a"
+              ],
+              "score": 4.0,
+              "shared_relation_families": [
+                "classification",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "98906cd9-29c2-5290-a83e-c8df805a3b97",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+                "9801b914-4ae5-5b65-af68-e794676f7b2a",
+                "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+              ],
+              "score": 4.0,
+              "shared_relation_families": [
+                "classification",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "positive_preference",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "c3b26595-88d6-5a81-b64f-f42358c32df3",
+              "outcome": "candidate_path",
+              "prior_relation_ids": [
+                "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+                "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+              ],
+              "score": 4.0,
+              "shared_relation_families": [
+                "identity",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "535d052b-c00d-540b-8fcd-2d0371d559e8",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+                "9801b914-4ae5-5b65-af68-e794676f7b2a"
+              ],
+              "score": 3.5,
+              "shared_relation_families": [
+                "classification"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "397af528-7601-542a-88a0-74d157e2d4c6",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "cfff0fd7-f949-5561-8934-7c910d98cbc4",
+                "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+                "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+                "89619274-5224-5bb2-808f-38dd0a443a48",
+                "ccd79077-d295-529d-81c8-d8425361d45e",
+                "067f5c48-44d2-55eb-8b64-e6a34e60217e",
+                "43525ef2-c236-523e-a7b3-eb5ac389598f",
+                "64e645c0-c0a3-5335-a568-70b3623399a8",
+                "82031e27-0bd5-5564-af5a-091ffc917206",
+                "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+                "169e5aed-06cb-5506-b89c-769db20444a4",
+                "34d527a8-9c4b-5c95-83c6-06bf86dee709"
+              ],
+              "score": 3.0,
+              "shared_relation_families": [
+                "classification",
+                "part_whole"
+              ]
+            },
+            {
+              "effect_class": "negative_path_feedback",
+              "epistemic_status": "experience_guidance_not_evidence",
+              "experience_id": "681f667b-ff68-50b1-8670-255ae8778dad",
+              "outcome": "partial",
+              "prior_relation_ids": [
+                "169e5aed-06cb-5506-b89c-769db20444a4",
+                "330a572e-6e98-5602-960e-aae22da1ae14",
+                "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+                "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+                "64cce0f6-a6fd-5ba6-b911-dc3b3f3a8a64",
+                "80314a1f-63ea-5375-a55d-333422426c36",
+                "89619274-5224-5bb2-808f-38dd0a443a48",
+                "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+                "057aaf66-a50c-5b4c-89f7-409a603fbd63",
+                "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+                "316b3cac-bcbe-5056-b715-748fc72920fa",
+                "38787548-910d-5262-8140-ed837d84f267"
+              ],
+              "score": 3.0,
+              "shared_relation_families": []
+            }
+          ],
+          "decision_modified": false,
+          "outcome_replayed": false,
+          "path_changed": false,
+          "preferences_used": [
+            "identity",
+            "part_whole"
+          ],
+          "ranking_changed": true,
+          "selected_order": [
+            "6b024345-ec09-5cb4-af79-10fe1dbcaaa3",
+            "b182732c-ff8a-5219-a6b0-5d650e91d993",
+            "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+            "13304560-17f8-53fd-a6b2-18d4b18d855a",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "5b68e178-4c86-56da-abde-b4f710b488cb",
+            "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+            "c2df9355-b527-5f86-9160-7e11945d80c6",
+            "d72453b1-627c-54db-b527-508768162bb7",
+            "dab12c85-248a-546c-b8e0-34095f7184b9",
+            "f7b51bba-dc33-513b-9d84-4447aa76deed",
+            "64e645c0-c0a3-5335-a568-70b3623399a8",
+            "82031e27-0bd5-5564-af5a-091ffc917206",
+            "8ad378ec-09f2-5f74-8b52-087adeb3d191",
+            "b72b1902-e30a-5a50-8b62-32e84f0a8d51",
+            "89619274-5224-5bb2-808f-38dd0a443a48",
+            "b6b87695-758a-5944-a126-270cee9dd9db",
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "9801b914-4ae5-5b65-af68-e794676f7b2a"
+          ],
+          "selected_path_relation_ids": [
+            "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+          ],
+          "status": "EXPERIENCE_RETRIEVED",
+          "truth_effect": false
+        },
+        "id": "0c6f45c3-4c72-50fc-88ad-f43df5b0f739",
+        "inference_performed": null,
+        "inferences": null,
+        "memory_activation": {
+          "anchor_selection": {
+            "baseline_anchor_keys": [
+              "condensation|earth_science",
+              "the water cycle|earth_science"
+            ],
+            "contributing_memory_ids": [],
+            "decision_modified": false,
+            "memory_referenced_anchor_ids": [],
+            "selected_anchor_keys": [
+              "condensation|earth_science",
+              "the water cycle|earth_science"
+            ],
+            "status": "examined"
+          },
+          "consumer_effect": "memory reference expansion can reopen typed G2 edges; memory payloads are not promoted to scientific premises",
+          "contributions": [],
+          "decision_modified": false,
+          "domain": "unknown",
+          "limitations": [
+            "Lexical matching selects candidate seeds; graph reachability supplies associated records but does not establish semantic relevance.",
+            "A record repeated across memory representations is deduplicated by graph ID and does not count as independent evidence.",
+            "No external acquisition is performed by memory activation."
+          ],
+          "metrics": {
+            "context_compatible_records": 0,
+            "context_mismatch_records": 0,
+            "evidence_ids_referenced": 2,
+            "explicit_entry_count": 0,
+            "external_acquisition_performed": false,
+            "graph_depth_used": 0,
+            "lexical_seed_count": 20,
+            "memory_types_consulted": [
+              "conceptual",
+              "continuum",
+              "evidence",
+              "fractal",
+              "path",
+              "world"
+            ],
+            "provenance_records_retrieved": 9,
+            "query_terms": [
+              "condensation",
+              "cycle",
+              "link",
+              "relations",
+              "water"
+            ],
+            "records_by_memory": {
+              "conceptual": 1,
+              "continuum": 5,
+              "evidence": 6,
+              "fractal": 9,
+              "path": 7,
+              "world": 2
+            },
+            "records_retrieved": 30,
+            "relations_retrieved": 0,
+            "source_roots_known": 7,
+            "unique_provenance_ids": 8,
+            "unique_record_ids": 30,
+            "unique_source_ids": 9
+          },
+          "new_relations_referenced": [],
+          "objective": "What relations link condensation and the water cycle?",
+          "open_questions": [],
+          "prior_explorations": [],
+          "provenance_lineage": {
+            "document_path_count": 9,
+            "document_paths": [
+              {
+                "document_source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "d3728e57-7f54-57ef-9147-54179b22ade5"
+                ]
+              },
+              {
+                "document_source_id": "fab82eb6-06e1-526d-825b-ca160b734c46",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "fab82eb6-06e1-526d-825b-ca160b734c46"
+                ]
+              },
+              {
+                "document_source_id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+                ]
+              },
+              {
+                "document_source_id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "73873f0e-5fe2-58ea-9212-7dd2894c32e4"
+                ]
+              },
+              {
+                "document_source_id": "v0.16_semantic_learning::bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+                "lineage_status": "unknown",
+                "path_count": 1,
+                "root_source_ids": []
+              },
+              {
+                "document_source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+                ]
+              },
+              {
+                "document_source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+                "lineage_status": "unknown",
+                "path_count": 1,
+                "root_source_ids": []
+              },
+              {
+                "document_source_id": "b18ac4ad-ff05-5a39-b88a-192ad6afd191",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "b18ac4ad-ff05-5a39-b88a-192ad6afd191"
+                ]
+              },
+              {
+                "document_source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+                "lineage_status": "declared_path",
+                "path_count": 1,
+                "root_source_ids": [
+                  "48b72272-baeb-539b-a368-39090cfa7f23"
+                ]
+              }
+            ],
+            "independent_corroboration": "unverified",
+            "known_origin_count": 7,
+            "lineage_classification": "lineage_incomplete",
+            "reason": "Some source ancestry is not recorded; independence cannot be established.",
+            "root_source_ids": [
+              "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+              "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+              "48b72272-baeb-539b-a368-39090cfa7f23",
+              "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+              "b18ac4ad-ff05-5a39-b88a-192ad6afd191",
+              "d3728e57-7f54-57ef-9147-54179b22ade5",
+              "fab82eb6-06e1-526d-825b-ca160b734c46"
+            ],
+            "shared_root_ids": [],
+            "source_dependency_cycles": [],
+            "truncated": false
+          },
+          "question": "What relations link condensation and the water cycle?",
+          "relations": [],
+          "retrieved_record_refs": [
+            {
+              "id": "1ec58e6e-65be-5b7e-baf8-54900cee1604",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "713030c6-793d-53aa-887c-b2182e5e5a1a",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "9b9412dd-8959-5525-89ef-a2408920cdee",
+              "kind": "ContinuumContext",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "fab82eb6-06e1-526d-825b-ca160b734c46",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "010454ab-f192-503d-a217-469a7e5052a1",
+              "kind": "evidence",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "6732ec1d-ac15-598e-9939-f9b99283794d",
+              "kind": "evidence",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "68952c87-993c-5887-8ec1-e3eb1c2c7d9a",
+              "kind": "evidence",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "724692f0-f587-51e7-b1cb-a93f37be9851",
+              "kind": "evidence",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "77a6a74c-334a-5e29-ab65-3de7415a33bf",
+              "kind": "evidence",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "86ddafba-2f37-4bf8-88a9-ad0c5dbf736b",
+              "kind": "provenance",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "a31b71b6-a90d-5671-be5d-fb81c5d47f54",
+              "kind": "MemoryRepresentation",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "a91875ab-3de3-5b88-9c8c-9b45078032ba",
+              "kind": "knowledge",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "f12429ab-58ac-5451-8081-46216fa43400",
+              "kind": "knowledge",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "47ea8020-1d20-536b-afe1-a7904e31da41",
+              "kind": "ContinuumContext",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "48b72272-baeb-539b-a368-39090cfa7f23",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "6a403424-97c5-5b44-a9e6-342ae7ec105b",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "70ebdf8a-fd77-59b2-9dce-b84d59590338",
+              "kind": "ContinuumContext",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "84853c77-55f7-5b58-a08c-864bb31824c8",
+              "kind": "ContinuumContext",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "879ca7ac-138d-5a5f-8ed8-f1ec64c60c60",
+              "kind": "ContinuumContext",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "91f74fe9-2b3b-5da6-b5ba-897dca036657",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "ad114c44-32b9-58ab-a5ec-aed16d7c7d5a",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "b18ac4ad-ff05-5a39-b88a-192ad6afd191",
+              "kind": "source",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "bd79986a-15c7-5f23-a33b-3fd869b60ce7",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "d25107d8-65fd-5066-9658-87823c3f24dc",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "d42da02c-d6d5-5dbb-80c3-b0998152c7d3",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "d4b062ee-9ce1-5199-80ac-e1d43455ae45",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            },
+            {
+              "id": "eb5a410b-3d36-54a2-b583-ef8eceaa2572",
+              "kind": "FractalStructure",
+              "status": "MEMORY_RETRIEVED"
+            }
+          ],
+          "schema_version": "1.0",
+          "sources": [
+            {
+              "access_conditions": {
+                "authentication": "none",
+                "mode": "read_only",
+                "retained_original": false
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "837515325115e19dc36f99fb849140a1490735703e89bc407c0da773bd3da656",
+              "declared_reliability": "institutional_primary",
+              "domain": "hydrology",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+                "HTML figures, captions and embedded-media attribution blocks were excluded from semantic text extraction; their contents were not interpreted."
+              ],
+              "extraction_status": "text_extracted",
+              "id": "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+              "independence_group": "U.S. Geological Survey",
+              "media_type": "text/html",
+              "metadata": {
+                "attribution": "U.S. Geological Survey",
+                "extractor": "html.parser",
+                "figures_skipped": 3,
+                "main_content_selected": true,
+                "media_attribution_text_excluded_with_figure": true,
+                "meta": {
+                  "description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+                  "generator": "Drupal 11 (https://www.drupal.org)",
+                  "handheldfriendly": "true",
+                  "mobileoptimized": "width",
+                  "og:description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+                  "og:site_name": "USGS",
+                  "og:title": "Water cycle",
+                  "og:type": "website",
+                  "og:url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle",
+                  "viewport": "width=device-width, initial-scale=1.0"
+                },
+                "raw_body_persisted": false,
+                "source_policy": {
+                  "access_method": "https_get",
+                  "attribution": "U.S. Geological Survey",
+                  "domains": [
+                    "hydrology",
+                    "earth_science"
+                  ],
+                  "host": "www.usgs.gov",
+                  "independence_group": "U.S. Geological Survey",
+                  "license": "US public domain; item credit retained",
+                  "parent_source_uris": [],
+                  "provider": "U.S. Geological Survey",
+                  "requests_per_minute": 30,
+                  "source_role": "primary",
+                  "source_type": "web",
+                  "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+                },
+                "structured_data": [],
+                "title": "Water cycle | U.S. Geological Survey",
+                "validated_address_attempts": 1
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.7,
+              "provider": "U.S. Geological Survey",
+              "published_at": "",
+              "retrieved_at": "2026-12-02T13:05:13.412265+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "institutional_web",
+              "status": "retrieved",
+              "title": "Water cycle | U.S. Geological Survey",
+              "uri": "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "www.usgs.gov",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 30,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "U.S. Geological Survey",
+                  "independence_group": "usgs-authored-information",
+                  "license": "public_domain_claimed",
+                  "parent_source_uris": [],
+                  "provider": "U.S. Geological Survey",
+                  "source_role": "primary",
+                  "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "621d8a89f18c69faccace8751ad89d464a89f0b828a906dcd5674cd8bab00edd",
+              "declared_reliability": "unassessed",
+              "domain": "earth_science",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+                "HTML figures, captions and embedded-media attribution blocks were excluded from semantic text extraction; their contents were not interpreted."
+              ],
+              "extraction_status": "extracted",
+              "id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+              "independence_group": "U.S. Geological Survey",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 8,
+                "main_content_selected": true,
+                "media_attribution_text_excluded_with_figure": true,
+                "meta": {
+                  "description": "Condensation is the process of gaseous water (water vapor) turning into liquid water. Have you ever seen water on the outside of a cold glass on a humid day? That’s condensation.",
+                  "generator": "Drupal 11 (https://www.drupal.org)",
+                  "handheldfriendly": "true",
+                  "keywords": "condensation,clouds,Water Cycle,hydrologic cycle",
+                  "mobileoptimized": "width",
+                  "og:description": "Condensation is the process of gaseous water (water vapor) turning into liquid water. Have you ever seen water on the outside of a cold glass on a humid day? That’s condensation.",
+                  "og:site_name": "USGS",
+                  "og:title": "Condensation and the Water Cycle",
+                  "og:type": "website",
+                  "og:url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+                  "viewport": "width=device-width, initial-scale=1.0"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "access_method": "https_get",
+                  "attribution": "U.S. Geological Survey",
+                  "domains": [
+                    "hydrology",
+                    "earth_science"
+                  ],
+                  "host": "www.usgs.gov",
+                  "independence_group": "U.S. Geological Survey",
+                  "license": "US public domain; item credit retained",
+                  "parent_source_uris": [],
+                  "provider": "U.S. Geological Survey",
+                  "requests_per_minute": 30,
+                  "source_role": "primary",
+                  "source_type": "web",
+                  "terms_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted"
+                },
+                "source_uri_external": "",
+                "staged_local_acquisition": false,
+                "structured_data": [],
+                "title": "Condensation and the Water Cycle | U.S. Geological Survey",
+                "validated_address_attempts": 8
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "U.S. Geological Survey",
+              "published_at": "",
+              "retrieved_at": "2026-12-03T04:53:49.742147+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "Condensation and the Water Cycle | U.S. Geological Survey",
+              "uri": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+            },
+            {
+              "access_conditions": {
+                "authentication": "none",
+                "authorized_root": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work",
+                "mode": "read_only",
+                "retained_original": false
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "5a23377fa41d3b1b883f8582f1807a2c5f0bae4a1ef3e7cee56ae405b0a9ec2d",
+              "declared_reliability": "unassessed",
+              "domain": "earth_science",
+              "extraction_limits": [
+                "Local file was read from an explicitly authorized root; original bytes were not persisted by acquisition."
+              ],
+              "extraction_status": "extracted",
+              "id": "48b72272-baeb-539b-a368-39090cfa7f23",
+              "independence_group": "science.nasa.gov",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 27,
+                "main_content_selected": true,
+                "media_attribution_text_excluded_with_figure": true,
+                "meta": {
+                  "application-name": "NASA",
+                  "article:modified_time": "2025-11-14T09:14:24-05:00",
+                  "article:published_time": "2010-10-01T14:24:00-04:00",
+                  "article:publisher": "https://www.facebook.com/NASA",
+                  "article:section": "Earth Observatory",
+                  "description": "Landscape sculptor. Climate driver. Life supporter. Water is the most important molecule on our planet.",
+                  "generator": "WordPress 7.0.9",
+                  "google-site-verification": "FPf3JviUYpAZPGOV51pOmZC43TaCwVffwZYQyzLfK-M",
+                  "keywords": "Earth Observatory, Water Cycle",
+                  "msapplication-config": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/browserconfig.xml",
+                  "msapplication-square150x150logo": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/mstile-150x150.png",
+                  "msapplication-square310x310logo": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/mstile-310x310.png",
+                  "msapplication-square70x70logo": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/mstile-70x70.png",
+                  "msapplication-tilecolor": "#da532c",
+                  "msapplication-tileimage": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/mstile-144x144.png",
+                  "msapplication-wide310x150logo": "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/mstile-310x150.png",
+                  "og:description": "Landscape sculptor. Climate driver. Life supporter. Water is the most important molecule on our planet.",
+                  "og:image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/water/images/rain.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+                  "og:image:alt": "water cycle",
+                  "og:image:secure_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/water/images/rain.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+                  "og:locale": "en_US",
+                  "og:site_name": "NASA Science",
+                  "og:title": "The Water Cycle - NASA Science",
+                  "og:type": "article",
+                  "og:updated_time": "2025-11-14T09:14:24-05:00",
+                  "og:url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+                  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+                  "searchgov_custom1": "1::976261",
+                  "searchgov_custom2": "Earth Observatory, Water Cycle",
+                  "searchgov_custom3": "post",
+                  "searchgov_custom4": "en",
+                  "searchgov_custom5": "2025-11-14",
+                  "searchgov_custom6": "1763129664000",
+                  "theme-color": "#ffffff",
+                  "twitter:card": "summary_large_image",
+                  "twitter:creator": "@NASA",
+                  "twitter:data1": "Kevin Ward",
+                  "twitter:data2": "14 minutes",
+                  "twitter:description": "Landscape sculptor. Climate driver. Life supporter. Water is the most important molecule on our planet.",
+                  "twitter:image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/water/images/rain.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+                  "twitter:label1": "Written by",
+                  "twitter:label2": "Time to read",
+                  "twitter:site": "@NASA",
+                  "twitter:title": "The Water Cycle - NASA Science",
+                  "viewport": "width=device-width, initial-scale=1"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "unassessed",
+                  "parent_source_uris": [],
+                  "provider": "inferred_from_host_or_file",
+                  "published_at": "extracted",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "attribution": "NASA Earth Observatory",
+                  "independence_group": "science.nasa.gov",
+                  "license": "NASA public information; third-party material excluded",
+                  "provider": "NASA Earth Observatory",
+                  "source_role": "primary",
+                  "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                },
+                "source_uri_external": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+                "staged_local_acquisition": true,
+                "structured_data": [
+                  {},
+                  {
+                    "@type": "NewsArticle",
+                    "dateModified": "2025-11-14T14:14:24Z",
+                    "datePublished": "2010-10-01T18:24:00Z",
+                    "headline": "The Water Cycle",
+                    "url": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/"
+                  }
+                ],
+                "title": "The Water Cycle - NASA Science"
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.7,
+              "provider": "NASA Earth Observatory",
+              "published_at": "2010-10-01T14:24:00-04:00",
+              "retrieved_at": "2026-12-03T01:24:54.706922+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "The Water Cycle - NASA Science",
+              "uri": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/"
+            },
+            {
+              "access_conditions": {
+                "authentication": "none",
+                "authorized_root": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work",
+                "mode": "read_only",
+                "retained_original": false
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "2718a314a76fceb80cd3399f07540068c614bd33b1ad66f02d55f33f30b0b7b1",
+              "declared_reliability": "unassessed",
+              "domain": "earth_science",
+              "extraction_limits": [
+                "Local file was read from an explicitly authorized root; original bytes were not persisted by acquisition."
+              ],
+              "extraction_status": "extracted",
+              "id": "73873f0e-5fe2-58ea-9212-7dd2894c32e4",
+              "independence_group": "www.usgs.gov",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 3,
+                "main_content_selected": true,
+                "media_attribution_text_excluded_with_figure": true,
+                "meta": {
+                  "description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+                  "generator": "Drupal 11 (https://www.drupal.org)",
+                  "handheldfriendly": "true",
+                  "mobileoptimized": "width",
+                  "og:description": "The water cycle describes where water is on Earth and how it moves. Human water use, land use, and climate change all impact the water cycle. By understanding these impacts, we can work toward using water sustainably.",
+                  "og:site_name": "USGS",
+                  "og:title": "Water cycle",
+                  "og:type": "website",
+                  "og:url": "https://www.usgs.gov/water-science-school/water-cycle",
+                  "viewport": "width=device-width, initial-scale=1.0"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "unassessed",
+                  "parent_source_uris": [],
+                  "provider": "inferred_from_host_or_file",
+                  "published_at": "unknown",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "attribution": "U.S. Geological Survey",
+                  "independence_group": "www.usgs.gov",
+                  "license": "USGS public domain text; third-party media excluded",
+                  "provider": "U.S. Geological Survey",
+                  "source_role": "primary",
+                  "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+                },
+                "source_uri_external": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+                "staged_local_acquisition": true,
+                "structured_data": [],
+                "title": "Water cycle | U.S. Geological Survey"
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.7,
+              "provider": "U.S. Geological Survey",
+              "published_at": "",
+              "retrieved_at": "2026-12-03T01:22:26.622432+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "Water cycle | U.S. Geological Survey",
+              "uri": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "openstax.org",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 30,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "OpenStax",
+                  "independence_group": "OpenStax",
+                  "license": "OpenStax CC BY 4.0",
+                  "parent_source_uris": [],
+                  "provider": "OpenStax",
+                  "source_role": "unassessed",
+                  "terms_url": "https://openstax.org/license"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "d8714fa21f51a44f89b4cdcbc3eb9594dda5b91c084c8124d765276e97106d2f",
+              "context": {
+                "historical_consolidation": {
+                  "candidate_only": true,
+                  "source_database": "data\\v0.16_semantic_learning.sqlite3",
+                  "source_node_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+                }
+              },
+              "declared_reliability": "unassessed",
+              "domain": "physics",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted."
+              ],
+              "extraction_status": "extracted",
+              "id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+              "independence_group": "OpenStax",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "meta": {
+                  "citation_author": "Jeff Sanny",
+                  "citation_book_title": "University Physics Volume 1",
+                  "citation_date": "Sep 19, 2016",
+                  "citation_language": "English",
+                  "citation_public_url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+                  "citation_publisher": "OpenStax",
+                  "description": "Solids are rigid and have specific shapes and definite volumes. The atoms or molecules in a solid are in close proximity to each other, and there is a s...",
+                  "og:description": "Solids are rigid and have specific shapes and definite volumes. The atoms or molecules in a solid are in close proximity to each other, and there is a s...",
+                  "og:image": "https://assets.openstax.org/oscms-prodcms/media/original_images/Uphysics2_csuT9kR.jpeg",
+                  "og:title": "14.1 Fluids, Density, and Pressure - University Physics Volume 1 | OpenStax",
+                  "og:url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+                  "theme-color": "#63a524",
+                  "viewport": "width=device-width,initial-scale=1,shrink-to-fit=no"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "unassessed",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "attribution": "OpenStax",
+                  "independence_group": "OpenStax",
+                  "license": "OpenStax CC BY 4.0",
+                  "parent_source_uris": [],
+                  "provider": "OpenStax",
+                  "source_role": "unassessed",
+                  "terms_url": "https://openstax.org/license"
+                },
+                "structured_data": [],
+                "title": "14.1 Fluids, Density, and Pressure - University Physics Volume 1 | OpenStax Search Search Search"
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "OpenStax",
+              "published_at": "",
+              "retrieved_at": "2026-12-02T08:45:00.928333+00:00",
+              "schema_version": "1.0",
+              "source_role": "unassessed",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "14.1 Fluids, Density, and Pressure - University Physics Volume 1 | OpenStax Search Search Search",
+              "uri": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "gpm.nasa.gov",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 8,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "NASA Global Precipitation Measurement Mission",
+                  "independence_group": "NASA Global Precipitation Measurement Mission",
+                  "license": "US federal government work; public domain unless third-party notice",
+                  "parent_source_uris": [],
+                  "provider": "NASA Global Precipitation Measurement Mission",
+                  "source_role": "primary",
+                  "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "bb167590e143a8b8f0919dae379461b32d29cb538afd6c0b27291a18474e002c",
+              "declared_reliability": "unassessed",
+              "domain": "hydrology",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted."
+              ],
+              "extraction_status": "extracted",
+              "id": "b18ac4ad-ff05-5a39-b88a-192ad6afd191",
+              "independence_group": "NASA Global Precipitation Measurement Mission",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 0,
+                "main_content_selected": false,
+                "media_attribution_text_excluded_with_figure": false,
+                "meta": {
+                  "content-owner": "Gail.Skofronick-Jackson",
+                  "description": "The water, or hydrologic, cycle describes the pilgrimage of water as water molecules make their way from the Earth’s surface to the atmosphere and back again, in some cases to below the surface. This website, presented by NASA’s Global Precipitation Measurement (GPM) mission, provides students and educators with resources to learn about Earth’s water cycle, weather and",
+                  "keywords": ", precipitation, NASA, GPM, education",
+                  "orgcode": "613.1",
+                  "rights": "NASA",
+                  "rno": "Gail.Skofronick-Jackson",
+                  "viewport": "width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no",
+                  "webmaster": "Jacob.B.Reed"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "access_method": "https_get",
+                  "attribution": "NASA Global Precipitation Measurement Mission",
+                  "domains": [
+                    "hydrology",
+                    "earth_science"
+                  ],
+                  "host": "gpm.nasa.gov",
+                  "independence_group": "NASA Global Precipitation Measurement Mission",
+                  "license": "US federal government work; public domain unless third-party notice",
+                  "parent_source_uris": [],
+                  "provider": "NASA Global Precipitation Measurement Mission",
+                  "requests_per_minute": 30,
+                  "source_role": "primary",
+                  "source_type": "web",
+                  "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                },
+                "source_uri_external": "",
+                "staged_local_acquisition": false,
+                "structured_data": [],
+                "title": "Hydrologic Cycle | Precipitation Education",
+                "validated_address_attempts": 1
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "NASA Global Precipitation Measurement Mission",
+              "published_at": "",
+              "retrieved_at": "2026-12-03T08:07:44.951481+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "Hydrologic Cycle | Precipitation Education",
+              "uri": "https://gpm.nasa.gov/education/water-cycle/hydrologic-cycle"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "www.nwrfc.noaa.gov",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 8,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "NOAA Northwest River Forecast Center, Description of Hydrologic Cycle",
+                  "independence_group": "NOAA",
+                  "license": "US public domain unless annotated otherwise",
+                  "parent_source_uris": [],
+                  "provider": "National Oceanic and Atmospheric Administration",
+                  "source_role": "primary",
+                  "terms_url": "https://oceanservice.noaa.gov/about/faq.html"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "8688a0406e6e8367ff341c72949cd963022973c83438150771da9ff77f61e745",
+              "declared_reliability": "unassessed",
+              "domain": "hydrology",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted."
+              ],
+              "extraction_status": "extracted",
+              "id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+              "independence_group": "National Oceanic and Atmospheric Administration",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 0,
+                "main_content_selected": false,
+                "media_attribution_text_excluded_with_figure": false,
+                "meta": {
+                  "dc.creator": "DOC,NOAA,NWS, Northwest River Forecast Center",
+                  "dc.date.created": "2002-10-22",
+                  "dc.date.reviewed": "2012-07-09",
+                  "dc.language": "en",
+                  "dc.title": "Description of the Hydrologic Cycle"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "access_method": "https_get",
+                  "attribution": "National Oceanic and Atmospheric Administration",
+                  "domains": [
+                    "hydrology",
+                    "earth_science"
+                  ],
+                  "host": "www.nwrfc.noaa.gov",
+                  "independence_group": "National Oceanic and Atmospheric Administration",
+                  "license": "US public domain unless annotated otherwise",
+                  "parent_source_uris": [],
+                  "provider": "National Oceanic and Atmospheric Administration",
+                  "requests_per_minute": 30,
+                  "source_role": "primary",
+                  "source_type": "web",
+                  "terms_url": "https://oceanservice.noaa.gov/about/faq.html"
+                },
+                "source_uri_external": "",
+                "staged_local_acquisition": false,
+                "structured_data": [],
+                "title": "Description of Hydrologic Cycle",
+                "validated_address_attempts": 1
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "National Oceanic and Atmospheric Administration",
+              "published_at": "",
+              "retrieved_at": "2026-12-03T08:15:00.479685+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "Description of Hydrologic Cycle",
+              "uri": "https://www.nwrfc.noaa.gov/info/water_cycle/hydrology.cgi"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "gpm.nasa.gov",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 8,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "NASA Global Precipitation Measurement Mission",
+                  "independence_group": "NASA Global Precipitation Measurement Mission",
+                  "license": "US federal government work; public domain unless third-party notice",
+                  "parent_source_uris": [],
+                  "provider": "NASA Global Precipitation Measurement Mission",
+                  "source_role": "primary",
+                  "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "7bd66fbf8c9aa87565cb8d310071b14fbb470c15415c3365134d62bba94ed540",
+              "declared_reliability": "unassessed",
+              "domain": "hydrology",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted."
+              ],
+              "extraction_status": "extracted",
+              "id": "fab82eb6-06e1-526d-825b-ca160b734c46",
+              "independence_group": "NASA Global Precipitation Measurement Mission",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "figures_skipped": 0,
+                "main_content_selected": false,
+                "media_attribution_text_excluded_with_figure": false,
+                "meta": {
+                  "description": "Water molecules are heated by the sun and turn into water vapor that rises into the air through a process called evaporation. Next, the water vapor cools and forms clouds, through condensation. Over time, the clouds become heavy because those cooled water particles have turned into water droplets. When the clouds become extremely heavy with water droplets, the water falls back to earth through precipitation (rain, snow, sleet, hail, etc). The process continues in a cyclical manner.",
+                  "generator": "Drupal 10 (https://www.drupal.org)",
+                  "handheldfriendly": "true",
+                  "mobileoptimized": "width",
+                  "viewport": "width=device-width, initial-scale=1.0"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "declared",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "access_method": "https_get",
+                  "attribution": "NASA Global Precipitation Measurement Mission",
+                  "domains": [
+                    "hydrology",
+                    "earth_science"
+                  ],
+                  "host": "gpm.nasa.gov",
+                  "independence_group": "NASA Global Precipitation Measurement Mission",
+                  "license": "US federal government work; public domain unless third-party notice",
+                  "parent_source_uris": [],
+                  "provider": "NASA Global Precipitation Measurement Mission",
+                  "requests_per_minute": 30,
+                  "source_role": "primary",
+                  "source_type": "web",
+                  "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                },
+                "source_uri_external": "",
+                "staged_local_acquisition": false,
+                "structured_data": [],
+                "title": "How does the water cycle work? | NASA Global Precipitation Measurement Mission",
+                "validated_address_attempts": 1
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "NASA Global Precipitation Measurement Mission",
+              "published_at": "",
+              "retrieved_at": "2026-12-03T08:12:03.060879+00:00",
+              "schema_version": "1.0",
+              "source_role": "primary",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "How does the water cycle work? | NASA Global Precipitation Measurement Mission",
+              "uri": "https://gpm.nasa.gov/resources/faq/how-does-water-cycle-work"
+            },
+            {
+              "access_conditions": {
+                "access_method": "https_get",
+                "allowlist_host": "openstax.org",
+                "authentication": "none",
+                "mode": "read_only",
+                "requests_per_minute": 30,
+                "retained_original": false,
+                "source_policy": {
+                  "attribution": "OpenStax",
+                  "independence_group": "OpenStax",
+                  "license": "OpenStax CC BY 4.0",
+                  "parent_source_uris": [],
+                  "provider": "OpenStax",
+                  "source_role": "unassessed",
+                  "terms_url": "https://openstax.org/license"
+                }
+              },
+              "allowed": true,
+              "author": "",
+              "content_hash": "9b2af5f8e07f99f1f0d14cc190ebf9fbc1504373096624088ee0d9696bd0417d",
+              "context": {
+                "historical_consolidation": {
+                  "candidate_only": true,
+                  "source_database": "data\\v0.16_semantic_learning.sqlite3",
+                  "source_node_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac"
+                }
+              },
+              "declared_reliability": "unassessed",
+              "domain": "biology",
+              "extraction_limits": [
+                "Source body was processed transiently; only extracted representations and metadata may be persisted."
+              ],
+              "extraction_status": "extracted",
+              "id": "v0.16_semantic_learning::bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+              "independence_group": "OpenStax",
+              "media_type": "text/html",
+              "metadata": {
+                "extractor": "html.parser",
+                "meta": {
+                  "citation_author": "Jung Choi",
+                  "citation_book_title": "Biology 2e",
+                  "citation_date": "Mar 28, 2018",
+                  "citation_language": "English",
+                  "citation_public_url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+                  "citation_publisher": "OpenStax",
+                  "description": "In the mid-nineteenth century, two naturalists, Charles Darwin and Alfred Russel Wallace, independently conceived and described the actual mechanism for...",
+                  "og:description": "In the mid-nineteenth century, two naturalists, Charles Darwin and Alfred Russel Wallace, independently conceived and described the actual mechanism for...",
+                  "og:image": "https://assets.openstax.org/oscms-prodcms/media/original_images/bio2e.jpeg",
+                  "og:title": "18.1 Understanding Evolution - Biology 2e | OpenStax",
+                  "og:url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+                  "theme-color": "#5e6062",
+                  "viewport": "width=device-width,initial-scale=1,shrink-to-fit=no"
+                },
+                "provenance_fields": {
+                  "author": "unknown",
+                  "independence_group": "declared",
+                  "parent_source_uris": [],
+                  "provider": "registered",
+                  "published_at": "unknown",
+                  "source_role": "unassessed",
+                  "unresolved_parent_source_uris": []
+                },
+                "source_policy": {
+                  "attribution": "OpenStax",
+                  "independence_group": "OpenStax",
+                  "license": "OpenStax CC BY 4.0",
+                  "parent_source_uris": [],
+                  "provider": "OpenStax",
+                  "source_role": "unassessed",
+                  "terms_url": "https://openstax.org/license"
+                },
+                "structured_data": [],
+                "title": "18.1 Understanding Evolution - Biology 2e | OpenStax Search Search Search"
+              },
+              "parent_source_ids": [],
+              "provenance_status": "observed_read",
+              "provenance_uncertainty": 0.45,
+              "provider": "OpenStax",
+              "published_at": "",
+              "retrieved_at": "2026-12-02T08:45:04.116423+00:00",
+              "schema_version": "1.0",
+              "source_role": "unassessed",
+              "source_type": "web",
+              "status": "retrieved",
+              "title": "18.1 Understanding Evolution - Biology 2e | OpenStax Search Search Search",
+              "uri": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+            }
+          ],
+          "usable_information_count": 0
+        },
+        "missing_dependencies": [],
+        "path_closed_in_scope": true,
+        "path_found_between_anchors": true,
+        "scientific_validation": null,
+        "search_budget": null,
+        "search_status": "connected_bidirectional",
+        "status": "CANDIDATE_PATH",
+        "steps": [
+          {
+            "conditions": [],
+            "domain": "earth_science",
+            "duplicate_source_ids": [
+              "48b72272-baeb-539b-a368-39090cfa7f23"
+            ],
+            "duplicate_support_ids": [
+              "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+            ],
+            "epistemic_status": "source_attributed_nested_relation_candidate",
+            "index": 1,
+            "memory_reference_expansion": false,
+            "modality": "asserted",
+            "object": "hydrologic cycle",
+            "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+            "polarity": "positive",
+            "predicate": "aspect_of",
+            "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+            "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+            "relation_type": "part_whole_relation_candidate",
+            "selection_basis": {
+              "phrases": [],
+              "tokens": [
+                "condensation",
+                "cycle"
+              ]
+            },
+            "selection_score": 4.35,
+            "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+            "source_locator": "sentence:102:token:2613",
+            "subject": "condensation",
+            "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb"
+          },
+          {
+            "conditions": [],
+            "domain": "hydrology",
+            "duplicate_source_ids": [
+              "d3728e57-7f54-57ef-9147-54179b22ade5"
+            ],
+            "duplicate_support_ids": [
+              "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+            ],
+            "epistemic_status": "source_attributed_terminology_candidate",
+            "index": 2,
+            "memory_reference_expansion": false,
+            "modality": "asserted",
+            "object": "the water cycle",
+            "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+            "polarity": "positive",
+            "predicate": "also_named_as",
+            "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+            "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+            "relation_type": "identity_relation_candidate",
+            "selection_basis": {
+              "phrases": [
+                "the water",
+                "water cycle"
+              ],
+              "tokens": [
+                "cycle",
+                "water"
+              ]
+            },
+            "selection_score": 6.45,
+            "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+            "source_locator": "sentence:5:token:91",
+            "subject": "hydrologic cycle",
+            "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc"
+          }
+        ]
+      },
+      "premises": [
+        "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+      ],
+      "question": "What relations link condensation and the water cycle?",
+      "status": "explanation_composed_from_candidates"
+    },
+    {
+      "answer": "Condensation has the candidate relation is_a to the process of gaseous water water vapor turning into liquid water. The included relations remain source-attributed candidates and are not independently validated.",
+      "case": "F02_definition",
+      "evidence": [
+        {
+          "conditions": [],
+          "domain": "earth_science",
+          "duplicate_source_ids": [
+            "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+          ],
+          "duplicate_support_ids": [
+            "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+            "80314a1f-63ea-5375-a55d-333422426c36"
+          ],
+          "epistemic_status": "semantic_relation_candidate",
+          "index": 1,
+          "memory_reference_expansion": false,
+          "modality": "asserted",
+          "object": "the process of gaseous water water vapor turning into liquid water",
+          "object_id": "3700dd30-d8e0-50f9-a784-6a035ef4b0c4",
+          "polarity": "positive",
+          "predicate": "is_a",
+          "proposition_id": "166ecb94-1280-5a4b-ad58-2d5ad66d4e6b",
+          "relation_id": "883f951b-e51c-5e8d-94d1-b19a0db1a4f5",
+          "relation_type": "classification_relation_candidate",
+          "selection_basis": {
+            "phrases": [],
+            "tokens": [
+              "condensation"
+            ]
+          },
+          "selection_score": 4.5,
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:153:token:2913",
+          "subject": "Condensation",
+          "subject_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592"
+        }
+      ],
+      "question": "What is condensation?",
+      "status": "explanation_composed_from_candidates"
+    }
+  ]
+}

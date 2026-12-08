@@ -1,0 +1,12 @@
+﻿case_id,evaluation_type,status,rationale
+safe_math_segmentation_1,deterministic unit fixture,PASS,assignment and console prompt separated; parsed x**2*exp(-x); no acquired code executed
+safe_math_segmentation_2,deterministic unit fixture,PASS,parsed exp(sin(x)); function calls remain within explicit SymPy allowlist
+symbolic_derivative_1,deterministic unit fixture,PASS,-x**2*exp(-x) + 2*x*exp(-x)
+symbolic_derivative_2,deterministic computation,PASS,exp(sin(x))*cos(x)
+G1_G2_G3_provenance,deterministic structural assertion,PASS,"source provenance, proposition IDs and endpoint identities preserved after field-collision fix"
+USGS_definition_candidates,internal source-linked inspection,PARTIAL,7 definition candidates across 4 concepts; no independent validation
+water_cycle_G3_model,internal structural evaluation,PARTIAL,6 candidate edges; completeness and predicate semantics not established
+native_answer,internal structural evaluation,QUALITY_NOT_EVALUATED,source-linked candidate statements retrieved; no human or independent scientific assessment
+PLOS_food_web_relations,evidence sufficiency,PARTIAL,interaction data missing from acquired text; abstained from fabricating edges
+multimemory_activation,trace inspection,PARTIAL,"G3 structure consumed by explanation; fractal, ARS, ARD and multidimensional contributions not demonstrated"
+experience_reuse,controlled comparison,QUALITY_NOT_EVALUATED,experience counts were visible to method selector; no matched no-experience experiment showing a decision change

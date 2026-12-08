@@ -1,0 +1,2731 @@
+{
+  "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+  "acquisition_job": {
+    "acquisition_compatible": true,
+    "ai_ingestion_restriction": false,
+    "assertion_ids": [
+      "25498ed4-ee14-5405-85a2-73e81a404ff5",
+      "fa981eb2-6fb1-5416-b574-b997459d937b",
+      "7daa3a5e-a9a5-56ce-89fd-5429d70fded8",
+      "57918519-70c0-5de2-96d5-839e306cd3b7",
+      "fd39d916-5720-59bb-bf0a-7c137d15f5ce",
+      "081574b4-e527-5deb-838d-aae94c62abd8",
+      "26e6d0ef-36ee-5d0c-a099-a933c135cb21",
+      "e1dd9012-8894-519e-98f8-319862508d2c",
+      "b07bd468-f9d7-538a-8927-511118acab5c",
+      "f2700a18-2bbf-5e91-8357-2d9e24e080c8",
+      "ce78177c-683c-5663-a0b1-a208395e5b10",
+      "7cb637cf-271a-51ac-b26b-163eb68f4e09",
+      "df6fef7e-198e-5bea-b95d-d38bda92a79a",
+      "39cf369d-2d71-5fa1-b6e0-6fdbd9e49457",
+      "35c8890c-69e4-55d0-8ba2-841a8288bb0b",
+      "a2be5b87-bd47-569d-bb8e-a6179fd580e3",
+      "41b31f77-457a-560d-9bc4-9b3c262b6154",
+      "80530da4-6fa3-58ce-b338-d8334ab119c8",
+      "5b50f4d1-af84-5f74-9759-86fdf38b8c98",
+      "b494323a-d503-5229-84c1-551c546566a5",
+      "3c7dfb71-b2eb-564f-9eb3-780bf6fbc8db",
+      "dcbe6ab9-0225-58c9-bd5e-da943b1842cb",
+      "cb731c6b-6699-5ce1-a1ab-bc65ddf12f3e",
+      "ec6ad975-d216-5b70-a3bf-c33b70e2c4ea",
+      "082ee63c-7e9e-54a4-ac4b-b273408cb1c4",
+      "d535c1f8-7042-5708-8035-3ac95188c471",
+      "0459857a-88b6-5746-8ec6-dae991b8d6db",
+      "d8f4c059-01e5-54b9-b00c-6f1a231ee725",
+      "a8881085-5bf7-5dc6-8d8d-80aad612d851",
+      "9b6e941b-ff2a-58ab-8367-c2a5e9118ed7",
+      "958a7235-78ac-59ac-b480-aebcc7f71956",
+      "41f9781b-2421-5924-a712-4e121958b8d9",
+      "a1037b3f-f48d-5331-bda6-a484a85d4e12",
+      "8464659d-283b-5cc5-b49b-5e4e9d615e60",
+      "ad25010f-83dd-56e4-8769-95894ca47afd",
+      "56d3be65-d092-513b-ba73-073bdca5a292",
+      "d56a50bf-5af6-534a-8a7c-552700c21365",
+      "2d1eba25-9640-5fcb-ae7a-63f927c276ea",
+      "2328fbff-afbc-546e-baa1-278b746c50cd",
+      "321fd7ed-5b9b-54c3-8e79-51fd41eafdb9",
+      "fd415882-808c-5a49-9672-8d1f87c79528",
+      "3170fc34-c762-50df-bbf0-5234cfb3179d",
+      "2149c6cb-9f6a-5a97-87be-d0d8798f3226",
+      "07866e90-6ab3-556c-b382-d0bfcf239933",
+      "c544c532-98a6-59e6-8804-2761f7fb477d",
+      "466141d5-d22a-5ba8-9656-46a81f455bac",
+      "ffd954d7-12b5-5733-97ba-42904479423c",
+      "fdaa8f2d-384c-5cdd-8629-be867fa731c6",
+      "b9084df8-b60e-550c-9a3f-bade03cca117",
+      "f4e6f7f7-80ae-5727-839d-fe979c74a446",
+      "d7debab3-e97c-5540-98b4-15534e4d4689",
+      "f2db1e29-a733-5561-8bf9-11ae9ae6dcc3",
+      "b9081857-bc5f-5e7d-98dd-d7f6b4146481",
+      "f0eb3f73-e2fb-5c1f-9641-ada8f8084c4a",
+      "77f757ac-4a1e-58b2-b939-ae342676810c",
+      "2bdf15f4-1e6f-56ee-947d-b3872334cecd",
+      "6e5a3aaf-e10e-5a8f-82a9-5a70816c25b0",
+      "732f339f-8ed0-564f-994c-c1e617ac3606",
+      "a53e8fdb-58fc-590a-90c1-fef9d1192069",
+      "10d8a16d-1a5c-55d3-a1a3-be57b02d1d45",
+      "da6fd7b4-6894-56d0-92ec-edc5f6bff4c9",
+      "a6d647e1-87a5-5d11-915b-5ad7f43bcebc",
+      "8548e388-f775-58a1-9e50-4ff77e661a9e",
+      "b96146c5-0310-5ca8-a902-a9b988de8d8e",
+      "1298c479-d124-5ee1-8d90-003cff4248ea",
+      "a150cc7e-16da-5481-b983-a0bcecd5695a",
+      "815e2be3-684c-50de-b6a9-c12dedcc3814",
+      "4a8c538d-020c-5bc3-a1e2-0edc90addd34",
+      "1013f335-473b-58d8-b941-3c5f4a9a6d83",
+      "0634c895-b324-551e-8f6f-801d0f86efef",
+      "f11ca414-7925-57b1-85dd-62d315689aec",
+      "fe8926c2-82ff-5479-baf4-dd95215eb912",
+      "958181b6-e0c9-5319-ac35-8f83dac56daf",
+      "21c45b99-0a80-5341-a7b4-83702a766ae9",
+      "942807b9-a044-5500-8abf-f4eb13472ebb",
+      "5c6fba34-285d-5296-acbe-64e93f3a4b63",
+      "19bd89e5-ec3b-5ee1-a7e9-4865b7c3c077",
+      "79b2b57f-806b-5369-8ae0-2903407cb4a3"
+    ],
+    "attempts": 1,
+    "book_title": "",
+    "campaign_id": "uwg-v026-usgs-condensation",
+    "characters_processed": 0,
+    "created_at": "2026-12-03T04:52:37.484427+00:00",
+    "domain": "earth_science",
+    "error": "",
+    "host": "www.usgs.gov",
+    "id": "6c794f7e-fbd9-59fb-8c9b-b4e509cc21e0",
+    "knowledge_record_ids": [
+      "a91875ab-3de3-5b88-9c8c-9b45078032ba",
+      "f4cfc718-d47a-51db-9822-c99e74eec1ca",
+      "55d8821a-6a7f-59ee-8e54-0a4a80c7bc7c",
+      "c854472d-a28d-527f-a7a3-a58d06e67672",
+      "fa56362b-cffc-59ef-b591-27348e2a7a8d",
+      "bad6f0df-0075-58af-9622-bc7bc9d30bf4",
+      "516a8dd9-d8a5-53a2-9228-854d6107386c",
+      "48960a3f-b15f-566a-b1ef-27ea094dd4b2",
+      "c12ddfa0-d2de-5428-a6f7-8669771c85e8",
+      "0b303f76-ebcb-554e-a0f4-854450629fdb",
+      "c22ae3fa-7369-5f69-b549-01b70e11ac0a",
+      "62f28c69-c1d5-5f2c-ab80-95952381315e",
+      "426b179f-b19b-5d35-988f-99518c38acde",
+      "5f588281-d40c-5688-837f-46071997ef78",
+      "4ae5ffe9-bbc8-55d9-9d9a-86e708b980e5",
+      "430439c6-cb57-5bb7-af74-fbbcf2688597",
+      "83216fcb-1636-5a57-b241-e71d7b7de3a4",
+      "f5643450-8563-5ba1-a952-6f3afa4b19e7",
+      "9c0b0eab-c47b-5bc8-a771-807bbd0d0b46",
+      "e27bffbe-b5c7-583d-bb0a-66da5704d51c",
+      "d79fdfcb-df88-5e8c-91ca-58d2435e0347",
+      "a37827c3-806e-5b1d-9a41-fb85c3d605e1",
+      "3a39476b-2724-50ea-b319-f8c2b03cbe19",
+      "868dd64e-b349-5335-ae38-bbefc144f649",
+      "98381d39-bc29-5144-844e-ab062edbec52",
+      "ec7df4d3-aaa7-5131-8a18-5c4ad5de8d78",
+      "501a6dd9-0f78-5b42-98e1-24dabcd372e1",
+      "be540af2-847f-55d7-8c04-d3c69edeb46d",
+      "d30e3c6e-442d-53ca-b1f2-0b3262dfeb4b",
+      "8eeebe5d-2a3f-54de-ab1b-5e99a90cc573",
+      "a8edd0a4-313c-5edb-9adb-73ffe0b7309a",
+      "5dd58e86-9b55-5bc0-ad75-1befceea4a40",
+      "aee0e92e-8129-5086-8a99-deb49653d25d"
+    ],
+    "license_status": "public_domain_claimed",
+    "limitations": [
+      "Source content was processed transiently and not retained.",
+      "Extraction produces candidates and does not establish truth.",
+      "Summary is UWG-generated and extractive; salience ranking is not deep semantic comprehension.",
+      "Definition, law, method and equation records remain source-attributed candidates; no theorem, law or procedure is independently validated.",
+      "Only text exposed to this request was processed; inaccessible book sections and figures are not covered.",
+      "Raw source text is transient and was not persisted; reproducibility requires reacquisition or a lawful retained excerpt.",
+      "Input exceeded the configured character bound; coverage is partial.",
+      "Finite deterministic pattern coverage; not a general grammar or semantic parser.",
+      "Causal predicates remain source-attributed candidates, not verified causes.",
+      "Pronoun/reference ambiguity and unsupported clause structures remain unresolved.",
+      "Recovered parser is deterministic and bounded; unsupported frames remain unresolved.",
+      "spaCy and donor outputs are candidates; agreement is not truth or independent corroboration.",
+      "Historical Brody occurrence projection was not imported; complement closure remains conservative.",
+      "Sections organize proposition families; no narrative causal order is inferred without explicit relations.",
+      "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+      "HTML figures, captions and embedded-media attribution blocks were excluded from semantic text extraction; their contents were not interpreted.",
+      "Local semantic model is disabled; deterministic candidate extraction was used."
+    ],
+    "local_file": "",
+    "redistribution_status": "metadata_and_short_evidence_only",
+    "response_status": "ok",
+    "section": "Condensation",
+    "semantic_proposition_ids": [
+      "519ae226-40fd-5f93-b0cd-8e9a73cbad99",
+      "8d8c8c5c-a766-5a07-a85d-624211a76dbf",
+      "b2131847-4549-58f8-917e-706bbaef75f1",
+      "3818abf0-f5a4-5adb-96d8-ef8fa40f0f9d",
+      "1da90301-17f0-5c78-aa4f-3300165882c3",
+      "22707022-b7b4-5207-9dd6-5bc0992f652e",
+      "d933fd93-0ee1-5f15-82ea-99744e41881b",
+      "282db1d7-db46-5865-897e-71edf6e2d867",
+      "17e940bd-0283-5190-9835-01cb3e8481aa",
+      "c2901109-9a28-5695-b545-178c82853c74",
+      "f2f98f3e-3c4b-5f36-9435-3ca44d19bdab",
+      "3c66447c-a013-5584-a935-aacd7bd4826d",
+      "beee8096-673b-58ce-a64b-d4a2e0ef7d28",
+      "4a2953c4-96ef-530a-b8f9-8b892c62c610",
+      "d98f42b2-c7d5-57f3-8809-8d54f8a13efb",
+      "7f14a2e4-2ca2-52de-b23e-ded3cc0391e8",
+      "3d0f8e3c-3f68-5847-8742-2bd478a01af6",
+      "5903f0ea-4e20-5f63-bc5d-79fa945ff73c",
+      "cc406fac-a85e-5e6d-a38b-8743cdd15526",
+      "e8b9209d-ee7c-5d96-a130-43ad9223b181",
+      "fbb935ca-acf4-5c1c-87ae-aefda8fbe3bc",
+      "7a562ce4-57bf-586c-8299-f958c08b1060",
+      "d35c2f66-187d-5667-8c39-2b7ff716cea0",
+      "97bb337b-1aa0-5f95-aa7c-1ba915bf9535",
+      "7d2d92c6-6bff-5e25-b08d-46315f0f03cf",
+      "b4a31c2a-2ee0-56a3-97b7-de8a3c6a81bd",
+      "60c487c6-23e7-5efd-b153-b2fd0167c95e",
+      "5740f2b7-55c3-5937-b87c-8c3e7125880c",
+      "dd2b58ac-9395-5100-a528-37e2c94a935a",
+      "dbfab753-d456-598c-8195-66f4c1fe6df3",
+      "f4f1da3c-4a80-599c-bf9c-e1a0ab82291f",
+      "12e30d82-76d9-5210-a873-5bafbcc71774",
+      "35b13f9b-6ee7-5e61-91a3-5759468affe0",
+      "06a2cfd5-dcb2-5491-87eb-a5eedb82d7e4",
+      "6c51fb92-bc2d-5325-948e-b1c160eb4157",
+      "da54807f-e41d-5bce-8389-9117d490ca42",
+      "7d8f3b8f-c4bb-5f10-adff-0a574b973d92",
+      "f3f621c2-67a3-537b-989f-6e6f4505815b",
+      "b15ba765-e68e-5352-8bcf-887014b34f23",
+      "d3ad569f-df79-598a-b23b-9f1310784725",
+      "d17460a7-b4d1-5173-b1fa-fbc7277b3131",
+      "46babe20-e1ce-506f-bd30-fe43761de706",
+      "ff55ea0b-f310-52af-9dca-2d0776c61379",
+      "fb970118-0983-5900-a675-7155b4db0883",
+      "86e5ba9f-35df-537d-873f-ef5b90eb3124",
+      "835b8705-4b01-5f0f-9def-fef9f4e4ebdf",
+      "2d54ffd8-7016-51b6-82e1-7044b4c70387",
+      "11362306-2e66-59f2-ad6d-f7d455ae4d69",
+      "f422bc72-03b1-5aa0-ac05-109d2b4485de",
+      "2b47cdbb-9a8c-585b-bb0b-0a09da17c9eb",
+      "972c7148-4322-504b-9b20-e09cfc8f867e",
+      "99cbba90-eb35-5cbc-910a-89fa6bc724e3",
+      "7502d394-ca34-5f15-b2e9-0a7fab619139",
+      "82e3d035-7db9-5c9f-a0c7-2792aba7c818",
+      "d1ca0fe0-da16-513f-b1dd-291c3378d3b5",
+      "98f3b3fc-7178-5d0f-836e-d4c805d45648",
+      "fc5e25f2-849f-572d-a53d-f9bbeecad43b",
+      "f797f1c8-05c2-5a06-b495-ec26f44dbe68",
+      "394f2160-bd25-5fe4-9e7c-59283ccaeba6",
+      "9ee03a25-9005-5c2a-9192-a19c55afb863",
+      "3ba3f6bb-d44f-5fed-8880-6a5ba76071c7",
+      "d6bdbf44-a71c-526e-8db4-af8775206c14",
+      "ad38be14-15c6-5fae-ab4f-76b8150f95bf",
+      "1341bbbc-6419-58bf-87d0-36281a385186",
+      "922ec868-916d-57c2-a8c9-d3a9eba49f8c",
+      "311ea0a5-d33b-5759-8a3b-6482a48b7275",
+      "eb4aa8ce-c967-5ec1-bc52-72e095cf3e79",
+      "75b843a3-893c-5c32-b444-042bf0d512f0",
+      "7f1909e1-e307-5626-ad30-4788a4ce398d",
+      "33ce9b36-958e-5878-90c4-62cf93f79a3f",
+      "bb79d922-7857-572d-8d06-66b242cbe752",
+      "2d9032ef-4254-596c-bcad-dbe57af5dabc",
+      "57426739-d9a5-5813-a6a9-d8f8f3f9655a",
+      "5061361e-49a0-5d3e-9143-cdb361dd29c0",
+      "dde56211-e9bb-5751-83ac-4ae8d0684505",
+      "5fad9fef-b402-5231-824d-df83bc44a128",
+      "d7214984-4d1c-5ce9-95e2-c4a36e8ed51a",
+      "166ecb94-1280-5a4b-ad58-2d5ad66d4e6b"
+    ],
+    "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+    "source_policy": {
+      "attribution": "U.S. Geological Survey",
+      "independence_group": "usgs-authored-information",
+      "license": "USGS-authored text is public domain; third-party media excluded",
+      "parent_source_uris": [],
+      "provider": "U.S. Geological Survey",
+      "source_role": "primary",
+      "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
+    "status": "COMPLETED_IN_SCOPE",
+    "summary_id": "fdd556bd-9dc8-505a-9cf5-7452f9de9510",
+    "title": "Condensation and the Water Cycle",
+    "updated_at": "2026-12-03T04:56:25.119455+00:00",
+    "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+  },
+  "proposition_count": 78,
+  "g1_to_g2": {
+    "constructed_count": 78,
+    "items": [
+      {
+        "id": "204f28f7-de8d-52a9-8bb1-ed56f62b99e7",
+        "label": "the rising air keep the cloud",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "06a2cfd5-dcb2-5491-87eb-a5eedb82d7e4",
+        "subject_id": "3fe40e6f-b682-5f5a-9e73-a0cce8de9cc3",
+        "object_id": "89fc4555-39dc-5983-8532-9f0129c61afb",
+        "surface_subject": "the rising air",
+        "surface_predicate": "keeps",
+        "surface_object": "the cloud",
+        "predicate": "keep",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:45:token:994",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "4c8028cf-5614-562a-9ddc-a1d4fad7336b",
+        "label": "you see snow",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "11362306-2e66-59f2-ad6d-f7d455ae4d69",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "c901eb92-ea43-5ea5-a935-52416d2e743a",
+        "surface_subject": "you",
+        "surface_predicate": "seen",
+        "surface_object": "snow",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "negative",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:73:token:1501",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "90b1a0d2-cd8e-5d16-bbdc-e891b2fc4221",
+        "label": "a cloud weigh tons",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "12e30d82-76d9-5210-a873-5bafbcc71774",
+        "subject_id": "e4aa4e04-28e1-5e04-9cda-f9172ec51b1e",
+        "object_id": "9ec637b8-0b1e-5b26-8521-3936bae9ebe5",
+        "surface_subject": "a cloud",
+        "surface_predicate": "weighs",
+        "surface_object": "tons",
+        "predicate": "weigh",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:45:token:977",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "c456db0a-1c5e-55ba-989a-84a5177c854b",
+        "label": "Water serve peoples needs",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "1341bbbc-6419-58bf-87d0-36281a385186",
+        "subject_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "object_id": "1668fbd1-ad3b-5cd8-b6f5-4fa5295bed36",
+        "surface_subject": "Water",
+        "surface_predicate": "serves",
+        "surface_object": "peoples needs",
+        "predicate": "serve",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:113:token:2225",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "80314a1f-63ea-5375-a55d-333422426c36",
+        "label": "Condensation is_a the process of gaseous water water vapor turning into liquid water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "166ecb94-1280-5a4b-ad58-2d5ad66d4e6b",
+        "subject_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592",
+        "object_id": "3700dd30-d8e0-50f9-a784-6a035ef4b0c4",
+        "surface_subject": "Condensation",
+        "surface_predicate": "is",
+        "surface_object": "the process of gaseous water water vapor turning into liquid water",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:153:token:2913",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "330a572e-6e98-5602-960e-aae22da1ae14",
+        "label": "Overview \n\n Science \n\n Multimedia \n\n Condensation is_a the process of gaseous water water vapor turning into liquid water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "17e940bd-0283-5190-9835-01cb3e8481aa",
+        "subject_id": "b3a11a2c-f12d-5073-8b3c-bc62a9178a04",
+        "object_id": "3700dd30-d8e0-50f9-a784-6a035ef4b0c4",
+        "surface_subject": "Overview \n\n Science \n\n Multimedia \n\n Condensation",
+        "surface_predicate": "is",
+        "surface_object": "the process of gaseous water water vapor turning into liquid water",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:2:token:19",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "d29b84df-27a1-5144-b952-7a43b258651c",
+        "label": "Regardless of your experience with snow and associated snowmelt, runoff from snowmelt is_a important component of the global movement of water, possibly even if you live where it never snows",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "1da90301-17f0-5c78-aa4f-3300165882c3",
+        "subject_id": "f94c5125-0352-5ad8-a7cc-460ebd1c558e",
+        "object_id": "0347a3ff-9550-56e6-bbe5-42e5c10e7322",
+        "surface_subject": "Regardless of your experience with snow and associated snowmelt, runoff from snowmelt",
+        "surface_predicate": "is an",
+        "surface_object": "important component of the global movement of water, possibly even if you live where it never snows",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:73:sentence:78",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+        "label": "Freshwater on the land surface is_a vital part of the water cycle for everyday human life",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "22707022-b7b4-5207-9dd6-5bc0992f652e",
+        "subject_id": "f1b754c5-a032-5496-8e98-350b97da3e3a",
+        "object_id": "fc758786-627b-55b5-860f-990dea26868d",
+        "surface_subject": "Freshwater on the land surface",
+        "surface_predicate": "is a",
+        "surface_object": "vital part of the water cycle for everyday human life",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:81:sentence:96",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "34d527a8-9c4b-5c95-83c6-06bf86dee709",
+        "label": "Runoff is_a important component of the water cycle",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "282db1d7-db46-5865-897e-71edf6e2d867",
+        "subject_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+        "object_id": "5e0113b4-a2c2-5e60-b082-aad5e6409a56",
+        "surface_subject": "Runoff",
+        "surface_predicate": "is an",
+        "surface_object": "important component of the water cycle",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:101:sentence:136",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "89861902-2b20-5c7d-9d12-8222627ea840",
+        "label": "runoff is_a an important component of the global movement of water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "2b47cdbb-9a8c-585b-bb0b-0a09da17c9eb",
+        "subject_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+        "object_id": "f8066c10-7c12-5ce6-aa0f-c90e769ab77d",
+        "surface_subject": "runoff",
+        "surface_predicate": "is",
+        "surface_object": "an important component of the global movement of water",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:75:token:1537",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "7b3453a3-7390-5b92-8f6f-eee8e278d940",
+        "label": "that drill_into the water - bearing aquifers",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "2d54ffd8-7016-51b6-82e1-7044b4c70387",
+        "subject_id": "bfc30ac2-e7fb-575b-9103-9c9ca0208512",
+        "object_id": "95fecab7-4b5d-56a5-aec7-aa5f0e476302",
+        "surface_subject": "that",
+        "surface_predicate": "drilled",
+        "surface_object": "the water - bearing aquifers",
+        "predicate": "drill_into",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:68:token:1397",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "d3f5e8c5-f26a-583d-aca7-c1e4a858b3b2",
+        "label": "Precipitation is_a water released from clouds in the form of rain freezing rain sleet snow or hail",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "2d9032ef-4254-596c-bcad-dbe57af5dabc",
+        "subject_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+        "object_id": "e4efb0bb-34cd-5abb-852a-78780107d35d",
+        "surface_subject": "Precipitation",
+        "surface_predicate": "is",
+        "surface_object": "water released from clouds in the form of rain freezing rain sleet snow or hail",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:139:token:2709",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "9e76f04c-f00e-5f58-9308-acfc2ebdcab8",
+        "label": "A spring is_a a place where water moving underground finds an opening to the land surface and emerges sometimes as just a trickle",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "311ea0a5-d33b-5759-8a3b-6482a48b7275",
+        "subject_id": "045587aa-4d5d-5f32-a4be-9afc5dcbee49",
+        "object_id": "f0669f87-7f42-546f-bbda-d641c5ce9017",
+        "surface_subject": "A spring",
+        "surface_predicate": "is",
+        "surface_object": "a place where water moving underground finds an opening to the land surface and emerges sometimes as just a trickle",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:125:token:2455",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "57c8010e-4277-51be-ac4e-2fc8ebcf1081",
+        "label": "that ’ runoff",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "33ce9b36-958e-5878-90c4-62cf93f79a3f",
+        "subject_id": "bfc30ac2-e7fb-575b-9103-9c9ca0208512",
+        "object_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+        "surface_subject": "that",
+        "surface_predicate": "’s",
+        "surface_object": "runoff",
+        "predicate": "’",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [
+          "When water runs off the land surface"
+        ],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:131:token:2597",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "f6524f5a-eb31-50e8-9741-2804279df85d",
+        "label": "it fall_on you",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "35b13f9b-6ee7-5e61-91a3-5759468affe0",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "surface_subject": "it",
+        "surface_predicate": "fall",
+        "surface_object": "you",
+        "predicate": "fall_on",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "negative",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:45:token:983",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "6820a2df-51d8-5e18-a367-38a307c72e81",
+        "label": "Additional cooling leads_to condensation and the growth of low-level clouds",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "3818abf0-f5a4-5adb-96d8-ef8fa40f0f9d",
+        "subject_id": "c5e7d527-eba3-50e7-8da7-442c4e6bab38",
+        "object_id": "3b040594-1aee-537c-84fb-da2b17aa23c6",
+        "surface_subject": "Additional cooling",
+        "surface_predicate": "leads to",
+        "surface_object": "condensation and the growth of low-level clouds",
+        "predicate": "leads_to",
+        "relation_type": "causal_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:60:sentence:56",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "86f802c9-e0ce-5a91-8e43-69ba027b4605",
+        "label": "Large continental glaciers influence the weather",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "394f2160-bd25-5fe4-9e7c-59283ccaeba6",
+        "subject_id": "3c0dfc15-b2f9-588f-8fa5-c9b441370387",
+        "object_id": "71b415ab-65b6-5b4b-afed-7e59908fb75a",
+        "surface_subject": "Large continental glaciers",
+        "surface_predicate": "influence",
+        "surface_object": "the weather",
+        "predicate": "influence",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:103:token:2029",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a551762c-3f4b-54bc-9deb-87bd097ab34b",
+        "label": "You see it",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "3ba3f6bb-d44f-5fed-8880-6a5ba76071c7",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "surface_subject": "You",
+        "surface_predicate": "see",
+        "surface_object": "it",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "negative",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:111:token:2178",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "64cce0f6-a6fd-5ba6-b911-dc3b3f3a8a64",
+        "label": "Condensation is_a the process by which water vapor in the air is changed into liquid water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "3c66447c-a013-5584-a935-aacd7bd4826d",
+        "subject_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592",
+        "object_id": "ef364961-7484-5ca3-b38f-f1bbc86e939c",
+        "surface_subject": "Condensation",
+        "surface_predicate": "is",
+        "surface_object": "the process by which water vapor in the air is changed into liquid water",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:8:token:133",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "3a16c662-1e2e-558d-b916-f2407a376d1a",
+        "label": "clouds drift_over the landscape",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "3d0f8e3c-3f68-5847-8742-2bd478a01af6",
+        "subject_id": "768be91a-e9b3-5b04-97ca-82912a0024dc",
+        "object_id": "7ec1609e-b3a9-5330-925a-8c3b930a3c3d",
+        "surface_subject": "clouds",
+        "surface_predicate": "drift",
+        "surface_object": "the landscape",
+        "predicate": "drift_over",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:22:token:437",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "3259c770-53b2-55b9-a923-2414e759dd34",
+        "label": "Another form develop_at night",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "46babe20-e1ce-506f-bd30-fe43761de706",
+        "subject_id": "b82666ab-b9b9-5b75-ab5a-4a0341a206c7",
+        "object_id": "46e8962d-3985-57e7-82a3-8fe19e2f57c1",
+        "surface_subject": "Another form",
+        "surface_predicate": "develops",
+        "surface_object": "night",
+        "predicate": "develop_at",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [
+          "when surface temperatures cool"
+        ],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:56:token:1220",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "53936b5a-0bc1-54a6-8175-998049da8d13",
+        "label": "You see condensation",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "4a2953c4-96ef-530a-b8f9-8b892c62c610",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592",
+        "surface_subject": "You",
+        "surface_predicate": "see",
+        "surface_object": "condensation",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:14:token:266",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "9d83c699-e136-5c06-9dcc-3e092af94531",
+        "label": "atmospheric water return_to the surface of the Earth",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "5061361e-49a0-5d3e-9143-cdb361dd29c0",
+        "subject_id": "3b927a89-a730-59c2-8fad-ee1c40f3412d",
+        "object_id": "e9e4377f-acc5-5103-b81e-4837f30141d9",
+        "surface_subject": "atmospheric water",
+        "surface_predicate": "returns",
+        "surface_object": "the surface of the Earth",
+        "predicate": "return_to",
+        "relation_type": "flow_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:140:token:2737",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "ab0f7cc1-dfef-5527-8861-fffd63a800e1",
+        "label": "Air contains water molecules",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "519ae226-40fd-5f93-b0cd-8e9a73cbad99",
+        "subject_id": "4cd7cfcb-6cb9-57f1-9b49-176485d9f120",
+        "object_id": "4dd05d46-8bc8-592c-8c25-2489493ea645",
+        "surface_subject": "Air",
+        "surface_predicate": "contains",
+        "surface_object": "water molecules",
+        "predicate": "contains",
+        "relation_type": "part_whole_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:31:sentence:22",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "f66f5d68-20d1-5945-961d-03d8f8b7356b",
+        "label": "there be_at higher altitudes",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "5740f2b7-55c3-5937-b87c-8c3e7125880c",
+        "subject_id": "c311971a-6708-5732-ab0d-5abb1107b2a0",
+        "object_id": "577ec364-d0f1-55ce-90f7-782c53532d31",
+        "surface_subject": "there",
+        "surface_predicate": "is",
+        "surface_object": "higher altitudes",
+        "predicate": "be_at",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:40:token:883",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "ab6aab3c-5f9e-557b-9964-d2bc9201757a",
+        "label": "Precipitation is_a the main way atmospheric water returns to the surface of the Earth",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "57426739-d9a5-5813-a6a9-d8f8f3f9655a",
+        "subject_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+        "object_id": "ad92c528-5e85-55dc-9336-92882f5af064",
+        "surface_subject": "Precipitation",
+        "surface_predicate": "is",
+        "surface_object": "the main way atmospheric water returns to the surface of the Earth",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:140:token:2731",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "89619274-5224-5bb2-808f-38dd0a443a48",
+        "label": "they is_a one of the ways that water moves geographically around the globe in the water cycle",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "5903f0ea-4e20-5f63-bc5d-79fa945ff73c",
+        "subject_id": "2e423cc2-eb27-5eef-bf1f-9673b5f411c3",
+        "object_id": "8ec32453-1d09-59cb-92a3-d5567ffaf375",
+        "surface_subject": "they",
+        "surface_predicate": "are",
+        "surface_object": "one of the ways that water moves geographically around the globe in the water cycle",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:22:token:443",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "316b3cac-bcbe-5056-b715-748fc72920fa",
+        "label": "Evaporation is_a the process that changes liquid water to gaseous water water vapor",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "5fad9fef-b402-5231-824d-df83bc44a128",
+        "subject_id": "c153c1b1-a1f3-5d8b-878c-6858db083319",
+        "object_id": "fe380840-789f-5987-8ed3-c0336a983b9c",
+        "surface_subject": "Evaporation",
+        "surface_predicate": "is",
+        "surface_object": "the process that changes liquid water to gaseous water water vapor",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:147:token:2820",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "91d66def-53cd-5bfd-8007-815f3d0f55a1",
+        "label": "air pressure is_a the reason",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "60c487c6-23e7-5efd-b153-b2fd0167c95e",
+        "subject_id": "c23c131c-e729-5d13-ba0d-6c3561073482",
+        "object_id": "fa8acbce-abb3-5145-aff8-004b69778c66",
+        "surface_subject": "air pressure",
+        "surface_predicate": "is",
+        "surface_object": "the reason",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:37:token:809",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a84fd9b5-494f-51dc-8951-065b4799a587",
+        "label": "you see the cloud - like trails that high - flying airplanes leave behind",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "6c51fb92-bc2d-5325-948e-b1c160eb4157",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "77478aeb-9775-5da4-9c59-12cea5e5775f",
+        "surface_subject": "you",
+        "surface_predicate": "seen",
+        "surface_object": "the cloud - like trails that high - flying airplanes leave behind",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:47:token:1034",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "479bbe3a-171d-511d-885b-cd74181f6422",
+        "label": "It be_like water in a sponge",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7502d394-ca34-5f15-b2e9-0a7fab619139",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "10092c0c-244a-5327-bd3e-97869e87996a",
+        "surface_subject": "It",
+        "surface_predicate": "'s",
+        "surface_object": "water in a sponge",
+        "predicate": "be_like",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:84:token:1694",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+        "label": "Spring water emerge_from heated rock",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "75b843a3-893c-5c32-b444-042bf0d512f0",
+        "subject_id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "object_id": "26c3dfe3-daac-56df-8c63-932dbb92f434",
+        "surface_subject": "Spring water",
+        "surface_predicate": "emerge",
+        "surface_object": "heated rock",
+        "predicate": "emerge_from",
+        "relation_type": "flow_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:126:token:2495",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "057aaf66-a50c-5b4c-89f7-409a603fbd63",
+        "label": "water droplets combine_with each other also known as coalescence",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7a562ce4-57bf-586c-8299-f958c08b1060",
+        "subject_id": "3e0f132c-62e4-5955-981f-ea18713fcc32",
+        "object_id": "99b180b5-f483-5363-bfd5-347d7bc98661",
+        "surface_subject": "water droplets",
+        "surface_predicate": "combine",
+        "surface_object": "each other also known as coalescence",
+        "predicate": "combine_with",
+        "relation_type": "aggregation_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:27:token:593",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "dd5db221-3f15-524c-a797-d6ab9af3a86d",
+        "label": "They influence the Earth 's climate",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7d2d92c6-6bff-5e25-b08d-46315f0f03cf",
+        "subject_id": "2e423cc2-eb27-5eef-bf1f-9673b5f411c3",
+        "object_id": "6ccac7b3-8063-5596-a03b-267423574119",
+        "surface_subject": "They",
+        "surface_predicate": "influence",
+        "surface_object": "the Earth 's climate",
+        "predicate": "influence",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:31:token:678",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "60d0630e-bdae-5ec6-bc28-2c067617cd62",
+        "label": "Condensation occur_at ground level",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7d8f3b8f-c4bb-5f10-adff-0a574b973d92",
+        "subject_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592",
+        "object_id": "27485203-edee-5d82-979e-c3b0c0fe6803",
+        "surface_subject": "Condensation",
+        "surface_predicate": "occurs",
+        "surface_object": "ground level",
+        "predicate": "occur_at",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:51:token:1110",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "6b172507-5ac9-57ef-9845-7042abd6f0a7",
+        "label": "people exhale moist air",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7f14a2e4-2ca2-52de-b23e-ded3cc0391e8",
+        "subject_id": "242f092d-1a95-5954-96e6-9b11da83e760",
+        "object_id": "af9feb87-7699-59e4-b565-43a0c53b2748",
+        "surface_subject": "people",
+        "surface_predicate": "exhaling",
+        "surface_object": "moist air",
+        "predicate": "exhale",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:17:token:370",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "d85d4c88-97d0-5c89-b4fd-690e759fe178",
+        "label": "water run the land surface",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "7f1909e1-e307-5626-ad30-4788a4ce398d",
+        "subject_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "object_id": "2df33d5c-92df-5dc0-ab49-776de45e9c10",
+        "surface_subject": "water",
+        "surface_predicate": "runs",
+        "surface_object": "the land surface",
+        "predicate": "run",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:131:token:2589",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "8284268d-4f98-5437-b0c9-649e9788de4b",
+        "label": "it emerge_into rivers",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "82e3d035-7db9-5c9f-a0c7-2792aba7c818",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "6294953e-63ea-5614-9a79-5ef6a42a087a",
+        "surface_subject": "it",
+        "surface_predicate": "emerges",
+        "surface_object": "rivers",
+        "predicate": "emerge_into",
+        "relation_type": "flow_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:86:token:1718",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "135dde7e-4a94-5210-8cd8-5346700263cb",
+        "label": "you be_on Earth",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "835b8705-4b01-5f0f-9def-fef9f4e4ebdf",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "0e21beff-d69e-5152-b430-0586607c6351",
+        "surface_subject": "you",
+        "surface_predicate": "are",
+        "surface_object": "Earth",
+        "predicate": "be_on",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:67:token:1376",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a34883f4-877d-51db-beca-b7801955b28a",
+        "label": "it exist_to some degree",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "86e5ba9f-35df-537d-873f-ef5b90eb3124",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "fde28afe-3d11-5e96-866b-14415259a391",
+        "surface_subject": "it",
+        "surface_predicate": "exists",
+        "surface_object": "some degree",
+        "predicate": "exist_to",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:67:token:1366",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "e9cbd64c-6693-5ac6-a9ff-88f7e6a9cf70",
+        "label": "This means cooler air",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "8d8c8c5c-a766-5a07-a85d-624211a76dbf",
+        "subject_id": "1303bbf0-ddfd-5e32-bc05-e2088fe07e40",
+        "object_id": "84d43ced-ed06-5652-99dc-1fb40aab59d1",
+        "surface_subject": "This",
+        "surface_predicate": "means",
+        "surface_object": "cooler air",
+        "predicate": "means",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:44:sentence:46",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "88a6aeeb-75b6-57e8-824b-07c09606eef9",
+        "label": "the oceans provide evaporated water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "922ec868-916d-57c2-a8c9-d3a9eba49f8c",
+        "subject_id": "6a01290a-1af2-57c6-aefc-0765ea245d2a",
+        "object_id": "c151c724-811d-52e7-ac01-6a36804ec523",
+        "surface_subject": "the oceans",
+        "surface_predicate": "provide",
+        "surface_object": "evaporated water",
+        "predicate": "provide",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "negative",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:120:token:2348",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "5692ccf0-c0af-5257-b03f-3b6de16155be",
+        "label": "This section discuss the Earth 's",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "972c7148-4322-504b-9b20-e09cfc8f867e",
+        "subject_id": "9ac901f0-b674-5361-a63a-1ec57e578847",
+        "object_id": "442892c5-78ab-5f04-83d5-b6bf5c152774",
+        "surface_subject": "This section",
+        "surface_predicate": "discusses",
+        "surface_object": "the Earth 's",
+        "predicate": "discuss",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:76:token:1567",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a8178c5d-957b-5f1d-b6c6-90d60b136bad",
+        "label": "Clouds regulate the flow of radiant energy",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "97bb337b-1aa0-5f95-aa7c-1ba915bf9535",
+        "subject_id": "768be91a-e9b3-5b04-97ca-82912a0024dc",
+        "object_id": "69c79e2c-acd3-5646-b11f-edd388ad3121",
+        "surface_subject": "Clouds",
+        "surface_predicate": "regulate",
+        "surface_object": "the flow of radiant energy",
+        "predicate": "regulate",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:30:token:662",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "43525ef2-c236-523e-a7b3-eb5ac389598f",
+        "label": "Most of the water people use everyday come_from these sources of water on the land surface",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "98f3b3fc-7178-5d0f-836e-d4c805d45648",
+        "subject_id": "3a24b69b-c201-56af-8413-a2348136d707",
+        "object_id": "a4651fcd-6798-5308-9553-e4b895943400",
+        "surface_subject": "Most of the water people use everyday",
+        "surface_predicate": "comes",
+        "surface_object": "these sources of water on the land surface",
+        "predicate": "come_from",
+        "relation_type": "flow_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:95:token:1877",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "08a0cfc5-a5d3-5b4e-9438-974c2cd1240c",
+        "label": "water move_like rivers flowing below ground",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "99cbba90-eb35-5cbc-910a-89fa6bc724e3",
+        "subject_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "object_id": "573ccd65-f571-5fa8-a0c6-c2fb98f22b85",
+        "surface_subject": "water",
+        "surface_predicate": "moving",
+        "surface_object": "rivers flowing below ground",
+        "predicate": "move_like",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:83:token:1680",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "4dafa9d2-f4c1-5ea7-8352-13fe0ed4b669",
+        "label": "The color white reflect sunlight heat",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "9ee03a25-9005-5c2a-9192-a19c55afb863",
+        "subject_id": "5a28b206-49df-538d-a5b2-4c07d1bb2b8f",
+        "object_id": "7ae83e54-b58b-5727-85b2-37ad280152c5",
+        "surface_subject": "The color white",
+        "surface_predicate": "reflects",
+        "surface_object": "sunlight heat",
+        "predicate": "reflect",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:104:token:2038",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "dd14e52c-23fe-51e6-adc3-558ec47dc6bf",
+        "label": "Water keep all plant life",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "ad38be14-15c6-5fae-ab4f-76b8150f95bf",
+        "subject_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "object_id": "7f537ba0-b944-50f6-b94b-cbd81a70430a",
+        "surface_subject": "Water",
+        "surface_predicate": "keeps",
+        "surface_object": "all plant life",
+        "predicate": "keep",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:113:token:2219",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "d0501f7d-cf61-5a93-b492-dbdd28b9880c",
+        "label": "air cool_to the dew point",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "b15ba765-e68e-5352-8bcf-887014b34f23",
+        "subject_id": "4cd7cfcb-6cb9-57f1-9b49-176485d9f120",
+        "object_id": "1b660ba1-88bb-5ee9-ac14-3123085e0d11",
+        "surface_subject": "air",
+        "surface_predicate": "cools",
+        "surface_object": "the dew point",
+        "predicate": "cool_to",
+        "relation_type": "phase_transition_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:53:token:1173",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "f342a1fe-3e0e-5dde-b5f8-45c17bb80653",
+        "label": "The form of exhaust from the airplane contains water vapor, and if the air is very cold (which it often is at high altitudes), then the water vapor in the exhaust will condense out into what is essentially a cirrus cloud",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "b2131847-4549-58f8-917e-706bbaef75f1",
+        "subject_id": "07a03ce0-cdb9-5c59-af89-e249cd1b0684",
+        "object_id": "38e73624-feec-5f7c-a9d5-92e000bc37cb",
+        "surface_subject": "The form of exhaust from the airplane",
+        "surface_predicate": "contains",
+        "surface_object": "water vapor, and if the air is very cold (which it often is at high altitudes), then the water vapor in the exhaust will condense out into what is essentially a cirrus cloud",
+        "predicate": "contains",
+        "relation_type": "part_whole_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:52:sentence:51",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b88c0a6a-1b6b-5a74-913d-0687bb041398",
+        "label": "air warm_by solar radiation",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "b4a31c2a-2ee0-56a3-97b7-de8a3c6a81bd",
+        "subject_id": "4cd7cfcb-6cb9-57f1-9b49-176485d9f120",
+        "object_id": "0e72524e-1499-5343-90f3-716aa2e3e39c",
+        "surface_subject": "air",
+        "surface_predicate": "warmed",
+        "surface_object": "solar radiation",
+        "predicate": "warm_by",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:35:token:783",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "ed75a8c4-1b58-5292-a524-ebee85e0728a",
+        "label": "you wash your car",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "bb79d922-7857-572d-8d06-66b242cbe752",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "1b5cd01e-beca-5ef7-ae57-82288cef7bb9",
+        "surface_subject": "you",
+        "surface_predicate": "wash",
+        "surface_object": "your car",
+        "predicate": "wash",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:132:token:2607",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "1a41fd9b-8ae7-558d-b02d-d88f4f915fe0",
+        "label": "it ’s the opposite of evaporation",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "beee8096-673b-58ce-a64b-d4a2e0ef7d28",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "3846e632-26f0-502a-8690-98c119c04eb6",
+        "surface_subject": "it",
+        "surface_predicate": "’s",
+        "surface_object": "the opposite of evaporation",
+        "predicate": "’s",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:8:token:150",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "66ae1fe1-84c6-52cb-8554-6aaeeac78ea0",
+        "label": "you see water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "c2901109-9a28-5695-b545-178c82853c74",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "surface_subject": "you",
+        "surface_predicate": "seen",
+        "surface_object": "water",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:3:token:37",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "f85b9e33-3aae-554b-b34e-2956fc36a15c",
+        "label": "water move that",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "cc406fac-a85e-5e6d-a38b-8743cdd15526",
+        "subject_id": "85e2f84d-d483-5664-9ec0-b565a8d54db3",
+        "object_id": "bfc30ac2-e7fb-575b-9103-9c9ca0208512",
+        "surface_subject": "water",
+        "surface_predicate": "moves",
+        "surface_object": "that",
+        "predicate": "move",
+        "relation_type": "flow_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:22:token:450",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "2808ca01-a6cc-561d-81b0-1c591eda44f1",
+        "label": "Fog know_as advective fog",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d17460a7-b4d1-5173-b1fa-fbc7277b3131",
+        "subject_id": "cc4f1466-d39c-5f49-8f36-60908044a913",
+        "object_id": "95b859ee-f779-5d6f-8697-b38242877882",
+        "surface_subject": "Fog",
+        "surface_predicate": "known",
+        "surface_object": "advective fog",
+        "predicate": "know_as",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:55:token:1205",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "169e5aed-06cb-5506-b89c-769db20444a4",
+        "label": "Freshwater is_a a vital part of the water cycle for everyday human life",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d1ca0fe0-da16-513f-b1dd-291c3378d3b5",
+        "subject_id": "436bf810-48ea-56b1-8bfe-c08e24a43ec8",
+        "object_id": "607e87dd-6897-50c6-bbab-e482d4d73d95",
+        "surface_subject": "Freshwater",
+        "surface_predicate": "is",
+        "surface_object": "a vital part of the water cycle for everyday human life",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:93:token:1836",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b94b64d1-1f28-55c5-9dd1-e93ad7f539ec",
+        "label": "The clouds is_a an intricate and critical component of Earth 's environment",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d35c2f66-187d-5667-8c39-2b7ff716cea0",
+        "subject_id": "b916c921-5a2c-5e3c-9b7f-a1e58cf00c9b",
+        "object_id": "535f48f9-c987-59bf-a30f-5554fafafa2c",
+        "surface_subject": "The clouds",
+        "surface_predicate": "are",
+        "surface_object": "an intricate and critical component of Earth 's environment",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:29:token:650",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "38787548-910d-5262-8140-ed837d84f267",
+        "label": "Additional cooling lead_to condensation and the growth of low - level clouds",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d3ad569f-df79-598a-b23b-9f1310784725",
+        "subject_id": "c5e7d527-eba3-50e7-8da7-442c4e6bab38",
+        "object_id": "4b4648b9-f4fc-5db8-a46d-44655a2f2c0d",
+        "surface_subject": "Additional cooling",
+        "surface_predicate": "leads",
+        "surface_object": "condensation and the growth of low - level clouds",
+        "predicate": "lead_to",
+        "relation_type": "causal_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:54:token:1181",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a5eebaaf-51ad-56ff-9297-597d8c56ba55",
+        "label": "It start_as precipitation",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d6bdbf44-a71c-526e-8db4-af8775206c14",
+        "subject_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "object_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+        "surface_subject": "It",
+        "surface_predicate": "start",
+        "surface_object": "precipitation",
+        "predicate": "start_as",
+        "relation_type": "phase_transition_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:112:token:2196",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "4fc2f876-3f1c-5a1d-adcb-84875458b399",
+        "label": "that change liquid water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d7214984-4d1c-5ce9-95e2-c4a36e8ed51a",
+        "subject_id": "bfc30ac2-e7fb-575b-9103-9c9ca0208512",
+        "object_id": "78f267d8-f27a-5f8d-bd68-8d3815a53a79",
+        "surface_subject": "that",
+        "surface_predicate": "changes",
+        "surface_object": "liquid water",
+        "predicate": "change",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:147:token:2824",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "4fc2385c-d075-5bd2-bf6a-5d858904d796",
+        "label": "A spring is_a place where water moving underground finds an opening to the land surface and emerges, sometimes as just a trickle, maybe only after a rain, and sometimes in a continuous flow",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d933fd93-0ee1-5f15-82ea-99744e41881b",
+        "subject_id": "045587aa-4d5d-5f32-a4be-9afc5dcbee49",
+        "object_id": "0b0eec45-4057-52ea-88a6-9b63aea8350a",
+        "surface_subject": "A spring",
+        "surface_predicate": "is a",
+        "surface_object": "place where water moving underground finds an opening to the land surface and emerges, sometimes as just a trickle, maybe only after a rain, and sometimes in a continuous flow",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:97:sentence:128",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "20869888-d8c6-5a87-b766-b9d85596784d",
+        "label": "People buy coasters",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "d98f42b2-c7d5-57f3-8809-8d54f8a13efb",
+        "subject_id": "242f092d-1a95-5954-96e6-9b11da83e760",
+        "object_id": "532fbf5f-7eef-5f6b-992e-49723800f23c",
+        "surface_subject": "People",
+        "surface_predicate": "buy",
+        "surface_object": "coasters",
+        "predicate": "buy",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:16:token:314",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "8b7c226c-92f5-582f-aaa7-1714664c3e31",
+        "label": "They call contrails",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "da54807f-e41d-5bce-8389-9117d490ca42",
+        "subject_id": "2e423cc2-eb27-5eef-bf1f-9673b5f411c3",
+        "object_id": "0fd27c7f-85e1-5d6f-9d2f-426f49e6b2e5",
+        "surface_subject": "They",
+        "surface_predicate": "called",
+        "surface_object": "contrails",
+        "predicate": "call",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:48:token:1050",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "2a4be107-b509-51c5-ba5c-d060937d32a6",
+        "label": "The total heat content relate_to the amount of matter present",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "dbfab753-d456-598c-8195-66f4c1fe6df3",
+        "subject_id": "09454fa8-0665-5b54-a7b3-0410d3b524fc",
+        "object_id": "d2ba3be2-b7b4-5233-8dfc-edc1bed20f60",
+        "surface_subject": "The total heat content",
+        "surface_predicate": "related",
+        "surface_object": "the amount of matter present",
+        "predicate": "relate_to",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:43:token:938",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "fb75a63a-b5ef-5d78-95c3-cb899ae32414",
+        "label": "Lower barometric pressure associate_with fewer molecules per unit volume",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "dd2b58ac-9395-5100-a528-37e2c94a935a",
+        "subject_id": "31fab4b4-1f6a-51b1-8e4f-e372dddad464",
+        "object_id": "0a26c996-789b-58e6-999d-c4c169078c50",
+        "surface_subject": "Lower barometric pressure",
+        "surface_predicate": "associated",
+        "surface_object": "fewer molecules per unit volume",
+        "predicate": "associate_with",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:41:token:909",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "12cf2e7a-2f39-5b8f-81c0-39665d374d96",
+        "label": "Most precipitation fall_as rain",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "dde56211-e9bb-5751-83ac-4ae8d0684505",
+        "subject_id": "98cc5700-8feb-5b94-bd22-85497ce6d4e5",
+        "object_id": "c48cdf15-4659-525e-a2c1-4b26c865ebe1",
+        "surface_subject": "Most precipitation",
+        "surface_predicate": "falls",
+        "surface_object": "rain",
+        "predicate": "fall_as",
+        "relation_type": "precipitation_transition_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:141:token:2747",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "29a713ad-4eef-5273-b66d-b2c13870d5ca",
+        "label": "water molecules combine a form of water we can see",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "e8b9209d-ee7c-5d96-a130-43ad9223b181",
+        "subject_id": "4dd05d46-8bc8-592c-8c25-2489493ea645",
+        "object_id": "7e842a72-a31e-5110-b794-0bf80ba51d42",
+        "surface_subject": "water molecules",
+        "surface_predicate": "combine",
+        "surface_object": "a form of water we can see",
+        "predicate": "combine",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:24:token:501",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b28883a7-5199-5ccb-b0b8-fab7dd5dc15e",
+        "label": "water moving underground find an opening to the land surface",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "eb4aa8ce-c967-5ec1-bc52-72e095cf3e79",
+        "subject_id": "8e2810f4-ef66-5820-af3c-8ccacfb84060",
+        "object_id": "a69095a1-d9c3-55a3-a199-08c5602cecd1",
+        "surface_subject": "water moving underground",
+        "surface_predicate": "finds",
+        "surface_object": "an opening to the land surface",
+        "predicate": "find",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:125:token:2462",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "5dc16a7a-beca-50ef-9448-8edf32d9e680",
+        "label": "we see it",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "f2f98f3e-3c4b-5f36-9435-3ca44d19bdab",
+        "subject_id": "bcce4c63-37a2-5343-8c3e-b8de7651f38b",
+        "object_id": "2fb41463-83ec-531e-8168-c3f0c95bcd57",
+        "surface_subject": "we",
+        "surface_predicate": "see",
+        "surface_object": "it",
+        "predicate": "see",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "negative",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:7:token:129",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b6eff79f-8202-5ad8-bac0-dc68f0e33851",
+        "label": "air encounter a colder surface often the Earth 's surface",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "f3f621c2-67a3-537b-989f-6e6f4505815b",
+        "subject_id": "4cd7cfcb-6cb9-57f1-9b49-176485d9f120",
+        "object_id": "78c0587a-7241-5808-9db4-211a7903da7d",
+        "surface_subject": "air",
+        "surface_predicate": "encounters",
+        "surface_object": "a colder surface often the Earth 's surface",
+        "predicate": "encounter",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:53:token:1161",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "d8e7c882-c782-5540-974b-b83cd6843c92",
+        "label": "you build a snowman",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "f422bc72-03b1-5aa0-ac05-109d2b4485de",
+        "subject_id": "2a22cdbb-bbf6-5d4d-8923-66b37c8fe5b8",
+        "object_id": "d746657a-966f-5662-a495-742a150b60ea",
+        "surface_subject": "you",
+        "surface_predicate": "built",
+        "surface_object": "a snowman",
+        "predicate": "build",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "possible",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:74:token:1508",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "8c04e155-b4b6-518b-ac61-e79405c3c6e2",
+        "label": "fewer air molecules exist_in a certain volume of air higher up",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "f4f1da3c-4a80-599c-bf9c-e1a0ab82291f",
+        "subject_id": "58ae5a52-7727-5bf4-b852-fe7211bf6e82",
+        "object_id": "af87eea1-330c-518d-9348-70e2aec2acd4",
+        "surface_subject": "fewer air molecules",
+        "surface_predicate": "exist",
+        "surface_object": "a certain volume of air higher up",
+        "predicate": "exist_in",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:43:token:957",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "partially_resolved",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.8,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "4dc4d7d3-adff-5011-835a-c44d41b4f8e7",
+        "label": "both is_a part of the water cycle",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "f797f1c8-05c2-5a06-b495-ec26f44dbe68",
+        "subject_id": "a9e4bf5f-b5de-527b-9834-e2182e20ba68",
+        "object_id": "c9ec8a59-aa3f-5156-bcb2-969457213852",
+        "surface_subject": "both",
+        "surface_predicate": "are",
+        "surface_object": "part of the water cycle",
+        "predicate": "is_a",
+        "relation_type": "classification_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:101:token:1991",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "3dbb535e-1e03-520b-a3f8-69b13292490c",
+        "label": "The ground store huge amounts of water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "fb970118-0983-5900-a675-7155b4db0883",
+        "subject_id": "23ed30c6-7964-5573-9b88-352935603796",
+        "object_id": "cf9d42f2-fdec-5d9c-a8ef-47a9ad164db5",
+        "surface_subject": "The ground",
+        "surface_predicate": "stores",
+        "surface_object": "huge amounts of water",
+        "predicate": "store",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:67:token:1359",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "b370bb7e-ce61-5583-8890-b9cd8b9709af",
+        "label": "This process occur_in the sky where the air is cooler and where more condensation occurs relative to evaporation",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "fbb935ca-acf4-5c1c-87ae-aefda8fbe3bc",
+        "subject_id": "f4bae2ee-d2a0-593c-89f6-30ac59c44c05",
+        "object_id": "516e200f-29ff-587d-a559-9d67582f8142",
+        "surface_subject": "This process",
+        "surface_predicate": "occurs",
+        "surface_object": "the sky where the air is cooler and where more condensation occurs relative to evaporation",
+        "predicate": "occur_in",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:26:token:571",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "474a4c76-87be-5f28-94f6-d44704c0d788",
+        "label": "The water move_compare compared to water in rivers",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "fc5e25f2-849f-572d-a53d-f9bbeecad43b",
+        "subject_id": "b832217e-ea81-5423-89ad-415dc072e959",
+        "object_id": "2fa2122f-57bb-5166-a899-9c1747afa9ab",
+        "surface_subject": "The water",
+        "surface_predicate": "moves",
+        "surface_object": "compared to water in rivers",
+        "predicate": "move_compare",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:101:token:1980",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      },
+      {
+        "id": "a713e19c-3cfe-5764-86fb-20b00b75e1c4",
+        "label": "streams get their water",
+        "record_type": "semantic_knowledge_candidate",
+        "graph_level": "G2",
+        "source_proposition_id": "ff55ea0b-f310-52af-9dca-2d0776c61379",
+        "subject_id": "e5b88cca-790b-5f5b-9ebb-f5fd6b7233b8",
+        "object_id": "4b36bd8b-390c-53f7-8388-3f104b184a00",
+        "surface_subject": "streams",
+        "surface_predicate": "get",
+        "surface_object": "their water",
+        "predicate": "get",
+        "relation_type": "unclassified_relation_candidate",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:60:token:1287",
+        "provenance_ids": [
+          "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+        ],
+        "source_parse_status": "candidate",
+        "epistemic_status": "semantic_relation_candidate",
+        "context": {
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48,
+          "not_independently_verified": true
+        }
+      }
+    ],
+    "omitted": []
+  },
+  "characterizations": [
+    {
+      "id": "d5894f1a-4f99-57c6-a297-b77e9b117d26",
+      "record_type": "concept_characterization_candidate",
+      "concept_id": "84eaf046-a1fe-505b-b0fa-fdffcd56a592",
+      "concept_label": "Condensation",
+      "definition_candidates": [
+        {
+          "proposition_id": "166ecb94-1280-5a4b-ad58-2d5ad66d4e6b",
+          "subject": "Condensation",
+          "predicate": "is_a",
+          "object": "the process of gaseous water water vapor turning into liquid water",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:153:token:2913",
+          "conditions": [],
+          "uncertainty": 0.48
+        },
+        {
+          "proposition_id": "3c66447c-a013-5584-a935-aacd7bd4826d",
+          "subject": "Condensation",
+          "predicate": "is_a",
+          "object": "the process by which water vapor in the air is changed into liquid water",
+          "parse_status": "partially_resolved",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:8:token:133",
+          "conditions": [],
+          "uncertainty": 0.8
+        }
+      ],
+      "supporting_relations": [
+        {
+          "proposition_id": "7d8f3b8f-c4bb-5f10-adff-0a574b973d92",
+          "subject": "Condensation",
+          "predicate": "occur_at",
+          "object": "ground level",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:51:token:1110",
+          "conditions": [],
+          "uncertainty": 0.48
+        },
+        {
+          "proposition_id": "4a2953c4-96ef-530a-b8f9-8b892c62c610",
+          "subject": "You",
+          "predicate": "see",
+          "object": "condensation",
+          "parse_status": "partially_resolved",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:14:token:266",
+          "conditions": [],
+          "uncertainty": 0.8
+        }
+      ],
+      "missing_dimensions": [
+        "domain-validity conditions",
+        "independent verification"
+      ],
+      "status": "definition_candidates_found",
+      "epistemic_status": "candidate",
+      "scientific_validation": "not_independently_evaluated",
+      "provenance_ids": [
+        "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+      ]
+    },
+    {
+      "id": "25bbc4b0-42b6-5830-8376-997dd2427cad",
+      "record_type": "concept_characterization_candidate",
+      "concept_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+      "concept_label": "Runoff",
+      "definition_candidates": [
+        {
+          "proposition_id": "2b47cdbb-9a8c-585b-bb0b-0a09da17c9eb",
+          "subject": "runoff",
+          "predicate": "is_a",
+          "object": "an important component of the global movement of water",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:75:token:1537",
+          "conditions": [],
+          "uncertainty": 0.48
+        },
+        {
+          "proposition_id": "282db1d7-db46-5865-897e-71edf6e2d867",
+          "subject": "Runoff",
+          "predicate": "is_a",
+          "object": "important component of the water cycle",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "line:101:sentence:136",
+          "conditions": [],
+          "uncertainty": 0.48
+        }
+      ],
+      "supporting_relations": [
+        {
+          "proposition_id": "33ce9b36-958e-5878-90c4-62cf93f79a3f",
+          "subject": "that",
+          "predicate": "’",
+          "object": "runoff",
+          "parse_status": "partially_resolved",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:131:token:2597",
+          "conditions": [
+            "When water runs off the land surface"
+          ],
+          "uncertainty": 0.8
+        }
+      ],
+      "missing_dimensions": [
+        "domain-validity conditions",
+        "independent verification"
+      ],
+      "status": "definition_candidates_found",
+      "epistemic_status": "candidate",
+      "scientific_validation": "not_independently_evaluated",
+      "provenance_ids": [
+        "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+      ]
+    },
+    {
+      "id": "6df354af-1195-55b9-b05b-432223060610",
+      "record_type": "concept_characterization_candidate",
+      "concept_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+      "concept_label": "precipitation",
+      "definition_candidates": [
+        {
+          "proposition_id": "57426739-d9a5-5813-a6a9-d8f8f3f9655a",
+          "subject": "Precipitation",
+          "predicate": "is_a",
+          "object": "the main way atmospheric water returns to the surface of the Earth",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:140:token:2731",
+          "conditions": [],
+          "uncertainty": 0.48
+        },
+        {
+          "proposition_id": "2d9032ef-4254-596c-bcad-dbe57af5dabc",
+          "subject": "Precipitation",
+          "predicate": "is_a",
+          "object": "water released from clouds in the form of rain freezing rain sleet snow or hail",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:139:token:2709",
+          "conditions": [],
+          "uncertainty": 0.48
+        }
+      ],
+      "supporting_relations": [
+        {
+          "proposition_id": "d6bdbf44-a71c-526e-8db4-af8775206c14",
+          "subject": "It",
+          "predicate": "start_as",
+          "object": "precipitation",
+          "parse_status": "partially_resolved",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:112:token:2196",
+          "conditions": [],
+          "uncertainty": 0.8
+        }
+      ],
+      "missing_dimensions": [
+        "domain-validity conditions",
+        "independent verification"
+      ],
+      "status": "definition_candidates_found",
+      "epistemic_status": "candidate",
+      "scientific_validation": "not_independently_evaluated",
+      "provenance_ids": [
+        "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+      ]
+    },
+    {
+      "id": "0e0a8d6f-185c-5c30-85b5-94e328c78e62",
+      "record_type": "concept_characterization_candidate",
+      "concept_id": "c153c1b1-a1f3-5d8b-878c-6858db083319",
+      "concept_label": "Evaporation",
+      "definition_candidates": [
+        {
+          "proposition_id": "5fad9fef-b402-5231-824d-df83bc44a128",
+          "subject": "Evaporation",
+          "predicate": "is_a",
+          "object": "the process that changes liquid water to gaseous water water vapor",
+          "parse_status": "candidate",
+          "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+          "source_locator": "sentence:147:token:2820",
+          "conditions": [],
+          "uncertainty": 0.48
+        }
+      ],
+      "supporting_relations": [],
+      "missing_dimensions": [
+        "domain-validity conditions",
+        "independent verification"
+      ],
+      "status": "definition_candidates_found",
+      "epistemic_status": "candidate",
+      "scientific_validation": "not_independently_evaluated",
+      "provenance_ids": [
+        "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+      ]
+    }
+  ],
+  "statuses": {
+    "all_new_g2_items_candidate": true,
+    "independent_scientific_validation": false
+  }
+}

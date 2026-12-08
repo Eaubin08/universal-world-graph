@@ -1,0 +1,11 @@
+﻿configuration,status,exactness,coverage,depth,time_seconds
+A,NOT_RUN,,,,
+B,NOT_RUN,,,,
+C,NOT_RUN,,,,
+D,NOT_RUN,,,,
+E,NOT_RUN,,,,
+F,NOT_RUN,,,,
+G,PARTIAL_SINGLE_RUN,NOT_EVALUATED,5/6 lexical-overlap candidates only,NOT_INDEPENDENTLY_SCORED,32.926
+H,NOT_RUN,,,,
+I,TESTED_PASS_REUSE_ONLY,NOT_EVALUATED,summary/model/loss register retrieved,NOT_EVALUATED,0.009
+J,NOT_RUN,,,,

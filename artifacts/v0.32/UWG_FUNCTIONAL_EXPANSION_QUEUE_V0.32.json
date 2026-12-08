@@ -1,0 +1,746 @@
+{
+  "version": "V0.32",
+  "status": "ACTIVE_BUILD_PARTIAL",
+  "parent": "V0.31",
+  "families": [
+    {
+      "id": "F01",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend lawful source discovery and format/schema adaptation; cached reuse itself never performs a fetch.",
+      "operations": [
+        {
+          "operation": "sources.cache.reuse_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Reuse a permitted cached source and its graph links without fetching; report persisted freshness",
+          "inputs": [
+            "source ID or URI",
+            "TTL"
+          ],
+          "outputs": [
+            "reuse, freshness, permission and linked-record status"
+          ],
+          "dependencies": [
+            "persisted source record",
+            "explicit retention/reuse policy"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.reuse_cached_source",
+          "integrations": [
+            "F03",
+            "F14",
+            "F16",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No live freshness check or distribution right is inferred; no network request is performed.",
+          "next_action": "Extend lawful source discovery and format/schema adaptation; cached reuse itself never performs a fetch."
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "IMPLEMENTED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Add open schema compatibility and data-preserving reinterpretation using versioned contracts.",
+      "operations": [
+        {
+          "operation": "domain.schema.register_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Register a typed, versioned schema for a domain without a dedicated engine",
+          "inputs": [
+            "domain",
+            "version",
+            "properties",
+            "relations"
+          ],
+          "outputs": [
+            "persisted open-domain schema"
+          ],
+          "dependencies": [],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.schema_register",
+          "integrations": [
+            "F05",
+            "F06",
+            "F07",
+            "F13",
+            "F15"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Schema scaffolding does not validate domain facts.",
+          "next_action": "Add open schema compatibility and data-preserving reinterpretation using versioned contracts."
+        },
+        {
+          "operation": "domain.schema.extend_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Create a non-destructive schema version and retain its parent",
+          "inputs": [
+            "schema_id",
+            "version",
+            "properties",
+            "relations",
+            "reason"
+          ],
+          "outputs": [
+            "new schema version",
+            "parent reference"
+          ],
+          "dependencies": [
+            "domain.schema.register_v032"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.schema_extend",
+          "integrations": [
+            "F05",
+            "F06",
+            "F13"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Conflicting property names require an explicit new name.",
+          "next_action": "Add open schema compatibility and data-preserving reinterpretation using versioned contracts."
+        },
+        {
+          "operation": "domain.schema.compare_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Compare same-domain or cross-domain schema structure without automatic mappings",
+          "inputs": [
+            "left_schema_id",
+            "right_schema_id"
+          ],
+          "outputs": [
+            "shared, changed, and version-specific schema fields"
+          ],
+          "dependencies": [
+            "domain.schema.register_v032"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.schema_compare",
+          "integrations": [
+            "F05",
+            "F06",
+            "F15"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Structural overlap is not semantic compatibility.",
+          "next_action": "Add open schema compatibility and data-preserving reinterpretation using versioned contracts."
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [
+        "summary.compose",
+        "summary.retrieve",
+        "source_interpreters"
+      ],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Deepen document structure, chapter/passage references and inverse retrieval without duplicating summarization.",
+      "operations": []
+    },
+    {
+      "id": "F04",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Connect a real, authorized image perception output and its evidence to a concept or phenomenon; keep absent tools blocked.",
+      "operations": [
+        {
+          "operation": "multimodal.science_chain_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Connect explicitly supplied visual, object, concept, phenomenon, spatial, and model records",
+          "inputs": [
+            "stage record IDs",
+            "explicit evidence-bound links"
+          ],
+          "outputs": [
+            "persisted chain assessment and unknown stages"
+          ],
+          "dependencies": [
+            "vision.perceive",
+            "world.query",
+            "scientific.model.register_v031"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.multimodal_chain",
+          "integrations": [
+            "F05",
+            "F07",
+            "F12",
+            "F15",
+            "F17"
+          ],
+          "status": "PARTIAL",
+          "limitations": "No image recognition performed; unknown identities and links stay UNKNOWN.",
+          "next_action": "Connect a real, authorized image perception output and its evidence to a concept or phenomenon; keep absent tools blocked."
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Build contextual properties, definitions, variants, and relations on top of current typed concepts.",
+      "operations": [
+        {
+          "operation": "multimodal.science_chain_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Carry an explicitly identified concept through multimodal chain stages",
+          "inputs": [
+            "concept_id",
+            "adjacent stage IDs"
+          ],
+          "outputs": [
+            "typed stage status with provenance references"
+          ],
+          "dependencies": [
+            "concept records",
+            "explicit source links"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.multimodal_chain",
+          "integrations": [
+            "F04",
+            "F06",
+            "F07"
+          ],
+          "status": "PARTIAL",
+          "limitations": "No concept is inferred from lexical similarity.",
+          "next_action": "Build contextual properties, definitions, variants, and relations on top of current typed concepts."
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "IMPLEMENTED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Add domain-specific composition declarations and contradiction-aware composition checks.",
+      "operations": [
+        {
+          "operation": "relations.compose_candidate_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Compose a connected relation path under a named, conditioned rule",
+          "inputs": [
+            "relation_ids",
+            "predicate_sequence",
+            "rule ID",
+            "conditions"
+          ],
+          "outputs": [
+            "candidate relation with provenance and evidence"
+          ],
+          "dependencies": [
+            "persisted relations",
+            "declared composition rule"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.compose_relation",
+          "integrations": [
+            "F05",
+            "F07",
+            "F16",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No universal transitivity, causality, or truth promotion.",
+          "next_action": "Add domain-specific composition declarations and contradiction-aware composition checks."
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Add explicit state/property/transform representations without assuming semantic validity.",
+      "operations": [
+        {
+          "operation": "representation.convert_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Project persisted world records into reusable graph and scientific structures",
+          "inputs": [
+            "record_ids",
+            "representation_type"
+          ],
+          "outputs": [
+            "versioned shared-graph representation with exact source snapshot"
+          ],
+          "dependencies": [
+            "shared graph"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.convert",
+          "integrations": [
+            "F05",
+            "F06",
+            "F08",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Representation does not validate its claims.",
+          "next_action": "Add explicit state/property/transform representations without assuming semantic validity."
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "IMPLEMENTED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend reversible source-backed transforms and typed conversion coverage.",
+      "operations": [
+        {
+          "operation": "representation.convert_v032",
+          "classification": "shared_multi_family_capability",
+          "responsibility": "Transform one persisted record set to structured graph, adjacency, table, timeline, or scientific bundle",
+          "inputs": [
+            "record_ids",
+            "representation_type"
+          ],
+          "outputs": [
+            "rendered representation, source snapshot, loss declaration"
+          ],
+          "dependencies": [
+            "shared graph"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.convert",
+          "integrations": [
+            "F03",
+            "F04",
+            "F07",
+            "F09",
+            "F10",
+            "F11",
+            "F12",
+            "F15",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Five format families in one capability; they are not counted as five new capabilities.",
+          "next_action": "Extend reversible source-backed transforms and typed conversion coverage."
+        },
+        {
+          "operation": "representation.reconstruct_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Reconstruct exact retained source snapshot and verify its hash",
+          "inputs": [
+            "representation_id"
+          ],
+          "outputs": [
+            "exactness and extant-source report"
+          ],
+          "dependencies": [
+            "representation.convert_v032"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.reconstruct",
+          "integrations": [
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Exactness is relative to the snapshot captured at conversion time.",
+          "next_action": "Extend reversible source-backed transforms and typed conversion coverage."
+        },
+        {
+          "operation": "representation.compare_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Compare representation snapshots by record identity and content hash",
+          "inputs": [
+            "left_representation_id",
+            "right_representation_id"
+          ],
+          "outputs": [
+            "unchanged, changed, and one-sided record IDs"
+          ],
+          "dependencies": [
+            "representation.convert_v032"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.compare_representations",
+          "integrations": [
+            "F06",
+            "F16",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Semantic equivalence stays UNKNOWN.",
+          "next_action": "Extend reversible source-backed transforms and typed conversion coverage."
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Connect the existing multiscale representation primitives to exact reconstruction and nested relations.",
+      "operations": [
+        {
+          "operation": "representation.convert_v032",
+          "classification": "shared_multi_family_capability",
+          "responsibility": "Retain graph hierarchy and external targets in adjacency projection",
+          "inputs": [
+            "record_ids",
+            "representation_type=adjacency"
+          ],
+          "outputs": [
+            "adjacency mapping retaining external targets"
+          ],
+          "dependencies": [
+            "shared graph"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.convert",
+          "integrations": [
+            "F05",
+            "F06",
+            "F07",
+            "F10",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No fractality claim is produced.",
+          "next_action": "Connect the existing multiscale representation primitives to exact reconstruction and nested relations."
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Connect the existing point-cloud and projection primitives to the representation snapshots.",
+      "operations": [
+        {
+          "operation": "representation.convert_v032",
+          "classification": "shared_multi_family_capability",
+          "responsibility": "Provide a graph-linked projection reusable for downstream multidimensional work",
+          "inputs": [
+            "record_ids",
+            "representation_type=structured_graph"
+          ],
+          "outputs": [
+            "nodes and typed relation edges"
+          ],
+          "dependencies": [
+            "shared graph"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.convert",
+          "integrations": [
+            "F06",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No distance or projection coordinates are fabricated.",
+          "next_action": "Connect the existing point-cloud and projection primitives to the representation snapshots."
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Connect current temporal frames/events to multidimensional representations while preserving unknown times.",
+      "operations": [
+        {
+          "operation": "representation.convert_v032",
+          "classification": "shared_multi_family_capability",
+          "responsibility": "Project explicit time fields while retaining unknown date roles and uncertain records",
+          "inputs": [
+            "record_ids",
+            "representation_type=timeline_table"
+          ],
+          "outputs": [
+            "temporal rows and unresolved records"
+          ],
+          "dependencies": [
+            "persisted timeline records"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.convert",
+          "integrations": [
+            "F05",
+            "F06",
+            "F08",
+            "F12",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Acquisition date, observation date, and event date remain distinct.",
+          "next_action": "Connect current temporal frames/events to multidimensional representations while preserving unknown times."
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Add sourced geospatial reference adapters, uncertainty, temporal scope, and compatible metric conversions.",
+      "operations": [
+        {
+          "operation": "spatial.bounds.compare_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Compare axis-aligned bounds only within an explicitly shared frame",
+          "inputs": [
+            "record IDs",
+            "bounds",
+            "frame IDs",
+            "axes"
+          ],
+          "outputs": [
+            "frame-relative topology or UNKNOWN"
+          ],
+          "dependencies": [
+            "compatible explicit spatial frame"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.spatial_compare",
+          "integrations": [
+            "F04",
+            "F06",
+            "F07",
+            "F08",
+            "F10",
+            "F11",
+            "F15"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No geocoding, metric distance, or geographic identity is inferred.",
+          "next_action": "Add sourced geospatial reference adapters, uncertainty, temporal scope, and compatible metric conversions."
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [
+        "methods.compatibility",
+        "methods.evaluate_transfer",
+        "method.execute",
+        "method.compose"
+      ],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend existing method contracts, applicability checks and transfer evaluations with observed execution results.",
+      "operations": []
+    },
+    {
+      "id": "F14",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [
+        "sources.select",
+        "paths.rank",
+        "paths.feedback",
+        "exploration.open_paths"
+      ],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend existing source selection, path ranking and feedback to preserve lawful access constraints.",
+      "operations": []
+    },
+    {
+      "id": "F15",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend uncertainty, equations/systems and validated domain-specific calculation under explicit assumptions.",
+      "operations": [
+        {
+          "operation": "scientific.model.readiness_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Check equation symbols, variables, parameters, units, conditions, source and parse gaps",
+          "inputs": [
+            "model_id"
+          ],
+          "outputs": [
+            "persisted readiness report with missing requirements"
+          ],
+          "dependencies": [
+            "source-linked persisted model and component records"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.model_readiness",
+          "integrations": [
+            "F05",
+            "F07",
+            "F16",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Readiness is not scientific validation or execution.",
+          "next_action": "Extend uncertainty, equations/systems and validated domain-specific calculation under explicit assumptions."
+        },
+        {
+          "operation": "scientific.result.compare_observation_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Compare a persisted calculated value with a distinct numeric observation using compatible Pint units",
+          "inputs": [
+            "calculation_id",
+            "observation_id"
+          ],
+          "outputs": [
+            "unit-normalized residual or explicit UNKNOWN/BLOCKED"
+          ],
+          "dependencies": [
+            "persisted calculation",
+            "persisted sourced observation",
+            "Pint"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.compare_calculation_observation",
+          "integrations": [
+            "F07",
+            "F12",
+            "F16",
+            "F17"
+          ],
+          "status": "PARTIAL",
+          "limitations": "Time and condition alignment remain UNKNOWN; simulation/model outputs cannot be promoted to observation.",
+          "next_action": "Extend uncertainty, equations/systems and validated domain-specific calculation under explicit assumptions."
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Add contradiction-aware impact interpretation and revision checks with no automatic propagation.",
+      "operations": [
+        {
+          "operation": "revision.impact.discover_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Find bounded graph dependencies that may be affected by a proposed revision",
+          "inputs": [
+            "record_id",
+            "max_depth"
+          ],
+          "outputs": [
+            "candidate dependent records and edges"
+          ],
+          "dependencies": [
+            "shared graph"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.revision_impact",
+          "integrations": [
+            "F05",
+            "F06",
+            "F07",
+            "F08",
+            "F17"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "Adjacency is a possible-impact map, not semantic dependence or automatic propagation.",
+          "next_action": "Add contradiction-aware impact interpretation and revision checks with no automatic propagation."
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "status": "PARTIAL",
+      "existing_reuse": [],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Connect exact snapshot recovery, reuse packets and duplicate review to canonical consumers.",
+      "operations": [
+        {
+          "operation": "patrimony.exact_duplicates.assess_v032",
+          "classification": "new_substantial_capability",
+          "responsibility": "Find exact content duplicates in an explicit bounded set without deletion or merge",
+          "inputs": [
+            "record_ids"
+          ],
+          "outputs": [
+            "hash groups excluding identity only"
+          ],
+          "dependencies": [
+            "persisted records"
+          ],
+          "handler": "worldgraph/representation_generalization_v032.py:install_representation_generalization_v032.exact_duplicate_assessment",
+          "integrations": [
+            "F06",
+            "F08",
+            "F16",
+            "F17",
+            "F18"
+          ],
+          "status": "TESTED_PASS",
+          "limitations": "No semantic similarity or safe-to-delete claim is made.",
+          "next_action": "Connect exact snapshot recovery, reuse packets and duplicate review to canonical consumers."
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "status": "EXISTING_REUSED",
+      "existing_reuse": [
+        "method.compose",
+        "canonical RuntimeEngine registry"
+      ],
+      "deepening": "",
+      "new_capabilities": [],
+      "dependencies": [],
+      "next_action": "Extend existing bounded method composition into explicitly typed public Python/CLI/HTTP compositions.",
+      "operations": []
+    }
+  ],
+  "queue_policy": "No artificial capability count. Reuse existing runtime operations; count a new capacity only after executable registration, useful output, and verification evidence.",
+  "last_family_treated": "F02-F12 transversal block",
+  "last_capability_built": "patrimony.exact_duplicates.assess_v032",
+  "new_runtime_capabilities": [
+    "domain.schema.compare_v032",
+    "domain.schema.extend_v032",
+    "domain.schema.register_v032",
+    "multimodal.science_chain_v032",
+    "patrimony.exact_duplicates.assess_v032",
+    "relations.compose_candidate_v032",
+    "representation.compare_v032",
+    "representation.convert_v032",
+    "representation.reconstruct_v032",
+    "revision.impact.discover_v032",
+    "scientific.model.readiness_v032",
+    "scientific.result.compare_observation_v032",
+    "sources.cache.reuse_v032",
+    "spatial.bounds.compare_v032"
+  ],
+  "capability_count_addition": 14,
+  "capability_classification_note": "Multiple representation forms and family raccordements use shared capability IDs and are not double-counted.",
+  "next_build": [
+    "F01 source discovery, format qualification, and schema adaptation using permitted providers.",
+    "F03 document structure and reverse concept-to-passage retrieval.",
+    "F04 real authorized image input and evidence-qualified visual links; external vision stays an explicit dependency.",
+    "F05 concept properties, context, variants, and substantive definitions.",
+    "F07 world states, properties, and transformations.",
+    "F11/F12 sourced chronological-geographic links and reference conversions.",
+    "F13/F14 method and path retrieval, applicability, and lawful acquisition routing.",
+    "F15 model-observation confrontation, uncertainty and numerical methods.",
+    "F16 revision-impact discovery and dependency checking.",
+    "F17 canonical reuse and consumers; F18 shared Python/CLI/HTTP operation contracts."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "status": "BUILT_CANDIDATE",
+  "quantity_record_id": "af968e49-5bbb-50c5-9810-e9adfc55bfa2",
+  "input": "5 m",
+  "normalized": {
+    "value": 5,
+    "unit": "meter",
+    "dimension": "[length]"
+  },
+  "computed_conversion": {
+    "value": 500,
+    "unit": "centimeter",
+    "factor": 100,
+    "tool": "Pint",
+    "version": "0.26.2"
+  },
+  "measurement_precision": "not established; input text preserved",
+  "equations": [
+    {
+      "id": "1a14c00a-d1b5-5491-8f42-44eff0b1e26e",
+      "label": "Commutative addition",
+      "expression_text": "a + b = b + a",
+      "sympy_result": {
+        "syntax_parsed": true,
+        "symbolic_difference": "0",
+        "symbolic_equivalence_checked": true,
+        "scientific_empirical_validation": false,
+        "proof_object_generated": false
+      },
+      "source_locator": "OpenStax Algebra and Trigonometry 2e, section 1.1 Real Numbers, Commutative Properties"
+    },
+    {
+      "id": "f900c1ee-a434-5a84-b830-e856d3f4be3f",
+      "label": "Associative addition",
+      "expression_text": "a + (b + c) = (a + b) + c",
+      "sympy_result": {
+        "syntax_parsed": true,
+        "symbolic_difference": "0",
+        "symbolic_equivalence_checked": true,
+        "scientific_empirical_validation": false,
+        "proof_object_generated": false
+      },
+      "source_locator": "OpenStax Algebra and Trigonometry 2e, section 1.1 Real Numbers, Associative Properties"
+    },
+    {
+      "id": "a561501a-0cfe-5aa9-9a73-68c860eb80e3",
+      "label": "Distributive multiplication over addition",
+      "expression_text": "a * (b + c) = a * b + a * c",
+      "sympy_result": {
+        "syntax_parsed": true,
+        "symbolic_difference": "0",
+        "symbolic_equivalence_checked": true,
+        "scientific_empirical_validation": false,
+        "proof_object_generated": false
+      },
+      "source_locator": "OpenStax Algebra and Trigonometry 2e, section 1.1 Real Numbers, properties of real numbers"
+    }
+  ],
+  "equation_count": 3,
+  "symbolic_tool": "SymPy",
+  "symbolic_tool_version": "1.14.0",
+  "scientific_truth_promoted": false,
+  "source_text_persisted": false,
+  "limitations": [
+    "Pint normalizes the source-stated length but does not infer a measurement uncertainty.",
+    "SymPy checks algebraic equivalence for symbolic expressions; this is not an empirical validation or generated proof object.",
+    "OpenStax CC BY-NC-SA 4.0 attribution and noncommercial restriction are retained."
+  ]
+}

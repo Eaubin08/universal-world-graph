@@ -1,0 +1,160 @@
+{
+  "initial_resolution": {
+    "question": "What relations link condensation and the water cycle?",
+    "path_status": "CANDIDATE_PATH",
+    "path_closed_in_scope": true,
+    "semantic_closure": {
+      "status": "RESOLVED_IN_SCOPE",
+      "checks": {
+        "goal_satisfied_in_candidate_graph": true,
+        "selected_relations_have_grounded_endpoints": true,
+        "selected_relations_have_resolved_references": true,
+        "no_recorded_open_dependencies": true,
+        "recorded_conditions_preserved": true
+      },
+      "unresolved_reference_relation_ids": [],
+      "ungrounded_endpoints": [],
+      "open_dependencies": [],
+      "scientific_truth_established": false,
+      "scope": "structural candidate closure; not independent scientific validation"
+    },
+    "steps": [
+      {
+        "index": 1,
+        "relation_id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb",
+        "subject": "condensation",
+        "relation_type": "part_whole_relation_candidate",
+        "predicate": "aspect_of",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "object": "hydrologic cycle",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "domain": "earth_science",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "selection_score": 4.35,
+        "selection_basis": {
+          "tokens": [
+            "condensation",
+            "cycle"
+          ],
+          "phrases": []
+        },
+        "duplicate_support_ids": [
+          "e3b29c03-ebbd-5206-98bc-9516f6c12930"
+        ],
+        "duplicate_source_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "memory_reference_expansion": false,
+        "meaning_flow_id": "7200d287-ef72-5ddd-b77f-e249c470112f",
+        "meaning_flow_family": "EPISTEMIC_STATE",
+        "meaning_flow_epistemic_status": "source_attributed_nested_relation_candidate"
+      },
+      {
+        "index": 2,
+        "relation_id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "subject": "hydrologic cycle",
+        "relation_type": "identity_relation_candidate",
+        "predicate": "also_named_as",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "object": "the water cycle",
+        "conditions": [],
+        "polarity": "positive",
+        "modality": "asserted",
+        "domain": "hydrology",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "selection_score": 6.45,
+        "selection_basis": {
+          "tokens": [
+            "cycle",
+            "water"
+          ],
+          "phrases": [
+            "the water",
+            "water cycle"
+          ]
+        },
+        "duplicate_support_ids": [
+          "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+        ],
+        "duplicate_source_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "memory_reference_expansion": false,
+        "meaning_flow_id": "344a50f7-d7d3-5a6b-9f81-f8f905959267",
+        "meaning_flow_family": "EPISTEMIC_STATE",
+        "meaning_flow_epistemic_status": "source_attributed_terminology_candidate"
+      }
+    ],
+    "meaning_flow_ids": [
+      "7200d287-ef72-5ddd-b77f-e249c470112f",
+      "344a50f7-d7d3-5a6b-9f81-f8f905959267"
+    ],
+    "compositions": [
+      {
+        "compatible": true,
+        "rule": "component_of_terminological_alias_candidate",
+        "conditions": [],
+        "conclusion_status": "candidate_inference",
+        "epistemic_limit": "terminological alias is source-attributed and not an identity merge"
+      }
+    ],
+    "inferences": [
+      {
+        "rule": "component_of_terminological_alias_candidate",
+        "premise_ids": [
+          "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+          "547be8b1-b321-5bb9-bf27-a726cb0e1cab"
+        ],
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "conditions": [],
+        "status": "candidate_inference",
+        "verification": "structural argument continuity only; domain truth not independently verified"
+      }
+    ],
+    "answer": "The candidate evidence separates into these roles: condensation has the candidate relation aspect_of to hydrologic cycle. hydrologic cycle has the candidate relation also_named_as to the water cycle. A component_of_terminological_alias_candidate composition is available as a candidate inference, supported by premises e3b29c03-ebbd-5206-98bc-9516f6c12930, 547be8b1-b321-5bb9-bf27-a726cb0e1cab; conditions are preserved. The included relations remain source-attributed candidates and are not independently validated.",
+    "answer_status": "explanation_composed_from_candidates",
+    "scientific_validation": null,
+    "experience_id": "c3b26595-88d6-5a81-b64f-f42358c32df3"
+  },
+  "after_restart": {
+    "problem_id": "58b077c7-39b0-5404-84ce-20fde57cb02c",
+    "same_identity_preserved": true,
+    "status": "CANDIDATE_PATH_BUILT",
+    "path_status": "CANDIDATE_PATH",
+    "semantic_closure": {
+      "status": "RESOLVED_IN_SCOPE",
+      "checks": {
+        "goal_satisfied_in_candidate_graph": true,
+        "selected_relations_have_grounded_endpoints": true,
+        "selected_relations_have_resolved_references": true,
+        "no_recorded_open_dependencies": true,
+        "recorded_conditions_preserved": true
+      },
+      "unresolved_reference_relation_ids": [],
+      "ungrounded_endpoints": [],
+      "open_dependencies": [],
+      "scientific_truth_established": false,
+      "scope": "structural candidate closure; not independent scientific validation"
+    },
+    "meaning_flow_ids": [
+      "7200d287-ef72-5ddd-b77f-e249c470112f",
+      "344a50f7-d7d3-5a6b-9f81-f8f905959267"
+    ],
+    "attempt_count": 2,
+    "persisted": true,
+    "scientific_truth_verified": false
+  },
+  "runtime": "canonical RuntimeEngine",
+  "source_code_executed": false
+}

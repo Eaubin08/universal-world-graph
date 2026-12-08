@@ -1,0 +1,20 @@
+{
+  "registered_v016_capabilities": [
+    "semantics.interpret_with_memory",
+    "language.observe_structure",
+    "language.learn_structure",
+    "knowledge.compose",
+    "knowledge.transform",
+    "memory.construct_pointcloud",
+    "method.execute_native"
+  ],
+  "exercised_in_persisted_run": [
+    "knowledge.composed",
+    "language.structure_observed",
+    "method.native_operation_executed",
+    "semantics.memory_activated"
+  ],
+  "composition_records": 1,
+  "transform_records": 0,
+  "output_consumption": "Composition and transforms persist records and events; no generic capability-call telemetry exists yet."
+}

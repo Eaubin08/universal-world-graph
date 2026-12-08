@@ -1,0 +1,139 @@
+{
+  "classification": "live_public_read_only_source_consultation",
+  "consulted_at": "2026-12-01T12:44:23.544088+00:00",
+  "endpoint": "English Wikipedia Wikimedia REST page summary",
+  "source_license_policy": "CC BY-SA 4.0 text attribution; see Wikimedia terms link in source metadata",
+  "sources": [
+    {
+      "domain": "history",
+      "topic": "Battle of Waterloo",
+      "status": "ok",
+      "source_ids": [
+        "15c9fc5d-ef8a-55c3-8fc2-04270f38058a"
+      ],
+      "source_uris": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/Battle_of_Waterloo"
+      ],
+      "content_hashes": [
+        "d0fcc86fe7319ee05da56ba19b343425d48e16a85bcaeb239ef3e69050d961ce"
+      ],
+      "candidate_records": 63,
+      "graph_changes": 134,
+      "contradictions": 2,
+      "limitations": [
+        "Source content was processed transiently and not retained.",
+        "Extraction produces candidates and does not establish truth.",
+        "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+        "JSON content was bounded to 5,000 scalar values and depth 12.",
+        "Local semantic model is disabled; deterministic candidate extraction was used.",
+        "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved."
+      ],
+      "error": null
+    },
+    {
+      "domain": "physics",
+      "topic": "Newtonian gravitation",
+      "status": "ok",
+      "source_ids": [
+        "102cd843-38c5-5151-9d67-1c70528fe81c"
+      ],
+      "source_uris": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/Newton%27s_law_of_universal_gravitation"
+      ],
+      "content_hashes": [
+        "bb3d67b01c9c2058dfffa37359edf79d3d123e7266b44e94938962c85b411217"
+      ],
+      "candidate_records": 77,
+      "graph_changes": 82,
+      "contradictions": 1,
+      "limitations": [
+        "Source content was processed transiently and not retained.",
+        "Extraction produces candidates and does not establish truth.",
+        "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+        "JSON content was bounded to 5,000 scalar values and depth 12.",
+        "Local semantic model is disabled; deterministic candidate extraction was used.",
+        "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved."
+      ],
+      "error": null
+    },
+    {
+      "domain": "mathematics",
+      "topic": "Pythagorean theorem",
+      "status": "ok",
+      "source_ids": [
+        "8517cbac-5308-522d-b96c-dec67338e98e"
+      ],
+      "source_uris": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/Pythagorean_theorem"
+      ],
+      "content_hashes": [
+        "a37ab441e1216a6ab7a1c3cab760e56fe531201405da30782b18401e9c209935"
+      ],
+      "candidate_records": 79,
+      "graph_changes": 86,
+      "contradictions": 2,
+      "limitations": [
+        "Source content was processed transiently and not retained.",
+        "Extraction produces candidates and does not establish truth.",
+        "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+        "JSON content was bounded to 5,000 scalar values and depth 12.",
+        "Local semantic model is disabled; deterministic candidate extraction was used.",
+        "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved."
+      ],
+      "error": null
+    },
+    {
+      "domain": "biology",
+      "topic": "DNA",
+      "status": "ok",
+      "source_ids": [
+        "12352609-22f4-518e-859b-720aa7705eb7"
+      ],
+      "source_uris": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/DNA"
+      ],
+      "content_hashes": [
+        "9a460d517f60f594164ee0ee993549587f700b6b34b872dab320b5a975fdc4ab"
+      ],
+      "candidate_records": 77,
+      "graph_changes": 82,
+      "contradictions": 3,
+      "limitations": [
+        "Source content was processed transiently and not retained.",
+        "Extraction produces candidates and does not establish truth.",
+        "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+        "JSON content was bounded to 5,000 scalar values and depth 12.",
+        "Local semantic model is disabled; deterministic candidate extraction was used.",
+        "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved."
+      ],
+      "error": null
+    },
+    {
+      "domain": "technology",
+      "topic": "Additive manufacturing",
+      "status": "ok",
+      "source_ids": [
+        "61c13421-77e3-5a63-9475-073238ff966f"
+      ],
+      "source_uris": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/3D_printing"
+      ],
+      "content_hashes": [
+        "890bad4bb2d8f2f4f9bbb35235ac45bb93a3e29feeea2a5f465fda83e2c6e512"
+      ],
+      "candidate_records": 73,
+      "graph_changes": 70,
+      "contradictions": 4,
+      "limitations": [
+        "Source content was processed transiently and not retained.",
+        "Extraction produces candidates and does not establish truth.",
+        "Source body was processed transiently; only extracted representations and metadata may be persisted.",
+        "JSON content was bounded to 5,000 scalar values and depth 12.",
+        "Local semantic model is disabled; deterministic candidate extraction was used.",
+        "Structured assertion conflicts are candidates only; no knowledge was deleted or automatically resolved."
+      ],
+      "error": null
+    }
+  ],
+  "all_succeeded": true
+}

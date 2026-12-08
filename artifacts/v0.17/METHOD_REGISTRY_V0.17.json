@@ -1,0 +1,45 @@
+{
+  "status": "available",
+  "operations": [
+    {
+      "id": "math.simplify",
+      "preconditions": "safe arithmetic AST only",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "math.differentiate",
+      "preconditions": "symbolic expression and variable",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "math.integrate",
+      "preconditions": "symbolic expression; supported forms only",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "math.substitute",
+      "preconditions": "symbolic expression and substitutions",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "math.solve",
+      "preconditions": "single-variable expression equals zero",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "units.convert",
+      "preconditions": "compatible Pint units",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "geometry.distance",
+      "preconditions": "same-dimensional coordinate arrays",
+      "output": "computed record with input provenance"
+    },
+    {
+      "id": "statistics.describe",
+      "preconditions": "nonempty finite numeric values",
+      "output": "computed record with input provenance"
+    }
+  ]
+}

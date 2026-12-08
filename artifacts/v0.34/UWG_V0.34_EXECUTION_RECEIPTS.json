@@ -1,0 +1,302 @@
+{
+  "version": "V0.34",
+  "synthetic_capability_receipts": [],
+  "composition_scenarios": [
+    {
+      "id": "observation_state_trajectory_time",
+      "status": "EXECUTED",
+      "executed_steps": 5,
+      "result_record_id": "3eac9daa-80b8-501e-b143-3e5c44bddcce",
+      "result_summary": {
+        "buckets": [
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 0,
+            "record_ids": [
+              "obs-a"
+            ],
+            "unknown_start": false
+          },
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 2,
+            "record_ids": [
+              "obs-b"
+            ],
+            "unknown_start": false
+          },
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 4,
+            "record_ids": [
+              "obs-c"
+            ],
+            "unknown_start": false
+          }
+        ],
+        "invalid_intervals": [],
+        "width": 1.0,
+        "reference": "fixture-clock",
+        "source_intervals": [
+          {
+            "id": "obs-a",
+            "interval": {
+              "start": 0,
+              "end": 0,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": {
+                "plus_minus": 0.1
+              },
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": {
+              "plus_minus": 0.1
+            }
+          },
+          {
+            "id": "obs-b",
+            "interval": {
+              "start": 2,
+              "end": 2,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": {
+                "plus_minus": 0.2
+              },
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": {
+              "plus_minus": 0.2
+            }
+          },
+          {
+            "id": "obs-c",
+            "interval": {
+              "start": 4,
+              "end": 4,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": null,
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept_fractal_scale",
+      "status": "EXECUTED",
+      "executed_steps": 3,
+      "result_record_id": "4d6e394d-99fb-5f44-96c2-ab408de3bd6b",
+      "result_summary": {
+        "memberships": [
+          {
+            "id": "concept-child-a",
+            "parents": [
+              "concept-root"
+            ]
+          },
+          {
+            "id": "concept-child-b",
+            "parents": [
+              "concept-child-a",
+              "concept-root"
+            ]
+          },
+          {
+            "id": "concept-root",
+            "parents": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "event_period_territory_cloud",
+      "status": "EXECUTED",
+      "executed_steps": 4,
+      "result_record_id": "f6425f5a-b059-5731-9127-8f854d289ebb",
+      "result_summary": {
+        "axes": [
+          "domain",
+          "epistemic"
+        ],
+        "normalization": null,
+        "unit_preserved": true
+      }
+    },
+    {
+      "id": "table_units_science",
+      "status": "EXECUTED",
+      "executed_steps": 3,
+      "result_record_id": "4516331b-d4b9-5360-bebd-d1fd5e5111c0",
+      "result_summary": {
+        "count": 1,
+        "missing": 0,
+        "minimum": 0.5,
+        "maximum": 0.5,
+        "mean": 0.5,
+        "median": 0.5,
+        "stdev_sample": null,
+        "unit": "degree_Celsius"
+      }
+    },
+    {
+      "id": "method_prerequisite_operation_capitalization",
+      "status": "EXECUTED",
+      "executed_steps": 2,
+      "result_record_id": "e222f58c-ff4d-5196-ac6d-6572c36730ab",
+      "result_summary": {
+        "count": 3,
+        "missing": 0,
+        "minimum": 1.0,
+        "maximum": 3.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "stdev_sample": 1.0,
+        "unit": null
+      },
+      "capitalization_reused": true
+    },
+    {
+      "id": "graph_projection_comparison_reconstruction",
+      "status": "EXECUTED",
+      "executed_steps": 4,
+      "result_record_id": "7098f5c9-a7d1-5af9-80f9-2b0842ecb88a",
+      "result_summary": [
+        {
+          "source": "n1",
+          "target": "n2"
+        },
+        {
+          "source": "n2",
+          "target": "n3"
+        }
+      ]
+    }
+  ],
+  "persisted_candidate_exercises": [
+    {
+      "id": "persisted_world_events_timeline",
+      "input_count": 66,
+      "status": "EXECUTED",
+      "result": {
+        "ordered_by_reference_and_scale_count": 66,
+        "ordered_count": 66,
+        "unknown_time_count": 0,
+        "cross_scale_ordering": "not inferred",
+        "causality_inferred": false
+      }
+    },
+    {
+      "id": "persisted_event_to_period",
+      "event_id": "6fc50b04-8411-5b59-b3b4-fea7c6164ce7",
+      "period_id": "a650b6d6-38cc-58b2-827d-f217dcc4d6fa",
+      "status": "EXECUTED",
+      "result": {
+        "periods_count": 1,
+        "uncertainty_used_in_relation": false
+      }
+    },
+    {
+      "id": "persisted_period_timeline_projection",
+      "input_count": 363,
+      "status": "EXECUTED",
+      "result": {
+        "buckets_count": 6,
+        "invalid_intervals_count": 2,
+        "width": 1000000.0,
+        "reference": null,
+        "source_intervals_count": 363
+      }
+    },
+    {
+      "id": "persisted_multiscale_payload",
+      "input_id": "59de3846-25ce-5635-a393-079015e4f8b9",
+      "status": "EXECUTED",
+      "result": {
+        "status": "NATIVE_MULTISCALE_PAYLOAD_EXPOSED",
+        "structures_count": 1,
+        "navigation_blocked_reason": "persisted FractalStructure payload has levels but no explicit parent-child edge map"
+      }
+    },
+    {
+      "id": "persisted_tree34_registry",
+      "registry_tree_count": 34,
+      "status": "EXECUTED",
+      "result": {
+        "links_count": 1,
+        "unknown_tree_ids_count": 0,
+        "weights_added": false,
+        "categories_count": 0,
+        "registry": "shared persisted Tree34 taxonomy"
+      }
+    },
+    {
+      "id": "persisted_point_cloud_projection",
+      "input_count": 40,
+      "axes": [
+        {
+          "id": "pressure",
+          "kind": "numeric",
+          "field": "pressure",
+          "unit": null,
+          "dimension": null,
+          "reference_system": null
+        },
+        {
+          "id": "surface_pressure",
+          "kind": "numeric",
+          "field": "surface_pressure",
+          "unit": null,
+          "dimension": null,
+          "reference_system": null
+        },
+        {
+          "id": "temperature",
+          "kind": "numeric",
+          "field": "temperature",
+          "unit": null,
+          "dimension": null,
+          "reference_system": null
+        },
+        {
+          "id": "temperature_2m",
+          "kind": "numeric",
+          "field": "temperature_2m",
+          "unit": null,
+          "dimension": null,
+          "reference_system": null
+        }
+      ],
+      "status": "EXECUTED",
+      "result": {
+        "qualified_count": 40,
+        "axis_definitions_count": 4
+      }
+    }
+  ],
+  "candidate_kind_counts_before_run": {
+    "world_event": 66,
+    "world_period": 363,
+    "observation": 754,
+    "PointCloudRecord": 169,
+    "FractalStructure": 87,
+    "taxonomy_tree": 34
+  },
+  "synthetic_data_separate_from_persisted": true,
+  "smoke_summary": {
+    "registry_total": 434,
+    "expected_new": 120,
+    "registered_new": 120,
+    "executed": 120,
+    "errors": []
+  }
+}

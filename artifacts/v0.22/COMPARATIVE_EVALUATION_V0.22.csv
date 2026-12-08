@@ -1,0 +1,3 @@
+﻿configuration,same_objective_and_new_expression,plan_operations,experience_influenced_plan,compatible_experience_count,outcome,verified,elapsed_ms_observed,sympy_import_prewarmed,independence
+without_prior_experience,True,"['math.simplify', 'math.differentiate', 'math.verify_derivative']",False,0,success,True,157.543,True,"same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"
+with_compatible_prior_experience,True,"['math.simplify', 'math.differentiate', 'math.verify_derivative']",True,1,success,True,12.398,True,"same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"

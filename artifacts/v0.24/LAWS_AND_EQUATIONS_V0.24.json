@@ -1,0 +1,691 @@
+{
+  "mathematical_expressions": [
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "physics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "W = 169 m",
+      "formal_validation": false,
+      "id": "4ffcaafb-e50c-5cea-8ea8-f7d2281cca85",
+      "schema_version": "1.0",
+      "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+      "source_locator": "line:81:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "W",
+        "m"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "z = symbols ( 'x y z' ) >>> init_printing ( use_unicode = True )",
+      "formal_validation": false,
+      "id": "751dec07-7d3a-5e40-98c5-55163cfd7abb",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:10:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "True",
+        "init_printing",
+        "symbols",
+        "use_unicode",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = exp ( x * y * z ) >>> diff ( expr , x , y , y , z , z , z , z ) 3 2 ⎛ 3 3 3 2 2 2 ⎞ x⋅y⋅z x ⋅",
+      "formal_validation": false,
+      "id": "9687a325-a861-542a-9dd1-fde559ea00a4",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:28:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "diff",
+        "exp",
+        "expr",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "deriv = Derivative ( expr , x , y , y , z , 4 ) >>> deriv 7 ∂ ⎛ x⋅y⋅z⎞ ──────────⎝ℯ ⎠ 4 2 ∂z ∂y ∂x",
+      "formal_validation": false,
+      "id": "da478119-e5d9-5d73-b12e-d51a31e8dfc6",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:38:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Derivative",
+        "deriv",
+        "expr",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "b = symbols ( 'm n a b' ) >>> expr = ( a * x + b ) ** m >>> expr",
+      "formal_validation": false,
+      "id": "725a96bd-ea7a-56f1-ac14-84a368e79f7f",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:52:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "a",
+        "b",
+        "expr",
+        "m",
+        "n",
+        "symbols",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = integrate ( x ** x , x ) >>> print ( expr ) Integral(x**x, x) >>> expr ⌠ ⎮ x ⎮ x dx ⌡",
+      "formal_validation": false,
+      "id": "30b3e092-20d3-54e7-83c9-1110deaa553d",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:85:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Integral",
+        "dx",
+        "expr",
+        "integrate",
+        "print",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = Integral ( log ( x ) ** 2 , x ) >>> expr ⌠ ⎮ 2 ⎮ log (x) dx ⌡ >>> expr",
+      "formal_validation": false,
+      "id": "f10780de-64f7-56df-8a68-51a49205ec99",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:89:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Integral",
+        "dx",
+        "expr",
+        "log",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "integ = Integral ( sin ( x ** 2 ), x ) >>> integ ⌠ ⎮ ⎛ 2⎞ ⎮ sin⎝x ⎠ dx ⌡ >>> integ",
+      "formal_validation": false,
+      "id": "1f0997be-9c27-5067-b17a-4cff3819efe9",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:100:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Integral",
+        "dx",
+        "integ",
+        "sin",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "integ = Integral ( x ** y * exp ( - x ), ( x , 0 , oo )) >>> integ ∞ ⌠ ⎮ y -x ⎮ x ⋅ℯ dx ⌡ 0 >>> integ",
+      "formal_validation": false,
+      "id": "97a37177-8eb1-5e6d-8bcf-2d063146fe43",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:102:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Integral",
+        "dx",
+        "exp",
+        "integ",
+        "oo",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "x = Symbol ( 'x' ) >>> integral = Integral ( sqrt ( 2 ) * x , ( x , 0 , 1 )) >>> integral 1 ⌠ ⎮ √2⋅x dx ⌡ 0 >>> integral",
+      "formal_validation": false,
+      "id": "d3afbcb0-77d2-580d-85ab-cdc236dc0889",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:116:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Integral",
+        "Symbol",
+        "dx",
+        "integral",
+        "sqrt",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = x ** 2 / exp ( x ) >>> expr",
+      "formal_validation": false,
+      "id": "17fdc131-6dca-5729-809e-4e1ac6d9a1b3",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:146:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "exp",
+        "expr",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = Limit (( cos ( x ) - 1 ) / x , x , 0 ) >>> expr ⎛cos(x) - 1⎞ lim ⎜──────────⎟ x─→0⁺⎝ x ⎠ >>> expr",
+      "formal_validation": false,
+      "id": "7449b2e6-df3c-5e78-86ad-33527f0f04d9",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:150:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Limit",
+        "cos",
+        "expr",
+        "lim",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "x = x_0\\) terms of order \\(x^n\\) , use f(x)",
+      "formal_validation": false,
+      "id": "45b76ae2-8e63-551e-87a2-6d49f10f31d0",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:168:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "f",
+        "n",
+        "of",
+        "order",
+        "terms",
+        "use",
+        "x",
+        "x_0"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "x0=0 and n=6 will be used",
+      "formal_validation": false,
+      "id": "e3da6232-d64c-5be8-83f4-4793dbbf5c6f",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:169:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "and",
+        "be",
+        "n",
+        "used",
+        "will",
+        "x0"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "expr = exp ( sin ( x )) >>> expr",
+      "formal_validation": false,
+      "id": "7d99454a-4684-5e0d-b286-055b0148caf5",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:171:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "exp",
+        "expr",
+        "sin",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "x0 = 6 ) 2 3 4 5 (x - 6) (x - 6) (x - 6) (x - 6) ⎛ 6 ⎞ -5 + ────────",
+      "formal_validation": false,
+      "id": "c6bf6b68-a43b-5d69-b858-06c628c6f2cc",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:187:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "x",
+        "x0"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "g = symbols ( 'f g' , cls = Function ) >>> differentiate_finite ( f ( x ) * g ( x )) -f(x - 1/2)⋅g(x - 1/2) + f(x + 1/2)⋅g(x",
+      "formal_validation": false,
+      "id": "f7fac9ea-476c-5875-96e3-145c7d942e07",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:203:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Function",
+        "cls",
+        "differentiate_finite",
+        "f",
+        "g",
+        "symbols",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "f = Function ( 'f' ) >>> dfdx = f ( x )",
+      "formal_validation": false,
+      "id": "913a2119-02ee-57e4-876c-1eac98f8e5c5",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:208:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Function",
+        "dfdx",
+        "f",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "f = Function ( 'f' ) >>> d2fdx2 = f ( x )",
+      "formal_validation": false,
+      "id": "3d29b02a-d863-5695-8798-e143adcb9ba3",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:215:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Function",
+        "d2fdx2",
+        "f",
+        "x"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "h = Symbol ( 'h' ) >>> d2fdx2",
+      "formal_validation": false,
+      "id": "ea928e98-82eb-58c5-903c-01abc15aae1b",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:215:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Symbol",
+        "d2fdx2",
+        "h"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "mathematics",
+      "epistemic_status": "asserted_in_source",
+      "expression": "x_list = [ - 3 , 1 , 2 ] >>> y_list = symbols ( 'a b c' ) >>> apply_finite_diff ( 1 , x_list , y_list , 0 ) 3⋅a b 2⋅c - ─── -",
+      "formal_validation": false,
+      "id": "d4e649ad-91c8-5107-b2fc-2cec6bad4b01",
+      "schema_version": "1.0",
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "source_locator": "line:229:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "a",
+        "apply_finite_diff",
+        "b",
+        "c",
+        "symbols",
+        "x_list",
+        "y_list"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "asserted_in_source",
+      "expression": "graph = None ) Â¶",
+      "formal_validation": false,
+      "id": "c1aef52b-da59-5422-a12c-360585f4af7d",
+      "schema_version": "1.0",
+      "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "source_locator": "line:21:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "None",
+        "graph"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "asserted_in_source",
+      "expression": "topological_sorter = TopologicalSorter () # Add nodes to 'topological_sorter'",
+      "formal_validation": false,
+      "id": "7b0b78d9-0271-5620-b1cb-07fb89d03a6c",
+      "schema_version": "1.0",
+      "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "source_locator": "line:70:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "Add",
+        "TopologicalSorter",
+        "nodes",
+        "to",
+        "topological_sorter"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "asserted_in_source",
+      "expression": "node = finalized_tasks_queue",
+      "formal_validation": false,
+      "id": "c5f00572-9f63-54e4-9b4d-77eb37d09b27",
+      "schema_version": "1.0",
+      "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "source_locator": "line:70:equation",
+      "syntax_tree": {
+        "left": {
+          "name": "node",
+          "type": "variable"
+        },
+        "parser": "restricted_python_ast_no_evaluation",
+        "right": {
+          "name": "finalized_tasks_queue",
+          "type": "variable"
+        },
+        "type": "equation"
+      },
+      "variables": [
+        "finalized_tasks_queue",
+        "node"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "asserted_in_source",
+      "expression": "node_group = self",
+      "formal_validation": false,
+      "id": "633f8a50-3d8f-5f62-b6fa-4adada57027e",
+      "schema_version": "1.0",
+      "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "source_locator": "line:134:equation",
+      "syntax_tree": {
+        "left": {
+          "name": "node_group",
+          "type": "variable"
+        },
+        "parser": "restricted_python_ast_no_evaluation",
+        "right": {
+          "name": "self",
+          "type": "variable"
+        },
+        "type": "equation"
+      },
+      "variables": [
+        "node_group",
+        "self"
+      ]
+    },
+    {
+      "assumptions": [],
+      "context": {
+        "symbolic_execution": false,
+        "units_extracted": false
+      },
+      "domain": "computer_science",
+      "epistemic_status": "asserted_in_source",
+      "expression": "ts = TopologicalSorter () >>> ts",
+      "formal_validation": false,
+      "id": "d0c8daab-110d-5999-a94e-205225818175",
+      "schema_version": "1.0",
+      "source_id": "c2ccd841-6b03-56ee-8d9a-1214f6a0af66",
+      "source_locator": "line:139:equation",
+      "syntax_tree": {
+        "reason": "outside restricted arithmetic grammar",
+        "type": "unparsed_expression"
+      },
+      "variables": [
+        "TopologicalSorter",
+        "ts"
+      ]
+    }
+  ],
+  "new_source_expression_count": 26,
+  "limitation": "No structured equation was confirmed from the new campaign in the reported graph traversal."
+}

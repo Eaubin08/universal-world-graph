@@ -1,0 +1,66 @@
+{
+  "status": "HISTORICAL_CANDIDATE_COMPOSITIONS",
+  "examples": [
+    {
+      "composition_id": "255e0239-c82c-5ebf-b0c4-e8126b4b5e74",
+      "label": "Candidate composition: University Physics Volume 1, Fluids, Density, and Pressure",
+      "domain": "physics",
+      "epistemic_status": "candidate",
+      "content": "The atoms or molecules in a solid are in close proximity to each other, and there is a significant force between these molecules. Under some cases, the source marks this relation as modal (can): the force between molecules — causes → the molecules to organize into a lattice as shown in Figure 14. The source proposes a causal link from Even a large force to only small displacements in the atoms or molecules of the lattice, and the solid maintains its shape. Density is a important characteristic of substances. The average density of a substance or object is defined as its mass per unit volume. The source relates an increase in The density of water to decreasing temperature, reaching a maximum at 4. A solid iron bar is a example of a homogeneous substance. A chunk of Swiss cheese is a example of a heterogeneous material containing both the solid cheese and gas-filled voids. Density is a dimensional property; therefore, when comparing the densities of two substances, the units must be taken into consideration. Specific gravity is defined as the ratio of the density of the material to the density of water at 4. Specific gravity is a particularly useful quantity with regard to buoyancy, which we will discuss later in this chapter. To define the pressure at a specific point, the pressure is defined as the force dF exerted by a fluid over an infinitesimal element of area dA containing the point, resulting in p = d F d A p = d F d A. Note that although force is a vector, pressure is a scalar. Pressure is a scalar quantity because it is defined to be proportional to the magnitude of the force acting perpendicular to the surface area. The area of the dam is a = 80. A static fluid is a fluid that is not in motion. The source records the relation As discussed, pressure in a fluid ne",
+      "proposition_ids": [
+        "9e1ffc37-8397-586c-aa41-98e72c85b12f",
+        "ee936c3e-7167-580e-9710-ca54bbb84266",
+        "1de534f3-758e-5a0f-8890-2a253ab1e7c9",
+        "a113ee1e-6bb4-5c2d-a20d-869c0e46deb0",
+        "97c0606e-a055-5a06-a26f-cd45fa4981e3",
+        "de7c045b-8051-5686-a629-da16ef7ca8cf",
+        "4ce86ab3-4081-57fc-b52d-2c1758c48768",
+        "35f48f58-abcf-5221-833b-9b5f9a3ac7ed",
+        "f7834c6e-a76f-551a-978f-06b54b35a05f",
+        "24a86f91-c601-5bc7-aa6e-db07a0983860",
+        "6d666dd5-c4e3-58f6-a722-584669d4f2d1",
+        "220885d5-f284-5cc1-b1d8-aaaec3c85480",
+        "862a6482-da75-5c12-b1f4-07ec98ac2d33",
+        "9b66bfb7-d730-5773-89c7-5e1bf2e074ee",
+        "5c4eacfc-08a4-5ae1-b547-463d38599fc8",
+        "297445d2-04fb-5339-ae8d-6c9cd49c1d8e",
+        "d6327610-dfdb-56fc-a843-df0c6b8e374b",
+        "444365af-015e-548b-bed2-4df1200f2468"
+      ],
+      "conditions": [
+        "some cases"
+      ],
+      "source_ids": [
+        "7db1f1c3-5f57-5db7-ba92-15e587609ee6"
+      ]
+    }
+  ],
+  "current_runtime_method_plan": {
+    "status": "executed_and_checked",
+    "steps": [
+      {
+        "step": 0,
+        "operation": "math.simplify",
+        "status": "executed_and_result_checked",
+        "execution_id": "53e106e6-de09-51d3-ac20-c0b5452fd1b5",
+        "result": {
+          "expression": "2*x",
+          "result": "2*x",
+          "verified": true
+        }
+      },
+      {
+        "step": 1,
+        "operation": "math.differentiate",
+        "status": "executed_and_result_checked",
+        "execution_id": "b867dc3b-1657-5090-9207-1b57b37ba0cb",
+        "result": {
+          "expression": "2*x",
+          "variable": "x",
+          "result": "2",
+          "verified": true
+        }
+      }
+    ]
+  }
+}

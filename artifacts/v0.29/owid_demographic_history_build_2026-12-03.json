@@ -1,0 +1,117 @@
+{
+  "status": "COMPLETED_IN_SCOPE",
+  "campaign_id": "v029-owid-demographic-history-20261203",
+  "source_id": "2fb6dd68-8960-58b2-baac-dce8ca279b42",
+  "source_uri": "https://ourworldindata.org/population-growth-over-time",
+  "source_license": "CC BY 4.0 for OWID content; third-party datasets separately licensed",
+  "acquisition": {
+    "status": "COMPLETED_IN_SCOPE",
+    "campaign_id": "v029-owid-demographic-history-20261203",
+    "processed_count": 1,
+    "results": [
+      {
+        "job_id": "71800554-49b6-5d79-8096-d794018fc9c8",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "2fb6dd68-8960-58b2-baac-dce8ca279b42",
+        "summary_id": "6f5d83cf-a908-5bd0-b2f4-72b4be681341",
+        "proposition_count": 17,
+        "assertion_count": 25,
+        "knowledge_record_count": 36,
+        "characters_processed": 8007,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      }
+    ],
+    "remaining_counts": {
+      "COMPLETED_IN_SCOPE": 1
+    },
+    "source_body_persisted": false
+  },
+  "reconciliation": {
+    "campaign_id": "v029-owid-demographic-history-20261203",
+    "status": "COMPLETED_IN_SCOPE",
+    "reconciled": [
+      {
+        "job_id": "71800554-49b6-5d79-8096-d794018fc9c8",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "2fb6dd68-8960-58b2-baac-dce8ca279b42",
+        "summary_count": 2,
+        "proposition_count": 17,
+        "assertion_count": 25,
+        "knowledge_record_count": 36,
+        "characters_processed": 8007,
+        "characters_available": 8007
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 1
+    }
+  },
+  "proposition_count": 17,
+  "g2_candidate_count": 17,
+  "g3_id": "601a4d15-a821-54e3-8452-18a01711e609",
+  "typed_representation_id": "0ee99bf7-253c-5a64-880b-8642acfd040d",
+  "typed_components": {
+    "entities_and_relations": 17,
+    "quantities": 3,
+    "units": 0,
+    "equations": 0,
+    "conditions": 0,
+    "temporal_mentions": 0,
+    "spatial_mentions": 0,
+    "operations": 1,
+    "states": 0,
+    "transformations": 0,
+    "methods": 1,
+    "exceptions": 0
+  },
+  "composition_id": "bd25c451-0eef-5477-8553-1b96e5dc15d3",
+  "summary_id": "6f5d83cf-a908-5bd0-b2f4-72b4be681341",
+  "summary_claim_count": 1,
+  "temporal_events": [
+    {
+      "id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "title": "World population estimated at around one billion around 1800",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "start": "1800",
+      "uncertainty_model": "unquantified",
+      "assertion_kind": "observation",
+      "related_record_ids": []
+    },
+    {
+      "id": "859c8f6d-f93f-59d6-aaa4-da41d7f54285",
+      "title": "Global population growth-rate peak reported for 1963",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "start": "1963",
+      "uncertainty_model": "unquantified",
+      "assertion_kind": "observation",
+      "related_record_ids": []
+    },
+    {
+      "id": "81e4b16d-c268-59ef-bfcd-12a745070298",
+      "title": "World population estimated at eight billion in 2022",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "start": "2022",
+      "uncertainty_model": "unquantified",
+      "assertion_kind": "observation",
+      "related_record_ids": []
+    },
+    {
+      "id": "c334fa76-9ed0-5fd6-a23a-b5bc4eda989f",
+      "title": "UN medium-variant projection in OWID source: world population reaches about nine billion around 2037",
+      "frame_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+      "start": "2037",
+      "uncertainty_model": "unquantified",
+      "assertion_kind": "projection",
+      "related_record_ids": []
+    }
+  ],
+  "source_text_persisted": false,
+  "third_party_data_copied": false,
+  "future_projection_promoted_to_observation": false,
+  "limitations": [
+    "OWID article claims are attributed to authors and cited underlying datasets; chart and data reuse terms are kept separate.",
+    "Demographic estimates and projected years retain source timing and uncertainty caveats; no new uncertainty margin was invented.",
+    "The article's approximate narrative and graphic date variants are not forced into one exact date."
+  ]
+}

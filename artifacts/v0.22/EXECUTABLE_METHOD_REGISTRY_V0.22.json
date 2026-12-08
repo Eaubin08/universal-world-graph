@@ -1,0 +1,189 @@
+{
+  "status": "EXERCISED",
+  "operations": {
+    "problem.classify": {
+      "inputs": [
+        "problem_id"
+      ],
+      "outputs": [
+        "problem_context"
+      ],
+      "preconditions": "Load and classify a persisted problem record",
+      "family": "cognitive",
+      "execution": "registered_v0.22_adapter"
+    },
+    "memory.retrieve_for_problem": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Retrieve relevant UWG graph memory from a classified problem",
+      "family": "memory",
+      "execution": "registered_v0.22_adapter"
+    },
+    "memory.fractal_context": {
+      "inputs": [
+        "problem_context"
+      ],
+      "outputs": [
+        "memory_context"
+      ],
+      "preconditions": "Traverse UWG fractal memory for a scale or context expansion",
+      "family": "memory",
+      "execution": "registered_v0.22_adapter"
+    },
+    "problem.reconstruct": {
+      "inputs": [
+        "problem_context",
+        "memory_context"
+      ],
+      "outputs": [
+        "reconstruction"
+      ],
+      "preconditions": "Reconstruct a persisted cognitive problem using activated graph memory",
+      "family": "cognitive",
+      "execution": "registered_v0.22_adapter"
+    },
+    "problem.verify": {
+      "inputs": [
+        "problem_context",
+        "reconstruction"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Check source identity, antecedent scope and safe abstention; not scientific truth",
+      "family": "verification",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.simplify": {
+      "inputs": [
+        "expression"
+      ],
+      "outputs": [
+        "simplified_expression"
+      ],
+      "preconditions": "Simplify a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.differentiate": {
+      "inputs": [
+        "simplified_expression|expression",
+        "variable"
+      ],
+      "outputs": [
+        "derivative"
+      ],
+      "preconditions": "Differentiate a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.integrate": {
+      "inputs": [
+        "expression",
+        "variable"
+      ],
+      "outputs": [
+        "integral"
+      ],
+      "preconditions": "Integrate a safe symbolic expression using the native method executor",
+      "family": "mathematics",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.substitute": {
+      "inputs": [
+        "expression",
+        "substitutions"
+      ],
+      "outputs": [
+        "substituted_expression"
+      ],
+      "preconditions": "Substitute safe symbolic values in a supported expression",
+      "family": "mathematics",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.solve": {
+      "inputs": [
+        "expression",
+        "variable"
+      ],
+      "outputs": [
+        "solutions"
+      ],
+      "preconditions": "Solve a single-variable symbolic expression interpreted as equal to zero",
+      "family": "mathematics",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.verify_derivative": {
+      "inputs": [
+        "simplified_expression|expression",
+        "variable",
+        "derivative"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Independently compare a candidate derivative against SymPy differentiation",
+      "family": "verification",
+      "execution": "registered_v0.22_adapter"
+    },
+    "math.verify_integral": {
+      "inputs": [
+        "expression",
+        "variable",
+        "integral"
+      ],
+      "outputs": [
+        "verification"
+      ],
+      "preconditions": "Verify a candidate antiderivative by differentiating it",
+      "family": "verification",
+      "execution": "registered_v0.22_adapter"
+    },
+    "units.convert": {
+      "inputs": [
+        "value",
+        "from_unit",
+        "to_unit"
+      ],
+      "outputs": [
+        "converted_quantity"
+      ],
+      "preconditions": "Convert compatible units with the existing Pint-backed executor",
+      "family": "physical",
+      "execution": "registered_v0.22_adapter"
+    },
+    "geometry.distance": {
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "outputs": [
+        "distance"
+      ],
+      "preconditions": "Compute Euclidean distance for compatible coordinate vectors",
+      "family": "geometry",
+      "execution": "registered_v0.22_adapter"
+    },
+    "statistics.describe": {
+      "inputs": [
+        "values"
+      ],
+      "outputs": [
+        "statistics"
+      ],
+      "preconditions": "Describe a finite numeric sample using the existing native executor",
+      "family": "statistics",
+      "execution": "registered_v0.22_adapter"
+    }
+  },
+  "native_method_count_historical": 1,
+  "notes": [
+    "Registered operations are native allowlisted adapters or existing method.execute operations.",
+    "A method record is not an executable method unless it has an executable adapter.",
+    "Acquired text is never evaluated as code."
+  ]
+}

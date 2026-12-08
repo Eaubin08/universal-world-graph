@@ -1,0 +1,4442 @@
+{
+  "biology_ecology_supplement": {
+    "campaign_id": "v029-biology-ecology-supplement-20261203",
+    "result_file": "artifacts\\v0.29\\domain_acquisition_biology_ecology_2026-12-03.json",
+    "science_truth_promotion": false,
+    "source_count": 2,
+    "source_text_persistence": false,
+    "status": "COMPLETED_IN_SCOPE"
+  },
+  "biology_ecology_supplement_dependency_enabled": {
+    "campaign_id": "v029-biology-ecology-supplement-dependency-enabled-20261203",
+    "result_file": "artifacts\\v0.29\\domain_acquisition_biology_ecology_dependency_enabled_2026-12-03.json",
+    "science_truth_promotion": false,
+    "source_count": 2,
+    "source_text_persistence": false,
+    "status": "COMPLETED_IN_SCOPE"
+  },
+  "campaign": "third construction pass",
+  "cross_domain_openstax_build": {
+    "campaign_id": "v029-cross-domain-openstax-build-20261203",
+    "character_count_basis": "sum of the four current persisted scientific_acquisition_job records",
+    "characters_processed": 129847,
+    "domains": [
+      "biology",
+      "biology_and_chemistry",
+      "mathematics",
+      "world_history"
+    ],
+    "license": "CC BY-NC-SA 4.0; noncommercial only",
+    "next_resume": "Continue broader scientific and world-history acquisitions; link dated assertions and deepen units, equations and G3.",
+    "result_file": "artifacts\\v0.29\\cross_domain_openstax_build_2026-12-03.json",
+    "source_text_persisted": false,
+    "sources": [
+      {
+        "composition_id": "a566d632-7b42-5115-8816-a0c79bb91e08",
+        "domain": "biology",
+        "g2_candidate_count": 211,
+        "g3_id": "64293597-d716-5f63-a6ae-8f3083958339",
+        "g3_state_count": 0,
+        "g3_transformation_count": 0,
+        "job_id": "dbd3e15f-23a7-5eff-bf5e-c104c0c3c697",
+        "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+        "native_summary_claims": 24,
+        "native_summary_id": "64e55990-e6da-5710-b4e3-046cf6c5fecb",
+        "proposition_count": 211,
+        "representation_components": {
+          "conditions": 6,
+          "entities_and_relations": 211,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 6,
+          "operations": 8,
+          "quantities": 2,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "representation_id": "e34acfdf-9d15-57bb-81d3-f07bc8457200",
+        "scientific_truth_promoted": false,
+        "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+        "source_text_persisted": false,
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Biology 2e, Understanding Evolution",
+        "uri": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      },
+      {
+        "composition_id": "8886024f-e1ce-599d-87e6-60063a64d9d4",
+        "domain": "world_history",
+        "g2_candidate_count": 157,
+        "g3_id": "5c39d1fa-e05e-53c4-b497-39c7ad8c8eff",
+        "g3_state_count": 0,
+        "g3_transformation_count": 0,
+        "job_id": "84e0feab-c98b-5c4a-82d8-b65fcd10d1a0",
+        "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+        "native_summary_claims": 4,
+        "native_summary_id": "b7364abb-c0f7-52b2-bc3a-ec45631ab3a3",
+        "proposition_count": 157,
+        "representation_components": {
+          "conditions": 1,
+          "entities_and_relations": 157,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 2,
+          "quantities": 3,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "representation_id": "0703a9a9-efd6-5fe8-8802-b07dc8c28f36",
+        "scientific_truth_promoted": false,
+        "source_id": "5d0e16ce-f022-541a-b4b1-2a4110086014",
+        "source_text_persisted": false,
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "World History Volume 1, The Neolithic Revolution",
+        "uri": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution"
+      },
+      {
+        "composition_id": "3dc47fa6-9f6e-55cc-aace-117f01c935ae",
+        "domain": "mathematics",
+        "g2_candidate_count": 164,
+        "g3_id": "ac89e3ee-00a8-5c5d-8c57-fe16f71422ce",
+        "g3_state_count": 0,
+        "g3_transformation_count": 0,
+        "job_id": "5f89a925-8391-5f53-81db-2243beca0113",
+        "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+        "native_summary_claims": 28,
+        "native_summary_id": "f1efd879-28d8-5ebc-ae8f-33f2f95d53cc",
+        "proposition_count": 164,
+        "representation_components": {
+          "conditions": 7,
+          "entities_and_relations": 164,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 1,
+          "operations": 1,
+          "quantities": 30,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "representation_id": "47c021e4-ab83-51b9-85ee-a67054aefeaf",
+        "scientific_truth_promoted": false,
+        "source_id": "36bb47eb-1df0-52d2-a673-12f9670337d1",
+        "source_text_persisted": false,
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Algebra and Trigonometry 2e, Real Numbers",
+        "uri": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-1-real-numbers-algebra-essentials"
+      },
+      {
+        "composition_id": "f4fc0c87-679f-5754-9c1f-40254aec3eea",
+        "domain": "biology_and_chemistry",
+        "g2_candidate_count": 319,
+        "g3_id": "5cf818de-27a4-5e19-b782-54bd5cf23360",
+        "g3_state_count": 0,
+        "g3_transformation_count": 0,
+        "job_id": "77448936-b705-5842-997f-9dbddaaf1aa6",
+        "license": "CC BY-NC-SA 4.0; noncommercial only; attributed; adaptations share alike",
+        "native_summary_claims": 55,
+        "native_summary_id": "7e22f9f4-3bd1-564e-a8e1-1d8f962bff21",
+        "proposition_count": 319,
+        "representation_components": {
+          "conditions": 10,
+          "entities_and_relations": 319,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 1,
+          "operations": 2,
+          "quantities": 31,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "representation_id": "bbb09399-f729-5c6f-a977-5bb13abad28a",
+        "scientific_truth_promoted": false,
+        "source_id": "3a7a95f6-90ce-55e4-97f6-0c368739ada5",
+        "source_text_persisted": false,
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Biology 2e, Atoms, Isotopes, Ions, and Molecules",
+        "uri": "https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks"
+      }
+    ],
+    "status": "COMPLETED_IN_SCOPE"
+  },
+  "current_candidate_changes": {
+    "construction_status": "Six Anti-Ouroboros executor operations and standing caller policy integration implemented; scientific acquisition/comprehension/reprise exercised with non-empty authorized sources; canonical memory consumers and restart recall exercised. Lots 15-18 remain PARTIAL pending further convergence, acquisition breadth/independent scientific assessment and exact reconstruction sweep.",
+    "focused_validation": "107 passed across 11 focused suites; final global regression 226 passed, 1 skipped, 0 failed; evidence artifacts/v0.29/pytest-final.xml.",
+    "global_regression": "226 passed, 1 skipped, 0 failed (2026-12-03 final regression after construction); compile and focused execution gates passed.",
+    "modules": [
+      "worldgraph/cli.py",
+      "worldgraph/contracts.py",
+      "worldgraph/dynamic_exploration.py",
+      "worldgraph/memory_activation.py",
+      "worldgraph/method_engine.py",
+      "worldgraph/native_memory.py",
+      "worldgraph/public_api.py",
+      "worldgraph/scientific_campaign.py",
+      "worldgraph/vertical_cognition.py",
+      "scripts/run_v029_uwg_historical_convergence.py",
+      "worldgraph/exploration.py",
+      "worldgraph/ordered_meaning_flow.py",
+      "docs/ARCHITECTURE.md"
+    ],
+    "syntax_validation": "Changed runtime modules imported and executed by focused functional campaigns; full suite passed.",
+    "targeted_validation": "Historical convergence campaign completed; four focused vertical/G3/hydrology tests pass. LOT15 Anti-Ouroboros reroute persistence test and LOT16 historical-summary answer-composer test pass (2 focused tests).",
+    "tests": [
+      "tests/test_v029_historical_flow_adapter.py",
+      "tests/test_dynamic_exploration_v012.py",
+      "tests/test_v028_native_closure.py"
+    ]
+  },
+  "current_candidate_snapshot": {
+    "construction_status": "IMPLEMENTED",
+    "database_integrity": "ok",
+    "freeze": "HOLD",
+    "next_action": "Continue remaining acquisitions and explicit cross-domain/G3 construction; current LOTS A-R remain open where marked PARTIAL.",
+    "node_count": 137781,
+    "regression": {
+      "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=artifacts/v0.29/pytest-final.xml",
+      "errors": 0,
+      "failed": 0,
+      "passed": 233,
+      "skipped": 1,
+      "status": "TESTED_PASS",
+      "tests": 234,
+      "xml_path": "artifacts\\v0.29\\pytest-final.xml",
+      "xml_sha256": "7d95b215044d562c9fc32debe2cd7fb4dd1793d0b968a8ea5097c8bfc9540064"
+    },
+    "relation_count": 93459,
+    "release": "HOLD",
+    "remaining_lots_status": "NOT_IMPLEMENTED",
+    "updated_at": "2026-12-08T09:44:14.881567+00:00"
+  },
+  "current_open_data_build": {
+    "campaigns": [
+      "v029-lot-a-r-open-data-20261208",
+      "v029-civilization-entity-claims-20261208"
+    ],
+    "civilization_assertions": 742,
+    "epistemic_status": "FACT_REFERENCE_ONLY preserved; typed outputs remain source-attributed candidates",
+    "jobs": 26,
+    "next_action": "Build sourced periods, cultures, technologies and transformations; connect timeline, quantitative and Tree34 operations without implying aggregator assertions are historical validation.",
+    "pbdb_geological_age_period_candidates": 72,
+    "provider_interpreter_counts": {
+      "edges": 626,
+      "origins": 374,
+      "records": 4470,
+      "semantic_text_segments": 240
+    },
+    "result_files": [
+      "artifacts/v0.29/lot_a_r_open_data_build_2026-12-08.json",
+      "artifacts/v0.29/civilization_claims_build_2026-12-08.json",
+      "artifacts/v0.29/pbdb_geological_periods_2026-12-08.json",
+      "artifacts/v0.29/tree34_civilization_memberships_2026-12-08.json"
+    ],
+    "sources": 26,
+    "status": "IMPLEMENTED_PARTIAL",
+    "tree34_candidate_memberships": 15
+  },
+  "current_scientific_historical_pass": {
+    "metrics": {
+      "candidate": "UWG V0.29 shared SQLite candidate",
+      "cross_domain_openstax": {
+        "candidate_propositions": 851,
+        "characters_processed": 129847,
+        "license": "CC BY-NC-SA 4.0; noncommercial use only; attribution and ShareAlike retained",
+        "source_count": 4
+      },
+      "database": {
+        "file_bytes": 1425854464,
+        "integrity_check": "ok",
+        "node_count": 137781,
+        "node_count_by_kind": {
+          "ARDState": 19,
+          "ARSRepresentation": 19,
+          "CollectiveSignal": 32,
+          "ContinuumContext": 116,
+          "ContinuumTransition": 58,
+          "FractalStructure": 69,
+          "LearnedLinguisticStructure": 12437,
+          "MemoryRepresentation": 102,
+          "NativeProcedureBundleV029": 4,
+          "NativeProcedureReplayV029": 4,
+          "OrderedMeaningFlow": 3,
+          "PathMemoryRecord": 110,
+          "PointCloudComparisonV029": 1,
+          "PointCloudRecord": 169,
+          "SymbolInterpretation": 192,
+          "SymbolRecord": 194,
+          "WorldTransformationCandidate": 7,
+          "adaptive_acquisition": 1,
+          "anti_ouroboros_finding": 2,
+          "assertion": 5048,
+          "canonical_structure": 8,
+          "cognitive_method_experience": 385,
+          "cognitive_method_step_execution": 2124,
+          "cognitive_problem": 8,
+          "cognitive_reconstruction_problem": 102,
+          "concept": 7287,
+          "concept_characterization_candidate": 55,
+          "contextual_reference_resolution": 32,
+          "doctrine_source_reference": 42,
+          "dynamic_method_composition": 374,
+          "dynamic_path_candidate": 977,
+          "entity": 11062,
+          "etymological_knowledge": 2,
+          "evidence": 20240,
+          "explanatory_model": 14,
+          "explanatory_path_candidate": 31,
+          "explanatory_path_experience": 31,
+          "explanatory_problem": 2,
+          "exploration": 66,
+          "exploration_dimension": 30,
+          "exploration_outcome": 103,
+          "exploration_path": 2468,
+          "exploration_step": 2138,
+          "grounded_answer": 1,
+          "historical_assertion_correction": 1,
+          "independence_assessment": 856,
+          "knowledge": 1061,
+          "knowledge_composition": 27,
+          "knowledge_gap": 179,
+          "knowledge_summary": 135,
+          "knowledge_transformation": 1,
+          "linguistic_analysis": 55,
+          "linguistic_frame": 26643,
+          "math_expression_segment": 6,
+          "math_segment_result": 5,
+          "mathematical_expression": 343,
+          "memory_payload_canonical_v027": 6015,
+          "memory_payload_reference_v027": 25817,
+          "method": 478,
+          "method_composition_execution": 385,
+          "method_execution": 27,
+          "method_experience": 20,
+          "method_plan_execution": 1,
+          "method_procedure_generalization": 1,
+          "method_trajectory": 386,
+          "native_answer_candidate": 30,
+          "native_explanation_candidate": 2,
+          "observation": 474,
+          "origin": 378,
+          "path": 246,
+          "phenomenon": 108,
+          "phenomenon_structure_candidate": 69,
+          "physical_quantity": 1,
+          "provenance": 234,
+          "scientific_acquisition_campaign": 13,
+          "scientific_acquisition_job": 85,
+          "semantic_knowledge_candidate": 2996,
+          "semantic_proposition": 3798,
+          "semantic_relation_structure_candidate": 20,
+          "semantic_repetition_audit": 60,
+          "source": 155,
+          "source_capability": 19,
+          "source_interpretation": 42,
+          "structural_summary_candidate": 8,
+          "structure_transformation": 1,
+          "taxonomy_category": 8,
+          "taxonomy_registry": 1,
+          "taxonomy_registry_variant": 2,
+          "taxonomy_tree": 34,
+          "taxonomy_tree_variant_entry": 34,
+          "temporal_frame": 8,
+          "typed_world_representation": 25,
+          "v023_campaign_evidence": 1,
+          "world_event": 58,
+          "world_period": 255,
+          "world_state": 5
+        },
+        "path": "artifacts\\v0.29\\uwg_v029_candidate.sqlite3",
+        "payload_bytes": 1068278042,
+        "relation_count": 93459,
+        "relation_predicate_counts": {
+          "<": 1,
+          "=": 15,
+          "ABLE": 12,
+          "ABOUND_WITH": 1,
+          "ABSORB": 4,
+          "ABUNDANCE": 2,
+          "ACADEMY": 1,
+          "ACCEPT": 2,
+          "ACCEPT_BY": 1,
+          "ACCEPT_FOR": 1,
+          "ACCESS": 1,
+          "ACCESS_IN": 1,
+          "ACCESS_VIA": 1,
+          "ACCOMPLISH": 1,
+          "ACCOUNT_FOR": 3,
+          "ACCUMULATE": 1,
+          "ACCUSTOM_TO": 1,
+          "ACHIEVE": 1,
+          "ACQUIRE": 2,
+          "ACTIVITY": 2,
+          "ACTS_ON": 1,
+          "ACT_IN": 1,
+          "ACT_LIKE": 1,
+          "ADAPT": 4,
+          "ADAPT_TO": 1,
+          "ADD": 9,
+          "ADDRESS": 1,
+          "ADHERE_TO": 1,
+          "ADOPT": 6,
+          "ADOPT_ACROSS": 1,
+          "ADOPT_BY": 1,
+          "ADVANCE": 1,
+          "AFFECT": 12,
+          "AFFECT_BY": 7,
+          "AFFORD": 1,
+          "ALL": 1,
+          "ALLEVIATE": 1,
+          "ALLOW": 4,
+          "ALLOW_FOR": 6,
+          "ALLOW_IN": 1,
+          "ALSO": 2,
+          "ALTER": 1,
+          "ALTHOUGH": 1,
+          "AMASS": 1,
+          "AMMONIER": 1,
+          "AMPLIFY": 1,
+          "ANALYZE": 2,
+          "ANALYZED": 1,
+          "ANSWER": 1,
+          "ANSWER_BY": 1,
+          "APPEAL_TO": 1,
+          "APPEAR": 1,
+          "APPEARS_IN_SUMMARY": 89,
+          "APPEAR_IN": 5,
+          "APPLY": 2,
+          "APPLY_OVER": 1,
+          "APPLY_TO": 3,
+          "APPROACH": 3,
+          "APPROVE": 2,
+          "ARGUE_IN": 1,
+          "ARISE": 1,
+          "ARISE_BY": 1,
+          "ARISE_IN": 1,
+          "ARRANGE_IN": 1,
+          "ARRIVE": 2,
+          "ASK": 4,
+          "ASK_ABOUT": 2,
+          "ASK_OF": 1,
+          "ASK_WITH": 1,
+          "ASPECT": 1,
+          "ASSIGN": 2,
+          "ASSIGN_TO": 1,
+          "ASSIST": 1,
+          "ASSOCIATE": 1,
+          "ASSOCIATE_WITH": 1,
+          "ASSUME": 1,
+          "AT": 2,
+          "ATTACH_TO": 2,
+          "ATTACK": 1,
+          "ATTAIN": 1,
+          "ATTEMPT_FOR": 1,
+          "ATTRACT": 3,
+          "ATTRACT_TO": 1,
+          "ATTRIBUTE": 1,
+          "ATTRIBUTED_MATHEMATICAL_EXPRESSION": 3,
+          "ATTRIBUTED_TO_SOURCE": 1,
+          "ATTRIBUTE_TO": 1,
+          "AUTHORSHIP_RECORDED": 18,
+          "AVAILABILITY": 1,
+          "AVOIR": 2,
+          "AXIS": 1,
+          "BACK": 1,
+          "BASE": 1,
+          "BASE_IN": 2,
+          "BASE_ON": 3,
+          "BASIS": 1,
+          "BECOME": 13,
+          "BECOME_BY": 1,
+          "BECOME_DURING": 1,
+          "BECOME_IN": 2,
+          "BECOME_OVER": 2,
+          "BECOME_SINCE": 1,
+          "BEG": 1,
+          "BEGIN": 1,
+          "BEGIN_ALONG": 1,
+          "BEGIN_AROUND": 1,
+          "BEGIN_AT": 1,
+          "BEGIN_IN": 2,
+          "BEGIN_ON": 1,
+          "BEGIN_WITHIN": 1,
+          "BEHAVE_LIKE": 1,
+          "BELIEVE": 1,
+          "BELIEVE_AT": 1,
+          "BELONGED": 1,
+          "BELONG_TO": 2,
+          "BENEFIT": 1,
+          "BENTHIC": 2,
+          "BE_ABOUT": 1,
+          "BE_ABOVE": 1,
+          "BE_ACCORD": 1,
+          "BE_AMONG": 3,
+          "BE_AROUND": 1,
+          "BE_AS": 3,
+          "BE_AT": 10,
+          "BE_BECAUSE": 2,
+          "BE_BEYOND": 1,
+          "BE_BY": 4,
+          "BE_COMPARE": 1,
+          "BE_DUE": 1,
+          "BE_DURING": 1,
+          "BE_EXCEPT": 2,
+          "BE_FOR": 10,
+          "BE_FROM": 1,
+          "BE_GIVE": 2,
+          "BE_IN": 54,
+          "BE_LIKE": 6,
+          "BE_OF": 6,
+          "BE_ON": 4,
+          "BE_OUTSIDE": 1,
+          "BE_OVER": 3,
+          "BE_THAN": 1,
+          "BE_THROUGH": 1,
+          "BE_THROUGHOUT": 1,
+          "BE_TO": 4,
+          "BE_UNDER": 4,
+          "BE_UNTIL": 1,
+          "BE_WITH": 6,
+          "BIBLIOGRAPHIC_REFERENCE_RECORDED": 51,
+          "BIND": 1,
+          "BIND_TO": 1,
+          "BIOPOLYMER": 1,
+          "BLOCK": 1,
+          "BOND_TO": 1,
+          "BOND_WITH": 1,
+          "BRANCH": 1,
+          "BREAK": 3,
+          "BREAK_INTO": 1,
+          "BRING": 7,
+          "BRING_BY": 1,
+          "BRING_TO": 1,
+          "BROWN": 1,
+          "BUILD": 7,
+          "BUILD_BELOW": 1,
+          "BURY_IN": 1,
+          "BUY": 1,
+          "CALCULATE": 5,
+          "CALL": 51,
+          "CAN": 1,
+          "CANDIDATE_RECONSTRUCTION_OF": 11,
+          "CAPTURE": 2,
+          "CAPTURE_FOR": 1,
+          "CARRY": 6,
+          "CASE": 1,
+          "CAST": 1,
+          "CATCH": 1,
+          "CATEGORIZE": 1,
+          "CAUSE": 14,
+          "CAUSED_BY": 2,
+          "CAUSES": 49,
+          "CAUSES_CANDIDATE": 52,
+          "CAUSE_BY": 3,
+          "CAUSE_IN": 1,
+          "CELEBRATE": 1,
+          "CELEBRATE_AROUND": 1,
+          "CHALLENGE": 1,
+          "CHANGE": 20,
+          "CHANGE_AFTER": 1,
+          "CHANGE_BY": 1,
+          "CHANGE_IN": 2,
+          "CHANGE_OVER": 3,
+          "CHANGE_WITH": 1,
+          "CHARACTERIZES": 5,
+          "CHARACTERIZE_BY": 1,
+          "CHARGE": 1,
+          "CHATGPT": 1,
+          "CIRCLE": 1,
+          "CLAIM": 2,
+          "CLEAR_AFTER": 1,
+          "CLUSTER_IN": 1,
+          "CLUSTER_WITHOUT": 1,
+          "COASTAL": 1,
+          "COD": 1,
+          "COEFFICIER": 1,
+          "COIN": 1,
+          "COLLABORATE_WITH": 1,
+          "COLLAPSE": 1,
+          "COLLAPSE_DUE": 1,
+          "COLLAPSE_IN": 2,
+          "COLLAPSE_INTO": 1,
+          "COLLECT": 8,
+          "COLLECT_AT": 1,
+          "COLLECT_INSIDE": 1,
+          "COLLECT_SINCE": 1,
+          "COLLIDE_IN": 1,
+          "COMBINATION": 1,
+          "COMBINE": 4,
+          "COMBINE_WITH": 1,
+          "COME": 1,
+          "COME_BEFORE": 3,
+          "COME_FROM": 9,
+          "COME_IN": 1,
+          "COME_INTO": 2,
+          "COME_THROUGH": 1,
+          "COME_TO": 3,
+          "COME_WITH": 1,
+          "COMMUNITY": 1,
+          "COMPARE": 3,
+          "COMPARER": 1,
+          "COMPETE_FOR": 1,
+          "COMPILE_BY": 1,
+          "COMPLEMENTARY_RESPONSIBILITIES": 2,
+          "COMPLEX": 1,
+          "COMPLEXITY": 2,
+          "COMPOSED_FROM_PROPOSITION": 1996,
+          "COMPOSED_OF": 1,
+          "COMPOSE_OF": 1,
+          "COMPRISES": 5,
+          "COMPUTE": 1,
+          "COMPUTER": 1,
+          "COMPUTE_BY": 2,
+          "CONCATENATE": 1,
+          "CONCEAL_IN": 1,
+          "CONCEIVE_IN": 1,
+          "CONCERN_WITH": 1,
+          "CONCUR_WITH": 1,
+          "CONDENSE_AT": 1,
+          "CONDENSE_ON": 1,
+          "CONDITIONED_BY": 1023,
+          "CONDUCT": 3,
+          "CONDUCTIVITY": 1,
+          "CONFIRM": 1,
+          "CONFORM_TO": 1,
+          "CONFOUND": 1,
+          "CONJURE": 1,
+          "CONNECT_TO": 4,
+          "CONQUER": 1,
+          "CONQUER_BY": 1,
+          "CONSERVE": 1,
+          "CONSIDER": 2,
+          "CONSIDER_AS": 1,
+          "CONSIDER_IN": 1,
+          "CONSIST": 2,
+          "CONSISTS_OF": 26,
+          "CONSTITUTE": 1,
+          "CONSTRAIN": 1,
+          "CONSTRUCT": 2,
+          "CONSTRUCT_FROM": 1,
+          "CONSULT_FOR": 1,
+          "CONSUME": 1,
+          "CONSUMER": 1,
+          "CONTACT": 1,
+          "CONTAINER": 1,
+          "CONTAINS": 85,
+          "CONTAIN_IN": 1,
+          "CONTAMINATE": 4,
+          "CONTEND": 1,
+          "CONTINUER": 1,
+          "CONTINUE_AT": 1,
+          "CONTRAST": 1,
+          "CONTRAST_WITH": 1,
+          "CONTRIBUTE": 1,
+          "CONTRIBUTE_TO": 5,
+          "CONTROL": 3,
+          "CONVERT": 3,
+          "CONVERT_INTO": 1,
+          "COOL_AFTER": 1,
+          "COOL_TO": 1,
+          "COORDINATE_WITH": 1,
+          "COPY": 1,
+          "CORRECTS_PRIOR_SOURCE_ATTRIBUTION": 1,
+          "CORRESPONDRE": 1,
+          "CORRESPOND_TO": 2,
+          "COUNT": 1,
+          "COVER": 5,
+          "COVER_BY": 1,
+          "CREATE": 16,
+          "CREDIT_WITH": 1,
+          "CROSS": 1,
+          "CULTIVATE": 2,
+          "CURVE": 1,
+          "CUT_ON": 1,
+          "DAMAGE": 2,
+          "DAMAGE_BY": 1,
+          "DATE_TO": 1,
+          "DEAL_WITH": 1,
+          "DEBATE": 1,
+          "DECLINE_BY": 1,
+          "DECLINE_SINCE": 1,
+          "DEFEAT": 1,
+          "DEFINE": 6,
+          "DEFINE_BY": 2,
+          "DEFINE_FOR": 1,
+          "DELIMIT": 1,
+          "DEMONSTRATED": 1,
+          "DENOTE": 2,
+          "DENOTES": 3,
+          "DEPENDS_ON": 31,
+          "DEPENDS_ON_CANDIDATE": 7,
+          "DEPEND_UPON": 1,
+          "DEPICT": 2,
+          "DEPLETE_IN": 2,
+          "DEPOSIT_INTO": 1,
+          "DERIVE": 3,
+          "DERIVED_FROM_SUMMARY": 4,
+          "DERIVE_FROM": 3,
+          "DESCRIBE": 12,
+          "DESCRIBED": 1,
+          "DESIGN": 2,
+          "DESIGNATE": 3,
+          "DESIGNATE_BY": 1,
+          "DETAIL": 1,
+          "DETECT": 1,
+          "DETERMINE": 8,
+          "DETERMINE_FOR": 1,
+          "DETERMINE_FROM": 1,
+          "DEVELOP": 10,
+          "DEVELOPMER": 2,
+          "DEVELOP_AT": 1,
+          "DEVELOP_BECAUSE": 1,
+          "DEVELOP_BY": 2,
+          "DEVELOP_FOR": 1,
+          "DEVELOP_IN": 1,
+          "DEVOTE": 1,
+          "DIAGRAM": 1,
+          "DIATOMS": 1,
+          "DIE_AT": 1,
+          "DIFFER_FROM": 1,
+          "DISAGREE_WITH": 1,
+          "DISAPPEAR_IN": 1,
+          "DISASSOCIATE_INTO": 1,
+          "DISCHARGE": 1,
+          "DISCOVER": 3,
+          "DISCOVER_AT": 1,
+          "DISCOVER_IN": 3,
+          "DISCOVER_THROUGH": 1,
+          "DISCUSS": 6,
+          "DISMISS": 1,
+          "DISPERSE": 1,
+          "DISPLAY": 3,
+          "DISPLAY_ACCORD": 1,
+          "DISPLAY_FOR": 1,
+          "DISREGARD": 1,
+          "DISSOLVE": 3,
+          "DISSOLVE_IN": 1,
+          "DISTINCT_BUT_ARTICULATED": 2,
+          "DISTINCT_METHOD_RECORD": 1,
+          "DISTINGUISH": 2,
+          "DISTRIBUTE": 2,
+          "DISTRIBUTE_OVER": 1,
+          "DISTRIBUTE_THROUGHOUT": 1,
+          "DISTRIBUTIER": 1,
+          "DIVERSIFY": 1,
+          "DIVERSITY": 1,
+          "DIVIDE": 1,
+          "DIVIDE_INTO": 3,
+          "DO": 10,
+          "DOCUMENT": 1,
+          "DOMESTICATE": 3,
+          "DOMINATE_BY": 1,
+          "DOMINER": 6,
+          "DONATE": 2,
+          "DONATE_IN": 1,
+          "DOUBLE": 1,
+          "DOWNLOAD": 2,
+          "DO_BY": 1,
+          "DO_IN": 1,
+          "DRAIN": 2,
+          "DRAIN_INTO": 1,
+          "DRANK": 1,
+          "DRAW": 1,
+          "DRAWNDOWN_FOLLOW": 1,
+          "DRAW_IN": 1,
+          "DRIFT_OVER": 1,
+          "DRILL_INTO": 1,
+          "DRIVE": 5,
+          "DRIVE_ON": 1,
+          "DROP_BELOW": 1,
+          "DROP_IN": 2,
+          "DROP_WITH": 1,
+          "DUMP_INTO": 1,
+          "EACH": 1,
+          "EARN": 1,
+          "EAT": 9,
+          "EAT_BY": 1,
+          "EAT_OF": 1,
+          "ECLIPSE": 1,
+          "ECOSYSTEMS": 1,
+          "EFFECT": 1,
+          "EFFECTS": 3,
+          "EMERGE_BETWEEN": 1,
+          "EMERGE_FROM": 1,
+          "EMERGE_IN": 1,
+          "EMERGE_INTO": 2,
+          "EMERGE_WITHIN": 1,
+          "EMIT": 3,
+          "EMPHASIZE_IN": 1,
+          "EMPIRIC": 1,
+          "ENABLE": 1,
+          "ENCIRCLE": 1,
+          "ENCOMPASS": 2,
+          "ENCOUNTER": 2,
+          "ENCOUNTER_AT": 1,
+          "ENCOURAGE": 1,
+          "ENDORSE": 2,
+          "END_IN": 1,
+          "ENHANCE": 1,
+          "ENTER": 13,
+          "ENUMERATE": 1,
+          "ENVIRONMER": 1,
+          "EQUAL": 2,
+          "EQUATE": 1,
+          "ESTABLISH": 5,
+          "ESTABLISHMER": 1,
+          "ESTABLISH_IN": 1,
+          "ESTIMATE": 2,
+          "EUTHANIZE_BY": 1,
+          "EVALUATE": 2,
+          "EVALUATE_IN": 1,
+          "EVAPORATE": 1,
+          "EVAPORATE_FROM": 1,
+          "EVAPORATE_INTO": 2,
+          "EVOLUTION": 1,
+          "EVOLVE_ALONG": 1,
+          "EVOLVE_AS": 2,
+          "EVOLVE_BEFORE": 1,
+          "EVOLVE_FROM": 1,
+          "EVOLVE_IN": 3,
+          "EVOLVE_INTO": 2,
+          "EXAMINES": 228,
+          "EXCHANGE_DURING": 1,
+          "EXCHANGE_IN": 1,
+          "EXERCISED_FROM_DOCUMENTED_METHOD": 2,
+          "EXERT": 4,
+          "EXERT_OVER": 1,
+          "EXERT_TO": 1,
+          "EXHALE": 1,
+          "EXHIBITS": 5,
+          "EXIST": 3,
+          "EXISTING": 1,
+          "EXIST_AFTER": 1,
+          "EXIST_ALONG": 1,
+          "EXIST_AS": 2,
+          "EXIST_AT": 1,
+          "EXIST_IN": 7,
+          "EXIST_ON": 1,
+          "EXIST_TO": 1,
+          "EXIST_WITHIN": 2,
+          "EXPAND": 3,
+          "EXPAND_FOR": 1,
+          "EXPECT": 1,
+          "EXPEND": 1,
+          "EXPERIENCE": 4,
+          "EXPLAIN": 7,
+          "EXPLODE_AS": 1,
+          "EXPLOIT": 1,
+          "EXPLORE": 1,
+          "EXPOSE_TO": 2,
+          "EXPRESS": 3,
+          "EXPRESSED_IN": 9,
+          "EXPRESS_AS": 2,
+          "EXTEND": 2,
+          "EXTEND_TO": 1,
+          "FACILITATE": 1,
+          "FALL_AS": 2,
+          "FALL_AT": 1,
+          "FALL_BELOW": 1,
+          "FALL_FOR": 1,
+          "FALL_FROM": 1,
+          "FALL_IN": 1,
+          "FALL_INTO": 1,
+          "FALL_ON": 1,
+          "FALL_ONTO": 2,
+          "FALL_OVER": 3,
+          "FALL_THROUGH": 1,
+          "FALL_TO": 1,
+          "FASTEST": 1,
+          "FEASIBILITY": 1,
+          "FEATURE_AS": 1,
+          "FEED_BY": 1,
+          "FEED_GIVE": 1,
+          "FEEL": 1,
+          "FIGURER": 1,
+          "FILL": 9,
+          "FILL_BEFORE": 1,
+          "FILL_WITH": 2,
+          "FILTER": 1,
+          "FIND": 18,
+          "FINDINGS": 1,
+          "FIND_AMONG": 1,
+          "FIND_AT": 1,
+          "FIND_BY": 1,
+          "FIND_FOR": 1,
+          "FIND_FROM": 1,
+          "FIND_IN": 7,
+          "FIND_WITHIN": 1,
+          "FIRST": 2,
+          "FISHERIE": 1,
+          "FIXED": 1,
+          "FIX_IN": 1,
+          "FLATTEN": 1,
+          "FLOWS_THROUGH": 5,
+          "FLOW_IN": 4,
+          "FLOW_INTO": 2,
+          "FLOW_ON": 2,
+          "FLOW_THROUGH": 1,
+          "FLOW_TO": 1,
+          "FLUX": 1,
+          "FLY": 1,
+          "FOCUS": 1,
+          "FOCUS_ON": 2,
+          "FOLLOW": 6,
+          "FONTINALI": 1,
+          "FOOD": 1,
+          "FOOD_SIGNIFICANCE": 1,
+          "FORM": 12,
+          "FORM_AFTER": 3,
+          "FORM_AS": 1,
+          "FORM_BEFORE": 1,
+          "FORM_BETWEEN": 2,
+          "FORM_BY": 2,
+          "FORM_FROM": 3,
+          "FORM_IN": 3,
+          "FORM_OVER": 1,
+          "FOUND": 1,
+          "FOUR": 1,
+          "FRACTION": 1,
+          "FRAGMENT_INTO": 1,
+          "FREE": 1,
+          "FREEZE_IN": 1,
+          "FRESHWATER": 2,
+          "FUNCTION": 3,
+          "FURTHER": 1,
+          "FUSE_INTO": 1,
+          "GAGE": 1,
+          "GAMMAPROTEOBACTERIER": 1,
+          "GATHER_AMONG": 1,
+          "GENERATE": 2,
+          "GENUS": 1,
+          "GET": 11,
+          "GET_TO": 2,
+          "GEYSER": 1,
+          "GIVE": 11,
+          "GIVE_AS": 2,
+          "GIVE_BY": 1,
+          "GO": 1,
+          "GOAL": 1,
+          "GOVERN_BY": 1,
+          "GO_BEHIND": 1,
+          "GO_BEYOND": 1,
+          "GO_FROM": 1,
+          "GO_IN": 2,
+          "GO_WITH": 1,
+          "GRADUAL": 1,
+          "GRANITE": 1,
+          "GRANT": 1,
+          "GROUNDED_ANSWER_REFERENCES": 2,
+          "GROW": 2,
+          "GROW_AROUND": 1,
+          "GROW_BY": 1,
+          "GROW_FOR": 1,
+          "GROW_IN": 5,
+          "GROW_INTO": 1,
+          "GROW_TO": 1,
+          "GUIDE_ACROSS": 1,
+          "HANDLE": 1,
+          "HAPPEN_AT": 1,
+          "HAPPEN_IN": 1,
+          "HAS_EXPLORATION_OUTCOME": 206,
+          "HAS_EXPLORATION_PATH": 433,
+          "HAS_EXPLORATION_STEP": 103,
+          "HAS_HISTORICAL_ASSERTION": 34,
+          "HAS_SOURCE_ASSERTION": 3787,
+          "HAS_TEMPORAL_FRAME": 136,
+          "HAS_UNRESOLVED_REFERENCE_GAP": 32,
+          "HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP": 29,
+          "HATH": 1,
+          "HAVE": 176,
+          "HAVE_FOR": 1,
+          "HAVE_WITH": 1,
+          "HEAR": 2,
+          "HEAR_OF": 2,
+          "HEAT_BY": 1,
+          "HELP": 3,
+          "HIGH": 6,
+          "HIGHEST": 1,
+          "HIGHLIGHT": 1,
+          "HISTORICAL_DEVELOPMENT_REPORTED": 4,
+          "HISTORY": 1,
+          "HIT": 1,
+          "HITCH_TO": 1,
+          "HOLD": 9,
+          "HOLD_TO": 1,
+          "HONOR": 1,
+          "HONOR_AS": 1,
+          "HONOR_WITH": 1,
+          "HOUSE": 1,
+          "HOWEVER": 1,
+          "IDENTIFY": 2,
+          "IDENTIFY_WITH": 1,
+          "IGNITE": 1,
+          "ILLUMINATE": 1,
+          "ILLUMINATION": 1,
+          "ILLUSTRATE": 2,
+          "IMPACT": 9,
+          "INCLUDE": 32,
+          "INCORPORATE": 1,
+          "INCREASE": 4,
+          "INCREASES_WITH": 3,
+          "INCREASE_FOR": 1,
+          "INCREASE_IN": 2,
+          "INCREASE_WITH": 1,
+          "INDICATE": 4,
+          "INDIVIDUAL_ABUNDANT": 1,
+          "INFER_AFTER": 1,
+          "INFLUENCE": 4,
+          "INFLUENCES_CANDIDATE": 43,
+          "INFORM": 1,
+          "INGEST": 1,
+          "INHABIT": 1,
+          "INHERIT": 1,
+          "INITIATE": 1,
+          "INSERT": 1,
+          "INSERT_IN": 1,
+          "INSERT_THROUGH": 2,
+          "INSPIRATION": 1,
+          "INSPIRATION_ONLY": 2,
+          "INSTITUTE": 1,
+          "INSTITUTE_AMONG": 1,
+          "INTEGRATE": 1,
+          "INTEGRATE_INTO": 1,
+          "INTEND_FOR": 1,
+          "INTERACT_WITH": 2,
+          "INTEREST": 1,
+          "INTERFACE_WITH": 1,
+          "INTERFERE_WITH": 1,
+          "INTERPRET": 1,
+          "INTERRUPT": 1,
+          "INTRIGUE_BY": 1,
+          "INTRODUCE": 5,
+          "INVENT": 1,
+          "INVERSELY_PROPORTIONAL_TO": 2,
+          "INVESTMER": 1,
+          "INVEST_IN": 1,
+          "INVOLVE": 6,
+          "INVOLVES_CONCEPT": 138,
+          "INVOLVES_ENTITY": 25,
+          "INVOLVE_IN": 4,
+          "IS_A": 719,
+          "IS_CHARACTERIZED_BY": 8,
+          "IS_DEFINED_AS": 13,
+          "IS_DEFINED_BY": 7,
+          "ITERATE_OVER": 1,
+          "ITERATIVE": 1,
+          "JOIN": 2,
+          "KEEP": 4,
+          "KILL": 1,
+          "KNOW": 6,
+          "KNOW_ABOUT": 2,
+          "KNOW_AS": 7,
+          "KNOW_GIVE": 1,
+          "LACK": 3,
+          "LAKER": 2,
+          "LAND": 1,
+          "LANGUAGE_ANALYSIS": 1,
+          "LARGE": 1,
+          "LAST": 1,
+          "LAUNCH": 1,
+          "LAUNCH_IN": 1,
+          "LAYER": 1,
+          "LEAD": 3,
+          "LEADS_TO": 8,
+          "LEAD_TO": 11,
+          "LEARN_AFTER": 1,
+          "LEAVE": 6,
+          "LEGITIMIZE": 1,
+          "LENGTH": 1,
+          "LEVERAGE": 1,
+          "LIE_PAST": 1,
+          "LIGHT": 1,
+          "LIKE": 1,
+          "LIMIT_BY": 1,
+          "LINK": 2,
+          "LIST": 2,
+          "LIVE": 2,
+          "LIVE_IN": 3,
+          "LIVE_OFF": 1,
+          "LIVE_ON": 2,
+          "LIVE_UPON": 1,
+          "LIVE_WITH": 1,
+          "LOCATE": 1,
+          "LOCATE_AT": 2,
+          "LOCATE_BETWEEN": 1,
+          "LOCATE_IN": 5,
+          "LOCATE_NEAR": 1,
+          "LOCATE_WITHIN": 1,
+          "LOCK_IN": 1,
+          "LOOK": 1,
+          "LOOK_AT": 2,
+          "LOOK_FOR": 1,
+          "LOOK_LIKE": 1,
+          "LOOP": 1,
+          "LOSE": 2,
+          "LOSE_IN": 2,
+          "LOWER": 1,
+          "MAINTAIN": 4,
+          "MAKE": 20,
+          "MAKE_BY": 2,
+          "MAKE_IN": 3,
+          "MAKE_OF": 4,
+          "MAKE_ON": 1,
+          "MAKE_OVER": 1,
+          "MAKE_WITH": 1,
+          "MANAGE_BY": 1,
+          "MANIPULATE": 1,
+          "MARINE": 1,
+          "MARK": 2,
+          "MARK_WITH": 1,
+          "MATTER": 1,
+          "MATTER_FOR": 1,
+          "MAXIMIZE": 1,
+          "MAXIMUM": 1,
+          "MAY_OF": 1,
+          "MEAN": 2,
+          "MEANS": 48,
+          "MEAN_FOR": 2,
+          "MEAN_WITH": 1,
+          "MEASURE": 12,
+          "MEASURED_IN": 2,
+          "MEASUREMENT_DELTA_COMPUTED": 2,
+          "MEASUREMER": 2,
+          "MEASURE_BY": 3,
+          "MEASURE_WITH": 1,
+          "MEET": 4,
+          "MEMBER_OF_VERSIONED_TREE_CATEGORY": 34,
+          "MENTION_ON": 1,
+          "META-ANALYTIC": 1,
+          "METHOD": 4,
+          "METHOD_TRAJECTORY_FOR_PROBLEM": 367,
+          "MIGRATING": 1,
+          "MIMIC": 1,
+          "MIMIC_BY": 1,
+          "MINIMIZE_BY": 1,
+          "MISTRUST": 1,
+          "MIX": 3,
+          "MODEL": 3,
+          "MODEL_EVOLUTION": 1,
+          "MODEL_PROXIMAL": 1,
+          "MODEL_USES_PROPOSITION": 741,
+          "MODERN": 1,
+          "MODIFY": 2,
+          "MODULARITY": 1,
+          "MONITOR": 2,
+          "MOVE": 2,
+          "MOVE_BY": 1,
+          "MOVE_COMPARE": 1,
+          "MOVE_LIKE": 2,
+          "MOVE_THROUGH": 1,
+          "MOVE_TO": 1,
+          "MOVE_TOWARD": 1,
+          "MOVE_WITH": 2,
+          "MULTIPLY": 1,
+          "MULTITUDE": 1,
+          "MUST": 2,
+          "NAME": 1,
+          "NAME_FOR": 1,
+          "NATIVE_MEMORY_REFERENCES": 7645,
+          "NAVIGATE": 1,
+          "NECESSARY": 1,
+          "NEED": 4,
+          "NEED_BY": 1,
+          "NEED_IN": 1,
+          "NETWORKS": 1,
+          "NORTHERN": 1,
+          "NOTABLY": 1,
+          "NOTE": 1,
+          "NOTICE_IN": 1,
+          "NUMBER": 9,
+          "OBSERVATIER": 1,
+          "OBSERVE": 3,
+          "OBSERVED": 1,
+          "OBSERVED_AS_LINGUISTIC_STRUCTURE": 3758,
+          "OBTAIN": 7,
+          "OBTAIN_BY": 1,
+          "OCCUPY": 4,
+          "OCCUR": 2,
+          "OCCURS_AT": 6,
+          "OCCUR_AFTER": 2,
+          "OCCUR_AT": 2,
+          "OCCUR_BETWEEN": 2,
+          "OCCUR_BY": 1,
+          "OCCUR_FROM": 1,
+          "OCCUR_IN": 9,
+          "OCCUR_ON": 3,
+          "OCCUR_OVER": 3,
+          "OCCUR_THROUGHOUT": 1,
+          "OCCUR_WITH": 1,
+          "OFFER": 4,
+          "OFFSET": 1,
+          "OMNIVORY": 1,
+          "ONLY": 3,
+          "OPEN": 1,
+          "OPERATE": 5,
+          "OPERATE_IN": 1,
+          "OPERATE_ON": 1,
+          "ORBIT": 4,
+          "ORGANIZE_IN": 1,
+          "ORGANIZE_INTO": 1,
+          "ORIGIN": 1,
+          "ORIGINAL": 3,
+          "ORIGINATE_IN": 1,
+          "OTHER": 2,
+          "OUTCOME_REFERENCES": 186,
+          "OUTLINE": 1,
+          "OUTLIVE": 1,
+          "OUTSTRIP": 1,
+          "OUTWEIGH": 1,
+          "OVERFLOW_WITH": 1,
+          "OVERLAP": 1,
+          "OVERVIEW": 1,
+          "OWN_BY": 1,
+          "P1142": 1,
+          "P1151": 2,
+          "P122": 8,
+          "P131": 2,
+          "P1343": 24,
+          "P1365": 2,
+          "P1366": 4,
+          "P138": 2,
+          "P140": 7,
+          "P1424": 3,
+          "P1435": 1,
+          "P1464": 2,
+          "P1465": 1,
+          "P155": 16,
+          "P156": 11,
+          "P163": 1,
+          "P17": 5,
+          "P170": 1,
+          "P172": 1,
+          "P1792": 2,
+          "P1889": 7,
+          "P1906": 2,
+          "P194": 1,
+          "P195": 1,
+          "P199": 1,
+          "P2184": 3,
+          "P2341": 1,
+          "P2388": 1,
+          "P2579": 2,
+          "P2596": 2,
+          "P2614": 3,
+          "P2633": 1,
+          "P2670": 1,
+          "P276": 1,
+          "P282": 1,
+          "P2936": 23,
+          "P30": 9,
+          "P3075": 10,
+          "P31": 33,
+          "P35": 6,
+          "P36": 18,
+          "P361": 7,
+          "P37": 6,
+          "P38": 4,
+          "P3842": 14,
+          "P462": 1,
+          "P47": 1,
+          "P5008": 14,
+          "P5125": 1,
+          "P527": 1,
+          "P6104": 20,
+          "P6379": 3,
+          "P6885": 2,
+          "P740": 1,
+          "P7867": 1,
+          "P793": 2,
+          "P8744": 2,
+          "P910": 10,
+          "PARTICIPATE_IN": 1,
+          "PASS_THROUGH": 1,
+          "PATTERN": 1,
+          "PENETRATE": 1,
+          "PENETRATE_BY": 1,
+          "PERCENTAGE": 1,
+          "PERCOLATE_THROUGH": 1,
+          "PERFORM": 4,
+          "PERFORM_BEFORE": 1,
+          "PHYLOTYPER_CHESAPEAKE": 1,
+          "PHYLUM": 1,
+          "PLACE": 2,
+          "PLACE_IN": 3,
+          "PLAY": 10,
+          "PLOT_ON": 1,
+          "PLOW_THROUGH": 1,
+          "POINDRE": 1,
+          "POINT": 1,
+          "POINT_FROM": 1,
+          "POPULARIZE": 1,
+          "PORTRAY": 1,
+          "POSE": 1,
+          "POSSESS": 2,
+          "POSSIBLY": 1,
+          "POWER": 1,
+          "PRACTICE": 1,
+          "PRECEDES": 17,
+          "PRECEDE_BY": 1,
+          "PREDATE": 2,
+          "PREDATORS": 1,
+          "PREDICT": 1,
+          "PREDICT_WITHIN": 1,
+          "PREFIX": 1,
+          "PRELIMINARY": 1,
+          "PREPARE": 1,
+          "PRESENT": 4,
+          "PRESER": 3,
+          "PRESERVE": 1,
+          "PRESERVE_IN": 1,
+          "PRIMARY": 1,
+          "PRINT": 1,
+          "PRINT_ON": 1,
+          "PROCEED_IN": 1,
+          "PRODUCE": 8,
+          "PRODUCES": 4,
+          "PRODUCE_IN": 1,
+          "PRODUCE_THROUGH": 1,
+          "PROGRAMS": 1,
+          "PROHIBIT": 1,
+          "PROMOTE": 1,
+          "PROMPT": 1,
+          "PROPORTIONAL_TO": 13,
+          "PROPOSE": 2,
+          "PROPOSED": 1,
+          "PROPOSE_DURING": 1,
+          "PROPOSE_IN": 1,
+          "PROTECT": 2,
+          "PROVIDE": 34,
+          "PUBLISH": 5,
+          "PUBLISH_AS": 1,
+          "PULL": 1,
+          "PULL_TOWARD": 1,
+          "PURSUE": 1,
+          "PUT": 10,
+          "PUT_BEFORE": 1,
+          "PUT_ON": 1,
+          "PUT_TO": 1,
+          "PYROTAGS_OPERATIONAL": 1,
+          "QUANTIFY_FOR": 1,
+          "RADIATION": 1,
+          "RAG_ON": 1,
+          "RAID": 1,
+          "RAISE": 3,
+          "RAISE_BY": 1,
+          "RANGED": 1,
+          "RANGER": 1,
+          "RANGE_FROM": 2,
+          "REACH": 11,
+          "REACT_TO": 1,
+          "REACT_WITH": 3,
+          "READ_IN": 1,
+          "REALIZE_UPON": 1,
+          "REASON": 1,
+          "RECEIVE": 2,
+          "RECEIVER": 1,
+          "RECER": 2,
+          "RECODE": 1,
+          "RECOGNISE_AS": 1,
+          "RECOGNIZE_FOR": 1,
+          "RECORD": 4,
+          "RECOVER": 1,
+          "RECOVER_FROM": 1,
+          "REDIRECT": 2,
+          "REDOUND_TO": 1,
+          "REDUCE": 4,
+          "REFERS_TO": 9,
+          "REFER_TO": 5,
+          "REFLECT": 7,
+          "REFLECT_BY": 1,
+          "REFLECT_IN": 1,
+          "REGULATE": 1,
+          "REINTRODUCE": 1,
+          "REIONIZE_BY": 1,
+          "RELATED_EXPLORATION_PRACTICES": 2,
+          "RELATED_MULTISCALE_MEMORY_DESIGN": 1,
+          "RELATED_WORLD_RECORD": 252,
+          "RELATE_TO": 4,
+          "RELATIVELY": 2,
+          "RELEASE": 7,
+          "RELEASE_IN": 1,
+          "RELEGATE_TO": 1,
+          "RELY_ON": 6,
+          "REMAIN": 1,
+          "REMAIN_BECAUSE": 1,
+          "REMAIN_FOR": 3,
+          "REMAIN_IN": 2,
+          "REMIND": 1,
+          "REMOVE_FROM": 2,
+          "REPLACE": 1,
+          "REPLACE_ABOUT": 2,
+          "REPLENISH_BY": 1,
+          "REPORT": 1,
+          "REPORT_TO": 1,
+          "REPRESENT": 17,
+          "REPRESENTS_EXPLICIT_WORLD_STATE": 5,
+          "REPRESENTS_SOURCE_ATTRIBUTED_TRANSFORMATION": 4,
+          "REPRESENTS_SOURCE_PROPOSITION": 1857,
+          "REPRESENT_AS": 2,
+          "REPRESENT_IN": 1,
+          "REQUEST": 1,
+          "REQUIRE": 17,
+          "RESEMBLE": 1,
+          "RESHAPE": 1,
+          "RESIST": 3,
+          "RESONATE_WITH": 1,
+          "RESPOND": 2,
+          "RESPOND_TO": 1,
+          "RESTRICT_BECAUSE": 1,
+          "REST_ON": 1,
+          "RESULT": 2,
+          "RESULTS_IN": 10,
+          "RESULT_FROM": 3,
+          "RESULT_IN": 3,
+          "RETAIN": 1,
+          "RETARD": 1,
+          "RETREAT_INTO": 1,
+          "RETRIEVED": 1,
+          "RETRIEVED_VIA": 691,
+          "RETURN": 4,
+          "RETURN_IN": 1,
+          "RETURN_TO": 2,
+          "REVEAL": 6,
+          "REVERE": 2,
+          "REVIEW": 1,
+          "REVOLUTIONIZE": 1,
+          "REVOLVE_AROUND": 2,
+          "REWRITE": 1,
+          "RIDE_ATOP": 1,
+          "RISE": 1,
+          "RISE_ABOVE": 1,
+          "RISE_INTO": 1,
+          "RISE_OVER": 1,
+          "ROLE": 1,
+          "RUN": 3,
+          "RUN_AT": 1,
+          "RUN_IN": 1,
+          "RUN_INTO": 2,
+          "RUN_ON": 2,
+          "RUN_THROUGH": 1,
+          "SAIL_OFF": 1,
+          "SAME_ID_NAME_ACROSS_VERSIONED_REGISTRIES": 34,
+          "SAMPLE": 1,
+          "SATISFY": 2,
+          "SATURATE_WITH": 1,
+          "SAVE": 1,
+          "SAY_A": 2,
+          "SAY_OF": 1,
+          "SCATTER": 1,
+          "SCATTER_BY": 1,
+          "SCIENTIFIC": 1,
+          "SECTIER": 1,
+          "SEE": 18,
+          "SEEK_IN": 1,
+          "SEEM": 6,
+          "SEEMS": 1,
+          "SEEM_LIKE": 1,
+          "SEEP_INTO": 2,
+          "SEE_BY": 1,
+          "SEE_IN": 3,
+          "SEE_WITH": 1,
+          "SEGMENT_CONCEPT_CONTINUITY_CANDIDATE": 2,
+          "SEIZE": 1,
+          "SELECT": 5,
+          "SELECT_IN": 1,
+          "SELECT_ON": 1,
+          "SEND": 1,
+          "SEND_WITH": 1,
+          "SEPARATE": 1,
+          "SEPARATE_BY": 1,
+          "SERVE": 2,
+          "SERVE_AS": 1,
+          "SET": 1,
+          "SETTLE_IN": 1,
+          "SETTLE_OVER": 1,
+          "SHADE": 1,
+          "SHADED": 1,
+          "SHAKE": 1,
+          "SHAPE": 2,
+          "SHARE": 10,
+          "SHARES_CONCEPT": 3521,
+          "SHARE_BETWEEN": 1,
+          "SHEAR": 1,
+          "SHED": 2,
+          "SHELTER": 1,
+          "SHIFT_INTO": 1,
+          "SHOW": 20,
+          "SHOW_HABITAT": 1,
+          "SHOW_IN": 1,
+          "SHOW_ON": 1,
+          "SIGNAL": 1,
+          "SIMILAR": 3,
+          "SIMILARITY": 1,
+          "SIMPLIFY": 2,
+          "SIMPLIFY_AS": 1,
+          "SINGLE": 3,
+          "SITE_MAY": 1,
+          "SITUATE_IN": 1,
+          "SIT_ON": 1,
+          "SIZE": 2,
+          "SLAUGHTER_FOR": 1,
+          "SLICE": 1,
+          "SLOW": 1,
+          "SLOW_BY": 1,
+          "SMASH_INTO": 1,
+          "SMELL_LIKE": 1,
+          "SOAK_INTO": 1,
+          "SORT": 1,
+          "SOUND": 1,
+          "SOUND_TO": 1,
+          "SOURCE_FOR": 23112,
+          "SOURCE_HAS_DONOR_ANALYSIS_FRAME": 10223,
+          "SOURCE_HAS_PARSED_CLAUSE": 16622,
+          "SOURCE_INTERPRETS_AS": 2388,
+          "SOURCE_REPORTS_ORIGIN": 344,
+          "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE": 3787,
+          "SPACE_IN": 1,
+          "SPAWN": 1,
+          "SPEAK": 4,
+          "SPEAK_AT": 1,
+          "SPEAK_IN": 1,
+          "SPECIALIZE_IN": 1,
+          "SPECIFY": 3,
+          "SPECTROPHOTOMETER": 1,
+          "SPEED_IN": 2,
+          "SPEND": 11,
+          "SPLIT": 2,
+          "SPREAD": 1,
+          "SPREAD_ON": 1,
+          "SQUARE": 1,
+          "STACK": 2,
+          "START": 3,
+          "START_AS": 2,
+          "START_BY": 1,
+          "START_ON": 1,
+          "START_WITH": 2,
+          "STATE": 2,
+          "STATE_WITH": 1,
+          "STAY_INSIDE": 1,
+          "STEPS": 1,
+          "STIMULATE": 1,
+          "STOCK_WITH": 1,
+          "STOP_FROM": 1,
+          "STORE": 5,
+          "STORE_AS": 4,
+          "STORE_BELOW": 1,
+          "STORE_BY": 1,
+          "STORE_IN": 11,
+          "STORE_ON": 1,
+          "STRATIGRAPHICALLY_WITHIN": 176,
+          "STRETCH": 1,
+          "STROMATOLITE": 7,
+          "STROMATOLITER": 1,
+          "STUDY": 8,
+          "SUBJECT_TO": 1,
+          "SUBMIT": 1,
+          "SUGGEST": 1,
+          "SUGGESTS": 2,
+          "SUMMARY_COMPOSED_FROM_PROPOSITION": 184,
+          "SUMMARY_REFERENCES_PROPOSITION": 4352,
+          "SUPERVISE": 1,
+          "SUPPLEMENT": 1,
+          "SUPPLY": 1,
+          "SUPPLY_TO": 1,
+          "SUPPORT": 6,
+          "SUPPORT_BY": 2,
+          "SURFACE_IN": 1,
+          "SURROUND": 2,
+          "SURVIVAL": 1,
+          "SURVIVE": 2,
+          "SUSPECT": 2,
+          "SUSPECT_BEFORE": 1,
+          "SUSTAIN": 2,
+          "SWEEP": 1,
+          "SYNTHESIZE": 1,
+          "SYSTEM": 3,
+          "S_UP": 1,
+          "TAKE": 25,
+          "TAKE_BY": 1,
+          "TAKE_FOR": 1,
+          "TAKE_FROM": 1,
+          "TAKE_INTO": 1,
+          "TALK_ABOUT": 2,
+          "TAP": 1,
+          "TEAR_FROM": 1,
+          "TELL": 8,
+          "TELL_ABOUT": 1,
+          "TELL_BY": 1,
+          "TENDRE": 2,
+          "TEST": 1,
+          "THAN": 2,
+          "THEM": 1,
+          "THINK_ABOUT": 2,
+          "THINK_FOR": 2,
+          "THINK_UNTIL": 1,
+          "THOSE": 1,
+          "THREATEN": 1,
+          "THREE": 1,
+          "THRIVE_WITHOUT": 1,
+          "THROUGH": 1,
+          "TOOK": 1,
+          "TOP": 1,
+          "TOWER": 1,
+          "TRACK": 3,
+          "TRANSFORM": 3,
+          "TRANSLATE_BY": 1,
+          "TRANSLATE_INTO": 1,
+          "TRANSMIT": 2,
+          "TRANSMIT_BY": 1,
+          "TRANSMIT_TO": 1,
+          "TRANSPIRE_BY": 1,
+          "TRANSPORT": 1,
+          "TRANSPORT_TO": 1,
+          "TRANSPOSE": 1,
+          "TRAVEL_AROUND": 1,
+          "TRAVEL_AT": 1,
+          "TRAVEL_OVER": 1,
+          "TRAVEL_TO": 1,
+          "TREAT_AS": 2,
+          "TRIGGER": 1,
+          "TROPHIC": 10,
+          "TROPICAL_TABLE": 1,
+          "TRUSTED": 1,
+          "TURN_INTO": 2,
+          "TURN_TO": 1,
+          "UNDERGO": 2,
+          "UNDERSTAND": 5,
+          "UNDERSTAND_AS": 1,
+          "UNDERTAKE": 2,
+          "UNDERWATER": 1,
+          "UPDATE_FOR": 1,
+          "UPDATE_ON": 1,
+          "UPDATE_TO": 1,
+          "USE": 58,
+          "USE_AMONG": 1,
+          "USE_AS": 1,
+          "USE_BY": 4,
+          "USE_DURING": 1,
+          "USE_FOR": 8,
+          "USE_IN": 5,
+          "USE_INCLUDE": 1,
+          "USE_ON": 1,
+          "USE_TO": 1,
+          "UTILIZE": 2,
+          "VALOIR": 1,
+          "VARIES_WITH": 2,
+          "VARIETY": 1,
+          "VARY": 1,
+          "VARY_BY": 1,
+          "VARY_FROM": 1,
+          "VARY_IN": 2,
+          "VARY_NP": 1,
+          "VARY_WITH": 1,
+          "VERY": 1,
+          "VIEW_FROM": 1,
+          "VISUALIZE": 1,
+          "VOTE_IN": 1,
+          "WAG": 1,
+          "WALK": 1,
+          "WANT_IN": 1,
+          "WANT_UNLIKE": 1,
+          "WAN_THROUGH": 1,
+          "WARM_BY": 1,
+          "WARN": 1,
+          "WASH": 1,
+          "WATCH": 1,
+          "WEIGH": 1,
+          "WITHSTAND": 1,
+          "WORK_FOR": 1,
+          "WORK_ON": 2,
+          "WORK_WITH": 1,
+          "WORLD": 1,
+          "WORSHIP": 2,
+          "WRESTLE_WITH": 1,
+          "WRITE": 3,
+          "WRITE_AS": 2,
+          "WRITE_IN": 2,
+          "WRITE_WITH": 1,
+          "YIELD": 1,
+          "YIELD_TO": 1,
+          "ZIP": 1,
+          "has_assertion": 534,
+          "linguistic_relation_candidate:contain": 15,
+          "linguistic_relation_candidate:contains": 15,
+          "linguistic_relation_candidate:follow": 2,
+          "linguistic_relation_candidate:follows": 11,
+          "linguistic_relation_candidate:is part of": 1,
+          "linguistic_relation_candidate:relates to": 3,
+          "linguistic_relation_candidate:suit": 1,
+          "’": 2,
+          "’S": 1,
+          "’_NEAR": 1,
+          "−1": 3,
+          "−6": 1
+        },
+        "sha256": "887e04172ac78e68b49b6f2b1fbb8ebe6bdc250e1f738d637c8f740522b903f9"
+      },
+      "epistemic_and_encoding": {
+        "modal_source_failures_preserved": true,
+        "replacement_character_nodes_in_sqlite": 0,
+        "source_bodies_persisted": false,
+        "unresolved_semantic_candidates_all_sources": 0,
+        "unsupported_modality_promoted_to_fact": false
+      },
+      "g3_and_quantitative": {
+        "equation_candidates_added": 3,
+        "equation_source_truth_promoted": false,
+        "explicit_noaa_state_records_built": 5,
+        "explicit_noaa_transformations_built": 4,
+        "pint_conversion_examples_added": 1,
+        "pint_normalized_source_quantities": 1,
+        "simulation_executed": false,
+        "sympy_checked_algebraic_identities": 3,
+        "typed_g3_representation_id": "952e44ec-f55b-5a26-bf9a-d478461b6321"
+      },
+      "generated_at": "2026-12-08T09:44:14.881567+00:00",
+      "limits": [
+        "Acquisitions are a tranche, not exhaustive coverage of the twelve open domains or LOT A-R.",
+        "No general scientific truth validation, empirical experiment or physical simulation was performed.",
+        "OpenStax content is noncommercial CC BY-NC-SA; incompatible future reuse must respect that restriction.",
+        "Demographic and prehistoric dates retain source-level approximation; no unsupported calendar conversion was performed.",
+        "Cross-domain relation construction remains incomplete; the current pass primarily adds source-scoped claims and timeline links.",
+        "Global database size is technical storage, not a measure of knowledge or intelligence.",
+        "Wikidata civilization claims remain aggregator assertions; GBIF outputs are taxonomic matches; PBDB fields are source-reported fossil data and are not an exhaustive biodiversity census.",
+        "This pass does not complete universal chronology, multidimensional Tree34 membership, or the full interdisciplinary relation plan."
+      ],
+      "lot_a_r_open_data_build": {
+        "build_files": [
+          "artifacts/v0.29/lot_a_r_open_data_build_2026-12-08.json",
+          "artifacts/v0.29/civilization_claims_build_2026-12-08.json",
+          "artifacts/v0.29/pbdb_geological_periods_2026-12-08.json",
+          "artifacts/v0.29/tree34_civilization_memberships_2026-12-08.json"
+        ],
+        "campaigns": [
+          "v029-lot-a-r-open-data-20261208",
+          "v029-civilization-entity-claims-20261208"
+        ],
+        "civilization_assertions": 742,
+        "civilizations_with_entity_claim_acquisition": 12,
+        "epistemic_status": "aggregator and provider source assertions; not independently validated",
+        "jobs": 26,
+        "pbdb_geological_age_period_candidates": 72,
+        "provider_interpreter_counts": {
+          "edges": 626,
+          "origins": 374,
+          "records": 4470,
+          "semantic_text_segments": 240
+        },
+        "reference_only_kept_distinct": true,
+        "sources": 26,
+        "status_counts": {
+          "PARTIAL": 26
+        },
+        "tree34_candidate_membership_edge_count": 15
+      },
+      "scientific_acquisition_tranche": {
+        "campaign_ids": [
+          "v029-civilization-entity-claims-20261208",
+          "v029-cross-domain-openstax-build-20261203",
+          "v029-lot-a-r-open-data-20261208",
+          "v029-owid-demographic-history-20261203",
+          "v029-scientific-continuation-20261203-modal-partial"
+        ],
+        "characters_processed": 223083,
+        "domain_count": 12,
+        "domains": {
+          "biology": 1,
+          "biology_and_chemistry": 1,
+          "chemistry": 1,
+          "cosmology": 1,
+          "earth_sciences": 1,
+          "ecology_and_ocean_chemistry": 1,
+          "evolution_and_biodiversity": 8,
+          "history_geography_demography": 1,
+          "mathematics": 1,
+          "paleontology_and_evolution": 3,
+          "physics_and_metrology": 1,
+          "world_history": 16
+        },
+        "native_summaries": 26,
+        "scientific_truth_promoted": false,
+        "source_jobs": 36,
+        "source_linked_candidate_propositions": 1204,
+        "source_linked_g2_candidates": 1356,
+        "source_status_counts": {
+          "COMPLETED_IN_SCOPE": 10,
+          "PARTIAL": 26
+        },
+        "source_text_persisted": false,
+        "typed_world_representations": 11,
+        "unique_source_records": 36
+      },
+      "status_labels": {
+        "construction": "IMPLEMENTED",
+        "regression": "TESTED_PASS",
+        "release": "HOLD",
+        "remaining_plan": "NOT_IMPLEMENTED"
+      },
+      "tests": {
+        "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=artifacts/v0.29/pytest-final.xml",
+        "errors": 0,
+        "failed": 0,
+        "passed": 233,
+        "skipped": 1,
+        "status": "TESTED_PASS",
+        "tests": 234,
+        "xml_path": "artifacts\\v0.29\\pytest-final.xml",
+        "xml_sha256": "7d95b215044d562c9fc32debe2cd7fb4dd1793d0b968a8ea5097c8bfc9540064"
+      },
+      "tree34": {
+        "categories": 8,
+        "documentary_tree_identities": 34,
+        "intensity_calibrations_added": 0,
+        "new_membership_claims_added": 0,
+        "raw_transcription_entries": 41,
+        "runtime_variant_identities": 34
+      },
+      "world_timeline": {
+        "all_temporal_relation_edges": 17,
+        "all_world_events": 58,
+        "all_world_periods": 255,
+        "calendar_frame_events": 44,
+        "cross_frame_conversion": "not performed unless registered",
+        "current_pass_candidate_temporal_relations": 1,
+        "current_pass_event_records": 9,
+        "frame_count": 8,
+        "ics_chronostratigraphic_units": 178
+      }
+    },
+    "no_merge": true,
+    "no_push": true,
+    "no_reset": true,
+    "report_json": "artifacts\\v0.29\\reports\\SCIENTIFIC_AND_HISTORICAL_CONSTRUCTION_V0.29.json",
+    "report_markdown": "artifacts\\v0.29\\reports\\SCIENTIFIC_AND_HISTORICAL_CONSTRUCTION_V0.29.md",
+    "status": "TESTED_PASS"
+  },
+  "freeze": "HOLD",
+  "last_updated": "2026-12-08T09:44:17Z",
+  "lots": [
+    {
+      "current_finding": "MemZum assessment remains fail-closed when the historical signal is absent. Added memory.memzum_navigate: an explicit positive signal now consumes the shared-graph retriever and returns candidate records; negative, unknown and adversarial inputs do not retrieve. No historical UWG signal producer was recovered; no memory writes or truth promotion.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "01",
+      "name": "MemZum",
+      "next_action": "Recover or formally define an authorized canonical signal producer; keep the native producer responsibility missing and lot PARTIAL.",
+      "next_component": "LOT 02: historical fractal memory implementation and consumers.",
+      "objective": "Inspect source activation adapter and identify canonical upstream signal.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Added bounded traversal over explicit nested FractalStructure/FractalLevel referenced_ids, canonical leaf retrieval, and surfaced observed granularity/transversal record IDs. This adds decomposition, expansion and retrieval consumers while making no inferred partition, self-similarity, equivalence or physical scale transformation claim; consulted historical implementation remains a formal scaffold only.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "02",
+      "name": "M?moire fractale",
+      "next_action": "Historical operational condensation and certified self-similarity engine remain MISSING_NATIVE_IMPLEMENTATION; test explicit hierarchy and budget edges after traversal convergence.",
+      "next_component": "LOT 03: identify canonical ARS variant/definition before adaptation.",
+      "objective": "Recover operational expansion/condensation and consumers.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Read X108 `periphery/lean_sandbox/ARS.lean`: labels ARS as provisional Agents-Routes-Systemes and explicitly states proxy/UCB aspects unproved. UWG historical doctrine has a different ARS expansion.",
+      "lot": "03",
+      "name": "ARS",
+      "next_action": "Need canonical provenance/variant selection across historical branches before adapting semantics. Keep variants separate; proceed to lot 04.",
+      "next_component": "",
+      "objective": "Recover original definitions, variants and consumers before adaptation.",
+      "status": "BLOCKED"
+    },
+    {
+      "current_finding": "No confirmed canonical ARD operational definition recovered in current bounded search; related P2P bridge exists but is a context bridge, not proof of ARD semantics.",
+      "lot": "04",
+      "name": "ARD",
+      "next_action": "Need inspect source variants and original definitions; do not conflate with ARS.",
+      "next_component": "",
+      "objective": "Recover original definitions, variants and consumers before adaptation.",
+      "status": "BLOCKED"
+    },
+    {
+      "current_finding": "Added memory.continuum_resume for an explicit prior ContinuumContext plus caller-supplied current state and existing graph event IDs; it creates a linked transition and state/event diff while preserving both contexts. Dynamic exploration resume optionally consumes it only when continuum_context_id is explicit. No action replay, divergence scoring, automatic reintegration or improvement claim.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "05",
+      "name": "Continuum",
+      "next_action": "Exercise transition, comparison, branch and stale-context cases in deferred campaigns; original continuity/reintegration responsibilities are still not certified.",
+      "next_component": "LOT 06: historical multidimensional retrieval and consumers.",
+      "objective": "Recover state/transition/timeline implementations and consumers.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Intent-oriented procedural and multidimensional queries are consumed by method.select: compatible historical intent matches add candidate ranking weight while keeping procedures advisory and unexecuted. Dynamic search retains the typed UWG graph and bounded representation preferences; no visual-domain thresholds were ported.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "06",
+      "name": "Nuages de points et multidimensionnel",
+      "next_action": "Keep PARTIAL pending functional cases for each intent and bounded cross-representation retrieval; no science-specific quality claim.",
+      "next_component": "LOT 07: swarm exploration implementation; multidimensional intent retrieval remains a later continuation within this lot.",
+      "objective": "Recover retrieval, projection, timeline and dimensions; integrate persisted comparisons.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Swarm adaptation consumes weighted success/partial/failure route signals with exponential decay, matched candidate references, bounded ranking effect and explicit role/count metadata; dynamic source/path consumers reorder existing candidates only. Historical P2-S remains a read-only projection of verified observations, not the missing search/reinforcement executor.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "07",
+      "name": "Fourmis, abeilles et swarm",
+      "next_action": "Historical executable collective exploration/reinforcement remains MISSING_NATIVE_IMPLEMENTATION; deferred campaign must verify feedback effects and ensure no consensus/truth semantics.",
+      "next_component": "LOT 08: identify SRL boundary and generic session/context reload operation.",
+      "objective": "Recover generic exploration/route mechanisms and consumers.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "SRL reload context is reconstructed from canonical records with packet and record hashes. Dynamic resume verifies freshness and consumes verified anchors plus summary in the retrieval context; paused/blocked exploration still requires review or caller orientation. The resume path can additionally consume an explicitly selected ContinuumContext.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "08",
+      "name": "SRL",
+      "next_action": "Test valid/stale/altered context and restart persistence only after the remaining second traversal is complete.",
+      "next_component": "LOT 09: continue historical procedural-memory/compositional-learning adaptation; inspect harness COPIE/RETENTION/CREATION against method engine.",
+      "objective": "Find full name, source modules, operations and consumers.",
+      "status": "PARTIAL"
+    },
+    {
+      "candidate_adaptation_files": [
+        "worldgraph/method_engine.py",
+        "worldgraph/public_api.py",
+        "worldgraph/cli.py"
+      ],
+      "current_finding": "Historical intent-directed procedural retrieval now returns typed experience candidates with operation, conditions, outcome, verification, provenance and compatibility; method.select consumes compatible intent matches to rank existing allowlisted operations. It does not execute remembered code or promote experience to scientific evidence.",
+      "historical_source_review": {
+        "commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+        "decision": "EXTRACT_GENERIC_ALGORITHM; visual raster signature retrieval and PIL rendering not adapted",
+        "files": [
+          "brody_world_physique/candidate_skill_retrieval_v1.py",
+          "brody_world_physique/experience_memory_v1.py",
+          "brody_world_physique/compositional_learning_and_real_interstack_v1.py"
+        ],
+        "repo": "brody-world-physique-obsidien-"
+      },
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "09",
+      "name": "M?moire proc?durale et apprentissage",
+      "next_action": "During the deferred functional campaign, verify intent-directed retrieval on native procedure and experience records, consume its selector changes, and exercise COPIE/RETENTION/CREATION only where non-visual source contracts permit.",
+      "next_component": "Method experience-intent retrieval is implemented and hooked into method.select plus explanatory path preference; campaign proof and generic educational protocol adapter remain.",
+      "objective": "Connect experience selection, verified replay, conditions and negative learning.",
+      "status": "PARTIAL"
+    },
+    {
+      "candidate_adaptation_files": [
+        "worldgraph/method_engine.py",
+        "worldgraph/vertical_cognition.py",
+        "worldgraph/public_api.py",
+        "worldgraph/cli.py"
+      ],
+      "current_finding": "Historical Brody semantic closure is a fail-closed structural gate over unresolved references, blockers and index conflicts; it does not resolve or promote truth. The existing UWG path builder now consumes historical intent-oriented experience candidates for analogous path-family preference while keeping experience guidance separate from premises.",
+      "lot": "10",
+      "name": "Brody Native Reasoning et s?lecteurs cognitifs",
+      "next_action": "Inspect/adapter the remaining native-reasoning selectors and typed operation chain; evaluate decision impact in the deferred functional campaign.",
+      "next_component": "Brody lot4 commit 1d2760562852306702a6b44ce84f9abf1493c0d4: brody/linguistic/semantic_closure.py; brody/reasoning/pipeline_bridge.py; code isolated under AppData donor clones; no donor code copied.",
+      "objective": "Recover lot4 modules, selectors, operation consumers and typed bridges.",
+      "status": "PARTIAL"
+    },
+    {
+      "candidate_adaptation_files": [
+        "worldgraph/method_engine.py",
+        "worldgraph/public_api.py",
+        "worldgraph/cli.py"
+      ],
+      "current_finding": "Historical Reverso V0 contains domain-specific lossless raster decomposition/replay and a separate generic learning triage candidate. Raster tiling is not a scientific transform. The generic triage rule is adapted for persisted UWG experience: outcome alone remains experience-only; replay plus declared evidence permits governed review only; no promotion or memory write.",
+      "lot": "11",
+      "name": "Reverso",
+      "next_action": "Exercise triage on success, failure, unknown, irrelevant and caller-declared replay/evidence cases after first traversal; formal raster replay remains out of UWG scope.",
+      "next_component": "Brody World Physique 376f6f064681ca280bde66a0c42a19c6cd50f3ea: reverso_learning_v0.py LearningEpisodeSignalV0/triage_learning; image tiling/replay excluded.",
+      "objective": "Recover reverse reconstruction operations and conditions.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "OS Trad reverse-route and IR adapters were located in the historical X108 tree. UWG already has G1?G2 projection, proposition realization and a single canonical semantic graph; no donor route/server code was imported.",
+      "lot": "12",
+      "name": "OS Trad et IR",
+      "next_action": "Trace the exact source IR contracts/round-trip guarantees and adapt explicit loss-aware conversions to the existing UWG semantic operations.",
+      "next_component": "x108 commit 5b9b72452cff7a560db992e57a43fc700dacd923: apps/obsidia_api/routes/os_trad_ir_reverse.py and brody_existing_reverse_os_bridge.py; also inspect underlying os_adapters/parse_input.py.",
+      "objective": "Recover typed IR and translation/reverse bridges.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "The historical Obsidure compiler generates Python AST/native deltas for software changes and is out of cognitive execution scope. The generic typed dependency-plan behavior is adapted within the existing allowlisted UWG method.compose: stable topological order, declared dependencies, named prior-step result references and failure receipts. No donor code or repository-mutation action was imported.",
+      "lot": "13",
+      "name": "Composition typ?e issue des m?canismes Obsidure",
+      "next_action": "Exercise multi-branch dependencies, cycle rejection, undeclared reference rejection, failure stop and problem reintegration during deferred functional campaigns.",
+      "next_component": "Obsidure reconciliation/fixe-20261202 commit 7c6d25e25576924034efbaac3cd87580bb7bed0b; source inspected: SOURCES_HISTORIQUES/X108_CREATE_PRE/periphery/agents/obsidure_native_semantic_compiler.py and related native plan/decomposer paths.",
+      "objective": "Recover semantic operations to typed plans, dependencies and verification.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Historical source inspection found a Lean Balance_Exponentielle state with only active/validated booleans and generic hold theorems; Loi_Reciprocite has the same shape. These are peripheral status contracts, not executable mathematical transformations or scientific laws. No formula was inferred from the names.",
+      "lot": "14",
+      "name": "M?thodes math?matiques historiques du fondateur",
+      "next_action": "Continue searching the prioritized branches for formal definitions with substantive operations, explicit hypotheses and executable consumers; keep the two peripheral contracts distinct.",
+      "next_component": "obsidia-x108-proofs commit 48f0c2fbcfe097c213b2783bc7b4d0fba78e6621: periphery/lean_sandbox/Balance_Exponentielle.lean and Loi_Reciprocite.lean; compare proof manifests/status before any reuse.",
+      "objective": "Recover definitions, formalizations, Lean proof status and executable transformations.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Added six registered, fail-closed reroute executors (method, dimension, granularity, scale, angle, reference frame) with applicability conditions, canonical outputs, persisted comparison and preserved prior trajectory. A standing caller-supplied Brody policy selects the first admissible action without per-stagnation manual choice; UWG cannot authenticate declared Brody authority. These are bounded UWG primitives, not a second cognitive authority. Historical founder protocol remains unrecovered.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "15",
+      "name": "Ouroboros et Anti-Ouroboros",
+      "next_action": "Continue convergence through the dependent exploration, method, representation and problem consumers; retain PARTIAL until functional cases and historical boundaries are fully covered.",
+      "next_component": "",
+      "objective": "Connect stagnation findings to an executed, persisted reroute.",
+      "source_evidence": {
+        "consulted_local_source": "Eaubin08/obsidia-x108-proofs at 3e5f3dd83fa7558aa34a8dd9897d4c786c848d88",
+        "historical_boundary": "P2-S validates a read-only projection of verified P2-R observations; it is explicitly not a grant verifier or consensus engine.",
+        "historical_ouroboros_search": "No matching executable protocol located in consulted local component snapshots or GitHub code search; do not infer missing duties.",
+        "relevant_file": "apps/obsidia_api/obsidia_swarm_context_bridge_p2s.py"
+      },
+      "status": "PARTIAL"
+    },
+    {
+      "candidate_adaptation_files": [
+        "worldgraph/vertical_cognition.py"
+      ],
+      "current_finding": "G2?G3 state transformations require explicit typed endpoint states; untyped endpoints preserve the G2 relation and report the omitted model. Native answer composition now retrieves persisted source-linked historical summaries and renders bounded claim text with summary ID, provenance, candidate status, and explicit contribution trace; summaries remain distinct from G2 premises and do not establish truth. This construction pass retained the historical source-linked candidate boundary; typed conditions/transforms and four historical endpoint exclusions remain unresolved, and the historical answer composer now consumes relevant source-linked summaries with provenance as candidate contributions.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "16",
+      "name": "Convergence G1/G2/G3",
+      "next_action": "Re-examine the four excluded transitions from source representations, exercise endpoint conditions and answer composition; keep G3 candidate structure distinct from validated world-state transitions.",
+      "next_component": "",
+      "objective": "Connect semantic structures to world states/transformations with evidence.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Completed and exercised the non-empty path from knowledge-gap detection and authorized source selection through acquisition, comprehension, canonical records, capitalization and same-problem re-evaluation. OpenStax 14.1 produced non-empty candidate records; Open-Meteo produced source-linked reanalysis points. Restart recall passed. These candidate acquisitions have not received independent scientific validation; other scientific domains and broader quality remain open.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "17",
+      "name": "Acquisition scientifique et reprise cognitive",
+      "next_action": "Continue substantive authorized acquisition across additional scientific domains, assess comprehension against sources and resume linked problems; keep PARTIAL pending domain breadth and independent quality assessment.",
+      "next_component": "",
+      "objective": "Connect persisted campaign queue, acquired knowledge and resumed original problem.",
+      "status": "PARTIAL"
+    },
+    {
+      "current_finding": "Canonical consumer paths across MemZum, Fractal, SRL, Continuum, methods/experiences, historical summaries and restart retrieval were exercised. SQLite integrity and persisted source/revision identity were verified. No deduplication occurred; exact reconstruction still must be demonstrated for every consumer before any candidate-only duplicate reduction.",
+      "implementation_status": "IMPLEMENTED_PARTIAL",
+      "lot": "18",
+      "name": "Capitalisation m?morielle",
+      "next_action": "Continue consumer-by-consumer reconstruction comparison across canonical IDs, provenance, revisions and trajectories; preserve historical databases and perform no deduplication before complete proof.",
+      "next_component": "",
+      "objective": "Connect all consumers to canonical objects and verify exact reconstruction before dedup.",
+      "status": "PARTIAL"
+    }
+  ],
+  "mission_recenter": {
+    "donor_engine_reconstruction": false,
+    "freeze": "HOLD",
+    "implemented_this_pass": [
+      "multi-domain source acquisition",
+      "persisted typed G3 world representations",
+      "source-anchored operation and method candidates",
+      "native summaries and G1/G2/G3 candidate links"
+    ],
+    "objective": "Enrich UWG's own source-grounded world knowledge and representations; preserve Obsidia compatibility without reconstructing donor engines",
+    "pending": [
+      "resume biology and ecology acquisition from smaller authorized pages",
+      "deepen unit/equation/state representations only where source evidence supports them",
+      "quality campaigns and global regression at end of construction pass",
+      "refresh consolidated reports after the campaign pass"
+    ],
+    "release": "HOLD",
+    "source_documents_persisted": false,
+    "status": "IN_PROGRESS",
+    "truth_promotion": false
+  },
+  "mission_recenter_validation": {
+    "domain_count_completed": 12,
+    "freeze": "HOLD",
+    "global_regression": "227 passed, 1 skipped, 0 failed (.venv; 2026-12-03)",
+    "lineage_errors": 0,
+    "markdown_report": "artifacts/v0.29/reports/UWG_MISSION_RECENTERING_BUILD_PASS_2026-12-03.md",
+    "release": "HOLD",
+    "report": "artifacts\\v0.29\\reports\\UWG_MISSION_RECENTERING_BUILD_PASS_2026-12-03.json",
+    "sqlite_integrity": "ok",
+    "status": "TESTED_PASS"
+  },
+  "next_lot_to_resume": "SECOND_TRAVERSAL_PARTIALS",
+  "overall_status": "IN_PROGRESS",
+  "preserved_baseline": {
+    "exact_arithmetic_replay": "0.25 + 3/8 = 5/8; problem reintegrated",
+    "four_derivatives_reintegrated": true,
+    "full_suite": "226 passed, 1 skipped (final global regression 2026-12-03; detailed evidence artifacts/v0.29/pytest-final.xml)",
+    "quantitative_contribution_consumed": true
+  },
+  "quantitative_symbolic_representation": {
+    "computed_unit_conversions": 1,
+    "physical_quantity_count": 1,
+    "pint_version": "0.26.2",
+    "result_file": "artifacts\\v0.29\\quantitative_symbolic_representations_2026-12-03.json",
+    "source_value_preserved": true,
+    "status": "BUILT_CANDIDATE",
+    "symbolic_equation_count": 3,
+    "sympy_version": "1.14.0"
+  },
+  "queue_order": "strict lot order 01-18; partial lots revisited when dependencies become available",
+  "release": "HOLD",
+  "scientific_continuation": {
+    "campaign_id": "v029-scientific-continuation-20261203-modal-partial",
+    "domain_scope": [
+      "astronomy",
+      "chemistry",
+      "earth_sciences",
+      "ecology_and_ocean_chemistry",
+      "physics_and_metrology"
+    ],
+    "next_resume": "Continue sources and concepts in the existing domains; deepen G3 states/transforms, units, equations and cross-domain relations; continue universal historical timeline beyond the current set.",
+    "result_file": "artifacts\\v0.29\\domain_acquisition_continuation_2026-12-03.json",
+    "scientific_truth_promoted": false,
+    "source_count": 5,
+    "source_text_persistence": false,
+    "sources": [
+      {
+        "domain": "astronomy",
+        "g2_candidate_count": 42,
+        "g3_id": "cda7444f-c893-576f-b2d1-51ad6941b2df",
+        "g3_state_count": 0,
+        "g3_status": "candidate_structure_constructed",
+        "g3_transformation_count": 0,
+        "job_id": "b21b304b-f78f-528c-b3f5-143ad6bd8a2f",
+        "knowledge_composition_id": "1beccff0-bf46-55d2-85fc-2c3cc8bb37a7",
+        "native_summary_claims": 3,
+        "native_summary_id": "0d8ffba7-d12c-5485-b7ed-eea06834641a",
+        "proposition_count": 42,
+        "raw_source_persisted": false,
+        "scientific_truth_promoted": false,
+        "source_id": "12a74209-3aae-5be7-9d5f-8578c9a3586c",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "NASA Universe Overview",
+        "unresolved_semantic_candidates": 0,
+        "world_representation_components": {
+          "conditions": 1,
+          "entities_and_relations": 42,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 5,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "world_representation_id": "9b3f8b10-f675-5ac9-96e9-fbd48937e98f"
+      },
+      {
+        "domain": "earth_sciences",
+        "g2_candidate_count": 164,
+        "g3_id": "15d89250-1903-52e1-b0f9-c312424960d7",
+        "g3_state_count": 0,
+        "g3_status": "candidate_structure_constructed",
+        "g3_transformation_count": 0,
+        "job_id": "4cffa884-f835-5abc-9822-850534ed7981",
+        "knowledge_composition_id": "4211c447-2b47-5ecc-9dc9-385307db558b",
+        "native_summary_claims": 45,
+        "native_summary_id": "ccdc0e06-ed4c-5299-9a63-4206416d2a6b",
+        "proposition_count": 164,
+        "raw_source_persisted": false,
+        "scientific_truth_promoted": false,
+        "source_id": "005af854-d025-5b3a-869e-c7e575f079e1",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "USGS Water Cycle FAQ",
+        "unresolved_semantic_candidates": 0,
+        "world_representation_components": {
+          "conditions": 4,
+          "entities_and_relations": 164,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 1,
+          "quantities": 16,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "world_representation_id": "423b4522-a085-50de-8b07-9da257f1fe9a"
+      },
+      {
+        "domain": "chemistry",
+        "g2_candidate_count": 4,
+        "g3_id": "8ec92d8d-817f-5137-8463-ae5aec207588",
+        "g3_state_count": 0,
+        "g3_status": "candidate_structure_constructed",
+        "g3_transformation_count": 0,
+        "job_id": "b12bc574-2db2-5c0e-9c63-51c8732f04cc",
+        "knowledge_composition_id": "dcc19f9b-c760-5ffc-9e1e-a106f3eacbc4",
+        "native_summary_claims": 2,
+        "native_summary_id": "42b2297c-1a9c-55b8-a016-d2849edc27ff",
+        "proposition_count": 4,
+        "raw_source_persisted": false,
+        "scientific_truth_promoted": false,
+        "source_id": "37915864-2a3e-54f5-a30d-55e26d795c06",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "NIST Chemistry WebBook",
+        "unresolved_semantic_candidates": 0,
+        "world_representation_components": {
+          "conditions": 0,
+          "entities_and_relations": 4,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 0,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "world_representation_id": "e139166f-0534-5843-a1c4-74557410edfc"
+      },
+      {
+        "domain": "physics_and_metrology",
+        "g2_candidate_count": 33,
+        "g3_id": "ed049fa4-d13c-516d-9d8e-2baa27859df2",
+        "g3_state_count": 0,
+        "g3_status": "candidate_structure_constructed",
+        "g3_transformation_count": 0,
+        "job_id": "05632c7a-275f-5857-8cf1-2477a6f7cfc8",
+        "knowledge_composition_id": "f1b2caab-5f35-588f-904f-76ef8230b2ec",
+        "native_summary_claims": 8,
+        "native_summary_id": "0b147174-4847-58ad-8828-9c4f8dd0b9ed",
+        "proposition_count": 33,
+        "raw_source_persisted": false,
+        "scientific_truth_promoted": false,
+        "source_id": "8579a8ab-d510-55fc-94b7-0c3ad4361e8d",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "NIST Unit Conversion Guidance",
+        "unresolved_semantic_candidates": 0,
+        "world_representation_components": {
+          "conditions": 0,
+          "entities_and_relations": 33,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 1,
+          "quantities": 2,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "world_representation_id": "196df98d-54cd-522a-9e61-12423e65061a"
+      },
+      {
+        "domain": "ecology_and_ocean_chemistry",
+        "g2_candidate_count": 93,
+        "g3_id": "a236e99f-0283-54de-9f7d-d113ca978325",
+        "g3_state_count": 0,
+        "g3_status": "candidate_structure_constructed",
+        "g3_transformation_count": 0,
+        "job_id": "54147d0a-49f8-5324-9a7c-da37bf9982dc",
+        "knowledge_composition_id": "6cf4dbd0-913c-5d9a-94ac-0ac49b4aa45c",
+        "native_summary_claims": 24,
+        "native_summary_id": "74196ab8-00c1-58e4-8e14-604cf6082f28",
+        "proposition_count": 93,
+        "raw_source_persisted": false,
+        "scientific_truth_promoted": false,
+        "source_id": "97314054-6423-515f-9da0-aaa39dc819ae",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "NOAA Ocean Acidification Program: What Is Ocean Acidification?",
+        "unresolved_semantic_candidates": 0,
+        "world_representation_components": {
+          "conditions": 3,
+          "entities_and_relations": 93,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 2,
+          "operations": 2,
+          "quantities": 5,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "world_representation_id": "296ea4e0-3d36-5f47-98b9-3a714f2f9f83"
+      }
+    ],
+    "status": "COMPLETED_IN_SCOPE"
+  },
+  "scientific_domain_expansion": {
+    "campaign_id": "v029-universal-knowledge-domain-expansion-20261203",
+    "domain_scope": [
+      "astronomy",
+      "biology",
+      "chemistry",
+      "computer_science",
+      "earth_sciences",
+      "ecology",
+      "geography",
+      "history",
+      "human_sciences",
+      "linguistics",
+      "mathematics",
+      "physics"
+    ],
+    "job_status_counts": {
+      "BLOCKED": 2,
+      "COMPLETED_IN_SCOPE": 10
+    },
+    "limitations": [
+      "Candidate knowledge has source attribution; extraction is not independent scientific validation.",
+      "OpenStax textbooks are excluded from this acquisition campaign pending separate authorization for AI knowledge-base ingestion.",
+      "No historical donor engine was reconstructed; existing UWG/Obsidia compatibility adapters are preserved.",
+      "No deduplication or source record deletion was performed."
+    ],
+    "object_counts": {
+      "assertions": 0,
+      "g2_candidates": 518,
+      "g3_structures": 10,
+      "native_syntheses": 10,
+      "propositions": 518
+    },
+    "result_file": "artifacts\\v0.29\\domain_acquisition_2026-12-03.json",
+    "source_count": 12,
+    "source_results": [
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "mathematics",
+        "g2_candidate_count": 77,
+        "g2_omitted_count": 0,
+        "g3_id": "5bd356b8-7298-5508-b0eb-f0552b106643",
+        "g3_omitted": [
+          {
+            "id": "ef44a3bd-35e8-5b63-8d58-f59a2410274d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d5769871-c415-5cad-bdce-b9d085a32b1d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "897419a9-5b2e-5c3a-a2ef-95fad32cfad3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6f493175-126b-5327-9211-466cf465e2c0",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "3da17b4b-fd07-5435-b0f0-5fec261e09dd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "361f9d6d-8ae2-5d63-a494-03ff6dda5389",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1edb6d8e-998b-5988-a2a9-a172594974c5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "275974de-5c91-54c7-ba34-f47b6116f013",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "87995e57-3f71-59e6-b8e4-7ed442608647",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3f52bc43-2938-564d-acc7-6c9fb90f95d8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c7766fba-1fdf-51fc-ac8c-17190e151998",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6bc34169-d810-514b-bc8b-d0fb7e54b58e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "54d2ff6b-687b-580f-be47-ee0557411819",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "56436d60-fc94-5e47-9a6f-c2aa1bd065e1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "31d6d39f-6479-54c1-a6ec-fecdbf562979",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c214a196-b13a-52ef-a129-2c797a271be2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "54622e11-d421-52a9-90e8-6b4b8087ed98",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "32956856-3226-5dc9-9fef-b1789d9fcac2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "66294a6f-5357-5e52-b451-ef5327774470",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a770715c-02ec-58b3-89ad-60d6dda2eff5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0a05bb2e-9576-5c21-a430-70b9cb06a374",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4730d791-4ccb-5da0-b5ad-3fa8c70924b9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b6e606e9-a913-5787-9430-f9bd817fdbb6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e2b87d36-3c7a-5423-b035-903268fdc8cf",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3ad20b4d-43f5-550a-b2b5-b1cca70c0afe",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "50c03fda-67a1-593a-8af9-c0d045f023a9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6933e4ee-9edc-5162-8178-7c7b4b3767c8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "08e5d941-2f34-51c6-9ccd-b93630e5b933",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "25cb1c64-08e1-5075-a463-56b7c961a19d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e0e31a64-86fb-58d9-b24a-432b3949d6b7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9d91a91a-19fd-5c34-98b1-00cd4aac4712",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2117c59e-9ed7-5b55-a947-3b0c9451da4e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "93f71533-35cf-5743-b446-421fca6744ed",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6be4b705-be1a-5802-ba76-d3d7d5840631",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2ace83ad-ada6-5b65-bc0c-1603085573af",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a209e08a-f838-5468-b977-186934773cbf",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a54f3ae2-1d1a-57ec-ab9e-45db94540ef2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bb913dae-cbef-52c8-a93f-992b62e24913",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "da43db6f-1632-597e-b6dd-8eb442579b09",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "03d75d7b-d526-5d4e-9d15-425496ad0346",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "30b741be-2c47-50ab-a9bf-0b698f61c1a6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4fd9ed6f-56b2-532e-af68-52022c49e92c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1fab03e7-07c8-5d06-beec-c2505dee769d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "633bc459-eae5-5d0c-b2f1-bf255b7353fd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "08fc8273-6566-592d-8d3c-11b8490cf605",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e7d66afa-e73b-55e7-8e32-42e869aa83e6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6bf60e88-b60b-5c17-b425-9c36d5dc61b6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "84d7dff2-5f61-5d37-9bc9-9872b66efa03",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "cb45deaa-ae5e-5b6c-a124-a6780c916af1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fed5dcfa-c32f-55fe-999a-91362c69b06d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8600a818-b64c-5e44-9140-0a2ab44749f6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a8238942-044d-5625-a3ca-d8bd86100052",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2bb29e5e-435b-5448-8584-50d9baa289d5",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "501d0a6b-b47d-551a-baa5-9608e8753df9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d122498d-68e4-5982-b5e9-157138f21e8f",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "ce28832f-778b-5eca-abfd-9957b77ee0f4",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "24c9f169-e925-5244-b74e-192c93be488e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8389da48-97c4-506b-b274-2c2ed4d45bdd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9a2ff2dd-ad06-593d-9f4d-bbf9edd05d31",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "592fceb3-4658-5bcf-ab10-6b10183b1755",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d8e41b6c-ce32-572a-a1c0-9ea72ec8d63c",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 16,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "b2e56e8e-77a9-545a-acec-d170215c5b88",
+        "knowledge_record_count": 0,
+        "model_id": "22b1ff46-2480-5b4c-8d82-5a74b09872db",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 13,
+        "native_summary_id": "05626e11-1d3d-5ee6-a595-fc9ef4eb568e",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 77,
+        "source_id": "ce3abd6e-f801-5ee9-9139-237a0b1f7ccd",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "How Streamflow is Measured — discharge, area and velocity",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "states",
+          "transformations",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 1,
+          "entities_and_relations": 77,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 5,
+          "operations": 8,
+          "quantities": 3,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "2d38a93c-13ce-5946-82e3-0df2c362771b",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "physics",
+        "g2_candidate_count": 68,
+        "g2_omitted_count": 0,
+        "g3_id": "38231a48-263b-5807-b097-4a4340f1292c",
+        "g3_omitted": [
+          {
+            "id": "3b34805f-ea07-570c-b1f0-ba8d87416e01",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b10e239a-e98f-5765-90ac-6e2a9e2c6ee6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "48bf0ace-e488-52b4-9746-01a053bcd69c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1e02425f-3047-5fdb-b911-c1b7c2fc635b",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "f427437b-8fc3-51da-97a2-7299f4ae35b5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bf452a1d-f300-5f42-86fb-e0bc667fe1b3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c1788be8-722d-5602-8ec0-ed5d90703c4b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3eccb9a6-4f49-5e55-ac14-f58327a09341",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "10461b79-6b20-5250-8b3e-5c719397c288",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "383f98c8-1414-50f0-9e77-8e5776f48ccf",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "412cb64b-49f1-52bd-9b53-7b1f94c884d1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c6151cc5-a144-5865-8ab4-8cc36de92331",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "27120688-5d3e-55ac-bc00-7b7b21400c9d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "cd45dc5d-8115-5593-b0a8-3b93d65ac198",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f673c085-c967-5459-8501-2c99793a0545",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c7ddebd1-04f6-516d-ae37-c1ec95a3c998",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3e80ac11-e35b-54c1-baf0-3d4a65088d3a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "291f8be5-fce3-5aa2-bf2b-20f75f790cde",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fe9eed18-4cf6-5e46-aa1a-631e7631c5fc",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "65f72194-9f7d-540f-847c-be93ccc39b6b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c00fa9ee-4031-5234-b953-d1e7d4d79233",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "55c55cc7-304b-5966-b416-b95356cbaea7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "67b8a015-a2c7-5681-b6b9-14159cdbb834",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "b5a76cdf-6719-5b87-89db-7a3743529046",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "233c1d9e-97cd-5bfd-8fe1-0f90e2deaed8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7f00f3d0-7b55-501d-86af-6cc7e91527fb",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "aae61490-998a-5c44-81f1-317df6a04575",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8249ee4c-b22d-55a6-84bc-29d0a72f7d99",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "887c2aa9-04ce-5449-b30b-b0249f49d4d9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8ee4febd-790e-530d-b603-1cf6c4e60520",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e9b598dd-ee9b-5bfe-b24a-a30b09cdc696",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "81d98b2a-1744-5cfc-9db7-50de92261af1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "09c23e6e-619d-59e8-bb78-2f087cf4baa9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f2da6e07-f760-5a3e-9d62-dc003e1af8c2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "92937cac-d9ca-5ced-8984-503f5d1668a6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "01297d86-9b11-5e14-9feb-4ad7a1c465ce",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8c639963-3cc9-50eb-aae6-7b08d8c2949a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "335a11ec-f5a7-5a70-87a7-1fb47d219935",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "651293dd-ef5b-52bc-ad81-74b36bba8482",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a6142d23-6c9b-5435-a93c-c350a42a58c8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b829b8b5-6531-5951-970e-9dfb583ac54b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d34183a7-b14e-5dae-8b90-fccd3d007dfb",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5e03b153-29a4-5e8c-a058-97f41312825d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "79991088-1bb1-5728-a9dd-94a09941e43c",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 24,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "248a18df-a787-58b9-858e-ad00744b9688",
+        "knowledge_record_count": 0,
+        "model_id": "bc454b26-5f40-5ecb-a998-b7067ae63b47",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 9,
+        "native_summary_id": "63e6cf4b-e3f3-5584-bebb-b63d46939b1a",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 68,
+        "source_id": "7c05ad13-c28e-5959-9aa8-49fca49450ef",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Orbits and Kepler's Laws — mechanics and orbital transformations",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "states",
+          "transformations",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 4,
+          "entities_and_relations": 68,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 1,
+          "operations": 1,
+          "quantities": 3,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "e052aa2b-59dc-54be-8d91-e12c7e80a1ae",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "chemistry",
+        "g2_candidate_count": 92,
+        "g2_omitted_count": 0,
+        "g3_id": "7efcbaec-d2b0-5a67-b39f-0d07902fe0fe",
+        "g3_omitted": [
+          {
+            "id": "88ba85b3-668f-5a02-97d2-d7e9c603dbd1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "16e44747-7df4-57b2-8ef5-f2195179f7d9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d163beb3-19a9-5b7a-b517-9f6a1601fd16",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "31e80f11-c8c8-5d67-b56e-00b1a1db3c2a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4a384f84-5ead-5825-8e67-eb607b207cb5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0dcb368f-e5c2-5d23-a1e9-5ff188340aa3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "695756f8-cead-50c4-9f33-a2ca615af7a5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c3153600-0fdd-52af-9a0e-b97eaffda4ab",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "e3eeb437-df77-55eb-9d78-8c237b1e0843",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "18189f55-3ebb-524f-ae29-18d53460f6f4",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d293e0e9-003c-5038-aa3e-79a0e2bab54b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0bdb125d-7e59-5f4e-8045-8605123dbe3b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bbc01eac-93cb-5b02-aa4d-2d7403d1035f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c22f4aaf-9cf7-5a0d-ac69-c712920c9295",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a35142c8-db00-50b5-a72a-f091fca0c229",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a6f79e0a-f0fa-56f6-92c2-637ea219e9fa",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3f0d6f07-2235-5886-a64e-487669737c9c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "01f1f087-42ba-5cf1-bc78-74b54bb302c7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ddbed900-cc12-5943-b913-16499410b041",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "157e6f73-d8f6-5bff-904e-3197c85397fe",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fd7860ed-b9a0-5340-aeb4-017dbd3dda35",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "29540d4b-e53b-5a98-a42a-17be3d9d0ed5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "64445beb-0dfa-5c16-8eb1-84c414f7e2b7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "53a030ab-1054-52f9-9f7f-ad3a83d83ee0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9930ce29-e68b-5632-b290-cd0d6efcaea3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d5578447-4f95-5783-851e-3f0913923e2d",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "a4be1123-c264-58b6-9ba9-7565d2250e39",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5e15da5c-6a85-573e-b04a-1caaba4aa3f5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "015612e4-ae39-51bd-8b37-9e5b20cf8738",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7354807a-d056-5792-b0f4-2313a505d21b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6da0f18f-0302-5a63-ae07-5a8cfb83bc7b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "27303ba9-1ab2-5b6a-b3b5-42af9e887498",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1201329b-ed37-540c-a6f1-a75d242bf942",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e2db23ab-f53b-5c28-b6a0-449cfd6b6ff7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "cf23f20d-c809-5e9a-baec-9d7af4b13bc2",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "f814a9e3-610c-52d2-9864-ff5eefdd3a94",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c130c208-4d51-5d67-aea8-124a7a16ff7d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "39e2819a-e379-5d70-9d7f-7ba0ad02c102",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bb2024d6-af47-5e85-a0d2-15287fa8c19f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d88296bb-8782-56b5-827a-e52414c26604",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2931901d-d367-5211-8cb5-5059ad97e80b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "73ff6045-41c5-5fb3-9e45-8a5bc4cec11e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "86261c2f-7615-54d2-90f3-a07718cad877",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8c03b40f-2d49-5d6a-8aab-3e637daca2e2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "15988f9f-0fc0-5f8b-bcc8-9a62aff2157d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b7145008-362a-57db-8a28-114e417a8d6e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4f2ab4be-9a51-57e1-9e11-f9220ef000e6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3c564177-534b-55ab-9c90-46de255088af",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "337211da-5a3b-5cae-8fba-2860891a9e8f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8982c784-7e26-5400-ae84-7ecfaf56b9f5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "18767db5-9fde-573a-9e81-6afbc2424a9b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6bd921c8-f093-5877-a587-6046bd9366db",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7b0436a0-8e91-514c-8bce-b5c5245e3b87",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9a614723-f9f6-5c2a-8df2-2eed2dc9a8f8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "69767c76-adad-5c23-910e-d1e1b271fdfe",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "736a4d1b-a56d-5967-a1ba-3db0670ffbb4",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f3d94d6b-3b87-5a69-abc1-ab879a9d3904",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b55c72ab-2f13-57e9-82dc-4d874e221ebb",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5aa5a20f-8df8-504f-9589-e938bcfa3f35",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f96d9c42-73db-5ee2-afeb-d12e223164a8",
+            "reason": "state_endpoints_not_explicitly_established",
+            "source_state_id": "fa7ed87a-2f13-51a9-8243-162438e66acc",
+            "target_state_id": "816d8e2f-9cde-554e-b5ba-f671d27ac2fb"
+          }
+        ],
+        "g3_relation_count": 33,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "cfdd1031-dab2-5c66-b8cf-e33f3806661d",
+        "knowledge_record_count": 0,
+        "model_id": "b28baa4c-b223-5c1e-b756-8607e1cf33b0",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 20,
+        "native_summary_id": "256169c1-3656-5d2d-9afa-7c820ec54309",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 92,
+        "source_id": "5284fb00-976d-5326-b75b-365d4ecf1685",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Dissolved Oxygen and Water — concentration, solubility and reactions",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "states",
+          "transformations",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 3,
+          "entities_and_relations": 92,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 1,
+          "operations": 1,
+          "quantities": 4,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "4ad73d14-74b6-51a3-aa6b-6d7e8eb706f0",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "domain": "biology",
+        "job_id": "d8dcd1fb-d33a-5ee8-a404-a95969fc932d",
+        "source_id": "",
+        "status": "BLOCKED"
+      },
+      {
+        "domain": "ecology",
+        "job_id": "72e80fd2-bf2c-5e32-92cc-484fed9e89b5",
+        "source_id": "",
+        "status": "BLOCKED"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "earth_sciences",
+        "g2_candidate_count": 93,
+        "g2_omitted_count": 0,
+        "g3_id": "17b3fe02-8f0b-563e-b15a-1e6d462f37d1",
+        "g3_omitted": [
+          {
+            "id": "271ffb68-75fe-5209-9a31-dd3f6bec1856",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "19f8d7d3-3138-5525-a006-a92b7365fb36",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c4bba836-e279-5f8e-a4c1-3b6eff2a5682",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8b4d0a44-2bfd-5b56-8e04-4e9e795ecd33",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6628d1ad-bd3a-5047-8635-b1b13ed42f46",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e88207fb-fe54-5a1a-84f2-59f53070aabc",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d608b228-8c5e-5b56-be12-f2a97b613036",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "edd1a8eb-53b6-5c1e-97e1-a80c99b9e4b2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "887a98cc-acd1-51d2-97e5-72eeb3abe93a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8088c345-38d1-586e-94f4-36a3915ccb39",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "29af2069-252c-5294-9355-15913be946b3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7a621592-2fe1-5e10-a916-751818dde38f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b7f42476-8723-5745-8b68-a93a873401ac",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "23d436ec-c75f-5781-9db1-a2e3d4501296",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "ff3867da-e6b9-5d27-9450-205050063516",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "51224c2d-8c28-5d81-92f9-e0f0f1da1f8e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a268b646-1dee-5ff3-8a13-4a6caf400b4c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fffd9f13-e58d-5bb4-94e0-63df8b306f65",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "29bed4ad-ee8c-5616-b5cf-c1312c14c28c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a9ffcab2-94e5-5de5-a568-39adcbd9c1c6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7d642c56-b9fe-529d-a323-a5460c929758",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "caf08706-8d22-5d92-8671-0052bf78c70b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "dfd5ef12-4389-5ce1-9085-4980bdb07a0f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "03732e3b-769a-5ac8-a266-5a4bd670ca6e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "145bb4cc-5c2d-5ff1-a2af-975300730ded",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fe11d3a7-a04d-5c8c-a481-66431f3e9cf6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d4e36b68-4e41-5cfe-a0b3-48d62db19c21",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "675c62ce-b055-5faa-b761-c9005d5e3358",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a51fba13-a359-5eef-bb87-0f63683ede12",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "75aa574e-3e6b-5a91-8e91-065bb8b34e12",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "43f63059-14f7-50ef-b4ca-7e0f5078db27",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "61eb3bb4-a537-5a5e-be8d-94fcc7f8e2e5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f4a190a2-a7e8-522f-ad81-75f4709551be",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "02371ef8-2fb3-5a04-9674-4d33bf24386e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "07b55e6b-32eb-5d95-a119-15672977c501",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "502f162d-5a71-5679-9881-8419a1c2dd78",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "76a8d0ad-0012-58ea-bc1f-a208db69aa6c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6243977b-e8b1-585e-a199-7de818d5098c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "915f0371-56d1-50ba-9026-15697dca0373",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1f5af24c-3927-50f2-a4ec-e542c9f2a7b5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e01c91be-3d7a-5360-85c5-061eb5c5bf7f",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "6a66cde1-e2ad-5b42-a375-b86aa8457540",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "cfffd68e-ff6e-5849-9d41-a731142b727a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "75628f8f-4362-57f7-bf8e-eb1fe8729540",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8d061343-bdc4-5f8b-bbab-f09cec856c9e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c37a49d1-6117-5353-96e7-02a109b96714",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "809ec809-69b3-5e2c-9655-8615f71e97d9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "46126e53-de12-5820-a21f-78f820e216db",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d13e3f29-5fb3-5c87-a147-62cff0908b8c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ae04610e-8a0f-505b-936c-1f5d3d434995",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "dc7e3ad3-051e-526f-b010-f1cbd28cbd66",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "00aa13ed-8c46-5fdf-850e-d1e9dcf9da58",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "dc86d1d2-3756-5979-8691-6e1f00821e97",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2e8f5efb-d39d-511a-94f8-1a22239f7af7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "479207d0-6217-5fe9-827d-b475b7292d9a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bd4019c7-e308-50c1-99e1-04854e1d08d3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "79145312-82d4-5499-9d9c-5c60db784812",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "21b38c67-83bb-57a0-a6d8-c6b1691e13a3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3baedc15-1feb-5ddb-94fe-26c7683a0380",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3ee52be3-2467-5a93-a9fe-fda5ccf1811a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4059d1d5-d695-5373-996f-c8eff63c164f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9d7ae62a-e51e-5ebe-85ae-9566bef1aabd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c049b478-606f-5a04-91aa-ae5c4a052d4c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9bc08358-8a64-580c-9b7a-b74b26701c3f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e55d1472-0e9f-56e8-b11a-79c80a17760d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "00e4eead-b514-58c3-be90-f08ffc039fb7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "9d9f5840-313f-5299-a090-47154279969a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a34b009f-99ff-5368-b0b5-eb7e28f62671",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e52201f6-a023-5a63-90f9-25acd5ea1b7f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d6a4d7d6-c698-589e-a4d4-2328efdd9c92",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d14f49a9-1e84-5c8e-ab63-978cf76b76c1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a3552dec-9bc6-5208-bf55-942fd5a067ad",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "72ffb2f6-0bb0-59d1-bb78-9612388b56ed",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e3fd3bc4-0c4e-593a-8d5c-5b0339fc7a41",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b52f237d-d944-523b-ad08-97dfee52f067",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "16d5b9c8-4dfc-531c-87fa-4ee36690e206",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f5feb05e-8cd9-5d1a-a435-6854512e2a83",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 16,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "1ef6b5c0-f02e-56a9-bea9-68c492aa3011",
+        "knowledge_record_count": 0,
+        "model_id": "aee25d40-65b3-5a39-ac75-78308785700f",
+        "model_missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 17,
+        "native_summary_id": "a744a745-1b90-5b9a-ac40-b119e2f8106e",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 93,
+        "source_id": "e53b15fd-e5fc-5df0-bf35-b501f00586cf",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "What is Hydrology? — water stores, flows and processes",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "conditions",
+          "temporal_mentions",
+          "spatial_mentions",
+          "states",
+          "transformations",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 0,
+          "entities_and_relations": 93,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 3,
+          "operations": 9,
+          "quantities": 5,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "d4b8112b-53c7-5adf-9a73-4999e893f75e",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "astronomy",
+        "g2_candidate_count": 31,
+        "g2_omitted_count": 0,
+        "g3_id": "b74950fc-4535-5f9d-934a-139f17626bdd",
+        "g3_omitted": [
+          {
+            "id": "8d181a84-9845-5a6c-9fb2-caf0f68993f1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "326631b3-4e87-5b02-a3f2-a9053bb47c68",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "df93a153-ed54-53d3-a81d-8706c7601a68",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fed2c3bf-f499-5979-8be9-8a2ea94724f0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4a2d508c-886e-5068-bbf1-a152cbca71dd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "60be2364-6f88-5897-9c2d-f120f5f5f616",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bd16f7c2-ed67-5b86-ac51-9297e200edd6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "22283293-93a7-5584-80c5-5e4c01d34b89",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5f307484-0280-5f96-8991-d985a341c01a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "da1e337b-66a1-59ee-b0a2-da34e7c87611",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b2952760-7aff-5cf1-869a-aad2b7299caf",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d8289ba1-1e4e-5d80-9447-d70a718e0deb",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5fc7821e-b410-59cd-b70b-ff7a5b1df127",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1135700a-d77b-5174-b4ec-f49ad762a115",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "fec9b61a-e77e-5787-bb37-65bab13ae97b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e3a2c6e0-055d-50f7-9966-5f99e27e781e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "572c9f6c-d713-5487-bb3e-4d2b7556d8f0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e444c13d-a4a3-593e-b6b5-655538984f20",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f46c7829-6aef-5ca0-bf16-d94866a80a2c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e4437be9-25e3-5ed3-a062-b15d4328cf40",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a8154c9d-89c8-5e27-901b-5ba5f25edcfb",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "062f5aac-c448-55ef-a7fe-dd945e1cf830",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "736bea53-f052-5859-9ccc-009592cf13ca",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "66c8cf70-c87d-5ee4-8b02-d9ea5913d935",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "89514d16-87c3-5b61-8715-8b293478703a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "579f1492-3b95-5166-98bb-8fa6761627a0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "3f49bec3-9419-5561-90b0-d60c3a817195",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 4,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "f7d4cbd1-dfb1-57a1-90cc-e65f9450fe9e",
+        "knowledge_record_count": 0,
+        "model_id": "cad7783b-1a2c-5c2d-9a52-1e12d9168c56",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 2,
+        "native_summary_id": "6f052c2f-db55-5b24-afea-def440bb8b17",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 31,
+        "source_id": "a153291a-2759-5b6a-9a0d-b9dbff36faac",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Solar System Facts — bodies, scales and formation",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "operations",
+          "states",
+          "transformations",
+          "methods",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 2,
+          "entities_and_relations": 31,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 2,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "502efcbb-b7c3-5530-86f0-e39d107248e2",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "computer_science",
+        "g2_candidate_count": 8,
+        "g2_omitted_count": 0,
+        "g3_id": "c72e1d52-5c5f-5f8f-9936-cf2b76fff55e",
+        "g3_omitted": [
+          {
+            "id": "7b773526-72a9-5d08-b6b8-934e37691080",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "204d7a77-5eae-53ab-9700-e0bc1d3e82f6",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "89e611dd-17a6-599a-abab-5d75005edd05",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a8be8335-4ad2-5aae-afbc-18e9bd8d67a1",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "674adaf6-7aa2-5b9d-83a8-f34d18b66c91",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "856fea5a-bb4f-5898-8272-f8ddac770b18",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "e44280fc-772b-5b96-a3c7-763fa6a0e586",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 1,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "5e81d89b-5461-55c5-8ee7-5cae0cd9d533",
+        "knowledge_record_count": 0,
+        "model_id": "4d357023-fdcc-5fca-bae2-69e1f637c352",
+        "model_missing_components": [
+          "conditions",
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 1,
+        "native_summary_id": "0d553580-49ec-5c4e-9d27-e9c4d8ed4759",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 8,
+        "source_id": "e5e2b2fc-56d1-5516-aa87-a08729d366f7",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "IoT-Enabled Smart City Framework — architecture and systems",
+        "typed_world_representation_absent": [
+          "quantities",
+          "units",
+          "equations",
+          "conditions",
+          "temporal_mentions",
+          "spatial_mentions",
+          "operations",
+          "states",
+          "transformations",
+          "methods",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 0,
+          "entities_and_relations": 8,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 0,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "c2734099-dbca-518a-851f-ddb6a10926b2",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "linguistics",
+        "g2_candidate_count": 40,
+        "g2_omitted_count": 0,
+        "g3_id": "d2ea12cf-d85d-5ec3-8a5f-14736e9e7df0",
+        "g3_omitted": [
+          {
+            "id": "a30d1397-9a8d-584d-8768-2cf8b305541c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "395f4f96-1efd-5b59-8b5f-8eeb130e0399",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b41a661e-317b-58d9-ab6d-8ebd2b0b1fa2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b5380ab1-fc1c-5016-b992-bb7e8cc70568",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1c5ec495-a4c5-5000-a31d-c69edf27646f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6cc08bf7-2070-5874-98fd-3690183139fd",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1471a3f6-5956-5702-8260-41e140c9bb80",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5d21bfa2-d35b-5990-8115-9dfe090c46f8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2b863c33-69e5-5513-ab46-1dc392103acb",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c5d81cc8-4820-567f-8a6d-b0dec35d0f07",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "61ad6b81-5293-5e17-b14e-afda0b9dc9f8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0e24f8cb-19d0-55d0-9944-698264f9ef84",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "187dc19d-03e4-590b-b9fc-5c22da226641",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "eba13e28-75af-5c12-862a-e39d4e782997",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6881faf4-6f66-5b41-a3c9-a034d8140e7c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "02c91714-4c95-5a71-be3b-8c44833963eb",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "cf60101c-26e6-53d3-a16c-fc0ac46c1224",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "24413a08-42b0-570d-97c4-d73287b70426",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "1f37afdf-fd12-58aa-8f4b-8013c788dff8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "59b05d17-aa35-59b2-ace8-d0db102da273",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8320feaa-cc20-5cf2-a6e7-631704199b7b",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4b440b62-9b7f-53f2-bafe-4bf4c8794710",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "653876a3-414e-5648-85f4-c6646fe7de85",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "37d92761-f4e8-5963-aeed-4ac359be0cde",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a7f9ef43-6493-5ced-909b-8747fbafc800",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "dbf627e7-704b-54d5-8d0f-7774dd04259f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "24a09c5e-28c4-5feb-b564-63fad22f1d7c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "30ef520a-af06-55ff-95a0-1feeb81cdd2e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "32188cec-d9b2-532b-8158-e02529f511d2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "070fbd5d-37ef-5e58-85b9-9d864de79fe5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5157a4f5-91da-5ee7-8e70-5c5428a33793",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 9,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "79b35d3e-4d21-59bd-8239-e65123480cd2",
+        "knowledge_record_count": 0,
+        "model_id": "76485e84-c30c-5cdc-876f-32e585d0292b",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 8,
+        "native_summary_id": "da10f17e-a4f2-50fa-8b70-de635e87224d",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 40,
+        "source_id": "cf2f9a7f-0e83-5680-9bc0-fdb2060faa31",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Census FAQs on language use — survey concepts and scope",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "operations",
+          "states",
+          "transformations",
+          "methods",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 2,
+          "entities_and_relations": 40,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 6,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "ee23952e-2fd3-5bd9-b298-a245beefbf61",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "history",
+        "g2_candidate_count": 31,
+        "g2_omitted_count": 0,
+        "g3_id": "bb898210-d236-50aa-a181-6f8fff2e60be",
+        "g3_omitted": [
+          {
+            "id": "3c0d95c0-edd5-5c74-ab15-6433adeac234",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2f1de91e-6c9b-5806-b371-5f3f68b5d1a8",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6bd0bb46-21b3-5c8f-8a36-acbee787f900",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "af217589-f48f-5b29-b90e-ba653e8acca3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6db28f04-003c-5c8d-9818-6404a045c79e",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0268e0ba-1bae-56e4-8289-adb49f4dca50",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b2184ce9-0a87-5add-a2cf-72d72f04691d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c6d13c74-0f22-5db5-be3d-4b7169b5cad3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "dc1e8d1c-3829-53f0-8ccd-e2e1d94e14fa",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "5551285d-5472-5d3a-83d7-86d5935ac102",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6c50db59-cb4a-52fb-a449-f4eba322af6f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "716cf76f-ad92-5d92-a180-43fbb892ef79",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "6b39c7e9-3cff-5580-ac5a-c9138ca8dace",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "4414ec08-7270-5ece-9ac5-dc1a73d9fc2c",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0726bfcb-f361-5950-89e1-fb11ed0825b9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "51ffd26f-4623-53e9-8bda-e40f2a01ada4",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "fbc713d4-0d73-5ed2-8da6-6cd8d8b1f9e9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ad4c4019-fb96-5cf3-93bc-74a8130b3c77",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a7daf8e1-59ff-5d2e-9b1c-34db1b803db2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "792d9839-fc84-5d73-a6bb-97bdf94dabec",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e613943a-ce8e-5e2f-847b-7e145d90109d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "95e72fdc-ce5f-5ce8-a195-ae3cb9bcc7b7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a150c6c9-1d3c-5fdd-ac87-555c2e919771",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "a8336b01-11b7-5e57-a210-bb19975d3133",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "e7c9a479-1434-57e0-b981-8c996197da3a",
+            "reason": "reference_unresolved"
+          },
+          {
+            "id": "e74ea41b-4f59-5aa8-9374-ebf991aeac55",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "f0b18f1d-6642-5338-88cd-6ec15b42d003",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "71fa67bd-531e-5a62-83dc-1d79db63cc25",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 3,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "7161e802-4def-59f5-847c-f8fa9d093ff6",
+        "knowledge_record_count": 0,
+        "model_id": "c253d1d7-da17-5e86-8a99-2be483358029",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 5,
+        "native_summary_id": "4d0c1e91-2aee-584c-b6d8-42bbdda34f81",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 31,
+        "source_id": "98397bc9-ba62-51ce-8e9f-70d48531eb91",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Declaration of Independence — National Archives transcription",
+        "typed_world_representation_absent": [
+          "quantities",
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "operations",
+          "states",
+          "transformations",
+          "methods",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 2,
+          "entities_and_relations": 31,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 0,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "b762996e-d802-55ca-9ddc-3f3bc1dc711f",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "geography",
+        "g2_candidate_count": 67,
+        "g2_omitted_count": 0,
+        "g3_id": "9742a54d-b66b-5be5-a678-a5074bdc0991",
+        "g3_omitted": [
+          {
+            "id": "f07eaee7-b22f-598e-ac8c-59f0b1ac81f2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "92a8727a-846b-50e7-ab03-81056174f723",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "bcf9a321-009f-5fcd-8377-0a2430f49a00",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "2a7fbbe9-9c13-51d7-8bd6-fc46abce85e7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7b729cb8-beb7-5ef8-ba83-0862bf153285",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "0629c9f9-eb9c-5159-89b9-e88f64e255e0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "58600d4c-17e0-5286-a26e-aacabbce4268",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "04b80a57-aca2-5ea2-975b-2ebd75447b2f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6e7d9f93-d0c7-5d40-bd88-46668c4bb80f",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "aa31dea7-4b97-5398-8929-867ea18462e7",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b5a52273-96d8-5728-a2cf-b10ac09e9c97",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "4238bba5-de56-5c6f-a007-2d0dbd017707",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "95b7cf23-ab99-505a-bbbc-22e60d82fec9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "28e88bce-ba57-5a2b-a4f2-414c884560e9",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "66551963-632b-55ca-b6de-1f4a4471c817",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "c1db2693-873b-5793-9b03-31a8b4cd6da2",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "d83b05b5-dfa4-51e3-96fe-e89d9cf9d4c5",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ed6d86b2-0e6b-50d4-a3d6-c44843c887b0",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "8156cefd-0e30-527a-9f56-db59d234bcbc",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "783c4836-2c71-5d66-b7a5-9cc253f10c01",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "96d794a3-5dcf-59d5-a399-68a85a43374a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "6ca109ac-e811-5f1d-b186-2139485079f9",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 45,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "45a1d557-900d-53de-88d5-a65cf5008382",
+        "knowledge_record_count": 0,
+        "model_id": "5b309e0d-1291-5d39-902d-eeb5edbd5bb8",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 43,
+        "native_summary_id": "1c82323c-8bc2-5703-b972-00128e86ce99",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 67,
+        "source_id": "4aa207d2-1b67-5020-958c-eb213b9a0e9d",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "Census Geography Program Glossary — entities and spatial hierarchy",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "states",
+          "transformations",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 1,
+          "entities_and_relations": 67,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 1,
+          "operations": 1,
+          "quantities": 5,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "bb777cce-4a0d-5410-9a59-431795b4dca8",
+        "typed_world_representation_status": "typed_world_representation_built"
+      },
+      {
+        "assertion_count": 0,
+        "composition_status": "composed_candidate",
+        "concept_count": 0,
+        "domain": "human_sciences",
+        "g2_candidate_count": 11,
+        "g2_omitted_count": 0,
+        "g3_id": "4346ca1c-7df8-5a17-be2c-b27fb92b3e00",
+        "g3_omitted": [
+          {
+            "id": "c3874f9e-acad-506e-aed0-aa1352690d8d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "093e1372-39b7-5e14-bc28-7456ab4e7fd3",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b58e719c-2dda-54fb-9853-0d9a32e1cdda",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "7946f359-3e8b-5527-8e6d-b745f7473868",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ecf6f5bc-a772-5cb5-a4e3-9f0c7dd4eb38",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "b923e250-d00a-5379-a7dd-dc9128e9553d",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "aa6f41f5-365d-56d0-8cb5-1b92f5e5c81a",
+            "reason": "relation_not_semantically_classified"
+          },
+          {
+            "id": "ae10204b-6715-5694-a401-69646ebecad6",
+            "reason": "relation_not_semantically_classified"
+          }
+        ],
+        "g3_relation_count": 3,
+        "g3_status": "candidate_structure_constructed",
+        "g3_typed_state_transition_count": 0,
+        "job_id": "f6f0ab01-465e-5c7a-9d54-dbeaae6064d5",
+        "knowledge_record_count": 0,
+        "model_id": "70bcad1c-9b9d-5d3a-a21c-abb639d81356",
+        "model_missing_components": [
+          "states",
+          "transitions",
+          "laws",
+          "equations",
+          "observations",
+          "methods"
+        ],
+        "model_status": "candidate_model_built",
+        "native_summary_claim_count": 1,
+        "native_summary_id": "ba1e6717-d5bc-587e-bc39-2fd7f25e94a7",
+        "native_summary_status": "organized_candidate_summary",
+        "proposition_count": 11,
+        "source_id": "df89d2ac-6f71-51c2-9d8d-b281edfa92cf",
+        "status": "COMPLETED_IN_SCOPE",
+        "title": "How the Census Bureau Measures Poverty — definitions and conditions",
+        "typed_world_representation_absent": [
+          "units",
+          "equations",
+          "temporal_mentions",
+          "spatial_mentions",
+          "operations",
+          "states",
+          "transformations",
+          "methods",
+          "exceptions"
+        ],
+        "typed_world_representation_components": {
+          "conditions": 2,
+          "entities_and_relations": 11,
+          "equations": 0,
+          "exceptions": 0,
+          "methods": 0,
+          "operations": 0,
+          "quantities": 3,
+          "spatial_mentions": 0,
+          "states": 0,
+          "temporal_mentions": 0,
+          "transformations": 0,
+          "units": 0
+        },
+        "typed_world_representation_id": "796f54d5-a359-592d-98d7-7406023d8b93",
+        "typed_world_representation_status": "typed_world_representation_built"
+      }
+    ],
+    "source_text_persistence": false,
+    "status": "CAMPAIGN_RECORDED_PARTIAL_PENDING_REVIEW",
+    "typed_world_representation": "IMPLEMENTED; candidate records are reconstructible from stored proposition IDs and source locators; no truth promotion"
+  },
+  "second_traversal": {
+    "deepened": "UWG-native G1-to-G2 source proposition links, typed G2-to-G3 candidate model, historical predicate family adapters, same-objective answer composition, and persisted/retrieved explanatory experience; LOT15 now persists reroute comparison and contribution deltas; LOT16 answer composition consumes source-linked historical summaries. MemZum positive activation drives read-only cross-memory navigation; Fractal nested memberships expand into canonical leaf retrieval; SRL verified reload anchors feed dynamic resume; explicit ContinuumContext continuation is consumed by resume; intent experience candidates feed method selection; collective trail outcomes remain bounded preference guidance.; six fail-closed Anti-Ouroboros executors under caller-supplied Brody policy; non-empty OpenStax candidate comprehension and Open-Meteo reanalysis acquisition; same-problem resume after acquisition; canonical summary consumer after restart; architecture boundary documenting UWG infrastructure and Brody cognitive authority.",
+    "degradation": "No decrease observed on the narrow held-out proposition identity measure. Summary fidelity and broader scientific quality are not compared.",
+    "evidence": "artifacts/v0.29/reports/UWG_INTERNAL_HISTORICAL_CONVERGENCE_V0.29.json",
+    "explicit_gaps": "Six candidate relations are omitted for unresolved references; V0.19 exposes zero explicit proposition conditions; no science-specific water-cycle method was associated.",
+    "g2": "41 source-linked candidates; typed families: 3 causal, 2 classification, 3 flow, 12 interaction, 2 location, 6 property, 2 transformation; 11 remain unclassified.",
+    "g3": "23 typed source-linked relations; 1 classification/definition, 6 property, 2 flow, 2 transformation, plus causal, interaction and location families. Four flow/transformation relations do not yield state transitions because endpoints are not explicitly typed states.",
+    "governance": "Historical source databases read-only; reference atoms evaluation-only; FREEZE=HOLD; RELEASE=HOLD; no push or merge.",
+    "queue_integration": "Keep lots 09-18 partial until dependent operations converge and functional campaigns are complete; resume partial traversal from lot 15. No V0.19 campaign replay, no deduplication, and no scientific truth promotion.",
+    "retained": "All 41 V0.19 proposition identities occur in every available V0.19-V0.29 candidate database; V0.19 source-free summary IDs are retrievable and relevant source-linked summaries are now consumed by the native answer composer with candidate/provenance labels.",
+    "same_objective_comparison": "V0.19 and V0.29 both retain 5/5 held-out proposition identities for the identical water-cycle relation question; broader scientific quality is unevaluated",
+    "scope": "Second traversal continues through partial components and their UWG consumers; this construction pass extends lots 15-18 and architecture boundaries while preserving Brody as the cognitive authority.",
+    "source_search": "GitHub bounded searches for exact ARSRepresentation/ARDState and original ARD definitions returned no relevant original source; results were unrelated and do not prove global absence. Local donor source inspection remains read-only.",
+    "status": "PARTIAL",
+    "unused_or_no_effect": "Two persisted V0.19 summaries are retrieved but not consumed by the answer. Experience retrieval consumed 18 guidance contributions and changed ranking, while the path and answer premises remained unchanged; no truth effect."
+  },
+  "source_policy": {
+    "KX108_authority": "UNCHANGED",
+    "consultation": "authorized read-only",
+    "donor_mutation": false,
+    "local_adaptation": "authorized in UWG candidate",
+    "local_retrieval": "authorized isolated workspace",
+    "merge": false,
+    "public_copy_of_uncleared_donor_code": false,
+    "publication": false,
+    "push": false
+  },
+  "traversal_state": {
+    "campaigns_and_global_gates": "Construction campaigns and global regression completed for this pass; second traversal remains partial and must continue before closure.",
+    "first_traversal": "COMPLETED_WITH_PARTIAL_COMPONENTS",
+    "lots_traversed": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "second_traversal": "IN_PROGRESS_COMPONENT_CONVERGENCE"
+  },
+  "version": "V0.29"
+}

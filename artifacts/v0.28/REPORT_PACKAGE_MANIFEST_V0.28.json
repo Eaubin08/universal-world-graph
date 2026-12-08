@@ -1,0 +1,25 @@
+{
+  "candidate_db": "artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+  "candidate_db_integrity": "ok",
+  "candidate_db_sha256": "8a9c676c68466f4391e143f0cb7d8450651737b3e529ccf696be26237911a4a4",
+  "candidate_db_size_bytes": 1182429184,
+  "file_count": 8,
+  "report_files": {
+    "ACQUISITION_METHODS_AND_LEARNING_V0.28.json": "0c6171757238d371a091a3825455ebb8d9f2eb1b57a19d6c959cca09c5edfc6f",
+    "ACTIVE_MEMORY_CONTRIBUTIONS_V0.28.json": "9a115216fa3d890baec6f513a5bda9ac792d4f99b938c6a4349ebf330a577aca",
+    "COGNITIVE_PATHS_AND_NATIVE_ANSWERS_V0.28.json": "564d6d4082b5ec984fcae2bed293602fad9c1bb25133adbd2d1356294f49ad6b",
+    "COGNITIVE_QUALITY_AND_COMPARATIVE_EVALUATION_V0.28.csv": "ac61667e123f382f7432c8e70956798d3342145c0753640bda434b1c78b598f1",
+    "GLOBAL_METRICS_TESTS_AND_REMAINING_FRONTIER_V0.28.md": "2db707694e65f7d130612839dca866f69db38be2fbca4ddf68a970eb6f39179f",
+    "IMPLEMENTATION_REPORT_V0.28.md": "847b4b398a779c17f188ee629f82e1598bc8392f967a49d1c87989e8421c11eb",
+    "MEMORY_CAPITALIZATION_AND_STORAGE_V0.28.json": "e7a229a7508102a95bc7e73d214221e5d9925b042015f85c6e76467ab0492879",
+    "SEMANTIC_RESOLUTION_AND_IDENTITIES_V0.28.json": "1d912d4ebeeb91bf2c654f58d316a4772c493193c98f66f4de6811bd7b4f9aea"
+  },
+  "sha256": "7043961390318a9ac1f76e6106457457e628d2042708c8c158ce98b52f8a3d83",
+  "size_bytes": 45787,
+  "source_db": "artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+  "source_db_integrity": "ok",
+  "source_db_sha256": "3f3e5ab6b096fcc4e90ba38848b28ecd812a49e4bb89f3b8707501552e0ab8a3",
+  "source_mutated": false,
+  "zip": "artifacts\\v0.28\\UWG_V0.28_REPORTS_METRICS.zip",
+  "zip_integrity": "ok"
+}

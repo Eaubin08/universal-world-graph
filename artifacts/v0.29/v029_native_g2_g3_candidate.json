@@ -1,0 +1,44 @@
+{
+  "status": "candidate_structure_constructed",
+  "graph_level_from": "G2",
+  "graph_level_to": "G3",
+  "selection_origin": "caller",
+  "structure_id": "058813db-0e5f-550b-b21f-25e418390769",
+  "knowledge_ids": [
+    "2bf68e25-ec99-5615-8288-0d6d68bc032b"
+  ],
+  "state_transformations": [
+    {
+      "id": "1460bc63-087b-501e-82f3-cce6cea682f7",
+      "record_type": "world_transformation_candidate",
+      "source_knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+      "source_proposition_id": "43ffef70-a19e-5358-b9e9-14b26e359520",
+      "source_endpoint_id": "bfcf4cc1-39f9-5c46-ad73-9e12d32efb06",
+      "target_endpoint_id": "1e9ca9f2-8b1b-5549-8c6b-d2decf35c73e",
+      "transformation_relation": "flows_through",
+      "relation_family": "flow",
+      "conditions": [],
+      "provenance_ids": [
+        "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+      ],
+      "source_locator": "line:20:sentence:15",
+      "epistemic_status": "source_attributed_transformation_candidate",
+      "execution_status": "DESCRIPTIVE_NOT_SIMULATED",
+      "context": {
+        "adapter": "historical_world_state_transformation_contract",
+        "endpoints_are_states": false,
+        "state_interpretation": "not_established",
+        "physical_validity": "not_independently_evaluated"
+      }
+    }
+  ],
+  "omitted": [],
+  "selection_trace": [
+    {
+      "knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+      "objective_overlap": 2.24,
+      "selection_reason": "objective_argument_match",
+      "expansion_depth": 0
+    }
+  ]
+}

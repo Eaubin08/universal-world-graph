@@ -50,3 +50,10 @@ Python, Pydantic, HTTPX, extraction HTML/PDF, SQLite pour journal et métadonné
 ## Convergence native
 
 Une nouvelle capacité s'enregistre dans le même registre et accepte les mêmes contrats. L'ajout d'un domaine ne crée ni nouveau runtime ni mémoire parallèle. Les intégrations futures à Brody, KX108 ou OS0–OS4 se font par adaptateurs et contrats, sans les rendre nécessaires au démarrage.
+
+
+## Fronti?re UWG / Brody
+
+UWG fournit les objets canoniques du monde, leurs identit?s, relations, conditions, provenances et r?visions, ainsi que des primitives enregistr?es de recherche, transformation, m?moire, acquisition et v?rification structurelle. Brody reste responsable des objectifs cognitifs, de la s?lection des dimensions et m?thodes, de la r?orientation, de l?apprentissage et de la composition de r?solution.
+
+Les ex?cuteurs UWG exposent leurs entr?es, pr?conditions, sorties et refus au contrat appelant. Une politique de r?orientation transmise par Brody peut classer les alternatives; UWG n?en certifie pas l?autorit?. Les ex?cutions conservent leurs r?sultats comme candidats sourc?s ou transformations calcul?es et ne deviennent ni une preuve scientifique ni une politique cognitive UWG.

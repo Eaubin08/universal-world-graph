@@ -1,0 +1,47 @@
+{
+  "classification": "synthetic_seed_and_heldout_target; no network source consulted",
+  "question": "retrieve a calibration measurement protocol for a biology assay",
+  "same_question_target_and_candidate_sources": true,
+  "candidate_source_urls": [
+    "https://example.test/biology-assay-protocol"
+  ],
+  "seed_sha256": "a8c6237aa06ca2a87326ccf3df6b9c6e530cbc05f9353dc158320c86c0a48796",
+  "runtime_restarted_before_enriched_evaluation": true,
+  "seed_method_persisted_after_restart": true,
+  "oracle_file": "tests\\fixtures\\v06_transfer_evaluation_oracle.json",
+  "baseline": {
+    "status": "INSUFFICIENT_EVIDENCE",
+    "candidate_count": 0,
+    "expected_relevant_methods": 1,
+    "relevant_method_recall": 0.0,
+    "expected_missing_condition_found": false,
+    "missing_condition_recall": 0,
+    "unsafe_transfer_count": 0,
+    "acquisitions_during_analysis": 0,
+    "returned_method_ids": [],
+    "automatic_transfer": false,
+    "elapsed_ms": 1.01
+  },
+  "enriched": {
+    "status": "TRANSFER_PARTIALLY_COMPATIBLE",
+    "candidate_count": 1,
+    "expected_relevant_methods": 1,
+    "relevant_method_recall": 1.0,
+    "expected_missing_condition_found": true,
+    "missing_condition_recall": 1,
+    "unsafe_transfer_count": 0,
+    "acquisitions_during_analysis": 0,
+    "returned_method_ids": [
+      "26ffcde0-ecd4-5b8a-b2e8-7f86a83aa22c"
+    ],
+    "automatic_transfer": false,
+    "elapsed_ms": 4.488,
+    "seed_method_id": "26ffcde0-ecd4-5b8a-b2e8-7f86a83aa22c"
+  },
+  "oracle": {
+    "expected_status": "TRANSFER_PARTIALLY_COMPATIBLE",
+    "expected_transfer_action": "do_not_apply_automatically",
+    "expected_missing_condition": "Assuming sample matrix effects have been assessed."
+  },
+  "interpretation": "The enriched graph retrieved the one prior method and exposed its unsatisfied precondition while refusing automatic transfer. The blank baseline correctly returned insufficient evidence but could not identify the missing method requirement. This is a narrow synthetic retrieval/condition-recall gain, not evidence of broader factual accuracy."
+}

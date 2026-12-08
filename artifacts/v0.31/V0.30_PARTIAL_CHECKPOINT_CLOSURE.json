@@ -1,0 +1,36 @@
+{
+  "record_type": "administrative_partial_checkpoint_closure",
+  "version": "V0.30",
+  "closed_at": "2026-12-08T11:42:48.027179+00:00",
+  "status": "CLOSED_AS_PARTIAL_CONSTRUCTION_CHECKPOINT",
+  "completion_claim": false,
+  "remaining_lots": "LOT A-R responsibilities remain open and continue in V0.31.",
+  "candidate_preserved_at": "artifacts/v0.30/uwg_v030_candidate.sqlite3",
+  "v031_candidate_is_logical_sqlite_backup": "artifacts\\v0.31\\uwg_v031_candidate.sqlite3",
+  "preserved_v030_metrics": {
+    "nodes": 151074,
+    "relations": 110064,
+    "integrity": "ok",
+    "tests_passed": 233,
+    "tests_skipped": 1,
+    "tests_failed": 0
+  },
+  "inherited_v029_metrics": {
+    "nodes": 137781,
+    "relations": 93459,
+    "concepts": 7287,
+    "entities": 11062,
+    "knowledge": 1061,
+    "assertions": 5048,
+    "semantic_propositions": 3798,
+    "methods": 478,
+    "summaries": 135,
+    "world_events": 58,
+    "world_periods": 255,
+    "trees": 34,
+    "tests_reported_passed": 233
+  },
+  "v030_reports_archive": "UWG_V0.30_REPORTS_METRICS.zip",
+  "freeze": "HOLD",
+  "release": "HOLD"
+}

@@ -1,0 +1,14 @@
+{
+  "restart_recall_exercised": true,
+  "problems_before": 91,
+  "problems_after": 91,
+  "sample_ids_preserved": true,
+  "candidate_db": "artifacts/v0.21/uwg_v021_candidate.sqlite3",
+  "registered_reconstruction_capabilities": [
+    "cognitive.problems.ingest_losses",
+    "cognitive.problems.list",
+    "cognitive.reconstruct",
+    "cognitive.reconstruct_resume",
+    "semantics.resolve_references"
+  ]
+}

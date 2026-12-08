@@ -1,0 +1,707 @@
+{
+  "construction": {
+    "derived_nested_candidates": [
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "e3b29c03-ebbd-5206-98bc-9516f6c12930",
+        "label": "condensation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "0b303f76-ebcb-554e-a0f4-854450629fdb",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "condensation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "dcce8eec-3150-51f0-bd9c-a63ab1c40507",
+        "label": "Runoff is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "169983e8-7ee0-571b-9e2d-2f96a6c0c464",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "Runoff"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "05c692bb-3b3f-54b0-9bc4-cc823354a73b",
+        "label": "precipitation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "2bd77a30-88f6-5a60-8fe0-ec4f5d68dec1",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "precipitation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "derivation": "explicit_nested_inclusion",
+          "independent_validation": false,
+          "source_body_persisted": false,
+          "source_object_value": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff"
+        },
+        "domain": "earth_science",
+        "epistemic_status": "source_attributed_nested_relation_candidate",
+        "graph_level": "G2",
+        "id": "7a5bd05b-a935-5593-9fbb-5a9d234b6c4b",
+        "label": "Evaporation is listed among aspects of hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "polarity": "positive",
+        "predicate": "aspect_of",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "explicit source complement pattern: aspects/components/stages/processes of X including Y",
+          "selected_family": "part_whole",
+          "status": "nested_enumeration_candidate"
+        },
+        "relation_type": "part_whole_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "c153c1b1-a1f3-5d8b-878c-6858db083319",
+        "surface_object": "hydrologic cycle",
+        "surface_predicate": "listed_as_aspect_of",
+        "surface_subject": "Evaporation"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "dab12c85-248a-546c-b8e0-34095f7184b9",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "8ae5b81e-7a82-50a4-8fe3-74eaaa437b41",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "13304560-17f8-53fd-a6b2-18d4b18d855a",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "74e6dc75-c3f7-5a87-81f6-d15a577b1b71",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "c2df9355-b527-5f86-9160-7e11945d80c6",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "9e267852-8a6e-555f-b460-3629deaadb9c",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "hydrology",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "1adda853-1e7e-5f56-8981-272796718b20",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "dbdfb558-e84c-56d1-960d-03c8a87e8c97",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "1812abfe-a23a-5eeb-8438-27638e51aa6c",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "547be8b1-b321-5bb9-bf27-a726cb0e1cab",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "d72453b1-627c-54db-b527-508768162bb7",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "f7b51bba-dc33-513b-9d84-4447aa76deed",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "74e6dc75-c3f7-5a87-81f6-d15a577b1b71",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "earth_science"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "5b68e178-4c86-56da-abde-b4f710b488cb",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "9e267852-8a6e-555f-b460-3629deaadb9c",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "cross_domain_alignment_is_candidate": true,
+          "derivation": "passive_naming_construction",
+          "endpoint_domains": [
+            "earth_science",
+            "hydrology"
+          ],
+          "identity_merge_performed": false,
+          "original_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+          "source_body_persisted": false
+        },
+        "domain": "hydrology",
+        "epistemic_status": "source_attributed_terminology_candidate",
+        "graph_level": "G2",
+        "id": "fae22d8a-a763-5928-8711-6b482d4fc6c3",
+        "label": "water cycle is also named hydrologic cycle",
+        "modality": "asserted",
+        "object_id": "dbdfb558-e84c-56d1-960d-03c8a87e8c97",
+        "polarity": "positive",
+        "predicate": "also_named_as",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "confidence_margin": 0.0,
+          "evidence": "passive naming construction with compatible subject and predicate-complement roles",
+          "selected_family": "identity",
+          "status": "terminological_alias_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "366aaec4-89a7-56f6-9090-3d49d3a3b7cc",
+        "surface_object": "water cycle",
+        "surface_predicate": "also_named_as",
+        "surface_subject": "hydrologic cycle"
+      }
+    ],
+    "direct_candidates": [
+      {
+        "conditions": [],
+        "context": {
+          "not_independently_verified": true,
+          "reference_status": "not_applicable",
+          "selection_origin": "multi_signal_relation_characterization",
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48
+        },
+        "domain": "earth_science",
+        "epistemic_status": "semantic_relation_candidate",
+        "graph_level": "G2",
+        "id": "a7ab6d10-1823-5d33-b2b4-977b813a210d",
+        "label": "Orbiting satellites collect data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff",
+        "modality": "asserted",
+        "object_id": "fd8d5a93-e240-5cc7-9316-c05498de1112",
+        "polarity": "positive",
+        "predicate": "collect",
+        "provenance_ids": [
+          "48b72272-baeb-539b-a368-39090cfa7f23"
+        ],
+        "quantifier": "unspecified",
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "argument_roles": {
+            "object": "dobj",
+            "subject": "csubj"
+          },
+          "candidates": [],
+          "conditions": [],
+          "confidence_margin": 0.0,
+          "domain": "earth_science",
+          "modality": "asserted",
+          "polarity": "positive",
+          "quantifier": "unspecified",
+          "rationale": "multi-signal candidate from predicate construction, syntactic roles, argument form, conditions, and domain context; lexical cue alone is insufficient",
+          "relation_type": "unclassified_relation_candidate",
+          "selected_family": "unclassified",
+          "source_locator": "sentence:102:token:2613",
+          "status": "unclassified_relation_candidate"
+        },
+        "relation_type": "unclassified_relation_candidate",
+        "source_id": "48b72272-baeb-539b-a368-39090cfa7f23",
+        "source_locator": "sentence:102:token:2613",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+        "subject_id": "421e293e-8e02-5cef-8b5f-adad9b86e183",
+        "surface_object": "data relevant to all aspects of the hydrologic cycle including evaporation transpiration condensation precipitation and runoff",
+        "surface_predicate": "collecting",
+        "surface_subject": "Orbiting satellites"
+      },
+      {
+        "conditions": [],
+        "context": {
+          "not_independently_verified": true,
+          "reference_status": "not_applicable",
+          "selection_origin": "multi_signal_relation_characterization",
+          "source_status_preserved": "asserted_in_source",
+          "uncertainty": 0.48
+        },
+        "domain": "hydrology",
+        "epistemic_status": "semantic_relation_candidate",
+        "graph_level": "G2",
+        "id": "ab9f1479-f79a-5bdc-9dde-266f23c7cb61",
+        "label": "the water cycle call the hydrologic cycle in many scientific textbooks and educational materials",
+        "modality": "asserted",
+        "object_id": "7352d902-35ea-5dcb-9075-a06e1852f0c3",
+        "polarity": "positive",
+        "predicate": "call",
+        "provenance_ids": [
+          "d3728e57-7f54-57ef-9147-54179b22ade5"
+        ],
+        "quantifier": "unspecified",
+        "record_type": "semantic_knowledge_candidate",
+        "relation_interpretation": {
+          "argument_roles": {
+            "complement": "oprd",
+            "subject": "nsubjpass"
+          },
+          "candidates": [
+            {
+              "evidence": [
+                {
+                  "cue": "called",
+                  "type": "lexical_construction"
+                }
+              ],
+              "family": "identity",
+              "relation_type": "identity_relation_candidate",
+              "score": 2.4
+            }
+          ],
+          "conditions": [],
+          "confidence_margin": 2.4,
+          "domain": "hydrology",
+          "modality": "asserted",
+          "polarity": "positive",
+          "quantifier": "unspecified",
+          "rationale": "multi-signal candidate from predicate construction, syntactic roles, argument form, conditions, and domain context; lexical cue alone is insufficient",
+          "relation_type": "identity_relation_candidate",
+          "selected_family": "identity",
+          "source_locator": "sentence:5:token:91",
+          "status": "relation_type_candidate"
+        },
+        "relation_type": "identity_relation_candidate",
+        "source_id": "d3728e57-7f54-57ef-9147-54179b22ade5",
+        "source_locator": "sentence:5:token:91",
+        "source_parse_status": "candidate",
+        "source_proposition_id": "18e16cde-82c0-5112-b11d-14073fde93c0",
+        "subject_id": "0ae3232c-40b1-53a3-8e65-d7724a92f356",
+        "surface_object": "the hydrologic cycle in many scientific textbooks and educational materials",
+        "surface_predicate": "called",
+        "surface_subject": "the water cycle"
+      }
+    ],
+    "omitted": [],
+    "source_proposition_ids": [
+      "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+      "18e16cde-82c0-5112-b11d-14073fde93c0"
+    ],
+    "status": "candidate_construction"
+  },
+  "identity_policy": "alias candidates preserve distinct stored identities; no automatic identity merge",
+  "limitations": [
+    "Nested enumeration extraction is limited to explicit aspects/components/constituents/stages/processes-of-X-including-Y complements.",
+    "Only exact single-token member labels are extracted when the acquired parser flattened list punctuation.",
+    "Candidate relations retain source locator and are not independently scientifically verified."
+  ],
+  "source_propositions": [
+    "1883f0c2-4b6b-5da2-b574-e93efb61acad",
+    "18e16cde-82c0-5112-b11d-14073fde93c0"
+  ],
+  "status": "EXERCISED; candidate semantics only"
+}

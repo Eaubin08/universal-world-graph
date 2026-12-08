@@ -1,0 +1,160 @@
+{
+  "candidate_database": {
+    "classification": "logical categories by existing node kind; source DB is read-only",
+    "categories": {
+      "epistemic_support": {
+        "nodes": 9568,
+        "payload_bytes": 6987739,
+        "kinds": {
+          "evidence": 9480,
+          "provenance": 88
+        }
+      },
+      "unclassified": {
+        "nodes": 13021,
+        "payload_bytes": 56508976,
+        "kinds": {
+          "linguistic_frame": 7536,
+          "LearnedLinguisticStructure": 3616,
+          "independence_assessment": 685,
+          "knowledge_gap": 166,
+          "SymbolRecord": 151,
+          "SymbolInterpretation": 149,
+          "path": 107,
+          "exploration_outcome": 103,
+          "exploration": 66,
+          "origin": 66,
+          "ContinuumContext": 43,
+          "doctrine_source_reference": 42,
+          "PathMemoryRecord": 39,
+          "FractalStructure": 33,
+          "CollectiveSignal": 32,
+          "contextual_reference_resolution": 32,
+          "exploration_dimension": 30,
+          "semantic_repetition_audit": 22,
+          "ContinuumTransition": 21,
+          "linguistic_analysis": 20,
+          "source_capability": 19,
+          "method_execution": 16,
+          "structural_summary_candidate": 8,
+          "source_interpretation": 6,
+          "explanatory_model": 4,
+          "anti_ouroboros_finding": 2,
+          "etymological_knowledge": 2,
+          "adaptive_acquisition": 1,
+          "grounded_answer": 1,
+          "knowledge_transformation": 1,
+          "method_procedure_generalization": 1,
+          "v023_campaign_evidence": 1
+        }
+      },
+      "world": {
+        "nodes": 6061,
+        "payload_bytes": 3131230,
+        "kinds": {
+          "entity": 5896,
+          "observation": 128,
+          "phenomenon": 37
+        }
+      },
+      "experiential": {
+        "nodes": 5479,
+        "payload_bytes": 189423700,
+        "kinds": {
+          "exploration_path": 2468,
+          "exploration_step": 2138,
+          "method_trajectory": 386,
+          "cognitive_method_experience": 385,
+          "cognitive_reconstruction_problem": 91,
+          "method_experience": 11
+        }
+      },
+      "operational": {
+        "nodes": 3511,
+        "payload_bytes": 499951401,
+        "kinds": {
+          "cognitive_method_step_execution": 2124,
+          "dynamic_path_candidate": 977,
+          "method_composition_execution": 385,
+          "scientific_acquisition_job": 22,
+          "scientific_acquisition_campaign": 3
+        }
+      },
+      "conceptual": {
+        "nodes": 5181,
+        "payload_bytes": 5709317,
+        "kinds": {
+          "concept": 2101,
+          "assertion": 1228,
+          "semantic_proposition": 889,
+          "knowledge": 635,
+          "mathematical_expression": 275,
+          "knowledge_summary": 46,
+          "knowledge_composition": 7
+        }
+      },
+      "methodological": {
+        "nodes": 672,
+        "payload_bytes": 1202178,
+        "kinds": {
+          "dynamic_method_composition": 374,
+          "method": 298
+        }
+      },
+      "representation": {
+        "nodes": 193,
+        "payload_bytes": 374717,
+        "kinds": {
+          "PointCloudRecord": 97,
+          "MemoryRepresentation": 65,
+          "ARDState": 11,
+          "ARSRepresentation": 11,
+          "canonical_structure": 8,
+          "structure_transformation": 1
+        }
+      },
+      "documentary_source": {
+        "nodes": 70,
+        "payload_bytes": 182485,
+        "kinds": {
+          "source": 70
+        }
+      }
+    },
+    "node_count": 43756,
+    "edge_count": 28752,
+    "table_names": [
+      "nodes",
+      "edges",
+      "edge_participants",
+      "events",
+      "sqlite_sequence",
+      "revisions",
+      "jobs",
+      "paths",
+      "human_reviews"
+    ],
+    "unique_duplicate_payload_values": 0,
+    "serialized_payload_bytes": 763471743,
+    "sqlite_file_bytes": 884551680,
+    "dbstat_available": false,
+    "dbstat_error": "OperationalError: no such table: dbstat",
+    "source_record_count": 70,
+    "candidate_database": "uwg_v025_candidate.sqlite3"
+  },
+  "source_backup": {
+    "source": "artifacts/v0.24/uwg_v024_candidate.sqlite3",
+    "source_integrity_at_clone": "ok",
+    "candidate_integrity": "ok"
+  },
+  "new_node_and_edge_counts_relative_to_v024": {
+    "nodes": 4457,
+    "edges": 3676
+  },
+  "capitalization": {
+    "canonical_structure_records": 4,
+    "graph_records_duplicated_by_structure_builder": 0,
+    "structure_records_reference_existing_node_ids": true
+  },
+  "historical_databases_modified": false
+}

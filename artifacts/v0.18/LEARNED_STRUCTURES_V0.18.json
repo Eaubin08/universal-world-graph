@@ -1,0 +1,1851 @@
+{
+  "status": "OBSERVED_AND_CANDIDATE_STRUCTURES; GENERALIZATION_NOT_INDEPENDENTLY_VALIDATED",
+  "historical_candidate_count": 784,
+  "examples": [
+    {
+      "structure_id": "3e45a1f9-e688-5e4f-b6ae-27acf247a718",
+      "label": "Observed clause structure: en/results_in",
+      "generalization_status": "observed_candidate",
+      "observation_count": 1,
+      "distinct_source_count": null,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "conditions": [],
+          "locator": "line:205:sentence:293",
+          "object_role": "right_argument",
+          "parse_status": "candidate",
+          "predicate": "results_in",
+          "proposition_id": "f3a2e887-ec4e-5d2e-bc66-558cd17ed9ee",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_sentence_sha256": "6926785b0ad9fb12737071c6a8484a4ab802f9e9e7c91dee6042f06997468c7f",
+          "subject_role": "left_argument"
+        }
+      ]
+    },
+    {
+      "structure_id": "v0.17_build_final2::64823063-c22a-52cf-9aff-a38bf0a3f2f0",
+      "label": "Observed clause structure: en/means",
+      "generalization_status": "repeated_candidate",
+      "observation_count": 2,
+      "distinct_source_count": null,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "conditions": [],
+          "locator": "line:123:sentence:162",
+          "object_role": "right_argument",
+          "parse_status": "partially_resolved",
+          "predicate": "means",
+          "proposition_id": "46f74bb2-cb52-5bcc-b94b-595dbf65d3b3",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_sentence_sha256": "5715ad537663feab829d8c0f7907b2458bfcdf119114226d0788717a22444bfe",
+          "subject_role": "left_argument"
+        },
+        {
+          "conditions": [],
+          "locator": "line:169:sentence:234",
+          "object_role": "right_argument",
+          "parse_status": "partially_resolved",
+          "predicate": "means",
+          "proposition_id": "90463ae3-7947-5539-a071-1d940ba20b62",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_sentence_sha256": "7bf51d1cabdf6ba283769ac21bec4952386e3dd4ae9be947ca67a9abf4c133be",
+          "subject_role": "left_argument"
+        }
+      ]
+    },
+    {
+      "structure_id": "v0.17_build_final2::cf7e45d2-08a4-5f18-b9cd-558dcdbc88c0",
+      "label": "Observed clause structure: en/flows_through",
+      "generalization_status": "observed_candidate",
+      "observation_count": 1,
+      "distinct_source_count": null,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "conditions": [],
+          "locator": "line:20:sentence:15",
+          "object_role": "right_argument",
+          "parse_status": "partially_resolved",
+          "predicate": "flows_through",
+          "proposition_id": "43ffef70-a19e-5358-b9e9-14b26e359520",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_sentence_sha256": "97ba62743297251ab987cc4f455c463090cad233aadde9e2a7d0c51abd88aedd",
+          "subject_role": "left_argument"
+        }
+      ]
+    },
+    {
+      "structure_id": "4c64ae0c-997f-52a9-a6c1-e54ff14dcca4",
+      "label": "Dependency template fr:advcl:VERB|advmod:ADV|expl:pass:X|obl:arg:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "f67a0ed5-a5b6-53b6-b810-3ae343c8284c",
+          "locator": "sentence:367:token:4423",
+          "predicate_lemma": "velocity",
+          "sentence_sha256": "6c0e9d91bd005b5a816eeb59b323d5683484e6be411bba5e4fd51c673c1bb7b3",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c538a1c2-2a33-5add-a692-2288c6578828",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|nsubj:X|xcomp:PROPN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "9275e069-7a84-5a85-ae68-e0b29750eff2",
+          "locator": "sentence:366:token:4416",
+          "predicate_lemma": "system",
+          "sentence_sha256": "41f89e3261e57c4db881bb8bc591094ac0fbf46dfc68c21748f241b1d360f82f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "6bad5b38-2014-5cfe-8aa3-0ba672228852",
+      "label": "Dependency template fr:xcomp:VERB|mark:PRON",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b53fbb92-e908-55db-95c4-e25b3687dd5b",
+          "locator": "sentence:364:token:4378",
+          "predicate_lemma": "another",
+          "sentence_sha256": "896a1e4b83480b92d6b33c4987a6814070b68d9138be9073f89a43ab2d487f8a",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "2fcdfea0-cd67-598d-b622-9491ec460665",
+      "label": "Dependency template fr:acl:VERB|aux:tense:AUX|conj:NOUN|dep:X|nsubj:PROPN|obl:mod:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "75b56639-63c6-5fa8-854f-80cb57368a16",
+          "locator": "sentence:364:token:4373",
+          "predicate_lemma": "fluid",
+          "sentence_sha256": "896a1e4b83480b92d6b33c4987a6814070b68d9138be9073f89a43ab2d487f8a",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a126a541-5e42-5fac-bb04-259f49ad795b",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|obj:NUM|obl:arg:NOUN",
+      "generalization_status": "CANDIDATE",
+      "observation_count": 2,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "e4389721-ac47-5092-9abb-f0fbac604ee4",
+          "locator": "sentence:360:token:4322",
+          "predicate_lemma": "=",
+          "sentence_sha256": "39e8b23af7064b5185bcf6f01cbf05a54a990946e2b30c0f49b46f0a3d994784",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        },
+        {
+          "frame_id": "ebc4236b-cb2c-5390-8e5d-3e61a03488d6",
+          "locator": "sentence:362:token:4360",
+          "predicate_lemma": "=",
+          "sentence_sha256": "554620425deb468ba82bd57aec5a49b6a54017f85375775ce73e32966422632e",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "ff440ee0-89cf-575e-9479-3bae9ec16ba3",
+      "label": "Dependency template fr:ROOT:VERB|case:NOUN|dep:VERB|obj:NUM|obj:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b9972cf6-1dc0-5e28-a418-d393c9e9c157",
+          "locator": "sentence:359:token:4300",
+          "predicate_lemma": "=",
+          "sentence_sha256": "0fc2bdb58c31c279bf57c9173b0580a728e3bb8081872242519a7f6008b5eb0d",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "1a54f7de-102c-51f8-856b-1436098b56b8",
+      "label": "Dependency template fr:parataxis:VERB|conj:NOUN|dep:PROPN|obj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "c751e263-faa4-5753-9eba-80d0345cadfd",
+          "locator": "sentence:358:token:4283",
+          "predicate_lemma": "consider",
+          "sentence_sha256": "7b9aad1f77ba29b50b9b75b3023add3de437e57bd929e468481f16fe39e7bfb8",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "35471b72-f927-531f-988e-e0450267cea4",
+      "label": "Dependency template fr:xcomp:VERB|advmod:ADJ|dep:X|obl:arg:PROPN|obl:mod:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "311d68fe-9005-5db8-b333-73ce249e16f4",
+          "locator": "sentence:358:token:4273",
+          "predicate_lemma": "speed",
+          "sentence_sha256": "7b9aad1f77ba29b50b9b75b3023add3de437e57bd929e468481f16fe39e7bfb8",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "15edc64f-ae20-59dd-a676-b86cbfe70d1d",
+      "label": "Dependency template fr:ROOT:VERB|amod:VERB|amod:X|mark:PRON|parataxis:VERB|xcomp:VERB|xcomp:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "81ca6fc9-0dac-54f9-b4b8-cb5fa80d4614",
+          "locator": "sentence:358:token:4270",
+          "predicate_lemma": "find",
+          "sentence_sha256": "7b9aad1f77ba29b50b9b75b3023add3de437e57bd929e468481f16fe39e7bfb8",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "8dd6e7da-2fd9-583f-b625-66b112cd6b02",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:VERB|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "d3a2af41-c34f-5a9a-a51c-3beac5f8e410",
+          "locator": "sentence:357:token:4262",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "f0b788e34a40ab7d2faa39e4cf62b864098b250f293d16bed154bcc84fd36aad",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a6b48fe2-c81b-50bc-ad7a-f4dd74a542b2",
+      "label": "Dependency template fr:advcl:VERB|advmod:ADV|nsubj:X|obj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "ffd0e1f5-c418-5808-bcae-2bc7dbd3c84b",
+          "locator": "sentence:356:token:4251",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "0022559faea1798477ce43448ba46e438fac3b5c94b5e5ad19c1bd0bc8bc7f4e",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "0351eef7-88e0-5232-a9c8-46f1bbe95a74",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NUM|obj:NOUN|obj:NOUN|obj:NUM|obj:NUM|obj:VERB|obl:arg:NOUN|parataxis:NUM|parataxis:NUM|parataxis:VERB|parataxis:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "0e9bbce6-2c6e-562a-8053-279aae36e45d",
+          "locator": "sentence:353:token:4202",
+          "predicate_lemma": "=",
+          "sentence_sha256": "3d84d0f19013cea15070a5b0c162b91ed9f119f6dc1e2b37022322d622038a4f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "db681cb2-fa17-5906-b8b8-57c5a92e0aed",
+      "label": "Dependency template fr:ROOT:VERB|dep:VERB|nmod:DET|parataxis:ADP",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "c5eee896-9166-5a30-b76a-8f1fde4fc60d",
+          "locator": "sentence:352:token:4190",
+          "predicate_lemma": "×",
+          "sentence_sha256": "aa236d26bfd32e719d84a5d4b29fe68de42a384bf67de7d676c8ea4b535ae44e",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "dd09a99c-71ff-5d1d-8f40-3e0b2ca8a3bf",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:ADJ|nsubj:NOUN|nsubj:PRON|obj:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "70f26802-fdd1-5258-a0a4-a32930ce2b13",
+          "locator": "sentence:351:token:4179",
+          "predicate_lemma": "=",
+          "sentence_sha256": "deeefd1d7c8775829c1e90c8da6368f48f67c71008c183e29ba2839b8e5a87df",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "518f98a5-0a8d-5804-9d5b-7728362ebddd",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NUM|obj:NOUN|obl:arg:NOUN|obl:mod:NUM|obl:mod:NUM|parataxis:NOUN|parataxis:NUM|parataxis:NUM|parataxis:VERB|parataxis:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "42b04cb3-cc3f-530a-a21a-f0a2ff83a8a2",
+          "locator": "sentence:349:token:4143",
+          "predicate_lemma": "=",
+          "sentence_sha256": "0cdcf882b657560954fd784394659393b3e4db1fb166be6ace327f2a32bd6679",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4e5909d1-4952-5e15-86dd-3cd86ad791a6",
+      "label": "Dependency template fr:parataxis:VERB|advmod:VERB|nsubj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "66a2c62c-f28b-5645-bfad-7d1f5cfa88a3",
+          "locator": "sentence:348:token:4124",
+          "predicate_lemma": "=",
+          "sentence_sha256": "3012828ba2205c28059f6e5522b56cbc5f89e9ff1b01ee24b7df579568d38706",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f206eb3e-8e2b-5e3e-90a1-f197d7d0e757",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|obj:NOUN|obj:NUM|obj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "339dc990-4ee5-5634-ac2c-1fd2c8303fd9",
+          "locator": "sentence:344:token:4106",
+          "predicate_lemma": "=",
+          "sentence_sha256": "0fe90ac19d333cf45a8dfd481d4c7eda14ec309e3166ce056dfbd499ef2e42ac",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "b0167596-79ab-54df-83a2-2e62544096f0",
+      "label": "Dependency template fr:advcl:VERB|advcl:VERB|nsubj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "7c030d80-8f8f-5842-9797-223fb0f7aae7",
+          "locator": "sentence:343:token:4090",
+          "predicate_lemma": "ranger",
+          "sentence_sha256": "5b3b395d2289702d9550e452fe419be2647a31c564d5d64d7eb6e5c36212d8c5",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a4f971d9-9108-59ba-b440-55771f8498f7",
+      "label": "Dependency template fr:ROOT:VERB|advcl:NOUN|advcl:VERB|amod:ADJ|nsubj:PROPN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "1aeb9d66-33c0-5b3a-8497-f5b477c98c07",
+          "locator": "sentence:343:token:4080",
+          "predicate_lemma": "equation",
+          "sentence_sha256": "5b3b395d2289702d9550e452fe419be2647a31c564d5d64d7eb6e5c36212d8c5",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "205b6eb1-d752-5133-9ec1-7e3f6bcc4a4e",
+      "label": "Dependency template fr:parataxis:VERB|expl:comp:NOUN|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "511f03b7-449a-5f7f-97bb-c21fa64f2906",
+          "locator": "sentence:342:token:4062",
+          "predicate_lemma": "=",
+          "sentence_sha256": "0efd2155511f37e8eadd033314c5ec4ab08f3e84e1d9ed2189d6c6775e1fe01b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "2b24ccc4-edab-51d4-a43d-5dc337440d8d",
+      "label": "Dependency template fr:advcl:VERB|advmod:NOUN|expl:comp:NOUN|obj:NOUN|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "69d5566f-c9fb-5929-831d-a54bf34c0f56",
+          "locator": "sentence:341:token:4052",
+          "predicate_lemma": "=",
+          "sentence_sha256": "86015de73a4199e8f4f686630fb4a99dca797f5a51c042b757f4ec04b904dd54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c0bdbd0c-21b7-5a2f-a184-8eeb4673c0d1",
+      "label": "Dependency template fr:ccomp:VERB|appos:NOUN|dep:X|expl:comp:PRON|xcomp:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "9ea017d0-b5a8-543a-86aa-7dd1ed0c0769",
+          "locator": "sentence:341:token:4039",
+          "predicate_lemma": "find",
+          "sentence_sha256": "86015de73a4199e8f4f686630fb4a99dca797f5a51c042b757f4ec04b904dd54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4c2ce147-edb3-59a3-a62f-2b0c6646a1fc",
+      "label": "Dependency template fr:ROOT:VERB|advcl:VERB|advcl:VERB|amod:ADJ|ccomp:VERB|mark:AUX",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "cc2ebcc6-3741-5408-8415-801b8d13001c",
+          "locator": "sentence:341:token:4037",
+          "predicate_lemma": "need",
+          "sentence_sha256": "86015de73a4199e8f4f686630fb4a99dca797f5a51c042b757f4ec04b904dd54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f3b9140a-cf31-5cb0-a905-4603f4a988ea",
+      "label": "Dependency template fr:ccomp:VERB|advmod:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "6d07e1ac-72d0-51b2-bb2e-e7548a91c965",
+          "locator": "sentence:341:token:4028",
+          "predicate_lemma": "the",
+          "sentence_sha256": "86015de73a4199e8f4f686630fb4a99dca797f5a51c042b757f4ec04b904dd54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "5bf46208-9dd5-5ae2-b937-55d51a7564ba",
+      "label": "Dependency template fr:advcl:VERB|advcl:VERB|ccomp:VERB|nsubj:ADP|obj:NOUN|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "9140b879-01b3-5eea-b2a7-b2ed4b2e31b8",
+          "locator": "sentence:341:token:4024",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "86015de73a4199e8f4f686630fb4a99dca797f5a51c042b757f4ec04b904dd54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "dd932bbe-c6d6-52d8-8f20-1ef3db5f25d5",
+      "label": "Dependency template fr:ROOT:VERB|expl:pass:ADP|nmod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "87e711af-2984-5f32-b511-ef88f2f2363b",
+          "locator": "sentence:334:token:3981",
+          "predicate_lemma": "×",
+          "sentence_sha256": "e4a10715e1454fe89a3478593e500e5ff81d8b1253f87dbb8e1c095e523fb9af",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "608ca759-9183-565e-afdd-d8a73eea5596",
+      "label": "Dependency template fr:ROOT:VERB|aux:tense:AUX|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "17d75141-c927-5ccd-8456-4811e2d67c6c",
+          "locator": "sentence:327:token:3921",
+          "predicate_lemma": "tiny",
+          "sentence_sha256": "a20f6ac26c0fafc8493dd35f4078aa1f39b7968f4ba3b9090d9d9a80a127c0d2",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c719bc69-8f74-5265-be0c-0e577ef54379",
+      "label": "Dependency template fr:advcl:VERB|advcl:VERB|advmod:X|dep:X|nsubj:PRON",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "19a202f8-4eef-5b05-ac81-2a1bec0f56dc",
+          "locator": "sentence:326:token:3915",
+          "predicate_lemma": "nature",
+          "sentence_sha256": "5f935523c937f9b33a4b1a6ff82c95b332dacb13b9c830133e41f37a37235a67",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f42e61dd-9020-5864-9ff1-1f92ba7ec046",
+      "label": "Dependency template fr:parataxis:VERB|amod:X|expl:comp:PRON|obj:ADJ|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "2042f55f-0eeb-5d58-84f8-3f63bc43efce",
+          "locator": "sentence:326:token:3897",
+          "predicate_lemma": "number",
+          "sentence_sha256": "5f935523c937f9b33a4b1a6ff82c95b332dacb13b9c830133e41f37a37235a67",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "65cfff7c-6e7e-58e0-be26-f343801e3722",
+      "label": "Dependency template fr:xcomp:VERB|amod:ADJ|amod:ADJ|conj:NOUN|obj:NOUN|obj:NOUN|parataxis:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "51420ea9-0b0b-542d-9080-61b81abdc987",
+          "locator": "sentence:326:token:3886",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "5f935523c937f9b33a4b1a6ff82c95b332dacb13b9c830133e41f37a37235a67",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "d9be73db-770f-5e0e-87d5-7127aaa54ad5",
+      "label": "Dependency template fr:ROOT:VERB|advcl:VERB|advmod:NOUN|conj:NOUN|nsubj:NOUN|nsubj:VERB|obj:PRON|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "dccd08ab-3e9a-596f-8ca8-6fe11f59c4ff",
+          "locator": "sentence:326:token:3884",
+          "predicate_lemma": "predict",
+          "sentence_sha256": "5f935523c937f9b33a4b1a6ff82c95b332dacb13b9c830133e41f37a37235a67",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7ff81ea0-b857-5fed-8999-f0b89d1a9d1b",
+      "label": "Dependency template fr:ROOT:VERB|aux:tense:AUX|obj:NOUN|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "076d5032-1176-5d04-ba37-1ccbf103a23f",
+          "locator": "sentence:324:token:3852",
+          "predicate_lemma": "system",
+          "sentence_sha256": "65277ddf308628490217a890ccfac69847dde7bb40496d2dde7aa368e9dc5bbe",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "1f5ce690-eac5-5708-a0aa-f938b481641e",
+      "label": "Dependency template fr:ROOT:VERB|amod:ADJ|aux:tense:AUX|nsubj:PRON|nsubj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "967093c1-21f5-5afb-ad7e-b292f668b095",
+          "locator": "sentence:323:token:3845",
+          "predicate_lemma": "good",
+          "sentence_sha256": "3b279c1251b8eb37b5bbea43e6521e95fbda6f05a0bae9be39cd49f1d103ddac",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "70a5cf7b-f576-5517-91a6-7d5703b9e1db",
+      "label": "Dependency template fr:ROOT:VERB|advmod:VERB|nsubj:NOUN|nsubj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b954eb39-2980-5802-9a5a-a8dba42f2db5",
+          "locator": "sentence:321:token:3831",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "047f246a6dc3fb17a00a226721aa981bdbb125206f972ce2b2aacb698724b9b5",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7ad8f0bc-0a96-5dbc-8b3a-3ff2adc02126",
+      "label": "Dependency template fr:conj:VERB|advmod:ADV|advmod:ADV|amod:ADJ|amod:VERB|cc:CCONJ|nsubj:NOUN|nsubj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "4175babe-59ce-5a20-8209-aaee947b527e",
+          "locator": "sentence:320:token:3819",
+          "predicate_lemma": "oscillate",
+          "sentence_sha256": "f64f73ae071a9b6bf9e0b6010ad015cc82a9da78152edbff8cdc195772f71378",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f0cb3612-a8eb-59b9-9909-27a19a6705ca",
+      "label": "Dependency template fr:ROOT:VERB|advmod:ADV|obj:VERB|obl:mod:NOUN|obl:mod:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "5be895a3-5f68-5ee1-b167-3d3959805b50",
+          "locator": "sentence:315:token:3771",
+          "predicate_lemma": "above",
+          "sentence_sha256": "f143b429576d722feaedb81ce08650082a1d432fb84775c6c82b751df8835d41",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a7f10cf7-3b1a-551d-8da3-8107311970bb",
+      "label": "Dependency template fr:ROOT:VERB|case:AUX|xcomp:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a9d8380c-4cba-5b0b-a7ff-c4b5c69176de",
+          "locator": "sentence:313:token:3746",
+          "predicate_lemma": "related",
+          "sentence_sha256": "14e443e834449fb94ba39620e6363c6e9491797d76101ebd5d8aab20b9409e4f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "8a4cce82-f81f-515e-a0b1-e4a1ee2573d4",
+      "label": "Dependency template fr:ROOT:VERB|amod:ADJ|nmod:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b22b9b6f-cf0f-58cd-969d-a67f69c2fc1c",
+          "locator": "sentence:311:token:3739",
+          "predicate_lemma": "revealed",
+          "sentence_sha256": "3b58e0900884fa9f692fc4928de2372525f25793bd174ca8e194094c5629aa7e",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "598fe60b-e0a7-5182-a092-4c4e8577b591",
+      "label": "Dependency template fr:ROOT:VERB|aux:tense:AUX|nsubj:PRON|nsubj:PROPN|xcomp:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "3c84e286-cbc7-564b-a08b-8bb7f6642575",
+          "locator": "sentence:309:token:3734",
+          "predicate_lemma": "dimensionless",
+          "sentence_sha256": "3b5673121cb97d2e14b8ec3cd2da6693881cb121c25a794bb730d106de9e138c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "8606dbf0-6189-5ffe-9a52-addc4b2b4a69",
+      "label": "Dependency template fr:ROOT:VERB|conj:VERB|nsubj:NOUN|obj:NOUN|obj:NOUN|obj:NOUN|obj:NUM|obj:NUM|obj:VERB|obj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "edbe59b4-12cd-50f3-8e17-19d9d6cc2cdf",
+          "locator": "sentence:308:token:3693",
+          "predicate_lemma": "=",
+          "sentence_sha256": "30b96c3bb95eab21c27d9adc665cdadb65a785859f1080ddd65b492fddd95ef8",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c27c5657-97dc-52b3-a00a-2416e58d20e3",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|obj:NOUN|obj:NOUN|obj:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "3b18df22-7d43-5c91-8089-f5e0dd96f587",
+          "locator": "sentence:307:token:3680",
+          "predicate_lemma": "=",
+          "sentence_sha256": "9786316e01a51c1ef86e02bcfffa7fe32405f02989d2e9b8e5d8ebec32e0f69c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "6f8f79cf-6545-509d-b932-fac7d748e44d",
+      "label": "Dependency template fr:ROOT:VERB|aux:tense:AUX|dep:X|nsubj:NOUN|obl:arg:NOUN|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "74390ccc-0227-5e8f-a218-ffb6235e8682",
+          "locator": "sentence:304:token:3666",
+          "predicate_lemma": "tube",
+          "sentence_sha256": "9ee8860d18a6d994134c5dbd150b5fcdb0618481f908813a77b71555c7ca4152",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4ec701ad-94e7-5381-8010-6b096d6e97cd",
+      "label": "Dependency template fr:ROOT:VERB|advmod:NOUN|nsubj:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "dc5f6c14-4cc1-557d-baaf-3b6c9f0026b0",
+          "locator": "sentence:303:token:3656",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "71fe4625412fe15a69209b37bd90ffc4bde2c0030607d8b23a480f464510d0ee",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "d780ad73-c1b2-5d22-8a25-5be3614f34fa",
+      "label": "Dependency template fr:acl:VERB|advmod:ADV",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a247231f-e060-5e36-8c68-d4f0cbc38f18",
+          "locator": "sentence:299:token:3644",
+          "predicate_lemma": "indicator",
+          "sentence_sha256": "584018d8e0999064b7a1dba49bd6c796bd9cf893af65ea336798c6adff3729bc",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "3ec15175-fa34-5f41-8f41-ab6fc405f988",
+      "label": "Dependency template fr:acl:VERB|aux:tense:ADJ|obj:NOUN|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a0bfc63d-e97e-5276-97b5-4bddaadbbb21",
+          "locator": "sentence:288:token:3590",
+          "predicate_lemma": "water",
+          "sentence_sha256": "09cc854d0a998a73139e4817673a0e66ae1306b10e3f34d7ac6a8f678436676b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "1760a8ba-42bd-5b80-9f95-38248d0b8598",
+      "label": "Dependency template fr:advcl:VERB|acl:relcl:VERB|amod:VERB|obl:mod:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "e96a7b70-96ba-5d71-8f8c-9f7a3ce88646",
+          "locator": "sentence:287:token:3582",
+          "predicate_lemma": "tube",
+          "sentence_sha256": "842a729c4bcb1e0bdfb4575d83d062f10a07325c51eb2c40f3d03e88dc9fe574",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "496e2d53-bc41-5a15-b33a-86662a37838a",
+      "label": "Dependency template fr:ROOT:VERB|amod:ADJ|amod:NOUN|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "d37ed602-55d5-5c29-8372-52ba17ea1d37",
+          "locator": "sentence:286:token:3571",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "1f016a5213b8389dedea1b011d01cb19060e9184f5c00583b4f25b2243332ac2",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "ce0263a4-3679-5965-8e69-fd422bf8cfba",
+      "label": "Dependency template fr:ROOT:VERB|advmod:ADV|amod:ADJ|nsubj:NOUN|obj:NOUN|parataxis:VERB|xcomp:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "fde6b688-89b5-5efd-bd7d-861a44c4f3cf",
+          "locator": "sentence:279:token:3514",
+          "predicate_lemma": "also",
+          "sentence_sha256": "c463dc2bcd67e79f566bc9bb8a86611bbd02d7d85a79d12d3bb54f3c9661d06c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4c95325d-2379-519c-b5d1-982132773a6f",
+      "label": "Dependency template fr:ROOT:VERB|advmod:X|dep:X|nmod:NOUN|nmod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "3d010c54-8143-5d01-b169-25bb65cfd3e8",
+          "locator": "sentence:278:token:3495",
+          "predicate_lemma": "drop",
+          "sentence_sha256": "35c2d361878abe1d83eb2e43c7e829e96df75129f190618bb3810ff55198f9de",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "1dd9ed64-df86-53ac-8ae4-f1ea1e47e162",
+      "label": "Dependency template fr:ROOT:VERB|advcl:X|aux:tense:AUX|nsubj:X|obj:ADJ|obj:PROPN|obj:PROPN|parataxis:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "e1df416b-7d03-572e-8b69-14269c1a0a72",
+          "locator": "sentence:277:token:3460",
+          "predicate_lemma": "water",
+          "sentence_sha256": "95eda63693701d3860003645a0d30748bc2780273be79d2521bdb52e538ea1d8",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7cc304bf-c0fa-5bf5-9d79-7b61101fa18e",
+      "label": "Dependency template fr:advcl:VERB|aux:tense:AUX|nsubj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "89a686b9-08d2-596e-a5a0-d645cb0ae41b",
+          "locator": "sentence:276:token:3455",
+          "predicate_lemma": "significer",
+          "sentence_sha256": "72bbbd59b609d731ab29cd2bcb9e905ec77ae436cec4924f561bcd7d7e11f72c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "b881442a-02bc-5086-864b-acf9b333a6e1",
+      "label": "Dependency template fr:ROOT:VERB|advmod:NOUN|amod:ADJ|amod:NOUN|dep:X|nmod:NOUN|nmod:NOUN|nmod:NOUN|nmod:NOUN|nmod:VERB|nmod:VERB|obj:NOUN|obl:arg:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "0e3d4c79-ab36-5c49-830b-91c9b80ca1b4",
+          "locator": "sentence:274:token:3417",
+          "predicate_lemma": "equation",
+          "sentence_sha256": "000697af1967e012d55408f77692baa52869fbbd4273c7943e0fed30dc358210",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "8efc0f36-df07-5845-869e-688b4fbefd45",
+      "label": "Dependency template fr:ROOT:VERB|dep:X|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "9a164129-bd6e-5c44-8afd-7d6c5c060707",
+          "locator": "sentence:273:token:3402",
+          "predicate_lemma": "pressurer",
+          "sentence_sha256": "e54f90fdd66685a785f6680c2298eb048cbc6eae891c6e4a9dd9efa5ccc6605a",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "dc6505f2-651b-516e-8968-e44c4563bf45",
+      "label": "Dependency template fr:advcl:VERB|nsubj:X|obj:NOUN|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a7eca093-f0a8-57bd-a850-4f7d0a69f86e",
+          "locator": "sentence:268:token:3358",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "4fe3b1b6a5821de0edf0ffbc46d85d64a90a775abd83905ae4dbbf21f065d140",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a3eaa682-e2f3-5c60-9c2e-3d90907b9730",
+      "label": "Dependency template fr:acl:VERB|advcl:VERB|amod:ADJ|aux:pass:PRON",
+      "generalization_status": "CANDIDATE",
+      "observation_count": 2,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "8ccc377a-530a-54a4-bcfc-957f3308e63d",
+          "locator": "sentence:268:token:3354",
+          "predicate_lemma": "heavy",
+          "sentence_sha256": "4fe3b1b6a5821de0edf0ffbc46d85d64a90a775abd83905ae4dbbf21f065d140",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        },
+        {
+          "frame_id": "914f5789-cb12-53c9-a25c-7d2a85f50b27",
+          "locator": "sentence:276:token:3449",
+          "predicate_lemma": "heavy",
+          "sentence_sha256": "72bbbd59b609d731ab29cd2bcb9e905ec77ae436cec4924f561bcd7d7e11f72c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "3ae242b3-7e86-56ca-bf72-9ea0e93e04bd",
+      "label": "Dependency template fr:parataxis:VERB|nsubj:DET|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "c5936acc-5f9e-5922-9486-e2f189b38969",
+          "locator": "sentence:265:token:3321",
+          "predicate_lemma": "=",
+          "sentence_sha256": "16f07b030126ff857cee862d8fda03b5a1803f4ccb2811ea71bdc86d9a81f3db",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "24ff0dbf-ec4b-5ee5-b607-cb824ecf17b8",
+      "label": "Dependency template fr:parataxis:VERB|obj:DET",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "810a1485-9634-5afd-b653-f2a946287c84",
+          "locator": "sentence:263:token:3304",
+          "predicate_lemma": "=",
+          "sentence_sha256": "f1a6833a2a791efe7aaaa7b82cdaec86aa975dd74a7488162d320f39dcc4bbda",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "d0326070-fd6f-5dee-9f50-e9df4e1b1846",
+      "label": "Dependency template fr:parataxis:VERB|conj:NUM|expl:comp:NOUN|obj:NOUN|xcomp:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "510b28bd-06c4-5d3d-9190-304680114223",
+          "locator": "sentence:262:token:3292",
+          "predicate_lemma": "=",
+          "sentence_sha256": "a02906f88f46d51ce42af85b8f5494b9aae2f53c723211797c39bdd12d45fd70",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "b47cd309-b70b-5591-bb28-546f5dcbb838",
+      "label": "Dependency template fr:parataxis:VERB|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a6ff1e22-b417-5af4-8d68-eac5978f19f9",
+          "locator": "sentence:262:token:3285",
+          "predicate_lemma": "equation",
+          "sentence_sha256": "a02906f88f46d51ce42af85b8f5494b9aae2f53c723211797c39bdd12d45fd70",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "d1c974f6-bc0e-5638-9b29-7de98d3f43cd",
+      "label": "Dependency template fr:ROOT:VERB|ccomp:X|expl:comp:PRON|mark:PRON|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "814cd8f5-c4a8-584f-b584-9d34a386c92f",
+          "locator": "sentence:257:token:3251",
+          "predicate_lemma": "consider",
+          "sentence_sha256": "45e20910f0644ce82fb8cd96370f8cd4df8e92356e6fee57947462d4922c7e54",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c288d9aa-0785-5553-9d62-f3689f487a65",
+      "label": "Dependency template fr:xcomp:VERB|obj:ADV|obl:mod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "e2c68af7-5191-5ccc-a008-ddee20f83e10",
+          "locator": "sentence:256:token:3241",
+          "predicate_lemma": "water",
+          "sentence_sha256": "9593a4d21eb6bf9d326d7fbead6eb85d1f0e4eaa648c405841d564fe9e94df4d",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "2dc8fc7d-f68e-5baa-a7f1-77142d731d59",
+      "label": "Dependency template fr:acl:VERB|mark:PRON|obj:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "e04f06ba-e307-50e8-bcaf-bcc8b529a76a",
+          "locator": "sentence:254:token:3231",
+          "predicate_lemma": "summer",
+          "sentence_sha256": "1a1bb33b07df5da16e36d96efe3e2eb2666710905146243904ccfbf7ab9bbd03",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "9dc2a354-3467-5fcb-b71b-f6de0e3abf28",
+      "label": "Dependency template fr:acl:VERB|dep:PRON|obl:mod:NOUN|parataxis:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "5e32e02b-847b-5ef8-9635-9dca87eef45e",
+          "locator": "sentence:254:token:3225",
+          "predicate_lemma": "heavy",
+          "sentence_sha256": "1a1bb33b07df5da16e36d96efe3e2eb2666710905146243904ccfbf7ab9bbd03",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "432ebe61-4c9f-5d32-ad22-60e4bb685b9e",
+      "label": "Dependency template fr:ROOT:VERB|ccomp:VERB|dep:X|nsubj:X|obj:ADJ|obj:NOUN|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "80853011-0ca6-5559-b1ce-01a14d6d9ae2",
+          "locator": "sentence:247:token:3190",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "300aed6aa13e7e52fa5cdc35e602d3c2d4dc235765126dba6ec8114551acb83c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "07455afe-5995-576c-9b1e-f66d9a690429",
+      "label": "Dependency template fr:conj:VERB|aux:tense:AUX|nsubj:NOUN|xcomp:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "5c4af98f-58d4-528c-b927-7a5fc53ed59e",
+          "locator": "sentence:246:token:3068",
+          "predicate_lemma": "larger",
+          "sentence_sha256": "dd881624b5a8ebcc462d485c4e40380928d6ff2429f1cab1c483d04977e2595b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7e1dede8-8aed-5cb0-8e98-9c87cbde8f90",
+      "label": "Dependency template fr:ccomp:VERB|conj:ADJ|conj:VERB|conj:X|nsubj:X|obj:NOUN|obj:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "f74bb975-2a12-5957-bfe0-3c8f8c9374c2",
+          "locator": "sentence:246:token:3054",
+          "predicate_lemma": "all",
+          "sentence_sha256": "dd881624b5a8ebcc462d485c4e40380928d6ff2429f1cab1c483d04977e2595b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "6c3550dd-118e-58a0-b3d7-a317f39f7012",
+      "label": "Dependency template fr:ccomp:VERB|xcomp:ADJ",
+      "generalization_status": "CANDIDATE",
+      "observation_count": 2,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "57bc7709-ef20-5056-9f78-75bdfce9bf82",
+          "locator": "sentence:246:token:3043",
+          "predicate_lemma": "original",
+          "sentence_sha256": "dd881624b5a8ebcc462d485c4e40380928d6ff2429f1cab1c483d04977e2595b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        },
+        {
+          "frame_id": "7597c62e-4402-58b6-9471-3258570f1f71",
+          "locator": "sentence:247:token:3197",
+          "predicate_lemma": "original",
+          "sentence_sha256": "300aed6aa13e7e52fa5cdc35e602d3c2d4dc235765126dba6ec8114551acb83c",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f3cad38d-1d91-5efc-b824-a5a3df322e4d",
+      "label": "Dependency template fr:xcomp:VERB|ccomp:VERB|obj:ADJ|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "97cfcacd-31c3-5ca7-90fb-693339ffff26",
+          "locator": "sentence:246:token:3036",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "dd881624b5a8ebcc462d485c4e40380928d6ff2429f1cab1c483d04977e2595b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f4e0bc26-1503-5603-a5a6-2917419eea5f",
+      "label": "Dependency template fr:advcl:VERB|nmod:VERB|nsubj:X|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b9c54782-9c96-5c4b-a402-1bde8d13794a",
+          "locator": "sentence:243:token:2925",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "0117256ec87584a88ddedf0c79da76177c038f92775920b4666217b966fce83f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4b751e51-7cdc-5b1d-9f83-f5d356d52346",
+      "label": "Dependency template fr:xcomp:VERB|obj:ADJ|obj:NOUN|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "6e16510a-ce5b-5b65-9d60-3246e156707e",
+          "locator": "sentence:240:token:2877",
+          "predicate_lemma": "flow",
+          "sentence_sha256": "8ce3133bcb3049d96b5d7fee950c90b59ed574d23b1643b36f8571795cb059c5",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "180906da-41c3-5ee0-b08c-b688d0f5f063",
+      "label": "Dependency template fr:ROOT:VERB|advmod:PROPN|nsubj:X|nsubj:X|obl:mod:ADJ|xcomp:VERB|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "f50d2c2a-f103-5414-9dbe-de6c94c64d77",
+          "locator": "sentence:240:token:2871",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "8ce3133bcb3049d96b5d7fee950c90b59ed574d23b1643b36f8571795cb059c5",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7152403a-329d-5c2e-b67b-581f6a9f2a9e",
+      "label": "Dependency template fr:ROOT:VERB|advmod:ADP|appos:NUM|nummod:NUM|obj:NOUN|obl:mod:NUM|parataxis:NUM|parataxis:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "3ba262b6-0a56-5275-9b26-2c6541b6ac48",
+          "locator": "sentence:238:token:2829",
+          "predicate_lemma": "=",
+          "sentence_sha256": "da9573112bf6cbcd39e5d90098e2acb9bfc903e6822706fe01e16f11862cf733",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "f2b44091-4d8a-56d3-bd29-19fd50c1a62a",
+      "label": "Dependency template fr:parataxis:VERB|dep:VERB|nmod:NOUN|nummod:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "93c496fb-ee20-5163-b444-3abeb67aaf95",
+          "locator": "sentence:237:token:2821",
+          "predicate_lemma": "×",
+          "sentence_sha256": "225afb71267196a206e4eb247d5e1451207ea42af3ca4a20a4679597ee8d8f21",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "2cd66c3c-5fcd-5db2-8607-a578e3b1bdd4",
+      "label": "Dependency template fr:ROOT:VERB|advmod:NOUN|nsubj:PROPN|obj:PRON|obj:PRON|obl:mod:NUM|vocative:PROPN|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "392dead9-b05e-53fc-bbc4-7a9b55c1a8b3",
+          "locator": "sentence:234:token:2790",
+          "predicate_lemma": "yields",
+          "sentence_sha256": "abb9df730e5cbd80ed5aa5f4b4b250e184962c7387919d3d184f6fa9a921c236",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "5f665396-735d-5ff6-aa5a-2821e718821e",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|nsubj:VERB|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "75adc365-ced8-5833-a5ae-b2bc3d26b91e",
+          "locator": "sentence:233:token:2778",
+          "predicate_lemma": "=",
+          "sentence_sha256": "2e832db926cdcc2030430fd0184b6f47edd17b69547c71c202a43f470cb87bfd",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "593d6c58-47f7-55dd-a16d-2fb6a4a79f2d",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:NOUN|nsubj:VERB|obj:PRON",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a9ee2b93-e806-5612-bea0-988096d5b4d2",
+          "locator": "sentence:229:token:2742",
+          "predicate_lemma": "=",
+          "sentence_sha256": "022620d3c1e35ce01e5a17e78251a87427dff135b841b37a7fff00fb720d13a1",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7961edfa-d3b5-50e1-a03d-9a87e20deeaa",
+      "label": "Dependency template fr:ROOT:VERB|dep:VERB|nmod:DET|nmod:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a2eebb54-bb0d-5713-8a42-0ca16d4449a6",
+          "locator": "sentence:226:token:2677",
+          "predicate_lemma": "×",
+          "sentence_sha256": "8ac9cb5e788adc16915a395c430911d738ea95c015fa8aec941e0b723356b1d2",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "289185b6-1cb4-5d08-a114-b9328b864351",
+      "label": "Dependency template fr:ROOT:VERB|advmod:ADP|nummod:NUM|nummod:NUM|obj:NOUN|obl:mod:NUM|parataxis:NUM|parataxis:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "284f3185-584e-5dea-ba1c-9f4ab2f505f9",
+          "locator": "sentence:225:token:2648",
+          "predicate_lemma": "=",
+          "sentence_sha256": "224e5039bd5460cb68eb657f5107a338a8c6603a212092cf8753e0a762476fa7",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "05fa1244-c664-5725-a113-17084c4c3e88",
+      "label": "Dependency template fr:ROOT:VERB|dep:VERB|nmod:DET",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b71e55b8-1aa8-5cd1-8491-54c2d5685452",
+          "locator": "sentence:224:token:2640",
+          "predicate_lemma": "×",
+          "sentence_sha256": "3b228d9198410588b59f574cb1539ac55a09052d3598b92d61e1adb0a3df8ad3",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "d29eea1a-3d9c-5081-bd63-63aceafae070",
+      "label": "Dependency template fr:ROOT:VERB|dep:VERB|mark:ADP|parataxis:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "09d0366a-385d-59a3-9a9c-33712e2f8960",
+          "locator": "sentence:221:token:2611",
+          "predicate_lemma": "=",
+          "sentence_sha256": "a02f6e7fc1b8311d08caaabc22b93700e17ab8a1561a42e57fd5585efc1a3ad6",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "0665407c-1cef-5e77-9dfa-efc7ddedd180",
+      "label": "Dependency template fr:conj:VERB|expl:comp:PRON",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "29a598c6-af99-53f0-bd1f-80608711b99e",
+          "locator": "sentence:221:token:2604",
+          "predicate_lemma": "=",
+          "sentence_sha256": "a02f6e7fc1b8311d08caaabc22b93700e17ab8a1561a42e57fd5585efc1a3ad6",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "7f38907e-bbb3-582e-adb0-00042b6a6363",
+      "label": "Dependency template fr:ROOT:VERB|advmod:VERB|aux:tense:AUX|nsubj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "b5e024b6-914a-5d32-9988-022d41f374c8",
+          "locator": "sentence:216:token:2590",
+          "predicate_lemma": "conster",
+          "sentence_sha256": "01fefdcc24191017117336b08dd9a1be2f8c2da635263debb266464298c3638e",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "ed9e221f-4972-53c6-b2e0-d21159c0e903",
+      "label": "Dependency template fr:ROOT:VERB|advcl:ADJ|nsubj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "0e62f586-073b-5b93-8e71-e82c9c47adc5",
+          "locator": "sentence:214:token:2570",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "6c1c3e6b56f0874cb2ebd67b935899a9766508f7cd2d59f1bc49d57a1b623d49",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "4ce70251-2535-58e6-8d9a-6b72227a6696",
+      "label": "Dependency template fr:xcomp:VERB|obj:NOUN|obj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "a58b0351-75f5-55e0-bb5d-99c4dc6dc4ff",
+          "locator": "sentence:213:token:2555",
+          "predicate_lemma": "after",
+          "sentence_sha256": "1775573afa42c191d87d4d32c427c4fa9f1dbd5aaa8442f378eff0b8725f42e3",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "bf8e233a-9594-55d2-8168-11f4e39ecf3c",
+      "label": "Dependency template fr:ROOT:VERB|nsubj:ADJ|obj:NOUN|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "d31e93f5-a87a-5125-bb68-3047c257ab41",
+          "locator": "sentence:213:token:2551",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "1775573afa42c191d87d4d32c427c4fa9f1dbd5aaa8442f378eff0b8725f42e3",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "b17e23d9-e459-53ca-9a56-b42a0b9b3d1f",
+      "label": "Dependency template fr:ROOT:VERB|advmod:ADP|obj:ADJ|obl:arg:NOUN|parataxis:NOUN|parataxis:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "43607ea6-44d6-530a-9f93-4d7b3d95aa58",
+          "locator": "sentence:212:token:2525",
+          "predicate_lemma": "=",
+          "sentence_sha256": "dc7c2392624ce2d47b7b79aec56b18c5e0cc1f76abb7c2d51f8d8c9eb6573dda",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "a0c228b3-0717-599d-a084-6218bba1d457",
+      "label": "Dependency template fr:xcomp:VERB|aux:tense:AUX|obl:arg:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "034422e5-3c09-5a1c-a2c5-fe7d86b276c8",
+          "locator": "sentence:207:token:2477",
+          "predicate_lemma": "diameter",
+          "sentence_sha256": "e2dd29e37cfa3aff8305e2b3c7470f7aa8e1eeb4afc8baaa3fa699c5e01bc688",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "1f74e4be-c779-5e46-9036-6f5297401dce",
+      "label": "Dependency template fr:advcl:VERB|aux:tense:AUX|xcomp:ADJ|xcomp:VERB",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "1789d039-e351-5385-9b83-ad60920eef0b",
+          "locator": "sentence:207:token:2474",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "e2dd29e37cfa3aff8305e2b3c7470f7aa8e1eeb4afc8baaa3fa699c5e01bc688",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "6f198519-1648-574f-afdf-fecc9cc0821b",
+      "label": "Dependency template fr:ROOT:VERB|advcl:VERB|nsubj:X|xcomp:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "cc578869-f203-50a9-b3e8-20bee771643f",
+          "locator": "sentence:207:token:2467",
+          "predicate_lemma": "decide",
+          "sentence_sha256": "e2dd29e37cfa3aff8305e2b3c7470f7aa8e1eeb4afc8baaa3fa699c5e01bc688",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "47341d5c-1f07-5452-9950-05bd24d537da",
+      "label": "Dependency template fr:advcl:VERB|aux:tense:AUX|nmod:NOUN|nsubj:X",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "93110e38-6472-5bee-aafd-0526a3936f1c",
+          "locator": "sentence:201:token:2423",
+          "predicate_lemma": "height",
+          "sentence_sha256": "277f598eb96c7ef366c44631490973d5161d38ebda1a110627a8f8499ff7c370",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "87d74980-ffe9-5c9d-9e5f-0f9fc4c32c2f",
+      "label": "Dependency template fr:conj:VERB|advcl:VERB|aux:tense:AUX|obl:arg:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "15d914a9-dd72-5d58-869a-d76749b0d9bd",
+          "locator": "sentence:201:token:2416",
+          "predicate_lemma": "width",
+          "sentence_sha256": "277f598eb96c7ef366c44631490973d5161d38ebda1a110627a8f8499ff7c370",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "abb61860-fce3-5d9f-8a65-5dc35eb3142d",
+      "label": "Dependency template fr:ROOT:VERB|conj:VERB|expl:pass:X|obj:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "c674a61d-555f-5cd4-ad7d-0af89f3b4714",
+          "locator": "sentence:201:token:2407",
+          "predicate_lemma": "room",
+          "sentence_sha256": "277f598eb96c7ef366c44631490973d5161d38ebda1a110627a8f8499ff7c370",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "9039468a-61c4-5d9b-984d-f4bb78a74016",
+      "label": "Dependency template fr:conj:VERB|aux:tense:AUX|obj:NOUN|obj:PRON",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "88d1c091-668e-57bd-9c69-a016d7d12314",
+          "locator": "sentence:200:token:2399",
+          "predicate_lemma": "room",
+          "sentence_sha256": "f34574c255ef858cd4287062a3076fcd5a11120fb258f28f3ff175453f58c83f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "c9bcdf5f-8909-59a8-9ab3-24416ea52d0a",
+      "label": "Dependency template fr:ROOT:VERB|conj:VERB|nsubj:X|obj:PROPN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "93ad61e3-1947-5937-9b20-23187e9e232a",
+          "locator": "sentence:200:token:2390",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "f34574c255ef858cd4287062a3076fcd5a11120fb258f28f3ff175453f58c83f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "fee66a0e-1a45-5ead-b292-84f74d675576",
+      "label": "Dependency template fr:conj:VERB|nsubj:NOUN|obj:ADJ",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "371dd9a6-c858-5fda-a80f-02e0e1d10281",
+          "locator": "sentence:199:token:2381",
+          "predicate_lemma": "conduire",
+          "sentence_sha256": "ec93d4cc1fad40ced06360482f810baa7b6d1256fdc33bd6794259e237ab6f6b",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "01aed0ff-1e5e-5052-9145-a76eed91075c",
+      "label": "Dependency template fr:ROOT:VERB|aux:tense:AUX|nsubj:NOUN|obl:mod:NUM",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "4b2c1d87-9417-50a3-88d1-494a75aa3376",
+          "locator": "sentence:197:token:2362",
+          "predicate_lemma": "temperature",
+          "sentence_sha256": "6c3e652505965a41f1276f649041b85ad508c01e336bf3dfd0f09d4091d1276f",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    },
+    {
+      "structure_id": "807b85b8-6afa-57e2-9002-ae0951a66d24",
+      "label": "Dependency template fr:ROOT:VERB|advcl:NOUN|nsubj:NOUN|obl:arg:NUM|xcomp:NOUN",
+      "generalization_status": "OBSERVED",
+      "observation_count": 1,
+      "distinct_source_count": 1,
+      "validated_for_unseen_forms": false,
+      "examples": [
+        {
+          "frame_id": "abcea85d-a51b-5599-aabb-036e01eefd42",
+          "locator": "sentence:196:token:2346",
+          "predicate_lemma": "system",
+          "sentence_sha256": "c46e063971db83c24ca4dcd48a51cff6d48f270966d8ac22f13d218623feabcc",
+          "source_id": "b102d195-c64c-5484-bdc9-c1e1e6b14a16",
+          "source_identity_verified": true
+        }
+      ]
+    }
+  ],
+  "new_automatic_grammar_learning_claimed": false
+}

@@ -1,0 +1,213 @@
+{
+  "version": "V0.34",
+  "runtime": "single canonical RuntimeEngine / capability registry / candidate graph",
+  "compositions": [
+    {
+      "id": "observation_state_trajectory_time",
+      "status": "EXECUTED",
+      "executed_steps": 5,
+      "result_record_id": "3eac9daa-80b8-501e-b143-3e5c44bddcce",
+      "result_summary": {
+        "buckets": [
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 0,
+            "record_ids": [
+              "obs-a"
+            ],
+            "unknown_start": false
+          },
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 2,
+            "record_ids": [
+              "obs-b"
+            ],
+            "unknown_start": false
+          },
+          {
+            "time_reference": "fixture-clock",
+            "time_scale": "s",
+            "index": 4,
+            "record_ids": [
+              "obs-c"
+            ],
+            "unknown_start": false
+          }
+        ],
+        "invalid_intervals": [],
+        "width": 1.0,
+        "reference": "fixture-clock",
+        "source_intervals": [
+          {
+            "id": "obs-a",
+            "interval": {
+              "start": 0,
+              "end": 0,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": {
+                "plus_minus": 0.1
+              },
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": {
+              "plus_minus": 0.1
+            }
+          },
+          {
+            "id": "obs-b",
+            "interval": {
+              "start": 2,
+              "end": 2,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": {
+                "plus_minus": 0.2
+              },
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": {
+              "plus_minus": 0.2
+            }
+          },
+          {
+            "id": "obs-c",
+            "interval": {
+              "start": 4,
+              "end": 4,
+              "scale": "s",
+              "frame_id": "fixture-clock",
+              "precision": null,
+              "uncertainty": null,
+              "uncertainty_model": "unspecified"
+            },
+            "uncertainty": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept_fractal_scale",
+      "status": "EXECUTED",
+      "executed_steps": 3,
+      "result_record_id": "4d6e394d-99fb-5f44-96c2-ab408de3bd6b",
+      "result_summary": {
+        "memberships": [
+          {
+            "id": "concept-child-a",
+            "parents": [
+              "concept-root"
+            ]
+          },
+          {
+            "id": "concept-child-b",
+            "parents": [
+              "concept-child-a",
+              "concept-root"
+            ]
+          },
+          {
+            "id": "concept-root",
+            "parents": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "event_period_territory_cloud",
+      "status": "EXECUTED",
+      "executed_steps": 4,
+      "result_record_id": "f6425f5a-b059-5731-9127-8f854d289ebb",
+      "result_summary": {
+        "axes": [
+          "domain",
+          "epistemic"
+        ],
+        "normalization": null,
+        "unit_preserved": true
+      }
+    },
+    {
+      "id": "table_units_science",
+      "status": "EXECUTED",
+      "executed_steps": 3,
+      "result_record_id": "4516331b-d4b9-5360-bebd-d1fd5e5111c0",
+      "result_summary": {
+        "count": 1,
+        "missing": 0,
+        "minimum": 0.5,
+        "maximum": 0.5,
+        "mean": 0.5,
+        "median": 0.5,
+        "stdev_sample": null,
+        "unit": "degree_Celsius"
+      }
+    },
+    {
+      "id": "method_prerequisite_operation_capitalization",
+      "status": "EXECUTED",
+      "executed_steps": 2,
+      "result_record_id": "e222f58c-ff4d-5196-ac6d-6572c36730ab",
+      "result_summary": {
+        "count": 3,
+        "missing": 0,
+        "minimum": 1.0,
+        "maximum": 3.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "stdev_sample": 1.0,
+        "unit": null
+      },
+      "capitalization_reused": true
+    },
+    {
+      "id": "graph_projection_comparison_reconstruction",
+      "status": "EXECUTED",
+      "executed_steps": 4,
+      "result_record_id": "7098f5c9-a7d1-5af9-80f9-2b0842ecb88a",
+      "result_summary": [
+        {
+          "source": "n1",
+          "target": "n2"
+        },
+        {
+          "source": "n2",
+          "target": "n3"
+        }
+      ]
+    }
+  ],
+  "families_with_v034_operators": {
+    "F04": 27,
+    "F08": 19,
+    "F09": 15,
+    "F10": 18,
+    "F11": 17,
+    "F12": 11,
+    "F13": 5,
+    "F15": 8
+  },
+  "exercised_composition_count": 6,
+  "composition_status_counts": {
+    "EXECUTED": 6
+  },
+  "other_v033_queue_families_preserved": [
+    "F01",
+    "F02",
+    "F03",
+    "F05",
+    "F06",
+    "F07",
+    "F14",
+    "F16",
+    "F17",
+    "F18"
+  ],
+  "cross_repository_or_obsidia_engine_rebuild": false,
+  "kx108_authority": "UNCHANGED"
+}

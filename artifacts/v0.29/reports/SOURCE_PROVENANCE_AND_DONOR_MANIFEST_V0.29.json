@@ -1,0 +1,296 @@
+{
+  "target_repository": "https://github.com/Eaubin08/universal-world-graph",
+  "target_visibility": "public",
+  "source_repositories_mutated": false,
+  "git_push": false,
+  "git_merge": false,
+  "KX108_authority": "unchanged",
+  "release": "HOLD",
+  "donor_license_status": "metadata unavailable/unresolved for inspected private donor repositories; no donor source was copied into public target",
+  "source_code_copied": false,
+  "source_fragments_redistributed": false,
+  "attribution_policy": "retain repository, branch, commit, file path, and blob hash for adapted contract lineage; local adaptation is not donor-code certification",
+  "components": [
+    {
+      "repository": "obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot2-linguistic-core",
+      "commit": "7d8cefa8801481e7e7213a0d138866c3aa0b2ae1",
+      "path": "brody/linguistic/ordered_meaning_flow.py",
+      "blob_sha1": "30adfb2bcbd3fe62e958e06d97d9f75a2c419b19",
+      "nature": "typed_contract_and_executable_algorithm",
+      "disposition": "ADAPT_FUNCTION",
+      "uwg_target": "worldgraph/ordered_meaning_flow.py",
+      "consumer": "semantic.meaning_flow.*; reasoning.explanatory_path.build",
+      "limits": "Only generic flow and epistemic distinctions adapted; lexical heuristics not copied."
+    },
+    {
+      "repository": "obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "convergence/lot4-native-reasoning",
+      "commit": "1d2760562852306702a6b44ce84f9abf1493c0d4",
+      "path": "brody/semantic/semantic_closure.py",
+      "blob_sha1": "8bdd26547de75f9e420d9863d053d52065a39157",
+      "nature": "executable_algorithm",
+      "disposition": "EXTRACT_GENERIC_ALGORITHM",
+      "uwg_target": "worldgraph/ordered_meaning_flow.py",
+      "consumer": "reasoning.explanatory_path.build",
+      "limits": "Closure in candidate graph is not scientific truth."
+    },
+    {
+      "repository": "obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202-contributions",
+      "commit": "308f1ef0064b74e7d0f9c8ac4684d3463a373bf9",
+      "path": "SOURCES_HISTORIQUES/OBSIDIA_BRODY_LOCAL_20261201/app/semantic/lattice/clause_scope.py; discourse_references.py",
+      "blob_sha1": null,
+      "nature": "typed_contract",
+      "disposition": "ALREADY_PRESENT_CONNECT / PARTIAL",
+      "uwg_target": "worldgraph/vertical_cognition.py",
+      "consumer": "G1/G2 proposition reconstruction",
+      "limits": "Full historical clause/reference implementation not adapted in this pass."
+    },
+    {
+      "repository": "brody-world-physique-obsidien-",
+      "branch": "main",
+      "commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "path": "brody_world_physique/contracts_v0.py",
+      "blob_sha1": "0f04993460319387dd1a25d24ab2c704affedd4f",
+      "nature": "typed_contract",
+      "disposition": "REUSE_CONTRACT",
+      "uwg_target": "worldgraph/vertical_cognition.py",
+      "consumer": "semantic.g2_to_g3",
+      "limits": "Descriptive candidate only; endpoints are not established states; no simulation."
+    },
+    {
+      "repository": "brody-world-physique-obsidien-",
+      "branch": "main",
+      "commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "path": "brody_world_physique/experience_memory_v1.py; candidate_skill_retrieval_v1.py",
+      "blob_sha1": "39e5e9401c3efb239545008fd5f1b4f02527a002",
+      "nature": "domain_specific_executable_algorithm",
+      "disposition": "NOT_COMPATIBLE_AS_IS",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "Historic implementation is drawing/raster/PIL-specific; generic method-memory remains UWG-native."
+    },
+    {
+      "repository": "brody-world-physique-obsidien-",
+      "branch": "main",
+      "commit": "376f6f064681ca280bde66a0c42a19c6cd50f3ea",
+      "path": "brody_world_physique/multidimensional_retrieval_v2.py; cognitive_memory_timeline_v1.py",
+      "blob_sha1": null,
+      "nature": "executable_algorithm_and_typed_contract",
+      "disposition": "NOT_ADAPTED",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "Further dependency and license review needed."
+    },
+    {
+      "repository": "obsidia-brody-LLm--nouveau-genre-convergence-",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "e909e7a3af28533286aedbf325a8d496628c9e3e",
+      "path": "memzum.py; fractal.py; ars_ard.py; swarm.py; srl.py",
+      "blob_sha1": null,
+      "nature": "mixed_contracts_prototypes_and_algorithms",
+      "disposition": "NOT_ADAPTED; ARS/ARD semantics unresolved",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "Donor license metadata unresolved; ARS/ARD names have conflicting historical expansions."
+    },
+    {
+      "repository": "obsidia-obsidure",
+      "branch": "reconciliation/fixe-20261202",
+      "commit": "7c6d25e25576924034efbaac3cd87580bb7bed0b",
+      "path": "native compiler/plan/executor/repair family",
+      "blob_sha1": null,
+      "nature": "operational_plan_compiler",
+      "disposition": "NOT_COMPATIBLE_FOR_ACTION_SCOPE",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "Operational modifications/actions excluded by UWG governance."
+    },
+    {
+      "repository": "obsidia-x108-proofs",
+      "branch": "historical commit",
+      "commit": "5b9b72452cff7a560db992e57a43fc700dacd923",
+      "path": "periphery/mmonde/contracts_v0.py; periphery/world_dynamics/contracts_v0.py; periphery/memory/memory_candidate.py",
+      "blob_sha1": null,
+      "nature": "typed_contracts",
+      "disposition": "PARTIAL_CONTRACT_ADAPTATION",
+      "uwg_target": "worldgraph/vertical_cognition.py; ordered_meaning_flow.py",
+      "consumer": "G2?G3 source-linked descriptive transformations",
+      "limits": "No KX108 authority imported; source code not copied."
+    },
+    {
+      "repository": "obsidia-x108-proofs",
+      "branch": "historical commit",
+      "commit": "48f0c2fbcfe097c213b2783bc7b4d0fba78e6621",
+      "path": "periphery/lean_sandbox/Nuage_Fractal.lean; Shazam_fractal.lean; Balance_Fractale_Universelle.lean",
+      "blob_sha1": null,
+      "nature": "formal_definition_or_prototype_unverified_here",
+      "disposition": "DOCUMENTATION_ONLY",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "Not represented as verified formal proof or executable algorithm."
+    },
+    {
+      "repository": "obsidia-millennium-problems",
+      "branch": "recherche/riemann-lean",
+      "commit": "318bda2b9235815e3c16cd6d38f5960bea22e48c",
+      "path": "Lean research branch",
+      "blob_sha1": null,
+      "nature": "research_artifacts",
+      "disposition": "NOT_ADAPTED",
+      "uwg_target": "none",
+      "consumer": "none",
+      "limits": "No mathematical problem resolution claimed; full artifact audit not completed."
+    }
+  ],
+  "continuation_v029": {
+    "consultation_authorized": true,
+    "local_source_retrieval": true,
+    "local_adaptation": true,
+    "public_target_donor_code_copied": false,
+    "publication_requested": false,
+    "redistribution_performed": false,
+    "rights_uncertain_components_isolated": true,
+    "donor_workspace": "C:/Users/User/AppData/Local/UWG_V029_HISTORICAL_COMPONENTS",
+    "adapted_modules": [
+      {
+        "module": "worldgraph/method_engine.py",
+        "status": "IMPLEMENTED",
+        "detail": "Generic procedure bundles record only allowlisted operation references, module SHA256, contract hash, dependency version, parameters, execution reference and verification status; replay revalidates the current allowlist/fingerprint and never stores or executes arbitrary code. Optional problem_id validates and reintegrates replay outputs into the problem."
+      },
+      {
+        "module": "worldgraph/native_memory.py",
+        "status": "IMPLEMENTED",
+        "detail": "Compares persisted point-cloud records only when dimensions, units and reference frames are compatible; records explicit deltas and does not infer temporal order, causality or simulation."
+      },
+      {
+        "module": "worldgraph/memory_activation.py",
+        "status": "IMPLEMENTED",
+        "detail": "Makes typed PointCloudComparisonV029 records retrievable through the shared graph memory activation."
+      },
+      {
+        "module": "worldgraph/vertical_cognition.py",
+        "status": "IMPLEMENTED",
+        "detail": "Extracts a query-relevant quantitative delta from a retrieved comparison and consumes that contribution in native answer composition with source IDs and explicit limits."
+      },
+      {
+        "module": "worldgraph/ordered_meaning_flow.py",
+        "status": "IMPLEMENTED",
+        "detail": "Closure checks now inspect recorded blockers, unresolved structural ambiguity and active contradictions; this establishes structural closure only."
+      },
+      {
+        "module": "tests/test_v029_historical_flow_adapter.py",
+        "status": "TESTED_PASS",
+        "detail": "Targeted adapter and execution regression coverage."
+      }
+    ],
+    "donor_repos_mutated": false,
+    "push": false,
+    "merge": false,
+    "construction_pass_2026-12-03": {
+      "date": "2026-12-03",
+      "global_regression": {
+        "status": "TESTED_PASS",
+        "passed": 226,
+        "skipped": 1,
+        "failed": 0,
+        "xml": "artifacts/v0.29/pytest-final.xml"
+      },
+      "focused_functional_campaigns": {
+        "status": "TESTED_PASS",
+        "passed": 107,
+        "failed": 0,
+        "suites": [
+          "dynamic exploration",
+          "native memory activation",
+          "native memory",
+          "Reverso method experience triage",
+          "method composition",
+          "scientific campaign",
+          "semantic closure",
+          "V0.29 historical flow",
+          "Ouroboros",
+          "doctrine dimensions",
+          "semantic composition"
+        ]
+      },
+      "anti_ouroboros_executors": {
+        "status": "IMPLEMENTED_TESTED_PASS",
+        "operations": [
+          "change_method",
+          "change_dimension",
+          "change_granularity",
+          "change_scale",
+          "change_angle",
+          "change_reference_frame"
+        ],
+        "selection_boundary": "Standing caller-supplied Brody action order selects first admissible action; declared authority is not authenticated by UWG.",
+        "preconditions_and_receipts": "Applicability and execution receipts expose canonical outputs; absent references, incompatible axes, unregistered operations or unavailable explicit levels refuse execution.",
+        "history": "Prior exploration steps/results preserved; reroute receipt links findings, executor output, prior/new steps and contribution comparison.",
+        "epistemic_limits": "No general science, equivalence, physical scale invariance or scientific validity inferred."
+      },
+      "scientific_acquisition": {
+        "status": "IMPLEMENTED_TESTED_PASS_CANDIDATE_COMPREHENSION",
+        "openstax": {
+          "provider": "OpenStax",
+          "section": "University Physics Volume 1, 14.1 Fluids, Density, and Pressure",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+          "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+          "transient_characters": 24238,
+          "semantic_propositions": 20,
+          "assertions": 71,
+          "knowledge_records": 46,
+          "summaries": 4,
+          "raw_text_persisted": false,
+          "status": "candidate comprehension; scientific quality not independently assessed"
+        },
+        "quantitative_data": {
+          "provider": "Open-Meteo archive API",
+          "source_id": "32176c88-c5d9-5abb-beee-9521755a9016",
+          "date_range": [
+            "2026-11-29",
+            "2026-12-01"
+          ],
+          "observations": 72,
+          "point_records": 72,
+          "status": "acquired and points constructed",
+          "data_kind": "provider reanalysis estimates, not direct instrument measurements"
+        },
+        "nonempty_rule": "Acquisition requires processed non-empty content and linked summary/proposition/assertion/knowledge records."
+      },
+      "restart_recall": {
+        "status": "TESTED_PASS",
+        "verification": "After candidate SQLite runtime restart, source-linked summaries were retrieved by native cross-memory search and the answer composer.",
+        "summary_candidates_consumed": 5,
+        "answer_status": "PARTIAL",
+        "source_provenance_preserved": true,
+        "scientific_validation": "not independently evaluated"
+      },
+      "storage_persistence": {
+        "status": "TESTED_PASS",
+        "sqlite_integrity": "ok",
+        "nodes": 87814,
+        "edges": 38891,
+        "database_bytes": 1182429184,
+        "sha256": "7596dd8b98638277d230a3586135eaf0f1a7731badae806976a5c3e20a4c61be",
+        "historical_databases_mutated": false,
+        "deduplication_performed": false
+      },
+      "architecture_boundary": {
+        "UWG": "Canonical knowledge/world objects, identities, relations, provenance, revisions and registered acquisition/memory/transformation/structural verification primitives.",
+        "Brody": "Cognitive objectives, method/dimension choice, reroute priority, learning and solution composition.",
+        "integration": "Caller-provided Brody policy may order UWG executor candidates; UWG records but does not authenticate declared authority. No permanent autonomous UWG cognitive authority claimed."
+      },
+      "governance": {
+        "freeze": "HOLD",
+        "release": "HOLD",
+        "push": false,
+        "merge": false,
+        "reset": false,
+        "new_version": false,
+        "v019_campaign_replayed": false
+      }
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "classification": "synthetic_seed_plus_heldout_source; no_network",
+  "question": "Compare the boiling point of pure water with an earlier measurement",
+  "same_question_and_target_source": true,
+  "runtime_restarted_before_enriched_evaluation": true,
+  "seeded_prior_representation": true,
+  "persisted_assertion_count_after_restart": 2,
+  "seed_source_text": "Water boils at 100 °C at standard pressure.",
+  "heldout_source_text": "The boiling point of pure water is 373.15 K at standard pressure.",
+  "reference_oracle": {
+    "expected_classification": "AGREEMENT_CANDIDATE",
+    "expected_subject": "water",
+    "expected_property": "boiling_temperature",
+    "expected_kelvin": 373.15,
+    "expected_conditions": [
+      "standard_atmosphere"
+    ]
+  },
+  "baseline": {
+    "metrics": {
+      "alignment_candidates": 0,
+      "correct_agreement_candidates": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "false_positive_or_non_agreement_count": 0,
+      "source_confrontation_counts": 0,
+      "new_acquisitions": 1,
+      "coverage": {
+        "records_available": 3,
+        "records_considered": 3,
+        "category_counts_available": {
+          "source": 1,
+          "assertion": 2,
+          "concept": 0,
+          "method": 0,
+          "observation": 0,
+          "hypothesis": 0,
+          "phenomenon": 0,
+          "relation": 0,
+          "knowledge": 0,
+          "entity": 0,
+          "other": 0
+        },
+        "domains": [
+          "physics"
+        ],
+        "truncated": false,
+        "source_count": 1,
+        "source_formats": [
+          "text/markdown"
+        ],
+        "pdf_pages_total": 0,
+        "pdf_text_pages_total": 0,
+        "segment_summaries_available": 0,
+        "source_processing": [
+          {
+            "characters_processed": 65,
+            "characters_available": 65,
+            "sentences_processed": 1,
+            "sentences_available": 1,
+            "truncated": false,
+            "segments_total": 1,
+            "segments_processed": 1
+          }
+        ]
+      },
+      "returned_comparisons": []
+    },
+    "elapsed_ms": 8.795
+  },
+  "enriched": {
+    "metrics": {
+      "alignment_candidates": 1,
+      "correct_agreement_candidates": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_or_non_agreement_count": 0,
+      "source_confrontation_counts": 1,
+      "new_acquisitions": 1,
+      "coverage": {
+        "records_available": 13,
+        "records_considered": 13,
+        "category_counts_available": {
+          "source": 1,
+          "assertion": 6,
+          "concept": 0,
+          "method": 0,
+          "observation": 1,
+          "hypothesis": 0,
+          "phenomenon": 0,
+          "relation": 4,
+          "knowledge": 0,
+          "entity": 1,
+          "other": 0
+        },
+        "domains": [
+          "physics"
+        ],
+        "truncated": false,
+        "source_count": 1,
+        "source_formats": [
+          "text/markdown"
+        ],
+        "pdf_pages_total": 0,
+        "pdf_text_pages_total": 0,
+        "segment_summaries_available": 0,
+        "source_processing": [
+          {
+            "characters_available": 43,
+            "characters_processed": 43,
+            "segments_processed": 1,
+            "segments_total": 1,
+            "sentences_available": 1,
+            "sentences_processed": 1,
+            "truncated": false
+          },
+          {
+            "characters_processed": 65,
+            "characters_available": 65,
+            "sentences_processed": 1,
+            "sentences_available": 1,
+            "truncated": false,
+            "segments_total": 1,
+            "segments_processed": 1
+          }
+        ]
+      },
+      "returned_comparisons": [
+        {
+          "classification": "AGREEMENT_CANDIDATE",
+          "alignment": {
+            "decision": "EQUIVALENCE_CANDIDATE",
+            "left_identity_candidate": [
+              "water",
+              "boiling_temperature"
+            ],
+            "right_identity_candidate": [
+              "water",
+              "boiling_temperature"
+            ],
+            "shared_dimensions": [
+              "subject",
+              "property",
+              "domain"
+            ],
+            "differences": [],
+            "identity_asserted": false,
+            "automatic_merge": false,
+            "evidence_ids": [
+              "48c38cc5-bc2e-558b-a612-95c0fbd16889",
+              "bd354fea-dba4-5526-8438-d137260fcd26"
+            ],
+            "source_ids": [
+              "e2d0e50b-dfad-5416-8236-f8048be39758",
+              "de2874f5-4d2f-5dd0-90dc-8258d4839edf"
+            ]
+          },
+          "comparison": {
+            "assertion_ids": [
+              "7ed9751b-e89f-57b3-a988-27df841b9000",
+              "04e15587-8569-5ac6-884c-6f38d5def74e"
+            ],
+            "automatic_resolution": false,
+            "status": "agreement_candidate",
+            "reason": "Values agree under the compared context and normalized units; this is not proof of truth.",
+            "alignment": {
+              "decision": "EQUIVALENCE_CANDIDATE",
+              "left_identity_candidate": [
+                "water",
+                "boiling_temperature"
+              ],
+              "right_identity_candidate": [
+                "water",
+                "boiling_temperature"
+              ],
+              "shared_dimensions": [
+                "subject",
+                "property",
+                "domain"
+              ],
+              "differences": [],
+              "identity_asserted": false,
+              "automatic_merge": false,
+              "evidence_ids": [
+                "48c38cc5-bc2e-558b-a612-95c0fbd16889",
+                "bd354fea-dba4-5526-8438-d137260fcd26"
+              ],
+              "source_ids": [
+                "e2d0e50b-dfad-5416-8236-f8048be39758",
+                "de2874f5-4d2f-5dd0-90dc-8258d4839edf"
+              ]
+            },
+            "normalization": {
+              "left": {
+                "status": "normalized",
+                "original_value": 373.15,
+                "original_unit": "K",
+                "normalized_value": 373.15,
+                "normalized_unit": "K",
+                "dimension": "temperature",
+                "conversion": {
+                  "factor": 1.0,
+                  "offset": 0.0,
+                  "basis": "SI affine conversion"
+                }
+              },
+              "right": {
+                "status": "normalized",
+                "original_value": 100.0,
+                "original_unit": "°C",
+                "normalized_value": 373.15,
+                "normalized_unit": "K",
+                "dimension": "temperature",
+                "conversion": {
+                  "factor": 1.0,
+                  "offset": 273.15,
+                  "basis": "SI affine conversion"
+                }
+              },
+              "tolerance": {
+                "absolute": 1e-12,
+                "relative": 0.0,
+                "basis": "floating-point conversion epsilon only"
+              }
+            }
+          },
+          "source_independence": {
+            "status": "dependent",
+            "left_source_ids": [
+              "e2d0e50b-dfad-5416-8236-f8048be39758"
+            ],
+            "right_source_ids": [
+              "de2874f5-4d2f-5dd0-90dc-8258d4839edf"
+            ],
+            "pairs": [
+              {
+                "left_source_id": "e2d0e50b-dfad-5416-8236-f8048be39758",
+                "right_source_id": "de2874f5-4d2f-5dd0-90dc-8258d4839edf",
+                "status": "dependent",
+                "reason": "same declared independence group"
+              }
+            ],
+            "independent_support_count": 0
+          },
+          "assertion_ids": [
+            "7ed9751b-e89f-57b3-a988-27df841b9000",
+            "04e15587-8569-5ac6-884c-6f38d5def74e"
+          ],
+          "source_ids": [
+            "e2d0e50b-dfad-5416-8236-f8048be39758",
+            "de2874f5-4d2f-5dd0-90dc-8258d4839edf"
+          ],
+          "evidence_ids": [
+            "48c38cc5-bc2e-558b-a612-95c0fbd16889",
+            "bd354fea-dba4-5526-8438-d137260fcd26"
+          ],
+          "relation_id": "34583281-d619-5813-86a1-8770e853b2b6",
+          "automatic_resolution": false
+        }
+      ]
+    },
+    "elapsed_ms": 14.044,
+    "reused_prior_source_assertion": true
+  },
+  "interpretation": "The enriched graph detects the held-out unit-converted agreement candidate; the empty baseline has no prior assertion to confront. Both runs read the same held-out local file once. This small synthetic case measures one targeted alignment behavior, not general factual accuracy or network-source independence.",
+  "limitations": [
+    "The fixture oracle is mathematical and explicit but the text is synthetic.",
+    "Local file sources do not establish independent institutional provenance.",
+    "One expected positive case cannot estimate broad precision/recall.",
+    "Timing is a single small local execution and is not benchmark-grade."
+  ]
+}

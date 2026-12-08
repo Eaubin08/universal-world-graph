@@ -1,0 +1,299 @@
+{
+  "continuation_v029": {
+    "construction_pass_2026-12-03": {
+      "anti_ouroboros_executors": {
+        "epistemic_limits": "No general science, equivalence, physical scale invariance or scientific validity inferred.",
+        "history": "Prior exploration steps/results preserved; reroute receipt links findings, executor output, prior/new steps and contribution comparison.",
+        "operations": [
+          "change_method",
+          "change_dimension",
+          "change_granularity",
+          "change_scale",
+          "change_angle",
+          "change_reference_frame"
+        ],
+        "preconditions_and_receipts": "Applicability and execution receipts expose canonical outputs; absent references, incompatible axes, unregistered operations or unavailable explicit levels refuse execution.",
+        "selection_boundary": "Standing caller-supplied Brody action order selects first admissible action; declared authority is not authenticated by UWG.",
+        "status": "IMPLEMENTED_TESTED_PASS"
+      },
+      "architecture_boundary": {
+        "Brody": "Cognitive objectives, method/dimension choice, reroute priority, learning and solution composition.",
+        "UWG": "Canonical knowledge/world objects, identities, relations, provenance, revisions and registered acquisition/memory/transformation/structural verification primitives.",
+        "integration": "Caller-provided Brody policy may order UWG executor candidates; UWG records but does not authenticate declared authority. No permanent autonomous UWG cognitive authority claimed."
+      },
+      "date": "2026-12-03",
+      "focused_functional_campaigns": {
+        "failed": 0,
+        "passed": 107,
+        "status": "TESTED_PASS",
+        "suites": [
+          "dynamic exploration",
+          "native memory activation",
+          "native memory",
+          "Reverso method experience triage",
+          "method composition",
+          "scientific campaign",
+          "semantic closure",
+          "V0.29 historical flow",
+          "Ouroboros",
+          "doctrine dimensions",
+          "semantic composition"
+        ]
+      },
+      "global_regression": {
+        "failed": 0,
+        "passed": 226,
+        "skipped": 1,
+        "status": "TESTED_PASS",
+        "xml": "artifacts/v0.29/pytest-final.xml"
+      },
+      "governance": {
+        "freeze": "HOLD",
+        "merge": false,
+        "new_version": false,
+        "push": false,
+        "release": "HOLD",
+        "reset": false,
+        "v019_campaign_replayed": false
+      },
+      "restart_recall": {
+        "answer_status": "PARTIAL",
+        "scientific_validation": "not independently evaluated",
+        "source_provenance_preserved": true,
+        "status": "TESTED_PASS",
+        "summary_candidates_consumed": 5,
+        "verification": "After candidate SQLite runtime restart, source-linked summaries were retrieved by native cross-memory search and the answer composer."
+      },
+      "scientific_acquisition": {
+        "nonempty_rule": "Acquisition requires processed non-empty content and linked summary/proposition/assertion/knowledge records.",
+        "openstax": {
+          "assertions": 71,
+          "knowledge_records": 46,
+          "provider": "OpenStax",
+          "raw_text_persisted": false,
+          "section": "University Physics Volume 1, 14.1 Fluids, Density, and Pressure",
+          "semantic_propositions": 20,
+          "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+          "status": "candidate comprehension; scientific quality not independently assessed",
+          "summaries": 4,
+          "transient_characters": 24238,
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+        },
+        "quantitative_data": {
+          "data_kind": "provider reanalysis estimates, not direct instrument measurements",
+          "date_range": [
+            "2026-11-29",
+            "2026-12-01"
+          ],
+          "observations": 72,
+          "point_records": 72,
+          "provider": "Open-Meteo archive API",
+          "source_id": "32176c88-c5d9-5abb-beee-9521755a9016",
+          "status": "acquired and points constructed"
+        },
+        "status": "IMPLEMENTED_TESTED_PASS_CANDIDATE_COMPREHENSION"
+      },
+      "storage_persistence": {
+        "database_bytes": 1182429184,
+        "deduplication_performed": false,
+        "edges": 38891,
+        "historical_databases_mutated": false,
+        "nodes": 87814,
+        "sha256": "7596dd8b98638277d230a3586135eaf0f1a7731badae806976a5c3e20a4c61be",
+        "sqlite_integrity": "ok",
+        "status": "TESTED_PASS"
+      }
+    },
+    "generic_experience_memory_adaptation": {
+      "arbitrary_code_executed": false,
+      "bundle_id": "614e1020-0209-5dcf-8440-91ac4c358fb9",
+      "exact_result": "5/8",
+      "fingerprint_verified": true,
+      "new_input": "0.25 + 3/8",
+      "problem_id": "v029-problem-exact-arithmetic-005",
+      "reintegrated": true,
+      "status": "replayed"
+    },
+    "historical_families_still_unadapted": [
+      "No broad implementation of MemZum, Fractale, ARS, ARD, swarm, SRL, Continuum, Reverso, OS Trad/IR or founder mathematical methods in this continuation.",
+      "ARS/ARD historical variants remain unresolved and intentionally unfused.",
+      "No established time-indexed physical states, so no world-state transition or simulation claim.",
+      "F01 still does not obtain a memory contribution that changes its explanation; earlier controlled ablation remains negative.",
+      "No new substantive scientific acquisition succeeded in this continuation.",
+      "No independent scientific quality evaluation.",
+      "Historical exploration remains sampled rather than exhaustive across all 34 repos and branches."
+    ],
+    "point_cloud_transformation": {
+      "causality_established": false,
+      "comparison_id": "091a7830-a932-5947-9c91-62c6e681ec46",
+      "deltas": {
+        "pressure_msl": {
+          "unit": "hPa",
+          "value": -0.3
+        },
+        "temperature_2m": {
+          "unit": "?C",
+          "value": 0.3
+        }
+      },
+      "measurement_kind": "provider reanalysis estimate; not a direct local instrument reading",
+      "point_record_ids": [
+        "531d3094-01a6-5fdf-8618-daff3b46494a",
+        "ea58cfec-c072-50a0-a60d-119d0855e930"
+      ],
+      "same_source_origin": true,
+      "source_id": "b448f068-31a9-5d9d-96e1-c79b570fec30",
+      "temporal_order_established": false
+    },
+    "safe_execution_boundary": "allowlisted operation reference only; module fingerprint and contract revalidated; no stored code execution",
+    "scientific_validation": "not established"
+  },
+  "current_world_transformation_candidates": {
+    "count": 4,
+    "execution": "descriptive only; no simulation",
+    "historical_native_recovery_claimed": false,
+    "source_id": "97314054-6423-515f-9da0-aaa39dc819ae"
+  },
+  "historical_recovery": {
+    "ARS_ARD": "not adapted; historical meaning conflict requires further provenance review",
+    "Obsidure plans": "not imported because operational system changes are outside scope",
+    "experience_memory_v1": "not compatible as-is because drawing/raster/PIL-specific",
+    "multidimensional_retrieval_v2": "not adapted or consumed",
+    "world_state_transformation_contract": "adapted as a source-linked descriptive WorldTransformationCandidate"
+  },
+  "math_transformations": {
+    "protocol": "RETENTION_AND_CREATION_TASKS_FROM_PERSISTED_V028_EXPRESSION_RECORDS",
+    "results": [
+      {
+        "expression_id": "0f84bb4e-a96e-5a28-aaaf-2ed691e7c434",
+        "method_status": "executed_and_result_checked",
+        "operation": "math.differentiate",
+        "original_expression": "x ** 3 + 2 * x",
+        "problem_id": "v029-math-problem-1",
+        "problem_result_ids": [
+          "3742288b-1a17-5d9f-bfd0-500bdfac8c8c"
+        ],
+        "reconstructed_expression": "x**3 + 2*x",
+        "reintegrated": true,
+        "result": {
+          "expression": "x**3 + 2*x",
+          "result": "3*x**2 + 2",
+          "variable": "x",
+          "verified": true
+        },
+        "result_record_id": "3742288b-1a17-5d9f-bfd0-500bdfac8c8c"
+      },
+      {
+        "expression_id": "162c2e50-08b7-5a22-8521-015682ea88a6",
+        "method_status": "executed_and_result_checked",
+        "operation": "math.differentiate",
+        "original_expression": "exp ( sin ( x ))",
+        "problem_id": "v029-math-problem-2",
+        "problem_result_ids": [
+          "d6860356-62df-5d53-9354-716a14694543"
+        ],
+        "reconstructed_expression": "exp(sin(x))",
+        "reintegrated": true,
+        "result": {
+          "expression": "exp(sin(x))",
+          "result": "exp(sin(x))*cos(x)",
+          "variable": "x",
+          "verified": true
+        },
+        "result_record_id": "d6860356-62df-5d53-9354-716a14694543"
+      },
+      {
+        "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+        "method_status": "executed_and_result_checked",
+        "operation": "math.differentiate",
+        "original_expression": "x ** 2 / exp ( x )",
+        "problem_id": "v029-math-problem-3",
+        "problem_result_ids": [
+          "35e7a890-a84e-542f-8683-00cccafc3d57"
+        ],
+        "reconstructed_expression": "x**2*exp(-x)",
+        "reintegrated": true,
+        "result": {
+          "expression": "x**2*exp(-x)",
+          "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+          "variable": "x",
+          "verified": true
+        },
+        "result_record_id": "35e7a890-a84e-542f-8683-00cccafc3d57"
+      },
+      {
+        "expression_id": "93a3ae61-a5ca-5ba6-a3a1-e28f18b251c6",
+        "method_status": "executed_and_result_checked",
+        "operation": "math.differentiate",
+        "original_expression": "sin ( x ) * exp ( x )",
+        "problem_id": "v029-math-problem-4",
+        "problem_result_ids": [
+          "450a255f-3977-5a94-90e9-bba580662b26"
+        ],
+        "reconstructed_expression": "exp(x)*sin(x)",
+        "reintegrated": true,
+        "result": {
+          "expression": "exp(x)*sin(x)",
+          "result": "exp(x)*sin(x) + exp(x)*cos(x)",
+          "variable": "x",
+          "verified": true
+        },
+        "result_record_id": "450a255f-3977-5a94-90e9-bba580662b26"
+      }
+    ],
+    "scientific_applicability": "not_established",
+    "source_code_executed": false
+  },
+  "not_demonstrated": [
+    "scientific method transfer",
+    "state projection/simulation",
+    "verified physical invariants",
+    "ARS/ARD consumer",
+    "PointCloud operation",
+    "founder historical method execution"
+  ],
+  "transformation_execution": {
+    "graph_level_from": "G2",
+    "graph_level_to": "G3",
+    "knowledge_ids": [
+      "2bf68e25-ec99-5615-8288-0d6d68bc032b"
+    ],
+    "omitted": [],
+    "selection_origin": "caller",
+    "selection_trace": [
+      {
+        "expansion_depth": 0,
+        "knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+        "objective_overlap": 2.24,
+        "selection_reason": "objective_argument_match"
+      }
+    ],
+    "state_transformations": [
+      {
+        "conditions": [],
+        "context": {
+          "adapter": "historical_world_state_transformation_contract",
+          "endpoints_are_states": false,
+          "physical_validity": "not_independently_evaluated",
+          "state_interpretation": "not_established"
+        },
+        "epistemic_status": "source_attributed_transformation_candidate",
+        "execution_status": "DESCRIPTIVE_NOT_SIMULATED",
+        "id": "1460bc63-087b-501e-82f3-cce6cea682f7",
+        "provenance_ids": [
+          "b102d195-c64c-5484-bdc9-c1e1e6b14a16"
+        ],
+        "record_type": "world_transformation_candidate",
+        "relation_family": "flow",
+        "source_endpoint_id": "bfcf4cc1-39f9-5c46-ad73-9e12d32efb06",
+        "source_knowledge_id": "2bf68e25-ec99-5615-8288-0d6d68bc032b",
+        "source_locator": "line:20:sentence:15",
+        "source_proposition_id": "43ffef70-a19e-5358-b9e9-14b26e359520",
+        "target_endpoint_id": "1e9ca9f2-8b1b-5549-8c6b-d2decf35c73e",
+        "transformation_relation": "flows_through"
+      }
+    ],
+    "status": "candidate_structure_constructed",
+    "structure_id": "058813db-0e5f-550b-b21f-25e418390769"
+  }
+}

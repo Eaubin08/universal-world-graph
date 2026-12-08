@@ -1,0 +1,65 @@
+{
+  "native_explanation_candidate": {
+    "id": "d5845977-deee-52f6-80f1-146e45bd3680",
+    "record_type": "native_explanation_candidate",
+    "structure_id": "de277f2f-6862-584f-b5f1-9a6208620495",
+    "explanation": "Structure candidate: USGS water-cycle relations. Additional cooling -[causal_relation_candidate]-> condensation and the growth of low-level clouds (source-linked candidate). Spring water -[flow_relation_candidate]-> heated rock (source-linked candidate). Most of the water people use everyday -[flow_relation_candidate]-> these sources of water on the land surface (source-linked candidate). Air -[phase_transition_candidate]-> the dew point (source-linked candidate). Additional cooling -[causal_relation_candidate]-> condensation and the growth of low - level clouds (source-linked candidate). Most precipitation -[precipitation_transition_candidate]-> rain (source-linked candidate).",
+    "knowledge_ids": [
+      "6820a2df-51d8-5e18-a367-38a307c72e81",
+      "0bf34adb-3ca8-5d04-b2c8-24112df63e65",
+      "43525ef2-c236-523e-a7b3-eb5ac389598f",
+      "d0501f7d-cf61-5a93-b492-dbdd28b9880c",
+      "38787548-910d-5262-8140-ed837d84f267",
+      "12cf2e7a-2f39-5b8f-81c0-39665d374d96"
+    ],
+    "provenance_ids": [
+      "21e04603-d57f-53b6-b1ff-c18fe42f1f46"
+    ],
+    "epistemic_status": "candidate_explanation",
+    "scientific_validation": "not_independently_evaluated",
+    "missing_information": [
+      "completeness and scientific validity of included relations"
+    ]
+  },
+  "composed_answer_candidate": {
+    "question": "What relations link condensation and the water cycle?",
+    "answer": "Freshwater on the land surface is_a vital part of the water cycle for everyday human life [source-linked candidate] Condensation is_a the process of gaseous water water vapor turning into liquid water [source-linked candidate] Freshwater is_a a vital part of the water cycle for everyday human life [source-linked candidate]",
+    "status": "composed_from_internal_candidates",
+    "evidence": [
+      {
+        "knowledge_id": "b3cfc5e3-283e-50f0-a775-e146d1d41e63",
+        "subject": "Freshwater on the land surface",
+        "relation": "is_a",
+        "object": "vital part of the water cycle for everyday human life",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "line:81:sentence:96",
+        "status": "semantic_relation_candidate",
+        "conditions": []
+      },
+      {
+        "knowledge_id": "80314a1f-63ea-5375-a55d-333422426c36",
+        "subject": "Condensation",
+        "relation": "is_a",
+        "object": "the process of gaseous water water vapor turning into liquid water",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:153:token:2913",
+        "status": "semantic_relation_candidate",
+        "conditions": []
+      },
+      {
+        "knowledge_id": "169e5aed-06cb-5506-b89c-769db20444a4",
+        "subject": "Freshwater",
+        "relation": "is_a",
+        "object": "a vital part of the water cycle for everyday human life",
+        "source_id": "21e04603-d57f-53b6-b1ff-c18fe42f1f46",
+        "source_locator": "sentence:93:token:1836",
+        "status": "semantic_relation_candidate",
+        "conditions": []
+      }
+    ],
+    "inference_performed": false,
+    "epistemic_note": "Lexical retrieval selects candidate knowledge records; it does not establish that the answer is complete or scientifically verified."
+  },
+  "answer_quality": "QUALITY_NOT_EVALUATED",
+  "answer_construction": "retrieved source-linked G2 records with query-token overlap, preserved candidate status; no independent inference"
+}

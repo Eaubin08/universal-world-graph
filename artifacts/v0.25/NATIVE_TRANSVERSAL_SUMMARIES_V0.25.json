@@ -1,0 +1,653 @@
+{
+  "summaries": [
+    {
+      "id": "609aa9cb-f461-59e1-bca7-ee026b072ba3",
+      "record_type": "structural_summary_candidate",
+      "structure_id": "c42b3395-f0c2-564a-830b-570d24311906",
+      "summary": "Structure candidate 'marine foodweb' has 24 referenced records and 12 directed relations. Recorded relation types: {'notably': 1, 'like': 1, 'tropical_table': 1, 'marine': 1, 'individual_abundant': 1, 'ranged': 1, 'is_a': 2, 'through': 1, 'trophic': 1, 'have': 1, '=': 1}. Computed graph properties include 12 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+      "organization": [
+        "scope",
+        "components_and_relations",
+        "computed_properties",
+        "limits"
+      ],
+      "invariant_candidates": {
+        "directed_degree_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "weak_component_count": 12,
+        "edge_predicate_multiset": [
+          "=",
+          "have",
+          "individual_abundant",
+          "is_a",
+          "is_a",
+          "like",
+          "marine",
+          "notably",
+          "ranged",
+          "through",
+          "trophic",
+          "tropical_table"
+        ],
+        "node_class_multiset": [
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual"
+        ]
+      },
+      "relation_counts": {
+        "notably": 1,
+        "like": 1,
+        "tropical_table": 1,
+        "marine": 1,
+        "individual_abundant": 1,
+        "ranged": 1,
+        "is_a": 2,
+        "through": 1,
+        "trophic": 1,
+        "have": 1,
+        "=": 1
+      },
+      "provenance_ids": [
+        "8ff497a0-b929-5290-9716-75c90341b245"
+      ],
+      "epistemic_status": "structural_description_candidate",
+      "scientific_validation": "not_independently_evaluated"
+    },
+    {
+      "id": "da855acb-d54a-5891-800d-da0333247839",
+      "record_type": "structural_summary_candidate",
+      "structure_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+      "summary": "Structure candidate 'citizen science foodweb' has 23 referenced records and 12 directed relations. Recorded relation types: {'eat': 1, 'navigate': 1, 'is_a': 2, 'contains': 1, 'design': 1, 'analyze': 1, 'be_of': 1, 'obtain': 1, 'provide': 1, 'show': 1, 'rely_on': 1}. Computed graph properties include 11 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [2, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+      "organization": [
+        "scope",
+        "components_and_relations",
+        "computed_properties",
+        "limits"
+      ],
+      "invariant_candidates": {
+        "directed_degree_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "weak_component_count": 11,
+        "edge_predicate_multiset": [
+          "analyze",
+          "be_of",
+          "contains",
+          "design",
+          "eat",
+          "is_a",
+          "is_a",
+          "navigate",
+          "obtain",
+          "provide",
+          "rely_on",
+          "show"
+        ],
+        "node_class_multiset": [
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual"
+        ]
+      },
+      "relation_counts": {
+        "eat": 1,
+        "navigate": 1,
+        "is_a": 2,
+        "contains": 1,
+        "design": 1,
+        "analyze": 1,
+        "be_of": 1,
+        "obtain": 1,
+        "provide": 1,
+        "show": 1,
+        "rely_on": 1
+      },
+      "provenance_ids": [
+        "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+      ],
+      "epistemic_status": "structural_description_candidate",
+      "scientific_validation": "not_independently_evaluated"
+    },
+    {
+      "id": "3857d1a0-4256-518e-ace1-5add96d11abb",
+      "record_type": "structural_summary_candidate",
+      "structure_id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+      "summary": "Structure candidate 'nist si' has 22 referenced records and 12 directed relations. Recorded relation types: {'establish': 1, 'assign_to': 1, 'is_a': 4, 'celebrate_around': 1, 'write_with': 1, 'form': 1, 'connect_to': 1, 'play': 1, 'derive': 1}. Computed graph properties include 10 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 1], [2, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+      "organization": [
+        "scope",
+        "components_and_relations",
+        "computed_properties",
+        "limits"
+      ],
+      "invariant_candidates": {
+        "directed_degree_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "weak_component_count": 10,
+        "edge_predicate_multiset": [
+          "assign_to",
+          "celebrate_around",
+          "connect_to",
+          "derive",
+          "establish",
+          "form",
+          "is_a",
+          "is_a",
+          "is_a",
+          "is_a",
+          "play",
+          "write_with"
+        ],
+        "node_class_multiset": [
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual"
+        ]
+      },
+      "relation_counts": {
+        "establish": 1,
+        "assign_to": 1,
+        "is_a": 4,
+        "celebrate_around": 1,
+        "write_with": 1,
+        "form": 1,
+        "connect_to": 1,
+        "play": 1,
+        "derive": 1
+      },
+      "provenance_ids": [
+        "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+      ],
+      "epistemic_status": "structural_description_candidate",
+      "scientific_validation": "not_independently_evaluated"
+    },
+    {
+      "id": "a10fe5c1-56fa-56f7-8d4b-8c879483ffd1",
+      "record_type": "structural_summary_candidate",
+      "structure_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+      "summary": "Structure candidate 'sympy calculus' has 20 referenced records and 12 directed relations. Recorded relation types: {'provide': 1, 'use': 3, 'know': 1, 'facilitate': 1, 'support': 1, 'do': 1, 'allow_for': 1, 'need': 1, 'look_at': 1, 'is_a': 1}. Computed graph properties include 8 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [2, 0], [4, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+      "organization": [
+        "scope",
+        "components_and_relations",
+        "computed_properties",
+        "limits"
+      ],
+      "invariant_candidates": {
+        "directed_degree_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "weak_component_count": 8,
+        "edge_predicate_multiset": [
+          "allow_for",
+          "do",
+          "facilitate",
+          "is_a",
+          "know",
+          "look_at",
+          "need",
+          "provide",
+          "support",
+          "use",
+          "use",
+          "use"
+        ],
+        "node_class_multiset": [
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual",
+          "conceptual"
+        ]
+      },
+      "relation_counts": {
+        "provide": 1,
+        "use": 3,
+        "know": 1,
+        "facilitate": 1,
+        "support": 1,
+        "do": 1,
+        "allow_for": 1,
+        "need": 1,
+        "look_at": 1,
+        "is_a": 1
+      },
+      "provenance_ids": [
+        "4360bf02-507d-5905-81c4-e0e0667fd849"
+      ],
+      "epistemic_status": "structural_description_candidate",
+      "scientific_validation": "not_independently_evaluated"
+    }
+  ],
+  "transversal_summaries": [],
+  "status": "PARTIAL",
+  "reason": "No graph mapping was found in the real-source pair comparisons; only per-structure summaries were produced."
+}

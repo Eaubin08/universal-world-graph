@@ -1,0 +1,299 @@
+{
+  "safe_math_segmenter": {
+    "status": "segmented",
+    "fragments": [
+      {
+        "line": 1,
+        "original": "expr = x ** 2 / exp ( x ) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:1",
+        "status": "classified",
+        "id": "2f1c1ad9-5921-514b-8448-c9d69748018a",
+        "type": "code_assignment",
+        "content": "expr =",
+        "variable": "expr",
+        "executable": false,
+        "reason": "assignment is document syntax; source code is never executed"
+      },
+      {
+        "line": 1,
+        "original": "expr = x ** 2 / exp ( x ) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:1",
+        "status": "classified",
+        "id": "9abe03da-21b2-5faf-9690-cb45ff15423a",
+        "type": "console_prompt_or_output",
+        "content": ">>> expr",
+        "executable": false,
+        "consumer": "document_structure"
+      },
+      {
+        "line": 1,
+        "original": "expr = x ** 2 / exp ( x ) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:1",
+        "status": "parsed_not_scientifically_validated",
+        "id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+        "type": "mathematical_expression_candidate",
+        "original_expression": "x ** 2 / exp ( x )",
+        "parsed_expression": "x**2*exp(-x)",
+        "symbols": [
+          "x"
+        ],
+        "functions": [
+          "exp"
+        ],
+        "assignment_target": "expr",
+        "executable": false,
+        "consumer": "method.execute"
+      },
+      {
+        "line": 2,
+        "original": "expr = exp ( sin ( x )) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:2",
+        "status": "classified",
+        "id": "619cf2b1-908e-50a6-81fe-cef2ed2f24be",
+        "type": "code_assignment",
+        "content": "expr =",
+        "variable": "expr",
+        "executable": false,
+        "reason": "assignment is document syntax; source code is never executed"
+      },
+      {
+        "line": 2,
+        "original": "expr = exp ( sin ( x )) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:2",
+        "status": "classified",
+        "id": "b92fdf2f-9944-5bda-abbf-7192d6e83ac1",
+        "type": "console_prompt_or_output",
+        "content": ">>> expr",
+        "executable": false,
+        "consumer": "document_structure"
+      },
+      {
+        "line": 2,
+        "original": "expr = exp ( sin ( x )) >>> expr",
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:2",
+        "status": "parsed_not_scientifically_validated",
+        "id": "e17c9521-2d53-5c06-b1e4-4823aa348201",
+        "type": "mathematical_expression_candidate",
+        "original_expression": "exp ( sin ( x ))",
+        "parsed_expression": "exp(sin(x))",
+        "symbols": [
+          "x"
+        ],
+        "functions": [
+          "exp",
+          "sin"
+        ],
+        "assignment_target": "expr",
+        "executable": false,
+        "consumer": "method.execute"
+      }
+    ],
+    "execution_of_acquired_content": false
+  },
+  "method_runs": [
+    {
+      "status": "executed_and_result_checked",
+      "expression_id": "186af7f2-ff9d-5cfd-bcbc-b3e4b20be927",
+      "selection": {
+        "operation": "math.differentiate",
+        "score": 4,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "variable"
+          ],
+          "required_context": {},
+          "preconditions": "symbolic expression and variable"
+        },
+        "compatible": true,
+        "prior_experiences": 9,
+        "prior_successes": 9,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      "execution": {
+        "status": "executed_and_result_checked",
+        "execution": {
+          "id": "ae58fb0a-6bbb-55a7-9ad2-d5502d9a60d7",
+          "label": "Executed math.differentiate",
+          "record_type": "method_execution",
+          "payload": {
+            "operation": "math.differentiate",
+            "inputs": {
+              "expression": "x**2*exp(-x)",
+              "variable": "x",
+              "conditions": [],
+              "domain": null,
+              "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849"
+            },
+            "conditions": [],
+            "result": {
+              "expression": "x**2*exp(-x)",
+              "variable": "x",
+              "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+              "verified": true
+            },
+            "status": "executed_and_result_checked",
+            "instructions_from_source_executed": false,
+            "experience_id": "dc6b234d-db8b-5eb4-8ffe-136bd52fa04d"
+          },
+          "context": {
+            "epistemic_status": "computed",
+            "created_at": "2026-12-03T05:05:12.208816+00:00"
+          }
+        },
+        "result": {
+          "expression": "x**2*exp(-x)",
+          "variable": "x",
+          "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+          "verified": true
+        }
+      },
+      "input_provenance": {
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:1"
+      },
+      "source_code_executed": false,
+      "scientific_applicability": "not_established"
+    },
+    {
+      "status": "executed_and_result_checked",
+      "expression_id": "e17c9521-2d53-5c06-b1e4-4823aa348201",
+      "selection": {
+        "operation": "math.differentiate",
+        "score": 4,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "variable"
+          ],
+          "required_context": {},
+          "preconditions": "symbolic expression and variable"
+        },
+        "compatible": true,
+        "prior_experiences": 9,
+        "prior_successes": 9,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      "execution": {
+        "status": "executed_and_result_checked",
+        "execution": {
+          "id": "266fe6a5-9d4a-53da-8994-f90b4c1961b3",
+          "label": "Executed math.differentiate",
+          "record_type": "method_execution",
+          "payload": {
+            "operation": "math.differentiate",
+            "inputs": {
+              "expression": "exp(sin(x))",
+              "variable": "x",
+              "conditions": [],
+              "domain": null,
+              "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849"
+            },
+            "conditions": [],
+            "result": {
+              "expression": "exp(sin(x))",
+              "variable": "x",
+              "result": "exp(sin(x))*cos(x)",
+              "verified": true
+            },
+            "status": "executed_and_result_checked",
+            "instructions_from_source_executed": false,
+            "experience_id": "97f8430c-6c1b-532c-9568-c9655ed08d78"
+          },
+          "context": {
+            "epistemic_status": "computed",
+            "created_at": "2026-12-03T05:05:12.215123+00:00"
+          }
+        },
+        "result": {
+          "expression": "exp(sin(x))",
+          "variable": "x",
+          "result": "exp(sin(x))*cos(x)",
+          "verified": true
+        }
+      },
+      "input_provenance": {
+        "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+        "source_locator": "line:2"
+      },
+      "source_code_executed": false,
+      "scientific_applicability": "not_established"
+    }
+  ],
+  "experience_records": [
+    {
+      "context": {
+        "epistemic_status": "observed_process",
+        "provenance_ids": [
+          "ae58fb0a-6bbb-55a7-9ad2-d5502d9a60d7"
+        ]
+      },
+      "id": "dc6b234d-db8b-5eb4-8ffe-136bd52fa04d",
+      "label": "Method experience: math.differentiate",
+      "payload": {
+        "conditions": [],
+        "execution_id": "ae58fb0a-6bbb-55a7-9ad2-d5502d9a60d7",
+        "inputs": {
+          "conditions": [],
+          "domain": null,
+          "expression": "x**2*exp(-x)",
+          "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+          "variable": "x"
+        },
+        "operation": "math.differentiate",
+        "outcome": "executed_and_result_checked",
+        "result": {
+          "expression": "x**2*exp(-x)",
+          "result": "-x**2*exp(-x) + 2*x*exp(-x)",
+          "variable": "x",
+          "verified": true
+        },
+        "reusable_as_evidence": false,
+        "verification": "executed_and_result_checked"
+      },
+      "record_type": "method_experience"
+    },
+    {
+      "context": {
+        "epistemic_status": "observed_process",
+        "provenance_ids": [
+          "266fe6a5-9d4a-53da-8994-f90b4c1961b3"
+        ]
+      },
+      "id": "97f8430c-6c1b-532c-9568-c9655ed08d78",
+      "label": "Method experience: math.differentiate",
+      "payload": {
+        "conditions": [],
+        "execution_id": "266fe6a5-9d4a-53da-8994-f90b4c1961b3",
+        "inputs": {
+          "conditions": [],
+          "domain": null,
+          "expression": "exp(sin(x))",
+          "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+          "variable": "x"
+        },
+        "operation": "math.differentiate",
+        "outcome": "executed_and_result_checked",
+        "result": {
+          "expression": "exp(sin(x))",
+          "result": "exp(sin(x))*cos(x)",
+          "variable": "x",
+          "verified": true
+        },
+        "reusable_as_evidence": false,
+        "verification": "executed_and_result_checked"
+      },
+      "record_type": "method_experience"
+    }
+  ],
+  "methods_selected_without_python_eval": true,
+  "symbolic_verification_scope": "SymPy operation result flagged checked; one fixture has exact-output test; scientific applicability and input-source interpretation remain unverified."
+}

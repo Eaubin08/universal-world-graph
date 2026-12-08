@@ -1,0 +1,37 @@
+{
+  "status": "IMPLEMENTED_AND_EXERCISED",
+  "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+  "model": {
+    "id": "80e9ba9e-1a52-5d37-b808-f6dcbfcaae92",
+    "equation_count": 1,
+    "variable_count": 1,
+    "parameter_count": 1,
+    "condition_count": 3,
+    "validation_status": "NOT_VALIDATED"
+  },
+  "calculation": {
+    "id": "48b9fd1b-524b-502f-bf18-b57d1d2476ca",
+    "value": -2.0,
+    "unit": "1/minute",
+    "unit_normalization": {
+      "engine": "Pint",
+      "from_unit": "1 / second",
+      "to_unit": "1/minute",
+      "factor": 60.0,
+      "dimension": "1 / [time]",
+      "conversion_checked": true
+    },
+    "is_observation": false
+  },
+  "simulation": {
+    "id": "cfe760ba-84cc-5d21-939f-462ec097ff23",
+    "step_count": 20,
+    "points": 21,
+    "time_unit_base": "second",
+    "state_unit_base": "dimensionless",
+    "synthetic": true,
+    "dimensional_check": "state derivative dimensions checked; values normalized to base units"
+  },
+  "observation_guard": "PASS_REJECTED_SYNTHETIC_AS_OBSERVATION",
+  "epistemic_limit": "Synthetic fixture exercise only; no scientific datum, validation or empirical performance claimed."
+}

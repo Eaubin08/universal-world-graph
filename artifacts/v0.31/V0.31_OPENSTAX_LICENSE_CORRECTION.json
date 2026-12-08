@@ -1,0 +1,31 @@
+{
+  "status": "IMPLEMENTED",
+  "source_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+  "changes": [
+    {
+      "record_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+      "kind": "source",
+      "corrected_fields": [
+        "metadata.source_policy",
+        "access_conditions.source_policy"
+      ]
+    },
+    {
+      "record_id": "523b017a-5000-589e-b8cb-e326552e6269",
+      "kind": "scientific_acquisition_job",
+      "corrected_fields": [
+        "source_policy",
+        "redistribution_status"
+      ]
+    }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "terms": [
+    "noncommercial",
+    "attribution",
+    "share-alike"
+  ],
+  "evidence_uri": "https://openstax.org/books/biology-2e/pages/preface",
+  "history_preserved_as_revision": true,
+  "raw_content_retained": false
+}

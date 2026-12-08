@@ -1,0 +1,40 @@
+{
+  "status": "EXERCISED",
+  "comparisons": [
+    {
+      "configuration": "without_prior_experience",
+      "same_objective_and_new_expression": true,
+      "plan_operations": [
+        "math.simplify",
+        "math.differentiate",
+        "math.verify_derivative"
+      ],
+      "experience_influenced_plan": false,
+      "compatible_experience_count": 0,
+      "outcome": "success",
+      "verified": true,
+      "elapsed_ms_observed": 157.543,
+      "sympy_import_prewarmed": true,
+      "independence": "same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"
+    },
+    {
+      "configuration": "with_compatible_prior_experience",
+      "same_objective_and_new_expression": true,
+      "plan_operations": [
+        "math.simplify",
+        "math.differentiate",
+        "math.verify_derivative"
+      ],
+      "experience_influenced_plan": true,
+      "compatible_experience_count": 1,
+      "outcome": "success",
+      "verified": true,
+      "elapsed_ms_observed": 12.398,
+      "sympy_import_prewarmed": true,
+      "independence": "same implementation; isolated runtime state; timing is descriptive and includes selection/execution, not a cognitive quality score"
+    }
+  ],
+  "candidate_plans_influenced_by_prior_experience": 0,
+  "controlled_comparison_influenced": 1,
+  "caveat": "A compatible experience can seed a plan only after current contracts and inputs are checked."
+}

@@ -1,0 +1,795 @@
+{
+  "status": "candidate_model_built",
+  "model": {
+    "id": "2d93896d-ac02-5d03-9883-51b542722948",
+    "label": "Water-cycle and groundwater-quality model candidate",
+    "record_type": "explanatory_model",
+    "domain": "hydrology",
+    "provenance_ids": [
+      "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+      "ddee177b-3384-5b34-ace9-12f026a98acb"
+    ],
+    "epistemic_status": "candidate_model",
+    "uncertainty": 0.45,
+    "payload": {
+      "classifications": [
+        {
+          "type": "phenomenon",
+          "basis": "three or more propositions linked by typed candidate relations"
+        },
+        {
+          "type": "conceptual_structure",
+          "basis": "definition-like proposition(s)"
+        }
+      ],
+      "proposition_ids": [
+        "6e705599-1ba7-5f13-b953-fb40773c9b91",
+        "fd4c1595-d910-5877-8fbb-a0cc824ee37d",
+        "4d5f2b76-365b-5af9-8b2d-1ba28893dc37",
+        "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+        "8ef905cd-4a89-57b4-a21d-3087cee08418",
+        "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+        "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d",
+        "c9fd2ef0-4421-5d02-80cb-843a35445281",
+        "68c5d978-54b2-597c-b525-d7c1ebe10159",
+        "70b0832b-4b84-552c-905c-9200cc58cbd5",
+        "5d8e280c-4817-5503-a191-87045fe09281",
+        "d694f126-2d1d-5b2c-868b-6e7e6f3d178c",
+        "25f23089-1c23-5492-97ee-13396f9e600a",
+        "af842949-be87-55e6-b511-ca26272d77f2",
+        "7ba25edb-f74c-58a6-8bce-acaa4623e273",
+        "7c9fb7d6-2088-512e-95ea-3830d5d9adc9",
+        "ecd6e878-e006-5a72-b52d-dd3fd9127eb7",
+        "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+        "7e29bc04-8bab-525d-a243-e19d1bbb2bbe",
+        "ee446cf6-5767-52c0-8722-3b3482bfca63",
+        "7e891ab3-9a35-5a1e-8aae-675176f11ab9",
+        "acbe243b-2247-58c0-a562-9128d9960757",
+        "9db8e2a5-9aed-5697-9814-6751bd1123d5",
+        "d20946b5-c9a2-5e59-ab97-b95b711c6410",
+        "731e72c5-7df1-550b-8438-9edbb27826b1",
+        "6d0f304d-6c87-58ef-88ef-d54587a24100",
+        "46c5d93d-2643-53ed-8ca8-af154514ae39",
+        "04d4ccd3-3a1d-50fa-a124-9328abc88bc4",
+        "58342a7d-65d6-5882-ad81-d4bf3a7ffd39",
+        "a5e7a458-235b-5df3-822c-afc9c034bb60",
+        "095ae208-14ab-5b1a-8b89-5bf51168ecde",
+        "ff5d85da-9f5b-5bdc-a016-38a43cd1c920",
+        "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+        "7611ea7f-14c9-5493-859a-3a8aba1c4f87",
+        "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+        "28a97aa4-9726-536d-ab14-b7ffa014800f",
+        "9622d796-7161-5fc1-bc6e-7c5eed8b9e81",
+        "464218d3-ba5f-596e-a8be-b643e269b317",
+        "8dfa87c2-90ba-5b6c-956b-0daaf721fbe6",
+        "b9f81b24-f029-5a0e-99f1-46ba8f12218b",
+        "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+        "1febe604-b78c-512f-9007-1f297ac67f4f",
+        "cdcbf8a5-0df6-51b5-917d-656f8ecb4e29",
+        "f58754af-ff45-5c6b-963f-5303015cc45c",
+        "3146a060-7fcf-540f-9037-1dfffef43d95",
+        "9438e546-d37f-5023-a19f-6f8382d04c27",
+        "eb8420df-978e-58cf-aa54-0a4b52b1ed36",
+        "5148006a-0926-5753-a21c-69fab108027a",
+        "2998982b-4467-5b60-8ec6-f53160578b94",
+        "38049066-b4ef-56a0-9274-eb184beb2033",
+        "5d548f8d-04a6-5d02-8fc1-9464695c0145",
+        "d952aed2-6025-50d6-9901-8ac2ffa7ac4b",
+        "877b3d59-6587-5fc0-acfa-886bfcaefdff",
+        "5089392e-38ac-5635-ad15-829df0b1cdba",
+        "38081fa3-2d10-5c31-a0a0-6029c4acc938",
+        "10dfec2d-b283-5859-8528-f5609bffe378",
+        "759ebddb-6988-5ecf-91fd-340d520ede8a",
+        "bb3411c6-a6cd-5e9a-ae8a-03db6cb7667a",
+        "149600e1-0930-59b8-87bc-38445d09bb90",
+        "3acc6f4d-dacb-57a6-8134-abae0555cff6",
+        "404e74ad-66d9-55e2-a290-ec16fd1971bd",
+        "a8da1194-6689-5829-8f4f-bf916cc56ee5",
+        "f823e532-5d4a-56ea-afc5-fd2c1d4730a3",
+        "b3d292cb-fee2-5bf7-9398-904c6e9c30f7",
+        "051cd28b-88ab-5024-81a4-64a27111d7c2",
+        "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+        "c466435d-f468-5466-bc22-b82e8b54c1f5",
+        "3cea0fc8-70e7-582a-aae8-3774588d117e",
+        "76fcaf10-54b4-5f24-8694-3fb10b6ec15c",
+        "fdcf2da0-92a7-5424-9612-9ee85108fc95",
+        "f3bfeaf1-499b-51a0-89e4-ce162aa9ca61",
+        "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+        "3c8d49d8-dab5-5238-bc09-af94e5e3dca9",
+        "a6075d1b-a567-5504-b58e-7176245d59ee",
+        "8a158936-44a9-520b-aaec-811816a592b8",
+        "99889da1-7819-559d-96e6-c21e2ec68533",
+        "25b5c8fe-b35a-5878-8271-e0a185768fc8",
+        "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+        "ed78a0ab-39b8-5339-af6a-49f85a0b3ec1",
+        "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+        "2e3d46ba-71ef-5ea6-9114-39a70f203166",
+        "580f7ebe-b8d8-5c42-b75f-c4e059f82697",
+        "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+        "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+        "de6197a7-cfcf-5486-a5b7-cac1248cd336",
+        "bfd04ae8-d14a-5f48-b576-c0155b483559",
+        "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+        "ae2a5f6f-ac92-5549-8e82-f63cd75818e3",
+        "91fcd570-7986-5200-bb90-12eaccea6787",
+        "2175d425-3af3-5052-82f0-7be190cbf0b8",
+        "2a702cab-cb82-5509-bf2f-ff184ee8d660",
+        "3b87c8b9-d624-525d-b28a-0078e120d55d",
+        "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+        "af3fb16e-b666-5e3a-9571-3c9d6e3841b2",
+        "85f2f090-fe81-501c-9e66-3b99ba9120b6",
+        "091e21be-0e24-5d81-81f7-2d395b629296",
+        "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+        "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+        "1d178595-0edd-5ddc-b585-fa1cf64053dd",
+        "f36b42d1-2bd8-5840-b698-1546fe75408c",
+        "70e2cbce-399e-5aec-a562-2954cca08475",
+        "e336a9de-d3a3-56da-b24c-f3b2f93d9d91",
+        "0be8aa86-4c23-540e-8a6f-9ddc8433c35e",
+        "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+        "64e8c853-161a-58ee-968c-a15d3c9f7a13",
+        "fb618b70-83dd-5cd5-978b-92fb10382f05",
+        "90e2f746-256c-5b3b-a44c-df6ffcec4bf4",
+        "87b94c97-65f1-5932-974d-18369514d0cf",
+        "3bca3c46-bfd0-57e7-8130-6f687cabf3ac",
+        "812c8ed2-a902-522d-ae99-6af92b8eb4ff",
+        "5bd51e26-175d-51d0-a2f4-b2a0e3d567a5",
+        "497bfad8-0d33-57aa-99a6-44b3316a3b78",
+        "af691c18-81de-5193-aa69-776f224ccf7b",
+        "ed99ae5b-7ed6-5d77-9e8c-b8d65d63b5b6",
+        "a407da31-e6c8-5dd0-ad58-2dd73b69175f",
+        "6360e312-b4bb-5274-b62f-22c7f7be45c7",
+        "a6d1b724-7927-5451-8987-23737b9a41f6",
+        "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+        "25398e90-f8da-50b0-b328-f23fb08ade0c",
+        "f060e0a5-8695-5b34-9f92-4f698d56e48a",
+        "2c1f4346-ed74-50f2-907a-c71018e4e3f2",
+        "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+        "401f742f-25de-5d1c-acde-938ad6a751a9",
+        "214e4810-728a-5da3-850c-13ebeb1c21e5",
+        "feccd9d3-2e86-56fe-bb3f-5f9d8134ba08",
+        "1eadf315-a7fe-5659-b6c2-ea0b7b4e7896",
+        "2e20a5af-6ac4-564b-a52d-7a8a0e0fbdc9",
+        "62cbab38-4837-58a9-b56e-c42a1d05f601",
+        "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+        "28cd5697-bae7-5904-bae2-1a418792d6ca",
+        "f6745382-e5d3-5e41-9e82-95fa86eb22c5",
+        "7f491b3f-689f-53bc-8f42-bb0ba1517bd5"
+      ],
+      "composition_id": "caf221ca-3a34-5e78-a682-5ac5d7486167",
+      "components": {
+        "entities": [
+          "281 Bgal / d or 87 percent of total withdrawals",
+          "306 Bgal / d or",
+          "48.3 Bgal / d or 14 percent of total withdrawals",
+          "86 percent",
+          "96 % of all water on Earth",
+          "A huge amount",
+          "A septic tank",
+          "All water",
+          "As groundwater",
+          "Because water is such an excellent solvent it",
+          "Below",
+          "Circulation",
+          "Climate change",
+          "Contaminants",
+          "Contamination",
+          "Domestic water use",
+          "Downstream from these sources, contaminated water",
+          "Earth",
+          "Energy",
+          "Evapotranspiration",
+          "Even though the ground is an excellent mechanism for filtering out particulate matter, such as leaves, soil, and bugs, dissolved chemicals and gases can still occur in large enough concentrations in groundwater to",
+          "Fresh water",
+          "Freshwater withdrawals",
+          "Geological Survey (USGS), domestic water use",
+          "Gravity",
+          "Groundwater",
+          "How much",
+          "Human water use",
+          "Humans",
+          "Industrial discharges",
+          "It",
+          "Leakage",
+          "Measurements",
+          "Oceans",
+          "Power plants",
+          "Runoff",
+          "Salt",
+          "The 2010 estimates",
+          "The 2015 estimates",
+          "The Active Groundwater Level Network",
+          "The U.S. Geological Survey",
+          "The amount",
+          "The map",
+          "The most common water quality problem",
+          "The physical properties",
+          "The rest",
+          "The risk",
+          "The sun’s energy",
+          "There",
+          "This",
+          "Water",
+          "Water 's solvent properties",
+          "Water availability",
+          "Water vapor",
+          "WaterQualityWatch http://waterwatch.usgs.gov/wqwatch/",
+          "We",
+          "What",
+          "a USGS web site that provides access to real time water - quality data collected in surface waters throughout the United States as part of the USGS mission to describe water resources",
+          "a certain quality",
+          "a database / archive of about 850,000 wells across the Nation",
+          "a drink",
+          "a gas",
+          "a large part",
+          "a leaking storage tank",
+          "a liquid a solid or a gas",
+          "a lot of opportunity to dissolve substances as it moves",
+          "a public water supply",
+          "a reliable and ample supply of water for home uses irrigation and industries",
+          "a rural highway",
+          "a sewage - treatment system",
+          "a tomato plant",
+          "a well",
+          "a well that yields plenty of water",
+          "access to real time water - quality data collected in surface waters throughout the United States",
+          "all life on Earth",
+          "an aquifer",
+          "an excellent mechanism for filtering out particulate matter such as leaves soil and bugs dissolved chemicals and gases",
+          "an overlying confining layer",
+          "atmospheric moisture over the ocean and land",
+          "bacteria",
+          "bacterial contamination from septic tanks which are often used in rural areas that do n't have a sewage - treatment system",
+          "big cities where there was a public water supply or in small towns or on farms where the water came from wells",
+          "certain kinds",
+          "chemicals sediment and sewage",
+          "contaminants",
+          "crops",
+          "dams",
+          "everything",
+          "farmed soil",
+          "farming where certain kinds of chemicals are applied to crops or near a gas station that has a leaking storage tank",
+          "form between liquid solid and gas",
+          "fresh water",
+          "frozen water",
+          "gas and is stored as atmospheric moisture over the ocean and land",
+          "great use of it",
+          "groundwater",
+          "groundwater quality",
+          "harmful algal blooms , spread diseases, and harm habitats for wildlife",
+          "high concentrations in the water",
+          "how clean the water is water quality",
+          "how much water there is in each pool water quantity",
+          "hydrogen sulfide or other naturally occurring chemicals",
+          "information such as latitude and longitude well depth and aquifer",
+          "interest to them",
+          "it",
+          "just hydrogen and oxygen atoms",
+          "just looking",
+          "land",
+          "land that is used for farming where certain kinds of chemicals are applied to crops or near a gas station that has a leaking storage tank",
+          "land that was once used for something like a garbage or chemical dump site",
+          "liquid form in freshwater lakes artificial reservoirs rivers and wetlands",
+          "liquid water",
+          "liquid water to evaporate into water vapor",
+          "list of some contaminants that can occur in groundwater",
+          "location data",
+          "lots of dissolved chemicals",
+          "major concern in northern areas of the United States",
+          "metals",
+          "monitoring the Nation 's groundwater supplies",
+          "more substances than any other liquid",
+          "natural and human induced chemicals",
+          "ocean acidification which damages the shells and skeletons of many marine organisms",
+          "one of our most valuable resources",
+          "particulate matter",
+          "people",
+          "pesticides",
+          "petroleum, organic compounds, or other chemicals introduced by humans' activities",
+          "plenty of water",
+          "precipitation",
+          "problems",
+          "rain, snow, and hail to fall from clouds",
+          "rivers",
+          "roads",
+          "rural areas that do n't have a sewage - treatment system",
+          "sediments",
+          "sediments, metals such as iron and manganese are dissolved and may later be found in high concentrations in the water",
+          "soil moisture",
+          "solid frozen form in ice sheets and glaciers",
+          "some people",
+          "some small doghouse - looking enclosures or some metal pipes and tubing",
+          "something like a garbage or chemical dump site",
+          "streamflow through WaterWatch water temperature specific conductance",
+          "such an excellent solvent",
+          "than for confined aquifers",
+          "that",
+          "that water",
+          "the USGS or USGS cooperators",
+          "the amount of water that is \"self-supplied\", or water withdrawn directly by users, such as from",
+          "the case with tens of millions of people across the country",
+          "the continual movement of water between pools",
+          "the ground",
+          "the ground below your feet",
+          "the groundwater",
+          "the main way water moves into the atmosphere from the land surface and oceans",
+          "the percentage of each State 's population that relies on their own well water for home use",
+          "the possible contamination",
+          "the shells and skeletons of many marine organisms",
+          "the soil",
+          "the universal solvent with a grain of salt pun intended",
+          "the water",
+          "the water cycle",
+          "the well",
+          "their own well water for home use",
+          "them",
+          "there",
+          "they",
+          "total withdrawals",
+          "us",
+          "water",
+          "water availability",
+          "water drawn from a well",
+          "water for life",
+          "water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once",
+          "water levels and well information from more than 20,000 wells that have been measured by the USGS or USGS cooperators at least once within the past 13 months",
+          "water quality",
+          "water quantity and timing",
+          "water to flow downward on land",
+          "water used for indoor and outdoor household purposes all the things you do at home drinking preparing food bathing washing clothes and dishes brushing your teeth watering the garden and even washing the dog",
+          "water vapor",
+          "wells",
+          "what",
+          "when and how fast water moves (water timing) through the water cycle",
+          "which",
+          "you"
+        ],
+        "conditions": [
+          {
+            "proposition_id": "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+            "conditions": [
+              "If you drive on a rural highway almost anywhere in the Nation"
+            ]
+          },
+          {
+            "proposition_id": "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+            "conditions": [
+              "if the possible contamination of groundwater is of interest to them"
+            ]
+          }
+        ],
+        "states": [],
+        "transitions": [],
+        "laws": [],
+        "equations": [],
+        "observations": [],
+        "methods": [],
+        "relations": [
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "e528a1e8-1949-57d4-921b-69a3de5caedd"
+            ],
+            "source_proposition_id": "6e705599-1ba7-5f13-b953-fb40773c9b91",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "fd4c1595-d910-5877-8fbb-a0cc824ee37d",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "8ef905cd-4a89-57b4-a21d-3087cee08418",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "485045be-1525-595f-8bbb-a328b1c2e874"
+            ],
+            "source_proposition_id": "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "ec8290fb-97ef-5a88-a3bb-1f0c5b059663"
+            ],
+            "source_proposition_id": "ee446cf6-5767-52c0-8722-3b3482bfca63",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "acbe243b-2247-58c0-a562-9128d9960757",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "4ab9c263-b45c-5e1d-a08e-d89010d8d9c5"
+            ],
+            "source_proposition_id": "ee446cf6-5767-52c0-8722-3b3482bfca63",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "8e1b958e-b731-5437-ba20-c7d968443d80"
+            ],
+            "source_proposition_id": "46c5d93d-2643-53ed-8ca8-af154514ae39",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "3146a060-7fcf-540f-9037-1dfffef43d95",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "9438e546-d37f-5023-a19f-6f8382d04c27",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "52e53bef-802a-59ba-ab52-d6a64d225137"
+            ],
+            "source_proposition_id": "2998982b-4467-5b60-8ec6-f53160578b94",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "038892b1-f29b-510e-96ee-d4c8b96595ce"
+            ],
+            "source_proposition_id": "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "c466435d-f468-5466-bc22-b82e8b54c1f5",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "7302eb94-7965-5e48-88d5-7c7a1366114e"
+            ],
+            "source_proposition_id": "91fcd570-7986-5200-bb90-12eaccea6787",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+            "truth_effect": false
+          },
+          {
+            "relation": "SHARES_CONCEPT",
+            "shared_concept_ids": [
+              "127add34-08e3-5a2e-b6e3-7695b3266d3f"
+            ],
+            "source_proposition_id": "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+            "status": "derived_structural_candidate",
+            "target_proposition_id": "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+            "truth_effect": false
+          }
+        ],
+        "uncertainty": [
+          "c9fd2ef0-4421-5d02-80cb-843a35445281",
+          "70b0832b-4b84-552c-905c-9200cc58cbd5",
+          "5d8e280c-4817-5503-a191-87045fe09281",
+          "d694f126-2d1d-5b2c-868b-6e7e6f3d178c",
+          "25f23089-1c23-5492-97ee-13396f9e600a",
+          "af842949-be87-55e6-b511-ca26272d77f2",
+          "7ba25edb-f74c-58a6-8bce-acaa4623e273",
+          "7c9fb7d6-2088-512e-95ea-3830d5d9adc9",
+          "ecd6e878-e006-5a72-b52d-dd3fd9127eb7",
+          "7e891ab3-9a35-5a1e-8aae-675176f11ab9",
+          "9db8e2a5-9aed-5697-9814-6751bd1123d5",
+          "d20946b5-c9a2-5e59-ab97-b95b711c6410",
+          "04d4ccd3-3a1d-50fa-a124-9328abc88bc4",
+          "095ae208-14ab-5b1a-8b89-5bf51168ecde",
+          "7611ea7f-14c9-5493-859a-3a8aba1c4f87",
+          "28a97aa4-9726-536d-ab14-b7ffa014800f",
+          "9622d796-7161-5fc1-bc6e-7c5eed8b9e81",
+          "8dfa87c2-90ba-5b6c-956b-0daaf721fbe6",
+          "38049066-b4ef-56a0-9274-eb184beb2033",
+          "5d548f8d-04a6-5d02-8fc1-9464695c0145",
+          "d952aed2-6025-50d6-9901-8ac2ffa7ac4b",
+          "877b3d59-6587-5fc0-acfa-886bfcaefdff",
+          "5089392e-38ac-5635-ad15-829df0b1cdba",
+          "38081fa3-2d10-5c31-a0a0-6029c4acc938",
+          "10dfec2d-b283-5859-8528-f5609bffe378",
+          "3acc6f4d-dacb-57a6-8134-abae0555cff6",
+          "404e74ad-66d9-55e2-a290-ec16fd1971bd",
+          "f823e532-5d4a-56ea-afc5-fd2c1d4730a3",
+          "3cea0fc8-70e7-582a-aae8-3774588d117e",
+          "76fcaf10-54b4-5f24-8694-3fb10b6ec15c",
+          "fdcf2da0-92a7-5424-9612-9ee85108fc95",
+          "f3bfeaf1-499b-51a0-89e4-ce162aa9ca61",
+          "a6075d1b-a567-5504-b58e-7176245d59ee",
+          "25b5c8fe-b35a-5878-8271-e0a185768fc8",
+          "ed78a0ab-39b8-5339-af6a-49f85a0b3ec1",
+          "2e3d46ba-71ef-5ea6-9114-39a70f203166",
+          "580f7ebe-b8d8-5c42-b75f-c4e059f82697",
+          "f988b00a-70ca-5c7e-946b-bd7b43bcbb99",
+          "9efe64a8-c56a-5f52-b5f3-a72251abf05e",
+          "de6197a7-cfcf-5486-a5b7-cac1248cd336",
+          "bfd04ae8-d14a-5f48-b576-c0155b483559",
+          "ae2a5f6f-ac92-5549-8e82-f63cd75818e3",
+          "2175d425-3af3-5052-82f0-7be190cbf0b8",
+          "3b87c8b9-d624-525d-b28a-0078e120d55d",
+          "af3fb16e-b666-5e3a-9571-3c9d6e3841b2",
+          "f36b42d1-2bd8-5840-b698-1546fe75408c",
+          "70e2cbce-399e-5aec-a562-2954cca08475",
+          "e336a9de-d3a3-56da-b24c-f3b2f93d9d91",
+          "0be8aa86-4c23-540e-8a6f-9ddc8433c35e",
+          "64e8c853-161a-58ee-968c-a15d3c9f7a13",
+          "fb618b70-83dd-5cd5-978b-92fb10382f05",
+          "90e2f746-256c-5b3b-a44c-df6ffcec4bf4",
+          "3bca3c46-bfd0-57e7-8130-6f687cabf3ac",
+          "812c8ed2-a902-522d-ae99-6af92b8eb4ff",
+          "5bd51e26-175d-51d0-a2f4-b2a0e3d567a5",
+          "497bfad8-0d33-57aa-99a6-44b3316a3b78",
+          "a407da31-e6c8-5dd0-ad58-2dd73b69175f",
+          "25398e90-f8da-50b0-b328-f23fb08ade0c",
+          "401f742f-25de-5d1c-acde-938ad6a751a9",
+          "214e4810-728a-5da3-850c-13ebeb1c21e5",
+          "feccd9d3-2e86-56fe-bb3f-5f9d8134ba08",
+          "1eadf315-a7fe-5659-b6c2-ea0b7b4e7896"
+        ]
+      },
+      "missing_components": [
+        "states",
+        "transitions",
+        "laws",
+        "equations",
+        "observations",
+        "methods"
+      ],
+      "relation_counts": {
+        "SHARES_CONCEPT": 27,
+        "SOURCE_ATTRIBUTED_CAUSAL_PROPOSITION": 2
+      },
+      "complete_proposition_ids_used_for_classification": [
+        "051cd28b-88ab-5024-81a4-64a27111d7c2",
+        "149600e1-0930-59b8-87bc-38445d09bb90",
+        "2998982b-4467-5b60-8ec6-f53160578b94",
+        "3146a060-7fcf-540f-9037-1dfffef43d95",
+        "3e24d212-b98e-5b3b-8fe1-4983375e6d2e",
+        "464218d3-ba5f-596e-a8be-b643e269b317",
+        "46c5d93d-2643-53ed-8ca8-af154514ae39",
+        "4d5f2b76-365b-5af9-8b2d-1ba28893dc37",
+        "576b7c5d-87ab-5f42-bebd-84f6ac661576",
+        "58342a7d-65d6-5882-ad81-d4bf3a7ffd39",
+        "5a9af47a-0d3c-5ab1-84e6-64b5e337be5e",
+        "5fd941dc-5922-5762-a8d7-c69ba65d2584",
+        "627f8465-cfdc-5b3f-bd75-7e1eb603dbae",
+        "68c5d978-54b2-597c-b525-d7c1ebe10159",
+        "6c1c59d2-9b94-5907-9186-414d4c378ad5",
+        "6e705599-1ba7-5f13-b953-fb40773c9b91",
+        "714b4d1a-21c2-57c0-a200-76a7ec54bf8e",
+        "731e72c5-7df1-550b-8438-9edbb27826b1",
+        "7e29bc04-8bab-525d-a243-e19d1bbb2bbe",
+        "822d01b4-c4ac-56b3-8d0b-9c0901ef5c66",
+        "8a158936-44a9-520b-aaec-811816a592b8",
+        "8bb31b50-ea0a-5a02-8b83-f2bff3348c98",
+        "8e73afe2-089f-52b6-8d3c-0e356d1c7a2d",
+        "8ef905cd-4a89-57b4-a21d-3087cee08418",
+        "91fcd570-7986-5200-bb90-12eaccea6787",
+        "9438e546-d37f-5023-a19f-6f8382d04c27",
+        "98282ee3-9d89-580c-9b8f-bb451a9e2eb3",
+        "a5e7a458-235b-5df3-822c-afc9c034bb60",
+        "acbe243b-2247-58c0-a562-9128d9960757",
+        "b9a16175-3fb5-5f0d-b3f7-c9337cc8a4ad",
+        "b9f81b24-f029-5a0e-99f1-46ba8f12218b",
+        "bd4f0061-8675-562a-913d-77b2c1dd3c6b",
+        "c1fd018e-80dc-5e04-9bea-1cef47e5ae10",
+        "c466435d-f468-5466-bc22-b82e8b54c1f5",
+        "cd28cbf5-b6c6-59cc-99ce-d8fbcdab9faa",
+        "d02f9da6-1292-53cd-b000-1c2cdcf86d0d",
+        "e3cfc9f6-2716-5751-a2a4-71c2ce3d3a79",
+        "ea6cb368-8fa1-575a-9a81-f2dc4fd42cff",
+        "ee446cf6-5767-52c0-8722-3b3482bfca63",
+        "f5420013-e1c2-5be5-b7df-987dfa6148a2",
+        "fd4c1595-d910-5877-8fbb-a0cc824ee37d"
+      ],
+      "causal_claims_independently_verified": false,
+      "conservation_claimed": false,
+      "classification_method": "typed proposition relations and structural evidence"
+    },
+    "context": {
+      "schema_version": "0.20",
+      "source_ids": [
+        "08be1c06-925d-5a18-8418-c7d6f9685ad8",
+        "ddee177b-3384-5b34-ace9-12f026a98acb"
+      ],
+      "independence_established": false,
+      "candidate_only": true,
+      "truth_effect": false
+    }
+  },
+  "classifications": [
+    {
+      "type": "phenomenon",
+      "basis": "three or more propositions linked by typed candidate relations"
+    },
+    {
+      "type": "conceptual_structure",
+      "basis": "definition-like proposition(s)"
+    }
+  ],
+  "missing_components": [
+    "states",
+    "transitions",
+    "laws",
+    "equations",
+    "observations",
+    "methods"
+  ],
+  "limitations": [
+    "The model is assembled from source-attributed candidates; it does not establish a scientific mechanism or cycle by itself."
+  ]
+}

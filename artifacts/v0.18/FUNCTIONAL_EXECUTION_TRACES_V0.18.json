@@ -1,0 +1,90 @@
+[
+  {
+    "capability": "semantics.compose",
+    "input": {
+      "language": "en",
+      "domain": "physics",
+      "fixture_hash": "b186d86a78d84a63e5483aabe0b98c92f401bef0509d97736cabd11826f9c5dd"
+    },
+    "result": {
+      "status": "composed",
+      "proposition_ids": [
+        "ee4a32f7-85e8-5020-a5ee-b4da1dfefc4f"
+      ],
+      "linguistic_status": "partial",
+      "parser_comparison": {
+        "spacy_clause_count": 2,
+        "donor_frame_count": 1,
+        "candidate_count": 1,
+        "disagreements": []
+      },
+      "frame_count": 1
+    },
+    "elapsed_seconds": 7.9021
+  },
+  {
+    "capability": "semantics.compose",
+    "input": {
+      "language": "fr",
+      "domain": "physics",
+      "fixture_hash": "962a1adf73348a5612d208ed84b88e32307c979eaa4fa4670e781dd07b525dd4"
+    },
+    "result": {
+      "status": "composed",
+      "proposition_ids": [
+        "e9a1dc80-c5c2-5ed9-bf4f-71b4237ef081",
+        "cb0d27bb-173d-59b2-b970-5206ea7e636c"
+      ],
+      "linguistic_status": "partial",
+      "parser_comparison": {
+        "spacy_clause_count": 1,
+        "donor_frame_count": 1,
+        "candidate_count": 2,
+        "disagreements": []
+      },
+      "frame_count": 1
+    },
+    "elapsed_seconds": 1.6934
+  },
+  {
+    "capability": "method.execute",
+    "result": {
+      "status": "executed_and_result_checked",
+      "operation": "math.simplify",
+      "value": {
+        "expression": "2*x",
+        "result": "2*x",
+        "verified": true
+      },
+      "experience_id": "dc655bff-2028-5bb1-8d9b-9ae65af4af56"
+    }
+  },
+  {
+    "capability": "method.select",
+    "result": {
+      "status": "candidates",
+      "top_candidate": "math.simplify",
+      "execution_performed": false
+    }
+  },
+  {
+    "capability": "method.compose",
+    "result": {
+      "status": "executed_and_checked",
+      "step_results": [
+        {
+          "expression": "2*x",
+          "result": "2*x",
+          "verified": true
+        },
+        {
+          "expression": "2*x",
+          "variable": "x",
+          "result": "2",
+          "verified": true
+        }
+      ],
+      "verified": true
+    }
+  }
+]

@@ -1,0 +1,1280 @@
+{
+  "version": "V0.31",
+  "generated_at": "2026-12-08T12:47:30.266524+00:00",
+  "release": "HOLD",
+  "freeze": "HOLD",
+  "candidate": {
+    "node_count": 166069,
+    "edge_count": 125347,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 259,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "concept": 9909,
+      "concept_characterization_candidate": 55,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "independence_assessment": 1025,
+      "knowledge": 1411,
+      "knowledge_composition": 35,
+      "knowledge_gap": 179,
+      "knowledge_summary": 172,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 598,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_trajectory": 386,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 331,
+      "phenomenon": 248,
+      "phenomenon_structure_candidate": 78,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_condition": 6,
+      "scientific_parameter": 2,
+      "scientific_simulation": 2,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5046,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 204,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 66,
+      "world_period": 363,
+      "world_state": 9
+    },
+    "source_count": 204,
+    "knowledge_summary_count": 172,
+    "source_interpretation_count": 75,
+    "integrity_check": "ok",
+    "baseline_v030_counts": {
+      "node_count": 151074,
+      "edge_count": 110064,
+      "node_kind_counts": {
+        "ARDState": 27,
+        "ARSRepresentation": 27,
+        "CollectiveSignal": 32,
+        "ContinuumContext": 141,
+        "ContinuumTransition": 71,
+        "FractalStructure": 81,
+        "LearnedLinguisticStructure": 13023,
+        "MemoryRepresentation": 114,
+        "NativeProcedureBundleV029": 4,
+        "NativeProcedureReplayV029": 4,
+        "OrderedMeaningFlow": 3,
+        "PathMemoryRecord": 133,
+        "PointCloudComparisonV029": 1,
+        "PointCloudRecord": 169,
+        "SymbolInterpretation": 229,
+        "SymbolRecord": 231,
+        "WorldTransformationCandidate": 10,
+        "adaptive_acquisition": 1,
+        "anti_ouroboros_finding": 2,
+        "assertion": 6632,
+        "canonical_structure": 8,
+        "cognitive_method_experience": 385,
+        "cognitive_method_step_execution": 2124,
+        "cognitive_problem": 8,
+        "cognitive_reconstruction_problem": 102,
+        "concept": 7869,
+        "concept_characterization_candidate": 55,
+        "contextual_reference_resolution": 32,
+        "doctrine_source_reference": 42,
+        "dynamic_method_composition": 374,
+        "dynamic_path_candidate": 977,
+        "entity": 12998,
+        "etymological_knowledge": 2,
+        "evidence": 23930,
+        "explanatory_model": 14,
+        "explanatory_path_candidate": 31,
+        "explanatory_path_experience": 31,
+        "explanatory_problem": 2,
+        "exploration": 66,
+        "exploration_dimension": 30,
+        "exploration_outcome": 103,
+        "exploration_path": 2468,
+        "exploration_step": 2138,
+        "grounded_answer": 1,
+        "historical_assertion_correction": 1,
+        "independence_assessment": 983,
+        "knowledge": 1244,
+        "knowledge_composition": 35,
+        "knowledge_gap": 179,
+        "knowledge_summary": 160,
+        "knowledge_transformation": 1,
+        "linguistic_analysis": 67,
+        "linguistic_frame": 29579,
+        "math_expression_segment": 6,
+        "math_segment_result": 5,
+        "mathematical_expression": 378,
+        "memory_payload_canonical_v027": 6015,
+        "memory_payload_reference_v027": 25817,
+        "method": 517,
+        "method_composition_execution": 385,
+        "method_execution": 27,
+        "method_experience": 20,
+        "method_plan_execution": 1,
+        "method_procedure_generalization": 1,
+        "method_trajectory": 386,
+        "native_answer_candidate": 30,
+        "native_explanation_candidate": 2,
+        "observation": 754,
+        "origin": 691,
+        "path": 312,
+        "phenomenon": 126,
+        "phenomenon_structure_candidate": 77,
+        "physical_quantity": 4,
+        "provenance": 316,
+        "scientific_acquisition_campaign": 17,
+        "scientific_acquisition_job": 126,
+        "semantic_knowledge_candidate": 3152,
+        "semantic_proposition": 3987,
+        "semantic_relation_structure_candidate": 20,
+        "semantic_repetition_audit": 72,
+        "source": 195,
+        "source_capability": 19,
+        "source_interpretation": 70,
+        "structural_summary_candidate": 8,
+        "structure_transformation": 1,
+        "taxonomy_category": 8,
+        "taxonomy_registry": 1,
+        "taxonomy_registry_variant": 2,
+        "taxonomy_tree": 34,
+        "taxonomy_tree_variant_entry": 34,
+        "temporal_frame": 10,
+        "typed_world_representation": 36,
+        "v023_campaign_evidence": 1,
+        "world_event": 65,
+        "world_period": 363,
+        "world_state": 9
+      },
+      "source_count": 195,
+      "knowledge_summary_count": 160,
+      "source_interpretation_count": 70
+    },
+    "delta_from_v030_opening": {
+      "nodes": 14995,
+      "relations": 15283,
+      "node_kinds": {
+        "ARDState": 4,
+        "ARSRepresentation": 4,
+        "ContinuumContext": 12,
+        "ContinuumTransition": 6,
+        "FractalStructure": 6,
+        "LearnedLinguisticStructure": 2678,
+        "MemoryRepresentation": 6,
+        "MethodMemoryRecord": 1,
+        "PathMemoryRecord": 12,
+        "SymbolInterpretation": 30,
+        "SymbolRecord": 30,
+        "assertion": 1093,
+        "concept": 2040,
+        "entity": 963,
+        "evidence": 2751,
+        "explanatory_model": 2,
+        "independence_assessment": 42,
+        "knowledge": 167,
+        "knowledge_summary": 12,
+        "linguistic_analysis": 6,
+        "linguistic_frame": 3538,
+        "mathematical_expression": 86,
+        "method": 81,
+        "origin": 8,
+        "path": 19,
+        "phenomenon": 122,
+        "phenomenon_structure_candidate": 1,
+        "procedural_knowledge": 1,
+        "provenance": 18,
+        "scientific_acquisition_campaign": 5,
+        "scientific_acquisition_job": 28,
+        "scientific_calculation": 2,
+        "scientific_condition": 6,
+        "scientific_parameter": 2,
+        "scientific_simulation": 2,
+        "scientific_variable": 3,
+        "semantic_knowledge_candidate": 123,
+        "semantic_proposition": 1059,
+        "semantic_repetition_audit": 6,
+        "source": 9,
+        "source_interpretation": 5,
+        "temporal_frame": 1,
+        "unresolved_semantic_candidate": 4,
+        "world_event": 1
+      }
+    },
+    "sha256": "ea00224676c29d2b5457873941f8a05b219e2f671fd743968c728169b2ac3c5b",
+    "byte_size": 1610309632
+  },
+  "historical_preservation": {
+    "v030_candidate": "artifacts\\v0.30\\uwg_v030_candidate.sqlite3",
+    "v030_sha256": "26ef4df1d1a96436f6dfad63afa97724bb3e2c3470b0bee60bfae45062ac05fa",
+    "v030_integrity_check": "ok",
+    "v030_byte_size": 1525780480,
+    "v030_candidate_unchanged_from_opening_copy_source": true,
+    "v031_created_by_sqlite_backup_api": "SQLite backup API from read-only source into a new database; backup integrity and row counts verified",
+    "no_storage_reduction_performed": true,
+    "historical_archives_preserved": true,
+    "git_reset_or_clean_or_merge_or_push": false
+  },
+  "cumulative_inherited_metrics": {
+    "from_v029_checkpoint": {
+      "nodes": 137781,
+      "relations": 93459,
+      "concepts": 7287,
+      "entities": 11062,
+      "knowledge": 1061,
+      "assertions": 5048,
+      "semantic_propositions": 3798,
+      "methods": 478,
+      "summaries": 135,
+      "world_events": 58,
+      "world_periods": 255,
+      "trees": 34,
+      "tests_reported_passed": 233
+    },
+    "v030_reported_tests": {
+      "reported_passed": 233,
+      "reported_skipped": 1,
+      "reported_failed": 0
+    },
+    "v031_current_global_regression": {
+      "tests": 239,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "passed": 238,
+      "status": "TESTED_PASS"
+    }
+  },
+  "acquisition": {
+    "v031_campaign_job_count": 28,
+    "campaign_count": 5,
+    "job_status_counts": {
+      "COMPLETED_IN_SCOPE": 6,
+      "BLOCKED": 21,
+      "PARTIAL": 1
+    },
+    "campaigns": {
+      "uwg.v031.biology.evolution.openstax": 2,
+      "uwg.v031.human-evolution.peerj.14148.ccby-verified": 1,
+      "uwg.v031.human-evolution.peerj.14148": 1,
+      "uwg.v031.massive.open-science.multidomain.retry1": 12,
+      "uwg.v031.massive.open-science.multidomain": 12
+    },
+    "sources_with_persisted_source_records": [
+      {
+        "id": "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d",
+        "uri": "https://pubs.usgs.gov/gip/141/index.html",
+        "title": "USGS General Information Product 141: Divisions of Geologic Time (Bookmark)",
+        "domain": "geological history and geochronology",
+        "provider": "USGS",
+        "media_type": "text/html",
+        "license": "US government publication public-domain claim, publication-level notice retained",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "0eec65d3-c365-5db1-81d1-decda04d3270",
+        "uri": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "title": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "domain": "human evolution and archaeology",
+        "provider": "Europe PMC",
+        "media_type": "application/xml",
+        "license": "Europe PMC API; article-specific license checked",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+        "uri": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13522536/fullTextXML",
+        "title": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13522536/fullTextXML",
+        "domain": "biodiversity and palaeontology",
+        "provider": "Europe PMC",
+        "media_type": "application/xml",
+        "license": "Europe PMC API; article-specific license checked per campaign item",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "91b96382-68eb-5b10-b317-c7de5e8af8e7",
+        "uri": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "title": "Big Bang and the Evolution of the Universe - NASA Science",
+        "domain": "cosmology and universal chronology",
+        "provider": "NASA",
+        "media_type": "text/html",
+        "license": "US government text public-domain claim; page-level third-party media excluded",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+        "uri": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575924/fullTextXML",
+        "title": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575924/fullTextXML",
+        "domain": "climate science",
+        "provider": "Europe PMC",
+        "media_type": "application/xml",
+        "license": "Europe PMC API; article-specific license checked per campaign item",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+        "uri": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+        "title": "19.1 Population Evolution - Biology 2e | OpenStax",
+        "domain": "evolutionary biology",
+        "provider": "OpenStax",
+        "media_type": "text/html",
+        "license": "OpenStax Biology 2e CC BY-NC-SA 4.0",
+        "raw_body_persisted": false
+      },
+      {
+        "id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+        "uri": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117730/fullTextXML",
+        "title": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117730/fullTextXML",
+        "domain": "chemical kinetics and mathematical modelling",
+        "provider": "Europe PMC",
+        "media_type": "application/xml",
+        "license": "Europe PMC API; article-specific license checked per campaign item",
+        "raw_body_persisted": false
+      }
+    ],
+    "source_record_count": 7,
+    "source_domains": [
+      "biodiversity and palaeontology",
+      "chemical kinetics and mathematical modelling",
+      "climate science",
+      "cosmology and universal chronology",
+      "evolutionary biology",
+      "geological history and geochronology",
+      "human evolution and archaeology"
+    ],
+    "europepmc_jats_interpretations": [
+      {
+        "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+        "status": "FACT_REFERENCE_ONLY",
+        "counts": {
+          "cc_license_link_count": 0,
+          "characters_exposed_to_analyzer": 59937,
+          "equation_segments": 5,
+          "mathematical_expression_records": 5,
+          "origins": 2,
+          "raw_text_persisted": 0,
+          "records": 6,
+          "section_segments": 31,
+          "semantic_text_segments": 32,
+          "table_segments": 0,
+          "variable_candidates": 0
+        },
+        "license_review_status": "LICENSE_EVIDENCE_NOT_PERSISTED",
+        "warnings": [
+          "Administrative license audit: individual article reuse evidence is not persisted; retained source-derived records are not counted as complete native understanding pending license verification."
+        ]
+      },
+      {
+        "source_id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+        "status": "FACT_REFERENCE_ONLY",
+        "counts": {
+          "cc_license_link_count": 0,
+          "characters_exposed_to_analyzer": 58491,
+          "equation_segments": 6,
+          "mathematical_expression_records": 6,
+          "origins": 2,
+          "raw_text_persisted": 0,
+          "records": 7,
+          "section_segments": 15,
+          "semantic_text_segments": 21,
+          "table_segments": 2,
+          "variable_candidates": 0
+        },
+        "license_review_status": "LICENSE_EVIDENCE_NOT_PERSISTED",
+        "warnings": [
+          "Administrative license audit: individual article reuse evidence is not persisted; retained source-derived records are not counted as complete native understanding pending license verification."
+        ]
+      },
+      {
+        "source_id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+        "status": "FACT_REFERENCE_ONLY",
+        "counts": {
+          "cc_license_link_count": 0,
+          "characters_exposed_to_analyzer": 56872,
+          "equation_segments": 15,
+          "mathematical_expression_records": 15,
+          "origins": 2,
+          "raw_text_persisted": 0,
+          "records": 16,
+          "section_segments": 20,
+          "semantic_text_segments": 31,
+          "table_segments": 0,
+          "variable_candidates": 0
+        },
+        "license_review_status": "LICENSE_EVIDENCE_NOT_PERSISTED",
+        "warnings": [
+          "Administrative license audit: individual article reuse evidence is not persisted; retained source-derived records are not counted as complete native understanding pending license verification."
+        ]
+      },
+      {
+        "source_id": "0eec65d3-c365-5db1-81d1-decda04d3270",
+        "status": "FACT_REFERENCE_ONLY",
+        "counts": {
+          "cc_by_authorized": 0,
+          "full_text_exposed_to_analyzer": 0,
+          "full_text_persisted": 0,
+          "license_uris": 0,
+          "origins": 2,
+          "records": 1,
+          "semantic_text_segments": 0
+        },
+        "license_review_status": "",
+        "warnings": [
+          "Article-level license was absent or not CC BY; full text was excluded from semantic ingestion."
+        ]
+      }
+    ],
+    "fact_reference_only_count": 4,
+    "license_reclassification_revision_count": 4,
+    "license_reclassification_revisions": [
+      {
+        "record_id": "fc029bc2-f01b-4aa4-aea4-0a91711b4f0e",
+        "previous_status": "interpreted",
+        "revised_status": "FACT_REFERENCE_ONLY",
+        "reason": "Fail-closed article-level rights audit; preserve all records while demoting unsupported interpretation status."
+      },
+      {
+        "record_id": "52a297d7-694e-42f3-99a6-85a9fd1103a5",
+        "previous_status": "interpreted",
+        "revised_status": "FACT_REFERENCE_ONLY",
+        "reason": "Fail-closed article-level rights audit; preserve all records while demoting unsupported interpretation status."
+      },
+      {
+        "record_id": "24a795ef-1fe4-45c5-8f5e-5eacbedc1d68",
+        "previous_status": "interpreted",
+        "revised_status": "FACT_REFERENCE_ONLY",
+        "reason": "Fail-closed article-level rights audit; preserve all records while demoting unsupported interpretation status."
+      },
+      {
+        "record_id": "8ab66112-fe7d-48f7-b022-6caebbc84bdb",
+        "previous_status": "interpreted",
+        "revised_status": "FACT_REFERENCE_ONLY",
+        "reason": "Fail-closed article-level rights audit; preserve all records while demoting unsupported interpretation status."
+      }
+    ],
+    "rights_gate_current": "JATS body enters semantic analysis only with embedded CC BY URL or matching article-specific verification evidence",
+    "sources_blocked_or_pending": [
+      {
+        "title": "Computer vision supports primary access to meat by early Homo 1.84 million years ago",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+        "status": "BLOCKED",
+        "error": "ValueError:source-scoped summary propositions must belong to the selected source"
+      },
+      {
+        "title": "Computer vision supports primary access to meat by early Homo 1.84 million years ago",
+        "url": "https://peerj.com/articles/14148/",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed with HTTP 403"
+      },
+      {
+        "title": "Planetary geochemical metabolism: a thermodynamic model",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13514465/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "Humans in Africa’s wet tropical forests 150 thousand years ago",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11981921/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "Computer vision supports primary access to meat by early Homo 1.84 million years ago",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "status": "PARTIAL",
+        "error": ""
+      },
+      {
+        "title": "Thermodynamically consistent determination of free energies and rates in kinetic cycle models",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104237/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "Mathematical and computational models of biochemical reactions and cell signaling",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13467184/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "A 500-year paleoclimate record",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12749314/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed after 1 validated public address(es): The read operation timed out"
+      },
+      {
+        "title": "Navigating ecosystem services trade-offs: a global comprehensive review",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134251/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionError:GET failed with HTTP 500"
+      },
+      {
+        "title": "Geologic Time: The Story of a Changing Earth",
+        "url": "https://pubs.usgs.gov/gip/141/index.html",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: pubs.usgs.gov"
+      },
+      {
+        "title": "Big Bang and evolution of the universe",
+        "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: science.nasa.gov"
+      },
+      {
+        "title": "Thermodynamically consistent model calibration in chemical kinetics",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117730/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Planetary geochemical metabolism: a thermodynamic model",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13514465/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Mathematical and computational models of biochemical reactions and cell signaling",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13467184/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Paleoclimate evidence and future climate simulations",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575924/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "A 500-year paleoclimate record",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12749314/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Marine biodiversity and Phanerozoic change",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13522536/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Navigating ecosystem services trade-offs: a global comprehensive review",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134251/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Humans in Africa’s wet tropical forests 150 thousand years ago",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11981921/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Computer vision supports primary access to meat by early Homo 1.84 million years ago",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      },
+      {
+        "title": "Thermodynamically consistent determination of free energies and rates in kinetic cycle models",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104237/fullTextXML",
+        "status": "BLOCKED",
+        "error": "AcquisitionDenied:Destination host is not allowlisted: www.ebi.ac.uk"
+      }
+    ],
+    "raw_source_body_persisted": false,
+    "license_audit": {
+      "status": "IMPLEMENTED",
+      "audit_rule": "No native full-text interpretation without embedded CC BY URL or matching item-specific verification evidence.",
+      "new_statuses": [],
+      "already_reference_only_or_verified": [
+        {
+          "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+          "status": "FACT_REFERENCE_ONLY",
+          "license_basis": "reference only; no semantic ingestion counted"
+        },
+        {
+          "source_id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+          "status": "FACT_REFERENCE_ONLY",
+          "license_basis": "reference only; no semantic ingestion counted"
+        },
+        {
+          "source_id": "bacdeceb-3cc9-51ca-92a0-f96ddfc5fc92",
+          "status": "FACT_REFERENCE_ONLY",
+          "license_basis": "reference only; no semantic ingestion counted"
+        },
+        {
+          "source_id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+          "status": "FACT_REFERENCE_ONLY",
+          "license_basis": "reference only; no semantic ingestion counted"
+        },
+        {
+          "source_id": "0eec65d3-c365-5db1-81d1-decda04d3270",
+          "status": "FACT_REFERENCE_ONLY",
+          "license_basis": "reference only; no semantic ingestion counted"
+        }
+      ],
+      "historical_reclassification_revisions": [
+        {
+          "record_id": "fc029bc2-f01b-4aa4-aea4-0a91711b4f0e",
+          "previous_status": "interpreted",
+          "revised_status": "FACT_REFERENCE_ONLY"
+        },
+        {
+          "record_id": "52a297d7-694e-42f3-99a6-85a9fd1103a5",
+          "previous_status": "interpreted",
+          "revised_status": "FACT_REFERENCE_ONLY"
+        },
+        {
+          "record_id": "24a795ef-1fe4-45c5-8f5e-5eacbedc1d68",
+          "previous_status": "interpreted",
+          "revised_status": "FACT_REFERENCE_ONLY"
+        },
+        {
+          "record_id": "8ab66112-fe7d-48f7-b022-6caebbc84bdb",
+          "previous_status": "interpreted",
+          "revised_status": "FACT_REFERENCE_ONLY"
+        }
+      ],
+      "deleted_records": 0,
+      "raw_source_bodies_retained": 0,
+      "notes": [
+        "Historical semantic records remain in the graph for audit and provenance.",
+        "FACT_REFERENCE_ONLY is not counted as complete native understanding.",
+        "A future verified item-level rights source may revise this status."
+      ]
+    },
+    "openstax_license_correction": {
+      "status": "IMPLEMENTED",
+      "source_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+      "changes": [
+        {
+          "record_id": "d5e87510-9089-5853-ac47-1d96a34a68bd",
+          "kind": "source",
+          "corrected_fields": [
+            "metadata.source_policy",
+            "access_conditions.source_policy"
+          ]
+        },
+        {
+          "record_id": "523b017a-5000-589e-b8cb-e326552e6269",
+          "kind": "scientific_acquisition_job",
+          "corrected_fields": [
+            "source_policy",
+            "redistribution_status"
+          ]
+        }
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "terms": [
+        "noncommercial",
+        "attribution",
+        "share-alike"
+      ],
+      "evidence_uri": "https://openstax.org/books/biology-2e/pages/preface",
+      "history_preserved_as_revision": true,
+      "raw_content_retained": false
+    }
+  },
+  "knowledge_construction": {
+    "node_kind_delta_from_v030": {
+      "ARDState": 4,
+      "ARSRepresentation": 4,
+      "ContinuumContext": 12,
+      "ContinuumTransition": 6,
+      "FractalStructure": 6,
+      "LearnedLinguisticStructure": 2678,
+      "MemoryRepresentation": 6,
+      "MethodMemoryRecord": 1,
+      "PathMemoryRecord": 12,
+      "SymbolInterpretation": 30,
+      "SymbolRecord": 30,
+      "assertion": 1093,
+      "concept": 2040,
+      "entity": 963,
+      "evidence": 2751,
+      "explanatory_model": 2,
+      "independence_assessment": 42,
+      "knowledge": 167,
+      "knowledge_summary": 12,
+      "linguistic_analysis": 6,
+      "linguistic_frame": 3538,
+      "mathematical_expression": 86,
+      "method": 81,
+      "origin": 8,
+      "path": 19,
+      "phenomenon": 122,
+      "phenomenon_structure_candidate": 1,
+      "procedural_knowledge": 1,
+      "provenance": 18,
+      "scientific_acquisition_campaign": 5,
+      "scientific_acquisition_job": 28,
+      "scientific_calculation": 2,
+      "scientific_condition": 6,
+      "scientific_parameter": 2,
+      "scientific_simulation": 2,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 123,
+      "semantic_proposition": 1059,
+      "semantic_repetition_audit": 6,
+      "source": 9,
+      "source_interpretation": 5,
+      "temporal_frame": 1,
+      "unresolved_semantic_candidate": 4,
+      "world_event": 1
+    },
+    "new_semantic_propositions": 1059,
+    "new_assertions": 1093,
+    "new_knowledge_records": 167,
+    "new_summaries": 12,
+    "new_equation_records": 86,
+    "new_explanatory_models": 2,
+    "new_parameter_records": 2,
+    "new_variable_records": 3,
+    "new_calculations": 2,
+    "new_simulations": 2,
+    "new_world_events": 1,
+    "new_g3_structures_exercised": {
+      "status": "candidate_structure_constructed",
+      "structure_id": "b13f4d1d-ec76-50ca-b7e9-065fec883959",
+      "graph_level": "G3",
+      "relation_count": 27,
+      "source_ids": [
+        "d5e87510-9089-5853-ac47-1d96a34a68bd"
+      ],
+      "candidate_only": true,
+      "completeness": "not_established"
+    },
+    "science_operation_exercise": {
+      "status": "IMPLEMENTED_AND_EXERCISED",
+      "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+      "model": {
+        "id": "80e9ba9e-1a52-5d37-b808-f6dcbfcaae92",
+        "equation_count": 1,
+        "variable_count": 1,
+        "parameter_count": 1,
+        "condition_count": 3,
+        "validation_status": "NOT_VALIDATED"
+      },
+      "calculation": {
+        "id": "48b9fd1b-524b-502f-bf18-b57d1d2476ca",
+        "value": -2.0,
+        "unit": "1/minute",
+        "unit_normalization": {
+          "engine": "Pint",
+          "from_unit": "1 / second",
+          "to_unit": "1/minute",
+          "factor": 60.0,
+          "dimension": "1 / [time]",
+          "conversion_checked": true
+        },
+        "is_observation": false
+      },
+      "simulation": {
+        "id": "cfe760ba-84cc-5d21-939f-462ec097ff23",
+        "step_count": 20,
+        "points": 21,
+        "time_unit_base": "second",
+        "state_unit_base": "dimensionless",
+        "synthetic": true,
+        "dimensional_check": "state derivative dimensions checked; values normalized to base units"
+      },
+      "observation_guard": "PASS_REJECTED_SYNTHETIC_AS_OBSERVATION",
+      "epistemic_limit": "Synthetic fixture exercise only; no scientific datum, validation or empirical performance claimed."
+    },
+    "history_chronology_link": {
+      "status": "IMPLEMENTED",
+      "source_id": "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d",
+      "event_id": "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+      "frame_id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+      "organization_entity_id": "abfc4e55-4d64-5928-8552-a9a5533c6840",
+      "frame": {
+        "id": "b7f99dfe-22a4-5e1c-9382-c06c354f2226",
+        "record_type": "temporal_frame",
+        "name": "Scientific chronology (Common Era)",
+        "kind": "historical_year",
+        "direction": "ascending",
+        "calendar": "proleptic Gregorian year",
+        "unit": "year CE",
+        "origin": "1 CE",
+        "reference_epoch": "Common Era",
+        "precision": "calendar year",
+        "conversion_policy": "same_frame_only_unless_explicit_converter_registered",
+        "source_ids": [
+          "0c76ca24-b0b6-5def-ab4c-7ac70fcbcc4d"
+        ],
+        "revision": 1,
+        "epistemic_status": "source_attributed_reference_frame",
+        "created_at": "2026-12-08T12:28:37.248183+00:00"
+      },
+      "tree34_membership": "not added; no supported Tree34 mapping was established for this event",
+      "causality_inferred": false
+    },
+    "tree34_membership_claims_added": 0
+  },
+  "capacity_census": {
+    "available_capabilities": 200,
+    "available_v031_capabilities": 4,
+    "importable_modules": 60,
+    "discovered_modules": 61,
+    "function_definitions_in_importable_modules": 859,
+    "module_level_functions": 320,
+    "class_definitions": 98,
+    "module_level_runtime_classes": 113,
+    "async_function_definitions": 0,
+    "module_import_failures": [
+      {
+        "module": "worldgraph._donor_grammar.clause_scope",
+        "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+      },
+      {
+        "module": "worldgraph._donor_grammar.occurrence_projection",
+        "error": "ModuleNotFoundError: No module named 'brody'"
+      }
+    ],
+    "v031_capabilities": [
+      "scientific.model.register_v031",
+      "scientific.calculation.evaluate_v031",
+      "scientific.observation.record_v031",
+      "scientific.simulation.integrate_euler_v031"
+    ]
+  },
+  "capitalization_and_storage": {
+    "logical_patronage_categories": {
+      "world": {
+        "node_count": 14963,
+        "serialized_payload_bytes": 7156540,
+        "kinds": {
+          "entity": 13961,
+          "observation": 754,
+          "phenomenon": 248
+        }
+      },
+      "conceptual": {
+        "node_count": 28125,
+        "serialized_payload_bytes": 36065846,
+        "kinds": {
+          "assertion": 7725,
+          "concept": 9909,
+          "concept_characterization_candidate": 55,
+          "explanatory_model": 16,
+          "knowledge": 1411,
+          "knowledge_composition": 35,
+          "knowledge_summary": 172,
+          "math_expression_segment": 6,
+          "mathematical_expression": 464,
+          "scientific_condition": 6,
+          "scientific_parameter": 2,
+          "scientific_variable": 3,
+          "semantic_knowledge_candidate": 3275,
+          "semantic_proposition": 5046
+        }
+      },
+      "methodological": {
+        "node_count": 972,
+        "serialized_payload_bytes": 1403106,
+        "kinds": {
+          "dynamic_method_composition": 374,
+          "method": 598
+        }
+      },
+      "experiential": {
+        "node_count": 5499,
+        "serialized_payload_bytes": 189630419,
+        "kinds": {
+          "cognitive_method_experience": 385,
+          "cognitive_reconstruction_problem": 102,
+          "exploration_path": 2468,
+          "exploration_step": 2138,
+          "method_experience": 20,
+          "method_trajectory": 386
+        }
+      },
+      "epistemic_support": {
+        "node_count": 27090,
+        "serialized_payload_bytes": 19092103,
+        "kinds": {
+          "evidence": 26681,
+          "provenance": 334,
+          "source_interpretation": 75
+        }
+      },
+      "documentary_source": {
+        "node_count": 204,
+        "serialized_payload_bytes": 579101,
+        "kinds": {
+          "source": 204
+        }
+      },
+      "representation": {
+        "node_count": 442,
+        "serialized_payload_bytes": 4256769,
+        "kinds": {
+          "ARDState": 31,
+          "ARSRepresentation": 31,
+          "MemoryRepresentation": 120,
+          "PointCloudRecord": 169,
+          "canonical_structure": 8,
+          "phenomenon_structure_candidate": 78,
+          "scientific_calculation": 2,
+          "scientific_simulation": 2,
+          "structure_transformation": 1
+        }
+      },
+      "operational": {
+        "node_count": 3664,
+        "serialized_payload_bytes": 500714211,
+        "kinds": {
+          "cognitive_method_step_execution": 2124,
+          "dynamic_path_candidate": 977,
+          "method_composition_execution": 385,
+          "native_explanation_candidate": 2,
+          "scientific_acquisition_campaign": 22,
+          "scientific_acquisition_job": 154
+        }
+      },
+      "unclassified": {
+        "node_count": 85110,
+        "serialized_payload_bytes": 392731460,
+        "kinds": {
+          "CollectiveSignal": 32,
+          "ContinuumContext": 153,
+          "ContinuumTransition": 77,
+          "FractalStructure": 87,
+          "LearnedLinguisticStructure": 15701,
+          "MethodMemoryRecord": 1,
+          "NativeProcedureBundleV029": 4,
+          "NativeProcedureReplayV029": 4,
+          "OrderedMeaningFlow": 3,
+          "PathMemoryRecord": 145,
+          "PointCloudComparisonV029": 1,
+          "SymbolInterpretation": 259,
+          "SymbolRecord": 261,
+          "WorldTransformationCandidate": 10,
+          "adaptive_acquisition": 1,
+          "anti_ouroboros_finding": 2,
+          "cognitive_problem": 8,
+          "contextual_reference_resolution": 32,
+          "doctrine_source_reference": 42,
+          "etymological_knowledge": 2,
+          "explanatory_path_candidate": 31,
+          "explanatory_path_experience": 31,
+          "explanatory_problem": 2,
+          "exploration": 66,
+          "exploration_dimension": 30,
+          "exploration_outcome": 103,
+          "grounded_answer": 1,
+          "historical_assertion_correction": 1,
+          "independence_assessment": 1025,
+          "knowledge_gap": 179,
+          "knowledge_transformation": 1,
+          "linguistic_analysis": 73,
+          "linguistic_frame": 33117,
+          "math_segment_result": 5,
+          "memory_payload_canonical_v027": 6015,
+          "memory_payload_reference_v027": 25817,
+          "method_execution": 27,
+          "method_plan_execution": 1,
+          "method_procedure_generalization": 1,
+          "native_answer_candidate": 30,
+          "origin": 699,
+          "path": 331,
+          "physical_quantity": 4,
+          "procedural_knowledge": 1,
+          "semantic_relation_structure_candidate": 20,
+          "semantic_repetition_audit": 78,
+          "source_capability": 19,
+          "structural_summary_candidate": 8,
+          "taxonomy_category": 8,
+          "taxonomy_registry": 1,
+          "taxonomy_registry_variant": 2,
+          "taxonomy_tree": 34,
+          "taxonomy_tree_variant_entry": 34,
+          "temporal_frame": 11,
+          "typed_world_representation": 36,
+          "unresolved_semantic_candidate": 4,
+          "v023_campaign_evidence": 1,
+          "world_event": 66,
+          "world_period": 363,
+          "world_state": 9
+        }
+      }
+    },
+    "unclassified_node_kinds": {
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "SymbolInterpretation": 259,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "cognitive_problem": 8,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "etymological_knowledge": 2,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "independence_assessment": 1025,
+      "knowledge_gap": 179,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_segment_result": 5,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method_execution": 27,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "native_answer_candidate": 30,
+      "origin": 699,
+      "path": 331,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source_capability": 19,
+      "structural_summary_candidate": 8,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 66,
+      "world_period": 363,
+      "world_state": 9
+    },
+    "unclassified_node_count": 85110,
+    "repeated_campaign_urls": {
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9586113/fullTextXML": [
+        "c8d672ae-bafc-5ca3-9366-4aacc7971ed6",
+        "321bc9f8-87ed-59e8-9a82-56d690784aa0",
+        "5f7eb525-d3c9-5bdb-b3da-f12e819a5b2f"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13514465/fullTextXML": [
+        "38452308-5fd4-5f25-8731-7ab88ca2123f",
+        "26711799-e537-5ec3-a58e-b0bd456c26d4"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11981921/fullTextXML": [
+        "9a7ea95f-5ca5-5856-9af9-f57be54fbe70",
+        "ec03d782-df5f-50a3-9bcf-c754f0e971c3"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10104237/fullTextXML": [
+        "aef34322-21af-51b1-95b3-3355b735e721",
+        "22ce705e-1374-5c1c-941c-42fb9d93cc71"
+      ],
+      "https://pubs.usgs.gov/gip/141/index.html": [
+        "593f1a5f-b990-5c93-874f-5a562da860a4",
+        "c1bc9850-138b-56c7-b178-7b65a067d6d2"
+      ],
+      "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/": [
+        "8a013988-2e11-5453-a8ad-a65ed51a8749",
+        "cc32e695-454f-5fe7-9ef2-9dde5c594c03"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117730/fullTextXML": [
+        "004edc77-54d3-5709-a7c7-574d2485c399",
+        "aeaadab9-eecc-5ba3-b9c8-9245fd95a743"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13467184/fullTextXML": [
+        "66cda6f3-aa7d-5e71-b14e-6325cb42c733",
+        "3891c0ea-ace0-54bc-bec5-552afab8a81c"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575924/fullTextXML": [
+        "550d036f-8913-51d9-bf20-bba8004f2cb0",
+        "37a0b12e-172b-5649-9aa2-a38bf806ea8f"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12749314/fullTextXML": [
+        "70c1b1d4-ade5-52b3-9243-eee49f8c044b",
+        "7484333a-2576-5796-8a1c-8ea68620e33f"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13522536/fullTextXML": [
+        "303365a4-b0ea-50d2-8161-c1576a3728b0",
+        "6322b352-8880-53dc-b287-4cb7a506aa5c"
+      ],
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134251/fullTextXML": [
+        "725f0836-93ac-562f-8d6d-2028a53617dc",
+        "972b31f8-9704-5b3b-999e-5d822e3b102e"
+      ]
+    },
+    "operational_data_reduction_performed": false,
+    "exact_reconstruction_available_from_preserved_v030_and_v031_sqlite_candidates": true,
+    "v030_v031_full_database_sha256_recorded": true
+  },
+  "plan_lots_a_r": [
+    {
+      "lot": "A",
+      "work": "authorized scientific and historical source acquisition",
+      "status": "IMPLEMENTED_PARTIAL",
+      "evidence": "acquisition metrics; source jobs, summaries and blockers"
+    },
+    {
+      "lot": "B",
+      "work": "scientific domain generalization, variables, parameters, conditions, units",
+      "status": "IMPLEMENTED_AND_EXERCISED",
+      "evidence": "source interpreter, model/calculation/simulation exercise"
+    },
+    {
+      "lot": "C",
+      "work": "substantive definitions, properties, laws, mechanisms and transformations",
+      "status": "IMPLEMENTED_PARTIAL",
+      "evidence": "source-grounded propositions and native summaries"
+    },
+    {
+      "lot": "D",
+      "work": "G1/G2/G3 candidate models",
+      "status": "IMPLEMENTED_AND_EXERCISED",
+      "evidence": "G1 to G2 to G3 on OpenStax source"
+    },
+    {
+      "lot": "E",
+      "work": "cosmology, geology, biology, human history, science history",
+      "status": "IMPLEMENTED_PARTIAL",
+      "evidence": "NASA, USGS, biodiversity, climate and evolutionary biology sources; human article is reference-only or blocked"
+    },
+    {
+      "lot": "F",
+      "work": "chronologies and Tree34 membership",
+      "status": "IMPLEMENTED_PARTIAL",
+      "evidence": "source-linked 2023 geochronology event; no unsupported Tree34 membership added"
+    },
+    {
+      "lot": "G",
+      "work": "relation clouds and interdisciplinarity",
+      "status": "IMPLEMENTED_PARTIAL",
+      "evidence": "cross-domain source-built propositions and G3 candidate edges"
+    },
+    {
+      "lot": "H",
+      "work": "native knowledge consumers and canonical runtime",
+      "status": "IMPLEMENTED",
+      "evidence": "new capabilities are registered in the single runtime"
+    },
+    {
+      "lot": "I",
+      "work": "operational repetition and unclassified-object census",
+      "status": "IMPLEMENTED",
+      "evidence": "patrimony.metrics and storage report"
+    },
+    {
+      "lot": "J",
+      "work": "exact reconstruction before any storage reduction",
+      "status": "IMPLEMENTED",
+      "evidence": "preserved V0.30 and V0.31 SQLite snapshots, hashes and integrity checks"
+    },
+    {
+      "lot": "K-R",
+      "work": "remaining inherited scope",
+      "status": "OPEN",
+      "evidence": "V0.31 is a substantial partial pass; remaining work is not complete"
+    }
+  ],
+  "regression": {
+    "tests": 239,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 238,
+    "status": "TESTED_PASS"
+  },
+  "status_labels": {
+    "IMPLEMENTED": "real code or records exist in the canonical candidate",
+    "TESTED_PASS": "the reported regression command returned zero failures and errors",
+    "TESTED_FAIL": "non-zero failures or errors in the global regression",
+    "BLOCKED": "authorized source acquisition failed or timed out",
+    "MISSING_NATIVE_IMPLEMENTATION": "not claimed by this report",
+    "NOT_IMPLEMENTED": "remaining open work is not represented as complete"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "version": "V0.30",
+  "campaign_id": "v030-nist-reconciliation-and-civilization-claims-20261208",
+  "status": "PARTIAL",
+  "status_counts": {
+    "COMPLETED_IN_SCOPE": 2,
+    "PARTIAL": 1
+  },
+  "selected_civilizations": [
+    [
+      "Ottoman Empire",
+      "Q12560"
+    ],
+    [
+      "Ottoman Empire",
+      "Q129875483"
+    ],
+    [
+      "Songhai Empire",
+      "Q202687"
+    ],
+    [
+      "Srivijaya",
+      "Q234197"
+    ],
+    [
+      "Mississippian culture",
+      "Q1052095"
+    ],
+    [
+      "Aztec Empire",
+      "Q2608489"
+    ],
+    [
+      "Aztec Empire",
+      "Q97354650"
+    ],
+    [
+      "Aztec Empire",
+      "Q56057700"
+    ],
+    [
+      "Gupta Empire",
+      "Q11774"
+    ],
+    [
+      "Maurya Empire",
+      "Q62943"
+    ],
+    [
+      "Han dynasty",
+      "Q7209"
+    ],
+    [
+      "Carthage",
+      "Q976381"
+    ],
+    [
+      "Carthage",
+      "Q1993002"
+    ],
+    [
+      "Carthage",
+      "Q6343"
+    ],
+    [
+      "Carthage",
+      "Q107636921"
+    ],
+    [
+      "Carthage",
+      "Q2940581"
+    ],
+    [
+      "Carthage",
+      "Q28151514"
+    ],
+    [
+      "Carthage",
+      "Q729304"
+    ],
+    [
+      "Carthage",
+      "Q141571068"
+    ],
+    [
+      "Phoenicia",
+      "Q41642"
+    ],
+    [
+      "Phoenicia",
+      "Q1563243"
+    ],
+    [
+      "Phoenicia",
+      "Q7186711"
+    ]
+  ],
+  "selected_qids": [
+    "Q12560",
+    "Q129875483",
+    "Q202687",
+    "Q234197",
+    "Q1052095",
+    "Q2608489",
+    "Q97354650",
+    "Q56057700",
+    "Q11774",
+    "Q62943",
+    "Q7209",
+    "Q976381",
+    "Q1993002",
+    "Q6343",
+    "Q107636921",
+    "Q2940581",
+    "Q28151514",
+    "Q729304",
+    "Q141571068",
+    "Q41642",
+    "Q1563243",
+    "Q7186711"
+  ],
+  "acquisition": {
+    "status": "PARTIAL",
+    "campaign_id": "v030-nist-reconciliation-and-civilization-claims-20261208",
+    "processed_count": 3,
+    "results": [
+      {
+        "job_id": "3e8d52db-e50f-5e32-bbdc-3adef4ba8509",
+        "status": "PARTIAL",
+        "source_id": "8579a8ab-d510-55fc-94b7-0c3ad4361e8d",
+        "summary_id": "0b147174-4847-58ad-8828-9c4f8dd0b9ed",
+        "proposition_count": 33,
+        "assertion_count": 33,
+        "knowledge_record_count": 36,
+        "characters_processed": 0,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "a861bcad-ea98-5ed1-b7c1-6388a1c9cdcb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "27843ab7-967c-5256-84da-d10ce6d840cf",
+        "summary_id": "d47b03c1-7a8f-58bc-b70e-cc28997fbdeb",
+        "proposition_count": 8,
+        "assertion_count": 8,
+        "knowledge_record_count": 34,
+        "characters_processed": 40801,
+        "limitation_count": 16,
+        "runtime_journey_mode": "research"
+      },
+      {
+        "job_id": "867982a3-01f0-5141-9f5f-88e8c4e7fae9",
+        "status": "BLOCKED",
+        "error": "ContractError"
+      }
+    ],
+    "remaining_counts": {
+      "PARTIAL": 1,
+      "COMPLETED_IN_SCOPE": 1,
+      "BLOCKED": 1
+    },
+    "source_body_persisted": false
+  },
+  "reconciliation": {
+    "campaign_id": "v030-nist-reconciliation-and-civilization-claims-20261208",
+    "status": "PARTIAL",
+    "reconciled": [
+      {
+        "job_id": "3e8d52db-e50f-5e32-bbdc-3adef4ba8509",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "8c21306f-1810-5d4d-aa73-ea51e12211b4",
+        "summary_count": 2,
+        "proposition_count": 33,
+        "assertion_count": 33,
+        "knowledge_record_count": 36,
+        "characters_processed": 7494,
+        "characters_available": 7494
+      },
+      {
+        "job_id": "a861bcad-ea98-5ed1-b7c1-6388a1c9cdcb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "27843ab7-967c-5256-84da-d10ce6d840cf",
+        "summary_count": 4,
+        "proposition_count": 8,
+        "assertion_count": 8,
+        "knowledge_record_count": 34,
+        "characters_processed": 40801,
+        "characters_available": 40801
+      },
+      {
+        "job_id": "867982a3-01f0-5141-9f5f-88e8c4e7fae9",
+        "status": "PARTIAL",
+        "source_id": "17804cf8-8cc1-5339-8ac1-f8dbcc184a12",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 0,
+        "characters_processed": 0,
+        "characters_available": 0
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 2,
+      "PARTIAL": 1
+    }
+  },
+  "jobs": [
+    {
+      "id": "3e8d52db-e50f-5e32-bbdc-3adef4ba8509",
+      "title": "NIST SI unit conversion guidance retry",
+      "domain": "physics_and_metrology",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "8c21306f-1810-5d4d-aa73-ea51e12211b4",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "limitations": null,
+      "interpretation": {}
+    },
+    {
+      "id": "a861bcad-ea98-5ed1-b7c1-6388a1c9cdcb",
+      "title": "NIST Fundamental Physical Constants ASCII table retry",
+      "domain": "physics_and_metrology",
+      "status": "COMPLETED_IN_SCOPE",
+      "source_id": "27843ab7-967c-5256-84da-d10ce6d840cf",
+      "response_status": null,
+      "error": "",
+      "characters_processed": null,
+      "limitations": null,
+      "interpretation": {}
+    },
+    {
+      "id": "867982a3-01f0-5141-9f5f-88e8c4e7fae9",
+      "title": "Wikidata claims for selected V0.30 civilization entities",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "17804cf8-8cc1-5339-8ac1-f8dbcc184a12",
+      "response_status": null,
+      "error": "ContractError:relation participants must be unique",
+      "characters_processed": null,
+      "limitations": null,
+      "interpretation": {}
+    }
+  ],
+  "raw_source_persisted": false,
+  "truth_promoted": false,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

@@ -1,0 +1,3268 @@
+{
+  "status": "executed_candidate_operations",
+  "source_records": {
+    "marine_foodweb": {
+      "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+      "title": "Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+      "uri": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198217",
+      "proposition_candidates_with_two_concept_arguments": 60,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    "citizen_science_foodweb": {
+      "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+      "title": "Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+      "uri": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988",
+      "proposition_candidates_with_two_concept_arguments": 60,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    "nist_si": {
+      "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+      "title": "SI Units | NIST Lock",
+      "uri": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "proposition_candidates_with_two_concept_arguments": 39,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    "sympy_calculus": {
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "title": "Calculus - SymPy 1.14.0 documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+      "uri": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+      "proposition_candidates_with_two_concept_arguments": 20,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    }
+  },
+  "structures": {
+    "marine_foodweb": {
+      "structure": {
+        "id": "c42b3395-f0c2-564a-830b-570d24311906",
+        "label": "marine foodweb",
+        "record_type": "canonical_structure",
+        "structure_family": "directed_semantic_proposition_graph",
+        "node_ids": [
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1"
+        ],
+        "nodes": [
+          {
+            "id": "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+            "kind": "concept",
+            "class": "conceptual"
+          }
+        ],
+        "edges": [
+          {
+            "id": "b829c60c-26df-55f0-9236-ec2c80dacdd4",
+            "source_id": "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+            "target_id": "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+            "predicate": "notably",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "001de2c8-8758-5b1e-9e00-914361db9183"
+          },
+          {
+            "id": "ffe53fdd-8f78-5c6c-a786-dc23d9db0231",
+            "source_id": "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+            "target_id": "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+            "predicate": "like",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "0187a429-3c7c-56bb-b806-99cd121415dc"
+          },
+          {
+            "id": "93e0c506-c801-591e-92a8-38829e79eb5c",
+            "source_id": "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+            "target_id": "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+            "predicate": "tropical_table",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "01c8bfa8-4dd2-52e5-9047-0e5f411e3775"
+          },
+          {
+            "id": "23e32c92-3e8c-5836-81ed-ca619a2efa77",
+            "source_id": "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+            "target_id": "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+            "predicate": "marine",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "0891183a-5a01-5b3d-976f-4227ec8c0f3c"
+          },
+          {
+            "id": "ac182d50-e45b-5275-afe8-962a3ab8524a",
+            "source_id": "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+            "target_id": "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+            "predicate": "individual_abundant",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "096159db-ad0a-5ef7-b58a-0c981becdf4c"
+          },
+          {
+            "id": "0476e611-5182-5b39-a442-707a4d6c326e",
+            "source_id": "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+            "target_id": "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+            "predicate": "ranged",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "0a5a976c-a749-5b14-bf45-119edb61a17c"
+          },
+          {
+            "id": "d0776680-54d1-5987-92b3-ee6f1d79cc14",
+            "source_id": "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+            "target_id": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "0a6bf26e-2783-519b-bddf-5ca495fb91d5"
+          },
+          {
+            "id": "f7204d6b-6cbb-5ff6-902a-c22de0f4fe63",
+            "source_id": "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+            "target_id": "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+            "predicate": "through",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "0e9db74d-096d-52ae-92bb-1d61d1a602c2"
+          },
+          {
+            "id": "f48df027-f4fb-59c0-bdc7-42ef22d5d3ee",
+            "source_id": "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+            "target_id": "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+            "predicate": "trophic",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "1a1525f8-5a68-5e06-985e-7a09a7074193"
+          },
+          {
+            "id": "175f1b26-8f45-556a-a202-616b3ba57376",
+            "source_id": "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+            "target_id": "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "20432301-f16a-550d-a280-b024d763e161"
+          },
+          {
+            "id": "d784be62-5ecb-556b-be64-16022728d6ad",
+            "source_id": "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+            "target_id": "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+            "predicate": "have",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "230cb53b-3a68-5892-a21e-0f75cb841130"
+          },
+          {
+            "id": "ea2c612b-1f65-54d4-af3b-93cf08413739",
+            "source_id": "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+            "target_id": "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+            "predicate": "=",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "8ff497a0-b929-5290-9716-75c90341b245"
+            ],
+            "evidence_proposition_id": "294640dc-ff9d-5b58-867d-103fa7e10144"
+          }
+        ],
+        "source_proposition_ids": [
+          "001de2c8-8758-5b1e-9e00-914361db9183",
+          "0187a429-3c7c-56bb-b806-99cd121415dc",
+          "01c8bfa8-4dd2-52e5-9047-0e5f411e3775",
+          "0891183a-5a01-5b3d-976f-4227ec8c0f3c",
+          "096159db-ad0a-5ef7-b58a-0c981becdf4c",
+          "0a5a976c-a749-5b14-bf45-119edb61a17c",
+          "0a6bf26e-2783-519b-bddf-5ca495fb91d5",
+          "0e9db74d-096d-52ae-92bb-1d61d1a602c2",
+          "1a1525f8-5a68-5e06-985e-7a09a7074193",
+          "20432301-f16a-550d-a280-b024d763e161",
+          "230cb53b-3a68-5892-a21e-0f75cb841130",
+          "294640dc-ff9d-5b58-867d-103fa7e10144"
+        ],
+        "domains": [
+          "biology"
+        ],
+        "provenance_ids": [
+          "8ff497a0-b929-5290-9716-75c90341b245"
+        ],
+        "epistemic_status": "extracted_structure_candidate",
+        "context": {
+          "construction": "references subject/object concept identities and predicate fields from persisted source propositions",
+          "omitted_propositions": [],
+          "source_body_retained": false,
+          "scientific_validation": "not_independently_established"
+        }
+      },
+      "invariants": {
+        "structure_id": "c42b3395-f0c2-564a-830b-570d24311906",
+        "node_count": 24,
+        "edge_count": 12,
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "weak_component_count": 12,
+          "edge_predicate_multiset": [
+            "=",
+            "have",
+            "individual_abundant",
+            "is_a",
+            "is_a",
+            "like",
+            "marine",
+            "notably",
+            "ranged",
+            "through",
+            "trophic",
+            "tropical_table"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "status": "deterministically_computed_structure_properties",
+        "scientific_relevance": "requires domain interpretation"
+      },
+      "summary": {
+        "id": "609aa9cb-f461-59e1-bca7-ee026b072ba3",
+        "record_type": "structural_summary_candidate",
+        "structure_id": "c42b3395-f0c2-564a-830b-570d24311906",
+        "summary": "Structure candidate 'marine foodweb' has 24 referenced records and 12 directed relations. Recorded relation types: {'notably': 1, 'like': 1, 'tropical_table': 1, 'marine': 1, 'individual_abundant': 1, 'ranged': 1, 'is_a': 2, 'through': 1, 'trophic': 1, 'have': 1, '=': 1}. Computed graph properties include 12 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+        "organization": [
+          "scope",
+          "components_and_relations",
+          "computed_properties",
+          "limits"
+        ],
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "weak_component_count": 12,
+          "edge_predicate_multiset": [
+            "=",
+            "have",
+            "individual_abundant",
+            "is_a",
+            "is_a",
+            "like",
+            "marine",
+            "notably",
+            "ranged",
+            "through",
+            "trophic",
+            "tropical_table"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "relation_counts": {
+          "notably": 1,
+          "like": 1,
+          "tropical_table": 1,
+          "marine": 1,
+          "individual_abundant": 1,
+          "ranged": 1,
+          "is_a": 2,
+          "through": 1,
+          "trophic": 1,
+          "have": 1,
+          "=": 1
+        },
+        "provenance_ids": [
+          "8ff497a0-b929-5290-9716-75c90341b245"
+        ],
+        "epistemic_status": "structural_description_candidate",
+        "scientific_validation": "not_independently_evaluated"
+      }
+    },
+    "citizen_science_foodweb": {
+      "structure": {
+        "id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "label": "citizen science foodweb",
+        "record_type": "canonical_structure",
+        "structure_family": "directed_semantic_proposition_graph",
+        "node_ids": [
+          "161909ad-3653-5a29-836f-d5ff3b36b386",
+          "20d23502-49e9-5eb1-ade0-e731fd2debed",
+          "30c6e3f5-78fa-585c-9a39-ea824d54fadd",
+          "40ec7a75-6f1f-50a9-b6d4-6f07271bbf63",
+          "496a11cc-37d7-5f15-af6a-4262cdc2b646",
+          "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+          "649f8e38-eefd-52d8-8338-75f124b6c25b",
+          "668ebb5d-9c6f-53da-afb3-150ac33258cc",
+          "6ae5c2ee-9dae-5a2c-a721-e67d36069dff",
+          "75e56c65-dee4-5bd9-96a3-96e5895f60f8",
+          "8de1daef-97e4-5d3d-ba3e-29bc8f2855e2",
+          "967636ce-f979-5d26-925f-d6775e35f67d",
+          "9bac94a1-0927-5828-8fa1-9fc983c4f6d9",
+          "a266ca11-8fe8-5c2d-a915-1cb98d4b9c13",
+          "b2d82690-f67e-5db8-9667-ceb20a60d6e6",
+          "c9d1617f-5093-5152-bc30-cfaf6853148d",
+          "d9418e1a-60e4-53d7-a1f2-f91af714f0fb",
+          "e3bd898e-b50c-517c-a921-074a452e167e",
+          "f966b2d0-7e21-53cf-ab8b-8554779bc894",
+          "f9edac49-2c70-5a19-8b9f-166b28fa62cb",
+          "fa93d8b9-910f-5b63-9f01-8709bc43f78f",
+          "fade7720-e787-5983-81a9-ee0edd4ef3ad",
+          "fca0c9a7-ffcd-5717-883c-651f4f9fa858"
+        ],
+        "nodes": [
+          {
+            "id": "161909ad-3653-5a29-836f-d5ff3b36b386",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "20d23502-49e9-5eb1-ade0-e731fd2debed",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "30c6e3f5-78fa-585c-9a39-ea824d54fadd",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "40ec7a75-6f1f-50a9-b6d4-6f07271bbf63",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "496a11cc-37d7-5f15-af6a-4262cdc2b646",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "649f8e38-eefd-52d8-8338-75f124b6c25b",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "668ebb5d-9c6f-53da-afb3-150ac33258cc",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "6ae5c2ee-9dae-5a2c-a721-e67d36069dff",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "75e56c65-dee4-5bd9-96a3-96e5895f60f8",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "8de1daef-97e4-5d3d-ba3e-29bc8f2855e2",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "967636ce-f979-5d26-925f-d6775e35f67d",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "9bac94a1-0927-5828-8fa1-9fc983c4f6d9",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "a266ca11-8fe8-5c2d-a915-1cb98d4b9c13",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "b2d82690-f67e-5db8-9667-ceb20a60d6e6",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c9d1617f-5093-5152-bc30-cfaf6853148d",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "d9418e1a-60e4-53d7-a1f2-f91af714f0fb",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "e3bd898e-b50c-517c-a921-074a452e167e",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "f966b2d0-7e21-53cf-ab8b-8554779bc894",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "f9edac49-2c70-5a19-8b9f-166b28fa62cb",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "fa93d8b9-910f-5b63-9f01-8709bc43f78f",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "fade7720-e787-5983-81a9-ee0edd4ef3ad",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "fca0c9a7-ffcd-5717-883c-651f4f9fa858",
+            "kind": "concept",
+            "class": "conceptual"
+          }
+        ],
+        "edges": [
+          {
+            "id": "1b8b78f3-bfd7-5237-b2a5-ec23d40f2e63",
+            "source_id": "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+            "target_id": "d9418e1a-60e4-53d7-a1f2-f91af714f0fb",
+            "predicate": "eat",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "0339ead8-1b48-5210-b32c-644a197e571b"
+          },
+          {
+            "id": "ee10b4bc-262b-5625-87f5-3a126bd050c9",
+            "source_id": "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+            "target_id": "fa93d8b9-910f-5b63-9f01-8709bc43f78f",
+            "predicate": "navigate",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "0d3f1b72-510f-5fb1-bde9-8c47cf8e102d"
+          },
+          {
+            "id": "e08a4d36-2792-5630-bff8-3c877fa867b8",
+            "source_id": "496a11cc-37d7-5f15-af6a-4262cdc2b646",
+            "target_id": "30c6e3f5-78fa-585c-9a39-ea824d54fadd",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "0dbf44c1-e48f-5dfc-af14-6ebc786e2321"
+          },
+          {
+            "id": "f914ebbe-875a-525c-967a-320b6af053ea",
+            "source_id": "20d23502-49e9-5eb1-ade0-e731fd2debed",
+            "target_id": "75e56c65-dee4-5bd9-96a3-96e5895f60f8",
+            "predicate": "contains",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "105b044b-4662-5d29-a37d-d4220de17438"
+          },
+          {
+            "id": "39b0816a-deb3-5322-8f96-8b969cf11935",
+            "source_id": "668ebb5d-9c6f-53da-afb3-150ac33258cc",
+            "target_id": "649f8e38-eefd-52d8-8338-75f124b6c25b",
+            "predicate": "design",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "109eb8b0-3756-5d34-bda1-46faa50a48e2"
+          },
+          {
+            "id": "13df2eb2-b249-5135-86f6-b466e1c3960b",
+            "source_id": "f9edac49-2c70-5a19-8b9f-166b28fa62cb",
+            "target_id": "8de1daef-97e4-5d3d-ba3e-29bc8f2855e2",
+            "predicate": "analyze",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "1716fe55-5062-5d23-b3a0-19effeea799a"
+          },
+          {
+            "id": "748eb55b-d21d-5172-b57a-1e7dd219e104",
+            "source_id": "6ae5c2ee-9dae-5a2c-a721-e67d36069dff",
+            "target_id": "fade7720-e787-5983-81a9-ee0edd4ef3ad",
+            "predicate": "be_of",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "243e313d-2858-5a1a-b99c-bc786d21d817"
+          },
+          {
+            "id": "cabf8dc5-7138-5ef7-b20f-2eab5116d710",
+            "source_id": "b2d82690-f67e-5db8-9667-ceb20a60d6e6",
+            "target_id": "fca0c9a7-ffcd-5717-883c-651f4f9fa858",
+            "predicate": "obtain",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "2879c3fe-009e-57bd-8c0a-4aa148d2277f"
+          },
+          {
+            "id": "c438bd23-8c75-55a9-8071-1ef1889feeaa",
+            "source_id": "f966b2d0-7e21-53cf-ab8b-8554779bc894",
+            "target_id": "9bac94a1-0927-5828-8fa1-9fc983c4f6d9",
+            "predicate": "provide",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "29f0e912-ab03-53f0-8bef-d8711427a49d"
+          },
+          {
+            "id": "ce965391-4fd1-5b79-ae2f-43e14a1d7386",
+            "source_id": "967636ce-f979-5d26-925f-d6775e35f67d",
+            "target_id": "a266ca11-8fe8-5c2d-a915-1cb98d4b9c13",
+            "predicate": "show",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "38697055-7adb-5e0e-8d0e-233ff646326f"
+          },
+          {
+            "id": "58222928-052e-5131-9474-e942624227b1",
+            "source_id": "40ec7a75-6f1f-50a9-b6d4-6f07271bbf63",
+            "target_id": "e3bd898e-b50c-517c-a921-074a452e167e",
+            "predicate": "rely_on",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "3a615f91-5dd8-5b32-a763-a7db1c212d10"
+          },
+          {
+            "id": "98943ac0-6023-5d4f-acc5-7d8a15a94e65",
+            "source_id": "c9d1617f-5093-5152-bc30-cfaf6853148d",
+            "target_id": "161909ad-3653-5a29-836f-d5ff3b36b386",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+            ],
+            "evidence_proposition_id": "3a913299-aa98-5a90-a981-29550c53aa62"
+          }
+        ],
+        "source_proposition_ids": [
+          "0339ead8-1b48-5210-b32c-644a197e571b",
+          "0d3f1b72-510f-5fb1-bde9-8c47cf8e102d",
+          "0dbf44c1-e48f-5dfc-af14-6ebc786e2321",
+          "105b044b-4662-5d29-a37d-d4220de17438",
+          "109eb8b0-3756-5d34-bda1-46faa50a48e2",
+          "1716fe55-5062-5d23-b3a0-19effeea799a",
+          "243e313d-2858-5a1a-b99c-bc786d21d817",
+          "2879c3fe-009e-57bd-8c0a-4aa148d2277f",
+          "29f0e912-ab03-53f0-8bef-d8711427a49d",
+          "38697055-7adb-5e0e-8d0e-233ff646326f",
+          "3a615f91-5dd8-5b32-a763-a7db1c212d10",
+          "3a913299-aa98-5a90-a981-29550c53aa62"
+        ],
+        "domains": [
+          "biology"
+        ],
+        "provenance_ids": [
+          "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+        ],
+        "epistemic_status": "extracted_structure_candidate",
+        "context": {
+          "construction": "references subject/object concept identities and predicate fields from persisted source propositions",
+          "omitted_propositions": [],
+          "source_body_retained": false,
+          "scientific_validation": "not_independently_established"
+        }
+      },
+      "invariants": {
+        "structure_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "node_count": 23,
+        "edge_count": 12,
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "weak_component_count": 11,
+          "edge_predicate_multiset": [
+            "analyze",
+            "be_of",
+            "contains",
+            "design",
+            "eat",
+            "is_a",
+            "is_a",
+            "navigate",
+            "obtain",
+            "provide",
+            "rely_on",
+            "show"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "status": "deterministically_computed_structure_properties",
+        "scientific_relevance": "requires domain interpretation"
+      },
+      "summary": {
+        "id": "da855acb-d54a-5891-800d-da0333247839",
+        "record_type": "structural_summary_candidate",
+        "structure_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "summary": "Structure candidate 'citizen science foodweb' has 23 referenced records and 12 directed relations. Recorded relation types: {'eat': 1, 'navigate': 1, 'is_a': 2, 'contains': 1, 'design': 1, 'analyze': 1, 'be_of': 1, 'obtain': 1, 'provide': 1, 'show': 1, 'rely_on': 1}. Computed graph properties include 11 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [2, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+        "organization": [
+          "scope",
+          "components_and_relations",
+          "computed_properties",
+          "limits"
+        ],
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "weak_component_count": 11,
+          "edge_predicate_multiset": [
+            "analyze",
+            "be_of",
+            "contains",
+            "design",
+            "eat",
+            "is_a",
+            "is_a",
+            "navigate",
+            "obtain",
+            "provide",
+            "rely_on",
+            "show"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "relation_counts": {
+          "eat": 1,
+          "navigate": 1,
+          "is_a": 2,
+          "contains": 1,
+          "design": 1,
+          "analyze": 1,
+          "be_of": 1,
+          "obtain": 1,
+          "provide": 1,
+          "show": 1,
+          "rely_on": 1
+        },
+        "provenance_ids": [
+          "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+        ],
+        "epistemic_status": "structural_description_candidate",
+        "scientific_validation": "not_independently_evaluated"
+      }
+    },
+    "nist_si": {
+      "structure": {
+        "id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+        "label": "nist si",
+        "record_type": "canonical_structure",
+        "structure_family": "directed_semantic_proposition_graph",
+        "node_ids": [
+          "11018e86-5e99-5812-90ce-78d258078798",
+          "155d87c5-520b-5746-aafe-6de04d2b5112",
+          "189d4455-60f7-5aa3-a15c-a04968cf0402",
+          "197defce-4903-58da-ada2-2131e837de19",
+          "1ac28401-0aaf-511a-bb53-f0a3c35e0a4a",
+          "2324b1a3-ed0e-51ad-bbc0-6552f36652b0",
+          "2921d3f5-f2ef-5a88-9350-5dddc95bbcd9",
+          "57a71d53-88fc-5538-ae42-ad0870a56949",
+          "7566ec45-8aad-5846-ab91-67e144d95e3b",
+          "75e4cbd9-7efb-5627-b860-93566d719a3e",
+          "89f1764b-bfa7-58da-879b-6e0e755a2d61",
+          "8b241afc-085e-50bd-a249-bbf97812683d",
+          "9fd8afd4-c613-5d04-a2f1-ec18467383b9",
+          "a4cf1fc5-7b0f-555e-8594-5d1379923c7d",
+          "adb851a1-8ff4-5c2b-a0c3-488f92f7af03",
+          "b4378de6-6941-5904-9036-5df43c91fb68",
+          "bcbbea72-fdb6-51a9-81d8-933291332f40",
+          "c3a179e2-8883-5c3e-98b5-23f0e5b7c9f7",
+          "c7db3960-e900-550d-8187-247e8f77eee6",
+          "d5a9d8fc-72e6-5b2a-8d82-565d07881343",
+          "f2331da9-b700-5c56-ad65-53e109f35db2",
+          "fe028d7c-ebf0-5c8f-b54c-da7d753c7218"
+        ],
+        "nodes": [
+          {
+            "id": "11018e86-5e99-5812-90ce-78d258078798",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "155d87c5-520b-5746-aafe-6de04d2b5112",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "189d4455-60f7-5aa3-a15c-a04968cf0402",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "197defce-4903-58da-ada2-2131e837de19",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "1ac28401-0aaf-511a-bb53-f0a3c35e0a4a",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "2324b1a3-ed0e-51ad-bbc0-6552f36652b0",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "2921d3f5-f2ef-5a88-9350-5dddc95bbcd9",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "57a71d53-88fc-5538-ae42-ad0870a56949",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "7566ec45-8aad-5846-ab91-67e144d95e3b",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "75e4cbd9-7efb-5627-b860-93566d719a3e",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "89f1764b-bfa7-58da-879b-6e0e755a2d61",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "8b241afc-085e-50bd-a249-bbf97812683d",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "9fd8afd4-c613-5d04-a2f1-ec18467383b9",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "a4cf1fc5-7b0f-555e-8594-5d1379923c7d",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "adb851a1-8ff4-5c2b-a0c3-488f92f7af03",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "b4378de6-6941-5904-9036-5df43c91fb68",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "bcbbea72-fdb6-51a9-81d8-933291332f40",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c3a179e2-8883-5c3e-98b5-23f0e5b7c9f7",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c7db3960-e900-550d-8187-247e8f77eee6",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "d5a9d8fc-72e6-5b2a-8d82-565d07881343",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "f2331da9-b700-5c56-ad65-53e109f35db2",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "fe028d7c-ebf0-5c8f-b54c-da7d753c7218",
+            "kind": "concept",
+            "class": "conceptual"
+          }
+        ],
+        "edges": [
+          {
+            "id": "98a22195-29ac-590a-a72f-493f4452ba88",
+            "source_id": "bcbbea72-fdb6-51a9-81d8-933291332f40",
+            "target_id": "189d4455-60f7-5aa3-a15c-a04968cf0402",
+            "predicate": "establish",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "0b5127e1-1bc7-5313-a114-5f1f97c20359"
+          },
+          {
+            "id": "f6506f7c-b12a-5f48-bc51-523fce89795a",
+            "source_id": "f2331da9-b700-5c56-ad65-53e109f35db2",
+            "target_id": "11018e86-5e99-5812-90ce-78d258078798",
+            "predicate": "assign_to",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "0d12a6d1-f07e-5935-a536-72eb3ffb6eb1"
+          },
+          {
+            "id": "254de608-31bc-5772-a6cd-088c19c14e23",
+            "source_id": "75e4cbd9-7efb-5627-b860-93566d719a3e",
+            "target_id": "1ac28401-0aaf-511a-bb53-f0a3c35e0a4a",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "132463d4-81ac-53ed-8285-9c95187e717f"
+          },
+          {
+            "id": "67b1e8b5-1a48-536a-807f-2ff981395145",
+            "source_id": "adb851a1-8ff4-5c2b-a0c3-488f92f7af03",
+            "target_id": "c3a179e2-8883-5c3e-98b5-23f0e5b7c9f7",
+            "predicate": "celebrate_around",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "139d6c49-4d20-5cef-b690-d9aa825fe662"
+          },
+          {
+            "id": "a368c4f9-f131-54da-bc0c-12c5081ccd8c",
+            "source_id": "c7db3960-e900-550d-8187-247e8f77eee6",
+            "target_id": "d5a9d8fc-72e6-5b2a-8d82-565d07881343",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "23e34089-5de1-5054-943c-c3488d4909f7"
+          },
+          {
+            "id": "a3974ffa-d2b6-5cb3-89c2-3722731016a9",
+            "source_id": "fe028d7c-ebf0-5c8f-b54c-da7d753c7218",
+            "target_id": "b4378de6-6941-5904-9036-5df43c91fb68",
+            "predicate": "write_with",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "3683b3bb-53cb-5d81-ade5-8de8b8fdf4d5"
+          },
+          {
+            "id": "b0b9f432-99e3-5746-b611-b611407c3916",
+            "source_id": "75e4cbd9-7efb-5627-b860-93566d719a3e",
+            "target_id": "a4cf1fc5-7b0f-555e-8594-5d1379923c7d",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "38696bf9-9dfc-5778-b832-9d5c482c2b7d"
+          },
+          {
+            "id": "da64c595-c34d-51c0-8bbc-cecdd8c8c82c",
+            "source_id": "89f1764b-bfa7-58da-879b-6e0e755a2d61",
+            "target_id": "9fd8afd4-c613-5d04-a2f1-ec18467383b9",
+            "predicate": "form",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "3c506f84-862e-5620-b5c5-04b6542fd9f9"
+          },
+          {
+            "id": "03c920c7-48f8-508d-abb0-4d5041279bd5",
+            "source_id": "7566ec45-8aad-5846-ab91-67e144d95e3b",
+            "target_id": "155d87c5-520b-5746-aafe-6de04d2b5112",
+            "predicate": "connect_to",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "44862e72-62ad-5738-b3cc-3fbe601de62c"
+          },
+          {
+            "id": "2e6a022f-c52f-5fe5-8959-4828b433c111",
+            "source_id": "197defce-4903-58da-ada2-2131e837de19",
+            "target_id": "8b241afc-085e-50bd-a249-bbf97812683d",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "44ff84a5-a406-5ca7-93b8-f52a2bfcea52"
+          },
+          {
+            "id": "afcc87a3-d1c8-5ec4-b071-4c7619f7c01f",
+            "source_id": "b4378de6-6941-5904-9036-5df43c91fb68",
+            "target_id": "57a71d53-88fc-5538-ae42-ad0870a56949",
+            "predicate": "play",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "5160f999-7e7f-51d9-9fe3-2b7d9505f501"
+          },
+          {
+            "id": "6798049f-a24f-5745-aad3-1805ed1dc674",
+            "source_id": "2324b1a3-ed0e-51ad-bbc0-6552f36652b0",
+            "target_id": "2921d3f5-f2ef-5a88-9350-5dddc95bbcd9",
+            "predicate": "derive",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+            ],
+            "evidence_proposition_id": "5646f29d-cc73-51c1-be6e-55144e29076d"
+          }
+        ],
+        "source_proposition_ids": [
+          "0b5127e1-1bc7-5313-a114-5f1f97c20359",
+          "0d12a6d1-f07e-5935-a536-72eb3ffb6eb1",
+          "132463d4-81ac-53ed-8285-9c95187e717f",
+          "139d6c49-4d20-5cef-b690-d9aa825fe662",
+          "23e34089-5de1-5054-943c-c3488d4909f7",
+          "3683b3bb-53cb-5d81-ade5-8de8b8fdf4d5",
+          "38696bf9-9dfc-5778-b832-9d5c482c2b7d",
+          "3c506f84-862e-5620-b5c5-04b6542fd9f9",
+          "44862e72-62ad-5738-b3cc-3fbe601de62c",
+          "44ff84a5-a406-5ca7-93b8-f52a2bfcea52",
+          "5160f999-7e7f-51d9-9fe3-2b7d9505f501",
+          "5646f29d-cc73-51c1-be6e-55144e29076d"
+        ],
+        "domains": [
+          "physics"
+        ],
+        "provenance_ids": [
+          "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+        ],
+        "epistemic_status": "extracted_structure_candidate",
+        "context": {
+          "construction": "references subject/object concept identities and predicate fields from persisted source propositions",
+          "omitted_propositions": [],
+          "source_body_retained": false,
+          "scientific_validation": "not_independently_established"
+        }
+      },
+      "invariants": {
+        "structure_id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+        "node_count": 22,
+        "edge_count": 12,
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "weak_component_count": 10,
+          "edge_predicate_multiset": [
+            "assign_to",
+            "celebrate_around",
+            "connect_to",
+            "derive",
+            "establish",
+            "form",
+            "is_a",
+            "is_a",
+            "is_a",
+            "is_a",
+            "play",
+            "write_with"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "status": "deterministically_computed_structure_properties",
+        "scientific_relevance": "requires domain interpretation"
+      },
+      "summary": {
+        "id": "3857d1a0-4256-518e-ace1-5add96d11abb",
+        "record_type": "structural_summary_candidate",
+        "structure_id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+        "summary": "Structure candidate 'nist si' has 22 referenced records and 12 directed relations. Recorded relation types: {'establish': 1, 'assign_to': 1, 'is_a': 4, 'celebrate_around': 1, 'write_with': 1, 'form': 1, 'connect_to': 1, 'play': 1, 'derive': 1}. Computed graph properties include 10 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 1], [2, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+        "organization": [
+          "scope",
+          "components_and_relations",
+          "computed_properties",
+          "limits"
+        ],
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "weak_component_count": 10,
+          "edge_predicate_multiset": [
+            "assign_to",
+            "celebrate_around",
+            "connect_to",
+            "derive",
+            "establish",
+            "form",
+            "is_a",
+            "is_a",
+            "is_a",
+            "is_a",
+            "play",
+            "write_with"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "relation_counts": {
+          "establish": 1,
+          "assign_to": 1,
+          "is_a": 4,
+          "celebrate_around": 1,
+          "write_with": 1,
+          "form": 1,
+          "connect_to": 1,
+          "play": 1,
+          "derive": 1
+        },
+        "provenance_ids": [
+          "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d"
+        ],
+        "epistemic_status": "structural_description_candidate",
+        "scientific_validation": "not_independently_evaluated"
+      }
+    },
+    "sympy_calculus": {
+      "structure": {
+        "id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "label": "sympy calculus",
+        "record_type": "canonical_structure",
+        "structure_family": "directed_semantic_proposition_graph",
+        "node_ids": [
+          "01465d08-912d-5772-bc8e-1a1d2e316c43",
+          "0ba71497-5012-59c2-b25f-83605349f198",
+          "28d9dc44-34e7-551b-be32-d22bd46d06d9",
+          "3a75c385-47dc-593b-a8cd-63049a2d48ec",
+          "50722cd7-6353-51f7-8eb6-5b486efb659e",
+          "56bb2791-172c-5199-85c3-67c690b3acf6",
+          "6a341e2a-b52d-5cce-9cef-fcbb07333668",
+          "6eb13975-7940-567b-acdc-d7972d468242",
+          "7041e4be-48e4-5fd8-bb9b-7cc2e5acfd40",
+          "93b6b83b-ce1a-50d4-a5e3-0a60d50b2981",
+          "a343cc55-8a23-5adb-aa06-505568814507",
+          "a78ca8dd-cde1-5792-a041-64fbe7ecbc13",
+          "afaa1b39-46af-55de-adfc-7e0d1a4d64fe",
+          "b4af22d0-741f-528d-b4ba-29d4a2d8fe29",
+          "c921d4c2-17fd-52eb-998d-f9defdd0f3b3",
+          "cd5c2c97-b049-51ed-9a10-4c69fd6798ff",
+          "cf5e1a3d-19f8-5918-96da-2a2fcab56588",
+          "d1f5eabc-7ca2-5914-804d-503d60b97c42",
+          "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+          "f3d1b012-f998-5430-8e30-85cce8ec3ee7"
+        ],
+        "nodes": [
+          {
+            "id": "01465d08-912d-5772-bc8e-1a1d2e316c43",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "0ba71497-5012-59c2-b25f-83605349f198",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "28d9dc44-34e7-551b-be32-d22bd46d06d9",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "3a75c385-47dc-593b-a8cd-63049a2d48ec",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "50722cd7-6353-51f7-8eb6-5b486efb659e",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "56bb2791-172c-5199-85c3-67c690b3acf6",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "6a341e2a-b52d-5cce-9cef-fcbb07333668",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "6eb13975-7940-567b-acdc-d7972d468242",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "7041e4be-48e4-5fd8-bb9b-7cc2e5acfd40",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "93b6b83b-ce1a-50d4-a5e3-0a60d50b2981",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "a343cc55-8a23-5adb-aa06-505568814507",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "a78ca8dd-cde1-5792-a041-64fbe7ecbc13",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "afaa1b39-46af-55de-adfc-7e0d1a4d64fe",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "b4af22d0-741f-528d-b4ba-29d4a2d8fe29",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "c921d4c2-17fd-52eb-998d-f9defdd0f3b3",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "cd5c2c97-b049-51ed-9a10-4c69fd6798ff",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "cf5e1a3d-19f8-5918-96da-2a2fcab56588",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "d1f5eabc-7ca2-5914-804d-503d60b97c42",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+            "kind": "concept",
+            "class": "conceptual"
+          },
+          {
+            "id": "f3d1b012-f998-5430-8e30-85cce8ec3ee7",
+            "kind": "concept",
+            "class": "conceptual"
+          }
+        ],
+        "edges": [
+          {
+            "id": "bad1d70c-5e71-54fa-9e38-992163b6a677",
+            "source_id": "6eb13975-7940-567b-acdc-d7972d468242",
+            "target_id": "f3d1b012-f998-5430-8e30-85cce8ec3ee7",
+            "predicate": "provide",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "0205f065-d742-5ddb-8fb3-3458b0dd2553"
+          },
+          {
+            "id": "1c68c311-cf56-5924-8831-8c1fbb7b2932",
+            "source_id": "afaa1b39-46af-55de-adfc-7e0d1a4d64fe",
+            "target_id": "50722cd7-6353-51f7-8eb6-5b486efb659e",
+            "predicate": "use",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [
+              "If you already have a Derivative instance"
+            ],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "02ae5dfa-0fd2-568b-ba6c-d237412250ae"
+          },
+          {
+            "id": "701e2654-5d6d-5f7e-a53f-7ae33cdcaebc",
+            "source_id": "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+            "target_id": "7041e4be-48e4-5fd8-bb9b-7cc2e5acfd40",
+            "predicate": "know",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "0e38287a-0ebc-57b8-a831-fd8bbaf13849"
+          },
+          {
+            "id": "db8474f1-2c22-5b88-ab0f-af46f45fd584",
+            "source_id": "93b6b83b-ce1a-50d4-a5e3-0a60d50b2981",
+            "target_id": "d1f5eabc-7ca2-5914-804d-503d60b97c42",
+            "predicate": "use",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "188551e0-b78e-578d-bd51-8c5dab04cb11"
+          },
+          {
+            "id": "1602b659-b60e-5c33-b772-4a5f30918502",
+            "source_id": "6eb13975-7940-567b-acdc-d7972d468242",
+            "target_id": "b4af22d0-741f-528d-b4ba-29d4a2d8fe29",
+            "predicate": "facilitate",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "253e8cf5-29db-5bad-9880-368534f394a2"
+          },
+          {
+            "id": "cfc01f1d-3162-50a4-9be1-3e4489b57410",
+            "source_id": "0ba71497-5012-59c2-b25f-83605349f198",
+            "target_id": "28d9dc44-34e7-551b-be32-d22bd46d06d9",
+            "predicate": "support",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "26e553d9-c815-56ef-b23e-7528afc5a51a"
+          },
+          {
+            "id": "e41d346a-7247-5ea6-86e1-fba534e47695",
+            "source_id": "cd5c2c97-b049-51ed-9a10-4c69fd6798ff",
+            "target_id": "cf5e1a3d-19f8-5918-96da-2a2fcab56588",
+            "predicate": "do",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [
+              "If you are just interested in evaluating the weights"
+            ],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "312e9b4c-4df7-5edd-80e7-e4c1194058cf"
+          },
+          {
+            "id": "dc68a6a2-4c22-54bd-8885-d176f5410b80",
+            "source_id": "3a75c385-47dc-593b-a8cd-63049a2d48ec",
+            "target_id": "a78ca8dd-cde1-5792-a041-64fbe7ecbc13",
+            "predicate": "allow_for",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [
+              "even when dealing with \r\n infinite intervals or integrands \n\n > > > Integral exp - x 2"
+            ],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "433c5dab-d5df-58c5-944a-0b58341c0332"
+          },
+          {
+            "id": "4919d789-4475-5197-a6e3-270b403c6280",
+            "source_id": "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+            "target_id": "6a341e2a-b52d-5cce-9cef-fcbb07333668",
+            "predicate": "need",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "63fe457b-3e10-50c5-b639-ddb5700f79a9"
+          },
+          {
+            "id": "cabb0fb9-49c0-5efc-9d94-32075f101f7a",
+            "source_id": "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+            "target_id": "56bb2791-172c-5199-85c3-67c690b3acf6",
+            "predicate": "use",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "9930f704-3c8c-5db9-a41b-914e7c75990c"
+          },
+          {
+            "id": "34bcad43-2acd-5ccf-857f-16d8a29d46e3",
+            "source_id": "e93c40b0-a693-52c7-b7da-ddcf662ab4b8",
+            "target_id": "a343cc55-8a23-5adb-aa06-505568814507",
+            "predicate": "look_at",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "9a715f8c-e644-5a07-87fb-3358e4a28ba6"
+          },
+          {
+            "id": "0cfa6760-4d08-5133-841b-3b966af874a6",
+            "source_id": "c921d4c2-17fd-52eb-998d-f9defdd0f3b3",
+            "target_id": "01465d08-912d-5772-bc8e-1a1d2e316c43",
+            "predicate": "is_a",
+            "epistemic_status": "asserted_in_source",
+            "conditions": [],
+            "provenance_ids": [
+              "4360bf02-507d-5905-81c4-e0e0667fd849"
+            ],
+            "evidence_proposition_id": "9d511e2b-90aa-5ef7-8f4e-8ea2999ae51b"
+          }
+        ],
+        "source_proposition_ids": [
+          "0205f065-d742-5ddb-8fb3-3458b0dd2553",
+          "02ae5dfa-0fd2-568b-ba6c-d237412250ae",
+          "0e38287a-0ebc-57b8-a831-fd8bbaf13849",
+          "188551e0-b78e-578d-bd51-8c5dab04cb11",
+          "253e8cf5-29db-5bad-9880-368534f394a2",
+          "26e553d9-c815-56ef-b23e-7528afc5a51a",
+          "312e9b4c-4df7-5edd-80e7-e4c1194058cf",
+          "433c5dab-d5df-58c5-944a-0b58341c0332",
+          "63fe457b-3e10-50c5-b639-ddb5700f79a9",
+          "9930f704-3c8c-5db9-a41b-914e7c75990c",
+          "9a715f8c-e644-5a07-87fb-3358e4a28ba6",
+          "9d511e2b-90aa-5ef7-8f4e-8ea2999ae51b"
+        ],
+        "domains": [
+          "mathematics"
+        ],
+        "provenance_ids": [
+          "4360bf02-507d-5905-81c4-e0e0667fd849"
+        ],
+        "epistemic_status": "extracted_structure_candidate",
+        "context": {
+          "construction": "references subject/object concept identities and predicate fields from persisted source propositions",
+          "omitted_propositions": [],
+          "source_body_retained": false,
+          "scientific_validation": "not_independently_established"
+        }
+      },
+      "invariants": {
+        "structure_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "node_count": 20,
+        "edge_count": 12,
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "weak_component_count": 8,
+          "edge_predicate_multiset": [
+            "allow_for",
+            "do",
+            "facilitate",
+            "is_a",
+            "know",
+            "look_at",
+            "need",
+            "provide",
+            "support",
+            "use",
+            "use",
+            "use"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "status": "deterministically_computed_structure_properties",
+        "scientific_relevance": "requires domain interpretation"
+      },
+      "summary": {
+        "id": "a10fe5c1-56fa-56f7-8d4b-8c879483ffd1",
+        "record_type": "structural_summary_candidate",
+        "structure_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "summary": "Structure candidate 'sympy calculus' has 20 referenced records and 12 directed relations. Recorded relation types: {'provide': 1, 'use': 3, 'know': 1, 'facilitate': 1, 'support': 1, 'do': 1, 'allow_for': 1, 'need': 1, 'look_at': 1, 'is_a': 1}. Computed graph properties include 8 weak component(s) and directed degree multiset [[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [2, 0], [4, 0]]. These graph properties do not by themselves establish a scientific mechanism or causal explanation.",
+        "organization": [
+          "scope",
+          "components_and_relations",
+          "computed_properties",
+          "limits"
+        ],
+        "invariant_candidates": {
+          "directed_degree_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "weak_component_count": 8,
+          "edge_predicate_multiset": [
+            "allow_for",
+            "do",
+            "facilitate",
+            "is_a",
+            "know",
+            "look_at",
+            "need",
+            "provide",
+            "support",
+            "use",
+            "use",
+            "use"
+          ],
+          "node_class_multiset": [
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual",
+            "conceptual"
+          ]
+        },
+        "relation_counts": {
+          "provide": 1,
+          "use": 3,
+          "know": 1,
+          "facilitate": 1,
+          "support": 1,
+          "do": 1,
+          "allow_for": 1,
+          "need": 1,
+          "look_at": 1,
+          "is_a": 1
+        },
+        "provenance_ids": [
+          "4360bf02-507d-5905-81c4-e0e0667fd849"
+        ],
+        "epistemic_status": "structural_description_candidate",
+        "scientific_validation": "not_independently_evaluated"
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "pattern": "citizen_science_foodweb",
+      "host": "marine_foodweb",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "host_id": "c42b3395-f0c2-564a-830b-570d24311906",
+        "pattern_domains": [
+          "biology"
+        ],
+        "host_domains": [
+          "biology"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    },
+    {
+      "pattern": "sympy_calculus",
+      "host": "nist_si",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "host_id": "518fe29e-6cb1-556b-866e-ad4555a7e9bf",
+        "pattern_domains": [
+          "mathematics"
+        ],
+        "host_domains": [
+          "physics"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "11018e86-5e99-5812-90ce-78d258078798",
+          "155d87c5-520b-5746-aafe-6de04d2b5112",
+          "189d4455-60f7-5aa3-a15c-a04968cf0402",
+          "197defce-4903-58da-ada2-2131e837de19",
+          "1ac28401-0aaf-511a-bb53-f0a3c35e0a4a",
+          "2324b1a3-ed0e-51ad-bbc0-6552f36652b0",
+          "2921d3f5-f2ef-5a88-9350-5dddc95bbcd9",
+          "57a71d53-88fc-5538-ae42-ad0870a56949",
+          "7566ec45-8aad-5846-ab91-67e144d95e3b",
+          "75e4cbd9-7efb-5627-b860-93566d719a3e",
+          "89f1764b-bfa7-58da-879b-6e0e755a2d61",
+          "8b241afc-085e-50bd-a249-bbf97812683d",
+          "9fd8afd4-c613-5d04-a2f1-ec18467383b9",
+          "a4cf1fc5-7b0f-555e-8594-5d1379923c7d",
+          "adb851a1-8ff4-5c2b-a0c3-488f92f7af03",
+          "b4378de6-6941-5904-9036-5df43c91fb68",
+          "bcbbea72-fdb6-51a9-81d8-933291332f40",
+          "c3a179e2-8883-5c3e-98b5-23f0e5b7c9f7",
+          "c7db3960-e900-550d-8187-247e8f77eee6",
+          "d5a9d8fc-72e6-5b2a-8d82-565d07881343",
+          "f2331da9-b700-5c56-ad65-53e109f35db2",
+          "fe028d7c-ebf0-5c8f-b54c-da7d753c7218"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    },
+    {
+      "pattern": "sympy_calculus",
+      "host": "citizen_science_foodweb",
+      "result": {
+        "status": "no_subgraph_mapping_found",
+        "mapping": null,
+        "pattern_id": "c9a8b623-87a7-5029-bfec-2d386d1081e2",
+        "host_id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+        "pattern_domains": [
+          "mathematics"
+        ],
+        "host_domains": [
+          "biology"
+        ],
+        "scientific_equivalence": false,
+        "method_transfer_authorized": false,
+        "unmatched_host_node_ids": [
+          "161909ad-3653-5a29-836f-d5ff3b36b386",
+          "20d23502-49e9-5eb1-ade0-e731fd2debed",
+          "30c6e3f5-78fa-585c-9a39-ea824d54fadd",
+          "40ec7a75-6f1f-50a9-b6d4-6f07271bbf63",
+          "496a11cc-37d7-5f15-af6a-4262cdc2b646",
+          "500c0dd2-80c9-52b3-a118-e8ab6f852542",
+          "649f8e38-eefd-52d8-8338-75f124b6c25b",
+          "668ebb5d-9c6f-53da-afb3-150ac33258cc",
+          "6ae5c2ee-9dae-5a2c-a721-e67d36069dff",
+          "75e56c65-dee4-5bd9-96a3-96e5895f60f8",
+          "8de1daef-97e4-5d3d-ba3e-29bc8f2855e2",
+          "967636ce-f979-5d26-925f-d6775e35f67d",
+          "9bac94a1-0927-5828-8fa1-9fc983c4f6d9",
+          "a266ca11-8fe8-5c2d-a915-1cb98d4b9c13",
+          "b2d82690-f67e-5db8-9667-ceb20a60d6e6",
+          "c9d1617f-5093-5152-bc30-cfaf6853148d",
+          "d9418e1a-60e4-53d7-a1f2-f91af714f0fb",
+          "e3bd898e-b50c-517c-a921-074a452e167e",
+          "f966b2d0-7e21-53cf-ab8b-8554779bc894",
+          "f9edac49-2c70-5a19-8b9f-166b28fa62cb",
+          "fa93d8b9-910f-5b63-9f01-8709bc43f78f",
+          "fade7720-e787-5983-81a9-ee0edd4ef3ad",
+          "fca0c9a7-ffcd-5717-883c-651f4f9fa858"
+        ],
+        "unmatched_host_edges": null,
+        "limitations": [
+          "A graph mapping establishes only the tested structural relation; it does not establish domain equivalence or method transfer."
+        ]
+      }
+    }
+  ],
+  "summaries": [],
+  "transforms": [
+    {
+      "id": "a388445a-064c-5614-8492-dca206fcb3c7",
+      "record_type": "structure_transformation",
+      "source_structure_id": "c42b3395-f0c2-564a-830b-570d24311906",
+      "mapping": {
+        "3bab6933-b40b-54f7-8b38-c65dbe49e2c7": "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+        "452cb262-f60f-585a-85a4-fe6ee3eeaf0a": "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+        "4569b9f8-ac7c-5474-ad04-4faea22e24a2": "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+        "4a0621d6-0bf8-5b62-a460-1c5733a9885e": "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+        "4f2c0e23-83d2-50e8-95d4-6964a7ab2296": "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+        "5606ec8f-0d23-512b-9713-ad4f41a5db4b": "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+        "5b5bb23c-12e3-5498-b2d5-b14073775cd9": "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+        "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf": "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+        "7da6e050-aa4a-5da2-9957-40ae5c90498c": "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+        "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c": "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+        "8fe52f2f-17c3-59af-a997-81eafbc5f798": "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+        "966d1a3e-a045-5e53-bf80-cdac4bc18d71": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+        "a690c7a6-cb90-5da4-b3a7-6c68b551c086": "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+        "bcf170eb-800c-54de-96c4-ff5b21e2bd5b": "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+        "bd4f12de-3e8e-5851-9f37-4585b3035c38": "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+        "c3b4da7c-10c4-553a-b2f7-78529bb8be63": "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+        "c7c06102-19c3-5518-a462-ffce4e7eac2f": "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+        "cb76917d-3bf3-5219-8b54-dfac3e12320c": "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+        "d35b127d-79ff-5010-bd15-3db0cc95ffa0": "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+        "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30": "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+        "e1f472f0-7384-5c6a-855d-0dc62497a33c": "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+        "e81515f0-71c5-54fa-a9cb-91d3abf80b3e": "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+        "ee2ebcde-951e-59fe-b397-dc04618a14c7": "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+        "f1aad6ad-d323-54e5-89cb-3902246f0bd1": "f1aad6ad-d323-54e5-89cb-3902246f0bd1"
+      },
+      "source_edges": [
+        [
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+          "tropical_table",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f"
+        ],
+        [
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "through",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63"
+        ],
+        [
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "=",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b"
+        ],
+        [
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "individual_abundant",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b"
+        ],
+        [
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "trophic",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9"
+        ],
+        [
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "notably",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30"
+        ],
+        [
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "is_a",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71"
+        ],
+        [
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "is_a",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e"
+        ],
+        [
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "have",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c"
+        ],
+        [
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "like",
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7"
+        ],
+        [
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "marine",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38"
+        ],
+        [
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+          "ranged",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2"
+        ]
+      ],
+      "transformed_edges": [
+        [
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+          "tropical_table",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f"
+        ],
+        [
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "through",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63"
+        ],
+        [
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "=",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b"
+        ],
+        [
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "individual_abundant",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b"
+        ],
+        [
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "trophic",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9"
+        ],
+        [
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "notably",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30"
+        ],
+        [
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "is_a",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71"
+        ],
+        [
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "is_a",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e"
+        ],
+        [
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "have",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c"
+        ],
+        [
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "like",
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a"
+        ],
+        [
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "marine",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38"
+        ],
+        [
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+          "ranged",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2"
+        ]
+      ],
+      "invariants_checked": [
+        "vertex_count",
+        "edge_count",
+        "bijection",
+        "directed_degree_multiset",
+        "edge_predicate_multiset",
+        "node_component_class_multiset",
+        "weak_component_count"
+      ],
+      "invariants_preserved": true,
+      "transformation": "explicit vertex relabeling",
+      "reversible": true,
+      "conditions": [
+        "explicit graph relabeling; source predicates and candidate status retained"
+      ],
+      "provenance_ids": [
+        "8ff497a0-b929-5290-9716-75c90341b245"
+      ],
+      "epistemic_status": "computed_structure_transform",
+      "information_loss": [],
+      "scientific_applicability": "not_established"
+    }
+  ],
+  "answers": [
+    {
+      "question": "marine food web network topology clustering path length",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "9b007926-a3f9-5450-9999-db37cf5624c0",
+          "kind": "knowledge_summary",
+          "label": "Lexical condensation: Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+          "content": "Source lexical themes: article\nSource lexical themes: https, doi, org, journal, pone\nSource lexical themes: empirical, random, cpl, webs, small-world, networks, considered, present, similar, lower, values, between\nSource lexical themes: results\nSource lexical themes: only, webs, presented, higher, random, counterpart\nSource lexical themes: small, number, food, webs, showed, both, features, low, cpl, high, compared, random\nSource lexical themes: comparison, between, empirical, random, food, webs, clustering, coefficient, characteristic, path, length\nSource lexical themes: characteristic, path, length, cpl, clustering, coefficient, empirical, random, ratios\nSource lexical themes: empiric, random\nSource lexical themes: table\nSource lexical themes: comparison, small-world-ness, metric, proposed, humphries, gurney, our, method\nSource lexical themes: dunne\nSource lexical themes: food, webs\nSource lexical themes: individual, webs\nSource lexical themes: general, model, food, web, structure\nSource lexical themes: food-web, theory, marine, ecosystems\nSource lexical themes: network, structure, robustness, marine, food, webs\nSource lexical themes: marine, ecology\nSource lexical themes: journal, marine, systems\nSource lexical themes: network, structure, food, webs",
+          "epistemic_status": "derived_from_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "0ee9b7c0-3f8e-5f87-a954-a389ded9cdfc",
+          "kind": "concept",
+          "label": "likely make this list the most representative and comprehensive picture of the topology in real-world marine food webs",
+          "content": "likely make this list the most representative and comprehensive picture of the topology in real-world marine food webs",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "66659f97-4420-5ad9-94ee-e8b13861a9d2",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+          "content": "Definitions and identities\nHere we investigated if the small-world topology is a common structural pattern in marine food webs. On the other hand, CC quantifies the local interconnectedness of the network and it is defined as the fraction of the number of existing links between neighbours of node i among all possible links between these neighbours.\n\nOther supported relations\nThe first condition for a network to exhibits a SW topology is a short distance between all nodes of the web. The source relates an increase in Network structure and biodiversity loss in food webs: robustness to connectance.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "09511ccb-aa40-50f1-9b58-1e928b579d33",
+          "kind": "concept",
+          "label": "structural pattern that is not maximized in marine food webs; thus it is probably not an effective model to study robustness, stability and feasibility of marine ecosystems",
+          "content": "structural pattern that is not maximized in marine food webs; thus it is probably not an effective model to study robustness, stability and feasibility of marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+          "kind": "concept",
+          "label": "structural pattern that is not so frequent neither maximized in marine food webs; thus it is probably not an effective model to study the robustness, stability and feasibility of marine ecosystems",
+          "content": "structural pattern that is not so frequent neither maximized in marine food webs; thus it is probably not an effective model to study the robustness, stability and feasibility of marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "c42b3395-f0c2-564a-830b-570d24311906",
+          "kind": "canonical_structure",
+          "label": "marine foodweb",
+          "content": "marine foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "fa6a7f5b-c38b-5674-8606-4a902d45e68c",
+          "kind": "canonical_structure",
+          "label": "marine foodweb",
+          "content": "marine foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "1fa0bd97-e393-5118-8810-47a91fc73286",
+          "kind": "concept",
+          "label": "web topology in marine ecosystems",
+          "content": "web topology in marine ecosystems",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    },
+    {
+      "question": "Who Eats Whom global food web citizen science",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "eb3a30e0-9e3a-58a3-af16-2c9c086a77cb",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Definitions and identities\nIn this source, On the origin of species by means of natural selection. Making sense of this network is a goal of fundamental importance to ecology.\n\nOther supported relations\nCitizen science contains abundant yet underutilized data about species interactions. The source describes One particularly important type of ecological interaction is feeding, given its role in mediating energy and material flowing through ecosystems. Ecological communities comprises both individual species and the tangled bank of interactions among those species 1. The emergence provides a unique and underutilized opportunity to improve and centralize our understanding of what species eat 5. INaturalist contains hundreds of millions of photographs of wildlife compiled by volunteers from around the world. Whom network contains the Who Eats. Incomplete food webs provide valuable data that can be used for a variety of purposes including sophisticated quantitative methods such as ecological network analysis 2.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "ff274e21-f059-5ca5-8388-8c0e7eb0b164",
+          "kind": "knowledge_summary",
+          "label": "Lexical condensation: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Source lexical themes: article\nSource lexical themes: global, food, web, derived, citizen, science\nSource lexical themes: building, who, eats, whom\nSource lexical themes: searching, who, eats, whom, website\nSource lexical themes: uses, who, eats, whom\nSource lexical themes: future, who, eats, whom\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: food, webs\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: view, article\nSource lexical themes: google, scholar\nSource lexical themes: science",
+          "epistemic_status": "derived_from_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "272ac224-7db0-517d-bf32-b877d3ef254e",
+          "kind": "concept",
+          "label": "the first attempt to create a global food web derived specifically from verifiable citizen science photographs 9",
+          "content": "the first attempt to create a global food web derived specifically from verifiable citizen science photographs 9",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "c8f2c4e4-ee3e-5419-9896-46815d6c2cbc",
+          "kind": "canonical_structure",
+          "label": "citizen science foodweb",
+          "content": "citizen science foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "1f6af007-43dd-5a0c-b8c6-8c0f3d1f6e46",
+          "kind": "canonical_structure",
+          "label": "citizen science foodweb",
+          "content": "citizen science foodweb",
+          "epistemic_status": "extracted_structure_candidate",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "b1cd8f02-c9e0-55e0-8d54-4b7f31f3f8fc",
+          "kind": "assertion",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "44884a27-bf6b-5b0e-8343-a187b3a2e2a2",
+          "kind": "semantic_proposition",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [],
+          "conditions": []
+        },
+        {
+          "id": "86457411-b06b-51e7-9739-09f60ee2beaa",
+          "kind": "concept",
+          "label": "Who Eats Whom the capacity for continued growth and improvement and being tied to the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "content": "Who Eats Whom the capacity for continued growth and improvement and being tied to the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    },
+    {
+      "question": "what information is known about viscosity",
+      "status": "grounded_retrieval_only",
+      "answer": "Réponse limitée aux enregistrements internes ci-dessous; ils ne constituent pas une synthèse scientifique validée.",
+      "evidence": [
+        {
+          "id": "6d10d721-eef9-57ed-9b52-5aec5213adc2",
+          "kind": "concept",
+          "label": "information about distance in miles",
+          "content": "information about distance in miles",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "af4788f7-ab39-5169-8708-6fd08b5da7ac",
+          "kind": "concept",
+          "label": "the potential to be used by ecologists in several ways including searching for basic natural history data about a species food needs or natural enemies",
+          "content": "the potential to be used by ecologists in several ways including searching for basic natural history data about a species food needs or natural enemies",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "e46eb9a1-0d60-5e80-99f6-770e860c09ad",
+          "kind": "assertion",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "8ff497a0-b929-5290-9716-75c90341b245"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "ee4bfeb9-7f50-5897-a4e9-0a8482a939e9",
+          "kind": "semantic_proposition",
+          "label": null,
+          "content": "",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [],
+          "conditions": []
+        },
+        {
+          "id": "74725b40-9a8d-57b4-9137-c1f9257793fa",
+          "kind": "concept",
+          "label": "the reference to a string, which is known",
+          "content": "the reference to a string, which is known",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "24374735-8592-5eea-94a8-e8bf0e7e7dc1",
+          "kind": "concept",
+          "label": "existing information",
+          "content": "existing information",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "a2650344-2d6d-5de6-8db4-8e7e88e77f0e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "eb3a30e0-9e3a-58a3-af16-2c9c086a77cb",
+          "kind": "knowledge_summary",
+          "label": "Organized scientific synthesis: Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+          "content": "Definitions and identities\nIn this source, On the origin of species by means of natural selection. Making sense of this network is a goal of fundamental importance to ecology.\n\nOther supported relations\nCitizen science contains abundant yet underutilized data about species interactions. The source describes One particularly important type of ecological interaction is feeding, given its role in mediating energy and material flowing through ecosystems. Ecological communities comprises both individual species and the tangled bank of interactions among those species 1. The emergence provides a unique and underutilized opportunity to improve and centralize our understanding of what species eat 5. INaturalist contains hundreds of millions of photographs of wildlife compiled by volunteers from around the world. Whom network contains the Who Eats. Incomplete food webs provide valuable data that can be used for a variety of purposes including sophisticated quantitative methods such as ecological network analysis 2.",
+          "epistemic_status": "derived_candidate_synthesis",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "f818da8b-7052-5400-8933-f2b14b8cc40d",
+          "kind": "concept",
+          "label": "o the sophisticated iNaturalist infrastructure for classifying wildlife",
+          "content": "the database is constantly updating and improving",
+          "epistemic_status": "asserted_in_source",
+          "provenance_ids": [
+            "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e"
+          ],
+          "conditions": []
+        }
+      ],
+      "missing_information": [],
+      "inference_performed": false,
+      "external_acquisition_performed": false
+    }
+  ],
+  "math_parse": {
+    "attempts": [
+      {
+        "record_id": "17fdc131-6dca-5729-809e-4e1ac6d9a1b3",
+        "candidate_expression": "expr = x ** 2 / exp ( x ) >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "1f0997be-9c27-5067-b17a-4cff3819efe9",
+        "candidate_expression": "integ = Integral ( sin ( x ** 2 ), x ) >>> integ ⌠ ⎮ ⎛ 2⎞ ⎮ sin⎝x ⎠ dx ⌡ >>> integ",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "30b3e092-20d3-54e7-83c9-1110deaa553d",
+        "candidate_expression": "expr = integrate ( x ** x , x ) >>> print ( expr ) Integral(x**x, x) >>> expr ⌠ ⎮ x ⎮ x dx ⌡",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "3d29b02a-d863-5695-8798-e143adcb9ba3",
+        "candidate_expression": "f = Function ( 'f' ) >>> d2fdx2 = f ( x )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "45b76ae2-8e63-551e-87a2-6d49f10f31d0",
+        "candidate_expression": "x = x_0\\) terms of order \\(x^n\\) , use f(x)",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "725a96bd-ea7a-56f1-ac14-84a368e79f7f",
+        "candidate_expression": "b = symbols ( 'm n a b' ) >>> expr = ( a * x + b ) ** m >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "7449b2e6-df3c-5e78-86ad-33527f0f04d9",
+        "candidate_expression": "expr = Limit (( cos ( x ) - 1 ) / x , x , 0 ) >>> expr ⎛cos(x) - 1⎞ lim ⎜──────────⎟ x─→0⁺⎝ x ⎠ >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "751dec07-7d3a-5e40-98c5-55163cfd7abb",
+        "candidate_expression": "z = symbols ( 'x y z' ) >>> init_printing ( use_unicode = True )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "7d99454a-4684-5e0d-b286-055b0148caf5",
+        "candidate_expression": "expr = exp ( sin ( x )) >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "913a2119-02ee-57e4-876c-1eac98f8e5c5",
+        "candidate_expression": "f = Function ( 'f' ) >>> dfdx = f ( x )",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "9687a325-a861-542a-9dd1-fde559ea00a4",
+        "candidate_expression": "expr = exp ( x * y * z ) >>> diff ( expr , x , y , y , z , z , z , z ) 3 2 ⎛ 3 3 3 2 2 2 ⎞ x⋅y⋅z x ⋅",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "97a37177-8eb1-5e6d-8bcf-2d063146fe43",
+        "candidate_expression": "integ = Integral ( x ** y * exp ( - x ), ( x , 0 , oo )) >>> integ ∞ ⌠ ⎮ y -x ⎮ x ⋅ℯ dx ⌡ 0 >>> integ",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "c6bf6b68-a43b-5d69-b858-06c628c6f2cc",
+        "candidate_expression": "x0 = 6 ) 2 3 4 5 (x - 6) (x - 6) (x - 6) (x - 6) ⎛ 6 ⎞ -5 + ────────",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "d3afbcb0-77d2-580d-85ab-cdc236dc0889",
+        "candidate_expression": "x = Symbol ( 'x' ) >>> integral = Integral ( sqrt ( 2 ) * x , ( x , 0 , 1 )) >>> integral 1 ⌠ ⎮ √2⋅x dx ⌡ 0 >>> integral",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "d4e649ad-91c8-5107-b2fc-2cec6bad4b01",
+        "candidate_expression": "x_list = [ - 3 , 1 , 2 ] >>> y_list = symbols ( 'a b c' ) >>> apply_finite_diff ( 1 , x_list , y_list , 0 ) 3⋅a b 2⋅c - ─── -",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "da478119-e5d9-5d73-b12e-d51a31e8dfc6",
+        "candidate_expression": "deriv = Derivative ( expr , x , y , y , z , 4 ) >>> deriv 7 ∂ ⎛ x⋅y⋅z⎞ ──────────⎝ℯ ⎠ 4 2 ∂z ∂y ∂x",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "e3da6232-d64c-5be8-83f4-4793dbbf5c6f",
+        "candidate_expression": "x0=0 and n=6 will be used",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "ea928e98-82eb-58c5-903c-01abc15aae1b",
+        "candidate_expression": "h = Symbol ( 'h' ) >>> d2fdx2",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "f10780de-64f7-56df-8a68-51a49205ec99",
+        "candidate_expression": "expr = Integral ( log ( x ) ** 2 , x ) >>> expr ⌠ ⎮ 2 ⎮ log (x) dx ⌡ >>> expr",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      },
+      {
+        "record_id": "f7fac9ea-476c-5875-96e3-145c7d942e07",
+        "candidate_expression": "g = symbols ( 'f g' , cls = Function ) >>> differentiate_finite ( f ( x ) * g ( x )) -f(x - 1/2)⋅g(x - 1/2) + f(x + 1/2)⋅g(x",
+        "status": "rejected_by_allowlisted_parser",
+        "reason": "SyntaxError"
+      }
+    ],
+    "successful_parses": 0,
+    "interpretation_from_name": false,
+    "arbitrary_code_executed": false
+  },
+  "limitations": [
+    "Semantic propositions remain source-extracted candidates; their parser status and source provenance are preserved.",
+    "Graph mappings are structural only and do not establish scientific equivalence or method transfer.",
+    "No independently verified scientific correspondence is claimed."
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "campaign_id": "v029-lot-a-r-open-data-20261208",
+  "status": "PARTIAL",
+  "status_counts": {
+    "PARTIAL": 25
+  },
+  "source_count": 25,
+  "acquisition": {
+    "status": "NOT_RERUN_EXISTING_CAMPAIGN",
+    "reason": "Existing partial jobs are left untouched."
+  },
+  "reconciliation": {
+    "campaign_id": "v029-lot-a-r-open-data-20261208",
+    "status": "PARTIAL",
+    "reconciled": [
+      {
+        "job_id": "d29ba538-551e-503a-859d-7f3f26d0aed0",
+        "status": "PARTIAL",
+        "source_id": "0a7ef455-43fe-5347-a2e5-73043cfb1f96",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "728bde0d-ea4d-57a4-b752-abba478bcd83",
+        "status": "PARTIAL",
+        "source_id": "70908580-a283-5931-a3cc-4243b3f75f70",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "a75269f8-6eed-54b4-a01f-334093300b90",
+        "status": "PARTIAL",
+        "source_id": "7c680a8c-67c0-5ad6-bdc2-9dd8f21d47ea",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "028babc1-cb91-5331-8776-a4d58240c10a",
+        "status": "PARTIAL",
+        "source_id": "e029d355-d9a8-594d-80d5-3656912f28d5",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "67a4c468-cee9-5eb0-8ec5-9f9b9d26a94b",
+        "status": "PARTIAL",
+        "source_id": "7fd4b467-0677-552c-92e3-f66a52104da4",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "e4957701-3d2c-5c1e-9b84-08339b4b8bb6",
+        "status": "PARTIAL",
+        "source_id": "66d3df90-1ac5-5b9f-a0c2-61af9d2d880f",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "13b05f22-65b4-5c3e-94af-862f7bf05a81",
+        "status": "PARTIAL",
+        "source_id": "dde77f48-a55f-5e23-9666-0cd40fd16aec",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "659aec80-d4ad-52c4-b8e0-f10f523dd5fa",
+        "status": "PARTIAL",
+        "source_id": "8c268245-49db-5f4b-9304-57a0462b66f3",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "4a90ffdf-f3b8-5737-aec6-859a769fb6b3",
+        "status": "PARTIAL",
+        "source_id": "a13018d5-dc8f-52b9-877c-deaf3105683d",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "cf0d79f1-c634-5d1f-b0f4-b9f85f871976",
+        "status": "PARTIAL",
+        "source_id": "329f18ad-76f1-5b29-96b0-762664c63e97",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "f57094bf-e474-5949-a502-f09cf7ecf6a0",
+        "status": "PARTIAL",
+        "source_id": "827f000b-8722-509c-9f90-325dc458988a",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "bcf4fe2a-e9db-54ad-bed9-a96517a14209",
+        "status": "PARTIAL",
+        "source_id": "cd3ecd92-b684-5743-998a-2a4a2f0f2a70",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "9c23cb53-8673-57ea-83cf-761d6e342df4",
+        "status": "PARTIAL",
+        "source_id": "19482b6c-bb1e-5ffc-81ed-4c7202ea4bd3",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "f00c8d84-499c-5d5c-8848-e17e025d2e62",
+        "status": "PARTIAL",
+        "source_id": "ccd9b6d3-985c-58e0-8e27-c4e004b4dff0",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "e584d280-1311-51f7-a15d-640b314c8f33",
+        "status": "PARTIAL",
+        "source_id": "31069569-55e6-5128-ad7d-0a142ca4e55c",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "c82ea143-39f6-53fd-b8ba-b1813c019839",
+        "status": "PARTIAL",
+        "source_id": "75993908-0db6-59bd-b519-28a56ffe9bf2",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "751931be-5c2b-5c25-9947-ea1d721cc13b",
+        "status": "PARTIAL",
+        "source_id": "12cf5070-a277-55a2-a64c-a8ff371e036a",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "64ccfdae-a417-5a03-9c78-4c479ad5b056",
+        "status": "PARTIAL",
+        "source_id": "eae9af34-2098-5ecc-9342-6b5a3f79d9c9",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "6b4b2216-fda0-5838-91fc-b738f8488698",
+        "status": "PARTIAL",
+        "source_id": "b1fca5fb-205c-5edb-a966-c11c575a00e0",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "8dd67944-6a49-57fd-9101-de9f79c71ad5",
+        "status": "PARTIAL",
+        "source_id": "424ae201-71f4-5a88-a7f4-6ea615f23c64",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "4c48bcf8-6ef6-55df-b57f-163761064b11",
+        "status": "PARTIAL",
+        "source_id": "342f3d99-c636-5420-8c05-797bc69a1314",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "45859587-5eed-5bed-a8ca-3e310e433ca3",
+        "status": "PARTIAL",
+        "source_id": "dca4eb75-3fb4-50fe-8b18-46359b454f7e",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 9,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "f7354c69-6dbd-5741-a903-014f73a29284",
+        "status": "PARTIAL",
+        "source_id": "fda71ad5-ccc9-5a64-a06e-4d178367cb75",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "e74f2666-91ad-5100-a93f-511ad468094b",
+        "status": "PARTIAL",
+        "source_id": "1d24813f-dc83-5da4-806e-8d4178ab61d4",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      },
+      {
+        "job_id": "71269ade-035b-53fc-85e4-a43a18e7ac17",
+        "status": "PARTIAL",
+        "source_id": "cb1ab227-eac6-555b-8a40-87f6d2434982",
+        "summary_count": 0,
+        "proposition_count": 0,
+        "assertion_count": 0,
+        "knowledge_record_count": 1,
+        "characters_processed": 0,
+        "characters_available": 0
+      }
+    ],
+    "status_counts": {
+      "PARTIAL": 25
+    }
+  },
+  "sources": [
+    {
+      "title": "Wikidata civilization search: Sumerian civilization",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "0a7ef455-43fe-5347-a2e5-73043cfb1f96",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 0,
+        "records": 0,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 0,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: ancient Egypt",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "70908580-a283-5931-a3cc-4243b3f75f70",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 10,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Indus Valley Civilisation",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "7c680a8c-67c0-5ad6-bdc2-9dd8f21d47ea",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Maya civilization",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "e029d355-d9a8-594d-80d5-3656912f28d5",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 8,
+        "records": 8,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 8,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Inca Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "7fd4b467-0677-552c-92e3-f66a52104da4",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Olmec",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "66d3df90-1ac5-5b9f-a0c2-61af9d2d880f",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 10,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Shang dynasty",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "dde77f48-a55f-5e23-9666-0cd40fd16aec",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 6,
+        "records": 6,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 6,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Achaemenid Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "8c268245-49db-5f4b-9304-57a0462b66f3",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Mali Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "a13018d5-dc8f-52b9-877c-deaf3105683d",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 1,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Khmer Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "329f18ad-76f1-5b29-96b0-762664c63e97",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 2,
+        "records": 2,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 2,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Great Zimbabwe",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "827f000b-8722-509c-9f90-325dc458988a",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 10,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Majapahit",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "cd3ecd92-b684-5743-998a-2a4a2f0f2a70",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 10,
+        "records": 10,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 10,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Mughal Empire",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "19482b6c-bb1e-5ffc-81ed-4c7202ea4bd3",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 4,
+        "records": 4,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 4,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "Wikidata civilization search: Polynesian expansion",
+      "domain": "world_history",
+      "status": "PARTIAL",
+      "source_id": "ccd9b6d3-985c-58e0-8e27-c4e004b4dff0",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 0,
+        "records": 0,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 0,
+          "assertion": 0,
+          "observation": 0,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Homo sapiens",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "31069569-55e6-5128-ad7d-0a142ca4e55c",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Pan troglodytes",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "75993908-0db6-59bd-b519-28a56ffe9bf2",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Canis lupus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "12cf5070-a277-55a2-a64c-a8ff371e036a",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Equus ferus",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "eae9af34-2098-5ecc-9342-6b5a3f79d9c9",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Oryza sativa",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "b1fca5fb-205c-5edb-a966-c11c575a00e0",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Quercus robur",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "424ae201-71f4-5a88-a7f4-6ea615f23c64",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Drosophila melanogaster",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "342f3d99-c636-5420-8c05-797bc69a1314",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "GBIF taxonomic match: Escherichia coli",
+      "domain": "evolution_and_biodiversity",
+      "status": "PARTIAL",
+      "source_id": "dca4eb75-3fb4-50fe-8b18-46359b454f7e",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 1,
+        "records": 20,
+        "semantic_text_segments": 0,
+        "typed_records_by_kind": {
+          "entity": 1,
+          "assertion": 9,
+          "observation": 1,
+          "knowledge": 0,
+          "evidence": 9,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "PBDB fossil occurrences: Homo",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "fda71ad5-ccc9-5a64-a06e-4d178367cb75",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80,
+        "typed_records_by_kind": {
+          "entity": 5,
+          "assertion": 0,
+          "observation": 80,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "PBDB fossil occurrences: Canis",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "1d24813f-dc83-5da4-806e-8d4178ab61d4",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80,
+        "typed_records_by_kind": {
+          "entity": 7,
+          "assertion": 0,
+          "observation": 80,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    },
+    {
+      "title": "PBDB fossil occurrences: Quercus",
+      "domain": "paleontology_and_evolution",
+      "status": "PARTIAL",
+      "source_id": "cb1ab227-eac6-555b-8a40-87f6d2434982",
+      "response_status": null,
+      "characters_processed": 0,
+      "interpretation_counts": {
+        "edges": 0,
+        "origins": 80,
+        "records": 160,
+        "semantic_text_segments": 80,
+        "typed_records_by_kind": {
+          "entity": 13,
+          "assertion": 0,
+          "observation": 80,
+          "knowledge": 0,
+          "evidence": 0,
+          "origin": 0
+        }
+      },
+      "error": "",
+      "epistemic_status": "source_attributed_candidate"
+    }
+  ],
+  "claims": {
+    "Wikidata": "aggregator search results/assertions; not independent verification",
+    "GBIF": "taxonomic match only; no occurrence/ecological inference",
+    "PBDB": "selected taxon/occurrence/range fields with source datainfo; source-reported ages only"
+  },
+  "raw_source_persisted": false,
+  "scientific_truth_promoted": false,
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

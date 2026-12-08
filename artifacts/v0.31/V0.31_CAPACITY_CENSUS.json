@@ -1,0 +1,1029 @@
+{
+  "package": "worldgraph",
+  "discovered_source_modules": 61,
+  "importable_modules": 60,
+  "import_failures": [
+    {
+      "module": "worldgraph._donor_grammar.clause_scope",
+      "error": "SyntaxError: invalid non-printable character U+FEFF (clause_scope.py, line 1)"
+    },
+    {
+      "module": "worldgraph._donor_grammar.occurrence_projection",
+      "error": "ModuleNotFoundError: No module named 'brody'"
+    }
+  ],
+  "runtime_capabilities_with_callable_handlers": 200,
+  "module_level_functions_defined_in_importable_modules": 320,
+  "module_level_classes_defined_in_importable_modules": 113,
+  "all_function_and_async_function_definitions_in_importable_modules": 859,
+  "class_definitions_in_importable_modules": 98,
+  "async_function_definitions": 0,
+  "runtime_capability_names": [
+    {
+      "name": "acquisition.interpret",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "acquisition.weather_pointcloud",
+      "version": "0.17",
+      "status": "implemented"
+    },
+    {
+      "name": "anti_ouroboros.analyze",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "anti_ouroboros.reorient",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "anti_ouroboros.reroute_executor",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "anti_ouroboros.semantic_repetition",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "assertion.add",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "cognitive.problems.ingest_losses",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "cognitive.problems.list",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "cognitive.reconstruct",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "cognitive.reconstruct_resume",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "concept.characterize",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "concept.characterize_from_evidence",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "concepts.compare",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "content.acquire_openstax_section",
+      "version": "0.17",
+      "status": "implemented"
+    },
+    {
+      "name": "content.comprehend",
+      "version": "0.15",
+      "status": "implemented"
+    },
+    {
+      "name": "content.segment_mixed",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "doctrine.dimensions",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "doctrine.materialize",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "doctrine.methods.search",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.discover",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.perspective",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.progress",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.reorient",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.resume",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "dynamic_exploration.run",
+      "version": "0.12",
+      "status": "implemented"
+    },
+    {
+      "name": "epistemic.assess_independence",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "epistemic.corroborate",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "etymology.acquire",
+      "version": "0.17",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.acquire_for_gap",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.fractal",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.open_paths",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.propose",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.reciprocal",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.record",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "exploration.transversal",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.records",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.relations.search",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.revise",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.revision_history",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.search",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "graph.traverse",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "human.review",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "human.review.respond",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.add",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.answer_composed",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.answer_grounded",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.answer_structural",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.audit_legacy_graph",
+      "version": "0.13",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.compose",
+      "version": "0.20",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.model_build",
+      "version": "0.20",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.transform",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "knowledge.world_representation_build",
+      "version": "0.20",
+      "status": "implemented"
+    },
+    {
+      "name": "language.analyze",
+      "version": "0.15",
+      "status": "implemented"
+    },
+    {
+      "name": "language.learn_compositional_structure",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "language.learn_structure",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "language.observe_structure",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "mathematics.interpret_explicit",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.activate",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.compare",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.construct_pointcloud",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.context_reactivate",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.continuum_resume",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.cross_reason",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.cross_retrieve",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.forget",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.fractal_traverse",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.memzum_assess",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.memzum_navigate",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.method_retrieve",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.path_retrieve",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.pointcloud_query",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.project_ars_ard_candidates",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.project_swarm_signals",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.provenance",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.recall",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.remember",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.retrieve",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.revise",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.session_reload_pack",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.session_reload_verify",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.symbolic_query",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.synthesize",
+      "version": "0.11",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.type_registry.v027",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "memory.validate_fractal_links",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "method.compose",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "method.compose_dynamic",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.execute",
+      "version": "0.17",
+      "status": "implemented"
+    },
+    {
+      "name": "method.execute_dynamic",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.execute_from_math_segment",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "method.execute_native",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "method.experience.compare",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.experience.generalize",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.experience.intent_retrieve",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "method.experience.retrieve",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.experience.triage",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "method.procedure.replay",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "method.procedure.retrieve",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "method.record_experience",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "method.registry",
+      "version": "0.17",
+      "status": "implemented"
+    },
+    {
+      "name": "method.registry.v022",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.registry.v023",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.select",
+      "version": "0.18",
+      "status": "implemented"
+    },
+    {
+      "name": "method.select_problem",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "method.solve_problem",
+      "version": "0.23",
+      "status": "implemented"
+    },
+    {
+      "name": "methods.compatibility",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "methods.evaluate_transfer",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "methods.select_transfer",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "models.status",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.clusters",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.compare_continuum",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.compare_fractal",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.compare_points",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.continuum_transition",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.get",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.list",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.neighbors",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.project",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.reactivate",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.record",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.signal",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.signal_rank",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "native_memory.validate_fractal_hierarchy",
+      "version": "0.10",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.dependencies",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.evaluate",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.hypothesis",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.list",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.obstacle",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.obstacles.search",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.request_orientation",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.resume",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.start",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.step",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.stop",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "ouroboros.trace",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "paths.feedback",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "paths.rank",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "patrimony.classify",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "patrimony.metrics",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "provenance.lineage",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "reasoning.explanatory_path.build",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "reasoning.problem.solve",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific.calculation.evaluate_v031",
+      "version": "0.31",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific.model.register_v031",
+      "version": "0.31",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific.observation.record_v031",
+      "version": "0.31",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific.simulation.integrate_euler_v031",
+      "version": "0.31",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.attach_local_file",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.create",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.reconcile",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.resume",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.resume_dependencies",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.run",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "scientific_campaign.status",
+      "version": "0.24",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.align_assertions",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.align_concepts",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.causal_level.validate",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.g1_to_g2",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.g2_to_g3",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.meaning_flow.from_proposition",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.meaning_flow.temporal_path",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.proposition.decompose_v027",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.proposition.reconstruct_v027",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.relation.classify_v027",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "semantic.relation.learn_structures_v027",
+      "version": "0.27",
+      "status": "implemented"
+    },
+    {
+      "name": "semantics.compose",
+      "version": "0.15",
+      "status": "implemented"
+    },
+    {
+      "name": "semantics.detect_references_v021",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "semantics.interpret_with_memory",
+      "version": "0.16",
+      "status": "implemented"
+    },
+    {
+      "name": "semantics.realize",
+      "version": "0.15",
+      "status": "implemented"
+    },
+    {
+      "name": "semantics.resolve_references",
+      "version": "0.21",
+      "status": "implemented"
+    },
+    {
+      "name": "sources.select",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.compare",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.compare_subgraphs",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.extract",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.find_correspondence",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.from_propositions",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.identify_invariants",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "structure.transform",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.compose",
+      "version": "0.20",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.compose_structure",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.compose_transversal",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.enrich",
+      "version": "0.14",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.explain_g3",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.loss_report",
+      "version": "0.20",
+      "status": "implemented"
+    },
+    {
+      "name": "summary.retrieve",
+      "version": "0.14",
+      "status": "implemented"
+    },
+    {
+      "name": "synthesis.build",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "taxonomy.tree34.import_versioned",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "taxonomy.tree_membership.for_object",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "taxonomy.tree_membership.record",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.compare",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.event.record",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.frame.create",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.import_ics_chart",
+      "version": "0.29",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.relate",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "timeline.search",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "verification.compare_assertions",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "verification.confront_sources",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "verification.contradictions",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "verification.propose_revision",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "vision.perceive",
+      "version": "1.0",
+      "status": "implemented"
+    },
+    {
+      "name": "world.query",
+      "version": "1.0",
+      "status": "implemented"
+    }
+  ],
+  "v031_capabilities": [
+    "scientific.model.register_v031",
+    "scientific.calculation.evaluate_v031",
+    "scientific.observation.record_v031",
+    "scientific.simulation.integrate_euler_v031"
+  ]
+}

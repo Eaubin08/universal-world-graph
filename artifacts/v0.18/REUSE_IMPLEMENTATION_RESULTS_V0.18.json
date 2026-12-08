@@ -1,0 +1,14 @@
+{
+  "status": "IMPLEMENTED_WITH_PARTIAL_SCOPE",
+  "grammar_to_semantics": "TESTED_PASS on focused FR/EN fixtures",
+  "historical_memory": "CANDIDATE_BUILT_NON_DESTRUCTIVE",
+  "candidate_nodes": 22509,
+  "candidate_edges": 13594,
+  "donor_direct_runtimes_imported": false,
+  "notes": [
+    "Donor parser structures are adapted into UWG candidate frames and proposition candidates.",
+    "Source parser agreement is not truth or independent corroboration.",
+    "Method selection ranks allowlisted executors; selection alone does not execute or validate a method.",
+    "Acquisition adaptivity is inherited from bounded dynamic exploration; deep source acquisition remains partial."
+  ]
+}

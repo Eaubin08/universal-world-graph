@@ -1,0 +1,19 @@
+{
+  "case": "What relations link condensation and the water cycle?",
+  "observed_effect": "No memory-derived decision or result change was observed in this F01 comparison.",
+  "synthetic_regression": "tests/test_v028_native_closure.py::test_failed_experience_changes_next_partial_route_choice verifies a failed-experience ranking change on a controlled fixture; it is not scientific validation.",
+  "with_memory": {
+    "consumer_effect": "memory reference expansion can reopen typed G2 edges; memory payloads are not promoted to scientific premises",
+    "contributions": [],
+    "decision_modified": false,
+    "records_retrieved": 0,
+    "status": null,
+    "usable_information_count": 0
+  },
+  "without_memory": {
+    "contributions": [],
+    "decision_modified": false,
+    "records_examined": 0,
+    "status": "not_requested"
+  }
+}

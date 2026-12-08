@@ -1,0 +1,222 @@
+{
+  "version": "V0.30",
+  "status": "IMPLEMENTED_PARTIAL",
+  "guide_source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1",
+  "table_source_ids": [
+    "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+    "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+    "3a4375df-7963-551d-9e04-18a34c59aaac",
+    "416e0689-e4f3-58bb-819d-406653c9c86d"
+  ],
+  "source_propositions": [
+    "c9346f74-ed3e-5088-bc07-46d777146da0",
+    "5e354084-ca55-5702-845c-90eaa510fefe",
+    "4cabc2a9-9650-5f2d-a6e1-8333e67b85b4"
+  ],
+  "equations": [
+    {
+      "id": "321b1a08-6f99-5d9a-9ee5-01b3f4255974",
+      "key": "heat_capacity",
+      "label": "Shomate gas-phase molar heat capacity",
+      "expression": "Cp = A + B*t + C*t**2 + D*t**3 + E/t**2",
+      "units": "J/(mol*K)",
+      "symbols": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "t"
+      ],
+      "parse_status": "explicit_expression_parsed_not_scientifically_validated",
+      "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1"
+    },
+    {
+      "id": "b06ab916-d7c2-538f-8862-cb5c58e328fc",
+      "key": "enthalpy",
+      "label": "Shomate gas-phase molar enthalpy difference",
+      "expression": "Hcorr = A*t + B*t**2/2 + C*t**3/3 + D*t**4/4 - E/t + F - Hcoef",
+      "units": "kJ/mol",
+      "symbols": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "Hcoef",
+        "t"
+      ],
+      "parse_status": "explicit_expression_parsed_not_scientifically_validated",
+      "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1"
+    },
+    {
+      "id": "04b1f23d-f46b-597c-9c0b-1b1b3dc24a0d",
+      "key": "entropy",
+      "label": "Shomate gas-phase molar entropy",
+      "expression": "S = A*log(t) + B*t + C*t**2/2 + D*t**3/3 - E/(2*t**2) + G",
+      "units": "J/(mol*K)",
+      "symbols": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "t"
+      ],
+      "parse_status": "explicit_expression_parsed_not_scientifically_validated",
+      "source_id": "dc383691-c863-584d-9ebf-c1adeadb78f1"
+    }
+  ],
+  "G2_candidate_ids": [
+    "2c34ed87-9a4f-56d6-89a5-77b89c15fcff",
+    "fa8481d8-1b44-5181-8b94-66b26285b9c1",
+    "c9e67611-353d-505f-b305-a4952330a5a5"
+  ],
+  "G3_status": "candidate_structure_constructed",
+  "G3_structure_id": "99f27ea9-d3cc-5308-b2ba-2d6ba2cc292f",
+  "G3_edge_count": 3,
+  "G3_state_count": 4,
+  "G3_transformation_count": 3,
+  "typed_world_representation_id": "8a3fd7a4-9616-5a76-a7de-5726a7585fcf",
+  "unit_conversion_candidates": [
+    {
+      "id": "1c4a206c-1ffb-5eff-8d66-ba3f441213aa",
+      "record_type": "physical_quantity_observation_candidate",
+      "label": "Unit scale for molar enthalpy equation output",
+      "domain": "chemistry_and_thermochemistry",
+      "quantity_kind": "unit_conversion_scale",
+      "original_value_text": "1 kilojoule/mole",
+      "original_value": 1,
+      "original_unit": "kilojoule/mole",
+      "normalized_value": 1000.0,
+      "normalized_unit": "joule/mole",
+      "dimension": "[mass] * [length] ** 2 / [time] ** 2 / [substance]",
+      "conversion": {
+        "tool": "Pint",
+        "tool_version": "0.26.2",
+        "target_value": 1000.0,
+        "target_unit": "joule/mole",
+        "conversion_factor": 1000.0,
+        "conversion_checked": true,
+        "measurement": false
+      },
+      "measurement_uncertainty": null,
+      "reporting_precision": "unit conversion only; no NIST measurement precision inferred",
+      "measurement_conditions": [
+        "Unit notation as stated in the NIST WebBook guide."
+      ],
+      "provenance_ids": [
+        "dc383691-c863-584d-9ebf-c1adeadb78f1",
+        "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+        "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+        "3a4375df-7963-551d-9e04-18a34c59aaac",
+        "416e0689-e4f3-58bb-819d-406653c9c86d"
+      ],
+      "source_locator": "NIST Chemistry WebBook Guide, Shomate equation output units",
+      "epistemic_status": "source_unit_normalization_candidate",
+      "context": {
+        "source_value_is_reference_unit_scale": true,
+        "scientific_property_not_measured": true,
+        "source_body_persisted": false
+      }
+    },
+    {
+      "id": "069b6210-8094-5677-a8f3-4630d61759c3",
+      "record_type": "physical_quantity_observation_candidate",
+      "label": "Unit scale for heat capacity equation output",
+      "domain": "chemistry_and_thermochemistry",
+      "quantity_kind": "unit_conversion_scale",
+      "original_value_text": "1 joule/mole/kelvin",
+      "original_value": 1,
+      "original_unit": "joule/mole/kelvin",
+      "normalized_value": 1.0,
+      "normalized_unit": "joule/(mole*kelvin)",
+      "dimension": "[mass] * [length] ** 2 / [time] ** 2 / [substance] / [temperature]",
+      "conversion": {
+        "tool": "Pint",
+        "tool_version": "0.26.2",
+        "target_value": 1.0,
+        "target_unit": "joule/(mole*kelvin)",
+        "conversion_factor": 1.0,
+        "conversion_checked": true,
+        "measurement": false
+      },
+      "measurement_uncertainty": null,
+      "reporting_precision": "unit conversion only; no NIST measurement precision inferred",
+      "measurement_conditions": [
+        "Unit notation as stated in the NIST WebBook guide."
+      ],
+      "provenance_ids": [
+        "dc383691-c863-584d-9ebf-c1adeadb78f1",
+        "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+        "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+        "3a4375df-7963-551d-9e04-18a34c59aaac",
+        "416e0689-e4f3-58bb-819d-406653c9c86d"
+      ],
+      "source_locator": "NIST Chemistry WebBook Guide, Shomate equation output units",
+      "epistemic_status": "source_unit_normalization_candidate",
+      "context": {
+        "source_value_is_reference_unit_scale": true,
+        "scientific_property_not_measured": true,
+        "source_body_persisted": false
+      }
+    },
+    {
+      "id": "4e8f38d8-2b23-50a8-a52f-dc18fbb0f279",
+      "record_type": "physical_quantity_observation_candidate",
+      "label": "Unit scale for molar entropy equation output",
+      "domain": "chemistry_and_thermochemistry",
+      "quantity_kind": "unit_conversion_scale",
+      "original_value_text": "1 joule/mole/kelvin",
+      "original_value": 1,
+      "original_unit": "joule/mole/kelvin",
+      "normalized_value": 1.0,
+      "normalized_unit": "joule/(mole*kelvin)",
+      "dimension": "[mass] * [length] ** 2 / [time] ** 2 / [substance] / [temperature]",
+      "conversion": {
+        "tool": "Pint",
+        "tool_version": "0.26.2",
+        "target_value": 1.0,
+        "target_unit": "joule/(mole*kelvin)",
+        "conversion_factor": 1.0,
+        "conversion_checked": true,
+        "measurement": false
+      },
+      "measurement_uncertainty": null,
+      "reporting_precision": "unit conversion only; no NIST measurement precision inferred",
+      "measurement_conditions": [
+        "Unit notation as stated in the NIST WebBook guide."
+      ],
+      "provenance_ids": [
+        "dc383691-c863-584d-9ebf-c1adeadb78f1",
+        "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+        "c6b634f4-4723-5368-9fdf-d1ceea24b2e3",
+        "3a4375df-7963-551d-9e04-18a34c59aaac",
+        "416e0689-e4f3-58bb-819d-406653c9c86d"
+      ],
+      "source_locator": "NIST Chemistry WebBook Guide, Shomate equation output units",
+      "epistemic_status": "source_unit_normalization_candidate",
+      "context": {
+        "source_value_is_reference_unit_scale": true,
+        "scientific_property_not_measured": true,
+        "source_body_persisted": false
+      }
+    }
+  ],
+  "Pint_unit_checks_passed": 3,
+  "NIST_coefficients_ingested": false,
+  "empirical_validation": false,
+  "simulation_executed": false,
+  "formal_proof_generated": false,
+  "raw_source_persisted": false,
+  "source_copyright_respected": true,
+  "limitations": [
+    "Equations normalized from NIST guide forms; source coefficients and valid temperature ranges remain in their per-species tables.",
+    "Pint checks compatible unit syntax and scale, not scientific truth of equations or measured values.",
+    "G3 is a descriptive model candidate, not an executed thermochemical simulator."
+  ],
+  "FREEZE": "HOLD",
+  "RELEASE": "HOLD"
+}

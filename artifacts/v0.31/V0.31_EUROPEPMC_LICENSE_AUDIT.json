@@ -1,0 +1,61 @@
+{
+  "status": "IMPLEMENTED",
+  "audit_rule": "No native full-text interpretation without embedded CC BY URL or matching item-specific verification evidence.",
+  "new_statuses": [],
+  "already_reference_only_or_verified": [
+    {
+      "source_id": "2a2025e8-3511-5be7-8cef-2a89dd21621c",
+      "status": "FACT_REFERENCE_ONLY",
+      "license_basis": "reference only; no semantic ingestion counted"
+    },
+    {
+      "source_id": "969e04b0-0eaf-5422-8063-aaad745cab18",
+      "status": "FACT_REFERENCE_ONLY",
+      "license_basis": "reference only; no semantic ingestion counted"
+    },
+    {
+      "source_id": "bacdeceb-3cc9-51ca-92a0-f96ddfc5fc92",
+      "status": "FACT_REFERENCE_ONLY",
+      "license_basis": "reference only; no semantic ingestion counted"
+    },
+    {
+      "source_id": "d6ba1d10-8827-5054-bbbd-188328f3ff05",
+      "status": "FACT_REFERENCE_ONLY",
+      "license_basis": "reference only; no semantic ingestion counted"
+    },
+    {
+      "source_id": "0eec65d3-c365-5db1-81d1-decda04d3270",
+      "status": "FACT_REFERENCE_ONLY",
+      "license_basis": "reference only; no semantic ingestion counted"
+    }
+  ],
+  "historical_reclassification_revisions": [
+    {
+      "record_id": "fc029bc2-f01b-4aa4-aea4-0a91711b4f0e",
+      "previous_status": "interpreted",
+      "revised_status": "FACT_REFERENCE_ONLY"
+    },
+    {
+      "record_id": "52a297d7-694e-42f3-99a6-85a9fd1103a5",
+      "previous_status": "interpreted",
+      "revised_status": "FACT_REFERENCE_ONLY"
+    },
+    {
+      "record_id": "24a795ef-1fe4-45c5-8f5e-5eacbedc1d68",
+      "previous_status": "interpreted",
+      "revised_status": "FACT_REFERENCE_ONLY"
+    },
+    {
+      "record_id": "8ab66112-fe7d-48f7-b022-6caebbc84bdb",
+      "previous_status": "interpreted",
+      "revised_status": "FACT_REFERENCE_ONLY"
+    }
+  ],
+  "deleted_records": 0,
+  "raw_source_bodies_retained": 0,
+  "notes": [
+    "Historical semantic records remain in the graph for audit and provenance.",
+    "FACT_REFERENCE_ONLY is not counted as complete native understanding.",
+    "A future verified item-level rights source may revise this status."
+  ]
+}

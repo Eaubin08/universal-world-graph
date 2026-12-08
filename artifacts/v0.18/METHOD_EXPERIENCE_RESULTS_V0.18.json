@@ -1,0 +1,209 @@
+{
+  "status": "TESTED_PASS_FOR_ALLOWLISTED_MATH_OPERATIONS",
+  "execution": {
+    "status": "executed_and_result_checked",
+    "execution": {
+      "id": "f3701c1b-dfe7-57cc-8c0e-4e52b5de4105",
+      "label": "Executed math.simplify",
+      "record_type": "method_execution",
+      "payload": {
+        "operation": "math.simplify",
+        "inputs": {
+          "expression": "x + x"
+        },
+        "conditions": [],
+        "result": {
+          "expression": "2*x",
+          "result": "2*x",
+          "verified": true
+        },
+        "status": "executed_and_result_checked",
+        "instructions_from_source_executed": false,
+        "experience_id": "dc655bff-2028-5bb1-8d9b-9ae65af4af56"
+      },
+      "context": {
+        "epistemic_status": "computed",
+        "created_at": "2026-12-02T12:09:32.972270+00:00"
+      }
+    },
+    "result": {
+      "expression": "2*x",
+      "result": "2*x",
+      "verified": true
+    }
+  },
+  "selection": {
+    "status": "candidates",
+    "candidates": [
+      {
+        "operation": "math.simplify",
+        "score": 3,
+        "preconditions": {
+          "inputs": [
+            "expression"
+          ],
+          "required_context": {},
+          "preconditions": "safe arithmetic AST"
+        },
+        "compatible": true,
+        "prior_experiences": 1,
+        "prior_successes": 1,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      {
+        "operation": "math.differentiate",
+        "score": 2,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "variable"
+          ],
+          "required_context": {},
+          "preconditions": "symbolic expression and variable"
+        },
+        "compatible": true,
+        "prior_experiences": 1,
+        "prior_successes": 1,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      {
+        "operation": "math.integrate",
+        "score": 2,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "variable"
+          ],
+          "required_context": {},
+          "preconditions": "supported symbolic integral"
+        },
+        "compatible": true,
+        "prior_experiences": 0,
+        "prior_successes": 0,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      {
+        "operation": "math.substitute",
+        "score": 2,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "substitutions"
+          ],
+          "required_context": {},
+          "preconditions": "safe symbolic expressions"
+        },
+        "compatible": true,
+        "prior_experiences": 0,
+        "prior_successes": 0,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      },
+      {
+        "operation": "math.solve",
+        "score": 2,
+        "preconditions": {
+          "inputs": [
+            "expression",
+            "variable"
+          ],
+          "required_context": {},
+          "preconditions": "single-variable expression equals zero"
+        },
+        "compatible": true,
+        "prior_experiences": 0,
+        "prior_successes": 0,
+        "prior_failures": 0,
+        "selection_status": "candidate"
+      }
+    ],
+    "execution_performed": false,
+    "ranking_is_not_validation": true
+  },
+  "composed_plan": {
+    "status": "executed_and_checked",
+    "plan": {
+      "id": "f4e4fe65-a216-5b10-aa28-e23ff5911468",
+      "label": "Composed native method",
+      "record_type": "method_plan_execution",
+      "payload": {
+        "steps": [
+          {
+            "operation": "math.simplify",
+            "inputs": {
+              "expression": "x + x"
+            }
+          },
+          {
+            "operation": "math.differentiate",
+            "inputs": {
+              "expression": "$previous_result.result",
+              "variable": "x"
+            }
+          }
+        ],
+        "results": [
+          {
+            "step": 0,
+            "operation": "math.simplify",
+            "status": "executed_and_result_checked",
+            "execution_id": "53e106e6-de09-51d3-ac20-c0b5452fd1b5",
+            "result": {
+              "expression": "2*x",
+              "result": "2*x",
+              "verified": true
+            }
+          },
+          {
+            "step": 1,
+            "operation": "math.differentiate",
+            "status": "executed_and_result_checked",
+            "execution_id": "b867dc3b-1657-5090-9207-1b57b37ba0cb",
+            "result": {
+              "expression": "2*x",
+              "variable": "x",
+              "result": "2",
+              "verified": true
+            }
+          }
+        ],
+        "status": "executed_and_checked",
+        "external_instructions_executed": false
+      },
+      "context": {
+        "epistemic_status": "computed"
+      }
+    },
+    "results": [
+      {
+        "step": 0,
+        "operation": "math.simplify",
+        "status": "executed_and_result_checked",
+        "execution_id": "53e106e6-de09-51d3-ac20-c0b5452fd1b5",
+        "result": {
+          "expression": "2*x",
+          "result": "2*x",
+          "verified": true
+        }
+      },
+      {
+        "step": 1,
+        "operation": "math.differentiate",
+        "status": "executed_and_result_checked",
+        "execution_id": "b867dc3b-1657-5090-9207-1b57b37ba0cb",
+        "result": {
+          "expression": "2*x",
+          "variable": "x",
+          "result": "2",
+          "verified": true
+        }
+      }
+    ],
+    "verified": true
+  },
+  "external_instructions_executed": false,
+  "scientific_methods_generalized": false
+}

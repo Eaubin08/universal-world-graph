@@ -1,0 +1,26 @@
+{
+  "archive": "UWG_V0.32_REPORTS_METRICS.zip",
+  "member_count": 17,
+  "members": [
+    "UWG_FUNCTIONAL_EXPANSION_QUEUE_V0.32.json",
+    "UWG_V0.32_ARCHIVE_MANIFEST.json",
+    "UWG_V0.32_CAPABILITY_DELTA.json",
+    "UWG_V0.32_CAPABILITY_REGISTRY.json",
+    "UWG_V0.32_DEPENDENCIES_AND_INTERFACE_STATUS.json",
+    "UWG_V0.32_EXECUTION_RECEIPTS.json",
+    "UWG_V0.32_FINAL_METRICS.json",
+    "UWG_V0.32_FUNCTIONAL_CONVERGENCE.json",
+    "UWG_V0.32_FUNCTIONAL_EXPANSION_QUEUE.json",
+    "UWG_V0.32_IMPLEMENTATION_REPORT.md",
+    "UWG_V0.32_KNOWLEDGE_AND_REPRESENTATION_METRICS.json",
+    "UWG_V0.32_NEXT_BUILD.md",
+    "UWG_V0.32_TRANSVERSAL_SCENARIOS.json",
+    "V0.32_EXECUTION_RECEIPTS.json",
+    "V0.32_OPENING_MANIFEST.json",
+    "V0.32_RUNTIME_MODULE_EXCERPT.py",
+    "pytest-final.xml"
+  ],
+  "contains_candidate_database": false,
+  "contains_source_body": false,
+  "note": "Final archive SHA-256 is emitted by finalization and the session report; it is not embedded in itself."
+}

@@ -1,0 +1,30 @@
+{
+  "python_environment": ".venv",
+  "python_version": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "runtime": "one canonical RuntimeEngine; one shared candidate GraphStore",
+  "new_runtime_module": "worldgraph.representation_generalization_v032",
+  "new_third_party_dependencies": [],
+  "existing_dependencies_reused": [
+    "Pint (scientific result unit conversion)",
+    "SQLite",
+    "standard-library CSV/JSON/hash"
+  ],
+  "external_cloud_dependency": false,
+  "vision": {
+    "status": "optional_existing_local_adapter",
+    "new_vision_engine_built": false,
+    "availability_verified_in_this_pass": false
+  },
+  "obsidia_boundary": {
+    "other_repositories_modified": false,
+    "engines_rebuilt": [],
+    "KX108_authority_modified": false
+  },
+  "unknown_values_policy": "preserve as UNKNOWN/unresolved; no identity or semantic relation inferred",
+  "historical_doctrine_found_in_repository": [
+    "FIFTEEN_DIMENSION_REGISTRY.md",
+    "ORIGINAL_METHOD_REGISTRY.md"
+  ],
+  "historical_docx_files_found_in_repository_search": [],
+  "note": "Only repository-local filename search is reported here; external/user-library copies were not modified."
+}

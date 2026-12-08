@@ -1,0 +1,8 @@
+{
+  "status": "PARTIAL",
+  "identity_and_occurrence_policy": "stable explicit ID groups only; lexical similarity never merges identities",
+  "memory_record_count": 28238,
+  "source_evidence_preserved": true,
+  "reclassification_performed": false,
+  "reason": "the queue execution reads existing identity fields but does not run a corpus-wide destructive reclassification"
+}

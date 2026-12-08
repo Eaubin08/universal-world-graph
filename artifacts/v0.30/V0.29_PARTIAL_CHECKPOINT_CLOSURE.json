@@ -1,0 +1,30 @@
+{
+  "record_type": "administrative_partial_checkpoint_closure",
+  "version": "V0.29",
+  "closed_at": "2026-12-08T10:16:53.320288+00:00",
+  "status": "CLOSED_AS_PARTIAL_CONSTRUCTION_CHECKPOINT",
+  "completion_claim": false,
+  "remaining_lots": "A-R responsibilities remain open for continuation in V0.30",
+  "candidate_path": "artifacts/v0.30/uwg_v030_candidate.sqlite3",
+  "v0_29_candidate_preserved_at": "artifacts/v0.29/uwg_v029_candidate.sqlite3",
+  "preserved_baseline_metrics": {
+    "nodes": 137781,
+    "relations": 93459,
+    "concepts": 7287,
+    "entities": 11062,
+    "knowledge": 1061,
+    "assertions": 5048,
+    "semantic_propositions": 3798,
+    "methods": 478,
+    "summaries": 135,
+    "world_events": 58,
+    "world_periods": 255,
+    "trees": 34,
+    "tests_reported_passed": 233,
+    "test_source": "artifacts/v0.29/pytest-final.xml",
+    "integrity_at_last_consolidation": "ok"
+  },
+  "source_v029_metrics_report": "artifacts/v0.29/reports/SCIENTIFIC_AND_HISTORICAL_CONSTRUCTION_V0.29.json",
+  "freeze": "HOLD",
+  "release": "HOLD"
+}

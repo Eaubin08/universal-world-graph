@@ -1,0 +1,14 @@
+{
+  "status": "CANDIDATE_COPIED_NON_DESTRUCTIVELY",
+  "source": "artifacts\\v0.21\\uwg_v021_candidate.sqlite3",
+  "source_sha256": "2ca48f9d17cd2f47300849a2c92bf152754c0d5bc801369134c6be4e61958734",
+  "candidate": "artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+  "source_mutated": false,
+  "source_integrity_preserved": true,
+  "candidate_integrity": "ok",
+  "counts": {
+    "nodes": 24470,
+    "edges": 15768
+  },
+  "runtime_policy": "one SQLite graph per candidate runtime"
+}

@@ -1,0 +1,27 @@
+{
+  "version": "V0.33",
+  "archive": "UWG_V0.33_REPORTS_METRICS.zip",
+  "member_count": 16,
+  "members": [
+    "artifacts/v0.33/pytest-final.xml",
+    "artifacts/v0.33/UWG_FUNCTIONAL_EXPANSION_QUEUE_V0.33.json",
+    "artifacts/v0.33/UWG_V0.33_CANDIDATE_EXECUTION_RECEIPTS.json",
+    "artifacts/v0.33/UWG_V0.33_CAPABILITY_DELTA.json",
+    "artifacts/v0.33/UWG_V0.33_CAPABILITY_REGISTRY.json",
+    "artifacts/v0.33/UWG_V0.33_DEPENDENCIES_AND_INTERFACE_STATUS.json",
+    "artifacts/v0.33/UWG_V0.33_EXECUTION_RECEIPTS.json",
+    "artifacts/v0.33/UWG_V0.33_FINAL_METRICS.json",
+    "artifacts/v0.33/UWG_V0.33_FUNCTIONAL_CONVERGENCE.json",
+    "artifacts/v0.33/UWG_V0.33_FUNCTIONAL_EXPANSION_QUEUE.json",
+    "artifacts/v0.33/UWG_V0.33_IMPLEMENTATION_REPORT.md",
+    "artifacts/v0.33/UWG_V0.33_KNOWLEDGE_AND_REPRESENTATION_METRICS.json",
+    "artifacts/v0.33/UWG_V0.33_NEXT_BUILD.md",
+    "artifacts/v0.33/UWG_V0.33_TRANSVERSAL_SCENARIOS.json",
+    "artifacts/v0.33/V0.33_OPENING_MANIFEST.json",
+    "artifacts/v0.33/V0.33_RUNTIME_IMPLEMENTATION.py"
+  ],
+  "size_bytes": 116728,
+  "sha256": "2bba49b2907f9e8e8b0ea634d49d0c031a6e249c08eab2f4143c4dd64a86ff3d",
+  "zip_test": "PASS",
+  "generated_at": "2026-12-08T15:07:24.451418+00:00"
+}

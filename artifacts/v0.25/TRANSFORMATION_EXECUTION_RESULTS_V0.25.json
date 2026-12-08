@@ -1,0 +1,183 @@
+{
+  "executed": [
+    {
+      "id": "a388445a-064c-5614-8492-dca206fcb3c7",
+      "record_type": "structure_transformation",
+      "source_structure_id": "c42b3395-f0c2-564a-830b-570d24311906",
+      "mapping": {
+        "3bab6933-b40b-54f7-8b38-c65dbe49e2c7": "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+        "452cb262-f60f-585a-85a4-fe6ee3eeaf0a": "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+        "4569b9f8-ac7c-5474-ad04-4faea22e24a2": "4569b9f8-ac7c-5474-ad04-4faea22e24a2",
+        "4a0621d6-0bf8-5b62-a460-1c5733a9885e": "4a0621d6-0bf8-5b62-a460-1c5733a9885e",
+        "4f2c0e23-83d2-50e8-95d4-6964a7ab2296": "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+        "5606ec8f-0d23-512b-9713-ad4f41a5db4b": "5606ec8f-0d23-512b-9713-ad4f41a5db4b",
+        "5b5bb23c-12e3-5498-b2d5-b14073775cd9": "5b5bb23c-12e3-5498-b2d5-b14073775cd9",
+        "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf": "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+        "7da6e050-aa4a-5da2-9957-40ae5c90498c": "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+        "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c": "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+        "8fe52f2f-17c3-59af-a997-81eafbc5f798": "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+        "966d1a3e-a045-5e53-bf80-cdac4bc18d71": "966d1a3e-a045-5e53-bf80-cdac4bc18d71",
+        "a690c7a6-cb90-5da4-b3a7-6c68b551c086": "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+        "bcf170eb-800c-54de-96c4-ff5b21e2bd5b": "bcf170eb-800c-54de-96c4-ff5b21e2bd5b",
+        "bd4f12de-3e8e-5851-9f37-4585b3035c38": "bd4f12de-3e8e-5851-9f37-4585b3035c38",
+        "c3b4da7c-10c4-553a-b2f7-78529bb8be63": "c3b4da7c-10c4-553a-b2f7-78529bb8be63",
+        "c7c06102-19c3-5518-a462-ffce4e7eac2f": "c7c06102-19c3-5518-a462-ffce4e7eac2f",
+        "cb76917d-3bf3-5219-8b54-dfac3e12320c": "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+        "d35b127d-79ff-5010-bd15-3db0cc95ffa0": "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+        "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30": "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30",
+        "e1f472f0-7384-5c6a-855d-0dc62497a33c": "e1f472f0-7384-5c6a-855d-0dc62497a33c",
+        "e81515f0-71c5-54fa-a9cb-91d3abf80b3e": "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+        "ee2ebcde-951e-59fe-b397-dc04618a14c7": "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+        "f1aad6ad-d323-54e5-89cb-3902246f0bd1": "f1aad6ad-d323-54e5-89cb-3902246f0bd1"
+      },
+      "source_edges": [
+        [
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a",
+          "tropical_table",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f"
+        ],
+        [
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "through",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63"
+        ],
+        [
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "=",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b"
+        ],
+        [
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "individual_abundant",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b"
+        ],
+        [
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "trophic",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9"
+        ],
+        [
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "notably",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30"
+        ],
+        [
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "is_a",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71"
+        ],
+        [
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "is_a",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e"
+        ],
+        [
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "have",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c"
+        ],
+        [
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "like",
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7"
+        ],
+        [
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "marine",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38"
+        ],
+        [
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+          "ranged",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2"
+        ]
+      ],
+      "transformed_edges": [
+        [
+          "3bab6933-b40b-54f7-8b38-c65dbe49e2c7",
+          "tropical_table",
+          "c7c06102-19c3-5518-a462-ffce4e7eac2f"
+        ],
+        [
+          "4f2c0e23-83d2-50e8-95d4-6964a7ab2296",
+          "through",
+          "c3b4da7c-10c4-553a-b2f7-78529bb8be63"
+        ],
+        [
+          "7c3aac68-7abb-5cb0-a2bb-4691e32fadaf",
+          "=",
+          "bcf170eb-800c-54de-96c4-ff5b21e2bd5b"
+        ],
+        [
+          "7da6e050-aa4a-5da2-9957-40ae5c90498c",
+          "individual_abundant",
+          "5606ec8f-0d23-512b-9713-ad4f41a5db4b"
+        ],
+        [
+          "7eaa91e7-0e80-56c9-8d7e-ae85ae2ec79c",
+          "trophic",
+          "5b5bb23c-12e3-5498-b2d5-b14073775cd9"
+        ],
+        [
+          "8fe52f2f-17c3-59af-a997-81eafbc5f798",
+          "notably",
+          "d4e4e1f1-78f6-5c04-a40a-31cf1b09ad30"
+        ],
+        [
+          "a690c7a6-cb90-5da4-b3a7-6c68b551c086",
+          "is_a",
+          "966d1a3e-a045-5e53-bf80-cdac4bc18d71"
+        ],
+        [
+          "cb76917d-3bf3-5219-8b54-dfac3e12320c",
+          "is_a",
+          "4a0621d6-0bf8-5b62-a460-1c5733a9885e"
+        ],
+        [
+          "d35b127d-79ff-5010-bd15-3db0cc95ffa0",
+          "have",
+          "e1f472f0-7384-5c6a-855d-0dc62497a33c"
+        ],
+        [
+          "e81515f0-71c5-54fa-a9cb-91d3abf80b3e",
+          "like",
+          "452cb262-f60f-585a-85a4-fe6ee3eeaf0a"
+        ],
+        [
+          "ee2ebcde-951e-59fe-b397-dc04618a14c7",
+          "marine",
+          "bd4f12de-3e8e-5851-9f37-4585b3035c38"
+        ],
+        [
+          "f1aad6ad-d323-54e5-89cb-3902246f0bd1",
+          "ranged",
+          "4569b9f8-ac7c-5474-ad04-4faea22e24a2"
+        ]
+      ],
+      "invariants_checked": [
+        "vertex_count",
+        "edge_count",
+        "bijection",
+        "directed_degree_multiset",
+        "edge_predicate_multiset",
+        "node_component_class_multiset",
+        "weak_component_count"
+      ],
+      "invariants_preserved": true,
+      "transformation": "explicit vertex relabeling",
+      "reversible": true,
+      "conditions": [
+        "explicit graph relabeling; source predicates and candidate status retained"
+      ],
+      "provenance_ids": [
+        "8ff497a0-b929-5290-9716-75c90341b245"
+      ],
+      "epistemic_status": "computed_structure_transform",
+      "information_loss": [],
+      "scientific_applicability": "not_established"
+    }
+  ],
+  "tested": true,
+  "status": "VERIFIED_IN_SCOPE",
+  "scope": "explicit vertex relabeling; graph properties only; no scientific transformation"
+}

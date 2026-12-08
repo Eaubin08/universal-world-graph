@@ -1,0 +1,8 @@
+{
+  "status": "PARTIAL",
+  "previously_implemented_operation": "exploration.acquire_for_gap",
+  "automatic_acquisition_authority": "request-local opt-in required",
+  "substantive_acquisitions_triggered_by_this_report_build": 0,
+  "gap_resolution_claim": "not measured by bibliographic retrieval alone",
+  "reason": "This pass built adapters and consolidation; no new external content acquisition was authorized in this generated evaluation."
+}

@@ -1,0 +1,92 @@
+﻿[
+    {
+        "url":  "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+        "final_url":  "https://www.usgs.gov/water-science-school/water-cycle",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\usgs-water-cycle.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  146921,
+        "sha256":  "2718a314a76fceb80cd3399f07540068c614bd33b1ad66f02d55f33f30b0b7b1",
+        "host":  "www.usgs.gov"
+    },
+    {
+        "url":  "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+        "final_url":  "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nasa-water-cycle.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  367601,
+        "sha256":  "5a23377fa41d3b1b883f8582f1807a2c5f0bae4a1ef3e7cee56ae405b0a9ec2d",
+        "host":  "science.nasa.gov"
+    },
+    {
+        "url":  "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "final_url":  "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nist-si-units.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  121596,
+        "sha256":  "139030a60865aee5890d5922154cb114bbac09a67ce383da3b37d0cc504d98c7",
+        "host":  "www.nist.gov"
+    },
+    {
+        "url":  "https://www.nist.gov/pml/special-publication-330",
+        "final_url":  "https://www.nist.gov/pml/special-publication-330",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\nist-sp330.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  88572,
+        "sha256":  "4d5d9d79c78737d79dd5e4747c4984ed6d7e7b3e20d78401f595d34da3179e0d",
+        "host":  "www.nist.gov"
+    },
+    {
+        "url":  "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+        "final_url":  "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\sympy-calculus.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  131851,
+        "sha256":  "694402d82c1aa082fc3302fdab4dc76757a90041d93311a730b29c79c8486e91",
+        "host":  "docs.sympy.org"
+    },
+    {
+        "url":  "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "final_url":  "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\numpy-intro.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  184370,
+        "sha256":  "de15999620ddf1922988bfc13bfe6785af25a6ad91c50dacc5af8fc292c68edb",
+        "host":  "numpy.org"
+    },
+    {
+        "url":  "https://docs.python.org/3/tutorial/datastructures.html",
+        "final_url":  "https://docs.python.org/3/tutorial/datastructures.html",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\python-data-structures.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  111116,
+        "sha256":  "f6365fed9a7623e2ac299e59f9bdb36b4f9cbd4b9b5d8ac7238bee615bd5b912",
+        "host":  "docs.python.org"
+    },
+    {
+        "url":  "https://docs.python.org/3/library/graphlib.html",
+        "final_url":  "https://docs.python.org/3/library/graphlib.html",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\python-graphlib.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  40989,
+        "sha256":  "8ca99dcc6176735aa1629f7f2d94e69dd174c30d6b5dc7fb22199050d7d0f3fa",
+        "host":  "docs.python.org"
+    },
+    {
+        "url":  "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+        "final_url":  "https://journals.plos.org/ecosystems/article?id=10.1371/journal.pesy.0000017",
+        "path":  "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\acquisition_work\\plos-ecosystem-licensing.html",
+        "status":  "STAGED",
+        "http_status":  200,
+        "bytes":  121645,
+        "sha256":  "a248e7b16d7d20e230a4e6b81d2f6d3a28eac6127d0d7d0cc5e0a6946366272d",
+        "host":  "journals.plos.org"
+    }
+]

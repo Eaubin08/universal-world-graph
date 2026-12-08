@@ -1,0 +1,74 @@
+{
+  "campaign_id": "uwg-v025-foodweb-structures-20261203",
+  "status": "COMPLETED_IN_SCOPE",
+  "job_count": 2,
+  "status_counts": {
+    "COMPLETED_IN_SCOPE": 2
+  },
+  "sources": [
+    {
+      "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+      "title": "Architecture of marine food webs: To be or not be a ‘small-world’ | PLOS One",
+      "uri": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198217",
+      "proposition_candidates_with_two_concept_arguments": 60,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    {
+      "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+      "title": "Who Eats Whom? A global food web derived from citizen science | PLOS Biology",
+      "uri": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003988",
+      "proposition_candidates_with_two_concept_arguments": 60,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    {
+      "source_id": "97c5eb62-daf6-5d1b-b5cf-a69385a70c2d",
+      "title": "SI Units | NIST Lock",
+      "uri": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "proposition_candidates_with_two_concept_arguments": 39,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    },
+    {
+      "source_id": "4360bf02-507d-5905-81c4-e0e0667fd849",
+      "title": "Calculus - SymPy 1.14.0 documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+      "uri": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+      "proposition_candidates_with_two_concept_arguments": 20,
+      "selected_for_structure": 12,
+      "provenance_preserved": true
+    }
+  ],
+  "reconciliation": {
+    "campaign_id": "uwg-v025-foodweb-structures-20261203",
+    "status": "COMPLETED_IN_SCOPE",
+    "reconciled": [
+      {
+        "job_id": "99736577-127f-54e8-89b0-580f417b7d82",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "8ff497a0-b929-5290-9716-75c90341b245",
+        "summary_count": 2,
+        "proposition_count": 70,
+        "assertion_count": 78,
+        "knowledge_record_count": 87,
+        "characters_processed": 45395
+      },
+      {
+        "job_id": "f23ed7c9-4630-5a6b-b112-fd790db97bcb",
+        "status": "COMPLETED_IN_SCOPE",
+        "source_id": "6f4eab6b-da9d-5be8-b13e-0ddbf2b9740e",
+        "summary_count": 2,
+        "proposition_count": 67,
+        "assertion_count": 68,
+        "knowledge_record_count": 34,
+        "characters_processed": 14484
+      }
+    ],
+    "status_counts": {
+      "COMPLETED_IN_SCOPE": 2
+    }
+  },
+  "characters_understood": 59879,
+  "source_body_persisted": false,
+  "scientific_validity": "not independently established"
+}

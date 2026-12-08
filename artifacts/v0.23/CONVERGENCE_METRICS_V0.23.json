@@ -1,0 +1,32 @@
+{
+  "capabilities_registered": 135,
+  "method_operations_registered": 26,
+  "method_operations_exercised": {
+    "problem.classify": 183,
+    "problem.decompose": 183,
+    "memory.context_expand": 93,
+    "experience.retrieve": 183,
+    "experience.compare": 183,
+    "semantics.compose_propositions": 78,
+    "problem.verify": 183,
+    "memory.multidimensional_context": 39,
+    "memory.group_occurrences": 78,
+    "semantics.reconstruct_from_memory": 78,
+    "memory.symbolic_context": 44,
+    "language.reconstruct_arguments": 27,
+    "memory.retrieve_for_problem": 7
+  },
+  "outputs_consumed": [
+    "problem_context->problem_decomposition",
+    "problem_decomposition->context_expansion",
+    "memory_context->identity_groups",
+    "experience_context->experience_comparison",
+    "memory+groups+experience->reconstruction",
+    "reconstruction->verification"
+  ],
+  "capabilities_not_demonstrated": [
+    "scientific truth evaluation",
+    "held-out cognitive experience reuse",
+    "new multi-domain corpus acquisition"
+  ]
+}

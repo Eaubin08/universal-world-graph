@@ -1,0 +1,11 @@
+{
+  "break_even_calculable": false,
+  "reason": "The first acquisition/comprehension and post-restart summary retrieval are not equivalent tasks; no comparable reconstruction baseline was measured.",
+  "timings": {
+    "acquisition_seconds": 0.804,
+    "comprehension_seconds": 26.55,
+    "first_run_total_seconds": 32.926,
+    "reuse_after_restart_seconds": 0.009
+  },
+  "quality_comparison": "not comparable; withheld"
+}

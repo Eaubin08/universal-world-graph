@@ -1,0 +1,9 @@
+{
+  "structures_observed": 27,
+  "observed_examples": 77,
+  "generalized_structures": 0,
+  "unseen_structure_generalization_demonstrated": false,
+  "memory_activation_events": 23,
+  "structure_observation_events": 126,
+  "limitation": "Parser productions remain finite; persisted structures are retrieved candidates, not learned grammar rules."
+}

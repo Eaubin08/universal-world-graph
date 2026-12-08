@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C01",
+    "path": "F01→F02→F03/F04→F05→F06→F07→F17",
+    "status": "PARTIAL_EXECUTED",
+    "evidence": "Permitted persisted source and linked record converted; no new source fetch."
+  },
+  {
+    "id": "C02",
+    "path": "F03→F05→F13→F14→F01",
+    "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+    "evidence": "Summary retrieval and method/path/source operations remain available; this chain was not exercised end-to-end."
+  },
+  {
+    "id": "C03",
+    "path": "F04→F05→F07→F12→F15",
+    "status": "PARTIAL_EXECUTED",
+    "evidence": "Available graph records passed through chain; absent visual identity remains UNKNOWN; no semantic links inferred."
+  },
+  {
+    "id": "C04",
+    "path": "F05→F06→F07→F08→F09/F10",
+    "status": "EXECUTED_PARTIAL",
+    "evidence": "Same source snapshot converted to three forms, reconstructed exactly, then compared; semantic equivalence remains UNKNOWN."
+  },
+  {
+    "id": "C05",
+    "path": "F11→F12→F05→F06→F10",
+    "status": "PARTIAL_EXECUTED",
+    "evidence": "Persisted historical record projected to temporal form; unknown time roles retained, territorial/conceptual association not claimed."
+  },
+  {
+    "id": "C06",
+    "path": "F03→F05→F07→F15→F16→F17",
+    "status": "PARTIAL_EXECUTED",
+    "evidence": "Model readiness inspected; no scientific validity or experiment is asserted."
+  },
+  {
+    "id": "C07",
+    "path": "F01/F04→F07→F15→F16→F17",
+    "status": "PARTIAL_EXECUTED",
+    "evidence": "Calculation/observation confrontation capability invoked; result status and missing dimensional/time alignment retained."
+  },
+  {
+    "id": "C08",
+    "path": "F05/F07→F14→F01→F03→F17",
+    "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+    "evidence": "Source/path capabilities are preserved; need-to-acquisition cycle not exercised end-to-end."
+  },
+  {
+    "id": "C09",
+    "path": "F13→F15/F08/F06→F16→F17",
+    "status": "EXISTING_COMPONENTS_NOT_COMPOSED",
+    "evidence": "Method execution/compatibility primitives remain registered; transfer execution not exercised in this pass."
+  },
+  {
+    "id": "C10",
+    "path": "F17→F05/F06/F07→F18",
+    "status": "EXECUTED_PARTIAL",
+    "evidence": "Persisted representation recovered exactly after RuntimeEngine restart without a new acquisition."
+  },
+  {
+    "id": "C11",
+    "path": "F16→F05→F06→F07→F08→F17",
+    "status": "EXECUTED_PARTIAL",
+    "evidence": "Bounded candidate impact map persisted; no linked record was automatically revised."
+  },
+  {
+    "id": "C12",
+    "path": "F01 à F18 selon besoin",
+    "status": "RUNTIME_AVAILABLE_NOT_FULLY_COMPOSED",
+    "evidence": "One runtime and shared store retained; dynamic composition remains available through existing method.compose, not a new engine."
+  }
+]

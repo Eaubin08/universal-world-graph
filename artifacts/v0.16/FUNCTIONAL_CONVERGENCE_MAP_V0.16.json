@@ -1,0 +1,22 @@
+{
+  "runtime": "single RuntimeEngine and SQLite GraphStore",
+  "capabilities": [
+    "semantics.interpret_with_memory",
+    "language.observe_structure",
+    "language.learn_structure",
+    "knowledge.compose",
+    "knowledge.transform",
+    "memory.construct_pointcloud",
+    "method.execute_native"
+  ],
+  "traces": [
+    "knowledge.composed",
+    "language.structure_observed",
+    "method.native_operation_executed",
+    "semantics.memory_activated"
+  ],
+  "uninstrumented": [
+    "generic capability-call telemetry",
+    "all historical capabilities from V0.1-V0.15"
+  ]
+}
