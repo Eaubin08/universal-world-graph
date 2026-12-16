@@ -1,0 +1,105 @@
+{
+  "version": "V0.61",
+  "execution_agent": "AGY",
+  "generated_at": "2026-12-09T17:40:10.751332+00:00",
+  "baseline_contracts": 2539,
+  "contracts_total": 2563,
+  "contracts_v061": 24,
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "baseline_nodes": 172282,
+  "current_nodes": 172326,
+  "baseline_relations": 142352,
+  "current_relations": 142404,
+  "metrics": {
+    "historical_objects_exploited": 1500,
+    "cumulative_historical_distinct_ids": 4800,
+    "historical_relations_reactivated": 1500,
+    "concepts_deepened": 8,
+    "crystallizations_reused": 10,
+    "conceptual_networks_built": 1,
+    "phenomena_reconstructed": 8,
+    "mechanisms_explicated": 2,
+    "mechanisms_composed": 1,
+    "interdependent_phenomena_links": 5,
+    "new_relations": 52,
+    "meta_relations_built": 1,
+    "set_to_set_relations": 1,
+    "paths_composed": 1,
+    "path_convergences": 1,
+    "method_convergences": 5,
+    "transformations_executed": 9,
+    "invariants_verified": 1,
+    "new_derived_knowledge": 1,
+    "scientific_results_calculated": 1,
+    "representations_connected": 9,
+    "conflicts_qualified": 400,
+    "useful_reactivations": 4,
+    "propagation_results": 4,
+    "new_business_contracts_v061": 24,
+    "deepened_historical_operations": 12,
+    "canonical_node_growth": 44,
+    "canonical_relation_growth": 52,
+    "v061_disk_bytes": 507,
+    "full_copies_avoided": 1
+  },
+  "concrete_examples": [
+    {
+      "epistemic_category": "established_real_data_and_network",
+      "knowledge_names": [
+        "them",
+        "Spring water"
+      ],
+      "input_ids": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476"
+      ],
+      "operator": "network.conceptual_deep.build_v061",
+      "output_network_id": "c2cec68d-3f76-5cc8-97e1-89a28368f25e",
+      "reused_in": "relations.set_to_set.build_v061"
+    },
+    {
+      "epistemic_category": "reused_v060_crystallizations",
+      "crystals_found": 10,
+      "operator": "crystallization.v060_retrieve_connect.run_v061",
+      "connections_built": 1
+    },
+    {
+      "epistemic_category": "calculated_result_law_grounded",
+      "law_name": "Reynolds Number (Fluid Inertia vs Viscosity)",
+      "law_formula": "Re = (rho * U * L) / mu",
+      "premises": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476"
+      ],
+      "output_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "result_value": 74715.5689,
+      "unit": "dimensionless",
+      "empirical_validation_claimed": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "single_canonical_registry": true,
+      "canonical_db_present": true,
+      "no_v061_sqlite_copy": true,
+      "no_artificial_quota": true,
+      "kx108_authority_untouched": true
+    },
+    "total_contracts": 2563
+  },
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "finalized_at": "2026-12-09T17:47:42.644011+00:00",
+  "pytest": {
+    "tests": 389,
+    "passed": 388,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "disk_free_bytes": 123770601472,
+  "disk_free_gb": 123.771,
+  "status": "IMPLEMENTED",
+  "test_status": "TESTED_PASS"
+}

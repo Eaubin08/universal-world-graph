@@ -1,0 +1,55 @@
+{
+  "v73_ext": {
+    "executed": true,
+    "retrieved_v073_count": 3,
+    "helmholtz_wavelength_m": 2.221441,
+    "barometric_recovered_altitude_m": 5500.0,
+    "pipe_head_loss_m": 10.9768,
+    "derived_ids": [
+      "bee61c51-38b2-53e7-9440-ee958f59827d"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "d15": {
+    "transform_id": "85cb7612-5932-520f-8678-29263261a363",
+    "dimensions_applied": 5,
+    "invariants": [
+      "unit_consistency",
+      "provenance_integrity"
+    ],
+    "losses": [
+      "local_detail_on_macro"
+    ],
+    "metadata_only_rejected": true
+  },
+  "bio": {
+    "retrieved_upstream": true,
+    "mechanisms_deepened": 6,
+    "levels_connected": 4,
+    "analogy_is_cognitive_proof": false
+  },
+  "repc": {
+    "connected_count": 15,
+    "global_local_bridged": true,
+    "invented_coords_weights": false,
+    "obsidia_reconstructed": false
+  },
+  "hist": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "writing_systems": [
+      "cuneiform",
+      "hieroglyphs",
+      "chinese_writing",
+      "alphabets"
+    ],
+    "succession_is_causality": false
+  },
+  "obs": {
+    "bridges_built": 6,
+    "open_problem_solved": false,
+    "external_repos_modified": false,
+    "analogy_is_proof": false
+  }
+}

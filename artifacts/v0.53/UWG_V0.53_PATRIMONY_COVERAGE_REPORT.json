@@ -1,0 +1,31 @@
+{
+  "version": "0.53",
+  "generated_at": "2026-12-09T12:39:41.831242+00:00",
+  "coverage_measure": {
+    "total_nodes": 166512,
+    "swept_total": 25000,
+    "exploited_total": 5248,
+    "enriched_total": 4,
+    "coverage_pct": 15.01
+  },
+  "comprehensive_metrics": {
+    "metrics": {
+      "objects_swept": 25000,
+      "intellectual_objects_exploited": 5248,
+      "objects_effectively_enriched": 4,
+      "relations_reactivated": 0,
+      "new_substantial_relations": 0,
+      "total_relations": 125604,
+      "meta_relations_built": 1,
+      "compositions_and_reuse_events": 0,
+      "complete_paths": 332,
+      "derived_knowledge_objects": 1445,
+      "contradictions_identified": 0,
+      "cumulative_patrimony_coverage_ratio": 0.1501,
+      "external_acquisitions_needed": 0,
+      "new_business_contracts_v053": 60
+    },
+    "coverage_ratio": 0.1501,
+    "status": "BUSINESS_RESULT_COMPLETE"
+  }
+}

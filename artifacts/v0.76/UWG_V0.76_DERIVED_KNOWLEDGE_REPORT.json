@@ -1,0 +1,18 @@
+{
+  "coupled_multidisciplinary_science": {
+    "status": "OK",
+    "persisted_scientific_nodes_found": 4,
+    "persisted_node_ids": [
+      "afcb6bb3-e172-5194-aefc-43f4174de82d",
+      "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+      "bee61c51-38b2-53e7-9440-ee958f59827d",
+      "81ff301d-0f40-599f-bdda-ea39cb994bd7"
+    ],
+    "reused_wavenumber_rad_m": 2.828428,
+    "reused_pressure_pa": 100002.300599,
+    "derived_wavelength_m": 2.221441,
+    "derived_isentropic_sound_speed_ms": 338.065591,
+    "derived_coupled_frequency_hz": 152.183031,
+    "empirical_validation_claimed": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "0.62",
+  "first_historical_complete": {
+    "exploited_count": 849,
+    "next_node_offset": 5649,
+    "edge_reactivated_count": 849,
+    "next_edge_offset": 5549,
+    "first_coverage_completed": true
+  },
+  "conflicts_complete": {
+    "qualified_count": 332,
+    "next_offset": 1532,
+    "total_pool": 1532,
+    "by_category": {
+      "complementarity": 332
+    },
+    "links_built": 40,
+    "auto_merged": false
+  },
+  "universal_campaign_open": {
+    "queue_id": "96ebd49a-595e-5fe5-a750-c26b88d92e49",
+    "strata_counts": {
+      "concepts": 100,
+      "phenomena": 100,
+      "methods": 100,
+      "knowledge": 100,
+      "paths": 100,
+      "representations": 100,
+      "world_events": 79,
+      "world_periods": 100
+    },
+    "total_queued": 779,
+    "campaign_opened": true
+  }
+}

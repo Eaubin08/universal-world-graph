@@ -1,0 +1,57 @@
+{
+  "version": "0.57",
+  "all_forms_audit": {
+    "total_nodes": 172170,
+    "total_edges": 142252,
+    "kind_counts": {
+      "linguistic_frame": 36199,
+      "evidence": 27321,
+      "memory_payload_reference_v027": 25817,
+      "LearnedLinguisticStructure": 15726,
+      "entity": 14036,
+      "concept": 10513,
+      "assertion": 8110,
+      "memory_payload_canonical_v027": 6015,
+      "semantic_proposition": 5442,
+      "semantic_knowledge_candidate": 3275,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "cognitive_method_step_execution": 2124,
+      "knowledge": 1423,
+      "independence_assessment": 1025,
+      "dynamic_path_candidate": 977,
+      "observation": 754,
+      "origin": 699,
+      "method": 603,
+      "mathematical_expression": 464,
+      "method_trajectory": 392,
+      "cognitive_method_experience": 385,
+      "method_composition_execution": 385,
+      "path": 375,
+      "dynamic_method_composition": 374,
+      "world_period": 365,
+      "provenance": 354,
+      "knowledge_gap": 310,
+      "SymbolInterpretation": 264,
+      "SymbolRecord": 261
+    },
+    "representations_present": [
+      "FractalStructure",
+      "ARSRepresentation",
+      "ARDState",
+      "MemoryRepresentation",
+      "ContinuumContext",
+      "SymbolRecord",
+      "PointCloudRecord",
+      "taxonomy_tree"
+    ]
+  },
+  "four_forms_34trees": {
+    "trees_present": 34,
+    "four_forms_bridged": true
+  },
+  "repr_connect": {
+    "representations_found": 461,
+    "connections_built": 1
+  }
+}

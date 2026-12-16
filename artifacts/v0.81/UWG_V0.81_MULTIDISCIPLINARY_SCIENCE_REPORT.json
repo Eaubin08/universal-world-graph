@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "electrochemistry": {
+    "reused_v080_delta_g_j_mol": -30890.025,
+    "n_electrons": 2.0,
+    "e_cell_volts": 0.160076
+  },
+  "hydraulics": {
+    "head_loss_m": 10.9768,
+    "specific_energy_loss_j_kg": 107.6456
+  },
+  "spectral_graph_p4": {
+    "fiedler_algebraic_connectivity": 0.585786,
+    "spectral_radius": 3.414214
+  },
+  "repeated_152_vs_154_hz": false,
+  "empirical_validation_claimed": false
+}

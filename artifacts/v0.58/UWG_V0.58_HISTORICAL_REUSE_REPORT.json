@@ -1,0 +1,86 @@
+{
+  "version": "0.58",
+  "historical_mobilize": {
+    "mobilized_count": 200,
+    "sample_ids": [
+      "000045a1-ddb0-5ba0-b1ca-1b1372e599f1",
+      "00059877-d361-5518-b2ff-e4b361d2c799",
+      "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "0008502b-3684-5790-bcf6-dbe4068eb5fb",
+      "0008d41d-1049-5364-bd13-3c3fc0726e31",
+      "0008f97b-d745-5388-852e-106d72de0554",
+      "000b5eec-462b-5756-a80c-f70475246f96",
+      "000f07b2-776a-542f-85ac-009e08523759",
+      "00133093-26bc-5c82-a87d-14de7649a6c8",
+      "0015d95f-4c92-584c-b424-b13b600b8a1f",
+      "001c7b77-4565-50d5-9020-d00bde7e6f2a",
+      "0023e961-9b50-5c5d-a27c-0242fe650a6d",
+      "0028618c-1440-57d1-96ea-5f257b39f03a",
+      "0029054f-a823-52ca-9c47-25ad00e311a6",
+      "002baa0e-bc3b-5253-8fb6-327365ebc5cf",
+      "002c44a7-3404-5d2c-9841-29b431f9657c",
+      "002c73e9-5d8f-58a7-8bf1-5e34b5024bef",
+      "002d3d3e-1f3a-5f4d-b1c2-feae70f97729",
+      "002e858c-f423-5c6c-ac3a-898eb5ef2f3d",
+      "00312ff2-bd57-5a57-a171-0b38bc4b977b",
+      "0036d8f5-f19a-5ccc-9f4f-d237a3a7be13",
+      "00439fae-a3b8-5aa4-a20e-fd8b56a79f9d",
+      "004c498b-483e-5868-8f98-8c4ea5174832",
+      "004d5faa-f3bc-5f7a-9507-75a72606a04b",
+      "005b69ab-7d4c-5973-b287-e4db337551fb"
+    ],
+    "kinds_seen": [
+      "concept",
+      "knowledge",
+      "method",
+      "phenomenon"
+    ],
+    "counted_as_new_discovery": false
+  },
+  "historical_edges_reactivate": {
+    "reactivated_count": 200,
+    "predicates_seen": [
+      "ATTACK",
+      "BACK",
+      "COMPOSED_FROM_PROPOSITION",
+      "CONDITIONED_BY",
+      "HAS_EXPLORATION_OUTCOME",
+      "HAS_HISTORICAL_ASSERTION",
+      "HAS_SOURCE_ASSERTION",
+      "INCLUDE",
+      "IS_A",
+      "MODEL_USES_PROPOSITION",
+      "NATIVE_MEMORY_REFERENCES",
+      "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+      "PASS_THROUGH",
+      "RELATED_WORLD_RECORD",
+      "REPRESENTS_SOURCE_PROPOSITION",
+      "SHARES_CONCEPT",
+      "SOURCE_FOR",
+      "SOURCE_HAS_DONOR_ANALYSIS_FRAME",
+      "SOURCE_HAS_PARSED_CLAUSE",
+      "SOURCE_INTERPRETS_AS",
+      "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE",
+      "SUMMARY_REFERENCES_PROPOSITION"
+    ]
+  },
+  "differential_7_exploit": {
+    "found_count": 7,
+    "exploited_ids": [
+      "7fd316b8-4d4c-5070-a196-062ce961f11e",
+      "3947bdc9-96a7-5b3c-a604-1f14d40da851",
+      "c469de98-e71e-5742-9001-098344a44f40",
+      "5ea2fce9-f60e-593a-b10e-fdc6a2bfc1c7",
+      "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+      "c0043ab1-dfc2-519a-9587-ecc0de479feb",
+      "77b3fc38-c466-5c37-9fc0-49712de35adf"
+    ]
+  },
+  "conflicts_classified": {
+    "qualified_count": 100,
+    "by_category": {
+      "complementarity": 100
+    },
+    "auto_merged": false
+  }
+}

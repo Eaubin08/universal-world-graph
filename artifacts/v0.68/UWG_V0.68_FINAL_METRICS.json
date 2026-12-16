@@ -1,0 +1,117 @@
+{
+  "version": "0.68",
+  "generated_at": "2026-12-09T20:01:44.122417+00:00",
+  "total_contracts": 2746,
+  "canonical_nodes": 176114,
+  "canonical_relations": 146254,
+  "metrics": {
+    "objects_scanned": 20000,
+    "objects_selected": 20000,
+    "objects_exploited": 2000,
+    "objects_transformed": 2000,
+    "knowledge_deepened": 2040,
+    "intellectual_relations_created": 2143,
+    "documentary_technical_relations": 0,
+    "candidate_relations": 1,
+    "meta_relations_created": 2,
+    "network_to_network_relations": 1,
+    "multi_angle_relations": 3,
+    "paths_built_and_reused": 3,
+    "transformations_executed": 2000,
+    "transform_of_transform_count": 1,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "methods_executed": 20,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "mechanisms_composed": 4,
+    "representations_connected": 12,
+    "derived_knowledge_created": 3,
+    "recursive_wave_results": 30,
+    "useful_reactivations": 30,
+    "method_transfers": 3,
+    "cumulative_distinct_ids_covered": 100000,
+    "disciplines_covered": 3,
+    "new_business_responsibilities": 23,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 2007,
+    "disk_free_gb": 114.179
+  },
+  "relation_breakdown": {
+    "by_predicate": {
+      "transformed_and_deepened_v068": 2000,
+      "shared_discipline_structural_complement_v068": 100,
+      "v067_relation_composed_v068": 40,
+      "asymptotic_scaling_parallel": 1,
+      "quadrature_vs_analytic_method": 1,
+      "transport_flux_structural_analogy": 1
+    },
+    "by_nature": {
+      "source_to_derived": 2000,
+      "preexisting_to_preexisting_intellectual": 101,
+      "higher_order_composition": 40,
+      "methodological": 1,
+      "interdisciplinary_candidate": 1
+    },
+    "by_epistemic_status": {
+      "derived": 2141,
+      "established": 1,
+      "candidate": 1
+    }
+  },
+  "named_examples": [
+    {
+      "name": "Kepler_Orbital_Period_1AU_V068",
+      "derived_id": "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+      "period_s": 31557718.872966,
+      "unit": "s",
+      "formula": "T = 2*pi*sqrt(a^3/(G*M))",
+      "limits": [
+        "two_body_newtonian_point_mass_approximation"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Michaelis_Menten_Kinetics_V068",
+      "derived_id": "f7c4daee-91e3-5362-b21a-b0900d72f0ee",
+      "rate": 8.0,
+      "unit": "mol/(L*s)",
+      "formula": "v = V_max*[S]/(K_m+[S])",
+      "limits": [
+        "quasi_steady_state_single_substrate_enzyme_kinetics"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Damped_Harmonic_Decrement_V068",
+      "derived_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+      "decrement": 0.631484,
+      "unit": "dimensionless",
+      "formula": "delta = 2*pi*zeta/sqrt(1-zeta^2)",
+      "limits": [
+        "linear_viscous_underdamped_single_dof_oscillator"
+      ],
+      "empirical_validation_claimed": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v068_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2746
+  },
+  "pytest": {
+    "tests": 416,
+    "passed": 415,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T20:09:16.333372+00:00"
+}

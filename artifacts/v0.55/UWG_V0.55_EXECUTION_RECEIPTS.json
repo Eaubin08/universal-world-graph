@@ -1,0 +1,436 @@
+{
+  "version": "0.55",
+  "started_at": "2026-12-09T13:48:31.008804+00:00",
+  "steps": {
+    "v54_loaded": {
+      "loaded": true,
+      "paths_extracted": 31,
+      "paths_composed": 20,
+      "derived_count": 3
+    },
+    "recursive_path_compose": {
+      "reused_inputs": 20,
+      "recursive_composed_count": 6,
+      "recursive_paths": [
+        {
+          "node_ids": [
+            "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+            "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+            "950b4b85-8349-4fc4-a4df-795706c24a91",
+            "a8194808-8f13-472c-8db9-0028155a242f",
+            "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "64757336-93ff-5969-9a10-7398feee05ff",
+            "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+            "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+            "df8660c2-a37e-59d0-ab14-76cca9105d76"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        },
+        {
+          "node_ids": [
+            "376af177-e082-49c5-b444-ab4b1a05c3b3",
+            "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+            "950b4b85-8349-4fc4-a4df-795706c24a91",
+            "a8194808-8f13-472c-8db9-0028155a242f",
+            "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "62e9e483-0af1-5cfb-93e2-bcb33bdef6c1",
+            "64757336-93ff-5969-9a10-7398feee05ff",
+            "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+            "df8660c2-a37e-59d0-ab14-76cca9105d76"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        },
+        {
+          "node_ids": [
+            "376af177-e082-49c5-b444-ab4b1a05c3b3",
+            "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+            "950b4b85-8349-4fc4-a4df-795706c24a91",
+            "a8194808-8f13-472c-8db9-0028155a242f",
+            "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "25220f2a-b0a4-5340-8485-8dbed80171de",
+            "64757336-93ff-5969-9a10-7398feee05ff",
+            "dca729e3-52d0-573a-875a-b14d938bee49",
+            "df8660c2-a37e-59d0-ab14-76cca9105d76"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        },
+        {
+          "node_ids": [
+            "376af177-e082-49c5-b444-ab4b1a05c3b3",
+            "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+            "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+            "a8194808-8f13-472c-8db9-0028155a242f",
+            "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "a90707ac-7ad6-5db3-adf9-83326741f46d",
+            "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+            "dca729e3-52d0-573a-875a-b14d938bee49",
+            "df8660c2-a37e-59d0-ab14-76cca9105d76"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        },
+        {
+          "node_ids": [
+            "376af177-e082-49c5-b444-ab4b1a05c3b3",
+            "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+            "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+            "950b4b85-8349-4fc4-a4df-795706c24a91",
+            "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "070b6b7b-495f-5447-995c-dd0529ea06c2",
+            "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+            "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+            "dca729e3-52d0-573a-875a-b14d938bee49"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        },
+        {
+          "node_ids": [
+            "376af177-e082-49c5-b444-ab4b1a05c3b3",
+            "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+            "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+            "950b4b85-8349-4fc4-a4df-795706c24a91",
+            "a8194808-8f13-472c-8db9-0028155a242f"
+          ],
+          "predicates": [
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK",
+            "INTERNAL_CANDIDATE_LINK"
+          ],
+          "conditions": [],
+          "provenances": [
+            "64757336-93ff-5969-9a10-7398feee05ff",
+            "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+            "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+            "dca729e3-52d0-573a-875a-b14d938bee49"
+          ],
+          "composition_rule": "v055_recursive_composed_chain",
+          "composition_depth": 2,
+          "epistemic_status": "derived"
+        }
+      ]
+    },
+    "multi_route_compare": {
+      "multi_route_targets": [
+        "950b4b85-8349-4fc4-a4df-795706c24a91",
+        "a8194808-8f13-472c-8db9-0028155a242f",
+        "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+      ],
+      "comparisons": [
+        {
+          "target": "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+          "route_count": 15,
+          "lengths": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "target": "a8194808-8f13-472c-8db9-0028155a242f",
+          "route_count": 7,
+          "lengths": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ]
+        },
+        {
+          "target": "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "route_count": 3,
+          "lengths": [
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "routes_count": 26
+    },
+    "bifurcations": {
+      "bifurcations": [
+        "a8194808-8f13-472c-8db9-0028155a242f",
+        "950b4b85-8349-4fc4-a4df-795706c24a91",
+        "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+        "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+        "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+        "376af177-e082-49c5-b444-ab4b1a05c3b3"
+      ],
+      "alternative_pairs": 19,
+      "open_paths_preserved": true
+    },
+    "meta_twelve_ops": {
+      "detected_relations": [
+        "conditional"
+      ],
+      "reciprocity_is_symmetry": false,
+      "transitivity_assumed": false,
+      "invented_relations_blocked": true
+    },
+    "derived_from_derived": {
+      "derived_id": "c469de98-e71e-5742-9001-098344a44f40",
+      "executed": true,
+      "premise_chain": [
+        "v054_numeric_exec",
+        "v054_geo_norm",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "result_payload": {
+        "method": "recursive_derived_mean",
+        "aggregated_numeric": 4.25,
+        "input_count": 4,
+        "conditions": [
+          "compatible_units"
+        ]
+      },
+      "epistemic_tier": "derived_knowledge",
+      "self_justification_blocked": true
+    },
+    "anti_self_justify": {
+      "valid": true,
+      "self_justified": false,
+      "reason": "acyclic_premises"
+    },
+    "propagation_trigger": {
+      "composition_id": "c469de98-e71e-5742-9001-098344a44f40",
+      "opened_channels": [
+        "concept_deepening",
+        "accessible_relations",
+        "applicable_methods",
+        "open_paths",
+        "contradiction_check"
+      ],
+      "reactivation_targets": [
+        "v054_numeric_exec",
+        "v054_geo_norm",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "intellectual_gain": true
+    },
+    "dedup_reactivate": {
+      "newly_reactivated": [
+        "v054_numeric_exec",
+        "v054_geo_norm",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "skipped_redundant": []
+    },
+    "concept_deepen": {
+      "concept_id": "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "slots_populated": [
+        "conditions",
+        "limits"
+      ],
+      "synthesis_summary": "89cf6c37-e62f-5d69-934d-d43071092f4d: 2 slots + 6 composed inputs",
+      "is_concatenation": false,
+      "neighbor_copy_blocked": true
+    },
+    "dim_seven_shifts": {
+      "record_id": "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "shift_results": [
+        {
+          "axis": "angle",
+          "conserved": [],
+          "modified": "angle_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "angle_rel"
+        },
+        {
+          "axis": "etage",
+          "conserved": [],
+          "modified": "etage_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "etage_rel"
+        },
+        {
+          "axis": "scale",
+          "conserved": [],
+          "modified": "scale_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "scale_rel"
+        },
+        {
+          "axis": "referential",
+          "conserved": [],
+          "modified": "referential_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "referential_rel"
+        },
+        {
+          "axis": "representation",
+          "conserved": [],
+          "modified": "representation_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "representation_rel"
+        },
+        {
+          "axis": "method",
+          "conserved": [],
+          "modified": "method_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "method_rel"
+        },
+        {
+          "axis": "questioning",
+          "conserved": [],
+          "modified": "questioning_projected",
+          "lost": "off_axis_detail",
+          "unlocked": "questioning_rel"
+        }
+      ],
+      "invented_weights": false
+    },
+    "g123_bridge": {
+      "phenomenon_id": "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "g1_ready": false,
+      "g2_ready": false,
+      "g3_ready": false,
+      "brody_reconstructed": false
+    },
+    "riemann_ns_paths": {
+      "method_paths": [
+        {
+          "method": "spectral_decomposition",
+          "axis": "riemann_navier_stokes"
+        },
+        {
+          "method": "sobolev_estimates",
+          "axis": "riemann_navier_stokes"
+        },
+        {
+          "method": "invariants",
+          "axis": "riemann_navier_stokes"
+        }
+      ],
+      "proof_claimed": false
+    },
+    "history_consolidate": {
+      "consolidated": true,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "method_compose": {
+      "composed_chain": [
+        "invariants",
+        "reciprocity",
+        "residuals",
+        "ouroboros"
+      ],
+      "executed": true,
+      "formalisms_invented": false
+    },
+    "queue_resume": {
+      "queue_id": "324b9dcd-3ffd-5127-902e-a286dde6f732",
+      "resumed_from_v054": true,
+      "processed_baseline": 25578,
+      "status": "INITIALIZED"
+    },
+    "wave_step": {
+      "waves_completed": 3,
+      "results_reused": 20,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "journal_append": {
+      "appended": 2,
+      "total_entries": 2,
+      "journal_bytes": 297
+    },
+    "manifest_write": {
+      "manifest_id": "66e4faec-d7d3-5467-97d0-fc7ebab66dd2",
+      "written": true,
+      "reconstructible": true
+    },
+    "logical_view": {
+      "sqlite_nodes": 166512,
+      "sqlite_relations": 125604,
+      "v054_delta_count": 4,
+      "v055_delta_count": 2,
+      "logical_total_objects": 166518,
+      "manifest_only_rejected": true
+    },
+    "state_reconstruct": {
+      "reconstructed_count": 6,
+      "consumed_by_runtime": 6,
+      "baseline_intact": true
+    },
+    "restart_verify": {
+      "restart_verified": true,
+      "reconstructed_entries": 6,
+      "baseline_present": true
+    }
+  },
+  "finished_at": "2026-12-09T13:48:37.411958+00:00"
+}

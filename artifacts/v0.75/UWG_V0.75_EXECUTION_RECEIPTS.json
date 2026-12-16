@@ -1,0 +1,469 @@
+[
+  {
+    "capability": "convergence.four_forms_universal.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.527640+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "passages": 8,
+      "single_sequence_enforced": false,
+      "obsidia_rebuilt": false
+    }
+  },
+  {
+    "capability": "capability.lifecycle_audit.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.537874+00:00",
+    "summary": {
+      "registered_count": 2900,
+      "accessible_count": 2900,
+      "executable_count": 2900,
+      "executed_in_run": 3,
+      "composed_in_run": 1,
+      "versions_spanned": [
+        "0.75"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "retrieval.native_structural.query_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.540522+00:00",
+    "summary": {
+      "retrieved_count": 9,
+      "items": [
+        {
+          "id": "bee61c51-38b2-53e7-9440-ee958f59827d",
+          "kind": "derived_scientific_v074"
+        },
+        {
+          "id": "cab73ce6-09ad-5f47-9612-1aaf980011ab",
+          "kind": "derived_scientific_v073"
+        },
+        {
+          "id": "82aac99f-9883-52ea-a257-7a153baf7d80",
+          "kind": "derived_scientific_v073"
+        },
+        {
+          "id": "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+          "kind": "derived_scientific_v073"
+        },
+        {
+          "id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+          "kind": "derived_scientific_v073"
+        },
+        {
+          "id": "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+          "kind": "derived_scientific_v073"
+        },
+        {
+          "id": "8451333e-a57f-58c0-bb9d-9e3ce484e2b9",
+          "kind": "problem_path_v073"
+        },
+        {
+          "id": "1a33f2b6-991e-5d3c-a693-98d443a55a5a",
+          "kind": "problem_path_v073"
+        },
+        {
+          "id": "e61d35a4-d789-5a15-9df4-f4161c642e13",
+          "kind": "problem_path_v073"
+        }
+      ],
+      "ambiguities_detected": [],
+      "missing_knowledge": [],
+      "contradictions_detected": [],
+      "hardcoded_uuid_map_used": false
+    }
+  },
+  {
+    "capability": "exploitability.unprepared_suite.run_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.540566+00:00",
+    "summary": {
+      "total_cases": 20,
+      "solved_via_patrimony": 13,
+      "solved_direct": 3,
+      "blocked_incomplete": 2,
+      "blocked_incompatible": 2
+    }
+  },
+  {
+    "capability": "enrichment.massive_adaptive.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.817670+00:00",
+    "summary": {
+      "scanned_count": 5000,
+      "last_rowid": 175000,
+      "enriched_count": 500,
+      "preexisting_links_created": 250,
+      "source_to_derived_links": 500,
+      "initial_vs_gain_samples": [
+        {
+          "source_id": "f5318418-e100-52a6-b6eb-bb633bc8bc81",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        },
+        {
+          "source_id": "79c89926-0a36-595b-8dde-38277cb6e0e3",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        },
+        {
+          "source_id": "a10a855e-c41d-54c5-a15d-e82cd200cecd",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        },
+        {
+          "source_id": "277b4bf5-c193-5b37-bdbb-3aca8e61a7cb",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        },
+        {
+          "source_id": "bff09daa-4276-5b8f-a3a4-9205ae3bd025",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        }
+      ]
+    }
+  },
+  {
+    "capability": "concept.deep_comprehend.build_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.822694+00:00",
+    "summary": {
+      "synthesis_id": "9107851b-67b7-5b31-ae31-878a9505cc68",
+      "sources_count": 3,
+      "pronouns_blocked": true,
+      "neighbor_auto_propagation_blocked": true,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "relations.higher_order_network.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.828178+00:00",
+    "summary": {
+      "relations_created": 2,
+      "by_nature": {
+        "scientific_derivation": 1,
+        "biological_mechanism": 1
+      },
+      "by_epistemic_status": {
+        "derived": 1,
+        "established": 1
+      },
+      "reciprocity_is_symmetry": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "path.method_patrimony.compose_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.833776+00:00",
+    "summary": {
+      "path_id": "da2134c7-f382-567e-aec9-145fdda56ef7",
+      "step_count": 3,
+      "methods_applied": [
+        "Invariants",
+        "Dimensional_Analysis"
+      ],
+      "topological_is_logical_rejected": true,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "dimension.fifteen_compose.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.833905+00:00",
+    "summary": {
+      "transform_id": "135f05d7-03b9-5075-b93c-47d7d68966a9",
+      "dimensions_applied": 5,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "unlocked": [
+        "angle_Objective",
+        "angle_Angle",
+        "angle_Scale",
+        "angle_Method",
+        "angle_Verification"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "representation.fifteen_native.converge_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.833935+00:00",
+    "summary": {
+      "connected_count": 15,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "hierarchy_is_fractal": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "phenomenon.g123_operational.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.833974+00:00",
+    "summary": {
+      "network_id": "4bb84bf8-16ab-5143-bfa2-d7724fde1aeb",
+      "mechanisms_composed": 2,
+      "descriptive_vs_operational_distinguished": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "science.multidisciplinary_extend.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.838757+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "model_kind": "acoustic_wavenumber",
+      "derived_id": "afcb6bb3-e172-5194-aefc-43f4174de82d",
+      "result_value": 2.828428,
+      "unit": "rad/m",
+      "formula": "k = 2*pi/lambda",
+      "limits": [
+        "monochromatic_linear_acoustic_wave"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.multidisciplinary_extend.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.844025+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "model_kind": "ideal_gas_pressure",
+      "derived_id": "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+      "result_value": 100002.300599,
+      "unit": "Pa",
+      "formula": "P = n*R*T/V",
+      "limits": [
+        "ideal_gas_low_density_limit"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "transfer.structural_interdisciplinary.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.844075+00:00",
+    "summary": {
+      "transfer_succeeded": true,
+      "epistemic_level": "formal_equivalence_under_conditions",
+      "conserved_invariants": [
+        "conservation_law_flux_divergence"
+      ],
+      "irreducible_differences": [
+        "acoustic_waves_vs_electromagnetic_waves_substratum"
+      ],
+      "failure_condition": null,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "transfer.structural_interdisciplinary.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.844090+00:00",
+    "summary": {
+      "transfer_succeeded": false,
+      "epistemic_level": "incompatible_regime_blocked",
+      "conserved_invariants": [],
+      "irreducible_differences": [
+        "ideal_gas_vs_incompressible_fluid_substratum"
+      ],
+      "failure_condition": "constitutive_regime_incompatible",
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "biology.multilevel_info.deepen_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.846047+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "mechanisms_deepened": 6,
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "history.tree34_world_knowledge.consolidate_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.846075+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "non_western_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.obsidia_riemann_ns.converge_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.846082+00:00",
+    "summary": {
+      "bridges_built": 6,
+      "open_problem_solved": false,
+      "external_repos_modified": false,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "propagation.differential_revision.exec_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.846091+00:00",
+    "summary": {
+      "full_rescan_used": false,
+      "recomputed_count": 1,
+      "unaffected_skipped": 3,
+      "self_justification_blocked": true
+    }
+  },
+  {
+    "capability": "consumer.canonical_runtime.verify_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:26.854716+00:00",
+    "summary": {
+      "python_runtime_ready": true,
+      "restart_verified_count": 3,
+      "second_runtime_built": false,
+      "consumers_reconstructed": false,
+      "total_contracts": 2900
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:37.958020+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v075.json",
+      "manifest_updated": true,
+      "node_count": 181667,
+      "relation_count": 154825,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v075_convergence.compute_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:37.958337+00:00",
+    "summary": {
+      "metrics": {
+        "knowledge_natively_retrieved": 9,
+        "knowledge_effectively_exploited": 500,
+        "knowledge_deepened_with_identifiable_gain": 503,
+        "derived_knowledge_created": 2,
+        "source_to_derived_relations": 500,
+        "preexisting_intellectual_relations": 250,
+        "documentary_technical_relations": 0,
+        "candidate_and_established_relations": 2,
+        "multidimensional_relations": 2,
+        "interdisciplinary_relations": 6,
+        "meta_relations": 2,
+        "network_to_network_relations": 6,
+        "method_relations": 1,
+        "path_relations": 1,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "paths_built_and_exploited": 1,
+        "intellectual_transformations_executed": 500,
+        "representation_transforms": 15,
+        "mechanisms_reconstructed_and_composed": 2,
+        "methods_executed": 2,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "structural_transfers_succeeded": 1,
+        "incompatible_transfers_rejected": 1,
+        "unprepared_questions_treated": 20,
+        "results_enabled_by_patrimony": 13,
+        "revisions_propagated": 1,
+        "useful_reactivations": 1,
+        "unaffected_reexecutions_avoided": 3,
+        "results_reused_after_restart": 3,
+        "new_business_responsibilities": 22,
+        "historical_operators_deepened": 2,
+        "canonical_patrimony_growth_nodes": 504,
+        "disk_free_gb": 109.386
+      },
+      "named_examples": [
+        {
+          "name": "Massive_Adaptive_Enrichment_Initial_vs_Gain_V075",
+          "enriched_count": 500,
+          "preexisting_links_created": 250,
+          "samples": [
+            {
+              "source_id": "f5318418-e100-52a6-b6eb-bb633bc8bc81",
+              "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+              "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+            },
+            {
+              "source_id": "79c89926-0a36-595b-8dde-38277cb6e0e3",
+              "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+              "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+            }
+          ]
+        },
+        {
+          "name": "Acoustic_Wavenumber_And_Ideal_Gas_V075",
+          "derived_ids": [
+            "afcb6bb3-e172-5194-aefc-43f4174de82d",
+            "41efb373-0ba3-542d-9fb0-1bc7e19a9707"
+          ],
+          "acoustic_wavenumber_rad_m": 2.828428,
+          "ideal_gas_pressure_Pa": 100002.300599,
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Unprepared_20_Case_Suite_V075",
+          "total_cases": 20,
+          "solved_via_patrimony": 13,
+          "solved_direct": 3,
+          "blocked_incomplete": 2,
+          "blocked_incompatible": 2
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v075_invariants.verify_v075",
+    "ok": true,
+    "timestamp": "2026-12-10T10:24:37.968531+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v075_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2900
+    }
+  }
+]

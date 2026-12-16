@@ -1,0 +1,130 @@
+{
+  "version": "0.95",
+  "timestamp": "2026-12-14T17:40:20.953596+00:00",
+  "before": {
+    "nodes": 208285,
+    "relations": 204999,
+    "db_size_mb": 1741.87,
+    "disk_free_gb": 106.414
+  },
+  "after": {
+    "nodes": 208287,
+    "relations": 206203,
+    "db_size_mb": 1742.73,
+    "disk_free_gb": 106.423
+  },
+  "delta": {
+    "nodes": 2,
+    "relations": 1204
+  },
+  "generalization": {
+    "status": "OK",
+    "v094_premises_reused": 2,
+    "new_v095_derived_nodes_created": 2,
+    "specialized_relations_created": 1204,
+    "specialized_predicate_breakdown": {
+      "CONSERVATION_STRUCTURE_V095": 200,
+      "DISSIPATION_REGIME_V095": 200,
+      "SCALE_INVARIANCE_V095": 200,
+      "METHOD_TRANSFER_BRIDGE_V095": 200,
+      "REPRESENTATION_DUAL_V095": 200,
+      "MULTILEVEL_FEEDBACK_V095": 200
+    },
+    "generic_activation_majority": false,
+    "compatible_method_transfer": {
+      "source_domain": "mechanics",
+      "target_domain": "electromagnetism_rlc",
+      "method": "dimensionless_damping_eigenvalue_analysis",
+      "conditions_satisfied": [
+        "linear_second_order_ode",
+        "constant_positive_coefficients"
+      ],
+      "transferred": true,
+      "invariants_preserved": [
+        "damping_ratio_zeta",
+        "natural_frequency_omega_n"
+      ],
+      "residual": 0.0
+    },
+    "incompatible_method_transfer": {
+      "source_domain": "linear_oscillator",
+      "target_domain": "turbulent_navier_stokes",
+      "method": "global_linear_superposition",
+      "conditions_violated": [
+        "nonlinear_advection_u_grad_u",
+        "high_reynolds_regime"
+      ],
+      "transferred": false,
+      "reason": "Nonlinear convective term breaks linear superposition outside infinitesimal perturbation regime"
+    },
+    "unseen_case_msd_25s_m2": 0.0012,
+    "distinct_operators_executed": 5,
+    "operator_execution_traces": [
+      {
+        "operator": "exploration.transversal",
+        "status": "contextual_candidate_comparisons",
+        "keys": [
+          "candidate_count",
+          "comparisons",
+          "limitations",
+          "refused_count",
+          "status",
+          "truncated"
+        ]
+      },
+      {
+        "operator": "science.novel_compositions_v089.exec_v089",
+        "status": "OK",
+        "keys": [
+          "derived_1au_solar_constant_w_m2",
+          "derived_planetary_t_eq_k",
+          "empirical_validation_claimed",
+          "hill_fractional_saturation",
+          "historical_reproductions_only",
+          "novel_compositions_count"
+        ]
+      },
+      {
+        "operator": "science.interdisciplinary_v090.exec_v090",
+        "status": "OK",
+        "keys": [
+          "biological_nodes_observed",
+          "empirical_validation_claimed",
+          "kolmogorov_microscale_m",
+          "navier_stokes_reynolds_number",
+          "open_problem_proof_claimed",
+          "riemann_mean_zero_spacing_at_t100"
+        ]
+      },
+      {
+        "operator": "science.bio_history_interdisciplinary_v091.exec_v091",
+        "status": "OK",
+        "keys": [
+          "biological_nodes_observed",
+          "empirical_validation_claimed",
+          "equilibrium_constant_k_eq",
+          "gibbs_delta_g_j_mol",
+          "open_problem_proof_claimed",
+          "second_runtime_built"
+        ]
+      },
+      {
+        "operator": "model.dynamical_coupling_v094.exec_v094",
+        "status": "OK",
+        "keys": [
+          "brody_selector_rebuilt",
+          "brody_world_physics_rebuilt",
+          "coupled_arrhenius_growth_rate",
+          "distinct_operators_executed",
+          "empirical_validation_claimed",
+          "global_equivalence_claimed"
+        ]
+      }
+    ],
+    "open_problem_proof_claimed": false,
+    "empirical_validation_claimed": false,
+    "brody_world_physics_rebuilt": false,
+    "brody_selector_rebuilt": false,
+    "second_runtime_built": false
+  }
+}

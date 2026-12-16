@@ -1,0 +1,52 @@
+{
+  "candidate": {
+    "integrity": "ok",
+    "nodes": 166121,
+    "relations": 125351,
+    "source_checkpoint_unchanged": true
+  },
+  "capabilities": {
+    "baseline_v035": 554,
+    "compositions_executed": 3,
+    "deepened_existing": 8,
+    "executed_new_v036": 122,
+    "families_covered": 18,
+    "new_v036": 122,
+    "preserved_v035": 554,
+    "remaining_to_1000": 324,
+    "runtime_connected_total": 676,
+    "target_global": 1000,
+    "target_range": [
+      674,
+      704
+    ],
+    "tested_pass_subset": 15
+  },
+  "freeze": "HOLD",
+  "generated_at": "2026-12-08T20:03:37.533097+00:00",
+  "limitations": [
+    "Capability invocation and passing regression tests do not establish universal scientific validity.",
+    "Real candidate observation records were not assumed to be measurements.",
+    "Some external multimodal and source providers remain consumers or dependencies."
+  ],
+  "module_function_class_census": {
+    "all_function_and_async_definitions": 758,
+    "class_definitions": 79,
+    "discovered_source_modules": 54,
+    "importable_modules": 54,
+    "module_level_functions": 263,
+    "module_level_runtime_classes": 7,
+    "non_importable_modules": []
+  },
+  "regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 282,
+    "report": "pytest-final.xml",
+    "skipped": 1,
+    "status": "TESTED_PASS",
+    "tests": 283
+  },
+  "release": "HOLD",
+  "version": "V0.36"
+}

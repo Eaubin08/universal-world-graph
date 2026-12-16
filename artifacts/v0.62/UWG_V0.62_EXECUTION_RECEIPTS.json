@@ -1,0 +1,207 @@
+{
+  "version": "0.62",
+  "started_at": "2026-12-09T17:59:52.071623+00:00",
+  "data_origin": "real_canonical_sqlite3",
+  "steps": {
+    "first_historical_complete": {
+      "exploited_count": 849,
+      "next_node_offset": 5649,
+      "edge_reactivated_count": 849,
+      "next_edge_offset": 5549,
+      "first_coverage_completed": true
+    },
+    "conflicts_complete": {
+      "qualified_count": 332,
+      "next_offset": 1532,
+      "total_pool": 1532,
+      "by_category": {
+        "complementarity": 332
+      },
+      "links_built": 40,
+      "auto_merged": false
+    },
+    "universal_campaign_open": {
+      "queue_id": "96ebd49a-595e-5fe5-a750-c26b88d92e49",
+      "strata_counts": {
+        "concepts": 100,
+        "phenomena": 100,
+        "methods": 100,
+        "knowledge": 100,
+        "paths": 100,
+        "representations": 100,
+        "world_events": 79,
+        "world_periods": 100
+      },
+      "total_queued": 779,
+      "campaign_opened": true
+    },
+    "linguistic_distinguish": {
+      "inspected": 60,
+      "by_semantic_role": {
+        "pronoun_unresolved": 1,
+        "concept": 19,
+        "lexical_unit": 40
+      },
+      "unresolved_pronouns": [
+        {
+          "id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+          "label": "them",
+          "preserved": true
+        }
+      ],
+      "non_destructive": true,
+      "brody_reconstructed": false
+    },
+    "referent_resolve": {
+      "resolved_count": 59,
+      "ambiguities_preserved": 1
+    },
+    "semantic_structure": {
+      "structured_count": 19,
+      "structured_ids": [
+        "a5dbe2bd-aa68-5503-b0e0-dbec58d82b60",
+        "bff8642b-1618-59c4-9e55-1908f93b0d15",
+        "265dc1f5-c38b-5b6f-a702-690b7692129f",
+        "991c2c78-98cf-5e07-a82c-45422fd92d33",
+        "0041bd92-b0c8-5cc3-94d5-cd7ea30d8355",
+        "6bdcd94b-08a9-5d9a-8a7b-f0c43b23bef9",
+        "158d2c66-ace6-5414-b1b8-444f5b9d23df",
+        "3b8711eb-a9e8-56c2-8cb6-8a0f3776c390",
+        "3c934411-a97d-5583-a74f-19a50ed92167",
+        "50342100-c358-5a13-9d69-77c0737b0343",
+        "f6917cf8-20d4-5dd4-ac1e-e04f9f0442ed",
+        "6498ac10-8160-55d6-a214-3bd1ac3e8abc",
+        "58633d53-11d0-5a80-bd20-665e83416d6a",
+        "cdac3e41-9ee1-5c1d-b146-09425d700f22",
+        "d717778c-11d9-5040-952a-b3532fa6a149",
+        "aa58251b-5429-5641-9268-142e8923d20d",
+        "0ff0b308-79b1-5a69-8b8a-3ead7493c6b5",
+        "048fd527-d4c0-50f4-8948-faaba9fbf24c",
+        "62c3ed8f-8c84-5c77-8fa4-ea696d1097ec"
+      ],
+      "sqlite_id_as_proof_rejected": true
+    },
+    "relation_nature": {
+      "inspected": 300,
+      "by_nature": {
+        "structural": 300
+      },
+      "linguistic_blocked_from_science": true
+    },
+    "substantive_network": {
+      "network_id": "86b9140d-9995-5d54-ac04-db34549b1f6e",
+      "qualified_concepts": [
+        "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "02952d87-ad60-584f-9538-3d1a46238a11",
+        "028b405b-4e64-580a-a22d-3baef587b11b",
+        "028b1b56-2fd9-5400-8644-57e7296ea6a3",
+        "02835878-e4b0-57d9-8220-a22d8f11860e",
+        "0279fde5-3703-5b55-8662-0664f712e0c7",
+        "0270099e-b65c-51e3-bb3f-f377ee779d42",
+        "026ba511-1b49-5930-8132-f8e0a67f9dad",
+        "0029054f-a823-52ca-9c47-25ad00e311a6",
+        "0028618c-1440-57d1-96ea-5f257b39f03a",
+        "0023e961-9b50-5c5d-a27c-0242fe650a6d",
+        "001c7b77-4565-50d5-9020-d00bde7e6f2a",
+        "000f07b2-776a-542f-85ac-009e08523759",
+        "000b5eec-462b-5756-a80c-f70475246f96",
+        "0008d41d-1049-5364-bd13-3c3fc0726e31"
+      ],
+      "excluded_linguistic": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "026debf0-5523-5c88-a6f4-b34a482581c5",
+        "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+        "0015d95f-4c92-584c-b424-b13b600b8a1f"
+      ],
+      "edges_built": 6
+    },
+    "phenomenon_operational": {
+      "inspected": 60,
+      "descriptive_only": 60,
+      "operational_model": 0,
+      "brody_reconstructed": false
+    },
+    "mechanism_exec": {
+      "executed": true,
+      "chain_id": "a5027dcd-2b8d-5dd8-888d-fb42d0a29bf9",
+      "shared_interface": [
+        "reynolds_regime_param"
+      ],
+      "units_compatible": true,
+      "causality_from_correlation_rejected": true
+    },
+    "higher_order_net": {
+      "meta_id": "8de280bc-226c-5985-b98b-9e3836dffb4d",
+      "persisted": true,
+      "reciprocity_is_symmetry": false,
+      "transitivity_assumed": false
+    },
+    "blasius_calc": {
+      "derived_id": "efbc6b3e-de31-56fb-923e-f118d1e55144",
+      "executed": true,
+      "reynolds_reused": 74715.5689,
+      "regime": "turbulent_pipe_flow",
+      "friction_factor_blasius": 0.019137,
+      "law_formula": "f = 0.3164 * Re^(-0.25)",
+      "unit": "dimensionless",
+      "empirical_validation_claimed": false,
+      "epistemic_status": "calculated_result"
+    },
+    "obsidia_converge": {
+      "pillars_present": [
+        "mathematics",
+        "physics",
+        "riemann",
+        "navier",
+        "cosmology",
+        "geology",
+        "biology",
+        "memory",
+        "swarm",
+        "cognition",
+        "language",
+        "symbol",
+        "computing",
+        "complex"
+      ],
+      "analogy_is_proof": false,
+      "open_problem_solved": false
+    },
+    "history_consolidate": {
+      "trees": 34,
+      "categories": 8,
+      "events": 79,
+      "periods": 374,
+      "methods": 603,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "propagation": {
+      "triggered": true,
+      "reactivated_ids": [
+        "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "02952d87-ad60-584f-9538-3d1a46238a11",
+        "028b405b-4e64-580a-a22d-3baef587b11b"
+      ],
+      "trace_loop_blocked": true
+    },
+    "wave_step": {
+      "waves_completed": 4,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "governance": {
+      "all_passed": true,
+      "checks": {
+        "single_canonical_registry": true,
+        "canonical_db_present": true,
+        "no_v062_sqlite_copy": true,
+        "no_artificial_quota": true,
+        "kx108_authority_untouched": true
+      },
+      "total_contracts": 2589
+    }
+  },
+  "finished_at": "2026-12-09T18:00:05.280251+00:00"
+}

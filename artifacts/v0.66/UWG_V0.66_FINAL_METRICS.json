@@ -1,0 +1,85 @@
+{
+  "version": "0.66",
+  "generated_at": "2026-12-09T19:26:35.433550+00:00",
+  "total_contracts": 2701,
+  "canonical_nodes": 172553,
+  "canonical_relations": 142584,
+  "metrics": {
+    "objects_scanned": 20000,
+    "objects_selected": 20000,
+    "objects_exploited": 120,
+    "objects_transformed": 120,
+    "cumulative_distinct_ids_covered": 60000,
+    "disciplines_covered": 3,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "knowledge_deepened": 126,
+    "relations_created": 123,
+    "meta_relations_created": 1,
+    "network_to_network_relations": 1,
+    "networks_executed": 2,
+    "paths_built_and_reused": 2,
+    "transformations_executed": 120,
+    "methods_executed": 20,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "derived_knowledge_created": 4,
+    "results_reused_after_restart": 5,
+    "propagation_results": 6,
+    "new_business_responsibilities": 28,
+    "historical_operators_deepened": 1,
+    "canonical_patrimony_growth_nodes": 127,
+    "disk_free_gb": 114.482
+  },
+  "named_examples": [
+    {
+      "name": "Numerical_Confrontation_Li_100000_V066",
+      "v065_source_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+      "derived_id": "36313e32-58c7-5327-978c-f119d9b26675",
+      "diagnosis": "V0.65 uniform Simpson (steps=2000, h~50) overshot steep 1/(t*ln(t)^2) gradient near t=2 by ~15.01; log-substitution u=ln(t) adaptive quadrature matches exact integral 9628.763837270681 and li(100000)=9629.809001050798.",
+      "v065_li_x": 9644.819165,
+      "integral_2_to_100000_logsub": 9628.763837270682,
+      "li_100000_recomputed": 9629.8090010508,
+      "exact_pi_100000": 9592,
+      "residual_pi_minus_li_recomputed": -37.8090010508,
+      "v065_preserved_untouched": true
+    },
+    {
+      "name": "Chemical_And_Boltzmann_Thermal_Scale_V066",
+      "derived_ids": [
+        "3116475a-14fc-5e3e-a5f3-0a3e92fb41ca",
+        "d82163ed-3541-5e28-9911-af7b02f9cf8d"
+      ],
+      "delta_G0_J_mol": -12421.149585,
+      "boltzmann_ratio": 0.3684522952810066,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Biology_10_Domain_Deepening_V066",
+      "upstream_v065_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+      "derived_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+      "domains_deepened": 10,
+      "analogy_is_cognitive_proof": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v066_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2701
+  },
+  "pytest": {
+    "tests": 408,
+    "passed": 407,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T19:37:47.042127+00:00"
+}

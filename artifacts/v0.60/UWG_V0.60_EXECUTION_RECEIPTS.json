@@ -1,0 +1,318 @@
+{
+  "version": "0.60",
+  "started_at": "2026-12-09T17:20:55.441026+00:00",
+  "data_origin": "real_canonical_sqlite3",
+  "steps": {
+    "historical_resume": {
+      "examined": 1500,
+      "exploited_count": 1500,
+      "enriched_count": 0,
+      "next_node_offset": 3300,
+      "edge_reactivated_count": 1500,
+      "next_edge_offset": 3200
+    },
+    "complement_periods_link": {
+      "links_built": 0,
+      "link_ids": []
+    },
+    "concept_crystals": [
+      {
+        "concept_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "crystal_id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+        "essential_properties": [],
+        "contextual_properties": [],
+        "invariants": [],
+        "mechanisms": [],
+        "contradictions": [],
+        "source_fragments_preserved": true
+      },
+      {
+        "concept_id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "crystal_id": "f0453b27-cf41-537c-b650-b409a947458c",
+        "essential_properties": [],
+        "contextual_properties": [],
+        "invariants": [],
+        "mechanisms": [],
+        "contradictions": [],
+        "source_fragments_preserved": true
+      },
+      {
+        "concept_id": "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "crystal_id": "b1b3d6f2-25e7-54bb-9632-b5d15ffc14b0",
+        "essential_properties": [],
+        "contextual_properties": [],
+        "invariants": [],
+        "mechanisms": [],
+        "contradictions": [],
+        "source_fragments_preserved": true
+      },
+      {
+        "concept_id": "02952d87-ad60-584f-9538-3d1a46238a11",
+        "crystal_id": "81b7237b-c444-5b63-b061-297e3fefa15e",
+        "essential_properties": [],
+        "contextual_properties": [],
+        "invariants": [],
+        "mechanisms": [],
+        "contradictions": [],
+        "source_fragments_preserved": true
+      },
+      {
+        "concept_id": "028b405b-4e64-580a-a22d-3baef587b11b",
+        "crystal_id": "eaa868a1-e44d-5fa4-8134-8bff5d28f284",
+        "essential_properties": [],
+        "contextual_properties": [],
+        "invariants": [],
+        "mechanisms": [],
+        "contradictions": [],
+        "source_fragments_preserved": true
+      }
+    ],
+    "phenomenon_crystals": [
+      {
+        "phenomenon_id": "0008f97b-d745-5388-852e-106d72de0554",
+        "crystal_id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+        "g1_g2_g3": {},
+        "missing_components": [
+          "constituents",
+          "states",
+          "variables",
+          "interactions",
+          "laws",
+          "observations"
+        ],
+        "mechanisms_explicated": 0,
+        "brody_reconstructed": false
+      },
+      {
+        "phenomenon_id": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+        "crystal_id": "4f3bfd63-4196-5f4c-9c33-27aefe825510",
+        "g1_g2_g3": {
+          "limits": [
+            "Biological substrate != deterministic silicon"
+          ]
+        },
+        "missing_components": [
+          "constituents",
+          "states",
+          "variables",
+          "interactions",
+          "laws",
+          "observations"
+        ],
+        "mechanisms_explicated": 3,
+        "brody_reconstructed": false
+      },
+      {
+        "phenomenon_id": "abf9961b-c0ba-5ffe-9f01-46d1bb4e0d42",
+        "crystal_id": "9b30614f-08cc-59a3-9bad-9918b5205996",
+        "g1_g2_g3": {
+          "limits": [
+            "Biological plasticity is metabolic and stochastic, not bit-exact RAM"
+          ]
+        },
+        "missing_components": [
+          "constituents",
+          "states",
+          "variables",
+          "interactions",
+          "laws",
+          "observations"
+        ],
+        "mechanisms_explicated": 3,
+        "brody_reconstructed": false
+      },
+      {
+        "phenomenon_id": "300bc512-da63-5fd7-8590-e3b3dc25120e",
+        "crystal_id": "22600093-3c08-53e8-a25d-48f8f25de04f",
+        "g1_g2_g3": {
+          "limits": [
+            "not_equivalent_to_symbolic_proof"
+          ]
+        },
+        "missing_components": [
+          "constituents",
+          "states",
+          "variables",
+          "interactions",
+          "laws",
+          "observations"
+        ],
+        "mechanisms_explicated": 2,
+        "brody_reconstructed": false
+      },
+      {
+        "phenomenon_id": "351764b6-0a82-5087-9ad1-def578d1474c",
+        "crystal_id": "a2b2dc33-ad1f-5de1-a280-733425a66aca",
+        "g1_g2_g3": {},
+        "missing_components": [
+          "constituents",
+          "states",
+          "variables",
+          "interactions",
+          "laws",
+          "observations"
+        ],
+        "mechanisms_explicated": 0,
+        "brody_reconstructed": false
+      }
+    ],
+    "multi_angle_relations": {
+      "relations_built": 4,
+      "relation_ids": [
+        "28a4ac7c-2efd-5859-aa2b-0e401743abe2",
+        "7465aee4-0282-5666-a9ab-fdfc6b2855fc",
+        "657bd098-abac-5626-830f-44bcc7d0d950",
+        "36143c99-f0c9-5373-8a29-326e23f7697c"
+      ],
+      "angles_qualified": [
+        "conceptual",
+        "structural",
+        "methodological",
+        "interdisciplinary"
+      ],
+      "lexical_only_rejected": true
+    },
+    "higher_order_set": {
+      "higher_order_id": "5c434782-7650-53fa-b617-3dbe78fc0412",
+      "relations_detected": [
+        "complementarity",
+        "dependency",
+        "conditional_equivalence"
+      ],
+      "reciprocity_is_symmetry": false,
+      "transitivity_assumed": false
+    },
+    "path_converge": {
+      "target_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "routes_count": 2,
+      "convergences": [
+        "0008f97b-d745-5388-852e-106d72de0554"
+      ],
+      "divergences": 1,
+      "shared_premises_found": [],
+      "independent_confirmations": true
+    },
+    "method_converge": {
+      "record_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "methods_executed": [
+        "invariants",
+        "reciprocity",
+        "residuals",
+        "ouroboros",
+        "fractal_inference"
+      ],
+      "common_invariants": [],
+      "formalisms_invented": false,
+      "brody_reconstructed": false
+    },
+    "dim_converge": {
+      "transformed_count": 5,
+      "joint_invariants": [
+        "structural_identity"
+      ],
+      "losses": [
+        "loss_angle",
+        "loss_etage",
+        "loss_scale",
+        "loss_referential",
+        "loss_representation"
+      ],
+      "metadata_only_rejected": true
+    },
+    "repr_converge": {
+      "representations_present": [
+        "FractalStructure",
+        "ARSRepresentation",
+        "ARDState",
+        "MemoryRepresentation",
+        "ContinuumContext",
+        "SymbolRecord",
+        "PointCloudRecord",
+        "taxonomy_tree",
+        "mathematical_expression"
+      ],
+      "connected_count": 9,
+      "invented_weights": false
+    },
+    "fractal_audit": {
+      "anchor_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "levels": [
+        "global",
+        "domain",
+        "structure",
+        "phenomenon",
+        "concept",
+        "property"
+      ],
+      "demonstrated_fractal": false
+    },
+    "scientific_calc": {
+      "derived_id": "6086308d-304c-5653-96a4-262d7d8eb91f",
+      "executed": true,
+      "result_value": 7.5,
+      "invariants": [
+        "l2_energy_norm"
+      ],
+      "limits": [
+        "finite_sample_only"
+      ],
+      "proof_claimed": false
+    },
+    "history_crystallize": {
+      "trees": 34,
+      "categories": 8,
+      "events": 79,
+      "periods": 374,
+      "methods": 603,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "conflicts_qualified": {
+      "qualified_count": 400,
+      "next_offset": 800,
+      "by_category": {
+        "complementarity": 400
+      },
+      "links_built": 40,
+      "auto_merged": false
+    },
+    "propagation": {
+      "triggered": true,
+      "opened_channels": [
+        "concept_crystal",
+        "phenomenon_g123",
+        "multi_angle_rel",
+        "method_converge"
+      ],
+      "reactivation_targets": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "02952d87-ad60-584f-9538-3d1a46238a11",
+        "028b405b-4e64-580a-a22d-3baef587b11b"
+      ],
+      "anti_ouroboros_clean": true
+    },
+    "queue_wave": {
+      "queue_id": "0d57e39f-a59e-56a1-a15b-6ab3c3fff584",
+      "waves_completed": 4,
+      "resumed_from_v059": true
+    },
+    "revision_manifest": {
+      "revision_id": "b2cf0567-10a6-5106-b33c-a8b52634f34b",
+      "manifest_updated": true
+    },
+    "governance": {
+      "all_passed": true,
+      "checks": {
+        "single_canonical_registry": true,
+        "canonical_db_present": true,
+        "no_v060_sqlite_copy": true,
+        "no_artificial_60_quota": true,
+        "kx108_authority_untouched": true
+      },
+      "total_contracts": 2539
+    }
+  },
+  "finished_at": "2026-12-09T17:21:02.165968+00:00"
+}

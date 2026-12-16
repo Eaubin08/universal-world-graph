@@ -1,0 +1,31 @@
+{
+  "multi_era": {
+    "retrieved_count": 300,
+    "by_era": {
+      "v066": 120,
+      "v067": 180
+    },
+    "intellectual_count": 300,
+    "compositions_executed": 50,
+    "manual_recreation_used": false
+  },
+  "transversal": {
+    "relations_created": 3,
+    "by_predicate": {
+      "hohmann_transfer_delta_v_extension": 1,
+      "tau_df_reciprocal_invariant": 1,
+      "biological_oscillation_damping_analogy": 1
+    },
+    "by_nature": {
+      "scientific_derivation": 1,
+      "methodological": 1,
+      "interdisciplinary_candidate": 1
+    },
+    "by_epistemic_status": {
+      "derived": 1,
+      "established": 1,
+      "candidate": 1
+    },
+    "overwrites_performed": 0
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "compatibility_graph": {
+    "contracts_analyzed": 12,
+    "compatible_pairs": 13,
+    "versions_connected": [
+      "0.44",
+      "0.48",
+      "0.49",
+      "0.50",
+      "0.62",
+      "0.63",
+      "0.64"
+    ],
+    "brody_reconstructed": false
+  },
+  "multi_version_network": {
+    "network_id": "ce9b82eb-27ce-5e5d-9c53-ba11cb1403ad",
+    "executed_nodes": 3,
+    "all_succeeded": true,
+    "versions_used": [
+      "0.64"
+    ],
+    "branch_results": [
+      {
+        "capability": "intellectual.index.query_v064",
+        "version": "0.64",
+        "ok": true,
+        "result": {
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "bc854b01-df7d-5723-ab1b-8e40c7c6fa9e",
+              "kind": "derived_reuse_ledger_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "df842eb4-c818-525e-a4e1-513c55e428e3",
+              "kind": "derived_reuse_ledger_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+              "kind": "derived_scientific_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e",
+              "kind": "derived_scientific_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "46019427-e97d-5473-b003-5c6205257502",
+              "kind": "derived_scientific_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+              "kind": "derived_scientific_v063",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+              "kind": "derived_gen3_v056",
+              "category": "derived_knowledge"
+            },
+            {
+              "id": "c469de98-e71e-5742-9001-098344a44f40",
+              "kind": "derived_from_derived_v055",
+              "category": "derived_knowledge"
+            }
+          ],
+          "traces_skipped": true
+        }
+      },
+      {
+        "capability": "science.obsidia_network.converge_v064",
+        "version": "0.64",
+        "ok": true,
+        "result": {
+          "pillars": [
+            "riemann",
+            "navier_stokes",
+            "dynamical_systems",
+            "spectral_structures",
+            "topology",
+            "invariants",
+            "bio_memory",
+            "collective_intelligence",
+            "symbolism",
+            "cognitive_architectures"
+          ],
+          "v064_derived_count": 4,
+          "open_problem_solved": false,
+          "external_repos_modified": false
+        }
+      },
+      {
+        "capability": "history.universal_network.consolidate_v064",
+        "version": "0.64",
+        "ok": true,
+        "result": {
+          "trees": 34,
+          "categories": 8,
+          "seven_temporalities_preserved": true,
+          "succession_is_causality": false,
+          "events_count": 79
+        }
+      }
+    ],
+    "converged_result": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false,
+      "events_count": 79
+    }
+  },
+  "historical_methods": {
+    "executed_count": 16,
+    "methods_executed": [
+      "Reciprocity",
+      "Exponential_Balance",
+      "Fractal_Inference",
+      "Mirror",
+      "Automorphism",
+      "AVDR",
+      "Continuum",
+      "Anti_Ouroboros"
+    ],
+    "formalisms_invented": false,
+    "declared_as_executed_rejected": true
+  }
+}

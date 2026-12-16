@@ -1,0 +1,368 @@
+[
+  {
+    "capability": "campaign.stable_cursor_batch.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:26.756419+00:00",
+    "summary": {
+      "scanned_count": 20000,
+      "last_rowid": 120000,
+      "selected_count": 20000,
+      "transformed_count": 1500,
+      "source_to_derived_links": 1500,
+      "preexisting_links": 205,
+      "by_discipline": {
+        "conceptual": 19934,
+        "physics": 12,
+        "mathematics": 8,
+        "history": 46
+      }
+    }
+  },
+  {
+    "capability": "relations.preexisting_densify.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.339196+00:00",
+    "summary": {
+      "nodes_evaluated": 600,
+      "preexisting_relations_created": 1800,
+      "cross_domain_links": 600,
+      "predicate_diversity": 3,
+      "isolated_before": 0,
+      "isolated_after": 0,
+      "avg_relations_per_node": 11.12
+    }
+  },
+  {
+    "capability": "metrics.intellectual_density.compute_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.352384+00:00",
+    "summary": {
+      "distinct_intellectual_linked": 400,
+      "avg_relations_per_node": 13.018,
+      "isolated_before": 0,
+      "isolated_after": 0,
+      "predicate_diversity": 21,
+      "technical_traces_excluded": true
+    }
+  },
+  {
+    "capability": "relations.multi_relation_pair.build_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.382467+00:00",
+    "summary": {
+      "relations_created": 3,
+      "by_predicate": {
+        "periodic_harmonic_analogy": 1,
+        "conservative_vs_dissipative_opposition": 1,
+        "nonlinear_saturation_vs_power_law": 1
+      },
+      "by_epistemic_status": {
+        "candidate": 1,
+        "established": 1,
+        "derived": 1
+      },
+      "overwrites_performed": 0
+    }
+  },
+  {
+    "capability": "relations.v068_higher_exploit.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.391087+00:00",
+    "summary": {
+      "v068_higher_retrieved": 40,
+      "compositions_of_compositions_created": 20,
+      "manual_recreation_used": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "propagation.density_waves.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.391175+00:00",
+    "summary": {
+      "waves_executed": 1,
+      "reactivated_count": 35,
+      "trace_loops_blocked": 1,
+      "alternative_branches_preserved": true
+    }
+  },
+  {
+    "capability": "capability.rare_compose.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.407392+00:00",
+    "summary": {
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_mobilized": [
+        "0.64",
+        "0.69"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "concept.density_deepen.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.407416+00:00",
+    "summary": {
+      "deepened_count": 50,
+      "neighbor_auto_propagation_blocked": true,
+      "absent_facts_invented": false
+    }
+  },
+  {
+    "capability": "phenomenon.g123_reconstruct.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.407461+00:00",
+    "summary": {
+      "network_id": "95c507f4-f06d-573f-9271-21d599a62c97",
+      "phenomena_reconstructed": 3,
+      "descriptive_vs_operational_distinguished": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "science.v068_extend_network.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.413068+00:00",
+    "summary": {
+      "executed": true,
+      "retrieved_v068_count": 3,
+      "orbital_velocity_m_s": 29785.1422,
+      "inverse_axis_m": 149597870700.0,
+      "oscillator_quality_factor_Q": 5.0,
+      "mm_saturation_fraction": 0.666667,
+      "derived_ids": [
+        "5559247b-f4fb-59d7-9ef4-e6e7004ebd27"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.riemann_ns.converge_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.413117+00:00",
+    "summary": {
+      "cross_domain_bridges": 4,
+      "open_problem_solved": false,
+      "external_repos_modified": false,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_densify.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.413197+00:00",
+    "summary": {
+      "transform_id": "d6b3b74f-3f34-5108-b12f-7eba09ad919b",
+      "dimensions_applied": 4,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "biology.mechanisms_network.deepen_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416318+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "mechanisms_linked": 6,
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "representation.multi_densify.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416358+00:00",
+    "summary": {
+      "connected_count": 12,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_dense.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416378+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "passages": 4,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "method.path_compose.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416392+00:00",
+    "summary": {
+      "executed_count": 11,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Ouroboros",
+        "Anti_Ouroboros"
+      ],
+      "formalisms_invented": false,
+      "external_engines_rebuilt": false
+    }
+  },
+  {
+    "capability": "history.symbolic_transmission.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416402+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "confrontation.derived_results.exec_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:27.416425+00:00",
+    "summary": {
+      "shared_premises": [
+        "G",
+        "M",
+        "a"
+      ],
+      "independent_confirmation_claimed": false,
+      "self_justification_blocked": true,
+      "revisions_preserved": true
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:38.279499+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v069.json",
+      "manifest_updated": true,
+      "node_count": 177636,
+      "relation_count": 149762,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v069_density.compute_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:38.279757+00:00",
+    "summary": {
+      "metrics": {
+        "objects_scanned": 20000,
+        "objects_selected": 20000,
+        "objects_exploited": 1500,
+        "objects_transformed": 1500,
+        "knowledge_deepened": 1550,
+        "source_to_derived_relations": 1500,
+        "preexisting_intellectual_relations": 2008,
+        "documentary_technical_relations": 0,
+        "candidate_relations": 1,
+        "established_relations": 1,
+        "meta_relations_created": 20,
+        "relations_between_sets": 1,
+        "network_to_network_relations": 4,
+        "multi_angle_relations": 3,
+        "interdisciplinary_relations": 604,
+        "paths_built_and_reused": 3,
+        "transformations_executed": 1500,
+        "cross_version_compositions": 1,
+        "historical_capabilities_executed": 3,
+        "methods_executed": 11,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "mechanisms_composed": 6,
+        "representations_connected": 12,
+        "derived_knowledge_created": 1,
+        "recursive_wave_results": 35,
+        "useful_reactivations": 35,
+        "cumulative_distinct_ids_covered": 120000,
+        "disciplines_covered": 4,
+        "new_business_responsibilities": 22,
+        "historical_operators_deepened": 2,
+        "canonical_patrimony_growth_nodes": 1522,
+        "disk_free_gb": 114.154
+      },
+      "density_metrics": {
+        "distinct_intellectual_linked": 400,
+        "avg_relations_per_node": 13.018,
+        "isolated_before": 0,
+        "isolated_after": 0,
+        "predicate_diversity": 21,
+        "technical_traces_excluded": true
+      },
+      "named_examples": [
+        {
+          "name": "V068_Scientific_Extension_V069",
+          "upstream_ids": [
+            "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+            "f7c4daee-91e3-5362-b21a-b0900d72f0ee",
+            "eaa7b984-3eae-575b-a391-09817acff60d"
+          ],
+          "derived_ids": [
+            "5559247b-f4fb-59d7-9ef4-e6e7004ebd27"
+          ],
+          "orbital_velocity_m_s": 29785.1422,
+          "inverse_axis_m": 149597870700.0,
+          "oscillator_quality_factor_Q": 5.0,
+          "mm_saturation_fraction": 0.666667,
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Preexisting_Intellectual_Densification_V069",
+          "nodes_evaluated": 600,
+          "preexisting_relations_created": 1800,
+          "isolated_before": 0,
+          "isolated_after": 0,
+          "avg_relations_per_node": 11.12,
+          "predicate_diversity": 3
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v069_invariants.verify_v069",
+    "ok": true,
+    "timestamp": "2026-12-09T20:47:38.291546+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v069_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2768
+    }
+  }
+]

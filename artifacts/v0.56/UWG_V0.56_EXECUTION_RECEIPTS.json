@@ -1,0 +1,586 @@
+{
+  "version": "0.56",
+  "started_at": "2026-12-09T14:13:54.451221+00:00",
+  "steps": {
+    "disk_check": {
+      "allowed": true,
+      "free_bytes": 42774429696,
+      "free_mb": 42774.43
+    },
+    "retrieved_v054_v055": {
+      "v054_paths_composed": 20,
+      "v055_recursive_paths": 6,
+      "derived_items": [
+        {
+          "derived_id": "c469de98-e71e-5742-9001-098344a44f40",
+          "executed": true,
+          "premise_chain": [
+            "v054_numeric_exec",
+            "v054_geo_norm",
+            "89cf6c37-e62f-5d69-934d-d43071092f4d",
+            "680a8077-32d3-5061-830b-661ee08a7945"
+          ],
+          "result_payload": {
+            "method": "recursive_derived_mean",
+            "aggregated_numeric": 4.25,
+            "input_count": 4,
+            "conditions": [
+              "compatible_units"
+            ]
+          },
+          "epistemic_tier": "derived_knowledge",
+          "self_justification_blocked": true
+        }
+      ],
+      "meta_items": [
+        {
+          "detected_relations": [
+            "conditional"
+          ],
+          "reciprocity_is_symmetry": false,
+          "transitivity_assumed": false,
+          "invented_relations_blocked": true
+        }
+      ]
+    },
+    "unified_search": {
+      "matches": [
+        {
+          "id": "c469de98-e71e-5742-9001-098344a44f40",
+          "layer": "differential",
+          "type": "derived_from_derived_v055"
+        },
+        {
+          "id": "d332d51b-ee3a-5972-8cf9-7e870cec60b9",
+          "layer": "sqlite",
+          "kind": "evidence"
+        },
+        {
+          "id": "f04e09ed-2340-55f0-a016-82555e39039d",
+          "layer": "sqlite",
+          "kind": "assertion"
+        },
+        {
+          "id": "1b83ded9-5713-50ce-90cf-00af9d9834da",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "aae18fbd-9dc4-547d-a39c-89470c12e4c6",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "1907eb7f-0326-5c24-91d1-698345429568",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "b84ff647-dd24-5bad-a690-b6ba6bec29a4",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "9f6a7f4b-cc17-5eb2-9190-edaa4ea91f1a",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        },
+        {
+          "id": "ca2b8d26-4adb-5cd9-b790-8d5945c79b69",
+          "layer": "sqlite",
+          "kind": "knowledge_summary"
+        }
+      ],
+      "from_sqlite": 9,
+      "from_differential": 1
+    },
+    "unified_navigate": {
+      "start_id": "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "steps": [],
+      "visited_count": 1
+    },
+    "combinatorial_execute": {
+      "executed_count": 23,
+      "results": [
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "c4592be7-ee5b-5d0f-b34a-0176659b814f",
+            "shared_invariants": [],
+            "conditions": [
+              "same_scale_and_regime"
+            ]
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "cf192cc7-bfdd-5bf7-b23e-e4813e1578d5",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "d4acb169-532b-5420-83ea-caf1940589b0",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "b24aff00-0960-535e-9c91-297d992c1b0c",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "086800eb-59d2-538d-ac88-970bb4b0d869",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "9d704ca3-c991-5f6d-8499-39c4321fcfd9",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "4971f113-ffa6-504f-a9da-a43d11a930a9",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "2748c811-7e3f-5766-87cb-cfa31a4b16af",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "14e2a7cb-8648-5caf-8417-4828b306b267",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "2b11a150-4ae9-5497-9e4a-1948cd3fecc5",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "knowledge_knowledge",
+          "payload": {
+            "composed": true,
+            "composition_id": "26a43994-2d17-5ed7-949b-7f416b937608",
+            "shared_invariants": [],
+            "conditions": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.invariants",
+              "phenomenon": "89cf6c37-e62f-5d69-934d-d43071092f4d"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.invariants",
+              "phenomenon": "680a8077-32d3-5061-830b-661ee08a7945"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.invariants",
+              "phenomenon": "1e706d52-ae88-54c8-9fe5-deaf413688fc"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.invariants",
+              "phenomenon": "3d41f557-59ad-5344-b977-3039ef50726a"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.invariants",
+              "phenomenon": "079ee0f9-35e2-5a43-a3e9-6089b5beff80"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.spectral",
+              "phenomenon": "89cf6c37-e62f-5d69-934d-d43071092f4d"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.spectral",
+              "phenomenon": "680a8077-32d3-5061-830b-661ee08a7945"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.spectral",
+              "phenomenon": "1e706d52-ae88-54c8-9fe5-deaf413688fc"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.spectral",
+              "phenomenon": "3d41f557-59ad-5344-b977-3039ef50726a"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "method_phenomenon",
+          "payload": {
+            "composed": true,
+            "study_plan": {
+              "method": "m.spectral",
+              "phenomenon": "079ee0f9-35e2-5a43-a3e9-6089b5beff80"
+            },
+            "missing_prerequisites": []
+          }
+        },
+        {
+          "type": "path_path",
+          "payload": {
+            "node_ids": [
+              "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+              "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+              "950b4b85-8349-4fc4-a4df-795706c24a91",
+              "a8194808-8f13-472c-8db9-0028155a242f",
+              "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+            ],
+            "predicates": [
+              "INTERNAL_CANDIDATE_LINK",
+              "INTERNAL_CANDIDATE_LINK",
+              "INTERNAL_CANDIDATE_LINK",
+              "INTERNAL_CANDIDATE_LINK"
+            ],
+            "methods": [],
+            "conditions": [],
+            "provenances": [
+              "64757336-93ff-5969-9a10-7398feee05ff",
+              "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+              "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+              "df8660c2-a37e-59d0-ab14-76cca9105d76"
+            ],
+            "composition_rule": "combinatorial_path_v056",
+            "epistemic_status": "derived"
+          }
+        },
+        {
+          "type": "repr_repr",
+          "payload": {
+            "composed": true,
+            "combined_repr": "graph+tree34@89cf6c37-e62f-5d69-934d-d43071092f4d",
+            "losses": [
+              "cross_projection_context_loss"
+            ]
+          }
+        }
+      ],
+      "by_combination_type": {
+        "knowledge_knowledge": 11,
+        "method_phenomenon": 10,
+        "path_path": 1,
+        "repr_repr": 1
+      },
+      "cartesian_blind_rejected": true
+    },
+    "higher_order_obj": {
+      "object_id": "v056_comp_rel_1",
+      "inspectable": true,
+      "predicates": [
+        "DRIVES",
+        "MODULATES"
+      ],
+      "premises": [
+        "89cf6c37-e62f-5d69-934d-d43071092f4d"
+      ],
+      "conditions": [
+        "compatible_regime"
+      ]
+    },
+    "higher_order_rel": {
+      "built": true,
+      "higher_order_id": "c0043ab1-dfc2-519a-9587-ecc0de479feb",
+      "transitivity_assumed": false,
+      "reciprocity_is_symmetry": false
+    },
+    "derivations_multi_gen": {
+      "gen1": {
+        "derived_id": "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+        "generation": 1,
+        "premise_chain": [
+          "89cf6c37-e62f-5d69-934d-d43071092f4d",
+          "680a8077-32d3-5061-830b-661ee08a7945"
+        ],
+        "result_payload": {
+          "operation": "mean",
+          "value": 6.0,
+          "conditions": [
+            "same_scale"
+          ]
+        },
+        "self_justification_blocked": true
+      },
+      "gen2": {
+        "derived_id": "ea5a543f-18bd-5c78-973c-c8dd39767523",
+        "generation": 2,
+        "premise_chain": [
+          "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+          "89cf6c37-e62f-5d69-934d-d43071092f4d",
+          "680a8077-32d3-5061-830b-661ee08a7945"
+        ],
+        "result_payload": {
+          "operation": "mean",
+          "value": 6.0,
+          "conditions": [
+            "same_scale"
+          ]
+        },
+        "self_justification_blocked": true
+      },
+      "gen3": {
+        "derived_id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+        "generation": 3,
+        "premise_chain": [
+          "ea5a543f-18bd-5c78-973c-c8dd39767523",
+          "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+          "89cf6c37-e62f-5d69-934d-d43071092f4d",
+          "680a8077-32d3-5061-830b-661ee08a7945"
+        ],
+        "result_payload": {
+          "operation": "mean",
+          "value": 6.0,
+          "conditions": [
+            "same_scale"
+          ]
+        },
+        "self_justification_blocked": true
+      },
+      "independence_guard": {
+        "shared_premises": [
+          "680a8077-32d3-5061-830b-661ee08a7945",
+          "89cf6c37-e62f-5d69-934d-d43071092f4d"
+        ],
+        "independent_confirmations": false,
+        "reason": "shared_premises_prevent_independent_confirmation"
+      }
+    },
+    "path_convergence": {
+      "convergence_points": [
+        "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+        "a8194808-8f13-472c-8db9-0028155a242f",
+        "950b4b85-8349-4fc4-a4df-795706c24a91"
+      ],
+      "bifurcations": [
+        "950b4b85-8349-4fc4-a4df-795706c24a91",
+        "a8194808-8f13-472c-8db9-0028155a242f",
+        "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+        "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+        "376af177-e082-49c5-b444-ab4b1a05c3b3"
+      ],
+      "complementary_pairs": 13,
+      "opposing_pairs": 0
+    },
+    "dim_compose": {
+      "composed_chain": [
+        "angle",
+        "scale",
+        "representation"
+      ],
+      "conserved_invariants": [],
+      "cumulative_losses": [
+        "loss_under_angle",
+        "loss_under_scale",
+        "loss_under_representation"
+      ],
+      "unlocked_relations": [
+        "unlocked_via_angle_scale_representation"
+      ],
+      "metadata_only_rejected": true
+    },
+    "repr_path": {
+      "path": [
+        "graph",
+        "tree34",
+        "equation"
+      ],
+      "invented_coords": false,
+      "obsidia_reconstructed": false
+    },
+    "method_compose": {
+      "executed": true,
+      "composed_methods": [
+        "invariants",
+        "residuals"
+      ],
+      "outputs": {
+        "invariants": [],
+        "residuals": "residual_check_on_89cf6c37-e62f-5d69-934d-d43071092f4d"
+      },
+      "declared_only_rejected": true
+    },
+    "riemann_ns": {
+      "combined_methods": [
+        "spectral_decomposition",
+        "sobolev_estimates",
+        "invariants"
+      ],
+      "proof_claimed": false
+    },
+    "history_link": {
+      "linked": true,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "propagation_trigger": {
+      "result_id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+      "opened_explorations": [
+        "concept_deepen",
+        "method_apply",
+        "repr_bridge",
+        "contradiction_check"
+      ],
+      "reactivation_targets": [
+        "ea5a543f-18bd-5c78-973c-c8dd39767523",
+        "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "candidate_auto_promoted": false
+    },
+    "queue_resume": {
+      "queue_id": "8e0fb150-c5da-5ff3-b0df-b937e1b6c1c7",
+      "resumed_from_v055": true,
+      "status": "INITIALIZED"
+    },
+    "wave_step": {
+      "waves_completed": 4,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "atomic_write": {
+      "written_count": 3,
+      "total_entries": 3,
+      "journal_bytes": 929,
+      "atomic": true
+    },
+    "journal_integrity": {
+      "valid_lines": 3,
+      "corrupt_lines": 0,
+      "clean": true
+    },
+    "manifest": {
+      "manifest_id": "f4a1b669-6b35-5865-a3eb-e8f08efc416a",
+      "written": true,
+      "reconstructible": true
+    },
+    "restart_verify": {
+      "restart_verified": true,
+      "distinct_reusable_entries": 7,
+      "baseline_present": true
+    },
+    "post_restart_reuse": {
+      "reusable": true,
+      "retrieved_record": {
+        "id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+        "type": "derived_gen3_v056",
+        "depends_on": [
+          "ea5a543f-18bd-5c78-973c-c8dd39767523",
+          "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+          "89cf6c37-e62f-5d69-934d-d43071092f4d",
+          "680a8077-32d3-5061-830b-661ee08a7945"
+        ],
+        "payload": {
+          "operation": "mean",
+          "value": 6.0,
+          "conditions": [
+            "same_scale"
+          ]
+        },
+        "ts": "2026-12-09T14:13:57.379114+00:00"
+      },
+      "total_reusable": 3
+    }
+  },
+  "finished_at": "2026-12-09T14:13:57.430673+00:00"
+}

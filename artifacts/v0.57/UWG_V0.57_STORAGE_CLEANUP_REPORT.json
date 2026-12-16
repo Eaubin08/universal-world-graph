@@ -1,0 +1,294 @@
+{
+  "version": "0.57",
+  "generated_at": "2026-12-09T14:50:55.062309+00:00",
+  "free_bytes_before": 45792710656,
+  "free_bytes_after": 115113418752,
+  "recovered_bytes": 69320708096,
+  "recovered_gb": 69.321,
+  "canonical_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "canonical_db_size_bytes": 1700085760,
+  "historical_bases_integrated": 69,
+  "redundant_copies_deleted_count": 69,
+  "deleted_files": [
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\historical_memory_candidate.sqlite3",
+      "size_bytes": 52432896
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\v018_execution_candidate.sqlite3",
+      "size_bytes": 397312
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_cognitive_quality.sqlite3",
+      "size_bytes": 167936
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle.sqlite3",
+      "size_bytes": 2289664
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v2.sqlite3",
+      "size_bytes": 3338240
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v3.sqlite3",
+      "size_bytes": 2895872
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v4.sqlite3",
+      "size_bytes": 2686976
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v5.sqlite3",
+      "size_bytes": 2330624
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate.sqlite3",
+      "size_bytes": 12521472
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v10.sqlite3",
+      "size_bytes": 12058624
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v11.sqlite3",
+      "size_bytes": 12070912
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v12.sqlite3",
+      "size_bytes": 12075008
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v2.sqlite3",
+      "size_bytes": 3678208
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v3.sqlite3",
+      "size_bytes": 3559424
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v4.sqlite3",
+      "size_bytes": 12111872
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v5.sqlite3",
+      "size_bytes": 12103680
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v6.sqlite3",
+      "size_bytes": 12099584
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v7.sqlite3",
+      "size_bytes": 12099584
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v8.sqlite3",
+      "size_bytes": 12099584
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v9.sqlite3",
+      "size_bytes": 12083200
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.21\\uwg_v021_candidate.sqlite3",
+      "size_bytes": 64847872
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+      "size_bytes": 157847552
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.23\\uwg_v023_candidate.sqlite3",
+      "size_bytes": 753684480
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\uwg_v024_candidate.sqlite3",
+      "size_bytes": 857460736
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.25\\uwg_v025_candidate.sqlite3",
+      "size_bytes": 884551680
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.26\\uwg_v026_candidate.sqlite3",
+      "size_bytes": 892485632
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+      "size_bytes": 1182429184
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+      "size_bytes": 1182429184
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\snapshots\\uwg_v029_candidate.continuation_checkpoint.sqlite3",
+      "size_bytes": 1182429184
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\uwg_v029_candidate.sqlite3",
+      "size_bytes": 1425854464
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.30\\uwg_v030_candidate.sqlite3",
+      "size_bytes": 1525780480
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.31\\uwg_v031_candidate.sqlite3",
+      "size_bytes": 1610309632
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.32\\uwg_v032_candidate.sqlite3",
+      "size_bytes": 1613074432
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.33\\uwg_v033_candidate.sqlite3",
+      "size_bytes": 1613074432
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.34\\uwg_v034_candidate.sqlite3",
+      "size_bytes": 1613074432
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.35\\uwg_v035_candidate.sqlite3",
+      "size_bytes": 1613074432
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.36\\uwg_v036_candidate.sqlite3",
+      "size_bytes": 1642274816
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.37\\uwg_v037_candidate.sqlite3",
+      "size_bytes": 1642274816
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.38\\uwg_v038_candidate.sqlite3",
+      "size_bytes": 1642274816
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_after_convergence_block_001.sqlite3",
+      "size_bytes": 1642315776
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_baseline_from_v038.sqlite3",
+      "size_bytes": 1642274816
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+      "size_bytes": 1642315776
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\checkpoints\\uwg_v041_final.sqlite3",
+      "size_bytes": 1642602496
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\uwg_v041_candidate.sqlite3",
+      "size_bytes": 1642602496
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_candidate.sqlite3",
+      "size_bytes": 1643433984
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_final_checkpoint.sqlite3",
+      "size_bytes": 1643433984
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_candidate.sqlite3",
+      "size_bytes": 1643560960
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_final_checkpoint.sqlite3",
+      "size_bytes": 1643560960
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_candidate.sqlite3",
+      "size_bytes": 1643573248
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_final_checkpoint.sqlite3",
+      "size_bytes": 1643573248
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_candidate.sqlite3",
+      "size_bytes": 1643606016
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_final_checkpoint.sqlite3",
+      "size_bytes": 1643606016
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_candidate.sqlite3",
+      "size_bytes": 1643634688
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_final_checkpoint.sqlite3",
+      "size_bytes": 1643634688
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_candidate.sqlite3",
+      "size_bytes": 1643671552
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_final_checkpoint.sqlite3",
+      "size_bytes": 1643671552
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_candidate.sqlite3",
+      "size_bytes": 1643679744
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_final_checkpoint.sqlite3",
+      "size_bytes": 1643679744
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_candidate.sqlite3",
+      "size_bytes": 1644015616
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_final_checkpoint.sqlite3",
+      "size_bytes": 1644015616
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_candidate.sqlite3",
+      "size_bytes": 1644179456
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_final_checkpoint.sqlite3",
+      "size_bytes": 1644179456
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_candidate.sqlite3",
+      "size_bytes": 1644539904
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_final_checkpoint.sqlite3",
+      "size_bytes": 1644539904
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_candidate.sqlite3",
+      "size_bytes": 1644654592
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_final_checkpoint.sqlite3",
+      "size_bytes": 1644654592
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.53\\uwg_v053_candidate.sqlite3",
+      "size_bytes": 1646678016
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v03-cli-smoke.sqlite3",
+      "size_bytes": 94208
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v04-cli-smoke.sqlite3",
+      "size_bytes": 94208
+    }
+  ],
+  "kept_files": [],
+  "final_integrity": "ok",
+  "restorable_backup_available": true,
+  "backup_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\backups\\worldgraph_v057_backup.sqlite3"
+}

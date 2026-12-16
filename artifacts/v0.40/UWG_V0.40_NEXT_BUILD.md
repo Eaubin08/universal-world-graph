@@ -1,0 +1,3 @@
+# UWG V0.40 — suite de construction
+
+Checkpoint partiel. Poursuivre la convergence à partir du candidat persistant et de la file V0.40. Priorités : examiner les lacunes restantes avec des sources autorisées; relier concepts, phénomènes, méthodes et chemins par preuve; produire davantage de résultats métier substantiels sur le patrimoine réel; valider les parcours reprenables après fermeture/redémarrage; relier les lois et expressions aux conditions, unités et observations; étendre les vues seulement quand les données et référentiels sont compatibles. Ne pas appeler une lacune résolue sur la seule couverture de formes. Préserver les checkpoints V0.38 et V0.40.

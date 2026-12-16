@@ -1,0 +1,156 @@
+{
+  "fluid_network": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "d8df52c4-cf47-59f6-a587-4bab34bbb3f4",
+    "flow_rate_m3_s": 0.00294524,
+    "power_loss_W_m": 1.265887,
+    "sensitivity_dP_dU_ratio": 2.75,
+    "units": {
+      "flow_rate": "m^3/s",
+      "power_loss_per_L": "W/m"
+    },
+    "upstream_ids": [
+      "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "efbc6b3e-de31-56fb-923e-f118d1e55144",
+      "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+    ],
+    "hypotheses": [
+      "steady_incompressible_turbulent_circular_pipe_flow",
+      "blasius_friction_scaling_dp_prop_U_1_75"
+    ],
+    "limits": [
+      "inherits_blasius_smooth_pipe_4000_to_1e5_bounds",
+      "analytic_derivation_not_empirically_measured"
+    ],
+    "empirical_validation_claimed": false,
+    "epistemic_status": "derived_analytic_network"
+  },
+  "thermo_radiation": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "7323d96a-0bb9-5636-9422-ca5255c95cb1",
+    "carnot_efficiency_reused": 0.625,
+    "work_output_J": 1250.0,
+    "heat_rejected_J": 750.0,
+    "radiative_flux_reused_W_m2": 63200699.73479,
+    "radiative_power_W": 94801049.6022,
+    "limits": [
+      "carnot_is_reversible_upper_bound_only",
+      "radiative_power_assumes_uniform_isothermal_surface"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "number_theory": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "5876e601-03d1-55b7-9edb-e6f83a2977cb",
+    "x": 1000000,
+    "exact_pi_x": 78498,
+    "asymptotic_x_ln_x": 72382.413651,
+    "residual_exact_minus_asym": 6115.586349,
+    "relative_error": 0.077908,
+    "limits": [
+      "exact_sieve_tractable_only_for_bounded_x",
+      "does_not_resolve_riemann_hypothesis"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "snell": {
+    "executed": true,
+    "blocked": false,
+    "model_kind": "snell_refraction",
+    "derived_id": "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+    "result_value": 22.030109,
+    "unit": "deg",
+    "formula": "theta2 = arcsin((n1/n2)*sin(theta1))",
+    "hypotheses": [
+      "homogeneous_isotropic_linear_dielectrics",
+      "planar_interface"
+    ],
+    "limits": [
+      "ignores_birefringence_and_dispersion"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "ohm": {
+    "executed": true,
+    "blocked": false,
+    "model_kind": "ohm_joule_power",
+    "derived_id": "cb891277-b294-5323-9315-6970a3f54e9c",
+    "result_value": 75.0,
+    "unit": "W",
+    "formula": "P = I^2 * R",
+    "hypotheses": [
+      "ohmic_linear_resistor",
+      "steady_dc_or_rms_current"
+    ],
+    "limits": [
+      "constant_R_ignores_temperature_coefficient"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "beer_lambert": {
+    "executed": true,
+    "blocked": false,
+    "model_kind": "beer_lambert_transmittance",
+    "derived_id": "20a35968-13eb-5f41-8ff1-82878989bf2f",
+    "result_value": 0.501187,
+    "unit": "dimensionless",
+    "formula": "T = 10^(-epsilon * c * l)",
+    "hypotheses": [
+      "monochromatic_collimated_beam",
+      "dilute_non_scattering_solution"
+    ],
+    "limits": [
+      "breaks_down_at_high_concentration_or_scattering"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "validity_propagation": {
+    "propagated_ok": true,
+    "combined_premises": [
+      "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "efbc6b3e-de31-56fb-923e-f118d1e55144"
+    ],
+    "combined_hypotheses": [
+      "steady_incompressible_turbulent_circular_pipe_flow",
+      "blasius_friction_scaling_dp_prop_U_1_75"
+    ],
+    "combined_limits": [
+      "inherits_blasius_smooth_pipe_4000_to_1e5_bounds",
+      "analytic_derivation_not_empirically_measured",
+      "no_empirical_measurement_claimed"
+    ],
+    "combined_units": {
+      "flow_rate": "m^3/s",
+      "power_loss_per_L": "W/m"
+    },
+    "upstream_limits_preserved": true,
+    "epistemic_status": "derived_analytic_network"
+  },
+  "obsidia": {
+    "pillars": [
+      "riemann",
+      "navier_stokes",
+      "dynamical_systems",
+      "spectral_structures",
+      "topology",
+      "invariants",
+      "bio_memory",
+      "collective_intelligence",
+      "symbolism",
+      "cognitive_architectures"
+    ],
+    "v064_derived_count": 16,
+    "open_problem_solved": false,
+    "external_repos_modified": false
+  },
+  "history": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "succession_is_causality": false,
+    "events_count": 79
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "active_candidate": "artifacts/v0.40/uwg_v040_candidate.sqlite3",
+  "baseline_checkpoint": "artifacts/v0.40/checkpoints/uwg_v040_baseline_from_v038.sqlite3",
+  "candidate_integrity": "ok",
+  "candidate_logical_content_sha256": "f10a752c6f05dde6d1b50f38fd76c1ea838e43a0ca57d21e863a7eefbcbe08e1",
+  "candidate_metrics": {
+    "bytes": 1642315776,
+    "events": 10826,
+    "jobs": 1,
+    "nodes": 166123,
+    "relations": 125352,
+    "revisions": 614
+  },
+  "candidate_sha256": "f866d66371eb5499a6a9247f5f333de7831dca7b9ab51665b3325b4a1a492966",
+  "checkpoint_metrics_match": {
+    "events": true,
+    "integrity": true,
+    "jobs": true,
+    "nodes": true,
+    "relations": true,
+    "revisions": true
+  },
+  "coherent_backup_method": "SQLite online backup API; checkpoint is a distinct, integrity-checked file with physical and logical SHA-256 values",
+  "free_bytes_at_creation": 53068054528,
+  "logical_contents_match": true,
+  "original_v039_candidate": "not created in V0.39; V0.40 candidate was bootstrapped by coherent read-only backup from V0.38 while preserving 1000 V0.39 software contracts",
+  "physical_database_hashes_may_differ_after_sqlite_backup": true,
+  "post_checkpoint_logical_content_sha256": "f10a752c6f05dde6d1b50f38fd76c1ea838e43a0ca57d21e863a7eefbcbe08e1",
+  "post_checkpoint_sha256": "54d0f415d86a31a10202164d4270c6745ab5990988ec3229eb450e71e9e61596",
+  "post_convergence_checkpoint": "artifacts/v0.40/checkpoints/uwg_v040_after_convergence_block_001.sqlite3",
+  "restore_helper_tested_on_isolated_sqlite_fixture": true,
+  "restore_mechanism": "restore_to_new_path verifies integrity, physical hash, logical content hash and record counts, refuses overwrites and never promotes over the active candidate",
+  "source_bytes": 1642274816,
+  "v038_source_read_only": true,
+  "v038_source_unchanged": true,
+  "version": "V0.40"
+}

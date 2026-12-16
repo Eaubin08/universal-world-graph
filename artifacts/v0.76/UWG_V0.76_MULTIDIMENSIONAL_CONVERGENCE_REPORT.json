@@ -1,0 +1,96 @@
+{
+  "dimensions_15d": {
+    "status": "OK",
+    "subject": "uwg_v076_canonical_patrimony",
+    "total_dimensions": 15,
+    "observed_count": 4,
+    "unspecified_count": 11,
+    "invented_coordinates": false,
+    "projection": {
+      "ontological": {
+        "value": "entity_or_concept",
+        "status": "OBSERVED"
+      },
+      "structural": {
+        "value": "graph_node_and_edges",
+        "status": "OBSERVED"
+      },
+      "functional": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "causal": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "temporal": {
+        "value": "versioned_revision",
+        "status": "OBSERVED"
+      },
+      "spatial": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "scalar": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "energetic": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "informational": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "methodological": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "epistemic": {
+        "value": "source_attributed",
+        "status": "OBSERVED"
+      },
+      "relational": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "symbolic": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "teleological": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      },
+      "contextual": {
+        "value": null,
+        "status": "UNSPECIFIED_NO_INVENTED_COORD"
+      }
+    }
+  },
+  "representations_15": {
+    "status": "OK",
+    "object_id": "uwg_v076_canonical_patrimony",
+    "total_representations": 15,
+    "active_representations_count": 4,
+    "invented_weights": false,
+    "representations": {
+      "symbolic": "ACTIVE",
+      "relational_graph": "ACTIVE",
+      "algebraic": "ABSENT_NOT_INVENTED",
+      "geometric": "ABSENT_NOT_INVENTED",
+      "topological": "ABSENT_NOT_INVENTED",
+      "temporal_sequence": "ABSENT_NOT_INVENTED",
+      "spatial_map": "ABSENT_NOT_INVENTED",
+      "procedural_method": "ACTIVE",
+      "path_trajectory": "ABSENT_NOT_INVENTED",
+      "hierarchical_tree": "ABSENT_NOT_INVENTED",
+      "fractal_scale": "ABSENT_NOT_INVENTED",
+      "causal_network": "ABSENT_NOT_INVENTED",
+      "linguistic": "ABSENT_NOT_INVENTED",
+      "physical_law": "ABSENT_NOT_INVENTED",
+      "epistemic_provenance": "ACTIVE"
+    }
+  }
+}

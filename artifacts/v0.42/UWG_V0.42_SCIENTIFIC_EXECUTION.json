@@ -1,0 +1,254 @@
+{
+  "calculation_1000K": {
+    "business_status": "BUSINESS_RESULT_COMPLETE",
+    "calculation_id": "59a848b9-0a37-51a6-ae72-b1b96daa1a22",
+    "calculation_is_not_observation": true,
+    "model_id": "5e2dc1bf-f7da-598a-9e67-37b174c215e9",
+    "persisted": true,
+    "provenance_ids": [
+      "84a83113-20a7-5a52-8acd-2c0779668fc2"
+    ],
+    "scientific_validation_established": false,
+    "simulation_performed": false,
+    "species": "water",
+    "temperature_k": 1000.0,
+    "temperature_valid": true,
+    "units": {
+      "Cp": "J/mol/K",
+      "Hcorr": "kJ/mol",
+      "S": "J/mol/K"
+    },
+    "values": {
+      "Cp": {
+        "unit": "J/mol/K",
+        "value": 41.265608
+      },
+      "Hcorr": {
+        "unit": "kJ/mol",
+        "value": 26.00237633333333
+      },
+      "S": {
+        "unit": "J/mol/K",
+        "value": 232.74003533333334
+      }
+    }
+  },
+  "empirical_validation_established": false,
+  "limitations": [
+    "No compatible independent observation was present in the exercised records.",
+    "Calculation outputs are generated from source-attributed coefficients and are not observations or empirical validation.",
+    "Two content-hash-specific source snapshots were retained; repeated identical coefficient sets retain separate source lineage."
+  ],
+  "model_validation": [
+    {
+      "model_id": "5e2dc1bf-f7da-598a-9e67-37b174c215e9",
+      "validation": {
+        "limitations": [
+          "unit compatibility and source completeness are structural checks, not independent scientific validation",
+          "parameter uncertainty is not supplied by the selected table representation"
+        ],
+        "missing_coefficients": [],
+        "model_id": "5e2dc1bf-f7da-598a-9e67-37b174c215e9",
+        "provenance_ids": [
+          "84a83113-20a7-5a52-8acd-2c0779668fc2"
+        ],
+        "temperature_range": {
+          "max_k": 1700.0,
+          "min_k": 500.0
+        },
+        "unit_checks": [
+          {
+            "coefficient": "A",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "B",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "C",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "D",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "E",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "F",
+            "compatible": true,
+            "expected": "kJ/mol",
+            "unit": "kJ/mol"
+          },
+          {
+            "coefficient": "G",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "H",
+            "compatible": true,
+            "expected": "kJ/mol",
+            "unit": "kJ/mol"
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "model_id": "ffc280d2-e609-5f20-a78f-7ef191ca9825",
+      "validation": {
+        "limitations": [
+          "unit compatibility and source completeness are structural checks, not independent scientific validation",
+          "parameter uncertainty is not supplied by the selected table representation"
+        ],
+        "missing_coefficients": [],
+        "model_id": "ffc280d2-e609-5f20-a78f-7ef191ca9825",
+        "provenance_ids": [
+          "84a83113-20a7-5a52-8acd-2c0779668fc2"
+        ],
+        "temperature_range": {
+          "max_k": 6000.0,
+          "min_k": 1700.0
+        },
+        "unit_checks": [
+          {
+            "coefficient": "A",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "B",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "C",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "D",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "E",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "F",
+            "compatible": true,
+            "expected": "kJ/mol",
+            "unit": "kJ/mol"
+          },
+          {
+            "coefficient": "G",
+            "compatible": true,
+            "expected": "J/mol/K",
+            "unit": "J/mol/K"
+          },
+          {
+            "coefficient": "H",
+            "compatible": true,
+            "expected": "kJ/mol",
+            "unit": "kJ/mol"
+          }
+        ],
+        "valid": true
+      }
+    }
+  ],
+  "observation_comparison": {
+    "comparable": false,
+    "interpretation": "No comparison performed.",
+    "missing_parts": [
+      "observation_record"
+    ],
+    "residual": null,
+    "unit_conversion": null
+  },
+  "parameter_epistemic_status": "source_attributed; source table values, not measurements",
+  "range_boundary_comparison_1700K": {
+    "boundary_temperature_k": 1700.0,
+    "continuity_status": "COMPUTED_BOUNDARY_DIFFERENCE",
+    "differences": {
+      "Cp": {
+        "unit": "J/mol/K",
+        "value": -0.00815304881314205
+      },
+      "Hcorr": {
+        "unit": "kJ/mol",
+        "value": -0.0029286771426484393
+      },
+      "S": {
+        "unit": "J/mol/K",
+        "value": -0.001604743138102549
+      }
+    },
+    "empirical_validation_claimed": false,
+    "interpretation": "Numerical continuity comparison of two coefficient ranges at their shared boundary; not an independent observation.",
+    "left_values": {
+      "Cp": {
+        "unit": "J/mol/K",
+        "value": 48.916822509307956
+      },
+      "Hcorr": {
+        "unit": "kJ/mol",
+        "value": 57.75979012084312
+      },
+      "S": {
+        "unit": "J/mol/K",
+        "value": 256.63130839297554
+      }
+    },
+    "models": [
+      "5e2dc1bf-f7da-598a-9e67-37b174c215e9",
+      "ffc280d2-e609-5f20-a78f-7ef191ca9825"
+    ],
+    "right_values": {
+      "Cp": {
+        "unit": "J/mol/K",
+        "value": 48.908669460494814
+      },
+      "Hcorr": {
+        "unit": "kJ/mol",
+        "value": 57.75686144370047
+      },
+      "S": {
+        "unit": "J/mol/K",
+        "value": 256.62970364983744
+      }
+    },
+    "species": "water"
+  },
+  "raw_source_body_persisted": false,
+  "source": "NIST Chemistry WebBook, SRD 69; Chase (1998)",
+  "source_access_mode_in_final_campaign": "reused_local_selected_fields_cache",
+  "source_attributed_relations_persisted": 37,
+  "source_snapshots_persisted": 2,
+  "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=1",
+  "v042_coefficient_records": 32,
+  "v042_shomate_models": 4,
+  "version": "V0.42"
+}

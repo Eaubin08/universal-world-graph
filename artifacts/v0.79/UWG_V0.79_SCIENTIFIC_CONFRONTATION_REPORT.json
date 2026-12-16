@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "reused_scientific_ids": [
+    "afcb6bb3-e172-5194-aefc-43f4174de82d",
+    "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+    "81ff301d-0f40-599f-bdda-ea39cb994bd7"
+  ],
+  "dispersion_model_hz": 152.183031,
+  "helmholtz_model_hz": 154.404248,
+  "observed_discrepancy_hz": 2.221217,
+  "same_physical_configuration": false,
+  "discrepancy_cause": "Free-field acoustic dispersion (lambda=2*pi/k, c=sqrt(gamma*P/rho)) vs lumped-element Helmholtz cavity geometry (neck area/length & cavity volume)",
+  "convergence_pressure_pa": 102942.811,
+  "convergence_pressure_delta_pa": 2940.5104,
+  "empirical_validation_claimed": false
+}

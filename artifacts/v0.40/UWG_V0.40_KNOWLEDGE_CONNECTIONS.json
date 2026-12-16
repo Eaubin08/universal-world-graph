@@ -1,0 +1,33 @@
+{
+  "four_form_contract": {
+    "conceptual": "concepts, definitions, properties, mechanisms, laws and representations",
+    "methodological": "methods, prerequisites, instruments, domains and application records",
+    "paths": "sources, evidence, locators, access routes and exploitation methods",
+    "world": "phenomena, events, states, observations and entities linked in the candidate"
+  },
+  "operators": [
+    "world.convergence.bundle.build",
+    "concept.explanation.reconstruct.graph",
+    "method.applicability.resolve.graph",
+    "path.accessible.bundle.resolve",
+    "phenomenon.g1g2g3.reconstruct",
+    "knowledge.gap.triage.local",
+    "knowledge.gap.workflow.start",
+    "knowledge.gap.workflow.resume",
+    "knowledge.relation.gap.candidates.discover",
+    "knowledge.relation.reviewed.integrate",
+    "knowledge.synthesis.from.structure.native",
+    "representation.forms.project.native",
+    "science.world.chain.resolve",
+    "representation.crossform.compare.graph"
+  ],
+  "persisted_candidate_effects": {
+    "derived_bundle_nodes": 2,
+    "derived_view_relations": 1,
+    "new_fact_assertions": 0,
+    "reviewed_relation_candidates_added_by_exercise": 0,
+    "structural_synthesis_nodes": 1
+  },
+  "relation_policy": "Only existing graph links are reported as facts. New candidates require explicit endpoint, evidence, provenance and human review; persisted derived views do not assert new world facts.",
+  "version": "V0.40"
+}

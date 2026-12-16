@@ -1,0 +1,492 @@
+{
+  "version": "0.57",
+  "files_audited": 69,
+  "strictly_redundant": 69,
+  "has_unique_data": 0,
+  "recoverable_bytes": 69318410240,
+  "plan_items": [
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\historical_memory_candidate.sqlite3",
+      "size_bytes": 52432896,
+      "sha256_prefix": "43497f887bad603f",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\v018_execution_candidate.sqlite3",
+      "size_bytes": 397312,
+      "sha256_prefix": "44e56b471cc5eeb3",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_cognitive_quality.sqlite3",
+      "size_bytes": 167936,
+      "sha256_prefix": "2644077d188881c1",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle.sqlite3",
+      "size_bytes": 2289664,
+      "sha256_prefix": "a1617b4352836ef7",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v2.sqlite3",
+      "size_bytes": 3338240,
+      "sha256_prefix": "0bbb78b96a865427",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v3.sqlite3",
+      "size_bytes": 2895872,
+      "sha256_prefix": "05a348b9d1a57249",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v4.sqlite3",
+      "size_bytes": 2686976,
+      "sha256_prefix": "a4d7546537ae029e",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v5.sqlite3",
+      "size_bytes": 2330624,
+      "sha256_prefix": "2251774594626abf",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate.sqlite3",
+      "size_bytes": 12521472,
+      "sha256_prefix": "d09bd34ca8b1080f",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v10.sqlite3",
+      "size_bytes": 12058624,
+      "sha256_prefix": "88e5116443f7dc31",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v11.sqlite3",
+      "size_bytes": 12070912,
+      "sha256_prefix": "c8376d6fd6a92390",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v12.sqlite3",
+      "size_bytes": 12075008,
+      "sha256_prefix": "2a5930dc266500f8",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v2.sqlite3",
+      "size_bytes": 3678208,
+      "sha256_prefix": "b56bb413966d92f5",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v3.sqlite3",
+      "size_bytes": 3559424,
+      "sha256_prefix": "68d2b158a897d6cb",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v4.sqlite3",
+      "size_bytes": 12111872,
+      "sha256_prefix": "08738882ef95077d",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v5.sqlite3",
+      "size_bytes": 12103680,
+      "sha256_prefix": "03de0b81a37c2e7c",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v6.sqlite3",
+      "size_bytes": 12099584,
+      "sha256_prefix": "cf6e53a6e23c9585",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v7.sqlite3",
+      "size_bytes": 12099584,
+      "sha256_prefix": "f1437b7ed4998725",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v8.sqlite3",
+      "size_bytes": 12099584,
+      "sha256_prefix": "0764733e428c7b0d",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v9.sqlite3",
+      "size_bytes": 12083200,
+      "sha256_prefix": "c73dd2079d90564c",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.21\\uwg_v021_candidate.sqlite3",
+      "size_bytes": 64847872,
+      "sha256_prefix": "af347a292a122093",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+      "size_bytes": 157847552,
+      "sha256_prefix": "f9dd47ab6f08a913",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.23\\uwg_v023_candidate.sqlite3",
+      "size_bytes": 753684480,
+      "sha256_prefix": "c6d5a04a59549d6d",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\uwg_v024_candidate.sqlite3",
+      "size_bytes": 857460736,
+      "sha256_prefix": "434028fa0dba987e",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.25\\uwg_v025_candidate.sqlite3",
+      "size_bytes": 884551680,
+      "sha256_prefix": "4fed4bc004517906",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.26\\uwg_v026_candidate.sqlite3",
+      "size_bytes": 892485632,
+      "sha256_prefix": "dd31ab56a7692cb9",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+      "size_bytes": 1182429184,
+      "sha256_prefix": "c836224091ceac51",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+      "size_bytes": 1182429184,
+      "sha256_prefix": "5f26fb0d676d0b29",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\snapshots\\uwg_v029_candidate.continuation_checkpoint.sqlite3",
+      "size_bytes": 1182429184,
+      "sha256_prefix": "689c692a18b8e721",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\uwg_v029_candidate.sqlite3",
+      "size_bytes": 1425854464,
+      "sha256_prefix": "dd721b4f56b611dc",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.30\\uwg_v030_candidate.sqlite3",
+      "size_bytes": 1525780480,
+      "sha256_prefix": "717e03a184fa1b9d",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.31\\uwg_v031_candidate.sqlite3",
+      "size_bytes": 1610309632,
+      "sha256_prefix": "45950a8671cebac6",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.32\\uwg_v032_candidate.sqlite3",
+      "size_bytes": 1613074432,
+      "sha256_prefix": "ff431ca3be93f646",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.33\\uwg_v033_candidate.sqlite3",
+      "size_bytes": 1613074432,
+      "sha256_prefix": "0b928984947bbee4",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.34\\uwg_v034_candidate.sqlite3",
+      "size_bytes": 1613074432,
+      "sha256_prefix": "ffe1a3bb5b560ae8",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.35\\uwg_v035_candidate.sqlite3",
+      "size_bytes": 1613074432,
+      "sha256_prefix": "fc696f5fa62419c3",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.36\\uwg_v036_candidate.sqlite3",
+      "size_bytes": 1642274816,
+      "sha256_prefix": "c0eb174997085e76",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.37\\uwg_v037_candidate.sqlite3",
+      "size_bytes": 1642274816,
+      "sha256_prefix": "a1c2eea80ef8f639",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.38\\uwg_v038_candidate.sqlite3",
+      "size_bytes": 1642274816,
+      "sha256_prefix": "683feee85844a535",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_after_convergence_block_001.sqlite3",
+      "size_bytes": 1642315776,
+      "sha256_prefix": "72c0240da24e5e55",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_baseline_from_v038.sqlite3",
+      "size_bytes": 1642274816,
+      "sha256_prefix": "683feee85844a535",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+      "size_bytes": 1642315776,
+      "sha256_prefix": "18b2c0101da1df31",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\checkpoints\\uwg_v041_final.sqlite3",
+      "size_bytes": 1642602496,
+      "sha256_prefix": "1fe4075a83f4448f",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\uwg_v041_candidate.sqlite3",
+      "size_bytes": 1642602496,
+      "sha256_prefix": "4ec4dac6eee50a23",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_candidate.sqlite3",
+      "size_bytes": 1643433984,
+      "sha256_prefix": "79445d879f2116f0",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_final_checkpoint.sqlite3",
+      "size_bytes": 1643433984,
+      "sha256_prefix": "992069f074fbb0f4",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_candidate.sqlite3",
+      "size_bytes": 1643560960,
+      "sha256_prefix": "630bc5a5a0bf9b67",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_final_checkpoint.sqlite3",
+      "size_bytes": 1643560960,
+      "sha256_prefix": "bd3d80ec3dd131fd",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_candidate.sqlite3",
+      "size_bytes": 1643573248,
+      "sha256_prefix": "38167ed5cee1a32e",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_final_checkpoint.sqlite3",
+      "size_bytes": 1643573248,
+      "sha256_prefix": "ff7aa3e9a9d0877e",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_candidate.sqlite3",
+      "size_bytes": 1643606016,
+      "sha256_prefix": "e1e7827a5f4e4dc6",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_final_checkpoint.sqlite3",
+      "size_bytes": 1643606016,
+      "sha256_prefix": "11136b11a01df78f",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_candidate.sqlite3",
+      "size_bytes": 1643634688,
+      "sha256_prefix": "5d4e4d448b565226",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_final_checkpoint.sqlite3",
+      "size_bytes": 1643634688,
+      "sha256_prefix": "7ed9091ed74dedf2",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_candidate.sqlite3",
+      "size_bytes": 1643671552,
+      "sha256_prefix": "3a9b95795f6bef22",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_final_checkpoint.sqlite3",
+      "size_bytes": 1643671552,
+      "sha256_prefix": "cbc9920fb1bfa8e0",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_candidate.sqlite3",
+      "size_bytes": 1643679744,
+      "sha256_prefix": "4b67bf9381b7de38",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_final_checkpoint.sqlite3",
+      "size_bytes": 1643679744,
+      "sha256_prefix": "f067f8dcd053ae0e",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_candidate.sqlite3",
+      "size_bytes": 1644015616,
+      "sha256_prefix": "9e5cda1ebc7ca8e4",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_final_checkpoint.sqlite3",
+      "size_bytes": 1644015616,
+      "sha256_prefix": "4483a53417b54357",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_candidate.sqlite3",
+      "size_bytes": 1644179456,
+      "sha256_prefix": "688b59cfbfef2df3",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_final_checkpoint.sqlite3",
+      "size_bytes": 1644179456,
+      "sha256_prefix": "695600cec39a8a11",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_candidate.sqlite3",
+      "size_bytes": 1644539904,
+      "sha256_prefix": "3dea217c922e1dac",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_final_checkpoint.sqlite3",
+      "size_bytes": 1644539904,
+      "sha256_prefix": "a3691633cb7b995c",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_candidate.sqlite3",
+      "size_bytes": 1644654592,
+      "sha256_prefix": "f60d7529b8f82008",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_final_checkpoint.sqlite3",
+      "size_bytes": 1644654592,
+      "sha256_prefix": "2247c599a55a65a7",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.53\\uwg_v053_candidate.sqlite3",
+      "size_bytes": 1646678016,
+      "sha256_prefix": "bfb564db5ddcfb40",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v03-cli-smoke.sqlite3",
+      "size_bytes": 94208,
+      "sha256_prefix": "0b336530766d0028",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    },
+    {
+      "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v04-cli-smoke.sqlite3",
+      "size_bytes": 94208,
+      "sha256_prefix": "b3b613d88245b427",
+      "strictly_redundant": true,
+      "status": "integrated_redundant"
+    }
+  ]
+}

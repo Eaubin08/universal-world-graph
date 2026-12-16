@@ -27,3 +27,12 @@ Le dépôt est actuellement public : pas de secrets, clés, archives ou code pri
 ## Sortie de passe
 
 Rapporter `IMPLEMENTED`, `TESTED_PASS`, `TESTED_FAIL`, `BLOCKED`, `MISSING_NATIVE_IMPLEMENTATION`, `NOT_IMPLEMENTED`. Conserver `RELEASE=HOLD` en attente de revue.
+
+## Doctrine Permanente de Persistance (V0.57+)
+
+- Chemin canonique permanent unique : `data/canonical/worldgraph.sqlite3` (manifeste dans `data/canonical/manifest.json`, révisions dans `data/canonical/revisions/`, sauvegardes indépendantes dans `data/canonical/backups/`).
+- Enrichissement cumulatif obligatoire : toutes les versions (V0.57+) ouvrent et enrichissent transactionnellement `data/canonical/worldgraph.sqlite3` et reprennent les curseurs/résultats existants.
+- Interdiction de créer des copies SQLite complètes par version dans `artifacts/v0.xx/` ou de reconstruire la mémoire à chaque passe (voir [docs/PERSISTENCE_DOCTRINE.md](docs/PERSISTENCE_DOCTRINE.md)).
+- `artifacts/v0.xx/` ne contient que les rapports, métriques, reçus, registres, manifestes de révision, tests et files de reprise.
+- Aucune suppression de fichier contenant des données uniques non intégrées ; aucun WAL/SHM actif supprimé manuellement.
+- **Unification Runtime (V0.86+)** : `RuntimeEngine`, `CLI` et `HTTP` résolvent exclusivement `CANONICAL_DB_PATH` (`data/canonical/worldgraph.sqlite3`) en production ; l'ancien chemin `data/worldgraph.sqlite3` est interdit et `WORLDGRAPH_DB` ne peut pas détourner le patrimoine de production (réservé aux petites bases isolées de test).

@@ -43,6 +43,8 @@ def norm(value: str) -> set[str]:
 
 def create_candidate_copy() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    from worldgraph.canonical_storage import guard_no_legacy_or_duplicate_production_db
+    guard_no_legacy_or_duplicate_production_db(CANDIDATE_DB)
     if CANDIDATE_DB.exists():
         return
     if not BASE_DB.exists():

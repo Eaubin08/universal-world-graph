@@ -1,0 +1,153 @@
+{
+  "status": "OK",
+  "form_counts": {
+    "world": 15,
+    "conceptual": 15,
+    "methodological": 15,
+    "path": 15
+  },
+  "combinatorial_constructions_count": 4,
+  "combinatorial_constructions": [
+    {
+      "combination_id": "18c533db-b9fc-5b51-8d56-94fb6c92ab8b",
+      "sequence": "world->conceptual->methodological->path",
+      "nodes": {
+        "world": {
+          "id": "wikidata_entities",
+          "kind": "source_capability",
+          "label": "Wikidata",
+          "domain": "general"
+        },
+        "conceptual": {
+          "id": "36e62785-ac14-52fb-8f2c-d5431ddc8f58",
+          "kind": "concept",
+          "label": "esearchresult",
+          "domain": "biology"
+        },
+        "methodological": {
+          "id": "afa865ad-baf5-57c4-8752-e19ace2c4622",
+          "kind": "method",
+          "label": "Réciprocité",
+          "domain": "exploration transversale; origine rapportée en mathématiques"
+        },
+        "path": {
+          "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "kind": "exploration_path",
+          "label": "forward exploration of Lasius niger ant taxonomy",
+          "domain": "biology"
+        }
+      },
+      "mutual_transforms": [
+        "world_to_conceptual",
+        "conceptual_to_methodological",
+        "methodological_to_path"
+      ]
+    },
+    {
+      "combination_id": "825b5252-a260-59ac-8ec5-e8df15f5ea85",
+      "sequence": "methodological->world->path->conceptual",
+      "nodes": {
+        "methodological": {
+          "id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+          "kind": "method",
+          "label": "Balance exponentielle",
+          "domain": "calcul mathématique (origine rapportée)"
+        },
+        "world": {
+          "id": "gbif_species_match",
+          "kind": "source_capability",
+          "label": "GBIF",
+          "domain": "biology"
+        },
+        "path": {
+          "id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+          "kind": "exploration_path",
+          "label": "reverse exploration of Lasius niger ant taxonomy",
+          "domain": "biology"
+        },
+        "conceptual": {
+          "id": "d6f0d70a-430b-5450-bb60-06180e66cd7b",
+          "kind": "concept",
+          "label": "errorlist",
+          "domain": "biology"
+        }
+      },
+      "mutual_transforms": [
+        "methodological_to_world",
+        "world_to_path",
+        "path_to_conceptual"
+      ]
+    },
+    {
+      "combination_id": "d78ef313-c448-5f8a-a1f5-7ca463ee7678",
+      "sequence": "path->conceptual->world->methodological",
+      "nodes": {
+        "path": {
+          "id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+          "kind": "exploration_path",
+          "label": "cross_domain exploration of Lasius niger ant taxonomy",
+          "domain": "biology"
+        },
+        "conceptual": {
+          "id": "a4e9bd6c-ee21-5346-9482-760698d6cfc6",
+          "kind": "concept",
+          "label": "phrasesnotfound",
+          "domain": "biology"
+        },
+        "world": {
+          "id": "europe_pmc_search",
+          "kind": "source_capability",
+          "label": "Europe PMC",
+          "domain": "biology"
+        },
+        "methodological": {
+          "id": "0d170390-60e0-5a5f-9540-9b9c22b8e636",
+          "kind": "method",
+          "label": "Inférence fractale",
+          "domain": "exploration multi-échelle et multi-représentation"
+        }
+      },
+      "mutual_transforms": [
+        "path_to_conceptual",
+        "conceptual_to_world",
+        "world_to_methodological"
+      ]
+    },
+    {
+      "combination_id": "5ad34760-9f5d-5e3c-8c5f-e70cdbdf2ecd",
+      "sequence": "conceptual->path->methodological->world",
+      "nodes": {
+        "conceptual": {
+          "id": "2952a5bc-3471-5247-89c6-91cd22a1a05b",
+          "kind": "concept",
+          "label": "ant",
+          "domain": "biology"
+        },
+        "path": {
+          "id": "be6e9e4a-9f9a-4f2a-b6f0-428c06f5dd02",
+          "kind": "exploration_path",
+          "label": "upscale exploration of Lasius niger ant taxonomy",
+          "domain": "biology"
+        },
+        "methodological": {
+          "id": "ee0c7ef2-2103-5ce4-a2f5-642d1775e3bf",
+          "kind": "method",
+          "label": "Ouroboros — mémoire de recherche",
+          "domain": "exploration"
+        },
+        "world": {
+          "id": "openalex_works",
+          "kind": "source_capability",
+          "label": "OpenAlex",
+          "domain": "science"
+        }
+      },
+      "mutual_transforms": [
+        "conceptual_to_path",
+        "path_to_methodological",
+        "methodological_to_world"
+      ]
+    }
+  ],
+  "single_fixed_sequence": false
+}

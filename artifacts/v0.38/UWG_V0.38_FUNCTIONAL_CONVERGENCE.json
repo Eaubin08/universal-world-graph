@@ -1,0 +1,1469 @@
+{
+  "composition_claim": "Execution status is distinct from business result status. Business completion is not inferred from exception-free invocation.",
+  "deepened_existing_responsibilities": [
+    "composite.concept.explain_v037",
+    "composite.event.context_v037",
+    "composite.law.calculate_v037",
+    "composite.phenomenon.reconstruct_v037",
+    "path.indexed.search_v036"
+  ],
+  "deepening_details": [
+    "concept explanation across definitions, properties, constituents, functions, relations, conditions, mechanisms, exceptions, methods, representations and provenance",
+    "law/model lookup, variable and parameter coverage, condition checks, dimension check, canonical calculation, qualification and optional capitalization",
+    "phenomenon across components, states, interactions, variables, conditions, transformations, laws/models and observations",
+    "event across period, territory, entities, concepts, direct historical relations, Tree34 and multidimensional memberships",
+    "indexed path continuation with cursor and scope-limited absence semantics"
+  ],
+  "family_operations": {
+    "F01": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "record_id",
+          "required_aspects",
+          "optional edge_limit"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "world.gaps.identify",
+        "outputs": [
+          "available_aspects",
+          "missing_aspects",
+          "search_truncated",
+          "execution_status",
+          "business_status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.cached.search",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.acquisition.compare",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.content.reuse",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "source_id: persisted source reference",
+          "records: authorized local records",
+          "authorized_local_processing: true",
+          "optional job_id, cursor, batch_size"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.acquisition.stage",
+        "outputs": [
+          "job_id",
+          "STAGED or BLOCKED",
+          "cursor",
+          "network_access=false"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "job_id: persisted staged job",
+          "optional batch_size"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.acquisition.resume.execute",
+        "outputs": [
+          "materialized_ids",
+          "cursor_before",
+          "cursor_after",
+          "remaining_records",
+          "complete",
+          "network_access=false"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.gap.reactivate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "source.freshness.assess",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F02": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.structure.adapt",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.extension.validate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.field.interpret.candidate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.relations.map",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.schema.infer.compatibility",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "domain.memberships.reconcile",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F03": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.argument.structure",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.claims.evidence.link",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.definition.extract",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.mechanism.extract",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.exceptions.extract",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.dependencies.extract",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "document.synthesis.structured",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F04": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "multimodal.observations.associate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "image.regions.reconcile",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "diagram.components.graph",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "chart.axes.series.bind",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "modality.sequence.align",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F05": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "concept_id",
+          "optional edge_limit"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.definition.deepen.persisted",
+        "outputs": [
+          "persisted concept",
+          "definition aspects",
+          "missing aspects",
+          "provenance",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.definition.sources.compare",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.property.provenance.resolve",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.exception.scope",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.generalization.test",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.functional.chain",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "concept.evidence.gap.plan",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F06": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.conditional.evaluate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.compose.nary",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.provenance.independence",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.negation.reconcile",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.context.compatibility",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "relation.transitivity.qualify",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F07": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "phenomenon.reconstruct.knowledge",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "system.state.variables.resolve",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "system.transition.conditions.resolve",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "system.transformations.sequence",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "system.flows.balance.assess",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "model.explanatory.classify",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "phenomenon.observations.map",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F08": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.scale.typed",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.angle.coordinates",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.reference.affine",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.level.project",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.granularity.collapse",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.dimensions.select.losses",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.relations.project",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.conditions.apply",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "transform.inverse.assess",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F09": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "fractal.path.navigate.persisted",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "fractal.zoom.expand.persisted",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "fractal.zoom.reduce.persisted",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "fractal.membership.overlap",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "fractal.structure.reconstruct",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F10": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "cloud.axes.qualify",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "cloud.projections.compare.cross",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "cloud.proximity.partial",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "tree34.context.join",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "cloud.groups.density",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F11": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "timeline.intervals.reconcile",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "timeline.event.relations.resolve",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "timeline.state.at",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "timeline.knowledge.evolution",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "timeline.trajectory.correlate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F12": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "space.relations.reconstruct",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "space.events.reconstruct",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "spacetime.states.compare",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "space.reference.normalize",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F13": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.historical.lookup",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.reciprocity.evaluate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.mirror.compare",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.ouroboros.dependencies",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.invariants.verify",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "method.transfer.conditions",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F14": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.source.discover.persisted",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.cache.resume",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.acquisition.plan",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "start_id",
+          "goal_id",
+          "optional max_depth, page_size, edge_page_budget"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.route.alternatives.deep",
+        "outputs": [
+          "routes",
+          "cursor and boundary receipts",
+          "completeness scope",
+          "absolute_absence_proven=false"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.open.question.resolve",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "path.access.qualify.reuse",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F15": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.matrix.rref",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.function.domain.assess",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.optimize.bounded",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.integrate.simpson",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.ode.euler.system",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.timeseries.autocorrelation",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.distribution.distance",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.uncertainty.correlated.propagate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.parameters.extract.persisted",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "left_unit",
+          "right_unit"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.units.verify.strict",
+        "outputs": [
+          "compatible only when both units parse",
+          "unknown units remain incomparable"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.model.observation.residuals",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "science.convergence.estimate.rate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F16": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "knowledge.representations.confront",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "knowledge.sources.independence.assess",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "knowledge.contradictions.contextual",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "revision.prepare.conditional",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "revision.affected.exact",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "revision.unknown.retain",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F17": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.subgraph.exact.rebuild",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.condensed.expand.provenance",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.canonical.lookup.deep",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.restart.rehydrate",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.reuse.plan",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "memory.loss.receipt",
+        "outputs": [],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ],
+    "F18": [
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "record_id or query",
+          "required_aspects",
+          "optional authorized local records and explicit processing permission"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.acquisition.close_gap",
+        "outputs": [
+          "gap",
+          "cached source candidates",
+          "staging receipt if permitted",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "left_id",
+          "right_id"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.explanation.compare",
+        "outputs": [
+          "structured explanations",
+          "shared and divergent sections",
+          "missing parts",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "record_ids",
+          "optional depth"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.consumer.prepare",
+        "outputs": [
+          "typed subgraph",
+          "provenance map",
+          "contract summary",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "model_id or query",
+          "optional expression_id, values, conditions, units, output_unit, target_unit, capitalize_result"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.science.reanalyze",
+        "outputs": [
+          "model and expression lookup",
+          "prerequisite report",
+          "dimension assessment",
+          "calculation if applicable",
+          "non-empirical qualification",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "record_id",
+          "subject_id and predicate",
+          "optional changes and evidence_ids"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.revision.propagate",
+        "outputs": [
+          "conflicts",
+          "exact impact",
+          "conditional revision candidate",
+          "no automatic update"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "records",
+          "schema",
+          "record",
+          "mapping"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.dataset.interpret",
+        "outputs": [
+          "schema assessment",
+          "non-persistent interpretation preview",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "record_id",
+          "optional edge_limit"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.g3.reconstruct",
+        "outputs": [
+          "G1 record",
+          "G2 relations",
+          "G3 context",
+          "missing parts",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "objective",
+          "context",
+          "available_instruments"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.method.select",
+        "outputs": [
+          "candidate methods",
+          "applicability assessments",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "observations",
+          "predictions",
+          "optional expression, values, covariance"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.uncertainty.report",
+        "outputs": [
+          "residuals",
+          "uncertainty result",
+          "missing parts",
+          "business status"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "inputs": [
+          "event_id",
+          "optional edge_limit"
+        ],
+        "next_action": "Exercise with additional persisted material and qualify result completeness.",
+        "operation": "composite.spacetime.context",
+        "outputs": [
+          "event, period, territory, entities, concepts",
+          "Tree34 memberships",
+          "multidimensional memberships",
+          "uncertainty and no-causality flags"
+        ],
+        "runtime_connected": true,
+        "status": "IMPLEMENTED"
+      }
+    ]
+  },
+  "persisted_candidate_exercises": [
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "concept",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "definitions",
+        "properties",
+        "constituents",
+        "functions",
+        "conditions",
+        "mechanisms",
+        "exceptions",
+        "methods",
+        "representations"
+      ],
+      "operation": "composite.concept.explain_v037",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "result_keys": [
+        "business_status",
+        "concept_id",
+        "conditions",
+        "constituents",
+        "definitions",
+        "exceptions",
+        "execution_status",
+        "functions",
+        "identity",
+        "inverse_knowledge",
+        "mechanisms",
+        "methods",
+        "missing_parts",
+        "parts_present",
+        "properties",
+        "provenance",
+        "relations",
+        "representations",
+        "semantic_validation"
+      ],
+      "scope_limited": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "phenomenon",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "constituents",
+        "states",
+        "interactions",
+        "variables",
+        "conditions",
+        "transformations",
+        "laws_or_models",
+        "observations"
+      ],
+      "operation": "composite.phenomenon.reconstruct_v037",
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "result_keys": [
+        "absence_claimed",
+        "business_status",
+        "conditions",
+        "constituents_and_components",
+        "execution_status",
+        "interactions",
+        "laws_and_models",
+        "missing_parts",
+        "observations",
+        "parts_present",
+        "phenomenon",
+        "states",
+        "transformations",
+        "truncated",
+        "variables"
+      ],
+      "scope_limited": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "event",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "period",
+        "territory",
+        "entities",
+        "concepts",
+        "tree34",
+        "multidimensional_representations"
+      ],
+      "operation": "composite.event.context_v037",
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "result_keys": [
+        "absence_claimed",
+        "business_status",
+        "causality_inferred",
+        "concepts",
+        "entities",
+        "event",
+        "execution_status",
+        "historical_relations",
+        "missing_parts",
+        "multidimensional_representations",
+        "parts_present",
+        "periods",
+        "territories",
+        "tree34",
+        "truncated",
+        "uncertainty_preserved"
+      ],
+      "scope_limited": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "concept",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "definitions",
+        "properties",
+        "constituents",
+        "functions",
+        "conditions",
+        "exceptions"
+      ],
+      "operation": "concept.definition.deepen.persisted_v038",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "result_keys": [
+        "business_status",
+        "concept_id",
+        "conditions",
+        "constituents",
+        "definitions",
+        "exceptions",
+        "functions",
+        "label",
+        "mechanisms",
+        "methods",
+        "missing_parts",
+        "properties",
+        "provenance_ids",
+        "relations",
+        "representations",
+        "truncated"
+      ],
+      "scope_limited": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "phenomenon",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "constituents",
+        "states",
+        "interactions",
+        "conditions",
+        "transformations",
+        "observations"
+      ],
+      "operation": "phenomenon.reconstruct.knowledge_v038",
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "result_keys": [
+        "business_status",
+        "conditions",
+        "constituents",
+        "interactions",
+        "missing_parts",
+        "phenomenon_id",
+        "records_by_kind",
+        "search_complete",
+        "transformations"
+      ],
+      "scope_limited": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "causality_inferred": false,
+      "dataset_kind": "concept",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "operation": "knowledge.inverse.search_v036",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "result_keys": [
+        "matches",
+        "retrieved_from",
+        "truncated"
+      ],
+      "scope_limited": false
+    }
+  ],
+  "version": "V0.38"
+}

@@ -1,0 +1,34 @@
+{
+  "named_examples": [
+    {
+      "name": "Fresh_Generalization_Prime_And_Fluid_V067",
+      "derived_ids": [
+        "920bdff7-0952-5421-8444-268ee872112c",
+        "2d77483a-da0a-50d5-ba00-0a8f780ca93a"
+      ],
+      "x_fresh": 50000,
+      "exact_pi_x_fresh": 5133,
+      "li_x_fresh": 5166.5467639375,
+      "residual_fresh": -33.5467639375,
+      "reynolds_fresh": 87666.2675,
+      "blasius_f_fresh": 0.018388,
+      "fresh_regime": "turbulent_blasius_pipe_flow",
+      "failure_bound_check": "Re=1200.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "V066_Relation_Reuse_And_Propagation_V067",
+      "v066_relations_retrieved": 120,
+      "justified_count": 120,
+      "new_higher_order_links": 25,
+      "manual_recreation_used": false
+    },
+    {
+      "name": "Biological_Multilevel_Network_V067",
+      "upstream_v066_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+      "network_id": "60b6c131-0669-5621-8016-26839c85ccc8",
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  ]
+}

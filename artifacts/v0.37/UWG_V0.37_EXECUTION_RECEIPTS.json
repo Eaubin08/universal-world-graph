@@ -1,0 +1,1882 @@
+{
+  "version": "V0.37",
+  "memory_fixture_execution": {
+    "total": 120,
+    "executed": 120,
+    "blocked": 0,
+    "failed": 0,
+    "outcomes": [
+      {
+        "capability": "graph.relevance.subgraph_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "description": "Build a bounded relevant subgraph from multiple persisted anchors and declared relation filters."
+      },
+      {
+        "capability": "graph.anchors.search_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "anchor_receipts",
+          "intersection_is_exhaustive",
+          "shared_nodes"
+        ],
+        "description": "Intersect graph neighborhoods around multiple persisted anchor records."
+      },
+      {
+        "capability": "graph.dependencies.indirect_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "description": "Trace indirect prerequisite and dependency edges with an explicit depth and budget."
+      },
+      {
+        "capability": "graph.paths.intersection_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "common_nodes",
+          "common_relation_ids",
+          "empty_input",
+          "route_count"
+        ],
+        "description": "Find common persisted nodes and relations across separately explored routes."
+      },
+      {
+        "capability": "graph.domains.navigate_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "domain_sequence",
+          "domain_transitions",
+          "edge_page_truncated",
+          "expanded_nodes",
+          "found",
+          "paths",
+          "pending_frontier",
+          "search_status"
+        ],
+        "description": "Navigate a persisted graph route while retaining domain transitions per edge."
+      },
+      {
+        "capability": "graph.structures.similar_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "pairs"
+        ],
+        "description": "Compare persisted neighborhood signatures without asserting semantic identity."
+      },
+      {
+        "capability": "graph.invariants.search_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "candidate_invariants",
+          "invariance_scope",
+          "record_count"
+        ],
+        "description": "Find fields equal across persisted records and label them as candidate invariants."
+      },
+      {
+        "capability": "graph.correspondence.partial_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "conflicts",
+          "identity_proven",
+          "matched",
+          "missing"
+        ],
+        "description": "Align partially overlapping records by explicit fields and report unmatched evidence."
+      },
+      {
+        "capability": "graph.representations.relate_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "links",
+          "page_truncated"
+        ],
+        "description": "Retrieve representation links and connected representation records from the graph."
+      },
+      {
+        "capability": "graph.dependencies.open_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "dependency_relation_ids",
+          "open_dependencies"
+        ],
+        "description": "Identify declared dependency edges whose endpoint is absent from the candidate graph."
+      },
+      {
+        "capability": "graph.exploration.resume_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "results",
+          "unprocessed_frontier"
+        ],
+        "description": "Resume a serialized bounded frontier without implying earlier omitted work was exhaustive."
+      },
+      {
+        "capability": "graph.frontier.reconcile_v037",
+        "family": "F01/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "duplicates_removed",
+          "frontier"
+        ],
+        "description": "Deduplicate and reconcile persisted exploration frontiers by node and remaining depth."
+      },
+      {
+        "capability": "concept.structure.decompose_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "components",
+          "conditions",
+          "functions",
+          "properties",
+          "record",
+          "truncated"
+        ],
+        "description": "Decompose a persisted concept into available parts, properties, functions and conditions."
+      },
+      {
+        "capability": "concept.definition.from_graph_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "broader",
+          "completeness",
+          "concept_id",
+          "conditions",
+          "definitions",
+          "evidence_ids",
+          "exceptions",
+          "functions",
+          "label",
+          "mechanisms",
+          "narrower",
+          "parts",
+          "properties"
+        ],
+        "description": "Reconstruct a structured definition from linked persisted facts and evidence references."
+      },
+      {
+        "capability": "concept.properties.necessary_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "missing_or_unrecorded",
+          "proof_of_necessity",
+          "satisfied"
+        ],
+        "description": "Compare required-property declarations with properties supported by the graph."
+      },
+      {
+        "capability": "concept.properties.characteristic_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "characteristic_relations",
+          "epistemic_statuses",
+          "truncated"
+        ],
+        "description": "Compare characteristic property sets while retaining unknown and candidate values."
+      },
+      {
+        "capability": "concept.compare.contextual_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "comparison_scope",
+          "context_differences",
+          "identity_inferred",
+          "shared_context"
+        ],
+        "description": "Compare concepts under matching domain, period, language and reference-frame context."
+      },
+      {
+        "capability": "concept.near.distinguish_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "distinct_record_ids",
+          "left_label_terms",
+          "lexical_only",
+          "right_label_terms",
+          "shared_label_terms"
+        ],
+        "description": "Expose differences between lexically or structurally near concepts without merging them."
+      },
+      {
+        "capability": "concept.mechanism.extract_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "components",
+          "conditions",
+          "interactions",
+          "mechanism_status",
+          "truncated"
+        ],
+        "description": "Extract persisted component, interaction, condition and transformation links for a concept."
+      },
+      {
+        "capability": "concept.knowledge.gaps_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "edge_page_truncated",
+          "unrepresented_aspects"
+        ],
+        "description": "Report absent definition aspects and unresolved linked prerequisites for a concept."
+      },
+      {
+        "capability": "summary.explanatory.build_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "provenance_relation_ids",
+          "scientific_validation",
+          "summary",
+          "truncated"
+        ],
+        "description": "Build an explanatory structure from persisted definitions, mechanism links and limits."
+      },
+      {
+        "capability": "summary.transversal.build_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "causality_inferred",
+          "domain_sections",
+          "shared_predicates",
+          "truncated"
+        ],
+        "description": "Compare graph-linked facts across domains and produce a provenance-bearing synthesis candidate."
+      },
+      {
+        "capability": "summary.granularity.project_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "omitted_fields",
+          "projection",
+          "reconstruction_from_projection_guaranteed"
+        ],
+        "description": "Project a persisted synthesis to selected available fields and report omitted information."
+      },
+      {
+        "capability": "concept.definition.levels_v037",
+        "family": "F03/F05",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "depth_limit",
+          "levels",
+          "visited_ids"
+        ],
+        "description": "Reconstruct nested concept definitions through persisted broader and narrower links."
+      },
+      {
+        "capability": "system.compose.persisted_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "composition_status",
+          "interfaces",
+          "subsystems",
+          "system"
+        ],
+        "description": "Compose a system representation from persisted subsystem and interface relations."
+      },
+      {
+        "capability": "system.subsystems.resolve_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "missing_ids",
+          "resolved"
+        ],
+        "description": "Resolve directly linked subsystems and identify missing referenced subsystem records."
+      },
+      {
+        "capability": "system.constituents.retrieve_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "constituents",
+          "truncated"
+        ],
+        "description": "Retrieve constituents by declared part-whole predicates from indexed graph pages."
+      },
+      {
+        "capability": "system.states.compare.persisted_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "changed",
+          "shared",
+          "unknown_on_left",
+          "unknown_on_right"
+        ],
+        "description": "Compare two persisted state records and report changed, shared and unknown fields."
+      },
+      {
+        "capability": "system.variables.resolve_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "truncated",
+          "unrecorded_values_fabricated",
+          "variables"
+        ],
+        "description": "Resolve state variables from persisted measurements, properties and model references."
+      },
+      {
+        "capability": "system.interactions.map_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "interactions",
+          "truncated"
+        ],
+        "description": "Map persisted interactions among the recorded constituents of a system."
+      },
+      {
+        "capability": "system.dependencies.resolve_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "dependencies",
+          "missing_endpoints"
+        ],
+        "description": "Resolve system dependency edges and label absent endpoints as open dependencies."
+      },
+      {
+        "capability": "system.transitions.compose_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "connected_pairs",
+          "disconnected_pairs",
+          "ordered_transitions",
+          "simultaneous_order_inferred"
+        ],
+        "description": "Compose compatible persisted state-transition records in declared temporal order."
+      },
+      {
+        "capability": "system.invariants.compare_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "candidate_invariants",
+          "changed",
+          "invariant_law_proven"
+        ],
+        "description": "Compare declared properties across system states as candidate invariants or changes."
+      },
+      {
+        "capability": "system.flows.reconstruct_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "flows",
+          "quantities_inferred",
+          "truncated"
+        ],
+        "description": "Reconstruct recorded input, output and transfer flows without inferring unrecorded quantities."
+      },
+      {
+        "capability": "system.feedback.detect_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "cycle_search_work",
+          "cycle_semantics_inferred",
+          "explicit_cycles",
+          "truncated"
+        ],
+        "description": "Identify explicit feedback cycles in a bounded interaction subgraph."
+      },
+      {
+        "capability": "system.mechanisms.compare_v037",
+        "family": "F07",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "left_only",
+          "mechanism_equivalence_proven",
+          "right_only",
+          "shared_components"
+        ],
+        "description": "Compare persisted mechanism structures by components, predicates and conditions."
+      },
+      {
+        "capability": "domain.correspondence.concepts_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equivalence_inferred",
+          "explicit_alignment_ids",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Propose concept correspondences only from shared identifiers or explicit graph alignment."
+      },
+      {
+        "capability": "domain.correspondence.structures_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equivalence_inferred",
+          "left_only",
+          "left_relations",
+          "right_only",
+          "right_relations",
+          "shared_fields",
+          "shared_relations",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Compare typed relation structures across declared source and target domains."
+      },
+      {
+        "capability": "domain.mechanisms.compare_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equivalence_inferred",
+          "left_mechanism",
+          "left_only",
+          "right_mechanism",
+          "right_only",
+          "shared_conditions",
+          "shared_fields",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Compare recorded mechanism components and conditions across domain boundaries."
+      },
+      {
+        "capability": "domain.dimensions.compatible_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "compatibility",
+          "equivalence_inferred",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain",
+          "units_missing"
+        ],
+        "description": "Check dimensional compatibility of declared variables and units using available metadata."
+      },
+      {
+        "capability": "domain.methods.compatible_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equivalence_inferred",
+          "left_only",
+          "limits",
+          "prerequisites_missing",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain",
+          "transfer_proven"
+        ],
+        "description": "Assess method transfers against explicit target-domain prerequisites and limitations."
+      },
+      {
+        "capability": "domain.analogy.conditional_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "analogy_is_equivalence",
+          "conditions",
+          "differences",
+          "equivalence_inferred",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "shared_structure",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Construct a conditional analogy with explicit shared and divergent structural facts."
+      },
+      {
+        "capability": "domain.differences.identify_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "differences",
+          "equivalence_inferred",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Report domain-specific properties and relations not shared by the compared schemas."
+      },
+      {
+        "capability": "domain.invariants.identify_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "candidate_invariants",
+          "equivalence_inferred",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Find common explicitly recorded properties across domain-specific representations."
+      },
+      {
+        "capability": "domain.representation.transfer_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equivalence_inferred",
+          "left_only",
+          "losses",
+          "reversible",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain",
+          "transferred"
+        ],
+        "description": "Transfer selected representation fields under an explicit mapping and loss report."
+      },
+      {
+        "capability": "domain.method.transfer.candidate_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "epistemic_status",
+          "equivalence_inferred",
+          "left_only",
+          "right_only",
+          "shared_fields",
+          "source_domain",
+          "target_domain",
+          "transfer_approved",
+          "unresolved_assumptions"
+        ],
+        "description": "Create a method-transfer candidate while preserving unresolved assumptions."
+      },
+      {
+        "capability": "domain.transfer.limits.qualify_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "condition_gaps",
+          "equivalence_inferred",
+          "instrument_gaps",
+          "left_only",
+          "right_only",
+          "scope_limits",
+          "shared_fields",
+          "source_domain",
+          "target_domain"
+        ],
+        "description": "Qualify transfer limits from declared scope, conditions, units and required tools."
+      },
+      {
+        "capability": "domain.schema.dependencies_v037",
+        "family": "F02/F06",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "constraints",
+          "dependencies"
+        ],
+        "description": "Build a dependency graph among schema properties, relations and declared constraints."
+      },
+      {
+        "capability": "representation.text.to.claims_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "claims",
+          "semantic_validation",
+          "source_text_retained"
+        ],
+        "description": "Extract bounded claim candidates from structured lines while retaining source offsets."
+      },
+      {
+        "capability": "representation.claims.to.graph_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "persisted_as",
+          "promoted",
+          "record_ids"
+        ],
+        "description": "Persist explicitly supplied typed claims as candidate graph nodes and relations."
+      },
+      {
+        "capability": "representation.graph.to.concepts_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "description": "Project a bounded graph substructure into concept and relation records."
+      },
+      {
+        "capability": "representation.equation.parse_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "code_executed",
+          "expression_tree"
+        ],
+        "description": "Parse a safe arithmetic expression into an operator tree without executing source code."
+      },
+      {
+        "capability": "representation.table.to.series_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "missing_values",
+          "series",
+          "source_rows"
+        ],
+        "description": "Convert declared table columns into typed series and report missing or incompatible values."
+      },
+      {
+        "capability": "representation.series.to.states_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "states"
+        ],
+        "description": "Transform ordered data points into candidate states with preserved timestamps and units."
+      },
+      {
+        "capability": "representation.states.to.differences_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "causality_inferred",
+          "differences"
+        ],
+        "description": "Compute field-level differences between sequential states with provenance references."
+      },
+      {
+        "capability": "representation.timeline.project_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "time_scale",
+          "timeline",
+          "uncertainty_preserved"
+        ],
+        "description": "Project persisted temporal relations into a bounded chronological view."
+      },
+      {
+        "capability": "representation.graph.to.cloud_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "metric_computed",
+          "points"
+        ],
+        "description": "Project persisted records onto explicitly declared compatible dimensions."
+      },
+      {
+        "capability": "representation.aggregate.reconstruct_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "aggregates",
+          "snapshot_fallback_used"
+        ],
+        "description": "Reconstruct aggregate members only when persisted membership edges are available."
+      },
+      {
+        "capability": "representation.losses.compare_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "added",
+          "changed",
+          "omitted",
+          "same"
+        ],
+        "description": "Compare before-and-after structures and enumerate unavailable or altered information."
+      },
+      {
+        "capability": "representation.transform.chain_v037",
+        "family": "F04/F08/F09/F10/F11/F12",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "record",
+          "snapshot_fallback_used",
+          "steps"
+        ],
+        "description": "Execute registered pure V0.36 transforms in sequence and retain per-step receipts."
+      },
+      {
+        "capability": "science.system.variables.inspect_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "equation_count",
+          "equations_solved",
+          "variables"
+        ],
+        "description": "Inspect variables and parameters in a bounded safe symbolic system."
+      },
+      {
+        "capability": "science.system.rank.assess_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "coefficient_rank",
+          "solution_claimed",
+          "system",
+          "variable_count"
+        ],
+        "description": "Assess equation-system rank when SymPy is installed and inputs are explicit."
+      },
+      {
+        "capability": "science.expression.differentiate_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "expression",
+          "operation",
+          "scientific_model_validation"
+        ],
+        "description": "Differentiate a safe symbolic expression with the local symbolic dependency."
+      },
+      {
+        "capability": "science.expression.integrate_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "expression",
+          "operation",
+          "scientific_model_validation"
+        ],
+        "description": "Integrate a safe symbolic expression over a declared variable when supported."
+      },
+      {
+        "capability": "science.equation.substitute_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "type",
+          "units",
+          "value"
+        ],
+        "description": "Substitute explicit values into a safe expression and return units separately."
+      },
+      {
+        "capability": "science.numeric.solve.bracket_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "bracket",
+          "iterations",
+          "residual",
+          "root",
+          "status"
+        ],
+        "description": "Solve a scalar continuous root on an explicit sign-changing bracket with iteration limits."
+      },
+      {
+        "capability": "science.dimension.compatibility_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "checks",
+          "dimensionally_valid"
+        ],
+        "description": "Compare declared physical dimensions and return unresolved unit metadata."
+      },
+      {
+        "capability": "science.sensitivity.parameters_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "local_only",
+          "sensitivities"
+        ],
+        "description": "Compute bounded finite-difference sensitivities for explicitly supplied parameters."
+      },
+      {
+        "capability": "science.series.trend_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "causal_interpretation",
+          "count",
+          "first_last_delta",
+          "maximum",
+          "minimum"
+        ],
+        "description": "Summarize ordered numeric series with count, range and local changes, not causal claims."
+      },
+      {
+        "capability": "science.series.align_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "aligned",
+          "exact_time_match_only",
+          "left_only",
+          "right_only"
+        ],
+        "description": "Align series by exact timestamps and report unmatched observations."
+      },
+      {
+        "capability": "science.model.observation.compare_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "agreement_is_validation",
+          "comparisons",
+          "excluded_count"
+        ],
+        "description": "Compare model predictions to compatible persisted observations with residuals."
+      },
+      {
+        "capability": "science.measurement.parameters.resolve_v037",
+        "family": "F15",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "missing_parameters",
+          "resolved",
+          "source_units_preserved"
+        ],
+        "description": "Resolve model parameters from linked measured-value records with original units."
+      },
+      {
+        "capability": "method.applicable.search_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "eligibility_automatically_asserted",
+          "methods",
+          "search_kind"
+        ],
+        "description": "Find persisted methods matching a problem objective and available prerequisites."
+      },
+      {
+        "capability": "method.inputs.resolve_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "method_id",
+          "missing_inputs",
+          "resolved_inputs"
+        ],
+        "description": "Resolve method input records and separately report missing or incompatible inputs."
+      },
+      {
+        "capability": "method.outputs.plan_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "catalog_scope",
+          "compatible_consumers",
+          "execution_performed"
+        ],
+        "description": "Determine which declared method outputs can be consumed by downstream registered capabilities."
+      },
+      {
+        "capability": "method.steps.partial.order_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "cyclic_or_unresolved",
+          "ordered_steps",
+          "total_order_claimed"
+        ],
+        "description": "Construct a partial order from persisted step dependencies and preserve cycles."
+      },
+      {
+        "capability": "method.operations.compose_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "bindings",
+          "complete",
+          "failure",
+          "steps"
+        ],
+        "description": "Compose compatible registered operation IDs with explicit typed handoffs."
+      },
+      {
+        "capability": "method.intermediate.reconstruct_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "provenance_relations",
+          "replayed",
+          "result"
+        ],
+        "description": "Reconstruct a prior method intermediate from persisted result and provenance links."
+      },
+      {
+        "capability": "path.multiway.search_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete_only_if_each_search_complete",
+          "routes"
+        ],
+        "description": "Search bounded routes from several anchors to a shared persisted target."
+      },
+      {
+        "capability": "path.conditioned.search_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "edge_page_truncated",
+          "expanded_nodes",
+          "found",
+          "paths",
+          "pending_frontier",
+          "search_status"
+        ],
+        "description": "Search paths filtered by explicit predicates, domain and epistemic conditions."
+      },
+      {
+        "capability": "path.alternative.qualify_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "ranking_rule",
+          "routes"
+        ],
+        "description": "Compare alternative routes by length, provenance coverage and known access constraints."
+      },
+      {
+        "capability": "path.obstacles.preserve_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "obstacle_records_deleted",
+          "obstacles",
+          "path_id"
+        ],
+        "description": "Retrieve recorded obstacles and unresolved dependencies along a persisted path."
+      },
+      {
+        "capability": "path.trajectory.resume_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "edge_page_truncated",
+          "expanded_nodes",
+          "found",
+          "paths",
+          "pending_frontier",
+          "search_status"
+        ],
+        "description": "Resume an interrupted traversal from its persisted frontier and cursor."
+      },
+      {
+        "capability": "path.residuals.qualify_v037",
+        "family": "F13/F14",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "residual_requirements",
+          "satisfied",
+          "search_status"
+        ],
+        "description": "Report unfulfilled route requirements and distinguish them from exhausted search."
+      },
+      {
+        "capability": "knowledge.record.reconstruct_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "kind",
+          "record",
+          "version"
+        ],
+        "description": "Reconstruct a versioned knowledge record and linked evidence from canonical storage."
+      },
+      {
+        "capability": "knowledge.relations.reconstruct_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "items"
+        ],
+        "description": "Reconstruct selected persisted relations and endpoint records for knowledge IDs."
+      },
+      {
+        "capability": "knowledge.dependencies.reconstruct_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "description": "Reconstruct dependency closure within an explicit depth and edge budget."
+      },
+      {
+        "capability": "knowledge.representations.retrieve_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "links",
+          "page_truncated"
+        ],
+        "description": "Retrieve persisted representations connected by explicit representation relations."
+      },
+      {
+        "capability": "knowledge.condense.structured_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "condensed",
+          "constraints_preserved",
+          "omitted_fields"
+        ],
+        "description": "Condense typed knowledge fields while retaining conditions, negatives and modality markers."
+      },
+      {
+        "capability": "knowledge.canonical.reuse_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "resolved",
+          "variants_merged"
+        ],
+        "description": "Resolve canonical record references without merging contextual variants."
+      },
+      {
+        "capability": "knowledge.reconstruction.compare_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "different_fields",
+          "equal_fields",
+          "exact"
+        ],
+        "description": "Compare a reconstructed value against a supplied expected structure field by field."
+      },
+      {
+        "capability": "knowledge.constraints.preserve_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "knowledge",
+          "missing_constraint_fields"
+        ],
+        "description": "Carry conditions, negations, modalities and exceptions into a structured reuse payload."
+      },
+      {
+        "capability": "knowledge.results.reactivate_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "execution_replayed",
+          "reactivation_status",
+          "record"
+        ],
+        "description": "Retrieve prior calculation, observation or method result records without replay."
+      },
+      {
+        "capability": "knowledge.restart.verify_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "checks",
+          "context_id",
+          "new_runtime_claimed"
+        ],
+        "description": "Verify persisted record and relation references after a new runtime context is supplied."
+      },
+      {
+        "capability": "knowledge.summary.expand_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "missing_source_ids",
+          "sources",
+          "summary",
+          "unsupported_content_added"
+        ],
+        "description": "Expand a condensed summary only from its listed persisted source references."
+      },
+      {
+        "capability": "knowledge.losses.qualify_v037",
+        "family": "F16/F17",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "available_fields",
+          "reconstruction_status",
+          "source_references_missing"
+        ],
+        "description": "Qualify information unavailable from a condensed record and its cited canonical references."
+      },
+      {
+        "capability": "composite.phenomenon.reconstruct_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Compose indexed phenomenon retrieval, constituent lookup and condition reporting."
+      },
+      {
+        "capability": "composite.concept.explain_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Compose definition, properties, relations, methods and available representations."
+      },
+      {
+        "capability": "composite.law.calculate_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Resolve a persisted law model, check parameters and units, then calculate when complete."
+      },
+      {
+        "capability": "composite.event.context_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Compose persisted event, interval, territory and concept records without causal inference."
+      },
+      {
+        "capability": "composite.structures.compare_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Compare two persisted cross-domain structures and expose correspondences and differences."
+      },
+      {
+        "capability": "composite.knowledge.export_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Retrieve a persisted knowledge subgraph and export a provenance-bearing summary view."
+      },
+      {
+        "capability": "composite.observation.revise_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Compare an observation with a model and create a revision candidate, never an automatic replacement."
+      },
+      {
+        "capability": "composite.method.execute_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "bindings",
+          "complete",
+          "composition_kind",
+          "steps"
+        ],
+        "description": "Execute an authorized registered operation sequence using caller-approved bindings."
+      },
+      {
+        "capability": "composite.representation.rebuild_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Rebuild a requested view from graph members and report missing persisted components."
+      },
+      {
+        "capability": "composite.domain.extend.exercise_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Exercise a dynamic domain contract against records, relations and shared graph operators."
+      },
+      {
+        "capability": "composite.open.dependencies_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "description": "Collect open dependencies across a bounded composed result and rank by explicit type only."
+      },
+      {
+        "capability": "composite.receipt.persist_v037",
+        "family": "F18",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "persisted",
+          "receipt_id",
+          "status"
+        ],
+        "description": "Persist a composition receipt with input, output references and partial-completion status."
+      },
+      {
+        "capability": "domain.record.validate_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "checks",
+          "unknown_fields_preserved",
+          "valid"
+        ],
+        "description": "Validate a record against a versioned domain schema and preserve unknown fields."
+      },
+      {
+        "capability": "domain.relation.validate.context_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "checks"
+        ],
+        "description": "Validate relation endpoints and declared temporal, spatial and semantic context."
+      },
+      {
+        "capability": "domain.unknown.fields.classify_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "declared",
+          "record_is_mutated",
+          "unknown"
+        ],
+        "description": "Partition observed fields into declared, unknown and structurally invalid groups."
+      },
+      {
+        "capability": "domain.schema.infer.types_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "observed_types",
+          "semantics_inferred"
+        ],
+        "description": "Infer observed field types from supplied records without inferring field semantics."
+      },
+      {
+        "capability": "domain.schema.mapping.apply_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "records",
+          "source_mutated",
+          "unmapped_source_paths"
+        ],
+        "description": "Apply a validated field mapping to records and retain all unmapped source paths."
+      },
+      {
+        "capability": "domain.schema.compatibility.diff_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "added",
+          "changed",
+          "relation_diff",
+          "removed"
+        ],
+        "description": "Diff schema versions across properties, relations, units and constraints."
+      },
+      {
+        "capability": "domain.reinterpret.preview_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "epistemic_status",
+          "interpreted_fields",
+          "source",
+          "source_id",
+          "target_domain",
+          "unmapped_source_fields",
+          "write_performed"
+        ],
+        "description": "Preview a new domain interpretation of a persisted record without mutating its source."
+      },
+      {
+        "capability": "domain.requirements.resolve_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "items",
+          "missing"
+        ],
+        "description": "Resolve domain requirements to available graph records and report missing items."
+      },
+      {
+        "capability": "domain.properties.revise_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "candidate_schema",
+          "persisted"
+        ],
+        "description": "Produce a versioned candidate property extension with explicit provenance references."
+      },
+      {
+        "capability": "domain.relations.extend_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "candidate_relations",
+          "candidate_version",
+          "persisted",
+          "previous_relations",
+          "previous_version"
+        ],
+        "description": "Extend an existing relation vocabulary while retaining its prior version and constraints."
+      },
+      {
+        "capability": "domain.operations.discover_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "matches",
+          "registry_is_runtime_canonical"
+        ],
+        "description": "Discover runtime operations compatible with a domain's declared input and output types."
+      },
+      {
+        "capability": "domain.unanticipated.exercise_v037",
+        "family": "F02",
+        "status": "EXECUTED",
+        "result_type": "dict",
+        "result_keys": [
+          "declared_domain",
+          "graph_exercise",
+          "schema_validation",
+          "specialized_engine_created"
+        ],
+        "description": "Exercise general graph, representation and method operators on a declared unfamiliar domain."
+      }
+    ]
+  },
+  "persisted_candidate_execution": {
+    "candidate_path": "artifacts/v0.37/uwg_v037_candidate.sqlite3",
+    "persisted_record_ids": {
+      "concepts": [
+        "69f82cfd-4ed4-5658-be63-9a97f42c67db",
+        "19584252-82e8-5d06-830c-4ce4a04520c4",
+        "5a24c7b1-35f0-5855-bc8d-edd9fe86b09d",
+        "9118b2d4-22e2-504b-9ef4-85d4293bf8ee",
+        "f294d4a8-824f-5bec-aa42-aaa3ec58e6fe"
+      ],
+      "by_kind": {
+        "entity": [
+          "abfc4e55-4d64-5928-8552-a9a5533c6840",
+          "30928e59-89ac-49c9-bbf3-b0f1d9385ba6",
+          "e9c7063f-0387-45f7-876b-e81941b6ce83",
+          "1a43f4c7-75f5-5730-94a5-e7daef0573e7",
+          "5c9fb329-355c-5488-b914-8ac3a68d7b36"
+        ],
+        "assertion": [
+          "7486ee54-d645-5219-be2f-64b62ac9aeef",
+          "b446b207-c8ba-5692-bfb0-e8f584f9f11b",
+          "ff214524-0f97-56ff-a184-7605ef2d4dea",
+          "8f50d4a4-2075-5d3d-ac27-85de25277296",
+          "5f8c6ba8-af6a-5b40-86e1-529a23801003"
+        ],
+        "semantic_knowledge_candidate": [
+          "dc6a610b-d0cd-529f-9027-a5d5b5352dd9",
+          "8d544055-3002-58cb-bd0f-77390c5353ec",
+          "0c377842-f596-5151-844f-db58d03ae8b0",
+          "9df3a9b6-d87b-5115-9334-899ec3e941b8",
+          "866e492d-13a1-597f-a91d-2a226820ad9c"
+        ],
+        "explanatory_model": [
+          "80e9ba9e-1a52-5d37-b808-f6dcbfcaae92",
+          "2ffbcc38-814e-5f0b-9814-7f30c8ff63e8",
+          "70bcad1c-9b9d-5d3a-a21c-abb639d81356",
+          "5b309e0d-1291-5d39-902d-eeb5edbd5bb8",
+          "c253d1d7-da17-5e86-8a99-2be483358029"
+        ],
+        "observation": [
+          "fd02cf33-a473-5b5b-8d99-24dd32f99209",
+          "09b632f8-a74a-5230-a503-3aa1ce2216e1",
+          "5e4788c6-523b-576f-9105-52fd94c6be1a",
+          "15a3a9b4-abe8-5240-b1a8-adefa1a5ea7c",
+          "0a10d4e4-650d-5aab-9acc-f6cb73839d64"
+        ],
+        "world_event": [
+          "f9746f9c-d796-5de3-88df-3f3a3b2cedfd",
+          "1b062caf-4112-53ea-bc6b-340640400bd3",
+          "a394d4a4-8aa6-568c-a881-26772cecd906",
+          "1196527c-2076-59c8-8ad2-54648f23864d",
+          "e0468d56-2935-5a5a-b315-4ea52bd37f87"
+        ],
+        "method": [
+          "50259cdd-34d4-54b9-90d7-58df2808974c",
+          "1427c439-572e-53a7-ba25-7189470346e5",
+          "59017364-f70d-5dfe-9fe8-69f0eabc2986",
+          "3a5be9fd-a0e7-5918-ae4d-1189ed42ff92",
+          "27660305-1da2-52a5-ac13-b9960885cef3"
+        ]
+      }
+    },
+    "outcomes": [
+      {
+        "capability": "concept.definition.from_graph_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "broader",
+          "completeness",
+          "concept_id",
+          "conditions",
+          "definitions",
+          "evidence_ids",
+          "exceptions",
+          "functions",
+          "label",
+          "mechanisms",
+          "narrower",
+          "parts",
+          "properties"
+        ],
+        "result_count": 1,
+        "composition_complete": null,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "concept.structure.decompose_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "components",
+          "conditions",
+          "functions",
+          "properties",
+          "record",
+          "truncated"
+        ],
+        "result_count": 0,
+        "composition_complete": null,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "graph.relevance.subgraph_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "result_count": 8,
+        "composition_complete": true,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "graph.dependencies.indirect_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "result_count": 2,
+        "composition_complete": true,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "graph.representations.relate_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "links",
+          "page_truncated"
+        ],
+        "result_count": 0,
+        "composition_complete": null,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "knowledge.dependencies.reconstruct_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "absence_proven",
+          "complete",
+          "expanded_nodes",
+          "frontier",
+          "node_ids",
+          "nodes",
+          "relations",
+          "status"
+        ],
+        "result_count": 4,
+        "composition_complete": true,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "method.operations.compose_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "bindings",
+          "complete",
+          "failure",
+          "steps"
+        ],
+        "result_count": 2,
+        "composition_complete": true,
+        "composition_steps": [
+          {
+            "capability": "concept.definition.from_graph_v037",
+            "status": null
+          },
+          {
+            "capability": "concept.structure.decompose_v037",
+            "status": null
+          }
+        ],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "composite.concept.explain_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "result_count": 3,
+        "composition_complete": true,
+        "composition_steps": [
+          {
+            "capability": "concept.definition.reconstruct_v036",
+            "status": "EXECUTED"
+          },
+          {
+            "capability": "concept.functions.reconstruct_v036",
+            "status": "EXECUTED"
+          },
+          {
+            "capability": "concept.exceptions.reconstruct_v036",
+            "status": "EXECUTED"
+          }
+        ],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "composite.knowledge.export_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "result_count": 1,
+        "composition_complete": true,
+        "composition_steps": [
+          {
+            "capability": "knowledge.subgraph.build_v036",
+            "status": "EXECUTED"
+          }
+        ],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "composite.event.context_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "result_count": 2,
+        "composition_complete": true,
+        "composition_steps": [
+          {
+            "capability": "timeline.entity.evolution_v036",
+            "status": "EXECUTED"
+          },
+          {
+            "capability": "tree34.membership.query_v036",
+            "status": "EXECUTED"
+          }
+        ],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "composite.law.calculate_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "complete",
+          "operation",
+          "semantic_validation",
+          "steps"
+        ],
+        "result_count": 1,
+        "composition_complete": true,
+        "composition_steps": [
+          {
+            "capability": "science.parameters.missing_v036",
+            "status": "EXECUTED"
+          }
+        ],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "science.observation.classify_v036",
+        "status": "EXECUTED",
+        "result_keys": [
+          "items",
+          "scientific_validity_assessed"
+        ],
+        "result_count": 0,
+        "composition_complete": null,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      },
+      {
+        "capability": "knowledge.record.reconstruct_v037",
+        "status": "EXECUTED",
+        "result_keys": [
+          "kind",
+          "record",
+          "version"
+        ],
+        "result_count": 0,
+        "composition_complete": null,
+        "composition_steps": [],
+        "basis": "persisted V0.36 candidate records"
+      }
+    ]
+  },
+  "freeze": "HOLD",
+  "release": "HOLD"
+}

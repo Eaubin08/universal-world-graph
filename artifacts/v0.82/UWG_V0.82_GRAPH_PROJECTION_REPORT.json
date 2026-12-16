@@ -1,0 +1,24 @@
+{
+  "predicates_retained": [
+    "INTELLECTUAL_DOMAIN_BRIDGE",
+    "PHYSICALLY_GOVERNS",
+    "MATHEMATICALLY_MODELS",
+    "NETWORK_OF_NETWORKS_COMPOSITION",
+    "INTER_NETWORK_CONVERGENCE"
+  ],
+  "edges_sampled": 800,
+  "orientation_handling": "directed_edges_symmetrized_for_laplacian",
+  "multi_relations_collapsed": 89,
+  "self_loops_removed": 1,
+  "invented_weights": false,
+  "conserved_info": [
+    "topological_incidence",
+    "connected_components",
+    "degree_distribution"
+  ],
+  "lost_info": [
+    "edge_direction",
+    "predicate_distinction_on_collapsed_pairs",
+    "edge_payload_conditions"
+  ]
+}

@@ -1,0 +1,1044 @@
+{
+  "version": "V0.38",
+  "dispatch_inventory_count": 120,
+  "dispatch_receipts": [
+    {
+      "capability": "world.gaps.identify_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.cached.search_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.acquisition.compare_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.content.reuse_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.acquisition.stage_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.acquisition.resume.execute_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.gap.reactivate_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "source.freshness.assess_v038",
+      "family": "F01",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.structure.adapt_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.extension.validate_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.field.interpret.candidate_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.relations.map_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.schema.infer.compatibility_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "domain.memberships.reconcile_v038",
+      "family": "F02",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.argument.structure_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.claims.evidence.link_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.definition.extract_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.mechanism.extract_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.exceptions.extract_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.dependencies.extract_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "document.synthesis.structured_v038",
+      "family": "F03",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "multimodal.observations.associate_v038",
+      "family": "F04",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "image.regions.reconcile_v038",
+      "family": "F04",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "diagram.components.graph_v038",
+      "family": "F04",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "chart.axes.series.bind_v038",
+      "family": "F04",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "modality.sequence.align_v038",
+      "family": "F04",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.definition.deepen.persisted_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.definition.sources.compare_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.property.provenance.resolve_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.exception.scope_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.generalization.test_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.functional.chain_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "concept.evidence.gap.plan_v038",
+      "family": "F05",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.conditional.evaluate_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.compose.nary_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.provenance.independence_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.negation.reconcile_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.context.compatibility_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "relation.transitivity.qualify_v038",
+      "family": "F06",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "phenomenon.reconstruct.knowledge_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "system.state.variables.resolve_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "system.transition.conditions.resolve_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "system.transformations.sequence_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "system.flows.balance.assess_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "model.explanatory.classify_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "phenomenon.observations.map_v038",
+      "family": "F07",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.scale.typed_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.angle.coordinates_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.reference.affine_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.level.project_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.granularity.collapse_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.dimensions.select.losses_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.relations.project_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.conditions.apply_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "transform.inverse.assess_v038",
+      "family": "F08",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "fractal.path.navigate.persisted_v038",
+      "family": "F09",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "fractal.zoom.expand.persisted_v038",
+      "family": "F09",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "fractal.zoom.reduce.persisted_v038",
+      "family": "F09",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "fractal.membership.overlap_v038",
+      "family": "F09",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "fractal.structure.reconstruct_v038",
+      "family": "F09",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "cloud.axes.qualify_v038",
+      "family": "F10",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "cloud.projections.compare.cross_v038",
+      "family": "F10",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "cloud.proximity.partial_v038",
+      "family": "F10",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "tree34.context.join_v038",
+      "family": "F10",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "cloud.groups.density_v038",
+      "family": "F10",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "timeline.intervals.reconcile_v038",
+      "family": "F11",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "timeline.event.relations.resolve_v038",
+      "family": "F11",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "timeline.state.at_v038",
+      "family": "F11",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "timeline.knowledge.evolution_v038",
+      "family": "F11",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "timeline.trajectory.correlate_v038",
+      "family": "F11",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "space.relations.reconstruct_v038",
+      "family": "F12",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "space.events.reconstruct_v038",
+      "family": "F12",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "spacetime.states.compare_v038",
+      "family": "F12",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "space.reference.normalize_v038",
+      "family": "F12",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.historical.lookup_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.reciprocity.evaluate_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.mirror.compare_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.ouroboros.dependencies_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.invariants.verify_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "method.transfer.conditions_v038",
+      "family": "F13",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.source.discover.persisted_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.cache.resume_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.acquisition.plan_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.route.alternatives.deep_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.open.question.resolve_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "path.access.qualify.reuse_v038",
+      "family": "F14",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.matrix.rref_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.function.domain.assess_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.optimize.bounded_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.integrate.simpson_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.ode.euler.system_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.timeseries.autocorrelation_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.distribution.distance_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.uncertainty.correlated.propagate_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.parameters.extract.persisted_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.units.verify.strict_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.model.observation.residuals_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "science.convergence.estimate.rate_v038",
+      "family": "F15",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "knowledge.representations.confront_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "knowledge.sources.independence.assess_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "knowledge.contradictions.contextual_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "revision.prepare.conditional_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "revision.affected.exact_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "revision.unknown.retain_v038",
+      "family": "F16",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.subgraph.exact.rebuild_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.condensed.expand.provenance_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.canonical.lookup.deep_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.restart.rehydrate_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.reuse.plan_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "memory.loss.receipt_v038",
+      "family": "F17",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.acquisition.close_gap_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.explanation.compare_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.consumer.prepare_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.science.reanalyze_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.revision.propagate_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.dataset.interpret_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.g3.reconstruct_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.method.select_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.uncertainty.report_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    },
+    {
+      "capability": "composite.spacetime.context_v038",
+      "family": "F18",
+      "phase": "runtime_dispatch",
+      "dispatched": true,
+      "business_result_claimed": false
+    }
+  ],
+  "persisted_candidate_exercises": [
+    {
+      "operation": "composite.concept.explain_v037",
+      "dataset_kind": "concept",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "business_status",
+        "concept_id",
+        "conditions",
+        "constituents",
+        "definitions",
+        "exceptions",
+        "execution_status",
+        "functions",
+        "identity",
+        "inverse_knowledge",
+        "mechanisms",
+        "methods",
+        "missing_parts",
+        "parts_present",
+        "properties",
+        "provenance",
+        "relations",
+        "representations",
+        "semantic_validation"
+      ],
+      "missing_parts": [
+        "definitions",
+        "properties",
+        "constituents",
+        "functions",
+        "conditions",
+        "mechanisms",
+        "exceptions",
+        "methods",
+        "representations"
+      ],
+      "scope_limited": false,
+      "causality_inferred": false
+    },
+    {
+      "operation": "composite.phenomenon.reconstruct_v037",
+      "dataset_kind": "phenomenon",
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "absence_claimed",
+        "business_status",
+        "conditions",
+        "constituents_and_components",
+        "execution_status",
+        "interactions",
+        "laws_and_models",
+        "missing_parts",
+        "observations",
+        "parts_present",
+        "phenomenon",
+        "states",
+        "transformations",
+        "truncated",
+        "variables"
+      ],
+      "missing_parts": [
+        "constituents",
+        "states",
+        "interactions",
+        "variables",
+        "conditions",
+        "transformations",
+        "laws_or_models",
+        "observations"
+      ],
+      "scope_limited": false,
+      "causality_inferred": false
+    },
+    {
+      "operation": "composite.event.context_v037",
+      "dataset_kind": "event",
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "absence_claimed",
+        "business_status",
+        "causality_inferred",
+        "concepts",
+        "entities",
+        "event",
+        "execution_status",
+        "historical_relations",
+        "missing_parts",
+        "multidimensional_representations",
+        "parts_present",
+        "periods",
+        "territories",
+        "tree34",
+        "truncated",
+        "uncertainty_preserved"
+      ],
+      "missing_parts": [
+        "period",
+        "territory",
+        "entities",
+        "concepts",
+        "tree34",
+        "multidimensional_representations"
+      ],
+      "scope_limited": false,
+      "causality_inferred": false
+    },
+    {
+      "operation": "concept.definition.deepen.persisted_v038",
+      "dataset_kind": "concept",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "business_status",
+        "concept_id",
+        "conditions",
+        "constituents",
+        "definitions",
+        "exceptions",
+        "functions",
+        "label",
+        "mechanisms",
+        "methods",
+        "missing_parts",
+        "properties",
+        "provenance_ids",
+        "relations",
+        "representations",
+        "truncated"
+      ],
+      "missing_parts": [
+        "definitions",
+        "properties",
+        "constituents",
+        "functions",
+        "conditions",
+        "exceptions"
+      ],
+      "scope_limited": false,
+      "causality_inferred": false
+    },
+    {
+      "operation": "phenomenon.reconstruct.knowledge_v038",
+      "dataset_kind": "phenomenon",
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "business_status",
+        "conditions",
+        "constituents",
+        "interactions",
+        "missing_parts",
+        "phenomenon_id",
+        "records_by_kind",
+        "search_complete",
+        "transformations"
+      ],
+      "missing_parts": [
+        "constituents",
+        "states",
+        "interactions",
+        "conditions",
+        "transformations",
+        "observations"
+      ],
+      "scope_limited": false,
+      "causality_inferred": false
+    },
+    {
+      "operation": "knowledge.inverse.search_v036",
+      "dataset_kind": "concept",
+      "record_id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "matches",
+        "retrieved_from",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "scope_limited": false,
+      "causality_inferred": false
+    }
+  ],
+  "persisted_exercise_count": 6,
+  "persisted_business_complete_count": 0,
+  "persisted_partial_count": 6,
+  "persisted_blocked_count": 0,
+  "synthetic_behavioral_tests": "recorded separately in pytest-final.xml",
+  "candidate_database": "artifacts\\v0.38\\uwg_v038_candidate.sqlite3"
+}

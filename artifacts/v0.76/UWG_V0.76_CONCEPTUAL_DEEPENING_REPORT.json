@@ -1,0 +1,128 @@
+{
+  "status": "OK",
+  "concepts_deepened": 25,
+  "g1_g2_g3_transitions": 25,
+  "brody_linguistics_rebuilt": false,
+  "samples": [
+    {
+      "node_id": "36e62785-ac14-52fb-8f2c-d5431ddc8f58",
+      "label": "esearchresult",
+      "kind": "concept",
+      "g1_constituents": [
+        "esearchresult",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::esearchresult",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "d6f0d70a-430b-5450-bb60-06180e66cd7b",
+      "label": "errorlist",
+      "kind": "concept",
+      "g1_constituents": [
+        "errorlist",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::errorlist",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "a4e9bd6c-ee21-5346-9482-760698d6cfc6",
+      "label": "phrasesnotfound",
+      "kind": "concept",
+      "g1_constituents": [
+        "phrasesnotfound",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::phrasesnotfound",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "2952a5bc-3471-5247-89c6-91cd22a1a05b",
+      "label": "ant",
+      "kind": "concept",
+      "g1_constituents": [
+        "ant",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::ant",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "87fb678e-f115-5448-bbbf-9b57625dfd52",
+      "label": "header",
+      "kind": "concept",
+      "g1_constituents": [
+        "header",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::header",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "5dc7d0b6-7f3c-5722-a468-acd81149bf4e",
+      "label": "lasius",
+      "kind": "concept",
+      "g1_constituents": [
+        "lasius",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::lasius",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "9b5470d2-492f-5f5b-8ff3-6944e7f5ca4d",
+      "label": "niger",
+      "kind": "concept",
+      "g1_constituents": [
+        "niger",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::niger",
+      "g1_g2_g3_justified": true
+    },
+    {
+      "node_id": "8c03be9b-e43e-5aeb-a188-b7c85a0a0395",
+      "label": "species",
+      "kind": "concept",
+      "g1_constituents": [
+        "species",
+        "biology"
+      ],
+      "g2_interactions": [
+        "domain_interaction",
+        "constraint_coupling"
+      ],
+      "g3_macro_behavior": "emergent_behavior::species",
+      "g1_g2_g3_justified": true
+    }
+  ]
+}

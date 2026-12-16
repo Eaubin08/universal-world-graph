@@ -1,0 +1,246 @@
+{
+  "version": "0.52",
+  "generated_at": "2026-12-09T12:24:42.015240+00:00",
+  "baseline_relations": 125603,
+  "final_relations": 125603,
+  "relation_delta": 0,
+  "semantic_vs_doc": {
+    "semantic_count": 4249,
+    "documentary_count": 26110,
+    "candidate_count": 19641,
+    "sampled_total": 50000,
+    "semantic_ratio": 0.085,
+    "status": "BUSINESS_RESULT_COMPLETE"
+  },
+  "meta_pair_analyze": {
+    "anchor_id": "17804cf8-8cc1-5339-8ac1-f8dbcc184a12",
+    "edges_inspected": 40,
+    "meta_relations": [
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "0057911e-193e-528a-8a10-7232e4cb74d2",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "005fba0f-c4e1-5860-b552-7ef43462a5cd",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "0062b36d-d31a-5154-8b65-29b28554cdea",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "0078ff69-e4e4-5e3d-9266-5acf631d9061",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00895fca-0827-50aa-b1fe-d54a8b809a7c",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00935313-0671-5c33-95f3-06e7a4166e70",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00a65b32-ad32-58df-b800-71a7efc382fd",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00a9afe2-1db4-56cc-b810-cd751acd5adc",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00b32870-138f-5ed6-a9df-e0b28bbb8bd4",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00c7056e-6adf-5059-a2ae-1821b6e847d5",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00d1b036-3588-5c75-b5f6-241cd5dfb40c",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00e114e4-db19-57f4-b3b9-cc981aaa9400",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00e1b538-ba4c-588e-aff9-162e26f1b0b8",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00e309cb-7822-5664-8b90-0e4ad70c1866",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00e4c933-89bd-5fcf-b732-a98cbb01d5af",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00ef2a89-8f81-53e4-8091-5463ba2ade11",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+        "right_edge": "00f3e5f3-0caf-5e6e-95b5-a5a77f6cef84",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+        "right_edge": "006eb951-26c6-5ed7-8b12-26980418af75",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+        "right_edge": "007add72-2648-5c7b-b825-500915118cdc",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+        "right_edge": "00ae8564-73c6-546a-8150-84d06c050a12",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+        "right_edge": "00c7f35e-9bb1-5f83-b931-f5a0bb0e21f0",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+        "right_edge": "00dfc5d9-a623-5ee7-96a1-6a97f3596320",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "0057911e-193e-528a-8a10-7232e4cb74d2",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "005fba0f-c4e1-5860-b552-7ef43462a5cd",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "0062b36d-d31a-5154-8b65-29b28554cdea",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "0078ff69-e4e4-5e3d-9266-5acf631d9061",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "00895fca-0827-50aa-b1fe-d54a8b809a7c",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "00935313-0671-5c33-95f3-06e7a4166e70",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      },
+      {
+        "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+        "right_edge": "00a65b32-ad32-58df-b800-71a7efc382fd",
+        "meta_classes": [
+          "invariant_sharing"
+        ]
+      }
+    ],
+    "composable_count": 0,
+    "incompatible_count": 0,
+    "persisted_meta_nodes": 1
+  },
+  "meta_composable_chain": {
+    "composable_pairs": [],
+    "proof_claimed": false
+  },
+  "indirect_guard": {
+    "promotion_allowed": false,
+    "reason": "cannot_collapse_indirect_path_without_transformation_rule"
+  },
+  "meta_not_proof_guard": {
+    "checked": 0,
+    "clean": true
+  }
+}

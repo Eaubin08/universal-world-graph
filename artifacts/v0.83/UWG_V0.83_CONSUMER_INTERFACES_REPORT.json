@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "canonical_runtime_active": true,
+  "second_runtime_built": false,
+  "consumers_reconstructed": false,
+  "registered_contracts": 2996,
+  "interfaces": [
+    "python_runtime_engine",
+    "cli_entrypoint",
+    "http_json_adapter"
+  ]
+}

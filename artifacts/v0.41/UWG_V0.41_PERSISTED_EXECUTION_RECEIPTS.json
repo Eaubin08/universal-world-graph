@@ -1,0 +1,158 @@
+{
+  "blocked": 0,
+  "business_complete": 0,
+  "candidate": "artifacts\\v0.41\\uwg_v041_candidate.sqlite3",
+  "execution_receipts": [
+    {
+      "business_status": "STRUCTURAL_RESULT_COMPLETE",
+      "execution_status": "EXECUTED",
+      "forms_present": [
+        "world",
+        "conceptual",
+        "methodological",
+        "paths"
+      ],
+      "missing_forms": [],
+      "operation": "knowledge.circulation.resolve_v041",
+      "record_count": 2848,
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "relation_count": 2973,
+      "truncated": false
+    },
+    {
+      "G1_G2_G3_present": [
+        "G1",
+        "G2",
+        "G3",
+        "relations",
+        "missing_parts",
+        "business_status"
+      ],
+      "asserted_facts_added": false,
+      "business_status": "PREREQUISITES_MISSING",
+      "concept_views": 20,
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "G3_world_structures",
+        "linked_law_or_model",
+        "variables_and_parameters",
+        "conditions",
+        "units",
+        "compatible_observation",
+        "explicit_numeric_values_and_expression_for_calculation"
+      ],
+      "operation": "phenomenon.reconstruct.multirepresentation_v041",
+      "persisted": true,
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554"
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "comparison_performed": true,
+      "execution_status": "EXECUTED",
+      "losses": {
+        "chronology": [],
+        "four_forms": [],
+        "graph": [],
+        "hierarchy": []
+      },
+      "missing_parts": [
+        "chronology",
+        "hierarchy"
+      ],
+      "operation": "representation.circulation.project_v041",
+      "view_names": [
+        "graph",
+        "four_forms",
+        "chronology",
+        "hierarchy"
+      ]
+    },
+    {
+      "asserted_relations": 0,
+      "business_status": "PARTIAL_RESULT",
+      "candidate_count": 100,
+      "classes": [
+        "contextual_correspondence_candidate",
+        "lexical_correspondence_candidate",
+        "structural_correspondence_candidate"
+      ],
+      "execution_status": "EXECUTED",
+      "operation": "knowledge.connections.discover_v041",
+      "truncated": false
+    },
+    {
+      "applicability": "NOT_ESTABLISHED",
+      "applications": 0,
+      "business_status": "PREREQUISITES_MISSING",
+      "conditions": 37,
+      "domains": 0,
+      "execution_status": "EXECUTED",
+      "instruments": 0,
+      "method_id": "ccfdf650-f731-5532-bef6-55119d540016",
+      "missing_parts": [
+        "linked_domain"
+      ],
+      "operation": "method.knowledge.circulation_v041",
+      "paths": 1
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "execution_status": "EXECUTED",
+      "job_id": "db0569ba-871e-5df6-bcda-80525fa5ecf0",
+      "missing_forms": [],
+      "operation": "knowledge.gap.close.local_v041",
+      "remote_access_attempted": false,
+      "resume_cursor": {
+        "after_rowid": 600,
+        "page_size": 150,
+        "pages_seen": 17,
+        "resume_frontier": [],
+        "scan_complete": false
+      },
+      "retrieved_record_count": 15,
+      "semantic_question_resolved": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "cursor_advanced": true,
+      "execution_status": "EXECUTED",
+      "missing_forms": [],
+      "operation": "knowledge.gap.close.local_v041#resume",
+      "resumed_from_prior_cursor": true,
+      "retrieved_record_count": 17,
+      "semantic_question_resolved": false
+    }
+  ],
+  "facts_asserted": 0,
+  "integrity": "ok",
+  "invocations_executed": 7,
+  "job_delta": 0,
+  "logical_sha256": "16aca1ddc6fb2223f7db5b823bd7a1d132f813a3bf69df84eb87f009a19738b2",
+  "metrics_after": {
+    "events": 10826,
+    "jobs": 2,
+    "nodes": 166124,
+    "relations": 125352
+  },
+  "metrics_before": {
+    "events": 10826,
+    "jobs": 2,
+    "nodes": 166124,
+    "relations": 125352
+  },
+  "network_requests": 0,
+  "node_delta": 0,
+  "partial_or_prerequisites_missing": 6,
+  "relation_delta": 0,
+  "scientific_validation_claimed": false,
+  "source_candidate_read_only": "artifacts/v0.40/uwg_v040_candidate.sqlite3",
+  "source_records": {
+    "concept": "9d97fd28-6750-5fc1-9da7-bbf321969f6f",
+    "method": "ccfdf650-f731-5532-bef6-55119d540016",
+    "phenomenon": "0008f97b-d745-5388-852e-106d72de0554",
+    "source": "66d3df90-1ac5-5b9f-a0c2-61af9d2d880f",
+    "world_event": "6d257eb4-099c-5629-a463-9e68721f1d7e"
+  },
+  "v040_written": false,
+  "version": "V0.41"
+}

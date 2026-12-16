@@ -1,0 +1,24 @@
+{
+  "version": "0.62",
+  "blasius_calc": {
+    "derived_id": "efbc6b3e-de31-56fb-923e-f118d1e55144",
+    "executed": true,
+    "reynolds_reused": 74715.5689,
+    "regime": "turbulent_pipe_flow",
+    "friction_factor_blasius": 0.019137,
+    "law_formula": "f = 0.3164 * Re^(-0.25)",
+    "unit": "dimensionless",
+    "empirical_validation_claimed": false,
+    "epistemic_status": "calculated_result"
+  },
+  "propagation": {
+    "triggered": true,
+    "reactivated_ids": [
+      "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "02952d87-ad60-584f-9538-3d1a46238a11",
+      "028b405b-4e64-580a-a22d-3baef587b11b"
+    ],
+    "trace_loop_blocked": true
+  }
+}

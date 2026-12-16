@@ -1,0 +1,28 @@
+{
+  "version": "0.55",
+  "derived_from_derived": {
+    "derived_id": "c469de98-e71e-5742-9001-098344a44f40",
+    "executed": true,
+    "premise_chain": [
+      "v054_numeric_exec",
+      "v054_geo_norm",
+      "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "680a8077-32d3-5061-830b-661ee08a7945"
+    ],
+    "result_payload": {
+      "method": "recursive_derived_mean",
+      "aggregated_numeric": 4.25,
+      "input_count": 4,
+      "conditions": [
+        "compatible_units"
+      ]
+    },
+    "epistemic_tier": "derived_knowledge",
+    "self_justification_blocked": true
+  },
+  "anti_self_justify": {
+    "valid": true,
+    "self_justified": false,
+    "reason": "acyclic_premises"
+  }
+}

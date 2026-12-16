@@ -1,0 +1,39 @@
+{
+  "version": "0.54",
+  "disk_inventory": {
+    "free_bytes": 567529472,
+    "free_gb": 0.568,
+    "sqlite_files_count": 150,
+    "total_sqlite_gb": 69.32,
+    "heavy_copy_allowed": false
+  },
+  "heavy_write_guard": {
+    "allowed": false,
+    "free_bytes": 567529472,
+    "required_bytes": 1893679718,
+    "reason": "blocked_insufficient_disk_space_preserve_existing"
+  },
+  "v053_untouched": {
+    "exists": true,
+    "size_bytes": 1646678016,
+    "intact": true
+  },
+  "manifest": {
+    "manifest_id": "689995e9-2e83-50ee-bee0-e34592e8d7db",
+    "baseline_sha256_prefix": "0f945ce82b689327",
+    "delta_count": 2,
+    "reconstructible": true,
+    "bytes_saved_estimate": 1646678016
+  },
+  "journal": {
+    "appended_count": 2,
+    "total_entries": 4,
+    "journal_bytes": 541
+  },
+  "restart_verify": {
+    "restart_verified": true,
+    "baseline_present": true,
+    "journal_entries": 4,
+    "reconstructible": true
+  }
+}

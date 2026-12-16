@@ -1,0 +1,204 @@
+{
+  "version": "0.93",
+  "timestamp": "2026-12-14T14:09:58.835338+00:00",
+  "contracts_executed": [
+    "patrimony.complete_coverage_transform_v093.exec_v093",
+    "knowledge.mutual_seven_operational_v093.exec_v093",
+    "interoperability.cross_version_operators_v093.exec_v093",
+    "governance.v093_epistemic_revision.exec_v093"
+  ],
+  "receipts": {
+    "cov": {
+      "status": "OK",
+      "scanned_objects": 208281,
+      "classified_intellectual_objects": 26698,
+      "technical_objects_preserved_unforced": 0,
+      "excluded_synthetic_test_rows": 298,
+      "blocked_by_missing_info": 889,
+      "intellectually_exploitable_objects": 25809,
+      "newly_activated_v093": 7461,
+      "cumulative_distinct_activated": 26604,
+      "adaptive_and_deepening_bridges_reused": 400,
+      "internal_structure_relations_created": 400
+    },
+    "mut": {
+      "status": "OK",
+      "v092_constructions_exploited": 7,
+      "new_v093_operational_nodes_created": 2,
+      "mutual_and_premise_edges_created": 10,
+      "operational_models_executed": [
+        {
+          "name": "lumped_capacitance_thermal_cooling",
+          "variables": {
+            "h_conv": 25.0,
+            "area": 0.04,
+            "mass": 0.5,
+            "cp": 900.0,
+            "tau_s": 450.0
+          },
+          "units": {
+            "h_conv": "W/(m^2*K)",
+            "area": "m^2",
+            "mass": "kg",
+            "cp": "J/(kg*K)",
+            "T": "K",
+            "t": "s"
+          },
+          "initial_conditions": {
+            "T_0_K": 373.15,
+            "t_0_s": 0.0
+          },
+          "boundary_conditions": {
+            "T_env_K": 293.15,
+            "convective_robin_bc": true
+          },
+          "transformation_law": "T(t) = T_env + (T_0 - T_env) * exp(-t / tau)",
+          "calculated_result": {
+            "T_60s_K": 363.1639,
+            "heat_dissipated_J": 4493.76
+          },
+          "limits": [
+            "valid_only_for_biot_number_lt_0.1",
+            "theoretical_calculation_not_empirical_validation"
+          ]
+        },
+        {
+          "name": "verhulst_logistic_population_model",
+          "variables": {
+            "r_per_day": 0.35,
+            "K_cap": 1000.0,
+            "N_0": 120.0
+          },
+          "units": {
+            "r": "1/day",
+            "K": "individuals",
+            "N": "individuals",
+            "t": "day"
+          },
+          "initial_conditions": {
+            "N_0": 120.0,
+            "t_0_day": 0.0
+          },
+          "boundary_conditions": {
+            "carrying_capacity_K": 1000.0,
+            "closed_habitat": true
+          },
+          "transformation_law": "dN/dt = r * N * (1 - N/K)",
+          "calculated_result": {
+            "N_5d": 439.688,
+            "growth_rate_at_5d": 86.227
+          },
+          "limits": [
+            "constant_carrying_capacity_assumed",
+            "no_predation_delay"
+          ]
+        }
+      ],
+      "empirical_validation_claimed": false,
+      "brody_world_physics_rebuilt": false,
+      "invented_coordinates_or_weights": false
+    },
+    "ops": {
+      "status": "OK",
+      "total_registered_contracts": 3069,
+      "families_count": 191,
+      "versions_count": 79,
+      "distinct_operators_executed": 5,
+      "operator_execution_traces": [
+        {
+          "operator": "exploration.transversal",
+          "status": "contextual_candidate_comparisons",
+          "output_keys": [
+            "candidate_count",
+            "comparisons",
+            "limitations",
+            "refused_count",
+            "status",
+            "truncated"
+          ]
+        },
+        {
+          "operator": "science.novel_compositions_v089.exec_v089",
+          "status": "OK",
+          "output_keys": [
+            "derived_1au_solar_constant_w_m2",
+            "derived_planetary_t_eq_k",
+            "empirical_validation_claimed",
+            "hill_fractional_saturation",
+            "historical_reproductions_only",
+            "novel_compositions_count",
+            "reused_v088_solar_flux_w_m2",
+            "status"
+          ]
+        },
+        {
+          "operator": "science.interdisciplinary_v090.exec_v090",
+          "status": "OK",
+          "output_keys": [
+            "biological_nodes_observed",
+            "empirical_validation_claimed",
+            "kolmogorov_microscale_m",
+            "navier_stokes_reynolds_number",
+            "open_problem_proof_claimed",
+            "riemann_mean_zero_spacing_at_t100",
+            "second_runtime_built",
+            "seven_temporalities_preserved"
+          ]
+        },
+        {
+          "operator": "science.bio_history_interdisciplinary_v091.exec_v091",
+          "status": "OK",
+          "output_keys": [
+            "biological_nodes_observed",
+            "empirical_validation_claimed",
+            "equilibrium_constant_k_eq",
+            "gibbs_delta_g_j_mol",
+            "open_problem_proof_claimed",
+            "second_runtime_built",
+            "seven_temporalities_preserved",
+            "status"
+          ]
+        },
+        {
+          "operator": "interoperability.cross_family_pipeline_v092.exec_v092",
+          "status": "OK",
+          "output_keys": [
+            "brody_selector_rebuilt",
+            "carnot_efficiency",
+            "distinct_capabilities_executed",
+            "empirical_validation_claimed",
+            "executed_operators",
+            "functional_families_covered",
+            "open_problem_proof_claimed",
+            "pipeline_outputs"
+          ]
+        }
+      ],
+      "brody_selector_rebuilt": false,
+      "second_runtime_built": false
+    },
+    "gov": {
+      "status": "OK",
+      "version": "0.93",
+      "canonical_nodes": 208283,
+      "canonical_relations": 204495,
+      "canonical_db_size_mb": 1741.46,
+      "disk_free_gb": 108.107,
+      "sqlite_integrity_check": "ok",
+      "synthetic_nodes_qualified": 298,
+      "synthetic_dependent_edges_qualified": 138,
+      "quarantine_second_memory_created": false,
+      "arbitrary_deletion_performed": false,
+      "canonical_runtime": "UNIFIED",
+      "legacy_production_path": "FORBIDDEN",
+      "test_database_isolation": "MANDATORY",
+      "kx108_authority_preserved": true,
+      "freeze": "HOLD",
+      "release": "HOLD",
+      "fixed_contract_quota": "NONE",
+      "fixed_enrichment_quota": "NONE",
+      "fixed_relation_quota": "NONE",
+      "fixed_derived_node_quota": "NONE"
+    }
+  }
+}

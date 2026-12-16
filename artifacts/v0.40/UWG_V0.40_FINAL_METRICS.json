@@ -1,0 +1,68 @@
+{
+  "baseline_tests_reported": 312,
+  "candidate": {
+    "database": "artifacts/v0.40/uwg_v040_candidate.sqlite3",
+    "events": 10826,
+    "integrity": "ok",
+    "jobs": 1,
+    "logical_content_matches_final_checkpoint": true,
+    "logical_content_sha256": "f10a752c6f05dde6d1b50f38fd76c1ea838e43a0ca57d21e863a7eefbcbe08e1",
+    "matches_final_checkpoint": {
+      "events": true,
+      "integrity": true,
+      "jobs": true,
+      "nodes": true,
+      "relations": true,
+      "revisions": true
+    },
+    "nodes": 166123,
+    "relations": 125352,
+    "revisions": 614,
+    "sha256": "f866d66371eb5499a6a9247f5f333de7831dca7b9ab51665b3325b4a1a492966"
+  },
+  "capabilities": {
+    "all_historical_families_carried_forward": 18,
+    "baseline_contracts_v039": 1000,
+    "deepened_existing_v039": 0,
+    "derived_view_relations": 1,
+    "families_with_new_v040_operators": 11,
+    "four_forms_connected": 4,
+    "new_fact_relations_claimed": 0,
+    "new_v040_substantial": 14,
+    "preserved_contracts": 1000,
+    "runtime_descriptors": 1014,
+    "runtime_total_is_maturity_claim": false
+  },
+  "connections": {
+    "blocked": 0,
+    "business_complete": 0,
+    "network_acquisitions": 0,
+    "new_derived_records": 2,
+    "partial_or_missing": 10,
+    "persisted_invocations": 13,
+    "resolved_gaps": 0
+  },
+  "freeze": "HOLD",
+  "module_function_class_census": {
+    "all_function_and_async_definitions": 832,
+    "class_definitions": 79,
+    "import_errors": [],
+    "importable_modules": 61,
+    "module_level_functions": 322,
+    "module_level_runtime_classes": 7,
+    "source_modules": 61
+  },
+  "regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 320,
+    "report": "pytest-final-v040.xml",
+    "skipped": 1,
+    "status": "TESTED_PASS",
+    "tests": 321
+  },
+  "release": "HOLD",
+  "status": "PARTIAL_BUILD_CHECKPOINT",
+  "universal_completion_claimed": false,
+  "version": "V0.40"
+}

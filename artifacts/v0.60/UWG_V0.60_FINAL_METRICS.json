@@ -1,0 +1,93 @@
+{
+  "version": "V0.60",
+  "execution_agent": "AGY",
+  "generated_at": "2026-12-09T17:21:02.196830+00:00",
+  "baseline_contracts": 2511,
+  "contracts_total": 2539,
+  "contracts_v060": 28,
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "baseline_nodes": 172230,
+  "current_nodes": 172282,
+  "baseline_relations": 142308,
+  "current_relations": 142352,
+  "metrics": {
+    "cumulative_historical_distinct_ids": 3300,
+    "objects_actually_exploited": 1500,
+    "knowledge_deepened": 10,
+    "concepts_crystallized": 5,
+    "phenomena_reconstructed": 5,
+    "mechanisms_explicated": 8,
+    "new_relations": 44,
+    "meta_relations_built": 1,
+    "multi_angle_relations_justified": 4,
+    "paths_composed": 1,
+    "path_convergences": 1,
+    "method_convergences": 5,
+    "transformations_executed": 5,
+    "invariants_verified": 1,
+    "new_derived_knowledge": 1,
+    "scientific_results_calculated": 1,
+    "representations_connected": 9,
+    "conflicts_qualified": 400,
+    "useful_reactivations": 5,
+    "propagation_results": 4,
+    "new_business_contracts_v060": 28,
+    "deepened_historical_operations": 14,
+    "canonical_node_growth": 52,
+    "canonical_relation_growth": 44,
+    "v060_disk_bytes": 436,
+    "full_copies_avoided": 1
+  },
+  "concrete_examples": [
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "concept.crystallize_deep.run_v060",
+      "input_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "output_crystal_id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+      "reused_in": "derived.execute_scientific_calc.v060"
+    },
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "phenomenon.reconstruct_g123.run_v060",
+      "input_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "output_crystal_id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+      "reused_in": "relation.multi_angle_simultaneous.build_v060"
+    },
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "derived.execute_scientific_calc.v060",
+      "premises": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476"
+      ],
+      "output_id": "6086308d-304c-5653-96a4-262d7d8eb91f",
+      "result_value": 7.5,
+      "reused_in": "propagation.gain_crystallize.trigger_v060"
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "single_canonical_registry": true,
+      "canonical_db_present": true,
+      "no_v060_sqlite_copy": true,
+      "no_artificial_60_quota": true,
+      "kx108_authority_untouched": true
+    },
+    "total_contracts": 2539
+  },
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "finalized_at": "2026-12-09T17:28:33.230451+00:00",
+  "pytest": {
+    "tests": 387,
+    "passed": 386,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "disk_free_bytes": 123798364160,
+  "disk_free_gb": 123.798,
+  "status": "IMPLEMENTED",
+  "test_status": "TESTED_PASS"
+}

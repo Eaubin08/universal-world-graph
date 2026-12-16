@@ -1,0 +1,26 @@
+{
+  "li_100000_confrontation": {
+    "executed": true,
+    "derived_id": "36313e32-58c7-5327-978c-f119d9b26675",
+    "v065_preserved_untouched": true,
+    "diagnosis": "V0.65 uniform Simpson (steps=2000, h~50) overshot steep 1/(t*ln(t)^2) gradient near t=2 by ~15.01; log-substitution u=ln(t) adaptive quadrature matches exact integral 9628.763837270681 and li(100000)=9629.809001050798.",
+    "integral_2_to_x_logsub": 9628.763837270682,
+    "li_x_recomputed": 9629.8090010508,
+    "v065_li_x": 9644.819165,
+    "delta_vs_v065": -15.010164,
+    "exact_pi_x": 9592,
+    "residual_pi_minus_li_recomputed": -37.8090010508
+  },
+  "adaptive_quadrature_work": {
+    "executed": true,
+    "integrand_kind": "isothermal_ideal_gas_work",
+    "integral_value": 1.098612288668,
+    "subintervals": 559,
+    "derived_id": "7cfe5381-5ded-540c-bbfa-8ed9592a20b7"
+  },
+  "operator_deepening": {
+    "operator_name": "math.prime_spectral_compare.exec_v065",
+    "deepened": true,
+    "alias_created": false
+  }
+}

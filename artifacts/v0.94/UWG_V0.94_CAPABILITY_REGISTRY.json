@@ -1,0 +1,53 @@
+{
+  "version": "0.94",
+  "timestamp": "2026-12-14T14:46:07.741056+00:00",
+  "total_contracts": 3072,
+  "v094_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.reconcile_and_specialize_v094.exec_v094",
+      "version": "0.94",
+      "description": "Reconcile recovered coverage via actual ID sets and specialize V0.90-V0.93 activation bridges.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "specialize_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "specialized_relations_created": "int",
+        "generic_activation_majority": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "model.dynamical_coupling_v094.exec_v094",
+      "version": "0.94",
+      "description": "Couple V0.93 thermal & biological models, compute local linearization residuals, and run operators.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v094_model_nodes_created": "int",
+        "global_equivalence_claimed": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v094_epistemic_revision.exec_v094",
+      "version": "0.94",
+      "description": "Qualify synthetic dependencies, measure DB/disk, update rev_v094.json/manifest, check invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

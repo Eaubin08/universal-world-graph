@@ -1,0 +1,99 @@
+{
+  "batch_transform": {
+    "scanned_count": 20000,
+    "next_offset": 60000,
+    "selected_count": 20000,
+    "retrieved_count": 20000,
+    "operated_on_count": 120,
+    "transformed_count": 120,
+    "deepened_count": 120,
+    "linked_count": 120,
+    "derived_built_count": 1,
+    "by_discipline": {
+      "conceptual": 19979,
+      "mathematics": 8,
+      "physics": 13
+    },
+    "transformed_ids": [
+      "d8700fc0-cb2a-5779-9c7e-c23bf273207b",
+      "4c07fe20-acda-5f66-9662-151f4f5e593a",
+      "b0155900-e989-5aef-9cd9-6f8936246295",
+      "94c655d5-5b9c-5fd1-a6b0-d9cc1d011ef0",
+      "0a6890a5-9a5e-5e7a-9ddb-d3be640c160f",
+      "8e0baf87-b3f9-5c72-8b4c-bb1f9d6655e8",
+      "bc65a13c-1eb7-5e16-a923-00b833bbed7b",
+      "2ebf7f1b-756b-5efc-a5fd-f4e47f051c94",
+      "0dd3ee78-48d8-506b-a000-c8eb768a1ae9",
+      "7e8d126d-398d-56c1-9efa-a6c54cc8a1fe",
+      "57038fa7-95ab-5de3-a1fa-674b01174644",
+      "4a11a062-c785-5efb-8c77-4770742c9a48",
+      "1896cf67-3963-570f-892b-10ebb337f8b4",
+      "9d1ce596-79e9-597a-afc0-2d1df4632a54",
+      "45cc28a7-3620-56fa-b281-7e9af8b7f88c",
+      "f5680528-bba3-5921-9221-9c07e67816f7",
+      "d3ece7f4-ee38-5e9b-9933-66b51b057c04",
+      "c86d018d-b5bd-5780-936b-0802fd597e89",
+      "70c6e980-f609-57ca-9a46-ad343d90d33d",
+      "6ad4c1d8-9e34-5adc-8279-48f940160e67",
+      "2b82de4f-b8a4-5e9e-8650-3993dabb57a6",
+      "0c52e0b7-dbbd-5841-8d6a-9c0d56d58f22",
+      "7a8a6c20-0979-5766-8cdc-13eba0fcbf1b",
+      "25f91211-4d73-5f79-afa7-689bf867edd6",
+      "b3a723be-0f15-527c-950a-18fe0df932ca",
+      "568eeecd-6037-5716-afd2-3307bbb2fc90",
+      "6aaa7fe3-a1fb-563f-acde-cecbd8a92322",
+      "db95153b-3236-57d9-8040-c1ec7e4c85d3",
+      "2bdfa07d-f07f-58ea-99de-e87863b0608b",
+      "a0100591-fe57-55b5-a80f-16b2c2697ac8",
+      "2e095736-ec82-58f2-97d4-9531442022b8",
+      "944ea505-0fb9-5302-8682-baaf439208d8",
+      "90297ee9-c705-5b0e-829e-7170345d992f",
+      "fdfae404-ba70-5017-8fe6-6964b89fb45b",
+      "3184bd58-6828-53ee-80c9-cf422d1a0585",
+      "d4d6a8cd-b299-5c64-8718-eb4a6cab44b1",
+      "0c1b078e-ef0a-5b4f-b4bc-f05182d54db1",
+      "bb25e353-3e8d-557d-87af-3ec17944e954",
+      "f1ae566a-6a68-54f2-b62c-42060ba1691d",
+      "9fd751cf-41a3-531b-a316-c9cfee3a6e5d",
+      "c9bfea0e-cf58-5a28-9a62-8b00e20989a0",
+      "3456eb12-3c5b-59a9-bfbd-5a13b1eb1239",
+      "d4da8804-f574-5450-916c-e5fb02a82a85",
+      "774bf07c-d74c-504a-af46-eccc2c11b760",
+      "96966c6c-110f-5ae6-8460-3be0a8b1c3df",
+      "3da0de1b-165d-55e0-a10f-a50e7ad3cb3d",
+      "baba7e39-da4e-5180-b070-272d4a4bb388",
+      "32a04f5c-5933-5f93-af81-412133c7dd4a",
+      "5e73d3d0-38a1-5b85-9e30-55809c5c6365",
+      "d9419d23-0141-58a3-a2eb-8418465e1c16"
+    ]
+  },
+  "funnel_harmonized": {
+    "harmonized": {
+      "scanned": 20000,
+      "selected": 20000,
+      "transformed": 120,
+      "deepened": 120,
+      "linked": 120
+    },
+    "historical_reports_modified": false
+  },
+  "g123": {
+    "deepened_count": 6,
+    "synthesis_id": "09ce4402-64c4-51df-ace3-648a5f060bec",
+    "neighbor_auto_propagation_blocked": true,
+    "absent_facts_invented": false
+  },
+  "waves": {
+    "waves_completed": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "cursor_offset": 60000,
+    "status": "completed"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "version": "0.54",
+  "extracted_paths_count": 31,
+  "batch_compose": {
+    "evaluated_pairs": 523,
+    "composed_count": 20,
+    "composed_paths": [
+      {
+        "node_ids": [
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "a8194808-8f13-472c-8db9-0028155a242f",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "64757336-93ff-5969-9a10-7398feee05ff",
+          "df8660c2-a37e-59d0-ab14-76cca9105d76"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "a8194808-8f13-472c-8db9-0028155a242f",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "a90707ac-7ad6-5db3-adf9-83326741f46d",
+          "df8660c2-a37e-59d0-ab14-76cca9105d76"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "070b6b7b-495f-5447-995c-dd0529ea06c2",
+          "7abfee70-c6e1-59ec-95bb-8a1472d175c3"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "64757336-93ff-5969-9a10-7398feee05ff",
+          "7abfee70-c6e1-59ec-95bb-8a1472d175c3"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "a8194808-8f13-472c-8db9-0028155a242f",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "a44fdb2a-b938-5fe2-ae83-cc3c37bf1cff",
+          "df8660c2-a37e-59d0-ab14-76cca9105d76"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "070b6b7b-495f-5447-995c-dd0529ea06c2",
+          "25220f2a-b0a4-5340-8485-8dbed80171de"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "25220f2a-b0a4-5340-8485-8dbed80171de",
+          "64757336-93ff-5969-9a10-7398feee05ff"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+          "e82a1d8d-a458-52ee-bd09-2b777b75ca74"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "a90707ac-7ad6-5db3-adf9-83326741f46d",
+          "ad314f02-99fd-5b1f-8729-14d9fec898d3"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "950b4b85-8349-4fc4-a4df-795706c24a91"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "7abfee70-c6e1-59ec-95bb-8a1472d175c3",
+          "ad314f02-99fd-5b1f-8729-14d9fec898d3"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "a8194808-8f13-472c-8db9-0028155a242f",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "d8efc949-370e-5464-8e5a-cb3b0aa8cf46",
+          "df8660c2-a37e-59d0-ab14-76cca9105d76"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "070b6b7b-495f-5447-995c-dd0529ea06c2",
+          "b8766ac8-cfe3-5711-8447-951158c6f544"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "950b4b85-8349-4fc4-a4df-795706c24a91",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "64757336-93ff-5969-9a10-7398feee05ff",
+          "b8766ac8-cfe3-5711-8447-951158c6f544"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "62e9e483-0af1-5cfb-93e2-bcb33bdef6c1",
+          "e82a1d8d-a458-52ee-bd09-2b777b75ca74"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "62e9e483-0af1-5cfb-93e2-bcb33bdef6c1",
+          "a90707ac-7ad6-5db3-adf9-83326741f46d"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+          "950b4b85-8349-4fc4-a4df-795706c24a91"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "62e9e483-0af1-5cfb-93e2-bcb33bdef6c1",
+          "7abfee70-c6e1-59ec-95bb-8a1472d175c3"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "dca729e3-52d0-573a-875a-b14d938bee49",
+          "ef464bfb-69f8-54e6-ae00-20b916e1c6f4"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "a8194808-8f13-472c-8db9-0028155a242f"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "a44fdb2a-b938-5fe2-ae83-cc3c37bf1cff",
+          "dca729e3-52d0-573a-875a-b14d938bee49"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "950b4b85-8349-4fc4-a4df-795706c24a91"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "25220f2a-b0a4-5340-8485-8dbed80171de",
+          "dca729e3-52d0-573a-875a-b14d938bee49"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      },
+      {
+        "node_ids": [
+          "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+          "57d6ff19-4834-4b90-ba02-63c36d0d43bd"
+        ],
+        "predicates": [
+          "INTERNAL_CANDIDATE_LINK",
+          "INTERNAL_CANDIDATE_LINK"
+        ],
+        "conditions": [],
+        "provenances": [
+          "ad314f02-99fd-5b1f-8729-14d9fec898d3",
+          "dca729e3-52d0-573a-875a-b14d938bee49"
+        ],
+        "composition_rule": "aligned_endpoint_justified_chain",
+        "epistemic_status": "derived"
+      }
+    ],
+    "reachability_note": "topological_reachability_does_not_imply_logical_validity"
+  },
+  "bifurcations": {
+    "bifurcations": [
+      "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+      "a8194808-8f13-472c-8db9-0028155a242f",
+      "950b4b85-8349-4fc4-a4df-795706c24a91",
+      "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+      "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+      "376af177-e082-49c5-b444-ab4b1a05c3b3",
+      "0b31b2c1-afd7-4068-a412-590e37ac8727",
+      "942dc97b-224f-5ecc-b449-8c8df9fdbe41",
+      "fbca0999-48ad-5b9b-983e-8484dbd1f6a5",
+      "43ab31f0-49a4-5236-a901-80879a0e2902",
+      "4137db0a-f258-5c44-9e52-2403a5f30dab",
+      "10022a83-3b0e-45fa-98aa-97aae8110bbf"
+    ],
+    "shared_dependencies": [],
+    "branch_count": 31
+  }
+}

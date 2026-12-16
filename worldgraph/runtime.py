@@ -70,8 +70,10 @@ class Orchestrator:
         return result
 
 class RuntimeEngine:
-    def __init__(self, database: str | Path = "data/worldgraph.sqlite3", allowed_hosts: set[str] | None = None, allowed_file_roots: set[str] | None = None, semantic_model_client=None, vision_model_client=None):
-        self.store=GraphStore(database); self.registry=CapabilityRegistry(); self.events=EventDispatcher()
+    def __init__(self, database: str | Path | None = None, allowed_hosts: set[str] | None = None, allowed_file_roots: set[str] | None = None, semantic_model_client=None, vision_model_client=None):
+        from .canonical_storage import resolve_runtime_db_path
+        resolved_db = resolve_runtime_db_path(database, allow_implicit_in_test=False)
+        self.store=GraphStore(resolved_db); self.registry=CapabilityRegistry(); self.events=EventDispatcher()
         self.scheduler=TaskScheduler(self.store); self.lifecycle=LifecycleManager()
         from .acquisition import SourceRegistry
         self.source_registry=SourceRegistry()

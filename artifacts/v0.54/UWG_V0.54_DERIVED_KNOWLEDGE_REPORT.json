@@ -1,0 +1,47 @@
+{
+  "version": "0.54",
+  "numeric_execution": {
+    "executed": true,
+    "result_value": 2.5,
+    "residuals": [
+      -1.5,
+      -0.5,
+      0.5,
+      1.5
+    ],
+    "invariants": [
+      "sum_of_residuals_zero"
+    ],
+    "limits": [
+      "units:dimensionless"
+    ],
+    "epistemic_status": "calculated_result"
+  },
+  "geometric_execution": {
+    "executed": true,
+    "transformed_vector": [
+      6.0,
+      8.0
+    ],
+    "conserved_ratio": 2.0,
+    "losses": [
+      "truncated_higher_dimensions"
+    ],
+    "limits": [
+      "euclidean_scaling_only"
+    ]
+  },
+  "authorized_deduction": {
+    "deduced": true,
+    "conclusion": "deduced_via:structural_invariant_preservation",
+    "premises": [
+      "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "680a8077-32d3-5061-830b-661ee08a7945"
+    ],
+    "rule": "structural_invariant_preservation",
+    "limits": [
+      "same_scale"
+    ],
+    "epistemic_status": "logical_consequence"
+  }
+}

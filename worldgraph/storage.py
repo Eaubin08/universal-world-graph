@@ -17,6 +17,9 @@ class GraphStore:
           CREATE TABLE IF NOT EXISTS edges(id TEXT PRIMARY KEY, source TEXT NOT NULL, predicate TEXT NOT NULL, target TEXT NOT NULL, dimensions TEXT NOT NULL, payload TEXT NOT NULL, spatial_frame TEXT, temporal_start TEXT, temporal_end TEXT, semantic_domain TEXT, symbolic_system TEXT, representation_status TEXT);
           CREATE INDEX IF NOT EXISTS edges_source_idx ON edges(source);
           CREATE INDEX IF NOT EXISTS edges_target_idx ON edges(target);
+          CREATE INDEX IF NOT EXISTS edges_source_id_idx ON edges(source,id);
+          CREATE INDEX IF NOT EXISTS edges_target_id_idx ON edges(target,id);
+          CREATE INDEX IF NOT EXISTS edges_predicate_id_idx ON edges(predicate,id);
           CREATE TABLE IF NOT EXISTS edge_participants(edge_id TEXT NOT NULL, participant_id TEXT NOT NULL, role TEXT, PRIMARY KEY(edge_id,participant_id));
           CREATE INDEX IF NOT EXISTS edge_participant_id_idx ON edge_participants(participant_id);
           CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT NOT NULL, payload TEXT NOT NULL, created_at TEXT DEFAULT CURRENT_TIMESTAMP);
@@ -53,6 +56,38 @@ class GraphStore:
         return obj["id"]
     def get_relation(self, relation_id):
         row=self.db.execute("SELECT payload FROM edges WHERE id=?",(relation_id,)).fetchone(); return json.loads(row[0]) if row else None
+    def edge_page(self, *, cursor=None, limit=100, source_id=None, target_id=None, direction=None,
+                  predicate=None, semantic_domain=None, participant_id=None):
+        """Keyset-paginate persisted edges using indexed endpoint/predicate filters.
+
+        The cursor is an edge ID, so a caller can continue without loading a fixed
+        prefix of the entire graph. ``has_more`` refers only to the exact filter
+        set; callers doing bounded graph search must retain their own budget status.
+        """
+        limit=max(1,min(int(limit),5000)); clauses=[]; values=[]
+        if source_id is not None: clauses.append("source=?"); values.append(str(source_id))
+        if target_id is not None: clauses.append("target=?"); values.append(str(target_id))
+        if direction is not None:
+            if not participant_id: raise ValueError("participant_id is required with direction")
+            if direction=="out": clauses.append("source=?"); values.append(str(participant_id))
+            elif direction=="in": clauses.append("target=?"); values.append(str(participant_id))
+            elif direction=="both": clauses.append("(source=? OR target=?)"); values.extend([str(participant_id)]*2)
+            else: raise ValueError("direction must be out, in or both")
+        if predicate is not None: clauses.append("predicate=?"); values.append(str(predicate))
+        if semantic_domain is not None: clauses.append("semantic_domain=?"); values.append(str(semantic_domain))
+        if cursor is not None: clauses.append("id>? "); values.append(str(cursor))
+        where=(" WHERE "+" AND ".join(clauses)) if clauses else ""
+        rows=self.db.execute(f"SELECT id,payload FROM edges{where} ORDER BY id LIMIT ?",(*values,limit+1)).fetchall()
+        more=len(rows)>limit; rows=rows[:limit]
+        return {"items":[json.loads(row["payload"]) for row in rows],
+                "next_cursor":rows[-1]["id"] if more and rows else None,
+                "has_more":more,"page_size":limit,"filter_applied":bool(clauses)}
+    def count_edges(self, *, source_id=None, target_id=None, predicate=None, semantic_domain=None):
+        clauses=[]; values=[]
+        for column,value in (("source",source_id),("target",target_id),("predicate",predicate),("semantic_domain",semantic_domain)):
+            if value is not None: clauses.append(f"{column}=?"); values.append(str(value))
+        where=(" WHERE "+" AND ".join(clauses)) if clauses else ""
+        return int(self.db.execute(f"SELECT COUNT(*) FROM edges{where}",values).fetchone()[0])
     def search_relations(self, *, predicate=None, spatial_frame=None, at_time=None, semantic_domain=None, symbolic_system=None, participants=(), dimensions=None, limit=100):
         clauses=[]; values=[]
         for column,value in (("predicate",predicate),("spatial_frame",spatial_frame),("semantic_domain",semantic_domain),("symbolic_system",symbolic_system)):

@@ -1,0 +1,38 @@
+{
+  "version": "0.95",
+  "timestamp": "2026-12-14T17:45:30.043494+00:00",
+  "total_contracts": 3074,
+  "v095_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "generalization.cross_domain_and_network_v095.exec_v095",
+      "version": "0.95",
+      "description": "Cross-domain structural isomorphism, method transfer, unseen-case generalization, and network specialization.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "specialize_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v095_derived_nodes_created": "int",
+        "specialized_relations_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v095_epistemic_revision.exec_v095",
+      "version": "0.95",
+      "description": "Qualify synthetic dependencies, measure DB/disk, update rev_v095.json/manifest, check invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

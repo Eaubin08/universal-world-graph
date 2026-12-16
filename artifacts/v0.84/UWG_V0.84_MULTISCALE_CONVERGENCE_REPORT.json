@@ -1,0 +1,110 @@
+{
+  "status": "OK",
+  "scales_supported": [
+    "property",
+    "concept",
+    "mechanism",
+    "phenomenon",
+    "knowledge_set",
+    "subnetwork",
+    "network",
+    "network_of_networks",
+    "global_patrimony"
+  ],
+  "universal_hierarchy_imposed": false,
+  "hierarchy_assumed_fractal": false,
+  "global_nodes_observed": 181683,
+  "global_edges_observed": 159645,
+  "top_domain_subnetworks": [
+    {
+      "domain": "evidence",
+      "edge_count": 2219
+    },
+    {
+      "domain": "physics",
+      "edge_count": 1409
+    },
+    {
+      "domain": "mathematics",
+      "edge_count": 851
+    },
+    {
+      "domain": "biology",
+      "edge_count": 324
+    },
+    {
+      "domain": "metrology",
+      "edge_count": 183
+    },
+    {
+      "domain": "exploration_step",
+      "edge_count": 105
+    },
+    {
+      "domain": "exploration_dimension",
+      "edge_count": 72
+    },
+    {
+      "domain": "chemistry_and_thermochemistry",
+      "edge_count": 35
+    },
+    {
+      "domain": "chemical kinetics and mathematical modelling",
+      "edge_count": 34
+    },
+    {
+      "domain": "biodiversity and palaeontology",
+      "edge_count": 33
+    },
+    {
+      "domain": "climate science",
+      "edge_count": 33
+    },
+    {
+      "domain": "unknown",
+      "edge_count": 32
+    }
+  ],
+  "transformations": [
+    {
+      "direction": "global_to_local",
+      "source_scale": "global_patrimony",
+      "target_scale": "subnetwork",
+      "conserved": [
+        "epistemic_provenance",
+        "predicate_semantics"
+      ],
+      "modified": [
+        "scope_granularity",
+        "contextual_filtering"
+      ],
+      "lost": [
+        "cross_domain_global_context"
+      ],
+      "newly_accessible": [
+        "local_community_structure",
+        "tractable_spectral_analysis"
+      ]
+    },
+    {
+      "direction": "local_to_global",
+      "source_scale": "mechanism",
+      "target_scale": "network_of_networks",
+      "conserved": [
+        "validity_conditions",
+        "input_output_contracts"
+      ],
+      "modified": [
+        "abstraction_level",
+        "composability_scope"
+      ],
+      "lost": [
+        "fine_grained_parameter_constants"
+      ],
+      "newly_accessible": [
+        "interdisciplinary_structural_transfer",
+        "multi_premise_composition"
+      ]
+    }
+  ]
+}

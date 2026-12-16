@@ -1,0 +1,29 @@
+{
+  "version": "0.60",
+  "historical_resume": {
+    "examined": 1500,
+    "exploited_count": 1500,
+    "enriched_count": 0,
+    "next_node_offset": 3300,
+    "edge_reactivated_count": 1500,
+    "next_edge_offset": 3200
+  },
+  "conflicts_qualified": {
+    "qualified_count": 400,
+    "next_offset": 800,
+    "by_category": {
+      "complementarity": 400
+    },
+    "links_built": 40,
+    "auto_merged": false
+  },
+  "history_crystallize": {
+    "trees": 34,
+    "categories": 8,
+    "events": 79,
+    "periods": 374,
+    "methods": 603,
+    "seven_temporalities_preserved": true,
+    "succession_is_causality": false
+  }
+}

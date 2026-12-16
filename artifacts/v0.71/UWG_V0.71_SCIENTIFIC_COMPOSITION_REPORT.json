@@ -1,0 +1,21 @@
+{
+  "emergent": {
+    "executed": true,
+    "retrieved_count": 3,
+    "specific_angular_momentum_m2_s": 4455793851616713.5,
+    "hohmann_dv1_m_s": 2946.0997,
+    "oscillator_decay_tau_s": 1.0,
+    "inverse_mm_substrate": 6.0,
+    "derived_ids": [
+      "848b07ff-a18e-5f54-b1fb-11b263646e86"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "generalization_checks": {
+    "mm_inverse_valid": false,
+    "mm_failure_condition": "v/V_max=1.1 >= 1.0 violates Michaelis-Menten asymptotic saturation bound",
+    "blasius_valid": false,
+    "blasius_failure_condition": "Re=2000.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+    "generalization_from_single_case": false
+  }
+}

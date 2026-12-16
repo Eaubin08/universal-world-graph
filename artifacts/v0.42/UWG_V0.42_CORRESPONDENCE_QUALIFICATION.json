@@ -1,0 +1,27 @@
+{
+  "ambiguity_records": 100,
+  "candidates_require_review": 100,
+  "correspondence_class_counts": {
+    "contextual_correspondence_candidate": 28,
+    "lexical_correspondence_candidate": 100,
+    "semantic_correspondence_candidate": 28,
+    "structural_correspondence_candidate": 100
+  },
+  "incompatibility_records": 0,
+  "missing_evidence_records": 72,
+  "path_compositions_established": 0,
+  "path_relation_candidates_persisted": 4,
+  "persisted_as_reviewable_candidates": 100,
+  "qualification_counts": {
+    "structure_supported_candidate": 100
+  },
+  "qualified": 100,
+  "rediscovered": 100,
+  "reference_v041_candidates_reported": 100,
+  "relation_asserted": 0,
+  "scope_complete": true,
+  "scope_note": "This is the bounded depth-2 candidate discovery reported by V0.41; it does not establish exhaustive absence or semantic equivalence.",
+  "semantic_equivalence_established": 0,
+  "source_backed_relations_promoted_from_correspondence": 0,
+  "version": "V0.42"
+}

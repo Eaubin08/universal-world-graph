@@ -1,0 +1,66 @@
+{
+  "version": "V0.55",
+  "execution_agent": "AGY",
+  "generated_at": "2026-12-09T13:48:37.414891+00:00",
+  "baseline_contracts": 2211,
+  "contracts_total": 2271,
+  "contracts_v055": 60,
+  "sqlite_patrimony": {
+    "nodes": 166512,
+    "relations": 125604
+  },
+  "logical_patrimony": {
+    "differential_objects": 6,
+    "logical_total": 166518
+  },
+  "metrics": {
+    "objects_reused": 30,
+    "objects_deepened": 1,
+    "new_relations": 0,
+    "new_meta_relations": 1,
+    "paths_composed": 6,
+    "paths_reused": 20,
+    "recursive_compositions": 7,
+    "new_derived_knowledge": 1,
+    "reused_derived_knowledge": 2,
+    "transformations_executed": 7,
+    "methods_executed": 4,
+    "invariants_verified": 3,
+    "scientific_results_calculated": 1,
+    "representations_connected": 2,
+    "useful_reactivations": 4,
+    "propagation_results": 5,
+    "new_business_contracts_v055": 60,
+    "deepened_operations": 15,
+    "disk_consumption_bytes": 1324,
+    "differential_growth_entries": 6,
+    "differential_objects_consumed_by_runtime": 6
+  },
+  "restart_verified": true,
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "single_canonical_registry": true,
+      "v055_logical_view_registered": true,
+      "v055_derived_from_derived_registered": true,
+      "v053_baseline_intact": true,
+      "kx108_authority_untouched": true,
+      "no_parallel_engine": true
+    },
+    "total_contracts": 2271
+  },
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "finalized_at": "2026-12-09T13:54:30.566786+00:00",
+  "pytest": {
+    "tests": 375,
+    "passed": 374,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "disk_free_bytes": 446345216,
+  "sqlite_copy_created": false,
+  "status": "IMPLEMENTED",
+  "test_status": "TESTED_PASS"
+}

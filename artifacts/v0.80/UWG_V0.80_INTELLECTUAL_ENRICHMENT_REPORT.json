@@ -1,0 +1,132 @@
+{
+  "status": "OK",
+  "fixed_enrichment_quota": "NONE",
+  "scan_window": 4500,
+  "rows_scanned": 4500,
+  "filtered_technical_count": 0,
+  "enriched_directly_count": 4500,
+  "next_offset": 12100,
+  "persisted": true,
+  "samples": [
+    {
+      "node_id": "a3c0c80b-5ce7-5b66-9f5b-927f964b567e",
+      "label": "evidence:a3c0c80b-5ce",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:a3c0c80b-5ce",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "72400b95-6741-51e5-ac10-6cf577f97369",
+      "label": "evidence:72400b95-674",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:72400b95-674",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "1f980920-a36b-5f01-91ee-fb4701e3865d",
+      "label": "evidence:1f980920-a36",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:1f980920-a36",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "8e04c659-e17f-5c11-9760-91b748eb4cc2",
+      "label": "evidence:8e04c659-e17",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:8e04c659-e17",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "91e61329-a0a1-57fb-8a25-668b069bdac1",
+      "label": "evidence:91e61329-a0a",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:91e61329-a0a",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "76fc8dc3-1faf-55cf-b1d0-f620243d880b",
+      "label": "evidence:76fc8dc3-1fa",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:76fc8dc3-1fa",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "54931a56-3876-5e08-b0e2-56fa88672645",
+      "label": "evidence:54931a56-387",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:54931a56-387",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    },
+    {
+      "node_id": "a37ade41-61a6-58da-aeec-88bd19d5543a",
+      "label": "evidence:a37ade41-61a",
+      "initial_content": {
+        "kind": "evidence",
+        "label": "evidence:a37ade41-61a",
+        "property_count": 16
+      },
+      "new_intellectual_gain": {
+        "domain": "evidence",
+        "semantic_role": "concept",
+        "integral_convergence_ready": true,
+        "revision": "0.80"
+      }
+    }
+  ]
+}

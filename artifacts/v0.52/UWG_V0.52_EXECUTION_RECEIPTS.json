@@ -1,0 +1,932 @@
+{
+  "version": "0.52",
+  "started_at": "2026-12-09T12:22:41.024867+00:00",
+  "steps": {
+    "patrimony_sweeps": [
+      {
+        "swept_count": 1200,
+        "next_offset": 1200,
+        "by_object_class": {
+          "other": 687,
+          "intellectual": 222,
+          "technical": 265,
+          "scientific": 14,
+          "representational": 8,
+          "historical": 4
+        },
+        "by_kind": {
+          "linguistic_frame": 315,
+          "evidence": 230,
+          "LearnedLinguisticStructure": 136,
+          "entity": 117,
+          "concept": 96,
+          "assertion": 66,
+          "semantic_proposition": 42,
+          "semantic_knowledge_candidate": 33,
+          "exploration_step": 22,
+          "exploration_path": 20,
+          "knowledge": 16,
+          "cognitive_method_step_execution": 15,
+          "observation": 9,
+          "independence_assessment": 7,
+          "origin": 6,
+          "cognitive_method_experience": 6,
+          "knowledge_gap": 6,
+          "dynamic_path_candidate": 5,
+          "dynamic_method_composition": 4,
+          "world_period": 4,
+          "method_trajectory": 4,
+          "path": 4,
+          "phenomenon": 3,
+          "method": 3,
+          "scientific_acquisition_job": 3
+        }
+      },
+      {
+        "swept_count": 1200,
+        "next_offset": 2400,
+        "by_object_class": {
+          "other": 682,
+          "technical": 264,
+          "historical": 3,
+          "intellectual": 229,
+          "representational": 11,
+          "scientific": 11
+        },
+        "by_kind": {
+          "linguistic_frame": 299,
+          "evidence": 236,
+          "LearnedLinguisticStructure": 152,
+          "entity": 118,
+          "concept": 94,
+          "assertion": 64,
+          "semantic_proposition": 51,
+          "semantic_knowledge_candidate": 32,
+          "exploration_step": 20,
+          "knowledge": 19,
+          "cognitive_method_step_execution": 14,
+          "dynamic_path_candidate": 13,
+          "exploration_path": 13,
+          "independence_assessment": 9,
+          "observation": 7,
+          "origin": 6,
+          "method_composition_execution": 4,
+          "PointCloudRecord": 4,
+          "method_trajectory": 4,
+          "method": 4,
+          "world_period": 3,
+          "cognitive_method_experience": 3,
+          "SymbolInterpretation": 3,
+          "source": 3,
+          "path": 3
+        }
+      },
+      {
+        "swept_count": 1200,
+        "next_offset": 3600,
+        "by_object_class": {
+          "other": 644,
+          "intellectual": 242,
+          "technical": 277,
+          "scientific": 16,
+          "representational": 13,
+          "historical": 8
+        },
+        "by_kind": {
+          "linguistic_frame": 300,
+          "evidence": 235,
+          "LearnedLinguisticStructure": 123,
+          "entity": 102,
+          "concept": 94,
+          "assertion": 83,
+          "semantic_proposition": 52,
+          "semantic_knowledge_candidate": 28,
+          "exploration_path": 27,
+          "exploration_step": 19,
+          "cognitive_method_step_execution": 14,
+          "dynamic_path_candidate": 11,
+          "knowledge": 10,
+          "observation": 9,
+          "origin": 7,
+          "dynamic_method_composition": 6,
+          "world_period": 6,
+          "independence_assessment": 6,
+          "method": 6,
+          "mathematical_expression": 5,
+          "method_composition_execution": 5,
+          "provenance": 4,
+          "PathMemoryRecord": 4,
+          "cognitive_method_experience": 4,
+          "knowledge_summary": 3
+        }
+      }
+    ],
+    "domain_index": {
+      "sampled_nodes": 1000,
+      "domain_counts": {
+        "evolutionary biology": 361,
+        "thermodynamics": 28,
+        "mathematics": 26,
+        "fluid_mechanics": 26,
+        "chemical kinetics": 7,
+        "writing_systems": 6,
+        "chemistry_and_thermochemistry": 6,
+        "biological_evolution": 5,
+        "music_theory_and_acoustics": 5,
+        "geography": 4,
+        "thermochemistry": 4,
+        "knowledge_history": 4,
+        "biology": 3,
+        "civilizations_and_history": 3,
+        "science": 2,
+        "zeta_function": 2,
+        "world_history": 2,
+        "biological_memory": 2,
+        "collective_intelligence": 2,
+        "computing_and_ai": 2,
+        "functional_analysis": 2,
+        "cosmology": 2,
+        "geology": 2,
+        "number_theory_and_analysis": 2,
+        "water_cycle": 2,
+        "capoeira movement study": 2,
+        "general": 1,
+        "history": 1,
+        "chemistry": 1,
+        "distributed_systems": 1
+      },
+      "kind_counts": {
+        "evidence": 148,
+        "semantic_knowledge_candidate": 123,
+        "concept": 120,
+        "knowledge_connection_candidate_v042": 102,
+        "entity": 77,
+        "semantic_proposition": 45,
+        "assertion": 38,
+        "knowledge_summary": 33,
+        "scientific_parameter": 33,
+        "knowledge_synthesis_v040": 28,
+        "LearnedLinguisticStructure": 25,
+        "source": 19,
+        "knowledge": 17,
+        "world_event": 14,
+        "scientific_model": 13,
+        "method_result_v034": 13,
+        "source_capability": 12,
+        "historical_period": 9,
+        "independence_assessment": 8,
+        "SymbolInterpretation": 7,
+        "phenomenon": 7,
+        "composition_receipt": 7,
+        "functional_composition_v035": 7,
+        "method_trajectory": 6,
+        "method": 6,
+        "path": 4,
+        "scientific_calculation_v042": 4,
+        "path_relation_candidate_v042": 4,
+        "knowledge_representation_v032": 4,
+        "source_interpretation": 4
+      }
+    },
+    "object_breakdown": {
+      "roles": {
+        "intellectual_conceptual": 0,
+        "scientific_mathematical": 0,
+        "historical_chronological": 0,
+        "relational_meta": 0,
+        "representational_symbolic": 149,
+        "technical_operational": 4851
+      },
+      "total_classified": 5000,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "wave_queue_init": {
+      "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+      "total_pending": 723,
+      "strata_counts": {
+        "method_trajectory": 6,
+        "concept": 647,
+        "method": 23,
+        "scientific_model": 13,
+        "representation": 1,
+        "phenomenon": 10,
+        "phenomenon_structure_candidate": 2,
+        "method_experience_v035": 1,
+        "method_result_v034": 13,
+        "concept_characterization_candidate": 1,
+        "scientific_model_readiness_v032": 1,
+        "knowledge_representation_v032": 4,
+        "representation_comparison_v032": 1
+      },
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "adaptive_wave_exec": {
+      "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+      "waves_run": 2,
+      "objects_swept": 723,
+      "relations_added": 0,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "knowledge_enrich_batch": {
+      "enriched_count": 2,
+      "total_slots_added": 3,
+      "invented_fields": false
+    },
+    "internal_relations_expand": [
+      {
+        "domain": "mathematics",
+        "inspected_nodes": 200,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "physics",
+        "inspected_nodes": 200,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "biology",
+        "inspected_nodes": 200,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "history",
+        "inspected_nodes": 200,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "cognition",
+        "inspected_nodes": 11,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "fluid_mechanics",
+        "inspected_nodes": 28,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      },
+      {
+        "domain": "thermodynamics",
+        "inspected_nodes": 128,
+        "discovered_justified": 0,
+        "persisted_derived": 0,
+        "persisted_sourced": 0,
+        "lexical_only_rejected": 0
+      }
+    ],
+    "indirect_guard": {
+      "promotion_allowed": false,
+      "reason": "cannot_collapse_indirect_path_without_transformation_rule"
+    },
+    "meta_pair_analyze": {
+      "anchor_id": "17804cf8-8cc1-5339-8ac1-f8dbcc184a12",
+      "edges_inspected": 40,
+      "meta_relations": [
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "0057911e-193e-528a-8a10-7232e4cb74d2",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "005fba0f-c4e1-5860-b552-7ef43462a5cd",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "0062b36d-d31a-5154-8b65-29b28554cdea",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "0078ff69-e4e4-5e3d-9266-5acf631d9061",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00895fca-0827-50aa-b1fe-d54a8b809a7c",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00935313-0671-5c33-95f3-06e7a4166e70",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00a65b32-ad32-58df-b800-71a7efc382fd",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00a9afe2-1db4-56cc-b810-cd751acd5adc",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00b32870-138f-5ed6-a9df-e0b28bbb8bd4",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00c7056e-6adf-5059-a2ae-1821b6e847d5",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00d1b036-3588-5c75-b5f6-241cd5dfb40c",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00e114e4-db19-57f4-b3b9-cc981aaa9400",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00e1b538-ba4c-588e-aff9-162e26f1b0b8",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00e309cb-7822-5664-8b90-0e4ad70c1866",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00e4c933-89bd-5fcf-b732-a98cbb01d5af",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00ef2a89-8f81-53e4-8091-5463ba2ade11",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "0005512f-c8e5-5140-b442-367b1edb04b7",
+          "right_edge": "00f3e5f3-0caf-5e6e-95b5-a5a77f6cef84",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+          "right_edge": "006eb951-26c6-5ed7-8b12-26980418af75",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+          "right_edge": "007add72-2648-5c7b-b825-500915118cdc",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+          "right_edge": "00ae8564-73c6-546a-8150-84d06c050a12",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+          "right_edge": "00c7f35e-9bb1-5f83-b931-f5a0bb0e21f0",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "003439cc-ab79-593a-9df8-36517c9400dd",
+          "right_edge": "00dfc5d9-a623-5ee7-96a1-6a97f3596320",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "0057911e-193e-528a-8a10-7232e4cb74d2",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "005fba0f-c4e1-5860-b552-7ef43462a5cd",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "0062b36d-d31a-5154-8b65-29b28554cdea",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "0078ff69-e4e4-5e3d-9266-5acf631d9061",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "00895fca-0827-50aa-b1fe-d54a8b809a7c",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "00935313-0671-5c33-95f3-06e7a4166e70",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        },
+        {
+          "left_edge": "00467b86-c688-54dc-ad19-adc1a8b5dd41",
+          "right_edge": "00a65b32-ad32-58df-b800-71a7efc382fd",
+          "meta_classes": [
+            "invariant_sharing"
+          ]
+        }
+      ],
+      "composable_count": 0,
+      "incompatible_count": 0,
+      "persisted_meta_nodes": 1
+    },
+    "meta_composable_chain": {
+      "composable_pairs": [],
+      "proof_claimed": false
+    },
+    "meta_not_proof_guard": {
+      "checked": 0,
+      "clean": true
+    },
+    "dim_multi_transform": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "bf26a923-9c5c-5ec8-bc3a-ae3c8b1e9174",
+        "operation": "dimension.multi_transform.batch_v052"
+      }
+    },
+    "repr_fifteen_audit": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "51d6710f-e3bd-5639-9f49-44cc0352901f",
+        "operation": "representation.fifteen_audit.verify_v052"
+      }
+    },
+    "four_forms_batch": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "452bb857-8428-5589-b613-56811517168f",
+        "operation": "circulation.four_forms_scale.batch_v052"
+      }
+    },
+    "method_multi_compare": {
+      "methods_applied": [
+        "invariants",
+        "residus",
+        "anti_ouroboros"
+      ],
+      "invariants_found": {},
+      "circularity_clean": true,
+      "formalism_invented": false
+    },
+    "method_no_status_only": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "7bbbb014-dcad-5990-93eb-413e2da69a7c",
+        "operation": "method.no_status_only.guard_v052"
+      }
+    },
+    "path_multihop": {
+      "start_id": "",
+      "target_id": "8ac003bd-eb40-5214-8178-d343825f87cb",
+      "paths_found": 0,
+      "routes": [],
+      "fixed_limit_imposed": false
+    },
+    "path_cycle_audit": {
+      "legitimate_cycles": [],
+      "epistemic_circularities": [],
+      "clean_epistemic": true
+    },
+    "derived_compose": {
+      "derived_id": "1e706d52-ae88-54c8-9fe5-deaf413688fc",
+      "epistemic_tier": "derived_knowledge",
+      "auto_promoted_to_fact": false
+    },
+    "g123_reconstruct_batch": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "2623923e-19f0-5316-a9e1-36dcce199d3a",
+        "operation": "g123.internal_reconstruct_batch.run_v052"
+      }
+    },
+    "obsidia_pillars": {
+      "pillar_counts": {
+        "riemann": 15,
+        "navier": 14,
+        "sobolev": 2,
+        "fractal": 2827,
+        "invariant": 969,
+        "automorphism": 295,
+        "memory": 63681,
+        "swarm": 12,
+        "symbol": 5718,
+        "writing": 2843,
+        "formal_verification": 2
+      },
+      "proof_claimed": false
+    },
+    "riemann_ns_structural": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "17890ffd-fa6a-5515-9d2e-c76e80f41f2f",
+        "operation": "science.riemann_ns_structural.link_v052"
+      }
+    },
+    "living_obsidia_bridge": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "af55e2a2-3df7-5e34-9411-5a88e463f741",
+        "operation": "living.obsidia_memory_bridge.consolidate_v052"
+      }
+    },
+    "history_universal_batch": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "132f3c74-8358-5d58-bdd5-eb2944c21c72",
+        "operation": "history.universal_consolidate.batch_v052"
+      }
+    },
+    "history_seven_temp": {
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "details": {
+        "record_id": "38edbe05-0fdb-5e2f-8fc6-7b1155e692e2",
+        "operation": "history.seven_temporalities_batch.audit_v052"
+      }
+    },
+    "confrontation_preserve": {
+      "compared": 10,
+      "conflicts_found": [],
+      "confrontation_edges": 0,
+      "auto_merged": false
+    },
+    "conditional_acq_gate": {
+      "topic": "internal_consolidation_wave",
+      "decision": "DEFER_INTERNAL_FIRST",
+      "reason": "V0.52 prioritizes internal consolidation unless an explicit unclosed gap is verified.",
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "semantic_vs_doc": {
+      "semantic_count": 4249,
+      "documentary_count": 26110,
+      "candidate_count": 19641,
+      "sampled_total": 50000,
+      "semantic_ratio": 0.085,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "patrimony_coverage": {
+      "total_nodes": 166506,
+      "total_relations": 125603,
+      "kind_breakdown": {
+        "linguistic_frame": 33117,
+        "evidence": 26681,
+        "memory_payload_reference_v027": 25817,
+        "LearnedLinguisticStructure": 15701,
+        "entity": 13961,
+        "concept": 9962,
+        "assertion": 7725,
+        "memory_payload_canonical_v027": 6015,
+        "semantic_proposition": 5057,
+        "semantic_knowledge_candidate": 3275,
+        "exploration_path": 2468,
+        "exploration_step": 2138,
+        "cognitive_method_step_execution": 2124,
+        "knowledge": 1418,
+        "independence_assessment": 1025,
+        "dynamic_path_candidate": 977,
+        "observation": 754,
+        "origin": 699,
+        "method": 601,
+        "mathematical_expression": 464,
+        "method_trajectory": 392,
+        "cognitive_method_experience": 385,
+        "method_composition_execution": 385,
+        "dynamic_method_composition": 374,
+        "world_period": 365,
+        "provenance": 334,
+        "path": 332,
+        "SymbolInterpretation": 264,
+        "SymbolRecord": 261,
+        "phenomenon": 251,
+        "source": 222,
+        "knowledge_summary": 206,
+        "knowledge_gap": 182,
+        "PointCloudRecord": 169,
+        "scientific_acquisition_job": 154,
+        "ContinuumContext": 153,
+        "PathMemoryRecord": 145,
+        "MemoryRepresentation": 120,
+        "exploration_outcome": 103,
+        "cognitive_reconstruction_problem": 102
+      },
+      "domain_breakdown": {
+        "evolutionary biology": 931,
+        "chemical kinetics and mathematical modelling": 661,
+        "geological history and geochronology": 121,
+        "cosmology and universal chronology": 92,
+        "thermodynamics": 28,
+        "mathematics": 26,
+        "fluid_mechanics": 26,
+        "chemical kinetics": 14,
+        "human evolution and archaeology": 7,
+        "writing_systems": 6,
+        "chemistry_and_thermochemistry": 6,
+        "biological_evolution": 5,
+        "music_theory_and_acoustics": 5,
+        "geography": 4,
+        "thermochemistry": 4,
+        "knowledge_history": 4,
+        "biology": 3,
+        "civilizations_and_history": 3,
+        "science": 2,
+        "zeta_function": 2,
+        "world_history": 2,
+        "biological_memory": 2,
+        "collective_intelligence": 2,
+        "computing_and_ai": 2,
+        "functional_analysis": 2
+      },
+      "queue_summary": {
+        "processed_total": 723,
+        "pending_total": 0,
+        "waves_completed": 2
+      },
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "governance_invariants": {
+      "invariants_passed": true,
+      "total_registered_contracts": 2076,
+      "checks": {
+        "single_canonical_registry": true,
+        "v052_wave_queue_registered": true,
+        "kx108_authority_untouched": true,
+        "no_parallel_engine_created": true
+      },
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "connectivity_delta": {
+      "current_nodes": 166506,
+      "current_relations": 125603,
+      "node_delta": 62,
+      "relation_delta": 0,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "wave_queue_status": {
+      "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+      "processed_total": 723,
+      "pending_total": 0,
+      "waves_completed": 2,
+      "total_relations_added": 0,
+      "queue_status": "COMPLETED",
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "restart_reactivate": {
+      "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+      "reactivated": true,
+      "processed_total": 723,
+      "pending_total": 0,
+      "last_wave": 2,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    },
+    "restart_verify": {
+      "verified_count": 6,
+      "missing_ids": [],
+      "relation_count": 125603,
+      "status": "BUSINESS_RESULT_COMPLETE"
+    }
+  },
+  "baseline": {
+    "nodes": 166444,
+    "relations": 125603
+  },
+  "finished_at": "2026-12-09T12:24:42.014496+00:00",
+  "integrity": {
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_candidate.sqlite3",
+    "integrity": "ok",
+    "nodes": 166506,
+    "relations": 125603,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 264,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "capitalized_knowledge": 1,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9962,
+      "concept_characterization_candidate": 56,
+      "consolidation_wave_queue_v052": 1,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "historical_period": 9,
+      "independence_assessment": 1025,
+      "knowledge": 1418,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 102,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 182,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 206,
+      "knowledge_synthesis_v040": 53,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 601,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 392,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 332,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 251,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation": 1,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 13,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5057,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 222,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 79,
+      "world_period": 365,
+      "world_state": 9
+    },
+    "events": 10931,
+    "revisions": 614,
+    "jobs": 17,
+    "bytes": 1644642304,
+    "sha256": "67a88cac6d9d01e5b51e2295f190ec7d41461c633afa759df516cc9fee2435c4"
+  },
+  "total_swept_objects": 3600,
+  "final": {
+    "nodes": 166506,
+    "relations": 125603,
+    "node_delta": 62,
+    "relation_delta": 0,
+    "contracts_total": 2076,
+    "contracts_v052": 60
+  }
+}

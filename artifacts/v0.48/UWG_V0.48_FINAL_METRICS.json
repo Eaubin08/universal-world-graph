@@ -1,0 +1,49 @@
+{
+  "baseline_v047": {
+    "contracts": 1506,
+    "nodes": 166352,
+    "relations": 125395,
+    "tests_fail": 0,
+    "tests_pass": 349,
+    "tests_skipped": 1
+  },
+  "codebase_counts": {
+    "classes": 100,
+    "functions": 1189,
+    "modules": 109
+  },
+  "final_checkpoint": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_final_checkpoint.sqlite3",
+  "final_checkpoint_integrity": "ok",
+  "freeze": "HOLD",
+  "junit_regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 352,
+    "skipped": 1,
+    "tests": 353
+  },
+  "release": "HOLD",
+  "status": "IMPLEMENTED_AND_EXECUTED",
+  "v048_counts": {
+    "contracts": 1646,
+    "delta_nodes": 13,
+    "delta_relations": 0,
+    "executed_campaign_ops": 16,
+    "external_http_attempted": 6,
+    "external_http_succeeded": 6,
+    "interpreted_chars": 26096,
+    "knowledge_constructed_from_http": 6,
+    "new_contracts": 140,
+    "nodes": 166365,
+    "providers_exploited": [
+      "api.crossref.org",
+      "api.gbif.org",
+      "dlmf.nist.gov",
+      "en.wikipedia.org",
+      "export.arxiv.org",
+      "webbook.nist.gov"
+    ],
+    "relations": 125395
+  },
+  "version": "V0.48"
+}

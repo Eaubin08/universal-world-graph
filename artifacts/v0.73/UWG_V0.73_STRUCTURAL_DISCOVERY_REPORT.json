@@ -1,0 +1,31 @@
+{
+  "discovery": {
+    "generations_executed": 1,
+    "reactivated_ids": [
+      "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+      "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+      "b1d9b54f-56dc-579e-b47f-9bc18e5c044e"
+    ],
+    "branches_stopped_no_gain": 1,
+    "self_justification_blocked": true
+  },
+  "substantive_compose": {
+    "composed_id": "f2d4e526-e8e1-55b4-9502-5ba5109bb4ab",
+    "sources_count": 3,
+    "persisted": true,
+    "metadata_only_rejected": true
+  },
+  "higher_order": {
+    "relations_created": 2,
+    "by_predicate": {
+      "patrimony_enabled_pipe_scaling": 1,
+      "characteristic_frequency_timescale_analogy": 1
+    },
+    "by_epistemic_status": {
+      "derived": 1,
+      "candidate": 1
+    },
+    "reciprocity_is_symmetry": false,
+    "universal_transitivity_assumed": false
+  }
+}

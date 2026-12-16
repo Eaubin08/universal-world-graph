@@ -1,0 +1,50 @@
+{
+  "status": "OK",
+  "quotient_domains_observed": 14,
+  "domains_closed_classification": false,
+  "cross_domain_subnetwork_bridges_created": 13,
+  "invented_coordinates_or_weights": false,
+  "geometric_proximity_is_scientific_relation": false,
+  "domains_summary": [
+    {
+      "domain": "evidence",
+      "edge_count": 2219,
+      "anchor_source": "5e304a20-dd8d-55c5-a171-15c1996b870f"
+    },
+    {
+      "domain": "physics",
+      "edge_count": 1409,
+      "anchor_source": "37a835f3-66d7-49c1-9faa-1ecc4c4dcbf7"
+    },
+    {
+      "domain": "mathematics",
+      "edge_count": 853,
+      "anchor_source": "fbfeceb0-ca56-4e70-9a86-340732e582fa"
+    },
+    {
+      "domain": "biology",
+      "edge_count": 324,
+      "anchor_source": "7a1063a0-a4e8-5cd2-ac4b-da210894471c"
+    },
+    {
+      "domain": "metrology",
+      "edge_count": 183,
+      "anchor_source": "9b3c5850-b5d1-5984-b485-355c0f4335ad"
+    },
+    {
+      "domain": "exploration_step",
+      "edge_count": 105,
+      "anchor_source": "dfe4c802-a525-4a46-bad6-94868ebc03cd"
+    },
+    {
+      "domain": "exploration_dimension",
+      "edge_count": 72,
+      "anchor_source": "797d45f6-bf18-5820-a10a-3580122b8282"
+    },
+    {
+      "domain": "chemistry_and_thermochemistry",
+      "edge_count": 35,
+      "anchor_source": "ec5874d4-87e2-56fa-b5a1-d523b4e2b4f2"
+    }
+  ]
+}

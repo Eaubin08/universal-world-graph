@@ -1,0 +1,95 @@
+{
+  "activated_in_v088": 4998,
+  "samples": [
+    {
+      "node_id": "a85670c2-f86b-56ac-8932-cd0a7444f116",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "A list comprehension",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "concept",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    },
+    {
+      "node_id": "b8712347-f2c6-5629-8a53-33a1c5163e40",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "brackets containing an expression followed",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "concept",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    },
+    {
+      "node_id": "45db9a04-3831-5b87-8635-c33981e165f7",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "List comprehensions",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "concept",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    },
+    {
+      "node_id": "c9ba80a8-1a60-510d-9f3c-ff740bfc5279",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "complex expressions and nested functions",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "function",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    },
+    {
+      "node_id": "aa671f5c-7933-5c63-9c17-8f141663bf3a",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "There",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "concept",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    },
+    {
+      "node_id": "0a633851-b82f-5378-87f4-9afe288ee001",
+      "kind": "concept",
+      "before": {
+        "kind": "concept",
+        "label": "way to remove an item from a list given its index instead of its",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "computer_science",
+        "semantic_role": "concept",
+        "integral_activation_v088": true,
+        "revision": "0.88"
+      }
+    }
+  ]
+}

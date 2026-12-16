@@ -1,0 +1,79 @@
+{
+  "multi_networks": {
+    "networks_built": 3,
+    "networks_executed": 3,
+    "network_ids": [
+      "d0550f75-4eb4-582f-9e95-56d66e24b5f1",
+      "9b2ebc89-94d2-55a6-8e28-500aa90d9065",
+      "ca924c77-38cc-58ce-a1d7-43fd3649c08f"
+    ],
+    "total_bifurcations": 6,
+    "total_convergences": 3,
+    "cartesian_avoided": true
+  },
+  "network_of_networks": {
+    "composed_network_id": "91bc547d-ed4d-5d16-911a-afa007f81fb8",
+    "source_networks": [
+      "d0550f75-4eb4-582f-9e95-56d66e24b5f1",
+      "9b2ebc89-94d2-55a6-8e28-500aa90d9065",
+      "ca924c77-38cc-58ce-a1d7-43fd3649c08f"
+    ],
+    "premises_preserved": true,
+    "persisted": true
+  },
+  "higher_order_relations": {
+    "meta_relations_created": 2,
+    "meta_ids": [
+      "5741d14a-5b1a-533e-9b39-9222554ce5f0",
+      "4a36c7fe-d3d9-51ce-a099-0793c73158fd"
+    ],
+    "reciprocity_is_symmetry": false,
+    "universal_transitivity_assumed": false
+  },
+  "fifteen_d_composed": {
+    "transform_id": "92be7558-018c-5072-848b-8f1fd5af8b80",
+    "sequences_executed": 2,
+    "invariants_conserved": [
+      "unit_consistency",
+      "provenance_integrity"
+    ],
+    "losses": [
+      "fine_scalar_resolution_on_macro_shift"
+    ],
+    "unlocked_paths": [
+      "path_seq_0",
+      "path_seq_1"
+    ],
+    "metadata_only_rejected": true
+  },
+  "representations": {
+    "connected_count": 12,
+    "representations": [
+      "graph",
+      "fractal",
+      "ARS",
+      "ARD",
+      "MemZum",
+      "Continuum",
+      "symbols",
+      "Tree34",
+      "chronology",
+      "geography",
+      "equation",
+      "model"
+    ],
+    "invented_coords_weights": false,
+    "hierarchy_is_fractal": false,
+    "obsidia_reconstructed": false
+  },
+  "four_form_circulation": {
+    "executed_directions": [
+      "world_to_concept",
+      "concept_to_method",
+      "method_to_path",
+      "path_to_world"
+    ],
+    "circulation_pairs": 12,
+    "single_order_enforced": false
+  }
+}

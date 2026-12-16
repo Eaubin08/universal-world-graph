@@ -1,0 +1,12 @@
+{
+  "external_services": "none required for core V0.39 operators",
+  "kx108_authority": "UNCHANGED",
+  "network_acquisition": "never implicit",
+  "obsidia_engines": "parallel evolution; not reconstructed and not required for startup",
+  "pint": "locally available; reused for dimensional operations",
+  "public_repository": "no secrets, credentials, private code, or non-redistributable source bodies added",
+  "python_environment": ".venv",
+  "release": "HOLD",
+  "runtime": "single canonical registry and shared candidate graph contract",
+  "sympy": "locally available; reused for bounded symbolic operations"
+}

@@ -1,0 +1,49 @@
+{
+  "fresh_generalization": {
+    "executed": true,
+    "li_x_fresh": 5166.5467639375,
+    "exact_pi_x_fresh": 5133,
+    "residual_fresh": -33.5467639375,
+    "reynolds_fresh": 87666.2675,
+    "blasius_f_fresh": 0.018388,
+    "fresh_regime": "turbulent_blasius_pipe_flow",
+    "derived_ids": [
+      "920bdff7-0952-5421-8444-268ee872112c",
+      "2d77483a-da0a-50d5-ba00-0a8f780ca93a"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "operator_failure_check": {
+    "blasius_applicable": false,
+    "failure_condition": "Re=1200.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+    "operator_limits": [
+      "valid_only_for_4000_le_Re_le_1e5",
+      "smooth_circular_pipe"
+    ],
+    "generalization_claimed_from_single_case": false
+  },
+  "biology_multilevel": {
+    "retrieved_v066": true,
+    "levels_connected": 4,
+    "network_id": "60b6c131-0669-5621-8016-26839c85ccc8",
+    "analogy_is_cognitive_proof": false,
+    "persisted": true
+  },
+  "history_symbolism": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "writing_systems": [
+      "cuneiform",
+      "hieroglyphs",
+      "chinese_writing",
+      "alphabets"
+    ],
+    "succession_is_causality": false
+  },
+  "interdisciplinary": {
+    "qualified": true,
+    "claim_level": "structural_correspondence",
+    "analogy_is_proof": false
+  }
+}

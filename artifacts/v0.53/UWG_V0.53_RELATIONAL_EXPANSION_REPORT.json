@@ -1,0 +1,90 @@
+{
+  "version": "0.53",
+  "generated_at": "2026-12-09T12:39:41.828748+00:00",
+  "baseline_relations": 125604,
+  "final_relations": 125604,
+  "relation_delta": 0,
+  "domain_links": [
+    {
+      "inspected": 300,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    },
+    {
+      "inspected": 300,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    },
+    {
+      "inspected": 300,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    },
+    {
+      "inspected": 300,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    },
+    {
+      "inspected": 300,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    },
+    {
+      "inspected": 28,
+      "candidates_evaluated": 0,
+      "relations_created": 0,
+      "relation_ids": [],
+      "lexical_only_rejected": true
+    }
+  ],
+  "rel_as_object": {
+    "relation_id": "b8c4b274-a2d0-5656-9eb5-e26b5772b978",
+    "origin": "1e706d52-ae88-54c8-9fe5-deaf413688fc",
+    "destination": "3d41f557-59ad-5344-b977-3039ef50726a",
+    "orientation": "1e706d52-ae88-54c8-9fe5-deaf413688fc -> 3d41f557-59ad-5344-b977-3039ef50726a",
+    "predicate": "STRUCTURALLY_CONNECTED_BY",
+    "conditions": [],
+    "scope": "general",
+    "dependencies": [],
+    "justification": [
+      "compatible_conditions"
+    ],
+    "applicable_transforms": [
+      "angle_shift",
+      "scale_shift",
+      "representation_shift",
+      "reciprocity",
+      "mirror",
+      "composition"
+    ]
+  },
+  "rel_transform": {
+    "relation_id": "b8c4b274-a2d0-5656-9eb5-e26b5772b978",
+    "transform_type": "scale",
+    "conserved": [
+      "orientation:1e706d52-ae88-54c8-9fe5-deaf413688fc->3d41f557-59ad-5344-b977-3039ef50726a"
+    ],
+    "changed": [
+      "scale_frame:macro",
+      "predicate_view:STRUCTURALLY_CONNECTED_BY_UNDER_SCALE"
+    ],
+    "lost": [
+      "fine_grained_micro_context"
+    ],
+    "unlocked_relations": [
+      "dual_STRUCTURALLY_CONNECTED_BY_scale"
+    ],
+    "metadata_only_rejected": true
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "scientific_composition_derived": {
+    "status": "OK",
+    "persisted_scientific_nodes_reused": [
+      "afcb6bb3-e172-5194-aefc-43f4174de82d",
+      "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+      "bee61c51-38b2-53e7-9440-ee958f59827d",
+      "81ff301d-0f40-599f-bdda-ea39cb994bd7"
+    ],
+    "baseline_coupled_frequency_v076_hz": 152.183031,
+    "derived_wavelength_m": 2.221441,
+    "derived_sound_speed_ms": 338.065591,
+    "sensitivity_df_dP_elasticity": 0.498756,
+    "inverse_pressure_recovered_pa": 100002.300599,
+    "inverse_residual_pa": 0.0,
+    "empirical_validation_claimed": false
+  },
+  "specialized_network_derived": {
+    "status": "OK",
+    "specialized_edges_analyzed": 1568,
+    "composed_relations_executed": 26,
+    "network_clusters_count": 14,
+    "network_of_networks_links": 10,
+    "universal_transitivity_assumed": false,
+    "reciprocity_equals_symmetry": false,
+    "compositions_sample": [
+      {
+        "composition_id": "6f3e25ef-fb80-574a-8b3f-11817a1e1008",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "daf2f991-d9c9-5ec2-9dba-569d51917739",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "b642318d-e4e0-56f9-b92d-b04680412e3d",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "a9476f25-d2bb-5f56-84eb-93ccd910519d",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "4573b4f4-9414-59f7-845c-067b606bd39a",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "a2377072-36ab-5b89-8374-f1c6912cbeb6",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "91c9a1b0-46a9-5f16-b2de-59d322b16a55",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "8b613c67-60b8-5f99-9dea-edbd428f0da6",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "bb7911dc-9ea1-5815-874d-a2af3992dcf6",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      },
+      {
+        "composition_id": "62f4fdc6-35bb-5255-b88a-b5df06d52af2",
+        "input_predicates": [
+          "PHYSICALLY_GOVERNS",
+          "MATHEMATICALLY_MODELS"
+        ],
+        "output_predicate": "LAW_MODEL_ALIGNMENT",
+        "rule": "physical_law_to_math_model"
+      }
+    ]
+  }
+}

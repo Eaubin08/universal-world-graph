@@ -1,0 +1,145 @@
+{
+  "total_cases": 20,
+  "solved_via_patrimony": 13,
+  "solved_direct": 3,
+  "blocked_incomplete": 2,
+  "blocked_incompatible": 2,
+  "case_results": [
+    {
+      "id": "u01_fluid_pipe_drop",
+      "kind": "scientific",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u02_acoustic_helmholtz",
+      "kind": "scientific",
+      "status": "solved_direct",
+      "with_patrimony": true,
+      "without_patrimony": true
+    },
+    {
+      "id": "u03_barometric_altitude",
+      "kind": "scientific",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u04_kepler_escape",
+      "kind": "scientific",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u05_michaelis_menten_inv",
+      "kind": "scientific",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u06_prime_li_error",
+      "kind": "mathematical",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u07_boltzmann_ratio",
+      "kind": "mathematical",
+      "status": "solved_direct",
+      "with_patrimony": true,
+      "without_patrimony": true
+    },
+    {
+      "id": "u08_chemical_gibbs",
+      "kind": "scientific",
+      "status": "solved_direct",
+      "with_patrimony": true,
+      "without_patrimony": true
+    },
+    {
+      "id": "u09_concept_dissipation",
+      "kind": "conceptual",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u10_concept_saturation",
+      "kind": "conceptual",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u11_bio_mycelium_routing",
+      "kind": "biological",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u12_bio_ant_stigmergy",
+      "kind": "biological",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u13_hist_tree34_writing",
+      "kind": "historical",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u14_hist_cuneiform_sign",
+      "kind": "symbolic",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u15_method_avdr_continuum",
+      "kind": "methodological",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u16_15d_scale_shift",
+      "kind": "multidimensional",
+      "status": "solved_via_patrimony",
+      "with_patrimony": true,
+      "without_patrimony": false
+    },
+    {
+      "id": "u17_incomplete_barometric",
+      "kind": "scientific",
+      "status": "blocked_incomplete",
+      "with_patrimony": false
+    },
+    {
+      "id": "u18_incomplete_pipe_len",
+      "kind": "scientific",
+      "status": "blocked_incomplete",
+      "with_patrimony": false
+    },
+    {
+      "id": "u19_incompatible_laminar_blasius",
+      "kind": "scientific",
+      "status": "blocked_incompatible",
+      "with_patrimony": false
+    },
+    {
+      "id": "u20_incompatible_mm_oversat",
+      "kind": "biological",
+      "status": "blocked_incompatible",
+      "with_patrimony": false
+    }
+  ]
+}

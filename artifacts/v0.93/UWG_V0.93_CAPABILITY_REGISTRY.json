@@ -1,0 +1,68 @@
+{
+  "version": "0.93",
+  "timestamp": "2026-12-14T14:14:27.196564+00:00",
+  "total_contracts": 3069,
+  "v093_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.complete_coverage_transform_v093.exec_v093",
+      "version": "0.93",
+      "description": "Complete first-pass recovered coverage without 5k cap and transform adaptive/deepening bridges.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "batch_limit": "int",
+        "transform_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "newly_activated_v093": "int",
+        "internal_structure_relations_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "knowledge.mutual_seven_operational_v093.exec_v093",
+      "version": "0.93",
+      "description": "Mutually exploit V0.92 7 constructions and execute full G1/G2/G3 operational models.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v093_operational_nodes_created": "int",
+        "mutual_and_premise_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "interoperability.cross_version_operators_v093.exec_v093",
+      "version": "0.93",
+      "description": "Execute historical operators across versions/families with full execution traces.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "distinct_operators_executed": "int",
+        "brody_selector_rebuilt": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v093_epistemic_revision.exec_v093",
+      "version": "0.93",
+      "description": "Qualify synthetic dependencies, measure DB/disk, update rev_v093.json/manifest, check invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

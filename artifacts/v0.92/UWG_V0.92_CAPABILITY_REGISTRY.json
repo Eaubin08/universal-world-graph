@@ -1,0 +1,68 @@
+{
+  "version": "0.92",
+  "timestamp": "2026-12-14T13:54:59.120325+00:00",
+  "total_contracts": 3065,
+  "v092_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.historical_deepen_activate_v092.exec_v092",
+      "version": "0.92",
+      "description": "Continue adaptive historical activation and deepen existing activated objects.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "batch_limit": "int",
+        "deepen_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "newly_activated_v092": "int",
+        "existing_objects_deepened": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "interoperability.cross_family_pipeline_v092.exec_v092",
+      "version": "0.92",
+      "description": "Execute cross-version and cross-family pipelines mobilizing elementary and recent capabilities.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "distinct_capabilities_executed": "int",
+        "brody_selector_rebuilt": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "knowledge.explanatory_synthesis_g123_v092.exec_v092",
+      "version": "0.92",
+      "description": "Construct distinct explanatory syntheses, composed mechanisms, operational models, and 15-rep/15D convergences.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v092_derived_nodes_created": "int",
+        "explanatory_synthesis_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v092_epistemic_revision.exec_v092",
+      "version": "0.92",
+      "description": "Qualify synthetic dependencies, update rev_v092.json/manifest, and verify V0.92 invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "candidate": {
+    "integrity": "ok",
+    "nodes": 166121,
+    "relations": 125351,
+    "source": "V0.38 read-only historical candidate",
+    "unchanged_vs_v038": {
+      "integrity": true,
+      "nodes": true,
+      "relations": true
+    }
+  },
+  "capabilities": {
+    "baseline_contracts_v038": 916,
+    "deepened_existing_v038": 5,
+    "families_covered": 18,
+    "new_operation_contract_field_maps": 84,
+    "new_operations_referenced_by_targeted_tests": 15,
+    "new_substantial_v039": 84,
+    "persisted_blocked": 0,
+    "persisted_business_complete": 0,
+    "persisted_invocations": 9,
+    "persisted_partial": 1,
+    "preserved_contracts": 916,
+    "remaining_to_descriptor_horizon": 0,
+    "runtime_contract_descriptors": 1000,
+    "target_global_descriptors": 1000,
+    "universal_completion_claimed": false
+  },
+  "freeze": "HOLD",
+  "limitations": [
+    "The 1000 count is descriptor registrations, not an independently revalidated count of 1000 universal business capabilities.",
+    "Persisted record exercise produced partial/structured results; none was business-complete.",
+    "The V0.38 database was read-only and no V0.39 database clone was created due disk capacity.",
+    "Candidate relation construction remains a reviewed candidate workflow; no absent relations are inferred as facts.",
+    "Calculations and symbolic solutions are not empirical or theorem validation.",
+    "Multimodal operators represent supplied/extracted metadata and do not reconstruct World Image or other Obsidia engines."
+  ],
+  "module_function_class_census": {
+    "all_function_and_async_definitions": 811,
+    "class_definitions": 79,
+    "discovered_source_modules": 59,
+    "importable_modules": 59,
+    "module_level_functions": 302,
+    "module_level_runtime_classes": 7,
+    "non_importable_modules": []
+  },
+  "regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 312,
+    "report": "pytest-final-v039.xml",
+    "skipped": 1,
+    "status": "TESTED_PASS",
+    "tests": 313
+  },
+  "release": "HOLD",
+  "status": "PARTIAL_BUILD_CHECKPOINT",
+  "version": "V0.39"
+}

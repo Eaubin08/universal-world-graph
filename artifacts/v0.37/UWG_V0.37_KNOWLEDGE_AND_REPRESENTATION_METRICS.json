@@ -1,0 +1,28 @@
+{
+  "candidate_equals_v036_graph_counts": {
+    "integrity": true,
+    "nodes": true,
+    "relations": true
+  },
+  "candidate_integrity": "ok",
+  "candidate_nodes": 166121,
+  "candidate_relations": 125351,
+  "inherited_counts_as_of_v036": {
+    "assertions": 7725,
+    "concepts": 9909,
+    "entities": 13961,
+    "events": 66,
+    "knowledge_candidates": 1411,
+    "mathematical_expressions": 464,
+    "methods": 598,
+    "observations": 754,
+    "periods": 363,
+    "phenomena": 248,
+    "semantic_propositions": 5046,
+    "sources": 204,
+    "summaries": 172,
+    "trees": 34
+  },
+  "meaning": "New operation exercises do not automatically add or validate world knowledge.",
+  "new_persisted_knowledge_records": 0
+}

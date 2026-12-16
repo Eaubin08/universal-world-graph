@@ -1,0 +1,70 @@
+{
+  "named_chains": [
+    {
+      "name": "Reynolds_V061 -> Blasius_V062 -> DarcyWeisbach_V063",
+      "derived_id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+      "upstream_ids": [
+        "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+        "efbc6b3e-de31-56fb-923e-f118d1e55144"
+      ],
+      "formula": "dp/L = f * (rho * U^2) / (2 * D); hf/L = f * U^2 / (2 * g * D)",
+      "dp_per_L_pa_m": 429.807452,
+      "hf_per_L_dimless": 0.043907,
+      "units": {
+        "dp_per_L": "Pa/m",
+        "hf_per_L": "dimensionless"
+      },
+      "hypotheses": [
+        "steady_incompressible_turbulent_circular_pipe_flow",
+        "fully_developed_flow_region",
+        "smooth_wall_blasius_regime_4000_to_100000"
+      ],
+      "limits": [
+        "valid_only_for_circular_smooth_pipes_within_blasius_Re_bounds",
+        "excludes_minor_fitting_losses_and_compressible_effects",
+        "computed_analytically_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false,
+      "epistemic_status": "derived_analytic_chain"
+    },
+    {
+      "name": "Carnot_Efficiency_V063",
+      "derived_id": "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+      "result_value": 0.625,
+      "unit": "dimensionless",
+      "formula": "eta_max = 1 - T_cold / T_hot",
+      "limits": [
+        "upper_theoretical_bound_only",
+        "real_engines_exhibit_irreversibilities"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Stefan_Boltzmann_Flux_V063",
+      "derived_id": "46019427-e97d-5473-b003-5c6205257502",
+      "result_value": 63200699.73479,
+      "unit": "W/m^2",
+      "formula": "j* = epsilon * sigma * T^4",
+      "limits": [
+        "ignores_spectral_lines_and_non_equilibrium_scattering"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Prime_Counting_Asymptotic_V063",
+      "derived_id": "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e",
+      "result_value": 72382.413651,
+      "unit": "count_estimate",
+      "formula": "pi(x) ~ x / ln(x)",
+      "limits": [
+        "asymptotic_approximation_not_exact_prime_count",
+        "does_not_resolve_riemann_hypothesis"
+      ],
+      "empirical_validation_claimed": false
+    }
+  ],
+  "reuse_upstream": [
+    "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+    "efbc6b3e-de31-56fb-923e-f118d1e55144"
+  ]
+}

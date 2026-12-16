@@ -850,8 +850,8 @@ def install_capabilities(engine):
         ctx.store.save_event("synthesis.created",result); return result
     registry.register(CapabilityDescriptor(name="synthesis.build",description="Build provenance-linked descriptive or structural candidate synthesis"),synthesize)
     def transverse(ctx,payload):
-        rows=ctx.store.db.execute("SELECT kind,payload FROM nodes WHERE kind IN ('concept','method') ORDER BY updated_at DESC LIMIT 2000").fetchall()
-        items=[json.loads(row["payload"]) for row in rows]
+        rows=ctx.store.db.execute("SELECT kind,payload FROM nodes WHERE kind IN ('concept','method') ORDER BY updated_at DESC, rowid DESC LIMIT 2000").fetchall()
+        items=[json.loads(row["payload"]) for row in reversed(rows)]
         output=[]; compared=0
         for index,left in enumerate(items):
             for right in items[index+1:]:
@@ -1007,3 +1007,123 @@ def install_capabilities(engine):
     install_universal_representation_v034(engine,registry)
     from .universal_exploitation_v035 import install_universal_exploitation_v035
     install_universal_exploitation_v035(engine,registry)
+    from .universal_traversal_v036 import install_universal_traversal_v036
+    install_universal_traversal_v036(engine,registry)
+    from .advanced_expansion_v037 import install_advanced_expansion_v037
+    install_advanced_expansion_v037(engine,registry)
+    from .universal_deepening_v038 import install_universal_deepening_v038
+    install_universal_deepening_v038(engine,registry)
+    from .universal_closure_v039 import install_universal_closure_v039
+    install_universal_closure_v039(engine,registry)
+    from .universal_convergence_v040 import install_universal_convergence_v040
+    install_universal_convergence_v040(engine,registry)
+    from .universal_knowledge_circulation_v041 import install_universal_knowledge_circulation_v041
+    install_universal_knowledge_circulation_v041(engine,registry)
+    from .active_knowledge_connection_v042 import install_active_knowledge_connection_v042
+    install_active_knowledge_connection_v042(engine,registry)
+    from .universal_convergence_v043 import install_universal_convergence_v043
+    install_universal_convergence_v043(engine,registry)
+    from .universal_deepening_v044_history import install_universal_deepening_v044
+    install_universal_deepening_v044(engine,registry)
+    from .universal_expansion_v045_composition import install_universal_expansion_v045
+    install_universal_expansion_v045(engine,registry)
+    from .universal_construction_v046_convergence import install_universal_construction_v046
+    install_universal_construction_v046(engine,registry)
+    from .universal_expansion_v047_convergence import install_universal_expansion_v047
+    install_universal_expansion_v047(engine,registry)
+    from .universal_patrimony_v048_convergence import install_universal_patrimony_v048
+    install_universal_patrimony_v048(engine,registry)
+    from .universal_expansion_v049_convergence import install_universal_expansion_v049
+    install_universal_expansion_v049(engine,registry)
+    from .universal_structural_v050_convergence import install_universal_structural_v050
+    install_universal_structural_v050(engine,registry)
+    from .universal_consolidation_v051_campaign import install_universal_consolidation_v051
+    install_universal_consolidation_v051(engine,registry)
+    from .universal_scale_v052_wave_campaign import install_universal_scale_v052
+    install_universal_scale_v052(engine,registry)
+    from .universal_recursive_v053_propagation_campaign import install_universal_recursive_v053
+    install_universal_recursive_v053(engine,registry)
+    from .universal_composition_v054_campaign_metrics import install_universal_composition_v054
+    install_universal_composition_v054(engine,registry)
+    from .universal_differential_v055_campaign_metrics import install_universal_differential_v055
+    install_universal_differential_v055(engine,registry)
+    from .universal_combinatorial_v056_campaign_metrics import install_universal_combinatorial_v056
+    install_universal_combinatorial_v056(engine,registry)
+    from .universal_canonical_v057_storage_metrics import install_universal_canonical_v057
+    install_universal_canonical_v057(engine,registry)
+    from .universal_unified_v058_campaign_metrics import install_universal_unified_v058
+    install_universal_unified_v058(engine,registry)
+    from .universal_fractal_v059_campaign_metrics import install_universal_fractal_v059
+    install_universal_fractal_v059(engine,registry)
+    from .universal_crystallization_v060_convergence_campaign import install_universal_crystallization_v060
+    install_universal_crystallization_v060(engine,registry)
+    from .universal_networks_v061_convergence_campaign import install_universal_networks_v061
+    install_universal_networks_v061(engine,registry)
+    from .universal_semantic_v062_science_campaign import install_universal_semantic_v062
+    install_universal_semantic_v062(engine,registry)
+    from .universal_activation_v063_convergence_campaign import install_universal_activation_v063
+    install_universal_activation_v063(engine,registry)
+    from .transformation_networks_v064_convergence_campaign import install_transformation_networks_v064
+    install_transformation_networks_v064(engine,registry)
+    from .large_scale_exploitation_v065_convergence_campaign import install_large_scale_exploitation_v065
+    install_large_scale_exploitation_v065(engine,registry)
+    from .recursive_transformation_v066_convergence_campaign import install_recursive_transformation_v066
+    install_recursive_transformation_v066(engine,registry)
+    from .massive_recursive_v067_convergence_campaign import install_massive_recursive_v067
+    install_massive_recursive_v067(engine,registry)
+    from .multidim_relational_v068_convergence_campaign import install_multidim_relational_v068
+    install_multidim_relational_v068(engine,registry)
+    from .intellectual_densification_v069_convergence_campaign import install_intellectual_densification_v069
+    install_intellectual_densification_v069(engine,registry)
+    from .combinatorial_exploitation_v070_convergence_campaign import install_combinatorial_exploitation_v070
+    install_combinatorial_exploitation_v070(engine,registry)
+    from .deep_exploitation_v071_convergence_campaign import install_deep_exploitation_v071
+    install_deep_exploitation_v071(engine,registry)
+    from .continuous_activation_v072_convergence_campaign import install_continuous_activation_v072
+    install_continuous_activation_v072(engine,registry)
+    from .problem_exploitation_v073_convergence_campaign import install_problem_exploitation_v073
+    install_problem_exploitation_v073(engine,registry)
+    from .universal_exploitability_v074_convergence_campaign import install_universal_exploitability_v074
+    install_universal_exploitability_v074(engine,registry)
+    from .universal_convergence_v075_campaign import install_universal_convergence_v075
+    install_universal_convergence_v075(engine,registry)
+    from .interoperability_combinatorial_v076_campaign import install_interoperability_combinatorial_v076
+    install_interoperability_combinatorial_v076(engine,registry)
+    from .semantic_specialization_v077_campaign import install_semantic_specialization_v077
+    install_semantic_specialization_v077(engine,registry)
+    from .combinatorial_synthesis_v078_campaign import install_combinatorial_synthesis_v078
+    install_combinatorial_synthesis_v078(engine,registry)
+    from .derived_networks_v079_campaign import install_derived_networks_v079
+    install_derived_networks_v079(engine,registry)
+    from .integral_convergence_v080_campaign import install_integral_convergence_v080
+    install_integral_convergence_v080(engine,registry)
+    from .deep_structural_v081_campaign import install_deep_structural_v081
+    install_deep_structural_v081(engine,registry)
+    from .math_spectral_v082_campaign import install_math_spectral_v082
+    install_math_spectral_v082(engine,registry)
+    from .structural_discovery_v083_campaign import install_structural_discovery_v083
+    install_structural_discovery_v083(engine,registry)
+    from .multiscale_fractal_v084_campaign import install_multiscale_fractal_v084
+    install_multiscale_fractal_v084(engine,registry)
+    from .multirepresentational_v085_campaign import install_multirepresentational_v085
+    install_multirepresentational_v085(engine,registry)
+    from .massive_activation_v086 import install_massive_activation_v086
+    install_massive_activation_v086(engine,registry)
+    from .recovered_convergence_v087_campaign import install_recovered_convergence_v087
+    install_recovered_convergence_v087(engine,registry)
+    from .integral_activation_v088_campaign import install_integral_activation_v088
+    install_integral_activation_v088(engine,registry)
+    from .massive_convergence_v089_campaign import install_massive_convergence_v089
+    install_massive_convergence_v089(engine,registry)
+    from .integral_combinatorial_v090_campaign import install_integral_combinatorial_v090
+    install_integral_combinatorial_v090(engine,registry)
+    from .semantic_network_v091_campaign import install_semantic_network_v091
+    install_semantic_network_v091(engine,registry)
+    from .explanatory_synthesis_v092_campaign import install_explanatory_synthesis_v092
+    install_explanatory_synthesis_v092(engine,registry)
+    from .operational_convergence_v093 import install_operational_convergence_v093
+    install_operational_convergence_v093(engine,registry)
+    from .integral_patrimony_v094 import install_integral_patrimony_v094
+    install_integral_patrimony_v094(engine,registry)
+    from .structural_generalization_v095 import install_structural_generalization_v095
+    install_structural_generalization_v095(engine,registry)

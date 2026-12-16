@@ -1,0 +1,29 @@
+{
+  "status": "OK",
+  "pipelines_executed": 2,
+  "pipelines": [
+    {
+      "pipeline": "v076_index_to_v077_cross_version_to_15d_methods",
+      "operators_executed": [
+        "interoperability.capability_index.exec_v076",
+        "interoperability.cross_version_exec.v077",
+        "convergence.four_forms_15d_reps.exec_v077"
+      ],
+      "compatible_pairs_found": 44,
+      "sub_pipelines_executed": 2,
+      "methods_retrieved": 25
+    },
+    {
+      "pipeline": "v075_audit_to_v077_science_and_g123_convergence",
+      "operators_executed": [
+        "capability.lifecycle_audit.exec_v075",
+        "science.multidisciplinary_compose.exec_v077",
+        "concept.deep_g123_compose.exec_v077"
+      ],
+      "contracts_observed": null,
+      "coupled_freq_hz": 152.183031,
+      "g123_concepts": 10
+    }
+  ],
+  "brody_selector_rebuilt": false
+}

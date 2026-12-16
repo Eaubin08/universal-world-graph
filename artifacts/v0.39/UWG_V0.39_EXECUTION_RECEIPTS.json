@@ -1,0 +1,162 @@
+{
+  "version": "V0.39",
+  "registered_new_operations": 84,
+  "persisted_source": "artifacts/v0.38/uwg_v038_candidate.sqlite3",
+  "persisted_source_mode": "read-only SQLite adapter; no clone due available disk capacity",
+  "persisted_candidate_exercises": [
+    {
+      "capability": "knowledge.world.concept.bridge_v039",
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "forms",
+        "missing_forms",
+        "record",
+        "semantic_links_inferred",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "phenomenon.fourform.reconstruct_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "PARTIAL_RESULT",
+      "result_keys": [
+        "business_status",
+        "conceptual_form",
+        "method_form",
+        "missing_forms",
+        "models",
+        "observations",
+        "path_form",
+        "truncated",
+        "world_construction",
+        "world_record"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "knowledge.relation.gaps.identify.forms_v039",
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "absence_claimed",
+        "missing_forms",
+        "present_forms",
+        "record_id",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "knowledge.canonical.subgraph.rebuild.paged_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "depth",
+        "edge_pages",
+        "frontier_remaining",
+        "nodes",
+        "relations",
+        "snapshot_fallback_used",
+        "truncated",
+        "visited_count"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "timeline.entity.state.reconstruct_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "causal_inference",
+        "history",
+        "missing_record",
+        "record",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "model.structure.inspect.persisted_v039",
+      "record_id": "1180dbce-3bfe-5872-9017-71be45a25811",
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "assumptions",
+        "conditions",
+        "empirical_validity_established",
+        "equation",
+        "execution_class",
+        "execution_status",
+        "model",
+        "parameters",
+        "variables"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "path.knowledge.accessible.resolve_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "access_authorization_inferred",
+        "knowledge",
+        "methods",
+        "path",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "method.preconditions.resolve.graph_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "declared_prerequisites",
+        "linked_records",
+        "method",
+        "missing_method",
+        "resolved_links",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    },
+    {
+      "capability": "knowledge.provenance.trace.transitive_v039",
+      "record_id": null,
+      "execution_status": "EXECUTED",
+      "business_status": "STRUCTURED_RESULT",
+      "result_keys": [
+        "cycles_or_revisit_count",
+        "lineage_relations",
+        "origin_independence_inferred",
+        "records",
+        "truncated"
+      ],
+      "missing_parts": [],
+      "truncated": false
+    }
+  ],
+  "persisted_exercise_count": 9,
+  "persisted_business_complete_count": 0,
+  "persisted_partial_count": 1,
+  "persisted_blocked_count": 0,
+  "database_mutations": 0,
+  "external_network_requests": 0
+}

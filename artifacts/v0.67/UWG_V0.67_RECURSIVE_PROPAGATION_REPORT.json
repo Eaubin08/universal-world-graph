@@ -1,0 +1,41 @@
+{
+  "recursive_waves": {
+    "waves_executed": 1,
+    "reactivated_count": 25,
+    "reactivated_ids": [
+      "cbacc779-8c39-56c0-81f2-1dd2de8e4977",
+      "d5fcabee-565a-54e1-91e4-b96bcc9ce12d",
+      "96b78ecd-e0d6-55e3-8116-ef60234f8617",
+      "486969bf-d4f4-5209-8894-f4cad3f05056",
+      "af2213ca-ac7e-5296-a586-78636472bf88",
+      "be24df5e-18c8-55fa-aebf-dfb8a31d5375",
+      "bec1110a-e726-5280-95ef-6409694ce599",
+      "6ae65486-c2a1-572f-a8de-6c563d6d910c",
+      "d47d77f8-65bf-59cb-984c-276354afc93e",
+      "4a695e84-bd8c-5ff5-9ec2-33ed52ec59cc",
+      "23e48941-e733-5da0-949c-4d95d68c6659",
+      "effbf022-d94b-504c-8d2e-0b86f7679a0d",
+      "86898d87-6ec2-54e3-beba-1d9daaff416d",
+      "e20b10c4-7951-573b-b03f-fdfd141db603",
+      "8dacfebb-ba08-550e-9155-27b51b0c85e0",
+      "4183fe01-9c55-57d4-991c-04f5fd48c2b1",
+      "8c1bf4b3-7981-5a5e-bbe4-3a7a527dbe90",
+      "b5678c77-94aa-50a4-91a2-cdc9d3eb28d5",
+      "7431e564-dab9-518b-a6ef-365183479526",
+      "b859da7f-a767-5783-8c23-ce515e1bf9b8",
+      "0fc77ec5-cfa3-5951-8c44-9a0cea4fa5e2",
+      "14f1142c-704e-5e8e-b7aa-9b6b854ed07b",
+      "1c2e21b2-ac37-5ca0-935a-b2abb96c8d95",
+      "37b54bfa-4fa4-59cd-8e9b-51e6d1dca88e",
+      "434eb629-f3f2-543d-bc36-9761ac7dd2f9"
+    ],
+    "trace_loops_blocked": 1,
+    "alternative_branches_preserved": true
+  },
+  "v066_relation_exploitation": {
+    "v066_relations_retrieved": 120,
+    "justified_count": 120,
+    "new_higher_order_links": 25,
+    "manual_recreation_used": false
+  }
+}

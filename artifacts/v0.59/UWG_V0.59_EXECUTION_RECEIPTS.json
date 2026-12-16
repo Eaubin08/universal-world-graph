@@ -1,0 +1,217 @@
+{
+  "version": "0.59",
+  "started_at": "2026-12-09T16:56:24.097829+00:00",
+  "steps": {
+    "continuity": {
+      "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+      "exists": true,
+      "nodes": 172197,
+      "relations": 142277,
+      "no_copy_guard_active": true
+    },
+    "historical_exploit": {
+      "batch1": 800,
+      "batch2": 800,
+      "total_distinct": 1600,
+      "next_offset": 1800
+    },
+    "historical_edges_reactivated": {
+      "reactivated_count": 1500,
+      "next_offset": 1700
+    },
+    "cross_period_bridges": {
+      "evaluated": 0,
+      "bridges_built": 0,
+      "bridge_ids": []
+    },
+    "fractal_navigate": {
+      "anchor_id": "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+      "direction": "global_to_local",
+      "levels_traversed": [
+        "global_knowledge",
+        "domain",
+        "subdomain",
+        "structure",
+        "phenomenon",
+        "concept",
+        "property",
+        "relation",
+        "component"
+      ],
+      "unlocked_relations": [
+        "2f03b400-d88e-4bea-95de-d59a27ca2f65",
+        "8af2cb4a-08ba-588b-b5df-f87c60f8070e"
+      ],
+      "ordinary_tree_is_fractal": false
+    },
+    "fractal_g2l": {
+      "local_concepts": 30,
+      "local_properties": 0
+    },
+    "fractal_l2g": {
+      "invariants_found": [],
+      "domains_reached": [
+        "astronomy",
+        "biodiversity and palaeontology",
+        "biology",
+        "biology_and_chemistry",
+        "biology_and_earth_sciences",
+        "chemical kinetics and mathematical modelling",
+        "chemistry_and_thermochemistry",
+        "computer_science",
+        "earth_science",
+        "ecology",
+        "evolutionary biology",
+        "hydrology",
+        "mathematics",
+        "metrology",
+        "physics",
+        "world_history"
+      ],
+      "ordinary_tree_is_fractal": false
+    },
+    "fractal_branches": {
+      "branches_checked": 34,
+      "connections_found": 1
+    },
+    "conflicts_qualified": {
+      "total_pool": 1532,
+      "qualified_count": 300,
+      "next_offset": 400,
+      "by_category": {
+        "complementarity": 300
+      },
+      "auto_merged": false
+    },
+    "conflicts_linked": {
+      "links_built": 30,
+      "auto_merged": false
+    },
+    "relation_expand": {
+      "inspected": 300,
+      "relations_created": 1,
+      "relation_ids": [
+        "db43aadd-3103-5d4b-89bc-bf1875137022"
+      ]
+    },
+    "higher_order": {
+      "meta_built": 1,
+      "meta_ids": [
+        "70fca053-2a1b-551a-bcd9-d1e3507b090d"
+      ],
+      "reciprocity_is_symmetry": false,
+      "transitivity_assumed": false
+    },
+    "prior_derived_reused": {
+      "reused_count": 30
+    },
+    "derived_multi": {
+      "derived_id": "4edcd9c4-0287-532f-b524-ea3255c91e9d",
+      "executed": true,
+      "premise_chain": [
+        "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+        "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+        "c52ff151-dc69-543f-a257-2a9d1845c5d4",
+        "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+        "invariants",
+        "residuals"
+      ],
+      "result_payload": {
+        "operation": "v059_fractal_multi_synthesis",
+        "input_types": [
+          "concepts",
+          "derived",
+          "methods"
+        ],
+        "conditions": [
+          "canonical_continuity"
+        ]
+      },
+      "persisted": true
+    },
+    "concept_deepen": {
+      "deepened_count": 25,
+      "invented_fields": false,
+      "neighbor_copy_blocked": true
+    },
+    "dim_11_shifts": {
+      "transformed_count": 10,
+      "invariants_conserved": 9,
+      "losses_recorded": 9,
+      "metadata_only_rejected": true
+    },
+    "repr_15": {
+      "representations_present": [
+        "FractalStructure",
+        "ARSRepresentation",
+        "ARDState",
+        "MemoryRepresentation",
+        "ContinuumContext",
+        "SymbolRecord",
+        "PointCloudRecord",
+        "taxonomy_tree",
+        "mathematical_expression"
+      ],
+      "connected_count": 9,
+      "obsidia_reconstructed": false
+    },
+    "methods_exec": {
+      "executed_count": 25
+    },
+    "obsidia_17": {
+      "pillars_present": [
+        "mathematics",
+        "physics",
+        "riemann",
+        "navier",
+        "cosmology",
+        "geology",
+        "biology",
+        "memory",
+        "swarm",
+        "cognition",
+        "language",
+        "symbol",
+        "writing",
+        "civilization",
+        "history",
+        "computing",
+        "complex"
+      ],
+      "analogy_is_proof": false,
+      "open_problem_solved": false
+    },
+    "riemann_ns": {
+      "links_found": 81,
+      "proof_claimed": false
+    },
+    "history_tree34": {
+      "trees": 34,
+      "categories": 8,
+      "events": 79,
+      "periods": 374,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "propagation": {
+      "item_id": "4edcd9c4-0287-532f-b524-ea3255c91e9d",
+      "opened_channels": [
+        "concept_deepen",
+        "relation_expand",
+        "path_open",
+        "method_apply",
+        "repr_connect"
+      ],
+      "reactivation_targets": [
+        "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+        "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+        "c52ff151-dc69-543f-a257-2a9d1845c5d4",
+        "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+        "invariants",
+        "residuals"
+      ],
+      "trace_loop_blocked": true
+    }
+  },
+  "finished_at": "2026-12-09T16:56:57.461421+00:00"
+}

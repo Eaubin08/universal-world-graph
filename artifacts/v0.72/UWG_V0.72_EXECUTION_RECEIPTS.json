@@ -1,0 +1,425 @@
+[
+  {
+    "capability": "activation.differential_queue.step_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:23.906558+00:00",
+    "summary": {
+      "full_rescan_used": false,
+      "differential_candidates_scanned": 1562,
+      "new_max_rowid": 180701,
+      "activated_count": 400,
+      "deepened_count": 400,
+      "preexisting_links_created": 200,
+      "source_to_derived_links": 400
+    }
+  },
+  {
+    "capability": "propagation.inverse_dependency.trigger_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:23.906646+00:00",
+    "summary": {
+      "newly_accessible_knowledge": 40,
+      "newly_applicable_methods": 3,
+      "branches_stopped_no_gain": 1,
+      "redundant_ops_avoided": 5,
+      "trace_loops_blocked": 1
+    }
+  },
+  {
+    "capability": "relations.multi_era_exploit.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.097237+00:00",
+    "summary": {
+      "retrieved_count": 300,
+      "by_era": {
+        "v066": 120,
+        "v067": 180
+      },
+      "intellectual_count": 300,
+      "compositions_executed": 50,
+      "manual_recreation_used": false
+    }
+  },
+  {
+    "capability": "relations.v071_comp_chain.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.134333+00:00",
+    "summary": {
+      "v071_comp_retrieved": 60,
+      "chained_links_created": 59,
+      "universal_transitivity_assumed": false,
+      "reciprocity_is_symmetry": false
+    }
+  },
+  {
+    "capability": "relations.transversal_densify.build_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.142337+00:00",
+    "summary": {
+      "relations_created": 3,
+      "by_predicate": {
+        "hohmann_transfer_delta_v_extension": 1,
+        "tau_df_reciprocal_invariant": 1,
+        "biological_oscillation_damping_analogy": 1
+      },
+      "by_nature": {
+        "scientific_derivation": 1,
+        "methodological": 1,
+        "interdisciplinary_candidate": 1
+      },
+      "by_epistemic_status": {
+        "derived": 1,
+        "established": 1,
+        "candidate": 1
+      },
+      "overwrites_performed": 0
+    }
+  },
+  {
+    "capability": "capability.transversal_mobilize.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.163313+00:00",
+    "summary": {
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_mobilized": [
+        "0.64",
+        "0.72"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "concept.deep_synthesis_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.163356+00:00",
+    "summary": {
+      "deepened_count": 40,
+      "explicit_gains": [
+        "differential_neighborhood_alignment",
+        "cross_era_context_linking"
+      ],
+      "neighbor_auto_propagation_blocked": true,
+      "absent_facts_invented": false
+    }
+  },
+  {
+    "capability": "phenomenon.g123_operational.compose_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.163438+00:00",
+    "summary": {
+      "network_id": "26fbedf3-12d0-540c-90b9-3c68e38bda98",
+      "mechanisms_composed": 3,
+      "descriptive_vs_operational_distinguished": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "science.v071_hohmann_osc_extend.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.170436+00:00",
+    "summary": {
+      "executed": true,
+      "retrieved_count": 2,
+      "hohmann_dv2_m_s": 2650.0221,
+      "hohmann_total_dv_m_s": 5596.1218,
+      "hohmann_transfer_days": 258.9112,
+      "oscillator_tau_df_invariant": 0.31830989,
+      "derived_ids": [
+        "2a0f5111-b7b7-5f11-a350-e5c093c6a46d"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.symbolic_numeric_bridge.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.170482+00:00",
+    "summary": {
+      "solved": false,
+      "underdetermined": true,
+      "failure_condition": "underdetermined_hohmann_orbit: requires target orbit radius ratio r2/r1 and central mass M",
+      "limits": [
+        "analytic_two_body_impulsive_maneuver_only"
+      ]
+    }
+  },
+  {
+    "capability": "exploitability.problem_query.solve_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.425513+00:00",
+    "summary": {
+      "problem_query": "Compute Earth-Mars Hohmann transfer delta-v and transfer duration",
+      "pertinent_nodes_count": 2,
+      "pertinent_node_ids": [
+        "2a0f5111-b7b7-5f11-a350-e5c093c6a46d",
+        "848b07ff-a18e-5f54-b1fb-11b263646e86"
+      ],
+      "applicable_laws": [
+        "kepler_third_law",
+        "vis_viva_hohmann_transfer",
+        "damped_harmonic_quality_factor"
+      ],
+      "compatible_methods": [
+        "Invariants",
+        "Dimensional_Analysis",
+        "Adaptive_Quadrature"
+      ],
+      "open_paths": [
+        "Kepler -> Orbital_Velocity -> Hohmann_dv1 -> Hohmann_Total_dv"
+      ],
+      "missing_variables": [],
+      "second_brody_built": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_compose.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.425591+00:00",
+    "summary": {
+      "transform_id": "54b4f5e4-14f7-5f47-8acd-74f4037940fc",
+      "dimensions_applied": 5,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "biology.mechanisms_info.deepen_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427819+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "mechanisms_deepened": 6,
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "representation.fifteen_converge.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427858+00:00",
+    "summary": {
+      "connected_count": 15,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_mutual.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427869+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "passages": 4,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "method.path_compose.exec_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427877+00:00",
+    "summary": {
+      "executed_count": 11,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Ouroboros",
+        "Anti_Ouroboros"
+      ],
+      "topological_is_logical_rejected": true,
+      "formalisms_invented": false
+    }
+  },
+  {
+    "capability": "history.symbolic_tree34.consolidate_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427882+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.riemann_ns_obsidia.converge_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.427887+00:00",
+    "summary": {
+      "bridges_built": 5,
+      "open_problem_solved": false,
+      "external_repos_modified": false,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "metrics.intellectual_utility.compute_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:24.436138+00:00",
+    "summary": {
+      "subgraph_size": 100,
+      "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+      "isolated_before": 0,
+      "isolated_after": 0,
+      "avg_rel_before": 2.0,
+      "avg_rel_after": 3.98,
+      "internal_edges": 99,
+      "outgoing_edges": 101,
+      "incoming_edges": 99,
+      "technical_edges_excluded": true,
+      "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:36.208525+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v072.json",
+      "manifest_updated": true,
+      "node_count": 181152,
+      "relation_count": 154070,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v072_continuous.compute_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:36.208979+00:00",
+    "summary": {
+      "metrics": {
+        "intellectual_objects_exploited": 400,
+        "knowledge_deepened": 440,
+        "objects_reactivated_by_change": 40,
+        "source_to_derived_relations": 400,
+        "preexisting_intellectual_relations": 200,
+        "documentary_technical_relations": 0,
+        "candidate_relations": 1,
+        "established_relations": 1,
+        "meta_relations_created": 59,
+        "network_to_network_relations": 5,
+        "method_relations": 1,
+        "path_relations": 1,
+        "multidimensional_relations": 3,
+        "interdisciplinary_relations": 5,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "paths_built_and_exploited": 1,
+        "transformations_executed": 400,
+        "mechanisms_composed": 3,
+        "methods_executed": 11,
+        "invariants_verified": 3,
+        "residuals_computed": 1,
+        "representations_connected": 15,
+        "derived_knowledge_created": 1,
+        "recursive_wave_results": 40,
+        "unseen_problems_treated": 1,
+        "results_reused_after_restart": 2,
+        "new_business_responsibilities": 22,
+        "historical_operators_deepened": 2,
+        "canonical_patrimony_growth_nodes": 451,
+        "disk_free_gb": 113.629
+      },
+      "differential_metrics": {
+        "full_rescan_used": false,
+        "newly_accessible_knowledge": 40,
+        "newly_applicable_methods": 3,
+        "paths_opened": 1,
+        "compositions_executed": 50,
+        "relations_triggering_transform": 200,
+        "useful_reactivations": 40,
+        "branches_stopped_no_gain": 1,
+        "redundant_ops_avoided": 5
+      },
+      "density_metrics": {
+        "subgraph_size": 100,
+        "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+        "isolated_before": 0,
+        "isolated_after": 0,
+        "avg_rel_before": 2.0,
+        "avg_rel_after": 3.98,
+        "internal_edges": 99,
+        "outgoing_edges": 101,
+        "incoming_edges": 99,
+        "technical_edges_excluded": true,
+        "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+      },
+      "named_examples": [
+        {
+          "name": "Hohmann_Full_Transfer_And_Oscillator_Invariant_V072",
+          "upstream_ids": [
+            "848b07ff-a18e-5f54-b1fb-11b263646e86",
+            "ef440342-2d2a-5d9c-b5cb-02cc9307b602"
+          ],
+          "derived_ids": [
+            "2a0f5111-b7b7-5f11-a350-e5c093c6a46d"
+          ],
+          "hohmann_dv2_m_s": 2650.0221,
+          "hohmann_total_dv_m_s": 5596.1218,
+          "hohmann_transfer_days": 258.9112,
+          "oscillator_tau_df_invariant": 0.31830989,
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Problem_Driven_Exploitability_Query_V072",
+          "problem_query": "Compute Earth-Mars Hohmann transfer delta-v and transfer duration",
+          "pertinent_nodes_count": 2,
+          "applicable_laws": [
+            "kepler_third_law",
+            "vis_viva_hohmann_transfer",
+            "damped_harmonic_quality_factor"
+          ],
+          "compatible_methods": [
+            "Invariants",
+            "Dimensional_Analysis",
+            "Adaptive_Quadrature"
+          ],
+          "second_brody_built": false
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v072_invariants.verify_v072",
+    "ok": true,
+    "timestamp": "2026-12-10T08:47:36.219040+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v072_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2834
+    }
+  }
+]

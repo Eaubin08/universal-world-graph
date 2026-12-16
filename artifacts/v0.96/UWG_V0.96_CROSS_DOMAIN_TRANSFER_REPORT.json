@@ -1,0 +1,67 @@
+{
+  "version": "0.96",
+  "timestamp": "2026-12-14T19:46:55.875166+00:00",
+  "method_transfers": [
+    {
+      "initial_problem": "mechanical_damped_oscillation",
+      "target_problem": "biological_negative_feedback_regulation",
+      "common_structure": "second_order_linear_relaxation_around_equilibrium",
+      "original_method": "dimensionless_damping_and_loop_gain_stability",
+      "transformations": [
+        "m,c,k -> tau,G,H",
+        "local_linearization_around_steady_state"
+      ],
+      "compatibility_conditions": [
+        "small_perturbation_around_equilibrium",
+        "positive_damping"
+      ],
+      "incompatibilities": [
+        "fails_under_global_saturation_or_delay_bifurcation"
+      ],
+      "operators_executed": [
+        "science.novel_compositions_v089.exec_v089",
+        "model.dynamical_coupling_v094.exec_v094"
+      ],
+      "result": {
+        "closed_loop_gain": 2.857143,
+        "sensitivity": 0.285714
+      },
+      "invariants": [
+        "exponential_envelope_decay",
+        "negative_real_eigenvalue_sign"
+      ],
+      "residues": {
+        "nonlinear_saturation_residual": 0.0
+      },
+      "limits": [
+        "local_linear_regime_only",
+        "empirical_validation_not_claimed"
+      ],
+      "status": "conditional_transfer"
+    },
+    {
+      "initial_problem": "linear_superposition_oscillator",
+      "target_problem": "high_reynolds_navier_stokes_turbulence",
+      "common_structure": "partial_structural_similarity_in_dissipation_only",
+      "original_method": "global_linear_superposition",
+      "transformations": [],
+      "compatibility_conditions": [
+        "linear_operator"
+      ],
+      "incompatibilities": [
+        "nonlinear_advection_u_grad_u"
+      ],
+      "operators_executed": [
+        "generalization.cross_domain_and_network_v095.exec_v095"
+      ],
+      "result": null,
+      "invariants": [],
+      "residues": {},
+      "limits": [
+        "justified_abstention_nonlinear_incompatibility"
+      ],
+      "status": "blocked_incompatible"
+    }
+  ],
+  "open_problem_proof_claimed": false
+}

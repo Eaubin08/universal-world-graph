@@ -1,0 +1,92 @@
+{
+  "sensitivity": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "3f15176b-2083-5f6f-9ea6-618b3fe798e5",
+    "dp_L_ratio": 2.033105,
+    "power_L_ratio": 3.049657,
+    "limits": [
+      "valid_only_within_blasius_smooth_pipe_regime_4000_to_1e5",
+      "analytic_scaling_sensitivity_not_measured"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "prime_spectral": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+    "x": 100000,
+    "exact_pi_x": 9592,
+    "x_over_ln_x": 8685.889638,
+    "li_x": 9644.819165,
+    "residual_pi_minus_li": -52.819165,
+    "riemann_solved": false
+  },
+  "math_invariants": {
+    "analyzed_count": 2,
+    "invariants_found": [
+      "dimensionless_similarity",
+      "asymptotic_error_bound",
+      "topological_degree"
+    ],
+    "external_repos_modified": false,
+    "open_problem_solved": false
+  },
+  "coupled_valid": {
+    "coupled_valid": true,
+    "shared_variables": [
+      "f"
+    ],
+    "scale_compatible": true,
+    "unit_compatible": true,
+    "reason": "coupled_via_shared_variables_and_scale"
+  },
+  "coupled_rejected": {
+    "coupled_valid": false,
+    "shared_variables": [],
+    "scale_compatible": false,
+    "unit_compatible": true,
+    "reason": "rejected_independent_uncoupled_models"
+  },
+  "biology": {
+    "network_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+    "domains_covered": 10,
+    "mechanisms_linked": 10,
+    "analogy_is_cognitive_proof": false,
+    "persisted": true
+  },
+  "bio_obsidia": {
+    "qualified": true,
+    "correspondence_type": "structural_heuristic_analogy_only",
+    "proof_claimed": false,
+    "obsidia_reconstructed": false
+  },
+  "language_symbolism": {
+    "qualified_count": 3,
+    "pronouns_blocked_as_concepts": 1,
+    "chinese_ideogram_only_rejected": true,
+    "brody_linguistique_rebuilt": false
+  },
+  "universal_history": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "non_western_preserved": true,
+    "succession_is_causality": false,
+    "events_count": 79
+  },
+  "interdisciplinary": {
+    "compared": true,
+    "correspondence_level": "formal_structural_correspondence_under_conditions",
+    "lexical_only_rejected": true,
+    "analogy_is_proof": false
+  },
+  "confrontation": {
+    "confrontation_status": "shared_premise_correlated",
+    "shared_premises": [
+      "8324c0ce-b6a1-50bd-890f-6577a4376ab7"
+    ],
+    "independent_confirmation_claimed": false,
+    "auto_merged": false
+  }
+}

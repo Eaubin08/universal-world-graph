@@ -1,0 +1,40 @@
+{
+  "d15": {
+    "transform_id": "135f05d7-03b9-5075-b93c-47d7d68966a9",
+    "dimensions_applied": 5,
+    "invariants": [
+      "unit_consistency",
+      "provenance_integrity"
+    ],
+    "losses": [
+      "local_detail_on_macro"
+    ],
+    "unlocked": [
+      "angle_Objective",
+      "angle_Angle",
+      "angle_Scale",
+      "angle_Method",
+      "angle_Verification"
+    ],
+    "metadata_only_rejected": true
+  },
+  "bio": {
+    "retrieved_upstream": true,
+    "mechanisms_deepened": 6,
+    "levels_connected": 4,
+    "analogy_is_cognitive_proof": false
+  },
+  "hist": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "non_western_preserved": true,
+    "writing_systems": [
+      "cuneiform",
+      "hieroglyphs",
+      "chinese_writing",
+      "alphabets"
+    ],
+    "succession_is_causality": false
+  }
+}

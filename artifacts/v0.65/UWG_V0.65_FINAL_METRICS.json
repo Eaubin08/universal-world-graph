@@ -1,0 +1,92 @@
+{
+  "version": "0.65",
+  "generated_at": "2026-12-09T18:53:15.309643+00:00",
+  "total_contracts": 2673,
+  "canonical_nodes": 172426,
+  "canonical_relations": 142461,
+  "metrics": {
+    "intellectual_objects_exploited": 19999,
+    "cumulative_distinct_ids_covered": 40000,
+    "disciplines_covered": 5,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions_executed": 1,
+    "networks_built": 3,
+    "networks_executed": 3,
+    "bifurcations_explored": 6,
+    "convergences_obtained": 3,
+    "historical_results_reused": 9,
+    "inverse_transformations_executed": 1,
+    "conceptual_knowledge_deepened": 6,
+    "mechanisms_composed": 10,
+    "relations_created": 2,
+    "meta_relations_created": 2,
+    "network_to_network_relations": 1,
+    "historical_methods_executed": 8,
+    "multidimensional_transforms_executed": 2,
+    "invariants_verified": 5,
+    "representations_connected": 12,
+    "derived_knowledge_created": 2,
+    "propagation_results_produced": 5,
+    "new_business_responsibilities": 28,
+    "historical_operators_deepened": 6,
+    "canonical_patrimony_growth_nodes": 11,
+    "disk_free_gb": 114.519
+  },
+  "named_examples": [
+    {
+      "name": "Fluid_Sensitivity_Sweep_V065",
+      "source_ids": [
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+      ],
+      "derived_id": "3f15176b-2083-5f6f-9ea6-618b3fe798e5",
+      "data_origin": "real_canonical_persisted_result_plus_chosen_scale(u=1.5)",
+      "dp_L_ratio": 2.033105,
+      "power_L_ratio": 3.049657,
+      "limits": [
+        "valid_only_within_blasius_smooth_pipe_regime_4000_to_1e5",
+        "analytic_scaling_sensitivity_not_measured"
+      ],
+      "epistemic_status": "calculated_result"
+    },
+    {
+      "name": "Prime_Exact_Asym_Li_Comparison_V065",
+      "derived_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+      "data_origin": "deterministic_analytic_and_sieve_computation(x=100000)",
+      "x": 100000,
+      "exact_pi_x": 9592,
+      "x_over_ln_x": 8685.889638,
+      "li_x": 9644.819165,
+      "residual_pi_minus_li": -52.819165,
+      "riemann_solved": false,
+      "epistemic_status": "calculated_result"
+    },
+    {
+      "name": "Biological_Collective_Mechanism_Network_V065",
+      "derived_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+      "data_origin": "canonical_structural_synthesis",
+      "domains_covered": 10,
+      "analogy_is_cognitive_proof": false,
+      "epistemic_status": "structural_network"
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v065_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2673
+  },
+  "pytest": {
+    "tests": 404,
+    "passed": 403,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T19:01:40.670135+00:00"
+}

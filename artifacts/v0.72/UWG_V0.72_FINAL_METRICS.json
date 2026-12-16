@@ -1,0 +1,117 @@
+{
+  "version": "0.72",
+  "generated_at": "2026-12-10T08:47:36.224188+00:00",
+  "total_contracts": 2834,
+  "canonical_nodes": 181152,
+  "canonical_relations": 154070,
+  "metrics": {
+    "intellectual_objects_exploited": 400,
+    "knowledge_deepened": 440,
+    "objects_reactivated_by_change": 40,
+    "source_to_derived_relations": 400,
+    "preexisting_intellectual_relations": 200,
+    "documentary_technical_relations": 0,
+    "candidate_relations": 1,
+    "established_relations": 1,
+    "meta_relations_created": 59,
+    "network_to_network_relations": 5,
+    "method_relations": 1,
+    "path_relations": 1,
+    "multidimensional_relations": 3,
+    "interdisciplinary_relations": 5,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "paths_built_and_exploited": 1,
+    "transformations_executed": 400,
+    "mechanisms_composed": 3,
+    "methods_executed": 11,
+    "invariants_verified": 3,
+    "residuals_computed": 1,
+    "representations_connected": 15,
+    "derived_knowledge_created": 1,
+    "recursive_wave_results": 40,
+    "unseen_problems_treated": 1,
+    "results_reused_after_restart": 2,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 451,
+    "disk_free_gb": 113.629
+  },
+  "differential_metrics": {
+    "full_rescan_used": false,
+    "newly_accessible_knowledge": 40,
+    "newly_applicable_methods": 3,
+    "paths_opened": 1,
+    "compositions_executed": 50,
+    "relations_triggering_transform": 200,
+    "useful_reactivations": 40,
+    "branches_stopped_no_gain": 1,
+    "redundant_ops_avoided": 5
+  },
+  "density_metrics": {
+    "subgraph_size": 100,
+    "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+    "isolated_before": 0,
+    "isolated_after": 0,
+    "avg_rel_before": 2.0,
+    "avg_rel_after": 3.98,
+    "internal_edges": 99,
+    "outgoing_edges": 101,
+    "incoming_edges": 99,
+    "technical_edges_excluded": true,
+    "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+  },
+  "named_examples": [
+    {
+      "name": "Hohmann_Full_Transfer_And_Oscillator_Invariant_V072",
+      "upstream_ids": [
+        "848b07ff-a18e-5f54-b1fb-11b263646e86",
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602"
+      ],
+      "derived_ids": [
+        "2a0f5111-b7b7-5f11-a350-e5c093c6a46d"
+      ],
+      "hohmann_dv2_m_s": 2650.0221,
+      "hohmann_total_dv_m_s": 5596.1218,
+      "hohmann_transfer_days": 258.9112,
+      "oscillator_tau_df_invariant": 0.31830989,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Problem_Driven_Exploitability_Query_V072",
+      "problem_query": "Compute Earth-Mars Hohmann transfer delta-v and transfer duration",
+      "pertinent_nodes_count": 2,
+      "applicable_laws": [
+        "kepler_third_law",
+        "vis_viva_hohmann_transfer",
+        "damped_harmonic_quality_factor"
+      ],
+      "compatible_methods": [
+        "Invariants",
+        "Dimensional_Analysis",
+        "Adaptive_Quadrature"
+      ],
+      "second_brody_built": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v072_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2834
+  },
+  "pytest": {
+    "tests": 432,
+    "passed": 431,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-10T08:54:28.422410+00:00"
+}

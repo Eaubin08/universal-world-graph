@@ -1,0 +1,133 @@
+{
+  "version": "0.89",
+  "timestamp": "2026-12-11T13:33:45.850191+00:00",
+  "total_contracts": 3049,
+  "v089_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.massive_historical_activate_v089.exec_v089",
+      "version": "0.89",
+      "description": "Adaptively activate unexploited recovered historical nodes without double-counting.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "batch_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "newly_activated_v089": "int",
+        "cumulative_distinct_activated": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "relation.historical_recovered_exploit_v089.exec_v089",
+      "version": "0.89",
+      "description": "Exploit recovered historical relations into multi-premise compositions.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "historical_relation_compositions_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "interoperability.elementary_cross_version_v089.exec_v089",
+      "version": "0.89",
+      "description": "Execute cross-version pipelines mobilizing elementary pre-V0.75 and recent capabilities.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "pipelines_executed": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "knowledge.deep_derived_g123_v089.exec_v089",
+      "version": "0.89",
+      "description": "Construct distinct V0.89 derived nodes and converge G1/G2/G3, 15-reps, 15D, and methods.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v089_derived_nodes_created": "int",
+        "derived_multigen_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "science.novel_compositions_v089.exec_v089",
+      "version": "0.89",
+      "description": "Derive planetary radiative equilibrium from V0.88 solar flux and Hill enzyme kinetics.",
+      "status": "implemented",
+      "inputs": {},
+      "outputs": {
+        "derived_planetary_t_eq_k": "float",
+        "empirical_validation_claimed": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.bio_history_interfaces_v089.exec_v089",
+      "version": "0.89",
+      "description": "Deepen biology, Universal History, Tree34, and verify canonical runtime interfaces.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "biological_nodes_observed": "int",
+        "canonical_runtime_active": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "isolation.synthetic_and_counters_v089.exec_v089",
+      "version": "0.89",
+      "description": "Isolate synthetic test dependencies and reconcile V0.87->V0.88 counter variations.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "synthetic_nodes_identified": "int",
+        "quarantine_second_memory_created": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "persistence.canonical_revision_v089.update_v089",
+      "version": "0.89",
+      "description": "Update canonical manifest and rev_v089.json transactionally without SQLite duplication.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "sqlite_integrity_check": "str"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v089_invariants.check_v089",
+      "version": "0.89",
+      "description": "Verify V0.89 governance invariants (KX108, FREEZE=HOLD, RELEASE=HOLD, NONE quotas).",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "canonical_runtime": "str",
+        "release": "str"
+      }
+    }
+  ]
+}

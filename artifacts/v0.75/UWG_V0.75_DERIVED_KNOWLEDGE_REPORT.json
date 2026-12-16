@@ -1,0 +1,65 @@
+{
+  "named_examples": [
+    {
+      "name": "Massive_Adaptive_Enrichment_Initial_vs_Gain_V075",
+      "enriched_count": 500,
+      "preexisting_links_created": 250,
+      "samples": [
+        {
+          "source_id": "f5318418-e100-52a6-b6eb-bb633bc8bc81",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        },
+        {
+          "source_id": "79c89926-0a36-595b-8dde-38277cb6e0e3",
+          "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+          "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+        }
+      ]
+    },
+    {
+      "name": "Acoustic_Wavenumber_And_Ideal_Gas_V075",
+      "derived_ids": [
+        "afcb6bb3-e172-5194-aefc-43f4174de82d",
+        "41efb373-0ba3-542d-9fb0-1bc7e19a9707"
+      ],
+      "acoustic_wavenumber_rad_m": 2.828428,
+      "ideal_gas_pressure_Pa": 100002.300599,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Unprepared_20_Case_Suite_V075",
+      "total_cases": 20,
+      "solved_via_patrimony": 13,
+      "solved_direct": 3,
+      "blocked_incomplete": 2,
+      "blocked_incompatible": 2
+    }
+  ],
+  "sci_k": {
+    "executed": true,
+    "blocked": false,
+    "model_kind": "acoustic_wavenumber",
+    "derived_id": "afcb6bb3-e172-5194-aefc-43f4174de82d",
+    "result_value": 2.828428,
+    "unit": "rad/m",
+    "formula": "k = 2*pi/lambda",
+    "limits": [
+      "monochromatic_linear_acoustic_wave"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "sci_p": {
+    "executed": true,
+    "blocked": false,
+    "model_kind": "ideal_gas_pressure",
+    "derived_id": "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+    "result_value": 100002.300599,
+    "unit": "Pa",
+    "formula": "P = n*R*T/V",
+    "limits": [
+      "ideal_gas_low_density_limit"
+    ],
+    "empirical_validation_claimed": false
+  }
+}

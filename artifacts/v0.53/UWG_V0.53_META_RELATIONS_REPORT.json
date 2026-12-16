@@ -1,0 +1,35 @@
+{
+  "version": "0.53",
+  "generated_at": "2026-12-09T12:39:41.829780+00:00",
+  "meta_rich_classify": {
+    "classifications": [],
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false,
+    "meta_node_id": "d09e3299-5c90-5fe8-9995-966cecba0626"
+  },
+  "meta_open_compose": {
+    "composed": false,
+    "depth": 2,
+    "composed_predicate": null,
+    "premises": [
+      "b8c4b274-a2d0-5656-9eb5-e26b5772b978",
+      "d2c88e5b-0e27-56f5-be29-6e84478cc4c7"
+    ],
+    "preserved_conditions": [],
+    "transitivity_assumed": false
+  },
+  "reciprocity_vs_mirror": {
+    "relation_id": "b8c4b274-a2d0-5656-9eb5-e26b5772b978",
+    "reciprocal_view": {
+      "from": "3d41f557-59ad-5344-b977-3039ef50726a",
+      "to": "1e706d52-ae88-54c8-9fe5-deaf413688fc",
+      "predicate": "RECIPROCAL_OF_STRUCTURALLY_CONNECTED_BY"
+    },
+    "mirror_view": {
+      "from": "1e706d52-ae88-54c8-9fe5-deaf413688fc",
+      "to": "3d41f557-59ad-5344-b977-3039ef50726a",
+      "predicate": "MIRROR_STRUCTURALLY_CONNECTED_BY"
+    },
+    "symmetry_assumed": false
+  }
+}

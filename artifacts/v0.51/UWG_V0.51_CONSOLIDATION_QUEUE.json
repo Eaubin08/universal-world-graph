@@ -1,0 +1,29 @@
+{
+  "final_status": {
+    "completed_slices": 6,
+    "cursor": 6,
+    "queue_id": "uwg-v051-consolidation-queue",
+    "status": "completed",
+    "total_slices": 6
+  },
+  "init": {
+    "queue_id": "uwg-v051-consolidation-queue",
+    "status": "running",
+    "total_slices": 6
+  },
+  "queue_id": "uwg-v051-consolidation-queue",
+  "step_1": {
+    "cursor": 3,
+    "processed_this_step": 3,
+    "queue_id": "uwg-v051-consolidation-queue",
+    "remaining_slices": 3,
+    "status": "running"
+  },
+  "step_2": {
+    "cursor": 6,
+    "processed_this_step": 3,
+    "queue_id": "uwg-v051-consolidation-queue",
+    "remaining_slices": 0,
+    "status": "completed"
+  }
+}

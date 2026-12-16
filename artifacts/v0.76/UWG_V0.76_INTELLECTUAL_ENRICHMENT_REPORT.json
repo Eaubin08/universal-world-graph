@@ -1,0 +1,375 @@
+{
+  "status": "OK",
+  "enriched_count": 1600,
+  "preexisting_bridge_relations_created": 1568,
+  "persisted": true,
+  "next_offset": 1600,
+  "samples": [
+    {
+      "node_id": "wikidata_entities",
+      "label": "Wikidata",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "Wikidata",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "general",
+        "semantic_anchors": [
+          "capability",
+          "general",
+          "source",
+          "wikidata"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "general::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "gbif_species_match",
+      "label": "GBIF",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "GBIF",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "biology",
+        "semantic_anchors": [
+          "biology",
+          "capability",
+          "gbif",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "biology::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "europe_pmc_search",
+      "label": "Europe PMC",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "Europe PMC",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "biology",
+        "semantic_anchors": [
+          "biology",
+          "capability",
+          "europe",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "biology::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "openalex_works",
+      "label": "OpenAlex",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "OpenAlex",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "science",
+        "semantic_anchors": [
+          "capability",
+          "openalex",
+          "science",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "science::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "crossref_works",
+      "label": "Crossref",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "Crossref",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "science",
+        "semantic_anchors": [
+          "capability",
+          "crossref",
+          "science",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "science::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "ncbi_taxonomy_search",
+      "label": "NCBI E-utilities",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "NCBI E-utilities",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "biology",
+        "semantic_anchors": [
+          "biology",
+          "capability",
+          "ncbi",
+          "source",
+          "utilities"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "biology::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "nasa_eonet_events",
+      "label": "NASA EONET",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "NASA EONET",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "geography",
+        "semantic_anchors": [
+          "capability",
+          "eonet",
+          "geography",
+          "nasa",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "geography::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "usgs_water_data",
+      "label": "USGS Water Data APIs",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "USGS Water Data APIs",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "geography",
+        "semantic_anchors": [
+          "apis",
+          "capability",
+          "data",
+          "geography",
+          "source",
+          "usgs"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "geography::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "osm_nominatim_search",
+      "label": "OpenStreetMap Nominatim",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "OpenStreetMap Nominatim",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "geography",
+        "semantic_anchors": [
+          "capability",
+          "geography",
+          "nominatim",
+          "openstreetmap",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "geography::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "europeana_search",
+      "label": "Europeana",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "Europeana",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "history",
+        "semantic_anchors": [
+          "capability",
+          "europeana",
+          "history",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "history::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "geonames_search",
+      "label": "GeoNames",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "GeoNames",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "geography",
+        "semantic_anchors": [
+          "capability",
+          "geography",
+          "geonames",
+          "source"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "geography::relational_and_methodological_exploitation"
+      }
+    },
+    {
+      "node_id": "nist_webbook",
+      "label": "NIST Chemistry WebBook",
+      "initial_content": {
+        "kind": "source_capability",
+        "label": "NIST Chemistry WebBook",
+        "initial_property_count": 7,
+        "initial_keys_sample": [
+          "domain",
+          "epistemic_status",
+          "id",
+          "label",
+          "payload",
+          "provenance_ids",
+          "record_type"
+        ]
+      },
+      "new_intellectual_gain": {
+        "intellectual_classification": "conceptual_or_world_knowledge",
+        "derived_domain": "chemistry",
+        "semantic_anchors": [
+          "capability",
+          "chemistry",
+          "nist",
+          "source",
+          "webbook"
+        ],
+        "epistemic_status": "documented_interface",
+        "applicability_context": "chemistry::relational_and_methodological_exploitation"
+      }
+    }
+  ]
+}

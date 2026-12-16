@@ -1,0 +1,148 @@
+{
+  "compositions": [
+    {
+      "id": "persisted-knowledge-subgraph-to-schema",
+      "receipt_id": "146ff122-b0b0-59cd-8183-63523eccf715",
+      "result_hash": "08b12a320acbe833bb257f60ac7b4a27811fe3ab08677c5b75b86df9c7fd5d59",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "capability": "knowledge.subgraph.build_v036",
+          "result_hash": "49b2f86627b993189e669564dd5a53644ea7887417a18feffc83b22dea3e4435",
+          "save_as": "subgraph",
+          "status": "EXECUTED",
+          "step": 0
+        },
+        {
+          "capability": "transform.fields.project_v036",
+          "result_hash": "6eabfa802ecf058ccb92f88cbcb4eaff8660de81765842ec131dcfdc9cbd0a4a",
+          "save_as": "projection",
+          "status": "EXECUTED",
+          "step": 1
+        },
+        {
+          "capability": "source.schema.infer_v036",
+          "result_hash": "a3435a872775954b4078fd08991ab07a2407cf87b2e8c46348a9daf0307e65fc",
+          "save_as": "inferred_schema",
+          "status": "EXECUTED",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "document-segmentation-to-section-relations",
+      "receipt_id": "1f097edd-c6cd-5029-b799-3281a371094f",
+      "result_hash": "38163fbaffc23915f7f76756c758fca2ec7ea0fdd64c9404764bd54d0c1e2c12",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "capability": "document.segment.hierarchy_v036",
+          "result_hash": "526a274e13319aca7758d542b1619455d8e8fa9f7c13198e8de7d3f4eb6a813b",
+          "save_as": "segmentation",
+          "status": "EXECUTED",
+          "step": 0
+        },
+        {
+          "capability": "document.sections.link_v036",
+          "result_hash": "5dffddcd363a17655fd2b866a693f88509743a6364ca63a1f740b99a3b024393",
+          "save_as": "section_links",
+          "status": "EXECUTED",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "candidate-projection-to-schema-inference",
+      "receipt_id": "7d96e5a6-f4c9-57f8-910e-e0b33b79cd1a",
+      "result_hash": "127800d6193385787f32c445d37d85738e55c64ef021b8122a6fae779fe991fe",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "capability": "transform.fields.project_v036",
+          "result_hash": "ab88f4666861dea298b49d29f16257d8424f1d6a7d1ee7bba4d50a237bb6ec98",
+          "save_as": "projection",
+          "status": "EXECUTED",
+          "step": 0
+        },
+        {
+          "capability": "source.schema.infer_v036",
+          "result_hash": "36e206c6da552962557e39ba3f3c1fd5502ff4c0129442a9e0fce60f5c37b7a6",
+          "save_as": "schema",
+          "status": "EXECUTED",
+          "step": 1
+        }
+      ]
+    }
+  ],
+  "external_observation_classifier_not_rebuilt": true,
+  "families_covered": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18"
+  ],
+  "family_counts": {
+    "F01": 10,
+    "F02": 8,
+    "F03": 4,
+    "F04": 2,
+    "F05": 13,
+    "F06": 4,
+    "F07": 7,
+    "F08": 9,
+    "F09": 7,
+    "F10": 5,
+    "F11": 6,
+    "F12": 4,
+    "F13": 6,
+    "F14": 14,
+    "F15": 9,
+    "F16": 3,
+    "F17": 7,
+    "F18": 4
+  },
+  "graph": "shared SQLite candidate",
+  "runtime": "single canonical RuntimeEngine",
+  "tested_scenarios": [
+    {
+      "basis": "synthetic graph with 20,001 unrelated relations ahead of the route",
+      "id": "indexed-graph-path-over-20000-edges",
+      "status": "TESTED_PASS"
+    },
+    {
+      "basis": "V0.36 candidate graph",
+      "id": "persisted-knowledge-subgraph-to-schema",
+      "status": "EXECUTED"
+    },
+    {
+      "basis": "bounded synthetic document",
+      "id": "document-segmentation-to-section-relations",
+      "status": "EXECUTED"
+    },
+    {
+      "basis": "candidate-shaped record fixture",
+      "id": "projection-to-schema-inference",
+      "status": "EXECUTED"
+    }
+  ],
+  "unexercised_chains": [
+    "spatiotemporal observation-to-revision on sourced quantitative records",
+    "Tree34 event-territory membership reconstruction",
+    "multimodal extraction from real image/audio assets"
+  ],
+  "version": "V0.36"
+}

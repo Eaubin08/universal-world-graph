@@ -1,0 +1,71 @@
+{
+  "version": "0.61",
+  "dimension_shift": {
+    "network_id": "c2cec68d-3f76-5cc8-97e1-89a28368f25e",
+    "axes_shifted": 9,
+    "joint_invariants": [
+      "network_topology_invariant"
+    ],
+    "losses": [
+      "loss_objective",
+      "loss_questioning",
+      "loss_angle",
+      "loss_etage",
+      "loss_method",
+      "loss_scale",
+      "loss_referential",
+      "loss_representation",
+      "loss_temporality"
+    ],
+    "metadata_only_rejected": true
+  },
+  "representation_bridge": {
+    "representations_present": [
+      "FractalStructure",
+      "ARSRepresentation",
+      "ARDState",
+      "MemoryRepresentation",
+      "ContinuumContext",
+      "SymbolRecord",
+      "PointCloudRecord",
+      "taxonomy_tree",
+      "mathematical_expression"
+    ],
+    "connected_count": 9,
+    "invented_weights": false
+  },
+  "fractal_navigate": {
+    "anchor_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+    "levels": [
+      "domain",
+      "network",
+      "phenomenon",
+      "mechanism",
+      "constituent",
+      "property",
+      "relation"
+    ],
+    "demonstrated_fractal": false
+  },
+  "method_compose": {
+    "executed_count": 20,
+    "methods_executed": [
+      "invariants",
+      "reciprocity",
+      "residuals",
+      "ouroboros",
+      "anti_ouroboros"
+    ],
+    "formalisms_invented": false,
+    "brody_reconstructed": false
+  },
+  "human_knowledge_network": {
+    "trees": 34,
+    "categories": 8,
+    "events": 79,
+    "periods": 374,
+    "methods": 603,
+    "seven_temporalities_preserved": true,
+    "succession_is_causality": false
+  }
+}

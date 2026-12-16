@@ -1,0 +1,168 @@
+{
+  "concept_explanation": {
+    "business_status": "PREREQUISITES_MISSING",
+    "missing_parts": [
+      "constituents",
+      "functions",
+      "mechanisms",
+      "conditions",
+      "exceptions",
+      "methods"
+    ],
+    "section_counts": {
+      "conditions": 0,
+      "constituents": 0,
+      "definition": 2,
+      "exceptions": 0,
+      "functions": 0,
+      "mechanisms": 0,
+      "methods": 0,
+      "properties": 84,
+      "provenance": 43,
+      "representations": 0
+    }
+  },
+  "g123_crosswalk": {
+    "business_status": "PREREQUISITES_MISSING",
+    "present_forms": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "unsupported_transitions": [
+      "G1->G2",
+      "G2->G3"
+    ]
+  },
+  "historical_context": {
+    "business_status": "PREREQUISITES_MISSING",
+    "causality_inferred": false,
+    "missing_parts": [
+      "territories"
+    ],
+    "tree_membership_count": 0
+  },
+  "phenomenon_g3": {
+    "business_status": "PREREQUISITES_MISSING",
+    "missing_parts": [
+      "components",
+      "states",
+      "variables",
+      "interactions",
+      "conditions",
+      "transformations",
+      "laws",
+      "models",
+      "observations"
+    ]
+  },
+  "version": "V0.42",
+  "verticals": {
+    "biology": {
+      "business_status": "PARTIAL_RESULT",
+      "forms_present": [
+        "world",
+        "conceptual",
+        "methodological",
+        "paths"
+      ],
+      "linked_domain_counts": {
+        "UNSPECIFIED": 1665,
+        "astronomy": 1,
+        "biodiversity and palaeontology": 1,
+        "biology": 525,
+        "biology_and_chemistry": 1,
+        "chemical kinetics and mathematical modelling": 1,
+        "chemistry": 2,
+        "chemistry_and_thermochemistry": 6,
+        "climate science": 1,
+        "computer_science": 2,
+        "cosmology and universal chronology": 1,
+        "earth_science": 3,
+        "ecology": 2,
+        "evolution_and_biodiversity": 20,
+        "evolutionary biology": 359,
+        "history": 1,
+        "history_geography_demography": 1,
+        "human evolution and archaeology": 1,
+        "human_sciences": 1,
+        "hydrology": 3,
+        "linguistics": 1,
+        "mathematics": 4,
+        "metrology": 2,
+        "paleontology_and_evolution": 6,
+        "physics": 5,
+        "physics_and_metrology": 1,
+        "world_history": 564
+      },
+      "missing_forms": [],
+      "record_count": 3180,
+      "truncated": true
+    },
+    "human_history": {
+      "business_status": "PREREQUISITES_MISSING",
+      "forms_present": [
+        "conceptual"
+      ],
+      "linked_domain_counts": {
+        "evolutionary biology": 1
+      },
+      "missing_forms": [
+        "world",
+        "methodological",
+        "paths"
+      ],
+      "record_count": 1,
+      "truncated": false
+    },
+    "hydrology": {
+      "business_status": "STRUCTURAL_RESULT_COMPLETE",
+      "forms_present": [
+        "world",
+        "conceptual",
+        "methodological",
+        "paths"
+      ],
+      "linked_domain_counts": {
+        "UNSPECIFIED": 1921,
+        "biology_and_earth_sciences": 924,
+        "chemical kinetics and mathematical modelling": 1,
+        "chemistry_and_thermochemistry": 1,
+        "cosmology and universal chronology": 1
+      },
+      "missing_forms": [],
+      "record_count": 2848,
+      "truncated": false
+    },
+    "music theory": {
+      "business_status": "PREREQUISITES_MISSING",
+      "forms_present": [],
+      "linked_domain_counts": {},
+      "missing_forms": [
+        "world",
+        "conceptual",
+        "methodological",
+        "paths"
+      ],
+      "record_count": 0,
+      "truncated": false
+    },
+    "thermochemistry": {
+      "business_status": "STRUCTURAL_RESULT_COMPLETE",
+      "forms_present": [
+        "world",
+        "conceptual",
+        "paths"
+      ],
+      "linked_domain_counts": {
+        "UNSPECIFIED": 16,
+        "chemistry_and_thermochemistry": 3
+      },
+      "missing_forms": [
+        "methodological"
+      ],
+      "record_count": 19,
+      "truncated": false
+    }
+  }
+}

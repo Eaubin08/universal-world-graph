@@ -1,0 +1,32 @@
+{
+  "version": "0.60",
+  "scientific_calc": {
+    "derived_id": "6086308d-304c-5653-96a4-262d7d8eb91f",
+    "executed": true,
+    "result_value": 7.5,
+    "invariants": [
+      "l2_energy_norm"
+    ],
+    "limits": [
+      "finite_sample_only"
+    ],
+    "proof_claimed": false
+  },
+  "propagation": {
+    "triggered": true,
+    "opened_channels": [
+      "concept_crystal",
+      "phenomenon_g123",
+      "multi_angle_rel",
+      "method_converge"
+    ],
+    "reactivation_targets": [
+      "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "02952d87-ad60-584f-9538-3d1a46238a11",
+      "028b405b-4e64-580a-a22d-3baef587b11b"
+    ],
+    "anti_ouroboros_clean": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "0.54",
+  "v53_bridge": {
+    "imported": true,
+    "swept": 25000,
+    "exploited": 5248,
+    "paths": 332,
+    "derived": 1445
+  },
+  "mobilize_pool": {
+    "mobilized_count": 80,
+    "composable_candidates": 1,
+    "transformable_candidates": 1,
+    "relation_premises_found": 5
+  },
+  "vertical_horizontal": {
+    "deepened_count": 10,
+    "horizontal_links": 0,
+    "metadata_excluded": true,
+    "neighbor_copy_blocked": true
+  }
+}

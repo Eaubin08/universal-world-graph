@@ -1,0 +1,117 @@
+{
+  "version": "0.63",
+  "generated_at": "2026-12-09T18:16:44.035459+00:00",
+  "total_contracts": 2617,
+  "metrics": {
+    "universal_objects_scanned": 10000,
+    "intellectual_objects_activated": 548,
+    "linguistic_objects_filtered": 0,
+    "technical_trace_objects_filtered": 9452,
+    "capabilities_discovered_across_versions": 50,
+    "cross_version_compositions_executed": 1,
+    "executable_knowledge_chains_built": 1,
+    "executable_knowledge_chains_executed": 4,
+    "downstream_reused_derived_objects": 2,
+    "scientific_chains_executed": 4,
+    "conceptual_chains_extended": 1,
+    "mechanism_chains_composed": 1,
+    "higher_order_chain_links": 1,
+    "reusable_path_compositions": 1,
+    "fifteen_d_transformation_chains": 1,
+    "representation_passages_verified": 1,
+    "four_form_circulations": 8,
+    "historical_method_chains_executed": 6,
+    "obsidia_convergent_chains": 14,
+    "history_tree34_7temp_consolidations": 1,
+    "recursive_propagations_triggered": 5,
+    "prerequisite_blocks_enforced": 1,
+    "relations_created": 7,
+    "canonical_nodes": 172403,
+    "canonical_relations": 142457,
+    "disk_free_gb": 114.359
+  },
+  "named_chains": [
+    {
+      "name": "Reynolds_V061 -> Blasius_V062 -> DarcyWeisbach_V063",
+      "derived_id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+      "upstream_ids": [
+        "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+        "efbc6b3e-de31-56fb-923e-f118d1e55144"
+      ],
+      "formula": "dp/L = f * (rho * U^2) / (2 * D); hf/L = f * U^2 / (2 * g * D)",
+      "dp_per_L_pa_m": 429.807452,
+      "hf_per_L_dimless": 0.043907,
+      "units": {
+        "dp_per_L": "Pa/m",
+        "hf_per_L": "dimensionless"
+      },
+      "hypotheses": [
+        "steady_incompressible_turbulent_circular_pipe_flow",
+        "fully_developed_flow_region",
+        "smooth_wall_blasius_regime_4000_to_100000"
+      ],
+      "limits": [
+        "valid_only_for_circular_smooth_pipes_within_blasius_Re_bounds",
+        "excludes_minor_fitting_losses_and_compressible_effects",
+        "computed_analytically_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false,
+      "epistemic_status": "derived_analytic_chain"
+    },
+    {
+      "name": "Carnot_Efficiency_V063",
+      "derived_id": "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+      "result_value": 0.625,
+      "unit": "dimensionless",
+      "formula": "eta_max = 1 - T_cold / T_hot",
+      "limits": [
+        "upper_theoretical_bound_only",
+        "real_engines_exhibit_irreversibilities"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Stefan_Boltzmann_Flux_V063",
+      "derived_id": "46019427-e97d-5473-b003-5c6205257502",
+      "result_value": 63200699.73479,
+      "unit": "W/m^2",
+      "formula": "j* = epsilon * sigma * T^4",
+      "limits": [
+        "ignores_spectral_lines_and_non_equilibrium_scattering"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Prime_Counting_Asymptotic_V063",
+      "derived_id": "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e",
+      "result_value": 72382.413651,
+      "unit": "count_estimate",
+      "formula": "pi(x) ~ x / ln(x)",
+      "limits": [
+        "asymptotic_approximation_not_exact_prime_count",
+        "does_not_resolve_riemann_hypothesis"
+      ],
+      "empirical_validation_claimed": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v063_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2617
+  },
+  "pytest": {
+    "tests": 396,
+    "passed": 395,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T18:23:25.828190+00:00"
+}

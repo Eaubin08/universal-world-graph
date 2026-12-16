@@ -1,0 +1,39 @@
+{
+  "version": "0.52",
+  "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+  "status": {
+    "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+    "processed_total": 723,
+    "pending_total": 0,
+    "waves_completed": 2,
+    "total_relations_added": 0,
+    "queue_status": "COMPLETED",
+    "status": "BUSINESS_RESULT_COMPLETE"
+  },
+  "restart_reactivate": {
+    "queue_id": "uwg_v052_wave_queue_2fd8b4ef-4667-5a46-b14a-69ea5e8d55ee",
+    "reactivated": true,
+    "processed_total": 723,
+    "pending_total": 0,
+    "last_wave": 2,
+    "status": "BUSINESS_RESULT_COMPLETE"
+  },
+  "wave_history": [
+    {
+      "enriched": 500,
+      "new_relations": 0,
+      "processed": 500,
+      "timestamp": "2026-12-09T12:23:06.993270+00:00",
+      "wave_index": 1
+    },
+    {
+      "enriched": 223,
+      "new_relations": 0,
+      "processed": 223,
+      "timestamp": "2026-12-09T12:23:07.005715+00:00",
+      "wave_index": 2
+    }
+  ],
+  "processed_count": 723,
+  "pending_count": 0
+}

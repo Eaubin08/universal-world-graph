@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "kleiber_allometry": {
+    "b_1000kg_watts": 604.615,
+    "specific_rate_1kg_w_kg": 3.4,
+    "specific_rate_1000kg_w_kg": 0.6046,
+    "scale_regime_transition_note": "Vascular 3/4 scaling transitions to surface/diffusion limits at unicellular scale"
+  },
+  "cosmology_jeans_instability": {
+    "temperature_k": 100.0,
+    "density_kg_m3": 1e-18,
+    "jeans_length_m": 8.589030797544997e+16,
+    "jeans_length_ly": 9.078642
+  },
+  "repeated_p4_c4_nernst_reynolds_helmholtz": false,
+  "empirical_validation_claimed": false
+}

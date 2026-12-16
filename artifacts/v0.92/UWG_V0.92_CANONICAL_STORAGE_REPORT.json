@@ -1,0 +1,23 @@
+{
+  "version": "0.92",
+  "timestamp": "2026-12-14T13:50:23.226468+00:00",
+  "canonical_db_size_mb": 1732.09,
+  "status": "OK",
+  "canonical_nodes": 208281,
+  "canonical_relations": 196624,
+  "sqlite_integrity_check": "ok",
+  "synthetic_nodes_qualified": 298,
+  "synthetic_dependent_edges_qualified": 138,
+  "quarantine_second_memory_created": false,
+  "arbitrary_deletion_performed": false,
+  "canonical_runtime": "UNIFIED",
+  "legacy_production_path": "FORBIDDEN",
+  "test_database_isolation": "MANDATORY",
+  "kx108_authority_preserved": true,
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "fixed_contract_quota": "NONE",
+  "fixed_enrichment_quota": "NONE",
+  "fixed_derived_node_quota": "NONE",
+  "disk_free_gb": 108.184
+}

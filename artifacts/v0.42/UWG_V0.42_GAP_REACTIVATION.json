@@ -1,0 +1,42 @@
+{
+  "latest_resume_effective": true,
+  "missing_forms": [],
+  "network_acquisition_by_gap_resumer": false,
+  "note": "The local cursor advanced and new records were connected to the existing gap job; form presence does not establish semantic closure. The initial query remains unresolved.",
+  "scan_complete": false,
+  "scan_cursor": {
+    "after_rowid": 7200,
+    "page_size": 150,
+    "pages_seen": 26,
+    "resume_frontier": [],
+    "scan_complete": false
+  },
+  "semantic_question_resolved": false,
+  "status": "PARTIAL_RESULT",
+  "v041_final_retrieved_record_count": 17,
+  "v042_latest_resume_after": {
+    "cursor": {
+      "after_rowid": 7200,
+      "page_size": 150,
+      "pages_seen": 26,
+      "resume_frontier": [],
+      "scan_complete": false
+    },
+    "missing_forms": [],
+    "retrieved_record_count": 24
+  },
+  "v042_latest_resume_before": {
+    "cursor": {
+      "after_rowid": 4200,
+      "page_size": 150,
+      "pages_seen": 24,
+      "resume_frontier": [],
+      "scan_complete": false
+    },
+    "missing_forms": [],
+    "retrieved_record_count": 22
+  },
+  "v042_total_delta_vs_v041_final": 7,
+  "v042_total_job_retrieved_records": 24,
+  "version": "V0.42"
+}

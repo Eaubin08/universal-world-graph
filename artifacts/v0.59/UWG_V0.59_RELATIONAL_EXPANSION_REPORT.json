@@ -1,0 +1,27 @@
+{
+  "version": "0.59",
+  "cross_period_bridges": {
+    "evaluated": 0,
+    "bridges_built": 0,
+    "bridge_ids": []
+  },
+  "relation_expand": {
+    "inspected": 300,
+    "relations_created": 1,
+    "relation_ids": [
+      "db43aadd-3103-5d4b-89bc-bf1875137022"
+    ]
+  },
+  "higher_order": {
+    "meta_built": 1,
+    "meta_ids": [
+      "70fca053-2a1b-551a-bcd9-d1e3507b090d"
+    ],
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false
+  },
+  "conflicts_linked": {
+    "links_built": 30,
+    "auto_merged": false
+  }
+}

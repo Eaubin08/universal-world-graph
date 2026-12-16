@@ -1,0 +1,142 @@
+{
+  "version": "0.57",
+  "started_at": "2026-12-09T14:29:47.962514+00:00",
+  "steps": {
+    "sqlite_inventory": {
+      "total_files": 150,
+      "total_bytes": 69319672202
+    },
+    "initial_migrate": {
+      "migrated": true,
+      "source_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.53\\uwg_v053_candidate.sqlite3",
+      "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+      "nodes": 166512,
+      "relations": 125604
+    },
+    "batch_unify_all": {
+      "databases_examined": 68,
+      "databases_integrated": 68,
+      "total_nodes_recovered": 5649,
+      "total_edges_recovered": 16648,
+      "total_conflicts": 1532
+    },
+    "journals_reunify": {
+      "reunified_count": 7,
+      "already_present": 2,
+      "relations_reunified": 1,
+      "consumed_ids": [
+        "7fd316b8-4d4c-5070-a196-062ce961f11e",
+        "3947bdc9-96a7-5b3c-a604-1f14d40da851",
+        "7fd316b8-4d4c-5070-a196-062ce961f11e",
+        "3947bdc9-96a7-5b3c-a604-1f14d40da851",
+        "c469de98-e71e-5742-9001-098344a44f40",
+        "5ea2fce9-f60e-593a-b10e-fdc6a2bfc1c7",
+        "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+        "c0043ab1-dfc2-519a-9587-ecc0de479feb",
+        "77b3fc38-c466-5c37-9fc0-49712de35adf"
+      ]
+    },
+    "reunified_consume_verify": {
+      "verified_count": 9,
+      "missing_ids": [],
+      "consumable": true
+    },
+    "canonical_manifest": {
+      "written": true,
+      "manifest_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\manifest.json",
+      "nodes": 172168,
+      "relations": 142252
+    },
+    "tx_rollback_verify": {
+      "rollback_verified": true,
+      "canonical_intact": true
+    },
+    "independent_backup": {
+      "created": true,
+      "backup_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\backups\\worldgraph_v057_backup.sqlite3",
+      "size_bytes": 1700085760,
+      "integrity_ok": true
+    },
+    "backup_restore_verify": {
+      "restorable": true,
+      "nodes": 172168,
+      "relations": 142252,
+      "integrity": "ok"
+    },
+    "storage_cleanup": {
+      "files_audited": 69,
+      "strictly_redundant": 69,
+      "deleted_count": 69,
+      "kept_count": 0,
+      "recovered_bytes": 69320708096
+    },
+    "comb_exploit": {
+      "exploited_combinations": 23,
+      "exploited_generations": 3,
+      "canonical_enriched": true
+    },
+    "higher_order": {
+      "inspected_edges": 50,
+      "higher_order_built": 1,
+      "transitivity_assumed": false
+    },
+    "gen4_derived": {
+      "derived_id": "02cbf923-be6c-55be-91bc-ffaa6e6b2222",
+      "generation": 4,
+      "persisted": true
+    },
+    "repr_connect": {
+      "representations_found": 461,
+      "connections_built": 1
+    },
+    "four_forms_34trees": {
+      "trees_present": 34,
+      "four_forms_bridged": true
+    },
+    "queue_unify": {
+      "unified_queue_id": "7abde4be-88f5-5120-b75b-6a81ec3c2921",
+      "sources_merged": 6,
+      "status": "INITIALIZED"
+    },
+    "wave_step": {
+      "waves_completed": 3,
+      "new_knowledge": 1,
+      "new_compositions": 2
+    },
+    "post_cleanup_integrity": {
+      "integrity": "ok",
+      "nodes": 172170,
+      "relations": 142252,
+      "passed": true
+    },
+    "restart_verify": {
+      "reopened": true,
+      "probe_found": true,
+      "passed": true
+    },
+    "doctrine_verify": {
+      "all_present": true,
+      "files": {
+        "AGENTS.md": true,
+        "GEMINI.md": true,
+        "CLAUDE.md": true,
+        "README.md": true,
+        "docs/PERSISTENCE_DOCTRINE.md": true,
+        "data/canonical/manifest.json": true
+      }
+    },
+    "governance": {
+      "all_passed": true,
+      "checks": {
+        "single_canonical_registry": true,
+        "canonical_db_exists": true,
+        "independent_backup_exists": true,
+        "no_copy_guard_registered": true,
+        "kx108_authority_untouched": true,
+        "no_parallel_engine": true
+      },
+      "total_contracts": 2391
+    }
+  },
+  "finished_at": "2026-12-09T14:50:57.458292+00:00"
+}

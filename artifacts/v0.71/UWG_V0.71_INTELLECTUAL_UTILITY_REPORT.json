@@ -1,0 +1,13 @@
+{
+  "subgraph_size": 300,
+  "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+  "isolated_before": 0,
+  "isolated_after": 0,
+  "avg_rel_before": 1.0,
+  "avg_rel_after": 5.097,
+  "internal_edges": 440,
+  "outgoing_edges": 570,
+  "incoming_edges": 79,
+  "technical_edges_excluded": true,
+  "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+}

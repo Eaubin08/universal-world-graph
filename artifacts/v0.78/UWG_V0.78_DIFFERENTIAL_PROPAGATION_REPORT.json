@@ -1,0 +1,10 @@
+{
+  "status": "OK",
+  "full_rescan_by_default": false,
+  "execution_budget": 300,
+  "edges_propagated": 300,
+  "affected_nodes_count": 210,
+  "generations_propagated": 3,
+  "ouroboros_anti_self_justification": true,
+  "unnecessary_reruns_avoided": true
+}

@@ -1,0 +1,41 @@
+{
+  "status": "OK",
+  "total_registered_contracts": 2965,
+  "versions_represented": 66,
+  "executed_cross_version_chains": 2,
+  "chains": [
+    {
+      "chain": [
+        "exploitability.universal_query.exec_v074",
+        "retrieval.native_structural.query_v075",
+        "combinatorial.four_forms.construct_v076"
+      ],
+      "v074_keys": [
+        "brody_reconstructed",
+        "compatible_methods",
+        "knowledge_items",
+        "query_dimension",
+        "representations",
+        "retrieved_count"
+      ],
+      "v075_keys": [
+        "ambiguities_detected",
+        "contradictions_detected",
+        "hardcoded_uuid_map_used",
+        "items",
+        "missing_knowledge",
+        "retrieved_count"
+      ],
+      "v076_constructions": 4
+    },
+    {
+      "chain": [
+        "interoperability.multi_family_exec.v078",
+        "derived.recursive_networks.exec_v079"
+      ],
+      "v078_pipelines": 2,
+      "v079_generations": 4
+    }
+  ],
+  "brody_rebuilt": false
+}

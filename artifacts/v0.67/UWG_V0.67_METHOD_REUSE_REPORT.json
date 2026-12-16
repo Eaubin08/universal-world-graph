@@ -1,0 +1,44 @@
+{
+  "cross_version_mobilize": {
+    "executed_steps": 3,
+    "all_succeeded": true,
+    "versions_used": [
+      "0.64",
+      "0.67",
+      "0.67"
+    ],
+    "brody_reconstructed": false
+  },
+  "historical_methods": {
+    "executed_count": 20,
+    "methods_executed": [
+      "Reciprocity",
+      "Exponential_Balance",
+      "Fractal_Inference",
+      "Mirror",
+      "Automorphism",
+      "Invariants",
+      "Residuals",
+      "AVDR",
+      "Continuum",
+      "Anti_Ouroboros"
+    ],
+    "formalisms_invented": false,
+    "external_engines_rebuilt": false
+  },
+  "restart_reuse": {
+    "verified_count": 4,
+    "missing_ids": [],
+    "all_readable": true
+  },
+  "circulation": {
+    "executed_directions": [
+      "world_to_path",
+      "path_to_method",
+      "method_to_concept",
+      "concept_to_world"
+    ],
+    "open_passages": 8,
+    "single_sequence_enforced": false
+  }
+}

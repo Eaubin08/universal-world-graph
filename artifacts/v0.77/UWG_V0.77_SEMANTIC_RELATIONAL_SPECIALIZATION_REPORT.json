@@ -1,0 +1,129 @@
+{
+  "status": "OK",
+  "bridges_inspected": 1568,
+  "specialized_relations_created": 1568,
+  "kept_generic_count": 0,
+  "by_predicate": {
+    "CONCEPTUALLY_COMPLEMENTS": 815,
+    "PHYSICALLY_GOVERNS": 446,
+    "REPRESENTATION_MAPS": 5,
+    "MATHEMATICALLY_MODELS": 250,
+    "METHOD_APPLIES_TO": 49,
+    "BIOLOGICALLY_MEDIATES": 1,
+    "STRUCTURALLY_RELATES": 1,
+    "TEMPORALLY_ANCHORS": 1
+  },
+  "generic_historical_relations_preserved": true,
+  "named_examples": [
+    {
+      "subject": "Continuum — protocole de succession d’états",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "forward exploration of Lasius niger ant taxonomy",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::biology",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'biology' connecting path and path"
+    },
+    {
+      "subject": "evidence:aca19abc-f37",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    },
+    {
+      "subject": "evidence:724ed81a-5e7",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    },
+    {
+      "subject": "evidence:a245e869-4fa",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    },
+    {
+      "subject": "Science",
+      "predicate": "PHYSICALLY_GOVERNS",
+      "object": "upscale exploration of water phase diagram temperature pressure physics",
+      "meaning": "physical_law_grounding",
+      "conditions": [
+        "domain_validity::physics",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared physical/mathematical law or state variable (domain=physics, roles=concept->path)"
+    },
+    {
+      "subject": "Hengyang",
+      "predicate": "PHYSICALLY_GOVERNS",
+      "object": "upscale exploration of water phase diagram temperature pressure physics",
+      "meaning": "physical_law_grounding",
+      "conditions": [
+        "domain_validity::physics",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared physical/mathematical law or state variable (domain=physics, roles=concept->path)"
+    },
+    {
+      "subject": "alternate_representation exploration of Lasius niger ant taxonomy species",
+      "predicate": "REPRESENTATION_MAPS",
+      "object": "forward exploration of Lasius niger ant taxonomy",
+      "meaning": "symbolic_representation_mapping",
+      "conditions": [
+        "domain_validity::biology",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared symbolic or representational encoding (domain=biology, roles=representation->path)"
+    },
+    {
+      "subject": "evidence:3b29a5f4-a46",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    },
+    {
+      "subject": "evidence:e43f7a22-6a1",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    },
+    {
+      "subject": "evidence:6fda3436-00d",
+      "predicate": "CONCEPTUALLY_COMPLEMENTS",
+      "object": "evidence:c8f83bb5-002",
+      "meaning": "Complementary conceptual relation within shared intellectual domain",
+      "conditions": [
+        "domain_validity::evidence",
+        "epistemic_provenance_preserved"
+      ],
+      "justification": "Shared domain 'evidence' connecting concept and concept"
+    }
+  ]
+}

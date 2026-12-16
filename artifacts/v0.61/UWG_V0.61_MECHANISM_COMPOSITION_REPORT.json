@@ -1,0 +1,66 @@
+{
+  "version": "0.61",
+  "mechanisms": [
+    {
+      "mechanism_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "inputs": [
+        "pressure_gradient"
+      ],
+      "outputs": [
+        "vorticity_transport"
+      ],
+      "variables": [],
+      "laws": [
+        "navier_stokes"
+      ],
+      "conditions": [],
+      "limits": [
+        "stated_regime_only"
+      ]
+    },
+    {
+      "mechanism_id": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+      "inputs": [
+        "vorticity_transport"
+      ],
+      "outputs": [
+        "energy_dissipation"
+      ],
+      "variables": [],
+      "laws": [
+        "kolmogorov_cascade"
+      ],
+      "conditions": [],
+      "limits": [
+        "stated_regime_only"
+      ]
+    }
+  ],
+  "mechanism_composition": {
+    "composed_count": 1,
+    "compositions": [
+      {
+        "from": "0008f97b-d745-5388-852e-106d72de0554",
+        "to": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+        "shared_interface": [
+          "vorticity_transport"
+        ],
+        "type": "output_to_input_chain"
+      }
+    ],
+    "antagonistic_pairs": [],
+    "causality_from_succession_rejected": true
+  },
+  "interdependent_phenomena": {
+    "phenomena_inspected": 8,
+    "connections_built": 5,
+    "connection_ids": [
+      "56d9628b-c960-5a8f-bca7-8017eaa2ed7d",
+      "8b4c0e91-a891-5d24-afa5-ae2964c9ba80",
+      "d8595618-db90-5273-92d8-ef91be1fd864",
+      "df2b9395-67bf-5122-86aa-d306a22b7def",
+      "ef2361a0-4d37-5f2b-87b5-8138c092b4b4"
+    ],
+    "brody_reconstructed": false
+  }
+}

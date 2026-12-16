@@ -1,0 +1,32 @@
+{
+  "KX108_authority": "UNCHANGED",
+  "Obsidia_engines_reconstructed": false,
+  "Obsidia_status": "parallel evolution; no cross-repository writes",
+  "candidate_persistence": {
+    "active_matches_final_logically": true,
+    "baseline_copy_method": "sqlite3.Connection.backup online snapshot",
+    "final_copy_method": "SQLite online backup via coherent_backup_new",
+    "final_integrity": "ok"
+  },
+  "external_engine_startup_required": false,
+  "graph": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_candidate.sqlite3",
+  "python_cli_http_runtime_split": false,
+  "runtime": "single canonical RuntimeEngine and CapabilityRegistry",
+  "scientific_dependencies": {
+    "LLM_required": false,
+    "Pint": "used for coefficient unit dimensionality checks",
+    "SymPy": "not needed for the closed-form Shomate evaluation in this pass",
+    "cloud_service": "none"
+  },
+  "shared_candidate_graph": true,
+  "source_acquisition": {
+    "credentials_used": false,
+    "host_used": "webbook.nist.gov",
+    "library": "worldgraph.acquisition.acquire",
+    "permission": "explicit exact-host SourceRegistry",
+    "raw_source_persisted": false,
+    "read_only": true,
+    "selected_fields_and_source_attribution_persisted": true
+  },
+  "version": "V0.42"
+}

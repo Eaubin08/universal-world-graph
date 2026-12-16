@@ -1,0 +1,18 @@
+{
+  "version": "0.62",
+  "mechanism_exec": {
+    "executed": true,
+    "chain_id": "a5027dcd-2b8d-5dd8-888d-fb42d0a29bf9",
+    "shared_interface": [
+      "reynolds_regime_param"
+    ],
+    "units_compatible": true,
+    "causality_from_correlation_rejected": true
+  },
+  "phenomenon_operational": {
+    "inspected": 60,
+    "descriptive_only": 60,
+    "operational_model": 0,
+    "brody_reconstructed": false
+  }
+}

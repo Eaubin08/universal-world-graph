@@ -1,0 +1,24 @@
+{
+  "succeeded": {
+    "transfer_succeeded": true,
+    "epistemic_level": "formal_equivalence_under_conditions",
+    "conserved_invariants": [
+      "conservation_law_flux_divergence"
+    ],
+    "irreducible_differences": [
+      "acoustic_waves_vs_electromagnetic_waves_substratum"
+    ],
+    "failure_condition": null,
+    "analogy_is_proof": false
+  },
+  "rejected": {
+    "transfer_succeeded": false,
+    "epistemic_level": "incompatible_regime_blocked",
+    "conserved_invariants": [],
+    "irreducible_differences": [
+      "ideal_gas_vs_incompressible_fluid_substratum"
+    ],
+    "failure_condition": "constitutive_regime_incompatible",
+    "analogy_is_proof": false
+  }
+}

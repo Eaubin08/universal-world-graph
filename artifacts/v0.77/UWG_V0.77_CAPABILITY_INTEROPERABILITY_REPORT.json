@@ -1,0 +1,300 @@
+{
+  "compatibility_index": {
+    "status": "OK",
+    "registered_contracts_observed": 2929,
+    "versions_observed": 63,
+    "indexed_sample_count": 200,
+    "compatible_pairs_count": 44,
+    "compatible_pairs": [
+      {
+        "source_contract": "native_memory.record",
+        "source_version": "0.10",
+        "target_contract": "memory.cross_retrieve",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "typed"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.record",
+        "source_version": "0.10",
+        "target_contract": "memory.retrieve",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "representations"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.record",
+        "source_version": "0.10",
+        "target_contract": "memory.synthesize",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "memory",
+          "representations"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.list",
+        "source_version": "0.10",
+        "target_contract": "memory.cross_retrieve",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "records",
+          "typed"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.project",
+        "source_version": "0.10",
+        "target_contract": "memory.cross_retrieve",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "shared"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.project",
+        "source_version": "0.10",
+        "target_contract": "memory.retrieve",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "shared"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.neighbors",
+        "source_version": "0.10",
+        "target_contract": "memory.pointcloud_query",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "declared",
+          "geometric",
+          "space"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_points",
+        "source_version": "0.10",
+        "target_contract": "memory.cross_reason",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "compare",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_fractal",
+        "source_version": "0.10",
+        "target_contract": "memory.cross_reason",
+        "target_version": "0.11",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "compare",
+          "explicit",
+          "shared",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.project",
+        "source_version": "0.10",
+        "target_contract": "dynamic_exploration.perspective",
+        "target_version": "0.12",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "create",
+          "projection"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_fractal",
+        "source_version": "0.10",
+        "target_contract": "dynamic_exploration.perspective",
+        "target_version": "0.12",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "explicit",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.record",
+        "source_version": "0.10",
+        "target_contract": "acquisition.interpret",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "typed"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.list",
+        "source_version": "0.10",
+        "target_contract": "acquisition.interpret",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "records",
+          "typed"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.project",
+        "source_version": "0.10",
+        "target_contract": "acquisition.interpret",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "shared"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_points",
+        "source_version": "0.10",
+        "target_contract": "epistemic.assess_independence",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "record",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_points",
+        "source_version": "0.10",
+        "target_contract": "epistemic.corroborate",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "compare",
+          "promotion",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_fractal",
+        "source_version": "0.10",
+        "target_contract": "acquisition.interpret",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "shared",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_fractal",
+        "source_version": "0.10",
+        "target_contract": "epistemic.corroborate",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "compare",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.compare_fractal",
+        "source_version": "0.10",
+        "target_contract": "anti_ouroboros.semantic_repetition",
+        "target_version": "0.13",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "equivalence",
+          "without"
+        ],
+        "compatibility_basis": "semantic_domain"
+      },
+      {
+        "source_contract": "native_memory.project",
+        "source_version": "0.10",
+        "target_contract": "summary.retrieve",
+        "target_version": "0.14",
+        "shared_io_keys": [],
+        "shared_semantic_tokens": [
+          "graph",
+          "shared"
+        ],
+        "compatibility_basis": "semantic_domain"
+      }
+    ],
+    "executed_cross_version_chains": [],
+    "brody_rebuilt": false,
+    "timestamp": "2026-12-10T11:03:08.326399+00:00"
+  },
+  "executed_cross_version_pipelines": {
+    "status": "OK",
+    "executed_pipelines_count": 2,
+    "executed_pipelines": [
+      {
+        "pipeline_name": "v075_audit_retrieval_to_v076_coupled_15d_convergence",
+        "operators": [
+          "capability.lifecycle_audit.exec_v075",
+          "retrieval.native_structural.query_v075",
+          "science.multidisciplinary_coupled.exec_v076",
+          "transform.multidimensional_15d.project_v076"
+        ],
+        "inputs_summary": {
+          "sample_limit": 20,
+          "query": "acoustic"
+        },
+        "outputs_summary": {
+          "coupled_frequency_hz": 152.183031,
+          "15d_observed_count": 4
+        },
+        "intellectual_result": "V0.75 capability audit and structural retrieval converged with V0.76 coupled physics into a 15D projection"
+      },
+      {
+        "pipeline_name": "four_forms_to_representations_and_propagation",
+        "operators": [
+          "combinatorial.four_forms.construct_v076",
+          "representation.15_converge.exec_v076",
+          "propagation.differential_subgraph.exec_v076"
+        ],
+        "inputs_summary": {
+          "limit_per_form": 10
+        },
+        "outputs_summary": {
+          "combinatorial_constructions": 4,
+          "active_representations": 5,
+          "affected_nodes": 52
+        },
+        "intellectual_result": "Four-form combinatorial objects mapped onto 5 active representations and propagated differentially"
+      }
+    ],
+    "brody_rebuilt": false
+  }
+}

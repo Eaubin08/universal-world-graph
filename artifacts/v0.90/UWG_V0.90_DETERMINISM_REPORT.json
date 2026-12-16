@@ -1,0 +1,8 @@
+{
+  "version": "0.90",
+  "timestamp": "2026-12-11T13:58:14.197296+00:00",
+  "defect_fixed": "test_v04_method_transfer_retains_conditions_and_incompatibility",
+  "root_cause": "worldgraph/capabilities.py:transverse() used ORDER BY updated_at DESC LIMIT 2000 without rowid tie-break and without chronological reversal, causing later-inserted incompatible methods with newer timestamps to precede earlier methods.",
+  "fix": "ORDER BY updated_at DESC, rowid DESC LIMIT 2000 followed by reversed(rows) to deterministically preserve insertion order within the 2000-node recency window.",
+  "verified_across_clock_ticks": true
+}

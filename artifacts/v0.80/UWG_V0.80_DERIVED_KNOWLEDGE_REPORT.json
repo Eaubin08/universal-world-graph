@@ -1,0 +1,54 @@
+{
+  "status": "OK",
+  "historical_derived_nodes_reused": 8,
+  "reused_ids": [
+    "v078-derived-law-model-synthesis",
+    "v078-derived-network-of-networks",
+    "v078-derived-bio-obsidia-transfer",
+    "v079-derived-law-model-convergence",
+    "v079-derived-method-concept-extension",
+    "v079-derived-physical-concept-synthesis",
+    "v079-derived-higher-order-network-law",
+    "v079-reused-meta-synthesis"
+  ],
+  "new_derived_nodes_created": 2,
+  "historical_derived_edges_created": 6,
+  "derived_details": [
+    {
+      "node_id": "v080-derived-integral-convergence",
+      "label": "Integral Multi-Version Knowledge Convergence V0.80",
+      "intellectual_content": "Integrates V0.78 network-of-networks and V0.79 recursive derived meta-synthesis with early canonical concepts.",
+      "premises": [
+        "v078-derived-law-model-synthesis",
+        "v078-derived-network-of-networks",
+        "v078-derived-bio-obsidia-transfer",
+        "v079-derived-law-model-convergence"
+      ],
+      "conditions": [
+        "non_circular_provenance",
+        "explicit_validity_bounds"
+      ],
+      "limits": [
+        "not_a_substitute_for_domain_proof"
+      ]
+    },
+    {
+      "node_id": "v080-derived-thermo-hydraulic-law",
+      "label": "Thermo-Hydraulic Energy & Entropy Balance Synthesis V0.80",
+      "intellectual_content": "Couples Gibbs free-energy sensitivity with Darcy-Weisbach hydraulic head-loss energy dissipation per unit volume.",
+      "premises": [
+        "v078-derived-law-model-synthesis",
+        "v078-derived-network-of-networks",
+        "v078-derived-bio-obsidia-transfer",
+        "v079-derived-law-model-convergence"
+      ],
+      "conditions": [
+        "steady_incompressible_flow",
+        "isothermal_reference_state"
+      ],
+      "limits": [
+        "empirical_validation_not_claimed"
+      ]
+    }
+  ]
+}

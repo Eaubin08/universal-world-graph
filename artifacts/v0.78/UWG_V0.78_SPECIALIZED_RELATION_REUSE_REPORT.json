@@ -1,0 +1,128 @@
+{
+  "status": "OK",
+  "specialized_edges_analyzed": 1568,
+  "multi_premise_compositions_executed": 235,
+  "multi_angle_co_relations_created": 60,
+  "detailed_examples": [
+    {
+      "composition_id": "b51f6a1f-ad22-5143-bdb5-ea75a44c26b9",
+      "premises": [
+        "002fe04b-71f0-59ba-b8a7-d1c8740a8215",
+        "034be47a-aebf-555c-96ce-0a140a5c1550"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "a0e4713a-f866-56d6-8571-216308913dbd",
+      "premises": [
+        "0039f014-4e6a-5d22-90e3-8ad5d2690eac",
+        "04a781e0-6ae3-5afc-b9db-97a53f99bc69"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "5a046c2a-0bb8-5015-87ed-c9d2c34c3e99",
+      "premises": [
+        "0044ef0f-0d58-56f6-9f3c-d00041d766b7",
+        "07628e10-c8c8-5fcb-b30f-96c2f69c4cfd"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "4d3684bb-091f-5e6f-af59-c53c50e56657",
+      "premises": [
+        "0047c970-ba2b-5c12-8c20-9ab872081f46",
+        "07850b11-675d-57f6-962b-99b09d6d5d70"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "66204565-ba77-594e-a6ef-6756fd205b44",
+      "premises": [
+        "00bddd3a-ffc9-5054-a5e5-812317b31477",
+        "07d684dd-497a-57a2-9863-fa5b14dec333"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "e8cd0284-2a47-5f5e-9258-1889a239ae6c",
+      "premises": [
+        "00ebc772-f702-5caa-9577-c0d207b52ae5",
+        "095a976b-0a98-50ea-b6ff-7b735026498d"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "87752fce-83cd-51b7-b160-ed50f1388901",
+      "premises": [
+        "018aaae1-9f67-5824-96ac-4c8a627efced",
+        "0991b096-11c0-5e01-bb6a-2c4be3e1a1bb"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    },
+    {
+      "composition_id": "b3e84b14-7837-5316-a041-028ad92c2b0d",
+      "premises": [
+        "018b0711-36ce-54f4-9c07-c6d43902cf26",
+        "09cef70d-4e8f-5857-a81f-69878e7700a7"
+      ],
+      "relations_exploited": [
+        "PHYSICALLY_GOVERNS",
+        "MATHEMATICALLY_MODELS"
+      ],
+      "composition_rule": "physical_law_and_math_model_alignment",
+      "output_predicate": "LAW_MODEL_ALIGNMENT",
+      "domain": "physics",
+      "status": "established_composition"
+    }
+  ]
+}

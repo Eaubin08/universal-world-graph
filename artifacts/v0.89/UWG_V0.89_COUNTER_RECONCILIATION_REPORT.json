@@ -1,0 +1,36 @@
+{
+  "version": "0.89",
+  "timestamp": "2026-12-11T13:22:52.594061+00:00",
+  "v087_to_v088_reconciliation": {
+    "v087_final": {
+      "nodes": 207951,
+      "relations": 176341
+    },
+    "v088_final": {
+      "nodes": 208262,
+      "relations": 176560
+    },
+    "total_delta": {
+      "nodes": 311,
+      "relations": 219
+    },
+    "v088_campaign_declared": {
+      "nodes": 3,
+      "relations": 209
+    },
+    "pre_campaign_gap_explained": {
+      "nodes": 308,
+      "relations": 10,
+      "cause": "Pre-fix pytest CLI runs at 2026-12-11 12:55 UTC before resolve_cli_db_path() isolation fix in V0.88",
+      "observed_12_55_nodes": 154
+    }
+  },
+  "v088_to_v089_delta": {
+    "before_nodes": 208262,
+    "after_nodes": 208267,
+    "delta_nodes": 5,
+    "before_edges": 176560,
+    "after_edges": 176720,
+    "delta_edges": 160
+  }
+}

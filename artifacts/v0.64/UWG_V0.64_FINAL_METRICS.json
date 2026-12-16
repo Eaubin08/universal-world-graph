@@ -1,0 +1,123 @@
+{
+  "version": "0.64",
+  "generated_at": "2026-12-09T18:31:26.098219+00:00",
+  "total_contracts": 2645,
+  "canonical_nodes": 172415,
+  "canonical_relations": 142459,
+  "metrics": {
+    "intellectual_objects_activated": 658,
+    "cumulative_distinct_ids_covered": 20000,
+    "technical_objects_filtered": 8890,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions_executed": 1,
+    "scientific_chains_built": 6,
+    "scientific_chains_executed": 6,
+    "transformation_networks_built": 1,
+    "transformation_networks_executed": 1,
+    "bifurcations_explored": 4,
+    "convergences_obtained": 1,
+    "historical_results_reused": 6,
+    "inverse_transformations_executed": 3,
+    "validity_conditions_propagated": 3,
+    "knowledge_deepened": 4,
+    "mechanisms_composed": 2,
+    "relations_created": 2,
+    "meta_relations_built": 1,
+    "methods_executed": 16,
+    "invariants_verified": 2,
+    "derived_knowledge_created": 6,
+    "representations_connected": 6,
+    "useful_reactivations": 4,
+    "new_business_responsibilities": 28,
+    "historical_operators_deepened": 6,
+    "canonical_patrimony_growth_nodes": 12,
+    "disk_free_gb": 114.567
+  },
+  "named_examples": [
+    {
+      "name": "Fluid_Network_V061_V062_V063_to_V064",
+      "source_ids": [
+        "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+        "efbc6b3e-de31-56fb-923e-f118d1e55144",
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+      ],
+      "derived_id": "d8df52c4-cf47-59f6-a587-4bab34bbb3f4",
+      "data_origin": "real_canonical_persisted_results",
+      "flow_rate_m3_s": 0.00294524,
+      "power_loss_W_m": 1.265887,
+      "sensitivity_dP_dU_ratio": 2.75,
+      "limits": [
+        "inherits_blasius_smooth_pipe_4000_to_1e5_bounds",
+        "analytic_derivation_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Thermo_Radiation_Network_V063_to_V064",
+      "source_ids": [
+        "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+        "46019427-e97d-5473-b003-5c6205257502"
+      ],
+      "derived_id": "7323d96a-0bb9-5636-9422-ca5255c95cb1",
+      "data_origin": "real_canonical_results_plus_chosen_scenario_params(heat_input_J=2000,area_m2=1.5)",
+      "work_output_J": 1250.0,
+      "heat_rejected_J": 750.0,
+      "radiative_power_W": 94801049.6022,
+      "limits": [
+        "carnot_is_reversible_upper_bound_only",
+        "radiative_power_assumes_uniform_isothermal_surface"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Number_Theory_Exact_vs_Asymptotic_V063_to_V064",
+      "source_ids": [
+        "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e"
+      ],
+      "derived_id": "5876e601-03d1-55b7-9edb-e6f83a2977cb",
+      "data_origin": "real_canonical_persisted_result(x=1000000)",
+      "exact_pi_x": 78498,
+      "asymptotic_x_ln_x": 72382.413651,
+      "residual_exact_minus_asym": 6115.586349,
+      "relative_error": 0.077908,
+      "limits": [
+        "exact_sieve_tractable_only_for_bounded_x",
+        "does_not_resolve_riemann_hypothesis"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Multidisciplinary_EM_Optics_V064",
+      "derived_ids": [
+        "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+        "cb891277-b294-5323-9315-6970a3f54e9c",
+        "20a35968-13eb-5f41-8ff1-82878989bf2f"
+      ],
+      "data_origin": "chosen_physical_parameters",
+      "snell_theta2_deg": 22.030109,
+      "ohm_power_W": 75.0,
+      "beer_transmittance": 0.501187,
+      "empirical_validation_claimed": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v064_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2645
+  },
+  "pytest": {
+    "tests": 400,
+    "passed": 399,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T18:39:06.479102+00:00"
+}

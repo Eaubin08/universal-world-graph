@@ -1,0 +1,100 @@
+{
+  "status": "OK",
+  "fixed_enrichment_quota": "NONE",
+  "v080_enriched_nodes_reused": 200,
+  "enriched_premise_bridges_created": 100,
+  "enriched_directly_v081": 4000,
+  "next_offset": 16100,
+  "samples": [
+    {
+      "node_id": "a5b8c15e-e52c-59e9-8468-e46b9a4bde8a",
+      "label": "Pressure Drops\nYou",
+      "before": {
+        "kind": "entity",
+        "label": "Pressure Drops\nYou",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    },
+    {
+      "node_id": "aaeaabfb-bbcf-55a7-99dd-06f5d61398b1",
+      "label": "Thus",
+      "before": {
+        "kind": "entity",
+        "label": "Thus",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    },
+    {
+      "node_id": "9bc33254-43e2-5fdf-9914-d5e0d211615c",
+      "label": "Additionally",
+      "before": {
+        "kind": "entity",
+        "label": "Additionally",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    },
+    {
+      "node_id": "434d5fb0-fa16-5fc6-91c8-aefbbc77fa22",
+      "label": "Plaque",
+      "before": {
+        "kind": "entity",
+        "label": "Plaque",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    },
+    {
+      "node_id": "6b7778bb-c6c6-5b6c-96c8-1ac6542c002c",
+      "label": "Pressure",
+      "before": {
+        "kind": "entity",
+        "label": "Pressure",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    },
+    {
+      "node_id": "77b461d8-070e-5dcc-ad2c-8864b4ae3b20",
+      "label": "Only",
+      "before": {
+        "kind": "entity",
+        "label": "Only",
+        "property_count": 9
+      },
+      "intellectual_gain": {
+        "domain": "physics",
+        "semantic_role": "concept",
+        "structural_expansion_ready": true,
+        "revision": "0.81"
+      }
+    }
+  ]
+}

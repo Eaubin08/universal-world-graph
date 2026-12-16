@@ -1,0 +1,35 @@
+{
+  "named_examples": [
+    {
+      "name": "Hohmann_Full_Transfer_And_Oscillator_Invariant_V072",
+      "upstream_ids": [
+        "848b07ff-a18e-5f54-b1fb-11b263646e86",
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602"
+      ],
+      "derived_ids": [
+        "2a0f5111-b7b7-5f11-a350-e5c093c6a46d"
+      ],
+      "hohmann_dv2_m_s": 2650.0221,
+      "hohmann_total_dv_m_s": 5596.1218,
+      "hohmann_transfer_days": 258.9112,
+      "oscillator_tau_df_invariant": 0.31830989,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Problem_Driven_Exploitability_Query_V072",
+      "problem_query": "Compute Earth-Mars Hohmann transfer delta-v and transfer duration",
+      "pertinent_nodes_count": 2,
+      "applicable_laws": [
+        "kepler_third_law",
+        "vis_viva_hohmann_transfer",
+        "damped_harmonic_quality_factor"
+      ],
+      "compatible_methods": [
+        "Invariants",
+        "Dimensional_Analysis",
+        "Adaptive_Quadrature"
+      ],
+      "second_brody_built": false
+    }
+  ]
+}

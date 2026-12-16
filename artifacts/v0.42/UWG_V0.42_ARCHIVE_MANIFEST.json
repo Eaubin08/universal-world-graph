@@ -1,0 +1,32 @@
+{
+  "archive": "C:\\Users\\User\\Desktop\\universal-world-graph\\UWG_V0.42_REPORTS_METRICS.zip",
+  "bytes": 4635959,
+  "candidate_database_included": false,
+  "crc_test": "PASS",
+  "members": [
+    "UWG_FUNCTIONAL_EXPANSION_QUEUE_V0.42.json",
+    "UWG_V0.42_CAPABILITY_REGISTRY.json",
+    "UWG_V0.42_CORRESPONDENCE_QUALIFICATION.json",
+    "UWG_V0.42_DEPENDENCIES_AND_INTERFACES.json",
+    "UWG_V0.42_EXECUTION_RECEIPTS.json",
+    "UWG_V0.42_FINAL_METRICS.json",
+    "UWG_V0.42_FUNCTIONAL_DELTA.json",
+    "UWG_V0.42_GAP_REACTIVATION.json",
+    "UWG_V0.42_IMPLEMENTATION_REPORT.md",
+    "UWG_V0.42_NEXT_BUILD.md",
+    "UWG_V0.42_REGRESSION_SUMMARY.json",
+    "UWG_V0.42_SCIENTIFIC_EXECUTION.json",
+    "UWG_V0.42_WORLD_KNOWLEDGE_AND_VERTICALS.json",
+    "pytest-final.xml",
+    "uwg_v042_candidate.sqlite3.incoming-shm",
+    "uwg_v042_candidate.sqlite3.incoming-wal",
+    "uwg_v042_candidate.sqlite3.manifest.json",
+    "uwg_v042_final_checkpoint.sqlite3-shm",
+    "uwg_v042_final_checkpoint.sqlite3-wal",
+    "uwg_v042_final_checkpoint.sqlite3.incoming-shm",
+    "uwg_v042_final_checkpoint.sqlite3.incoming-wal",
+    "uwg_v042_final_checkpoint.sqlite3.manifest.json"
+  ],
+  "sha256": "2e889a31066998d5d6562aebe0ba9e26dd67b7e9f97959f4692eb4eb64d78e18",
+  "version": "V0.42"
+}

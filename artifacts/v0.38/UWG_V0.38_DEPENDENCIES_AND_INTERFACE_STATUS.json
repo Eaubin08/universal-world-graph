@@ -1,0 +1,11 @@
+{
+  "external_services": "none required for core V0.38 operations",
+  "kx108_authority": "UNCHANGED",
+  "network_acquisition": "never implicit; acquisition resume is bounded to explicitly authorized locally staged records",
+  "obsidia_engines": "parallel and not reconstructed or required to initialize UWG",
+  "pint": "local unit library reused",
+  "public_repository": "no secrets or private source bodies added",
+  "python": ".venv",
+  "runtime": "single canonical registry and shared candidate graph",
+  "sympy": "local optional scientific dependency reused"
+}

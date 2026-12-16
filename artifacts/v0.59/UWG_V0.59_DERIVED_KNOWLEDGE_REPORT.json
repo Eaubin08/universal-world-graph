@@ -1,0 +1,62 @@
+{
+  "version": "0.59",
+  "prior_derived_reused": {
+    "reused_count": 30,
+    "derived_ids": [
+      "c52ff151-dc69-543f-a257-2a9d1845c5d4",
+      "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+      "v0.16_semantic_learning::c52ff151-dc69-543f-a257-2a9d1845c5d4",
+      "7edcd69c-b2a5-554d-9263-cb425820e861",
+      "0b733be4-12c5-565f-b5fb-b6d5d05b68bd",
+      "2f956110-3459-4876-b838-0285ec509114",
+      "513108b0-cce9-44f8-8f02-692f9d0d3f43",
+      "34706153-48a9-4831-b3cc-accefc942b7b",
+      "c0fa2e90-6842-599e-837d-7b503c7a875e",
+      "c8f9ad4b-3c57-45fb-a606-c8684ca4b6f8",
+      "c03469eb-16b1-498c-a948-1dde39a349d1",
+      "2db39de9-edc9-470d-a397-84cecbb95ee5",
+      "9fa0bbce-55a2-40ca-b794-788a69a59411",
+      "17098d89-95fc-503b-bc76-c19e098377d1",
+      "341f67cf-fecc-43eb-a5a1-9caef0d12d44",
+      "45d9be78-6ea5-53ee-8d3f-c557fea7220c",
+      "9e18e385-4c87-51b6-a217-3132023a871d",
+      "06c168ef-94a4-56c1-8c29-c0f4cf534c7e",
+      "b1bb7d94-5a2d-5647-90cb-bbdebdc58970",
+      "506fffec-7ee6-591d-bfd8-ed42efa1cb04",
+      "35649a8e-4882-5462-87fe-01b06c188231",
+      "761b4d37-8c7d-5458-b1ae-7d6f8b052b72",
+      "a9b42a69-8b48-523c-9769-10802778c0d4",
+      "602732c4-5979-5364-92bd-5e289f6d6bc2",
+      "b9b2dde5-85f0-5524-8dc6-6d4c3bf47dfd",
+      "60734438-6240-5d2b-ab29-5536c8920cc2",
+      "83f36be5-6d41-52f5-9862-35f2b00abf96",
+      "38bf1a4d-0970-57c0-8262-97f2399b8510",
+      "1fea3490-5abb-5861-8ce3-50f1aaf70a24",
+      "7e713629-46a7-5294-ac39-ce3dd1690608"
+    ]
+  },
+  "derived_multi_inputs": {
+    "derived_id": "4edcd9c4-0287-532f-b524-ea3255c91e9d",
+    "executed": true,
+    "premise_chain": [
+      "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+      "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+      "c52ff151-dc69-543f-a257-2a9d1845c5d4",
+      "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+      "invariants",
+      "residuals"
+    ],
+    "result_payload": {
+      "operation": "v059_fractal_multi_synthesis",
+      "input_types": [
+        "concepts",
+        "derived",
+        "methods"
+      ],
+      "conditions": [
+        "canonical_continuity"
+      ]
+    },
+    "persisted": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": "0.90",
+  "timestamp": "2026-12-11T13:58:14.197296+00:00",
+  "before": {
+    "nodes": 208267,
+    "relations": 176720
+  },
+  "after": {
+    "nodes": 208271,
+    "relations": 184798
+  },
+  "delta": {
+    "nodes": 4,
+    "relations": 8078
+  },
+  "activation": {
+    "status": "OK",
+    "scanned_objects": 98926,
+    "classified_intellectual_objects": 8049,
+    "excluded_synthetic_test_rows": 30,
+    "prior_distinct_activated": 140,
+    "newly_activated_v090": 8000,
+    "cumulative_distinct_activated": 8140,
+    "responsibility_breakdown": {
+      "method": 339,
+      "path": 2619,
+      "knowledge": 995,
+      "concept": 4047
+    },
+    "edges_persisted": 8000
+  },
+  "relation_composition": {
+    "status": "OK",
+    "source_bridges_examined": 130,
+    "relation_compositions_created": 65,
+    "higher_order_relations_created": 5,
+    "universal_transitivity_assumed": false,
+    "reciprocity_equals_symmetry": false,
+    "blind_cartesian_product": false
+  },
+  "elementary_mobilization": {
+    "status": "OK",
+    "total_registered_contracts": 3055,
+    "pre_v075_capabilities": 2796,
+    "v075_plus_capabilities": 259,
+    "functional_domains_covered": 191,
+    "distinct_historical_capabilities_executed": 2,
+    "executed_operators": [
+      "exploration.transversal",
+      "science.novel_compositions_v089.exec_v089"
+    ],
+    "pipeline_outputs": {
+      "exploration.transversal": {
+        "keys": [
+          "candidate_count",
+          "comparisons",
+          "limitations",
+          "refused_count",
+          "status",
+          "truncated"
+        ],
+        "status": "contextual_candidate_comparisons"
+      },
+      "science.novel_compositions_v089.exec_v089": {
+        "keys": [
+          "derived_1au_solar_constant_w_m2",
+          "derived_planetary_t_eq_k",
+          "empirical_validation_claimed",
+          "hill_fractional_saturation",
+          "historical_reproductions_only",
+          "novel_compositions_count",
+          "reused_v088_solar_flux_w_m2",
+          "status"
+        ],
+        "status": "OK"
+      }
+    },
+    "brody_selector_rebuilt": false
+  },
+  "multigen_representations": {
+    "status": "OK",
+    "reused_v089_premises": 8,
+    "new_v090_derived_nodes_created": 4,
+    "derived_multigen_edges_created": 8,
+    "components_15_active": 15,
+    "representations_15_active": 15,
+    "dimensions_15_active": 15,
+    "founder_methods_active": 15,
+    "invented_coordinates_or_weights": false,
+    "founder_methods_redefined": false,
+    "brody_world_physics_rebuilt": false
+  },
+  "interdisciplinary_science": {
+    "status": "OK",
+    "navier_stokes_reynolds_number": 374251.5,
+    "kolmogorov_microscale_m": 1.652e-05,
+    "riemann_mean_zero_spacing_at_t100": 2.270517,
+    "open_problem_proof_claimed": false,
+    "empirical_validation_claimed": false,
+    "biological_nodes_observed": 121,
+    "universal_history_nodes_observed": 70,
+    "tree34_trees": 34,
+    "seven_temporalities_preserved": true,
+    "second_runtime_built": false
+  }
+}

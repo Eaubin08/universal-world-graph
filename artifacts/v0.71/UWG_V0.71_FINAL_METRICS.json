@@ -1,0 +1,133 @@
+{
+  "version": "0.71",
+  "generated_at": "2026-12-10T08:21:30.781377+00:00",
+  "total_contracts": 2812,
+  "canonical_nodes": 180701,
+  "canonical_relations": 153408,
+  "metrics": {
+    "objects_scanned": 39139,
+    "objects_selected": 39129,
+    "objects_exploited": 1500,
+    "objects_transformed": 1500,
+    "knowledge_deepened": 1550,
+    "source_to_derived_relations": 1500,
+    "preexisting_intellectual_relations": 262,
+    "documentary_technical_relations": 0,
+    "candidate_relations": 1,
+    "established_relations": 1,
+    "meta_relations_created": 59,
+    "network_to_network_relations": 5,
+    "method_relations": 1,
+    "path_relations": 1,
+    "multi_angle_relations": 3,
+    "interdisciplinary_relations": 5,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "paths_built_and_exploited": 2,
+    "transformations_executed": 1500,
+    "mechanisms_composed": 3,
+    "methods_executed": 11,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "representations_connected": 15,
+    "derived_knowledge_created": 1,
+    "recursive_wave_results": 35,
+    "useful_reactivations": 35,
+    "historical_relations_reused": 200,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "disciplines_covered": 5,
+    "cumulative_distinct_ids_covered": 179139,
+    "first_pass_complete": true,
+    "canonical_patrimony_growth_nodes": 1562,
+    "disk_free_gb": 113.517
+  },
+  "utility_metrics": {
+    "subgraph_size": 300,
+    "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+    "isolated_before": 0,
+    "isolated_after": 0,
+    "avg_rel_before": 1.0,
+    "avg_rel_after": 5.097,
+    "internal_edges": 440,
+    "outgoing_edges": 570,
+    "incoming_edges": 79,
+    "technical_edges_excluded": true,
+    "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+  },
+  "relation_breakdown": {
+    "by_predicate": {
+      "transformed_and_deepened_v071": 1500,
+      "preexisting_deep_bridge_v071": 262,
+      "higher_order_recursive_link_v071": 59,
+      "specific_angular_momentum_conservation": 1,
+      "characteristic_timescale_analogy": 1,
+      "metabolic_enzyme_kinetics_grounding": 1
+    },
+    "by_nature": {
+      "source_to_derived": 1500,
+      "preexisting_to_preexisting_intellectual": 262,
+      "higher_order_composition": 59,
+      "scientific_derivation": 1,
+      "interdisciplinary_candidate": 1,
+      "biological_mechanism": 1
+    },
+    "by_epistemic_status": {
+      "derived": 1822,
+      "established": 1,
+      "candidate": 1
+    }
+  },
+  "named_examples": [
+    {
+      "name": "Emergent_Orbital_Hohmann_Oscillator_MM_V071",
+      "upstream_ids": [
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+        "5559247b-f4fb-59d7-9ef4-e6e7004ebd27",
+        "eaa7b984-3eae-575b-a391-09817acff60d",
+        "f7c4daee-91e3-5362-b21a-b0900d72f0ee"
+      ],
+      "derived_ids": [
+        "848b07ff-a18e-5f54-b1fb-11b263646e86"
+      ],
+      "specific_angular_momentum_m2_s": 4455793851616713.5,
+      "hohmann_dv1_m_s": 2946.0997,
+      "oscillator_decay_tau_s": 1.0,
+      "inverse_mm_substrate": 6.0,
+      "failure_checks": {
+        "mm_inverse_valid": false,
+        "mm_failure_condition": "v/V_max=1.1 >= 1.0 violates Michaelis-Menten asymptotic saturation bound",
+        "blasius_valid": false,
+        "blasius_failure_condition": "Re=2000.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+        "generalization_from_single_case": false
+      },
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Historical_Relation_Composition_Execution_V071",
+      "retrieved_count": 200,
+      "compositions_executed": 60,
+      "manual_recreation_used": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v071_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2812
+  },
+  "pytest": {
+    "tests": 428,
+    "passed": 427,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-10T08:29:21.081790+00:00"
+}

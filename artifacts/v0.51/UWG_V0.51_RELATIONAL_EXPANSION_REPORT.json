@@ -1,0 +1,88 @@
+{
+  "connectivity_after": {
+    "candidate_edges": 1004,
+    "derived_edges": 29,
+    "edge_count": 3241,
+    "node_count": 3003,
+    "sourced_edges": 127
+  },
+  "connectivity_before": {
+    "candidate_edges": 1001,
+    "derived_edges": 0,
+    "edge_count": 3205,
+    "node_count": 2997,
+    "sourced_edges": 127
+  },
+  "history_consolidate": {
+    "causality_from_succession": false,
+    "events_inspected": 25,
+    "linked_relations": 1
+  },
+  "horizontal_bridge": {
+    "bridge_id": "219325c4-1d54-5e0f-b48f-ea06123aa164",
+    "epistemic_status": "candidate_correspondence",
+    "left_domain": "mathematics",
+    "right_domain": "fluid_mechanics",
+    "shared_terms": [
+      "2026",
+      "5435",
+      "crossref",
+      "false",
+      "format",
+      "history",
+      "https",
+      "label",
+      "max_results",
+      "page",
+      "provenance_ids",
+      "provider",
+      "query",
+      "retrieved",
+      "status",
+      "symmetry",
+      "true",
+      "works"
+    ]
+  },
+  "internal_direct": {
+    "discovered_candidates": 29,
+    "inspected_nodes": 2997,
+    "persisted_candidate": 0,
+    "persisted_derived": 29,
+    "persisted_sourced": 0,
+    "semantic_gain": true
+  },
+  "internal_indirect": {
+    "bridges": [
+      "002c44a7-3404-5d2c-9841-29b431f9657c",
+      "00f0c293-e657-56a2-9739-4876d06095ad",
+      "09b23071-a7e1-50de-b283-e554137beffd",
+      "0a0ddfef-1f2b-5297-8ae0-854437f07019",
+      "0a28bc41-f57f-5c85-8d57-a79e357b52ee",
+      "102731db-6ebe-5732-9439-a9204c4c2133",
+      "109d0a2b-4421-5938-aebd-13fd21c4b856",
+      "11414886-6e2d-5be0-a102-e3d8add34964",
+      "194a6250-fa48-587f-9ab0-48d1d815f617",
+      "26f2ec49-5f73-574e-9730-80f332c6ef68",
+      "2995b774-b85a-595a-8a97-68645e2bd08d",
+      "2d153d05-7885-50f9-97d6-246678cdfdeb",
+      "37c58339-0dd0-5cd3-a9c5-a68451725e7c",
+      "48007983-5278-58e4-b31c-0656ce0aa6be",
+      "57660060-6bc8-5bc0-8dc9-7eb63f93ecac"
+    ],
+    "left_id": "9d97fd28-6750-5fc1-9da7-bbf321969f6f",
+    "persisted_derived_edges": 1,
+    "right_id": "0008f97b-d745-5388-852e-106d72de0554"
+  },
+  "science_patrimony_link": {
+    "equations_inspected": 25,
+    "links_created": 0,
+    "models_inspected": 13
+  },
+  "version": "V0.51",
+  "writing_culture": {
+    "civilizations_inspected": 8,
+    "links_created": 1,
+    "scripts_inspected": 25
+  }
+}

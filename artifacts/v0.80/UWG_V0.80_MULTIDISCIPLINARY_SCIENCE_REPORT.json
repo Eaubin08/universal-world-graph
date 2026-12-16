@@ -1,0 +1,25 @@
+{
+  "status": "OK",
+  "reused_scientific_ids": [
+    "bee61c51-38b2-53e7-9440-ee958f59827d"
+  ],
+  "thermochemistry": {
+    "temperature_k": 310.15,
+    "delta_g_j_mol": -30890.025,
+    "ln_k_eq": 11.978772
+  },
+  "hydraulics": {
+    "reused_head_loss_m": 10.9768,
+    "pressure_drop_pa": 107451.8736,
+    "reynolds_number": 167330.68,
+    "flow_regime": "turbulent"
+  },
+  "dynamical_spectral": {
+    "trace_j": -0.8,
+    "det_j": 4.2,
+    "discriminant": -16.16,
+    "stability": "stable_spiral"
+  },
+  "repeated_152_vs_154_hz": false,
+  "empirical_validation_claimed": false
+}

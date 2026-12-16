@@ -1,0 +1,9 @@
+{
+  "external_services": "none required for V0.37 core operators",
+  "kx108_authority": "UNCHANGED",
+  "obsidia_engines": "parallel; not reconstructed or required to initialize UWG",
+  "pint": "existing scientific interface retained; no new mandatory dependency",
+  "public_repository": "No secrets, private code, or non-redistributable source bodies added",
+  "python": ".venv",
+  "sympy": "optional local dependency; runtime reported actual invocation result in receipts"
+}

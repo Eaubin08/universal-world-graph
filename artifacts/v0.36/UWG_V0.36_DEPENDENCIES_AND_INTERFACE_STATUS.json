@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "Pillow": {
+      "available": true,
+      "version": "13.0.0"
+    },
+    "pint": {
+      "available": true,
+      "version": "0.26.2"
+    },
+    "sympy": {
+      "available": true,
+      "version": "1.14.0"
+    }
+  },
+  "obsidia_engines": {
+    "Brody": "parallel; not reconstructed",
+    "KX108": "authority unchanged",
+    "OS Trad": "parallel; not reconstructed",
+    "Obsidure": "parallel; not reconstructed",
+    "Reverso": "parallel; not reconstructed",
+    "Tree34": "historical identities consumed; authority unchanged"
+  },
+  "optional_dependencies": true,
+  "python_executable": "C:\\Users\\User\\Desktop\\universal-world-graph\\.venv\\Scripts\\python.exe",
+  "runtime_dependencies": {
+    "network_fetch_during_functional_pass": false,
+    "shared_graph": "SQLite",
+    "single_runtime": true
+  },
+  "version": "V0.36"
+}

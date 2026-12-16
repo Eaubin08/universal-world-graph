@@ -1,0 +1,65 @@
+{
+  "version": "0.62",
+  "substantive_network": {
+    "network_id": "86b9140d-9995-5d54-ac04-db34549b1f6e",
+    "qualified_concepts": [
+      "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "02952d87-ad60-584f-9538-3d1a46238a11",
+      "028b405b-4e64-580a-a22d-3baef587b11b",
+      "028b1b56-2fd9-5400-8644-57e7296ea6a3",
+      "02835878-e4b0-57d9-8220-a22d8f11860e",
+      "0279fde5-3703-5b55-8662-0664f712e0c7",
+      "0270099e-b65c-51e3-bb3f-f377ee779d42",
+      "026ba511-1b49-5930-8132-f8e0a67f9dad",
+      "0029054f-a823-52ca-9c47-25ad00e311a6",
+      "0028618c-1440-57d1-96ea-5f257b39f03a",
+      "0023e961-9b50-5c5d-a27c-0242fe650a6d",
+      "001c7b77-4565-50d5-9020-d00bde7e6f2a",
+      "000f07b2-776a-542f-85ac-009e08523759",
+      "000b5eec-462b-5756-a80c-f70475246f96",
+      "0008d41d-1049-5364-bd13-3c3fc0726e31"
+    ],
+    "excluded_linguistic": [
+      "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "026debf0-5523-5c88-a6f4-b34a482581c5",
+      "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+      "0015d95f-4c92-584c-b424-b13b600b8a1f"
+    ],
+    "edges_built": 6
+  },
+  "higher_order_net": {
+    "meta_id": "8de280bc-226c-5985-b98b-9e3836dffb4d",
+    "persisted": true,
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false
+  },
+  "named_examples": [
+    {
+      "epistemic_category": "linguistic_qualification_non_destructive",
+      "knowledge_name": "them",
+      "id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "classified_role": "pronoun_unresolved",
+      "preserved_in_graph": true,
+      "excluded_from_scientific_network": true
+    },
+    {
+      "epistemic_category": "established_real_concept_and_network",
+      "knowledge_name": "Spring water",
+      "id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "operator": "network.substantive_non_lexical.build_v062",
+      "output_network_id": "86b9140d-9995-5d54-ac04-db34549b1f6e"
+    },
+    {
+      "epistemic_category": "calculated_result_reusing_v061_reynolds",
+      "knowledge_name": "Blasius Smooth-Pipe Turbulent Friction Factor",
+      "law_formula": "f = 0.3164 * Re^(-0.25)",
+      "reused_reynolds_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "reused_reynolds_value": 74715.5689,
+      "regime": "turbulent_pipe_flow",
+      "friction_factor_blasius": 0.019137,
+      "empirical_validation_claimed": false,
+      "output_id": "efbc6b3e-de31-56fb-923e-f118d1e55144"
+    }
+  ]
+}

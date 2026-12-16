@@ -1,0 +1,47 @@
+{
+  "version": "0.55",
+  "propagation_trigger": {
+    "composition_id": "c469de98-e71e-5742-9001-098344a44f40",
+    "opened_channels": [
+      "concept_deepening",
+      "accessible_relations",
+      "applicable_methods",
+      "open_paths",
+      "contradiction_check"
+    ],
+    "reactivation_targets": [
+      "v054_numeric_exec",
+      "v054_geo_norm",
+      "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "680a8077-32d3-5061-830b-661ee08a7945"
+    ],
+    "intellectual_gain": true
+  },
+  "dedup_reactivate": {
+    "newly_reactivated": [
+      "v054_numeric_exec",
+      "v054_geo_norm",
+      "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "680a8077-32d3-5061-830b-661ee08a7945"
+    ],
+    "skipped_redundant": []
+  },
+  "logical_view": {
+    "sqlite_nodes": 166512,
+    "sqlite_relations": 125604,
+    "v054_delta_count": 4,
+    "v055_delta_count": 2,
+    "logical_total_objects": 166518,
+    "manifest_only_rejected": true
+  },
+  "state_reconstruct": {
+    "reconstructed_count": 6,
+    "consumed_by_runtime": 6,
+    "baseline_intact": true
+  },
+  "growth_audit": {
+    "v055_bytes": 1324,
+    "sqlite_copies_created": 0,
+    "clean": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "new_derived_nodes_created": 3,
+  "scientific_composition": {
+    "status": "OK",
+    "reused_scientific_ids": [
+      "afcb6bb3-e172-5194-aefc-43f4174de82d",
+      "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+      "bee61c51-38b2-53e7-9440-ee958f59827d",
+      "81ff301d-0f40-599f-bdda-ea39cb994bd7"
+    ],
+    "coupled_dispersion_frequency_hz": 152.183031,
+    "helmholtz_cavity_frequency_hz": 154.404248,
+    "model_confrontation_diff_hz": 2.221217,
+    "model_confrontation_rel_diff": 0.014386,
+    "darcy_hydraulic_pressure_drop_pa": 107451.8736,
+    "same_formula_inverse_counted_as_independent": false,
+    "empirical_validation_claimed": false
+  },
+  "network_of_networks": {
+    "status": "OK",
+    "first_order_compositions_scanned": 200,
+    "second_order_compositions_created": 100,
+    "network_domains_bridged": 6,
+    "arbitrary_depth_limit_imposed": false
+  }
+}

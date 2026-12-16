@@ -1,0 +1,38 @@
+{
+  "named_examples": [
+    {
+      "name": "Numerical_Confrontation_Li_100000_V066",
+      "v065_source_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+      "derived_id": "36313e32-58c7-5327-978c-f119d9b26675",
+      "diagnosis": "V0.65 uniform Simpson (steps=2000, h~50) overshot steep 1/(t*ln(t)^2) gradient near t=2 by ~15.01; log-substitution u=ln(t) adaptive quadrature matches exact integral 9628.763837270681 and li(100000)=9629.809001050798.",
+      "v065_li_x": 9644.819165,
+      "integral_2_to_100000_logsub": 9628.763837270682,
+      "li_100000_recomputed": 9629.8090010508,
+      "exact_pi_100000": 9592,
+      "residual_pi_minus_li_recomputed": -37.8090010508,
+      "v065_preserved_untouched": true
+    },
+    {
+      "name": "Chemical_And_Boltzmann_Thermal_Scale_V066",
+      "derived_ids": [
+        "3116475a-14fc-5e3e-a5f3-0a3e92fb41ca",
+        "d82163ed-3541-5e28-9911-af7b02f9cf8d"
+      ],
+      "delta_G0_J_mol": -12421.149585,
+      "boltzmann_ratio": 0.3684522952810066,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Biology_10_Domain_Deepening_V066",
+      "upstream_v065_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+      "derived_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+      "domains_deepened": 10,
+      "analogy_is_cognitive_proof": false
+    }
+  ],
+  "restart_reuse": {
+    "verified_count": 5,
+    "missing_ids": [],
+    "all_readable": true
+  }
+}

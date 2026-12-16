@@ -1,0 +1,10 @@
+{
+  "status": "OK",
+  "v086_to_v087_node_gap_explained": 154,
+  "v086_to_v087_edge_gap_explained": 5,
+  "root_cause": "Pre-fix pytest CLI tests (test_dynamic_exploration_v012.py & test_native_memory_v010.py) invoked cli.main() without WORLDGRAPH_DB, which hit CANONICAL_DB_PATH during task-2051 at 2026-12-11 12:55 UTC.",
+  "synthetic_test_nodes_identified_and_excluded": 166,
+  "arbitrary_deletion_performed": false,
+  "cli_isolated_in_pytest_fixed": true,
+  "legacy_production_path_exists": false
+}

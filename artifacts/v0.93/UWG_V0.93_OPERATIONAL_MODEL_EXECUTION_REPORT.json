@@ -1,0 +1,74 @@
+{
+  "version": "0.93",
+  "timestamp": "2026-12-14T14:09:58.835338+00:00",
+  "operational_models_executed": [
+    {
+      "name": "lumped_capacitance_thermal_cooling",
+      "variables": {
+        "h_conv": 25.0,
+        "area": 0.04,
+        "mass": 0.5,
+        "cp": 900.0,
+        "tau_s": 450.0
+      },
+      "units": {
+        "h_conv": "W/(m^2*K)",
+        "area": "m^2",
+        "mass": "kg",
+        "cp": "J/(kg*K)",
+        "T": "K",
+        "t": "s"
+      },
+      "initial_conditions": {
+        "T_0_K": 373.15,
+        "t_0_s": 0.0
+      },
+      "boundary_conditions": {
+        "T_env_K": 293.15,
+        "convective_robin_bc": true
+      },
+      "transformation_law": "T(t) = T_env + (T_0 - T_env) * exp(-t / tau)",
+      "calculated_result": {
+        "T_60s_K": 363.1639,
+        "heat_dissipated_J": 4493.76
+      },
+      "limits": [
+        "valid_only_for_biot_number_lt_0.1",
+        "theoretical_calculation_not_empirical_validation"
+      ]
+    },
+    {
+      "name": "verhulst_logistic_population_model",
+      "variables": {
+        "r_per_day": 0.35,
+        "K_cap": 1000.0,
+        "N_0": 120.0
+      },
+      "units": {
+        "r": "1/day",
+        "K": "individuals",
+        "N": "individuals",
+        "t": "day"
+      },
+      "initial_conditions": {
+        "N_0": 120.0,
+        "t_0_day": 0.0
+      },
+      "boundary_conditions": {
+        "carrying_capacity_K": 1000.0,
+        "closed_habitat": true
+      },
+      "transformation_law": "dN/dt = r * N * (1 - N/K)",
+      "calculated_result": {
+        "N_5d": 439.688,
+        "growth_rate_at_5d": 86.227
+      },
+      "limits": [
+        "constant_carrying_capacity_assumed",
+        "no_predation_delay"
+      ]
+    }
+  ],
+  "empirical_validation_claimed": false,
+  "brody_world_physics_rebuilt": false
+}

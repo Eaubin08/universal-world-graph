@@ -44,6 +44,8 @@ def open_ro(path: Path) -> sqlite3.Connection:
 def main() -> None:
     if not SRC.is_file():
         raise FileNotFoundError(SRC)
+    from worldgraph.canonical_storage import guard_no_legacy_or_duplicate_production_db
+    guard_no_legacy_or_duplicate_production_db(DST)
     BASE.mkdir(parents=True, exist_ok=True)
     if DST.exists():
         raise FileExistsError(f"Refusing to overwrite an existing V0.31 candidate: {DST}")

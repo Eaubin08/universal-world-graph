@@ -1,0 +1,11 @@
+{
+  "external_cloud_services": "none required",
+  "freeze": "HOLD",
+  "kx108_authority": "UNCHANGED",
+  "network_acquisition": "none implicit; all gap searches local",
+  "obsidia_engines": "parallel evolution; no reconstruction or runtime dependency",
+  "public_repo": "no secrets or private components added",
+  "python_environment": ".venv",
+  "release": "HOLD",
+  "runtime": "single canonical registry and one candidate graph"
+}

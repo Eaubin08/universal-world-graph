@@ -1,0 +1,332 @@
+{
+  "semantic_matches": {
+    "contracts_scanned": 2673,
+    "semantic_matches": [
+      {
+        "name": "derived.downstream_fluid_regime.exec_v062",
+        "version": "0.62"
+      },
+      {
+        "name": "science.darcy_weisbach_chain.exec_v063",
+        "version": "0.63"
+      },
+      {
+        "name": "science.fluid_network.extend_v064",
+        "version": "0.64"
+      },
+      {
+        "name": "science.historical_reuse_suite.exec_v065",
+        "version": "0.65"
+      },
+      {
+        "name": "science.sensitivity_sweep.exec_v065",
+        "version": "0.65"
+      }
+    ],
+    "syntactic_only_rejected": 9,
+    "brody_reconstructed": false
+  },
+  "reused_results": {
+    "retrieved_count": 9,
+    "missing_count": 0,
+    "retrieved_summaries": {
+      "8324c0ce-b6a1-50bd-890f-6577a4376ab7": {
+        "kind": "knowledge",
+        "payload": {
+          "id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+          "kind": "knowledge",
+          "law_name": "Reynolds Number (Fluid Inertia vs Viscosity)",
+          "law_formula": "Re = (rho * U * L) / mu",
+          "variables": {
+            "rho": {
+              "value": 998.2,
+              "unit": "kg/m^3",
+              "meaning": "water_density_at_20C",
+              "origin": "NIST_reference_water_20C"
+            },
+            "U": {
+              "value": 1.5,
+              "unit": "m/s",
+              "meaning": "characteristic_flow_velocity",
+              "origin": "canonical_flow_scenario"
+            },
+            "L": {
+              "value": 0.05,
+              "unit": "m",
+              "meaning": "characteristic_pipe_diameter",
+              "origin": "canonical_flow_scenario"
+            },
+            "mu": {
+              "value": 0.001002,
+              "unit": "Pa*s",
+              "meaning": "dynamic_viscosity_water_20C",
+              "origin": "NIST_reference_water_20C"
+            }
+          },
+          "hypotheses": [
+            "incompressible_newtonian_fluid",
+            "isothermal_20C",
+            "steady_characteristic_scale"
+          ],
+          "premises": [
+            "02b77ffd-bf33-57d8-829a-f3700f43c640",
+            "02b5da0c-721d-5c8d-8481-afd64dffe476"
+          ],
+          "result_value": 74715.5689,
+          "unit": "dimensionless",
+          "invariants": [
+            "dimensionless_similarity_Pi_group"
+          ],
+          "limits": [
+            "valid_for_newtonian_incompressible_continuum_only"
+          ],
+          "empirical_validation_claimed": false,
+          "epistemic_status": "calculated_result",
+          "v061": true,
+          "created_at": "2026-12-09T17:40:10.504317+00:00"
+        }
+      },
+      "efbc6b3e-de31-56fb-923e-f118d1e55144": {
+        "kind": "knowledge",
+        "payload": {
+          "id": "efbc6b3e-de31-56fb-923e-f118d1e55144",
+          "kind": "knowledge",
+          "law_name": "Blasius Smooth-Pipe Turbulent Friction Factor",
+          "law_formula": "f = 0.3164 * Re^(-0.25)",
+          "variables": {
+            "Re": {
+              "value": 74715.5689,
+              "unit": "dimensionless",
+              "meaning": "Reynolds_number_reused_from_V061",
+              "origin": "8324c0ce-b6a1-50bd-890f-6577a4376ab7"
+            },
+            "f": {
+              "value": 0.019137,
+              "unit": "dimensionless",
+              "meaning": "Darcy_friction_factor"
+            }
+          },
+          "hypotheses": [
+            "smooth_circular_pipe",
+            "turbulent_regime_4000_to_100000",
+            "incompressible_newtonian_fluid"
+          ],
+          "premises": [
+            "8324c0ce-b6a1-50bd-890f-6577a4376ab7"
+          ],
+          "regime": "turbulent_pipe_flow",
+          "result_value": 0.019137,
+          "unit": "dimensionless",
+          "limits": [
+            "valid_for_smooth_pipes_4000_lt_Re_lt_1e5"
+          ],
+          "empirical_validation_claimed": false,
+          "epistemic_status": "calculated_result",
+          "v062": true,
+          "created_at": "2026-12-09T17:59:55.589335+00:00"
+        }
+      },
+      "0e5e9bdf-e98d-5512-9203-6b569bc9d82a": {
+        "kind": "derived_scientific_v063",
+        "payload": {
+          "id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+          "name": "Darcy-Weisbach Head Loss & Pressure Gradient",
+          "formula": "dp/L = f * (rho * U^2) / (2 * D); hf/L = f * U^2 / (2 * g * D)",
+          "upstream_reynolds_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+          "upstream_blasius_id": "efbc6b3e-de31-56fb-923e-f118d1e55144",
+          "variables": {
+            "Re": 74715.5689,
+            "f": 0.019137,
+            "D_m": 0.05,
+            "U_m_s": 1.5,
+            "rho_kg_m3": 998.2,
+            "g_m_s2": 9.80665
+          },
+          "dp_per_L_pa_m": 429.807452,
+          "hf_per_L_dimless": 0.043907,
+          "units": {
+            "dp_per_L": "Pa/m",
+            "hf_per_L": "dimensionless"
+          },
+          "hypotheses": [
+            "steady_incompressible_turbulent_circular_pipe_flow",
+            "fully_developed_flow_region",
+            "smooth_wall_blasius_regime_4000_to_100000"
+          ],
+          "limits": [
+            "valid_only_for_circular_smooth_pipes_within_blasius_Re_bounds",
+            "excludes_minor_fitting_losses_and_compressible_effects",
+            "computed_analytically_not_empirically_measured"
+          ],
+          "empirical_validation_claimed": false,
+          "epistemic_status": "derived_analytic_chain",
+          "created_at": "2026-12-09T18:16:30.343551+00:00"
+        }
+      },
+      "4975b8bf-8b91-59cf-b426-1d5dc61b08d5": {
+        "kind": "derived_scientific_v063",
+        "payload": {
+          "id": "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+          "chain_kind": "carnot_efficiency",
+          "params": {
+            "T_hot_K": 800.0,
+            "T_cold_K": 300.0
+          },
+          "result_value": 0.625,
+          "unit": "dimensionless",
+          "formula": "eta_max = 1 - T_cold / T_hot",
+          "hypotheses": [
+            "reversible_carnot_cycle",
+            "ideal_thermal_reservoirs",
+            "kelvin_absolute_scale"
+          ],
+          "limits": [
+            "upper_theoretical_bound_only",
+            "real_engines_exhibit_irreversibilities"
+          ],
+          "empirical_validation_claimed": false,
+          "created_at": "2026-12-09T18:15:40.877883+00:00"
+        }
+      },
+      "46019427-e97d-5473-b003-5c6205257502": {
+        "kind": "derived_scientific_v063",
+        "payload": {
+          "id": "46019427-e97d-5473-b003-5c6205257502",
+          "chain_kind": "stefan_boltzmann_flux",
+          "params": {
+            "T_K": 5778.0,
+            "emissivity": 1.0
+          },
+          "result_value": 63200699.73479,
+          "unit": "W/m^2",
+          "formula": "j* = epsilon * sigma * T^4",
+          "hypotheses": [
+            "thermal_equilibrium_radiator",
+            "gray_body_emissivity_constant"
+          ],
+          "limits": [
+            "ignores_spectral_lines_and_non_equilibrium_scattering"
+          ],
+          "empirical_validation_claimed": false,
+          "created_at": "2026-12-09T18:15:40.884457+00:00"
+        }
+      },
+      "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e": {
+        "kind": "derived_scientific_v063",
+        "payload": {
+          "id": "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e",
+          "chain_kind": "prime_counting_asymptotic",
+          "params": {
+            "x": 1000000.0
+          },
+          "result_value": 72382.413651,
+          "unit": "count_estimate",
+          "formula": "pi(x) ~ x / ln(x)",
+          "hypotheses": [
+            "prime_number_theorem_asymptotic",
+            "real_x_gt_1"
+          ],
+          "limits": [
+            "asymptotic_approximation_not_exact_prime_count",
+            "does_not_resolve_riemann_hypothesis"
+          ],
+          "empirical_validation_claimed": false,
+          "created_at": "2026-12-09T18:15:40.889549+00:00"
+        }
+      },
+      "d8df52c4-cf47-59f6-a587-4bab34bbb3f4": {
+        "kind": "derived_scientific_v064",
+        "payload": {
+          "id": "d8df52c4-cf47-59f6-a587-4bab34bbb3f4",
+          "name": "Volumetric Flow & Hydraulic Power Dissipation Network",
+          "upstream_ids": [
+            "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+            "efbc6b3e-de31-56fb-923e-f118d1e55144",
+            "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+          ],
+          "flow_rate_m3_s": 0.00294524,
+          "power_loss_W_m": 1.265887,
+          "sensitivity_dP_dU_ratio": 2.75,
+          "units": {
+            "flow_rate": "m^3/s",
+            "power_loss_per_L": "W/m"
+          },
+          "hypotheses": [
+            "steady_incompressible_turbulent_circular_pipe_flow",
+            "blasius_friction_scaling_dp_prop_U_1_75"
+          ],
+          "limits": [
+            "inherits_blasius_smooth_pipe_4000_to_1e5_bounds",
+            "analytic_derivation_not_empirically_measured"
+          ],
+          "empirical_validation_claimed": false,
+          "epistemic_status": "derived_analytic_network",
+          "created_at": "2026-12-09T18:31:14.476459+00:00"
+        }
+      },
+      "7323d96a-0bb9-5636-9422-ca5255c95cb1": {
+        "kind": "derived_scientific_v064",
+        "payload": {
+          "id": "7323d96a-0bb9-5636-9422-ca5255c95cb1",
+          "upstream_ids": [
+            "4975b8bf-8b91-59cf-b426-1d5dc61b08d5",
+            "46019427-e97d-5473-b003-5c6205257502"
+          ],
+          "carnot_efficiency": 0.625,
+          "work_output_J": 1250.0,
+          "heat_rejected_J": 750.0,
+          "radiative_flux_W_m2": 63200699.73479,
+          "radiative_power_W": 94801049.6022,
+          "limits": [
+            "carnot_is_reversible_upper_bound_only",
+            "radiative_power_assumes_uniform_isothermal_surface"
+          ],
+          "empirical_validation_claimed": false,
+          "created_at": "2026-12-09T18:31:14.489898+00:00"
+        }
+      },
+      "5876e601-03d1-55b7-9edb-e6f83a2977cb": {
+        "kind": "derived_scientific_v064",
+        "payload": {
+          "id": "5876e601-03d1-55b7-9edb-e6f83a2977cb",
+          "upstream_id": "b3c74587-fcb2-5ff3-a0f8-079be29a4d0e",
+          "x": 1000000,
+          "exact_pi_x": 78498,
+          "asymptotic_x_ln_x": 72382.413651,
+          "residual": 6115.586349,
+          "relative_error": 0.077908,
+          "limits": [
+            "exact_sieve_tractable_only_for_bounded_x",
+            "does_not_resolve_riemann_hypothesis"
+          ],
+          "empirical_validation_claimed": false,
+          "created_at": "2026-12-09T18:31:14.502723+00:00"
+        }
+      }
+    },
+    "manual_reentry_used": false
+  },
+  "historical_methods": {
+    "executed_count": 8,
+    "compositions": [
+      [
+        "Reciprocity",
+        "Invariants"
+      ],
+      [
+        "Exponential_Balance",
+        "Residuals"
+      ],
+      [
+        "AVDR",
+        "Continuum"
+      ],
+      [
+        "Fractal_Inference",
+        "Anti_Ouroboros"
+      ]
+    ],
+    "formalisms_invented": false,
+    "declared_as_executed_rejected": true
+  }
+}

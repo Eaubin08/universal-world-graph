@@ -1,0 +1,186 @@
+{
+  "version": "0.61",
+  "started_at": "2026-12-09T17:40:05.207220+00:00",
+  "data_origin": "real_canonical_sqlite3",
+  "steps": {
+    "historical_resume": {
+      "examined": 1500,
+      "exploited_count": 1500,
+      "enriched_count": 0,
+      "next_node_offset": 4800,
+      "edge_reactivated_count": 1500,
+      "next_edge_offset": 4700
+    },
+    "v060_crystals_reused": {
+      "concept_crystals_found": 5,
+      "phenomenon_crystals_found": 5,
+      "connections_built": 1,
+      "contradictions_found": 0
+    },
+    "conceptual_network": {
+      "network_id": "c2cec68d-3f76-5cc8-97e1-89a28368f25e",
+      "concepts_linked": 8,
+      "edges_built": 6,
+      "lexical_only_rejected": true,
+      "neighbor_copy_blocked": true
+    },
+    "mechanism_composition": {
+      "composed_count": 1,
+      "compositions": [
+        {
+          "from": "0008f97b-d745-5388-852e-106d72de0554",
+          "to": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+          "shared_interface": [
+            "vorticity_transport"
+          ],
+          "type": "output_to_input_chain"
+        }
+      ],
+      "antagonistic_pairs": [],
+      "causality_from_succession_rejected": true
+    },
+    "interdependent_phenomena": {
+      "phenomena_inspected": 8,
+      "connections_built": 5,
+      "connection_ids": [
+        "56d9628b-c960-5a8f-bca7-8017eaa2ed7d",
+        "8b4c0e91-a891-5d24-afa5-ae2964c9ba80",
+        "d8595618-db90-5273-92d8-ef91be1fd864",
+        "df2b9395-67bf-5122-86aa-d306a22b7def",
+        "ef2361a0-4d37-5f2b-87b5-8138c092b4b4"
+      ],
+      "brody_reconstructed": false
+    },
+    "set_to_set_relation": {
+      "set_relation_id": "cbe88433-b1cb-5888-8b2b-b24a7ffbbbc9",
+      "persisted": true,
+      "reciprocity_is_symmetry": false,
+      "transitivity_assumed": false
+    },
+    "dimension_shift": {
+      "network_id": "c2cec68d-3f76-5cc8-97e1-89a28368f25e",
+      "axes_shifted": 9,
+      "joint_invariants": [
+        "network_topology_invariant"
+      ],
+      "losses": [
+        "loss_objective",
+        "loss_questioning",
+        "loss_angle",
+        "loss_etage",
+        "loss_method",
+        "loss_scale",
+        "loss_referential",
+        "loss_representation",
+        "loss_temporality"
+      ],
+      "metadata_only_rejected": true
+    },
+    "representation_bridge": {
+      "representations_present": [
+        "FractalStructure",
+        "ARSRepresentation",
+        "ARDState",
+        "MemoryRepresentation",
+        "ContinuumContext",
+        "SymbolRecord",
+        "PointCloudRecord",
+        "taxonomy_tree",
+        "mathematical_expression"
+      ],
+      "connected_count": 9,
+      "invented_weights": false
+    },
+    "fractal_navigate": {
+      "anchor_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "levels": [
+        "domain",
+        "network",
+        "phenomenon",
+        "mechanism",
+        "constituent",
+        "property",
+        "relation"
+      ],
+      "demonstrated_fractal": false
+    },
+    "method_compose": {
+      "executed_count": 20,
+      "methods_executed": [
+        "invariants",
+        "reciprocity",
+        "residuals",
+        "ouroboros",
+        "anti_ouroboros"
+      ],
+      "formalisms_invented": false,
+      "brody_reconstructed": false
+    },
+    "scientific_law_calc": {
+      "derived_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "executed": true,
+      "law_name": "Reynolds Number (Fluid Inertia vs Viscosity)",
+      "result_value": 74715.5689,
+      "unit": "dimensionless",
+      "invariants": [
+        "dimensionless_similarity_Pi_group"
+      ],
+      "limits": [
+        "valid_for_newtonian_incompressible_continuum_only"
+      ],
+      "empirical_validation_claimed": false,
+      "epistemic_status": "calculated_result"
+    },
+    "human_knowledge_network": {
+      "trees": 34,
+      "categories": 8,
+      "events": 79,
+      "periods": 374,
+      "methods": 603,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "conflicts_qualified": {
+      "qualified_count": 400,
+      "next_offset": 1200,
+      "by_category": {
+        "complementarity": 400
+      },
+      "links_built": 40,
+      "auto_merged": false
+    },
+    "propagation": {
+      "triggered": true,
+      "reactivated_ids": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "02952d87-ad60-584f-9538-3d1a46238a11"
+      ],
+      "opened_channels": [
+        "adjacent_networks",
+        "applicable_methods",
+        "open_paths",
+        "extra_transforms"
+      ],
+      "trace_loop_blocked": true
+    },
+    "queue_wave": {
+      "queue_id": "cbe38491-b458-579f-9bdc-fafccc8c0edc",
+      "waves_completed": 4,
+      "resumed_from_v060": true
+    },
+    "governance": {
+      "all_passed": true,
+      "checks": {
+        "single_canonical_registry": true,
+        "canonical_db_present": true,
+        "no_v061_sqlite_copy": true,
+        "no_artificial_quota": true,
+        "kx108_authority_untouched": true
+      },
+      "total_contracts": 2563
+    }
+  },
+  "finished_at": "2026-12-09T17:40:10.745361+00:00"
+}

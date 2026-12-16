@@ -1,0 +1,97 @@
+{
+  "version": "0.69",
+  "generated_at": "2026-12-09T20:47:38.300036+00:00",
+  "total_contracts": 2768,
+  "canonical_nodes": 177636,
+  "canonical_relations": 149762,
+  "metrics": {
+    "objects_scanned": 20000,
+    "objects_selected": 20000,
+    "objects_exploited": 1500,
+    "objects_transformed": 1500,
+    "knowledge_deepened": 1550,
+    "source_to_derived_relations": 1500,
+    "preexisting_intellectual_relations": 2008,
+    "documentary_technical_relations": 0,
+    "candidate_relations": 1,
+    "established_relations": 1,
+    "meta_relations_created": 20,
+    "relations_between_sets": 1,
+    "network_to_network_relations": 4,
+    "multi_angle_relations": 3,
+    "interdisciplinary_relations": 604,
+    "paths_built_and_reused": 3,
+    "transformations_executed": 1500,
+    "cross_version_compositions": 1,
+    "historical_capabilities_executed": 3,
+    "methods_executed": 11,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "mechanisms_composed": 6,
+    "representations_connected": 12,
+    "derived_knowledge_created": 1,
+    "recursive_wave_results": 35,
+    "useful_reactivations": 35,
+    "cumulative_distinct_ids_covered": 120000,
+    "disciplines_covered": 4,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 1522,
+    "disk_free_gb": 114.154
+  },
+  "density_metrics": {
+    "distinct_intellectual_linked": 400,
+    "avg_relations_per_node": 13.018,
+    "isolated_before": 0,
+    "isolated_after": 0,
+    "predicate_diversity": 21,
+    "technical_traces_excluded": true
+  },
+  "named_examples": [
+    {
+      "name": "V068_Scientific_Extension_V069",
+      "upstream_ids": [
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+        "f7c4daee-91e3-5362-b21a-b0900d72f0ee",
+        "eaa7b984-3eae-575b-a391-09817acff60d"
+      ],
+      "derived_ids": [
+        "5559247b-f4fb-59d7-9ef4-e6e7004ebd27"
+      ],
+      "orbital_velocity_m_s": 29785.1422,
+      "inverse_axis_m": 149597870700.0,
+      "oscillator_quality_factor_Q": 5.0,
+      "mm_saturation_fraction": 0.666667,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Preexisting_Intellectual_Densification_V069",
+      "nodes_evaluated": 600,
+      "preexisting_relations_created": 1800,
+      "isolated_before": 0,
+      "isolated_after": 0,
+      "avg_relations_per_node": 11.12,
+      "predicate_diversity": 3
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v069_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2768
+  },
+  "pytest": {
+    "tests": 420,
+    "passed": 419,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T20:54:39.356975+00:00"
+}

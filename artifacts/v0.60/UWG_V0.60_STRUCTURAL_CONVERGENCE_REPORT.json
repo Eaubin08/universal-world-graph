@@ -1,0 +1,67 @@
+{
+  "version": "0.60",
+  "multi_angle_relations": {
+    "relations_built": 4,
+    "relation_ids": [
+      "28a4ac7c-2efd-5859-aa2b-0e401743abe2",
+      "7465aee4-0282-5666-a9ab-fdfc6b2855fc",
+      "657bd098-abac-5626-830f-44bcc7d0d950",
+      "36143c99-f0c9-5373-8a29-326e23f7697c"
+    ],
+    "angles_qualified": [
+      "conceptual",
+      "structural",
+      "methodological",
+      "interdisciplinary"
+    ],
+    "lexical_only_rejected": true
+  },
+  "higher_order_set": {
+    "higher_order_id": "5c434782-7650-53fa-b617-3dbe78fc0412",
+    "relations_detected": [
+      "complementarity",
+      "dependency",
+      "conditional_equivalence"
+    ],
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false
+  },
+  "path_converge": {
+    "target_id": "0008f97b-d745-5388-852e-106d72de0554",
+    "routes_count": 2,
+    "convergences": [
+      "0008f97b-d745-5388-852e-106d72de0554"
+    ],
+    "divergences": 1,
+    "shared_premises_found": [],
+    "independent_confirmations": true
+  },
+  "method_converge": {
+    "record_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+    "methods_executed": [
+      "invariants",
+      "reciprocity",
+      "residuals",
+      "ouroboros",
+      "fractal_inference"
+    ],
+    "common_invariants": [],
+    "formalisms_invented": false,
+    "brody_reconstructed": false
+  },
+  "repr_converge": {
+    "representations_present": [
+      "FractalStructure",
+      "ARSRepresentation",
+      "ARDState",
+      "MemoryRepresentation",
+      "ContinuumContext",
+      "SymbolRecord",
+      "PointCloudRecord",
+      "taxonomy_tree",
+      "mathematical_expression"
+    ],
+    "connected_count": 9,
+    "invented_weights": false
+  }
+}

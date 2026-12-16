@@ -1,0 +1,15 @@
+{
+  "identity_policy": "record IDs are preserved through projections; no merges performed",
+  "loss_policy": "unsupported or absent views are listed as missing; no generated coordinates, semantic equivalences, or weights",
+  "obsidia_engines": "not reconstructed",
+  "supported_views": [
+    "canonical graph neighborhood",
+    "four knowledge forms",
+    "chronological projection from typed time records",
+    "hierarchy projection from typed membership predicates",
+    "G1 propositions",
+    "G2 concepts",
+    "G3 linked world structures"
+  ],
+  "version": "V0.40"
+}

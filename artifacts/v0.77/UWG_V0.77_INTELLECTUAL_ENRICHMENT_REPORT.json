@@ -1,0 +1,168 @@
+{
+  "status": "OK",
+  "enriched_directly_count": 1500,
+  "next_offset": 4600,
+  "persisted": true,
+  "samples": [
+    {
+      "node_id": "31ddb08d-4447-5b88-bebe-64f7b21e8bb2",
+      "label": "Catena",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Catena",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "e2151382-ce0e-56a4-9bc8-a5c2b72277d6",
+      "label": "Obled",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Obled",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "c2599571-b713-530e-95bf-fe67f03a2dbd",
+      "label": "1999",
+      "initial_content": {
+        "kind": "entity",
+        "label": "1999",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "817ec54c-a353-5d17-aebf-dde7a79ba61c",
+      "label": "S102",
+      "initial_content": {
+        "kind": "entity",
+        "label": "S102",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "735360cc-ce34-56d2-b872-21195e354317",
+      "label": "SWR",
+      "initial_content": {
+        "kind": "entity",
+        "label": "SWR",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "39a0797b-d6fa-5b6f-9842-1de55e280346",
+      "label": "Torfs",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Torfs",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "d8f05412-74f5-5838-b4d4-3206c33cf086",
+      "label": "Soil Water Res",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Soil Water Res",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "e536cc9c-0345-583d-a9c6-b203c61e621d",
+      "label": "Radar",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Radar",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "0ca8d7b7-a8fb-5707-8c00-a3dafc69d0cc",
+      "label": "Adv",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Adv",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    },
+    {
+      "node_id": "6a32466e-9e44-5791-b45d-117eee15fba8",
+      "label": "None",
+      "initial_content": {
+        "kind": "entity",
+        "label": "None",
+        "prior_v076_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "specialized_domain": "geography",
+        "semantic_role": "representation",
+        "relational_readiness": "eligible_for_specialized_predicates",
+        "revision": "0.77"
+      }
+    }
+  ]
+}

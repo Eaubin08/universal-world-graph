@@ -1,0 +1,26 @@
+{
+  "consumer_query": {
+    "problem_query": "Acoustic Helmholtz resonance and atmospheric barometric decay",
+    "knowledge_items": [
+      {
+        "id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+        "kind": "derived_scientific_v073"
+      }
+    ],
+    "compatible_methods": [
+      "Invariants",
+      "Dimensional_Analysis",
+      "Adaptive_Quadrature"
+    ],
+    "open_paths": [
+      "Cartography -> MultiPath -> PatrimonySolve"
+    ],
+    "validity_conditions": [
+      "explicit_units_and_bounds_preserved",
+      "empirical_validation_claimed=False"
+    ],
+    "missing_info": [],
+    "second_runtime_built": false,
+    "consumers_reconstructed": false
+  }
+}

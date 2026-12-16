@@ -1,0 +1,781 @@
+[
+  {
+    "capability": "exploitation.large_scale_batch.run_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.076705+00:00",
+    "summary": {
+      "scanned_count": 20000,
+      "next_offset": 40000,
+      "intellectual_activated": 19999,
+      "exploited_count": 19999,
+      "technical_filtered": 1,
+      "by_discipline": {
+        "general_knowledge": 6669,
+        "biology_cognition": 5628,
+        "language_symbolism": 4564,
+        "mathematics": 3124,
+        "history_civilization": 14
+      },
+      "intellectual_ids": [
+        "54e27bad-66b9-5452-8fb5-96d82cc037b2",
+        "0b7f73a1-4baf-5d35-9f2c-eb826bfa0fa2",
+        "c3b35680-f325-584f-bddd-e67f89afbadb",
+        "47060a30-dccb-4aaa-93ff-75d373297edd",
+        "7bb21763-4e38-41a9-8569-6d370272bbfc",
+        "3d4cdae3-f002-4eee-a8e1-b1ae1411a057",
+        "4b4362c8-641c-4853-be69-65b4723f741c",
+        "6dadf0f1-48c2-48c4-bbcf-e16de80e7d7b",
+        "d2ab2597-854d-44c2-8a85-7bdc47b60cc5",
+        "9044f609-64ad-4acc-b78c-7c50548b04bb",
+        "2e5d7e2e-700d-4928-9b96-3e1d0aafdd80",
+        "e119171a-74e9-5182-9b10-83ddd19cb70a",
+        "8f060935-9b9a-5798-90db-368863ee8fe2",
+        "5ac7c04e-ab1c-527a-9a61-04afa55740a8",
+        "aa7568c9-ce54-57cb-8c4e-bf192846fdb4",
+        "535bd087-7ef5-59e4-afae-62fe0a35a08f",
+        "93743d54-63a0-58a4-98d3-87a5ef4a4902",
+        "d910d31c-ba66-52a4-8069-5393c2ce3969",
+        "6baca94d-d36b-5de4-9778-5dff06f1216b",
+        "f1605c15-98c9-5545-a1fc-0cc34efe6b1c",
+        "d706c2a0-ec52-4623-9055-64bcaedd2ecd",
+        "eb41dca5-5fc6-4e23-a2fd-45e86b4d2582",
+        "51d35af4-9a5a-41bf-93dc-a66b12a8d68c",
+        "e801aea3-8df9-4a01-8955-2418d5c60156",
+        "8ad4dd8d-3730-48f2-835c-d7646eeb9b46",
+        "e1971a40-e3ff-4abc-a4f8-647c77aab397",
+        "ae0ebf26-c7a1-4130-8d61-59143684a4ef",
+        "b1ebbeb0-acc5-48ce-aa8d-5df2121ea5cd",
+        "2b0dce96-3595-4d86-b56e-3cbd4d60cb4e",
+        "aace2196-2131-4f45-b408-0917fbce7cf5",
+        "9a9ec38c-0bfe-40b4-a33b-dd3bd036653f",
+        "39c3ec74-ec05-408f-a41a-a2cd3b896246",
+        "beb6bd6e-b027-4ac0-95aa-c6b86c13e233",
+        "34e0d6bb-cb0c-4f00-ba6e-b4bf8d569e47",
+        "a2450210-ff9c-40d0-92e0-b271a815b1ca",
+        "ea95c3a0-fa18-4014-b899-a989d1945135",
+        "9ca3ce26-dfec-43e5-93a9-93542bba3200",
+        "a0168f0c-e657-4853-9b08-f42beace16bf",
+        "031056d6-7d12-4304-8282-1d24f77b60bc",
+        "2b82cbe5-682d-4f8f-a380-225872ffad66",
+        "4c8c68e2-7b64-4b11-9bcc-d62352bfa181",
+        "7cbf6e3d-dd08-49a4-8483-161afeff5e66",
+        "7e937703-ce1c-4002-ab71-de468d01d6c9",
+        "dec8c9e2-f2c6-4153-a80c-320f2b54accd",
+        "5c8a2132-c704-4983-8c02-e6f2de99aa63",
+        "d5ea1631-f230-49e2-80d3-572bc13c5789",
+        "e4518b24-e314-47b3-be77-2e3cd83ca8df",
+        "5ec90e8e-b3e9-4b15-b004-79ec9df1b59f",
+        "b9fafca1-b346-492e-8a64-2f5f88913fbb",
+        "a589efd6-6355-4e42-8a6c-7ef3aa4008ec",
+        "eabcfd66-7302-4648-8113-6567660fc51b",
+        "444dd8d1-0bdd-46d6-a1cc-be63bc302735",
+        "9ee4e07d-739e-47c4-9f92-fbafd7205387",
+        "801fc908-29ab-49c9-8c7b-82a9e49fcf18",
+        "dcc4fd83-ca79-482d-adfd-eda8e8a3e32d",
+        "07863471-92b3-4815-8799-0f62b427ebad",
+        "4db89837-dc7c-46da-bab6-64f3ede8188e",
+        "81f7f8bc-2b12-41fe-9581-7db1e7437917",
+        "66c9bf41-1388-4db5-bc9e-3bbd6d506592",
+        "79a9b495-d417-4e1b-93dc-f778dd896506",
+        "3e22c261-1e08-4ecd-acc6-96d825f20ba7",
+        "99c22045-4e03-48d0-8a83-008f573f973b",
+        "8f6808cf-4195-409e-8892-1217d7837f29",
+        "a5091501-9ccf-4d7f-ae33-b59218daf4b9",
+        "8e25ce06-8e77-42fe-be9b-3dc0b55044c8",
+        "c2152c8c-9c09-4199-873d-0ff28c9309f3",
+        "736ef761-7187-419b-9294-ffe521a066ca",
+        "4f6cbe95-f9c4-43db-9cdd-3203e352732c",
+        "9fc718c1-5a47-46ed-82c2-942a8ef953d6",
+        "928c1d16-db9c-4677-9884-09da2547c845",
+        "fc17fe86-7605-4bb5-8b6a-f83ddbd4f6f4",
+        "e0cb122f-1fa9-45f4-a755-3b29ab1199c9",
+        "e53aefdf-96d3-4d9e-812d-5bf70e28bbf1",
+        "174c2ca6-669b-473a-82c2-1a1cb305302a",
+        "9360d58e-8aa7-4fd7-9423-8e6a8ce74b13",
+        "1c43989f-6cff-4376-9462-5aa120fa61dc",
+        "1efab877-bfcd-47c1-8c16-3b143a14e9b8",
+        "8c4bd5c0-0926-4a5d-ab4d-b01dffd77961",
+        "0bb349de-8b8f-4468-8c4e-7adf73f5081f",
+        "42522be4-2420-4192-8bb2-89623f73a8ff",
+        "397ee39c-752f-4e70-bf0d-8868b211b0ff",
+        "6b86cbe0-bde1-44db-af08-7c77b3447993",
+        "d501c73c-a86a-43b7-bff6-fd4cade84c54",
+        "347e146b-15be-4b23-aae9-b44b61e9c1e7",
+        "d4dc9593-b3c4-4f42-8639-a02ad073b6ac",
+        "918f2076-0a8a-45d8-a7da-3f30ed7634b1",
+        "17bd9624-eb90-4b45-bfd8-2c76d1684fca",
+        "5bd60147-4466-4473-ac4f-bb2bd3e8d92a",
+        "0e26a761-c34a-42ed-92c1-a1421b705dd6",
+        "9d36d8a3-9c88-477f-a030-cf42880f630a",
+        "d045c192-eed1-4b93-9b49-3aa9499f16dd",
+        "e6dbb9ad-da36-4914-9684-0df93692c9fc",
+        "2bd8999d-4afe-4c66-8225-a3ec82ffde6b",
+        "8d97d34f-f339-464c-9897-8babe74ac8fa",
+        "83f1af64-ad02-4be9-8c6d-efd1cb2ca235",
+        "74ab90f2-cb85-4764-89dd-533fca906f8d",
+        "3d2e7347-e083-4206-98a0-fcdc83b75502",
+        "9ee144cd-5fb9-4fc3-8aa8-5dd549615190",
+        "a5bd4a02-99f5-44eb-b867-4a92e36eede6",
+        "696a89aa-e583-4f38-8b90-a77364d8604f",
+        "7b286576-dedc-4299-bc10-2edb93ee31db",
+        "d2dd1ea9-059b-4d64-8169-a739b494ba6b",
+        "ca9b9574-9af8-4f9d-9d29-6538048dd452",
+        "e0628d96-ff12-4f81-ab8f-274cac868649",
+        "57f029ca-3b70-494e-960b-321bc34746c3",
+        "2a145df9-8057-4d45-881a-c4e357aef425",
+        "101445ba-5d53-4e6e-9730-dda5c88036de",
+        "26739f28-84bb-495e-86f5-85f09f080db7",
+        "8500b42a-dd23-41ac-9e31-c6c0d86bda28",
+        "789dfa83-3c66-4526-827e-a4016544db8f",
+        "e462ae97-640c-4377-81a2-e0ec08863d67",
+        "f69ab48f-1e80-4580-bce0-2ee683d4dd7f",
+        "92653924-7ff8-4bd3-8acc-3f9fdb1a2290",
+        "dfadd24b-bdf9-42cf-93be-906b1a45d5d0",
+        "2b38c654-5b5d-4fd6-971c-7741c75fa9b6",
+        "b6672056-6e30-4445-b6a0-1e19fb0a724b",
+        "e9a45186-0d62-4ead-88bd-bb4d94ffd10b",
+        "466772f7-9b25-4ae9-8688-722f3db2f1a4",
+        "65123dd4-d079-4567-a7fb-65e97d5642de",
+        "ac2dcc61-d7bf-49b0-9817-3f10e878737d",
+        "2ec69bde-d0ec-4fab-9a27-f348db7d0fcc",
+        "c210ed68-e917-4ae7-a1c6-6d998683bdec",
+        "3b199269-7189-48ab-bb1d-cae035106585",
+        "999d9f1e-8782-4030-a6d2-55ac223124e3",
+        "14cf2cee-01d6-49ee-8c31-aab3f14da970",
+        "6bc816f7-398b-4730-8571-9301a4b2a957",
+        "66a883ab-a783-4abc-8a93-909f4a8c273d",
+        "2537cfa4-1718-4410-b915-fc9626960049",
+        "e3e1f8aa-13c7-461a-bb84-edba3961db51",
+        "dca81f79-427e-4dfb-a004-41438c25ddcb",
+        "d7cb58a9-4552-4670-9980-64178ccde5a0",
+        "663c2aba-6d29-457d-89b1-d01ea1de2ec7",
+        "958b3c71-b1e2-4d73-950d-831251a77578",
+        "e1c49d07-3ca9-4f7f-b03d-bd39ca814d5b",
+        "6f770134-7312-4d6a-bd62-d09b29f07f76",
+        "10143aa3-6961-4f2c-986a-ee08635c9545",
+        "366c7e9b-0248-41aa-8230-3cbb67899de7",
+        "1b84eba6-2a64-4625-910e-354b355619da",
+        "243cf2d6-e597-41b0-bb9a-3147bbc83a1a",
+        "26f528a3-3d63-49f2-b2b2-f538b656f332",
+        "c23730d5-7ab9-44d6-8b7d-676a564ae473",
+        "fb9b000f-3407-4ce0-b73c-cef7555644ba",
+        "2e05811f-34c0-4a8f-a039-717b7670865a",
+        "6dedebe6-b883-4c5a-9cc0-d61587a383ab",
+        "a519c8d9-1fc4-49f3-b84f-eda718aec5d3",
+        "2053f30c-a4df-4576-b709-d8acccbd7019",
+        "e985de52-6198-4df8-aaa1-5277df0d975d",
+        "c1dbebdc-dcc8-42d8-9e22-4071c93e3c40",
+        "96facf7b-9fe5-4584-9ff1-e092fc17f8fb",
+        "7a41b250-a0b6-4430-bcb0-52a93994abac",
+        "c6d7f7e8-c847-44ec-95d9-2a48e8b6e2e8",
+        "8fe0cdbd-b3e2-4729-ba0e-f6150ab798f4",
+        "3fe89a37-b806-4e2a-b3dc-cd423d0dcc41",
+        "b1c5b989-b059-4c79-add3-3a5de0189c2d",
+        "bf7cacf5-5a8c-4795-8f07-9cbe32b7f383",
+        "3062bde5-ba96-4a5c-b028-d5e80a79047e",
+        "11e6e59f-8e6d-4bc5-b38d-e8e2cd73f468",
+        "9e8c76d9-3bf4-402f-af50-2ce2983a398e",
+        "19f9d8a4-01f3-472a-98fc-46374f75d6e3",
+        "8d2d567e-b906-4f38-934d-7f91330e1a43",
+        "17e4f0a9-06db-4c62-8f63-8b5c87c99d97",
+        "db2b8bf4-e475-4979-83a8-36cabf221cb8",
+        "e39fec50-3547-4ee0-a3d8-28c71f42308b",
+        "6c135375-1d5e-4773-9b76-4bc008fd86f2",
+        "b4d916d3-634c-45ee-8a38-263d3b74232f",
+        "326b1636-d3dd-5146-b2cd-97edae8b585a",
+        "3669b5c2-64c8-50cf-8505-e0d9d1ee3ff0",
+        "779c522d-bda0-5ee7-978f-9ac3f0759158",
+        "70371736-bb1e-5a0b-9a65-631a172a1015",
+        "dc27374e-f4ab-5dc6-b5b9-0ecc3b647de0",
+        "cdaffde4-c329-5b16-87d9-eb0167707d84",
+        "c278d57b-dd0d-5e28-b7c2-dabafe80311c",
+        "0920f357-f176-53fe-b18c-332bc69dcd1f",
+        "e9726f6a-5f3b-5170-b24b-33db6f059548",
+        "336cd1bf-9218-4d4d-8e46-7bd0143704eb",
+        "0f1c41bb-efcd-4b68-b74d-0b2b8893da53",
+        "6623b427-df15-4c1c-89fc-7b7331004f19",
+        "dfbb3763-cbe4-4c87-a2ed-51a228b034af",
+        "3231740d-f6ff-48ac-807e-b25b0baa4484",
+        "14e6f471-5f79-4594-8f3b-4398f3942188",
+        "fb3e8442-613e-4463-abd4-beaeaeb3b1b4",
+        "12d64787-de19-42af-86cb-bb673c89717e",
+        "66907cd7-10a5-4136-b4c3-a577edc0b982",
+        "bd8c5d4b-22bf-4c85-9751-89863c1c057f",
+        "44a4a23c-d65a-4459-8a89-5782daa25932",
+        "c36b3537-1f7e-45ff-ad93-48ff51973d92",
+        "9469775f-7368-4934-b87a-2d8303d0260b",
+        "551f906e-927a-4101-86da-1ff44adee47d",
+        "3f3b6539-7d6a-4f58-8754-463f7d71da31",
+        "6c82b1fa-1b4f-4da9-8927-d6b84e15434f",
+        "134fd0dd-fde4-454b-b8bd-0048070cf993",
+        "2c13b712-d9a0-4277-8321-6f3320b41435",
+        "a4040fd9-5f32-45fb-9849-0aeaabd886e8",
+        "454d0886-0722-40ae-8f7e-6bcac901a125",
+        "8a25249e-e188-485c-9f8b-ad968f62aeaf",
+        "a1a7d4c1-451d-4b81-9fc2-96148b34ea18",
+        "77536331-59a5-450a-846e-0968394ba84e",
+        "b88feba5-8309-4661-8097-9405f2ef623c",
+        "b95e9bba-6224-4025-b054-80e36cc2352e",
+        "a574d366-8080-43a3-a781-cd902bc11ca9",
+        "ac87bf2a-52cc-4d00-9e08-2d5bf15a8bac",
+        "57d54243-40d2-449f-bfa8-fdb4653b5edf",
+        "6078d970-8573-4167-bb6f-bc8120ca9c38",
+        "f63e4cf5-973d-41ff-8c7c-393bbaded7c3",
+        "bde3df23-a971-47bb-87ca-85d03a29756f",
+        "87ba2c30-cb32-4482-860b-c2bdc8f7083e",
+        "1647a5ae-ee0c-4422-a17c-79de24a1a185",
+        "b366541a-fcde-4608-86ba-cab3d9094611",
+        "d0e57005-135f-4c52-b9bc-9c257032387a",
+        "f4c36037-4f34-4114-a884-c0d5c85467e9",
+        "12b3c016-a0d7-47ab-8182-81feb1b2be41",
+        "d05352b8-9c8d-473e-bcc1-ef14644ebe2e",
+        "b707face-4fe1-4052-a961-66b1875ec38a",
+        "e6e56bac-ebd5-4607-a1f0-b5ea8f1f5222",
+        "b748ddf0-ea7b-4438-bc28-9cdecdff6e86",
+        "d4837f8d-49be-40da-a098-3fd97f64bf93",
+        "ca839b7a-7371-4682-9fb7-f56e23c72c1c",
+        "4690e028-77c2-4afb-87a1-39a73954b87e",
+        "f0659242-7804-4c62-8158-ce525d431431",
+        "bf64a1e9-1814-4ece-9105-4262f3e43eea",
+        "673ae48a-2b06-4ab1-9f55-ddd9df1d861b",
+        "80f8b58f-b882-43e9-b243-7175e93e9745",
+        "11ba0495-0235-4ca5-8b11-a58fcec24739",
+        "d6cfcfa2-92fe-451d-8ed9-0cea4db222c2",
+        "09755621-ed9d-41f4-8e6d-b9e0569dff83",
+        "e8fb1689-1890-4823-b79e-86772aa84b12",
+        "b0642c9e-1059-4f5f-9e7f-bf645632d75c",
+        "439bc912-5bd9-48e4-9de8-987831a254bd",
+        "bb52e08c-253e-4ade-bc33-4a5b361bfc3e",
+        "0d46f41d-739c-4028-95f2-da7bf7037cac",
+        "012f52c8-20d7-4593-9132-a623444c9c74",
+        "d6209620-00e4-466b-b145-2619870af424",
+        "8ee84682-35c9-43d7-945c-c834a6652156",
+        "7d2c589d-2bd8-4b3a-8173-cc200b031a2c",
+        "2eb05e3c-5900-4eca-beb7-ab1c414d2b61",
+        "120cce43-dcd2-43e0-b865-7a7134348025",
+        "0cb32924-97dd-44fb-bb4d-5813493f1b0a",
+        "dcb0b4bd-9c3d-4c94-8a57-8759d9cc5f29",
+        "b076e456-9913-4d75-9d29-6c724818df36",
+        "32828f91-205d-4ff0-aef4-d59ccd8172a4",
+        "4e7f861d-ecc7-42f1-9986-a181d00aa842",
+        "ff5687c4-1ec6-4720-94eb-cf08a9a55b9a",
+        "575aa57c-8d54-410c-b21d-58f3420cb314",
+        "b25e0614-08e5-4a92-bb77-8612f109afa1",
+        "9f4f43c2-2f9d-476d-b19b-f332177165e1",
+        "2d31b78e-c391-4f4d-90e1-a0c1bc8fd1ef",
+        "dc553c0e-dbce-41f2-b0f4-b0b418d72c40",
+        "4c66ee3c-ca07-436e-9867-83cd0e123ac5",
+        "17c5a684-c031-4990-96be-18a07cf92cd9",
+        "da5971e4-90cb-45f7-a2be-4dd1a25c07a9",
+        "b123d3df-cf56-415f-81f5-74c4753bf97e",
+        "ba117c7e-9e37-4ad4-98c9-037241b75951",
+        "c34abf6d-0960-447b-9f3f-c895410602e1",
+        "9b68a25b-62c6-46c9-b139-ae66381d1571",
+        "29cc2e14-8b49-4e2d-82c8-58f329b76144",
+        "dc6e9ec7-3339-4012-a595-7891bf37f920",
+        "fec1b187-6c6d-4326-a139-fa34a0902506",
+        "e838a9b5-ef1e-4ae7-b35a-9e1f4e93c939",
+        "7f2893f8-3343-43c6-8ad4-fd4fd071086e",
+        "d8151bd4-a30d-46d6-a41a-326f8caffd41",
+        "8b2e8b8e-216e-444f-9852-6c7f75a75183",
+        "84961d73-034a-4c34-bb84-af5c581f288c",
+        "11ed5a4d-4f91-42b8-862c-ec3c9b262251",
+        "cc6adac1-a0fd-4f1c-a092-feac38273854",
+        "3329cb1f-b871-4d57-8012-4ae0739e92f4",
+        "d9841fc4-520a-4e1c-a809-ee6e1cf96257",
+        "cfbf2566-c0dc-4e34-9fc2-6c03d1ef60c9",
+        "bfca7ea4-94ac-4cb2-b402-565ef42e8277",
+        "9f10b188-b65c-46d3-b9fd-8af6c607e8a7",
+        "f6fb737c-b6cd-4a22-86f4-f57256eecffd",
+        "f54a4ffc-57da-474b-ae19-f1846a0d0aa7",
+        "b790997e-62c8-438a-9e82-181a33c87c0f",
+        "a85751a0-736c-4fac-ba27-99b8e171c8bc",
+        "17a16a8d-b3e5-41a5-9088-3c70d3c554c1",
+        "4e859fd4-2ebf-436d-897c-90255416b4f4",
+        "ad0ef7a5-daf6-4429-97c0-4a4817be6171",
+        "59b78e87-ec3f-4fe7-b281-0ea5c98a80ba",
+        "ba00bfe3-e5b8-4b9b-8a16-07fdb1ae3496",
+        "28d13de9-b4c8-4796-b96c-886341d22c74",
+        "48e60f99-8da8-40fe-a7a2-bd1553c1e0ab",
+        "171c10f9-0298-44f9-ac59-3a5dec973d7f",
+        "1a6ee50b-5398-454a-bf45-f2486a01bb25",
+        "800f5829-0f4a-44f8-b263-f36f9f2d6929",
+        "77588c28-1e1f-4863-a694-6ab529696a26",
+        "b3a664a2-7bc9-4674-a0ea-bd83d8fc8d82",
+        "725cc576-a7b1-47a0-85c8-721777cfc598",
+        "11409886-959f-4abc-9def-3c7e4b5bfdb8",
+        "ce3a3929-41bf-4516-afb3-4f2473715953",
+        "0e615722-875d-434a-aa32-272c4ceac422",
+        "7d3bc353-515f-4f50-b899-e6b6c0187dea",
+        "6a62be8e-4be3-4d5c-a976-0393fd9fd8b6",
+        "6368564a-52a7-4643-a668-809f9091b2de",
+        "d80c93be-df07-4017-8137-4b81e949de05",
+        "73f54f36-8649-4b18-b89c-367c0076aa43",
+        "a7759102-e2eb-4ab1-884f-056e6fc834f3",
+        "27b2c899-ef68-4c9d-b25c-8c7e0a04a93d",
+        "489b5118-b235-417a-8fdb-05f3acfa04b3",
+        "6a45dd7b-3d9f-400c-9473-a4d580939f16",
+        "a86bec1b-b1ed-485f-80b0-69a84c26c6d3",
+        "d20a79d2-4d13-4035-8183-5c4de5b4eb04"
+      ]
+    }
+  },
+  {
+    "capability": "capability.semantic_compatibility.match_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.086831+00:00",
+    "summary": {
+      "contracts_scanned": 2673,
+      "syntactic_only_rejected": 9,
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "network.multi_network.spawn_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.094801+00:00",
+    "summary": {
+      "networks_built": 3,
+      "networks_executed": 3,
+      "network_ids": [
+        "d0550f75-4eb4-582f-9e95-56d66e24b5f1",
+        "9b2ebc89-94d2-55a6-8e28-500aa90d9065",
+        "ca924c77-38cc-58ce-a1d7-43fd3649c08f"
+      ],
+      "total_bifurcations": 6,
+      "total_convergences": 3,
+      "cartesian_avoided": true
+    }
+  },
+  {
+    "capability": "network.composition_of_compositions.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.101972+00:00",
+    "summary": {
+      "composed_network_id": "91bc547d-ed4d-5d16-911a-afa007f81fb8",
+      "source_networks": [
+        "d0550f75-4eb4-582f-9e95-56d66e24b5f1",
+        "9b2ebc89-94d2-55a6-8e28-500aa90d9065",
+        "ca924c77-38cc-58ce-a1d7-43fd3649c08f"
+      ],
+      "premises_preserved": true,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "relations.higher_order_network.expand_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.111540+00:00",
+    "summary": {
+      "meta_relations_created": 2,
+      "meta_ids": [
+        "5741d14a-5b1a-533e-9b39-9222554ce5f0",
+        "4a36c7fe-d3d9-51ce-a099-0793c73158fd"
+      ],
+      "reciprocity_is_symmetry": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "science.historical_reuse_suite.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.114642+00:00",
+    "summary": {
+      "retrieved_count": 9,
+      "missing_count": 0,
+      "manual_reentry_used": false
+    }
+  },
+  {
+    "capability": "science.sensitivity_sweep.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.119078+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "derived_id": "3f15176b-2083-5f6f-9ea6-618b3fe798e5",
+      "dp_L_ratio": 2.033105,
+      "power_L_ratio": 3.049657,
+      "limits": [
+        "valid_only_within_blasius_smooth_pipe_regime_4000_to_1e5",
+        "analytic_scaling_sensitivity_not_measured"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "math.prime_spectral_compare.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.126227+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "derived_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+      "x": 100000,
+      "exact_pi_x": 9592,
+      "x_over_ln_x": 8685.889638,
+      "li_x": 9644.819165,
+      "residual_pi_minus_li": -52.819165,
+      "riemann_solved": false
+    }
+  },
+  {
+    "capability": "math.spectral_invariant.analyze_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.126295+00:00",
+    "summary": {
+      "analyzed_count": 2,
+      "invariants_found": [
+        "dimensionless_similarity",
+        "asymptotic_error_bound",
+        "topological_degree"
+      ],
+      "external_repos_modified": false,
+      "open_problem_solved": false
+    }
+  },
+  {
+    "capability": "science.coupled_physics.verify_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.126330+00:00",
+    "summary": {
+      "coupled_valid": true,
+      "shared_variables": [
+        "f"
+      ],
+      "scale_compatible": true,
+      "unit_compatible": true,
+      "reason": "coupled_via_shared_variables_and_scale"
+    }
+  },
+  {
+    "capability": "science.coupled_physics.verify_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.126353+00:00",
+    "summary": {
+      "coupled_valid": false,
+      "shared_variables": [],
+      "scale_compatible": false,
+      "unit_compatible": true,
+      "reason": "rejected_independent_uncoupled_models"
+    }
+  },
+  {
+    "capability": "biology.living_mechanisms.network_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.132496+00:00",
+    "summary": {
+      "network_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+      "domains_covered": 10,
+      "mechanisms_linked": 10,
+      "analogy_is_cognitive_proof": false,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "biology.obsidia_correspondence.qualify_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.132544+00:00",
+    "summary": {
+      "qualified": true,
+      "correspondence_type": "structural_heuristic_analogy_only",
+      "proof_claimed": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "language.symbolic_writing.qualify_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.132566+00:00",
+    "summary": {
+      "qualified_count": 3,
+      "pronouns_blocked_as_concepts": 1,
+      "chinese_ideogram_only_rejected": true,
+      "brody_linguistique_rebuilt": false
+    }
+  },
+  {
+    "capability": "concept.g1_g2_g3_deepen.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.137581+00:00",
+    "summary": {
+      "deepened_count": 6,
+      "network_id": "f2577d24-ab6d-5597-bf1e-a7d562ff6f84",
+      "descriptive_vs_operational_distinguished": true,
+      "mechanisms_invented": false,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "dimension.fifteen_composed.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.143019+00:00",
+    "summary": {
+      "transform_id": "92be7558-018c-5072-848b-8f1fd5af8b80",
+      "sequences_executed": 2,
+      "invariants_conserved": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "fine_scalar_resolution_on_macro_shift"
+      ],
+      "unlocked_paths": [
+        "path_seq_0",
+        "path_seq_1"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "representation.multi_converge.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.143064+00:00",
+    "summary": {
+      "connected_count": 12,
+      "representations": [
+        "graph",
+        "fractal",
+        "ARS",
+        "ARD",
+        "MemZum",
+        "Continuum",
+        "symbols",
+        "Tree34",
+        "chronology",
+        "geography",
+        "equation",
+        "model"
+      ],
+      "invented_coords_weights": false,
+      "hierarchy_is_fractal": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_deep.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.143077+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "circulation_pairs": 12,
+      "single_order_enforced": false
+    }
+  },
+  {
+    "capability": "method.historical_composed.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.143085+00:00",
+    "summary": {
+      "executed_count": 8,
+      "compositions": [
+        [
+          "Reciprocity",
+          "Invariants"
+        ],
+        [
+          "Exponential_Balance",
+          "Residuals"
+        ],
+        [
+          "AVDR",
+          "Continuum"
+        ],
+        [
+          "Fractal_Inference",
+          "Anti_Ouroboros"
+        ]
+      ],
+      "formalisms_invented": false,
+      "declared_as_executed_rejected": true
+    }
+  },
+  {
+    "capability": "history.universal_knowledge_net.consolidate_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.168650+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "non_western_preserved": true,
+      "succession_is_causality": false,
+      "events_count": 79
+    }
+  },
+  {
+    "capability": "interdisciplinary.structural_compare.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.168692+00:00",
+    "summary": {
+      "compared": true,
+      "correspondence_level": "formal_structural_correspondence_under_conditions",
+      "lexical_only_rejected": true,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "confrontation.models_qualify.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.168708+00:00",
+    "summary": {
+      "confrontation_status": "shared_premise_correlated",
+      "shared_premises": [
+        "8324c0ce-b6a1-50bd-890f-6577a4376ab7"
+      ],
+      "independent_confirmation_claimed": false,
+      "auto_merged": false
+    }
+  },
+  {
+    "capability": "propagation.large_scale_recursive.trigger_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.168724+00:00",
+    "summary": {
+      "triggered": true,
+      "reactivated_ids": [
+        "54e27bad-66b9-5452-8fb5-96d82cc037b2",
+        "0b7f73a1-4baf-5d35-9f2c-eb826bfa0fa2",
+        "c3b35680-f325-584f-bddd-e67f89afbadb",
+        "47060a30-dccb-4aaa-93ff-75d373297edd",
+        "7bb21763-4e38-41a9-8569-6d370272bbfc"
+      ],
+      "skipped_duplicates": 0,
+      "trace_loop_blocked": true
+    }
+  },
+  {
+    "capability": "acquisition.conditional_gate.check_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.168729+00:00",
+    "summary": {
+      "acquisition_authorized": false,
+      "default_mode": "internal_canonical_exploitation"
+    }
+  },
+  {
+    "capability": "campaign.v065_wave_step.exec_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:07.169390+00:00",
+    "summary": {
+      "waves_completed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "cursor_offset": 40000,
+      "status": "completed"
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:15.294100+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v065.json",
+      "manifest_updated": true,
+      "node_count": 172426,
+      "relation_count": 142461,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v065_exploitation.compute_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:15.294259+00:00",
+    "summary": {
+      "metrics": {
+        "intellectual_objects_exploited": 19999,
+        "cumulative_distinct_ids_covered": 40000,
+        "disciplines_covered": 5,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions_executed": 1,
+        "networks_built": 3,
+        "networks_executed": 3,
+        "bifurcations_explored": 6,
+        "convergences_obtained": 3,
+        "historical_results_reused": 9,
+        "inverse_transformations_executed": 1,
+        "conceptual_knowledge_deepened": 6,
+        "mechanisms_composed": 10,
+        "relations_created": 2,
+        "meta_relations_created": 2,
+        "network_to_network_relations": 1,
+        "historical_methods_executed": 8,
+        "multidimensional_transforms_executed": 2,
+        "invariants_verified": 5,
+        "representations_connected": 12,
+        "derived_knowledge_created": 2,
+        "propagation_results_produced": 5,
+        "new_business_responsibilities": 28,
+        "historical_operators_deepened": 6,
+        "canonical_patrimony_growth_nodes": 11,
+        "disk_free_gb": 114.519
+      },
+      "named_examples": [
+        {
+          "name": "Fluid_Sensitivity_Sweep_V065",
+          "source_ids": [
+            "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+          ],
+          "derived_id": "3f15176b-2083-5f6f-9ea6-618b3fe798e5",
+          "data_origin": "real_canonical_persisted_result_plus_chosen_scale(u=1.5)",
+          "dp_L_ratio": 2.033105,
+          "power_L_ratio": 3.049657,
+          "limits": [
+            "valid_only_within_blasius_smooth_pipe_regime_4000_to_1e5",
+            "analytic_scaling_sensitivity_not_measured"
+          ],
+          "epistemic_status": "calculated_result"
+        },
+        {
+          "name": "Prime_Exact_Asym_Li_Comparison_V065",
+          "derived_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+          "data_origin": "deterministic_analytic_and_sieve_computation(x=100000)",
+          "x": 100000,
+          "exact_pi_x": 9592,
+          "x_over_ln_x": 8685.889638,
+          "li_x": 9644.819165,
+          "residual_pi_minus_li": -52.819165,
+          "riemann_solved": false,
+          "epistemic_status": "calculated_result"
+        },
+        {
+          "name": "Biological_Collective_Mechanism_Network_V065",
+          "derived_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+          "data_origin": "canonical_structural_synthesis",
+          "domains_covered": 10,
+          "analogy_is_cognitive_proof": false,
+          "epistemic_status": "structural_network"
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v065_invariants.verify_v065",
+    "ok": true,
+    "timestamp": "2026-12-09T18:53:15.303621+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v065_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2673
+    }
+  }
+]

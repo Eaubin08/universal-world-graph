@@ -1,0 +1,79 @@
+{
+  "status": "OK",
+  "raw_nodes_contracted": 438,
+  "quotient_summary": {
+    "quotient_nodes": 14,
+    "quotient_edges": 50,
+    "lambda2": 1.950324,
+    "multiplicity_detected": false
+  },
+  "point_cloud_samples": [
+    {
+      "quotient_domain": "mathematics",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.086357,
+        -0.040645
+      ]
+    },
+    {
+      "quotient_domain": "biology",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        0.009322,
+        0.00552
+      ]
+    },
+    {
+      "quotient_domain": "evidence",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.093341,
+        -0.081012
+      ]
+    },
+    {
+      "quotient_domain": "exploration_step",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.081905,
+        0.070602
+      ]
+    },
+    {
+      "quotient_domain": "physics",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.09124,
+        -0.091439
+      ]
+    },
+    {
+      "quotient_domain": "knowledge_gap",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.082856,
+        -0.191797
+      ]
+    },
+    {
+      "quotient_domain": "observation",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        -0.082706,
+        -0.065573
+      ]
+    },
+    {
+      "quotient_domain": "exploration_dimension",
+      "coordinate_type": "calculated_quotient_laplacian_embedding",
+      "coords": [
+        0.03787,
+        0.053999
+      ]
+    }
+  ],
+  "invented_coordinates_or_weights": false,
+  "geometric_proximity_is_semantic_equivalence": false,
+  "projection_properties_assumed_global": false
+}

@@ -1,0 +1,33 @@
+{
+  "checkpoint": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_after_convergence_block_001.sqlite3",
+  "checkpoint_logical_sha256": "f10a752c6f05dde6d1b50f38fd76c1ea838e43a0ca57d21e863a7eefbcbe08e1",
+  "checkpoint_metrics": {
+    "bytes": 1642315776,
+    "events": 10826,
+    "integrity": "ok",
+    "jobs": 1,
+    "nodes": 166123,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_after_convergence_block_001.sqlite3",
+    "relations": 125352,
+    "revisions": 614,
+    "sha256": "54d0f415d86a31a10202164d4270c6745ab5990988ec3229eb450e71e9e61596"
+  },
+  "copy_method": "sqlite3.Connection.backup online snapshot",
+  "created_with": "UWG candidate_persistence_v040",
+  "logical_contents_match": true,
+  "overwrite_performed": false,
+  "schema_version": "uwg.sqlite.checkpoint.v1",
+  "source": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+  "source_logical_sha256": "f10a752c6f05dde6d1b50f38fd76c1ea838e43a0ca57d21e863a7eefbcbe08e1",
+  "source_metrics": {
+    "bytes": 1642315776,
+    "events": 10826,
+    "integrity": "ok",
+    "jobs": 1,
+    "nodes": 166123,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+    "relations": 125352,
+    "revisions": 614,
+    "sha256": "f866d66371eb5499a6a9247f5f333de7831dca7b9ab51665b3325b4a1a492966"
+  }
+}

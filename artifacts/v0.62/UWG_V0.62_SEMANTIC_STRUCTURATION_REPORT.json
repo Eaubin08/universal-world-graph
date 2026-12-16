@@ -1,0 +1,183 @@
+{
+  "version": "0.62",
+  "linguistic_distinguish": {
+    "inspected": 60,
+    "by_semantic_role": {
+      "pronoun_unresolved": 1,
+      "concept": 19,
+      "lexical_unit": 40
+    },
+    "unresolved_pronouns": [
+      {
+        "id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "label": "them",
+        "preserved": true
+      }
+    ],
+    "non_destructive": true,
+    "brody_reconstructed": false
+  },
+  "referent_resolve": {
+    "resolved_count": 59,
+    "ambiguities_preserved": 1,
+    "resolutions": [
+      {
+        "id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+        "role": "concept",
+        "domain": "earth_science"
+      },
+      {
+        "id": "02a344f3-56c2-5d13-bd37-5d7932944369",
+        "role": "concept",
+        "domain": "biology"
+      },
+      {
+        "id": "02952d87-ad60-584f-9538-3d1a46238a11",
+        "role": "concept",
+        "domain": "biology_and_chemistry"
+      },
+      {
+        "id": "028b405b-4e64-580a-a22d-3baef587b11b",
+        "role": "concept",
+        "domain": "biodiversity and palaeontology"
+      },
+      {
+        "id": "028b1b56-2fd9-5400-8644-57e7296ea6a3",
+        "role": "concept",
+        "domain": "chemical kinetics and mathematical modelling"
+      },
+      {
+        "id": "02835878-e4b0-57d9-8220-a22d8f11860e",
+        "role": "concept",
+        "domain": "ecology"
+      },
+      {
+        "id": "0279fde5-3703-5b55-8662-0664f712e0c7",
+        "role": "concept",
+        "domain": "chemical kinetics and mathematical modelling"
+      },
+      {
+        "id": "0270099e-b65c-51e3-bb3f-f377ee779d42",
+        "role": "concept",
+        "domain": "evolutionary biology"
+      },
+      {
+        "id": "026debf0-5523-5c88-a6f4-b34a482581c5",
+        "role": "lexical_unit",
+        "domain": "world_history"
+      },
+      {
+        "id": "026ba511-1b49-5930-8132-f8e0a67f9dad",
+        "role": "concept",
+        "domain": "chemistry_and_thermochemistry"
+      },
+      {
+        "id": "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+        "role": "lexical_unit",
+        "domain": "hydrology"
+      },
+      {
+        "id": "0029054f-a823-52ca-9c47-25ad00e311a6",
+        "role": "concept",
+        "domain": "chemistry_and_thermochemistry"
+      },
+      {
+        "id": "0028618c-1440-57d1-96ea-5f257b39f03a",
+        "role": "concept",
+        "domain": "biology"
+      },
+      {
+        "id": "0023e961-9b50-5c5d-a27c-0242fe650a6d",
+        "role": "concept",
+        "domain": "biodiversity and palaeontology"
+      },
+      {
+        "id": "001c7b77-4565-50d5-9020-d00bde7e6f2a",
+        "role": "concept",
+        "domain": "physics"
+      },
+      {
+        "id": "0015d95f-4c92-584c-b424-b13b600b8a1f",
+        "role": "lexical_unit",
+        "domain": "mathematics_computing"
+      },
+      {
+        "id": "000f07b2-776a-542f-85ac-009e08523759",
+        "role": "concept",
+        "domain": "chemistry_and_thermochemistry"
+      },
+      {
+        "id": "000b5eec-462b-5756-a80c-f70475246f96",
+        "role": "concept",
+        "domain": "physics"
+      },
+      {
+        "id": "0008d41d-1049-5364-bd13-3c3fc0726e31",
+        "role": "concept",
+        "domain": "chemistry_and_thermochemistry"
+      },
+      {
+        "id": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+        "role": "lexical_unit",
+        "domain": "computer_science"
+      },
+      {
+        "id": "00059877-d361-5518-b2ff-e4b361d2c799",
+        "role": "concept",
+        "domain": "hydrology"
+      },
+      {
+        "id": "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "role": "concept",
+        "domain": null
+      },
+      {
+        "id": "ded95bc4-d650-5e10-81c6-015802571439",
+        "role": "lexical_unit",
+        "domain": "thermodynamics"
+      },
+      {
+        "id": "a1b3ddb5-e650-55ee-9f6b-75dfba9e076b",
+        "role": "lexical_unit",
+        "domain": "thermodynamics"
+      },
+      {
+        "id": "8a182c19-1983-5792-b70c-3c4e6152be29",
+        "role": "lexical_unit",
+        "domain": "thermodynamics"
+      }
+    ]
+  },
+  "semantic_structure": {
+    "structured_count": 19,
+    "structured_ids": [
+      "a5dbe2bd-aa68-5503-b0e0-dbec58d82b60",
+      "bff8642b-1618-59c4-9e55-1908f93b0d15",
+      "265dc1f5-c38b-5b6f-a702-690b7692129f",
+      "991c2c78-98cf-5e07-a82c-45422fd92d33",
+      "0041bd92-b0c8-5cc3-94d5-cd7ea30d8355",
+      "6bdcd94b-08a9-5d9a-8a7b-f0c43b23bef9",
+      "158d2c66-ace6-5414-b1b8-444f5b9d23df",
+      "3b8711eb-a9e8-56c2-8cb6-8a0f3776c390",
+      "3c934411-a97d-5583-a74f-19a50ed92167",
+      "50342100-c358-5a13-9d69-77c0737b0343",
+      "f6917cf8-20d4-5dd4-ac1e-e04f9f0442ed",
+      "6498ac10-8160-55d6-a214-3bd1ac3e8abc",
+      "58633d53-11d0-5a80-bd20-665e83416d6a",
+      "cdac3e41-9ee1-5c1d-b146-09425d700f22",
+      "d717778c-11d9-5040-952a-b3532fa6a149",
+      "aa58251b-5429-5641-9268-142e8923d20d",
+      "0ff0b308-79b1-5a69-8b8a-3ead7493c6b5",
+      "048fd527-d4c0-50f4-8948-faaba9fbf24c",
+      "62c3ed8f-8c84-5c77-8fa4-ea696d1097ec"
+    ],
+    "sqlite_id_as_proof_rejected": true
+  },
+  "relation_nature": {
+    "inspected": 300,
+    "by_nature": {
+      "structural": 300
+    },
+    "linguistic_blocked_from_science": true
+  }
+}

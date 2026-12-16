@@ -1,0 +1,69 @@
+{
+  "chemical_equilibrium": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "3116475a-14fc-5e3e-a5f3-0a3e92fb41ca",
+    "delta_G0_J_mol": -12421.149585,
+    "unit": "J/mol",
+    "limits": [
+      "ideal_dilute_activity_assumption"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "boltzmann": {
+    "executed": true,
+    "blocked": false,
+    "derived_id": "d82163ed-3541-5e28-9911-af7b02f9cf8d",
+    "boltzmann_ratio": 0.3684522952810066,
+    "unit": "dimensionless",
+    "limits": [
+      "canonical_ensemble_thermal_equilibrium"
+    ],
+    "empirical_validation_claimed": false
+  },
+  "biology_deepened": {
+    "retrieved_v065": true,
+    "deepened_network_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+    "domains_deepened": 10,
+    "analogy_is_cognitive_proof": false,
+    "persisted": true
+  },
+  "language_history": {
+    "trees": 34,
+    "categories": 8,
+    "seven_temporalities_preserved": true,
+    "writing_systems_linked": [
+      "cuneiform",
+      "hieroglyphs",
+      "chinese_writing",
+      "alphabets",
+      "math_notation"
+    ],
+    "succession_is_causality": false,
+    "brody_linguistique_rebuilt": false
+  },
+  "representations": {
+    "connected_count": 12,
+    "global_local_bridged": true,
+    "invented_coords_weights": false,
+    "obsidia_reconstructed": false
+  },
+  "historical_methods": {
+    "executed_count": 20,
+    "methods_executed": [
+      "Reciprocity",
+      "Exponential_Balance",
+      "Fractal_Inference",
+      "Mirror",
+      "Automorphism",
+      "Invariants",
+      "Residuals",
+      "AVDR",
+      "Continuum",
+      "Anti_Ouroboros"
+    ],
+    "formalisms_invented": false,
+    "open_problem_solved": false,
+    "external_repos_modified": false
+  }
+}

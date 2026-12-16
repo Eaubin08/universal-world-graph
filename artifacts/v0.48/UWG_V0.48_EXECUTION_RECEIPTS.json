@@ -1,0 +1,357 @@
+{
+  "candidate": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_candidate.sqlite3",
+  "executions": {
+    "chinese_6": {
+      "ideographs_only_rejected": true,
+      "liu_shu_category": "phono_semantic",
+      "record_id": "a32d9857-819f-5458-b44d-af6a57a5bb7b"
+    },
+    "dag_v1": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "executed": [
+        "s1"
+      ],
+      "inputs_hash": "edebcf45-3a8e-55c2-890e-dc5d3f26ee99",
+      "internal_partial": false,
+      "operator_versions_hash": "688cba47-8e83-5180-879a-d9eaa037570b",
+      "plan_id": "uwg-v048-input-ver-dag",
+      "plan_version_hash": "9e1fd883-9595-5367-9aa1-1d30ae4b27de",
+      "reused_steps": [],
+      "stale_cache_invalidated": false
+    },
+    "dag_v2_invalidated": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "executed": [
+        "s1"
+      ],
+      "inputs_hash": "5b2c8a12-a24a-5619-befe-0f95ac20c0fa",
+      "internal_partial": false,
+      "operator_versions_hash": "688cba47-8e83-5180-879a-d9eaa037570b",
+      "plan_id": "uwg-v048-input-ver-dag",
+      "plan_version_hash": "9e1fd883-9595-5367-9aa1-1d30ae4b27de",
+      "reused_steps": [],
+      "stale_cache_invalidated": true
+    },
+    "dirichlet_l": {
+      "l_value": {
+        "imag": 0.0,
+        "real": 0.9159600388068315
+      },
+      "mod_q": 4,
+      "proof_claimed": false
+    },
+    "epistemic_5way": {
+      "empirical_validation_established": false,
+      "epistemic_class": "sourced_calculation"
+    },
+    "g3_gate": {
+      "calculable": false,
+      "missing_for_calculable": [
+        "equation",
+        "parameters_or_variables",
+        "units"
+      ],
+      "missing_for_simulable": [
+        "equation",
+        "parameters_or_variables",
+        "units",
+        "transition_rule_or_ode"
+      ],
+      "model_id": "missing-model",
+      "simulable": false
+    },
+    "hist_extend": {
+      "event_ids": [
+        "b95c0fa5-d85d-519e-bbcc-17e7e35ada1f",
+        "4c7069bf-281c-5d1b-ae39-3196949215a2",
+        "b5894000-5ac3-5a64-8bce-ea11f8273015",
+        "7b34db10-16b4-5b62-83a9-09b6961db19a",
+        "7f80499e-6da8-52a1-8f68-4d8bf889d817",
+        "6bb1fdca-db76-5a32-a151-35167094a90f",
+        "ba7c28de-2a46-58d7-8263-db4f140f5ba1",
+        "27d77148-4e80-512c-b1ef-4d5e12a03866",
+        "13945289-e4be-51d1-a2af-3aaa1b03d7b9",
+        "10ffcc80-4273-59ce-b0dd-300d5e437d75"
+      ],
+      "reused_count": 10
+    },
+    "laplace": {
+      "laplace_transform": "1/(s + 3)"
+    },
+    "multi_provider_acq": {
+      "attempted": 6,
+      "http_succeeded": 6,
+      "interpreted_chars": 26096,
+      "knowledge_constructed": 6,
+      "providers_exploited": [
+        "api.crossref.org",
+        "api.gbif.org",
+        "dlmf.nist.gov",
+        "en.wikipedia.org",
+        "export.arxiv.org",
+        "webbook.nist.gov"
+      ],
+      "raw_bodies_retained": false,
+      "results": [
+        {
+          "comprehension_id": "408d4b63-0e7e-5350-a808-11fe182e15e1",
+          "extracted_total": 19,
+          "format": "html",
+          "host": "webbook.nist.gov",
+          "http_succeeded": true,
+          "interpreted_chars": 5263,
+          "source_id": "40d690b2-1fcf-53ae-8d05-6bf24c6173fc",
+          "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=1#Thermo-Gas"
+        },
+        {
+          "comprehension_id": "0ad95b4f-fc63-5290-8d5d-7e5d7b94a7b3",
+          "extracted_total": 34,
+          "format": "html",
+          "host": "dlmf.nist.gov",
+          "http_succeeded": true,
+          "interpreted_chars": 9933,
+          "source_id": "2a937652-0220-5594-8304-c077861a21e2",
+          "url": "https://dlmf.nist.gov/25.2"
+        },
+        {
+          "comprehension_id": "4137db0a-f258-5c44-9e52-2403a5f30dab",
+          "extracted_total": 19,
+          "format": "html",
+          "host": "en.wikipedia.org",
+          "http_succeeded": true,
+          "interpreted_chars": 2006,
+          "source_id": "43ab31f0-49a4-5236-a901-80879a0e2902",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Navier%E2%80%93Stokes_equations"
+        },
+        {
+          "comprehension_id": "ae3b8bc3-bd37-5875-af49-63dd43ebc2eb",
+          "extracted_total": 16,
+          "format": "html",
+          "host": "api.crossref.org",
+          "http_succeeded": true,
+          "interpreted_chars": 7318,
+          "source_id": "13632d7a-e27f-52ac-bc86-d2251d77286a",
+          "url": "https://api.crossref.org/works?query=riemann+zeta+function&rows=2"
+        },
+        {
+          "comprehension_id": "fbca0999-48ad-5b9b-983e-8484dbd1f6a5",
+          "extracted_total": 17,
+          "format": "xml",
+          "host": "export.arxiv.org",
+          "http_succeeded": true,
+          "interpreted_chars": 1145,
+          "source_id": "942dc97b-224f-5ecc-b449-8c8df9fdbe41",
+          "url": "https://export.arxiv.org/api/query?search_query=all:navier+stokes&max_results=2"
+        },
+        {
+          "comprehension_id": "fdfe7829-b923-5489-9e7f-0050dd3331b0",
+          "extracted_total": 3,
+          "format": "html",
+          "host": "api.gbif.org",
+          "http_succeeded": true,
+          "interpreted_chars": 431,
+          "source_id": "4279fb97-c2a7-5675-bfcf-4aadfa398ff5",
+          "url": "https://api.gbif.org/v1/species/match?name=Apis+mellifera"
+        }
+      ]
+    },
+    "ns_enstrophy": {
+      "kolmogorov_length_m": 0.00017782794100389227,
+      "kolmogorov_time_s": 0.03162277660168379,
+      "regularity_solved": false,
+      "reynolds": 100000.00000000001
+    },
+    "schwarzschild": {
+      "schwarzschild_radius_m": 2953.383939028493,
+      "time_dilation_factor": 0.9999978793498359
+    },
+    "swarm_sim": {
+      "bio_analogy_is_proof": false,
+      "final_pheromone": 1.9126457808987483
+    },
+    "symbol_8": {
+      "chain_id": "28d951a0-d99b-5fb5-b888-9f07b787952a",
+      "stages_present": [
+        "symbol",
+        "meaning",
+        "context",
+        "concept",
+        "structure",
+        "representation",
+        "transformation",
+        "knowledge"
+      ]
+    },
+    "symmetry": {
+      "invariant_under_transform": true,
+      "transformed_expr": "cos(x)"
+    },
+    "v048_invariants": {
+      "kx108_authority": "UNCHANGED",
+      "obsidia_rebuilt": false,
+      "unified_runtime": true
+    },
+    "volume_metrics": {
+      "discovered_sources": 6,
+      "http_succeeded": 6,
+      "interpreted_chars": 26096,
+      "local_ingestions": 0,
+      "providers_exploited": [
+        "api.crossref.org",
+        "api.gbif.org",
+        "dlmf.nist.gov",
+        "en.wikipedia.org",
+        "export.arxiv.org",
+        "webbook.nist.gov"
+      ],
+      "synthetic_fixtures": 0
+    }
+  },
+  "final_integrity": {
+    "bytes": 1643679744,
+    "events": 10931,
+    "integrity": "ok",
+    "jobs": 13,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 262,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "capitalized_knowledge": 1,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9920,
+      "concept_characterization_candidate": 56,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "historical_period": 9,
+      "independence_assessment": 1025,
+      "knowledge": 1415,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 101,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 181,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 191,
+      "knowledge_synthesis_v040": 2,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 601,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 387,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 332,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 251,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation": 1,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 13,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5046,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 213,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 79,
+      "world_period": 365,
+      "world_state": 9
+    },
+    "nodes": 166365,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_candidate.sqlite3",
+    "relations": 125395,
+    "revisions": 614,
+    "sha256": "0a2c378750c80f5421dc5543b308cf97dd8fcd689ec3d93d4d1fe80e9290669a"
+  },
+  "version": "V0.48"
+}

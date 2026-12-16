@@ -1,0 +1,50 @@
+{
+  "flow_rate_to_velocity": {
+    "problem_kind": "flow_rate_to_velocity",
+    "invertibility_status": "uniquely_invertible",
+    "solved": true,
+    "underdetermined": false,
+    "multiple_solutions": false,
+    "solution": {
+      "velocity_m_s": 1.499998
+    },
+    "missing_or_free_vars": [],
+    "inversion_is_symmetry": false,
+    "limits": [
+      "assumes_uniform_cross_sectional_mean_velocity"
+    ]
+  },
+  "reynolds_underdetermined": {
+    "problem_kind": "reynolds_underdetermined_inversion",
+    "invertibility_status": "underdetermined_4_variables_1_equation",
+    "solved": false,
+    "underdetermined": true,
+    "multiple_solutions": true,
+    "solution": {},
+    "missing_or_free_vars": [
+      "rho",
+      "U",
+      "L",
+      "mu"
+    ],
+    "inversion_is_symmetry": false,
+    "limits": [
+      "single_Re_equation_cannot_uniquely_identify_four_physical_variables"
+    ]
+  },
+  "stefan_boltzmann_to_temp": {
+    "problem_kind": "stefan_boltzmann_to_temp",
+    "invertibility_status": "algebraically_two_real_roots_restricted_to_kelvin_nonnegative",
+    "solved": true,
+    "underdetermined": false,
+    "multiple_solutions": true,
+    "solution": {
+      "T_K_physical": 5778.0
+    },
+    "missing_or_free_vars": [],
+    "inversion_is_symmetry": false,
+    "limits": [
+      "physical_branch_T_ge_0_selected_over_negative_quartic_root"
+    ]
+  }
+}

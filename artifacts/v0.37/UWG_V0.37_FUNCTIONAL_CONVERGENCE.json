@@ -1,0 +1,322 @@
+{
+  "composition_claim": "Runtime calls and output handoffs observed; scientific validation not implied.",
+  "functional_families": 18,
+  "in_memory_compositions": [
+    {
+      "capability": "method.operations.compose_v037",
+      "description": "Compose compatible registered operation IDs with explicit typed handoffs.",
+      "family": "F13/F14",
+      "result_keys": [
+        "bindings",
+        "complete",
+        "failure",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.phenomenon.reconstruct_v037",
+      "description": "Compose indexed phenomenon retrieval, constituent lookup and condition reporting.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.concept.explain_v037",
+      "description": "Compose definition, properties, relations, methods and available representations.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.law.calculate_v037",
+      "description": "Resolve a persisted law model, check parameters and units, then calculate when complete.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.event.context_v037",
+      "description": "Compose persisted event, interval, territory and concept records without causal inference.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.structures.compare_v037",
+      "description": "Compare two persisted cross-domain structures and expose correspondences and differences.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.knowledge.export_v037",
+      "description": "Retrieve a persisted knowledge subgraph and export a provenance-bearing summary view.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.observation.revise_v037",
+      "description": "Compare an observation with a model and create a revision candidate, never an automatic replacement.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.method.execute_v037",
+      "description": "Execute an authorized registered operation sequence using caller-approved bindings.",
+      "family": "F18",
+      "result_keys": [
+        "bindings",
+        "complete",
+        "composition_kind",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.representation.rebuild_v037",
+      "description": "Rebuild a requested view from graph members and report missing persisted components.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.domain.extend.exercise_v037",
+      "description": "Exercise a dynamic domain contract against records, relations and shared graph operators.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.open.dependencies_v037",
+      "description": "Collect open dependencies across a bounded composed result and rank by explicit type only.",
+      "family": "F18",
+      "result_keys": [
+        "complete",
+        "operation",
+        "semantic_validation",
+        "steps"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    },
+    {
+      "capability": "composite.receipt.persist_v037",
+      "description": "Persist a composition receipt with input, output references and partial-completion status.",
+      "family": "F18",
+      "result_keys": [
+        "persisted",
+        "receipt_id",
+        "status"
+      ],
+      "result_type": "dict",
+      "status": "EXECUTED"
+    }
+  ],
+  "persisted_compositions": [
+    {
+      "capability": "method.operations.compose_v037",
+      "complete": true,
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "capability": "concept.definition.from_graph_v037",
+          "status": null
+        },
+        {
+          "capability": "concept.structure.decompose_v037",
+          "status": null
+        }
+      ]
+    },
+    {
+      "capability": "composite.concept.explain_v037",
+      "complete": true,
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "capability": "concept.definition.reconstruct_v036",
+          "status": "EXECUTED"
+        },
+        {
+          "capability": "concept.functions.reconstruct_v036",
+          "status": "EXECUTED"
+        },
+        {
+          "capability": "concept.exceptions.reconstruct_v036",
+          "status": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "capability": "composite.knowledge.export_v037",
+      "complete": true,
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "capability": "knowledge.subgraph.build_v036",
+          "status": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "capability": "composite.event.context_v037",
+      "complete": true,
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "capability": "timeline.entity.evolution_v036",
+          "status": "EXECUTED"
+        },
+        {
+          "capability": "tree34.membership.query_v036",
+          "status": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "capability": "composite.law.calculate_v037",
+      "complete": true,
+      "status": "EXECUTED",
+      "steps": [
+        {
+          "capability": "science.parameters.missing_v036",
+          "status": "EXECUTED"
+        }
+      ]
+    }
+  ],
+  "representative_family_exercises": {
+    "F01": {
+      "representative_operation": "graph.relevance.subgraph_v037",
+      "status": "EXECUTED"
+    },
+    "F02": {
+      "representative_operation": "domain.unanticipated.exercise_v037",
+      "status": "EXECUTED"
+    },
+    "F03": {
+      "representative_operation": "representation.text.to.claims_v037",
+      "status": "EXECUTED"
+    },
+    "F04": {
+      "representative_operation": "representation.text.to.claims_v037",
+      "status": "EXECUTED"
+    },
+    "F05": {
+      "representative_operation": "concept.definition.from_graph_v037",
+      "status": "EXECUTED"
+    },
+    "F06": {
+      "representative_operation": "graph.paths.intersection_v037",
+      "status": "EXECUTED"
+    },
+    "F07": {
+      "representative_operation": "system.compose.persisted_v037",
+      "status": "EXECUTED"
+    },
+    "F08": {
+      "representative_operation": "representation.losses.compare_v037",
+      "status": "EXECUTED"
+    },
+    "F09": {
+      "representative_operation": "representation.graph.to.cloud_v037",
+      "status": "EXECUTED"
+    },
+    "F10": {
+      "representative_operation": "representation.graph.to.cloud_v037",
+      "status": "EXECUTED"
+    },
+    "F11": {
+      "representative_operation": "representation.timeline.project_v037",
+      "status": "EXECUTED"
+    },
+    "F12": {
+      "representative_operation": "representation.graph.to.cloud_v037",
+      "status": "EXECUTED"
+    },
+    "F13": {
+      "representative_operation": "method.steps.partial.order_v037",
+      "status": "EXECUTED"
+    },
+    "F14": {
+      "representative_operation": "path.conditioned.search_v037",
+      "status": "EXECUTED"
+    },
+    "F15": {
+      "representative_operation": "science.equation.substitute_v037",
+      "status": "EXECUTED"
+    },
+    "F16": {
+      "representative_operation": "knowledge.reconstruction.compare_v037",
+      "status": "EXECUTED"
+    },
+    "F17": {
+      "representative_operation": "knowledge.record.reconstruct_v037",
+      "status": "EXECUTED"
+    },
+    "F18": {
+      "representative_operation": "composite.method.execute_v037",
+      "status": "EXECUTED"
+    }
+  },
+  "version": "V0.37"
+}

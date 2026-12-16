@@ -1,0 +1,47 @@
+{
+  "status": "OK",
+  "executed_pipelines_count": 2,
+  "executed_pipelines": [
+    {
+      "pipeline_name": "v075_audit_retrieval_to_v076_coupled_15d_convergence",
+      "operators": [
+        "capability.lifecycle_audit.exec_v075",
+        "retrieval.native_structural.query_v075",
+        "science.multidisciplinary_coupled.exec_v076",
+        "transform.multidimensional_15d.project_v076"
+      ],
+      "inputs_summary": {
+        "sample_limit": 20,
+        "query": "acoustic"
+      },
+      "outputs_summary": {
+        "coupled_frequency_hz": 152.183031,
+        "15d_observed_count": 4
+      },
+      "intellectual_result": "V0.75 capability audit and structural retrieval converged with V0.76 coupled physics into a 15D projection"
+    },
+    {
+      "pipeline_name": "four_forms_to_representations_and_propagation",
+      "operators": [
+        "combinatorial.four_forms.construct_v076",
+        "representation.15_converge.exec_v076",
+        "propagation.differential_subgraph.exec_v076"
+      ],
+      "inputs_summary": {
+        "limit_per_form": 10
+      },
+      "outputs_summary": {
+        "combinatorial_constructions": 4,
+        "active_representations": 5,
+        "affected_nodes": 52
+      },
+      "intellectual_result": "Four-form combinatorial objects mapped onto 5 active representations and propagated differentially"
+    }
+  ],
+  "persisted_scientific_nodes_reused": [
+    "afcb6bb3-e172-5194-aefc-43f4174de82d",
+    "41efb373-0ba3-542d-9fb0-1bc7e19a9707",
+    "bee61c51-38b2-53e7-9440-ee958f59827d",
+    "81ff301d-0f40-599f-bdda-ea39cb994bd7"
+  ]
+}

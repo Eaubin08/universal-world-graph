@@ -1,0 +1,421 @@
+[
+  {
+    "capability": "transformation.batch_enrich.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.843659+00:00",
+    "summary": {
+      "scanned_count": 20000,
+      "next_offset": 60000,
+      "selected_count": 20000,
+      "retrieved_count": 20000,
+      "operated_on_count": 120,
+      "transformed_count": 120,
+      "deepened_count": 120,
+      "linked_count": 120,
+      "derived_built_count": 1,
+      "by_discipline": {
+        "conceptual": 19979,
+        "mathematics": 8,
+        "physics": 13
+      }
+    }
+  },
+  {
+    "capability": "metrics.funnel_harmonize.compute_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.843773+00:00",
+    "summary": {
+      "harmonized": {
+        "scanned": 20000,
+        "selected": 20000,
+        "transformed": 120,
+        "deepened": 120,
+        "linked": 120
+      },
+      "historical_reports_modified": false
+    }
+  },
+  {
+    "capability": "capability.cross_version_pipeline.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.910798+00:00",
+    "summary": {
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_used": [
+        "0.64",
+        "0.66",
+        "0.66"
+      ],
+      "pipeline_id": "2a0a27ea-4b80-57ca-968a-6a1ffc416545",
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "capability.operator_deepen.analyze_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.910854+00:00",
+    "summary": {
+      "operator_name": "math.prime_spectral_compare.exec_v065",
+      "deepened": true,
+      "alias_created": false
+    }
+  },
+  {
+    "capability": "math.numerical_confront.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.965397+00:00",
+    "summary": {
+      "executed": true,
+      "derived_id": "36313e32-58c7-5327-978c-f119d9b26675",
+      "v065_preserved_untouched": true,
+      "diagnosis": "V0.65 uniform Simpson (steps=2000, h~50) overshot steep 1/(t*ln(t)^2) gradient near t=2 by ~15.01; log-substitution u=ln(t) adaptive quadrature matches exact integral 9628.763837270681 and li(100000)=9629.809001050798.",
+      "integral_2_to_x_logsub": 9628.763837270682,
+      "li_x_recomputed": 9629.8090010508,
+      "v065_li_x": 9644.819165,
+      "delta_vs_v065": -15.010164,
+      "exact_pi_x": 9592,
+      "residual_pi_minus_li_recomputed": -37.8090010508
+    }
+  },
+  {
+    "capability": "math.quadrature_adaptive.integrate_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.965939+00:00",
+    "summary": {
+      "executed": true,
+      "integrand_kind": "isothermal_ideal_gas_work",
+      "integral_value": 1.098612288668,
+      "subintervals": 559,
+      "derived_id": "7cfe5381-5ded-540c-bbfa-8ed9592a20b7"
+    }
+  },
+  {
+    "capability": "science.chemical_equilibrium.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.981510+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "derived_id": "3116475a-14fc-5e3e-a5f3-0a3e92fb41ca",
+      "delta_G0_J_mol": -12421.149585,
+      "unit": "J/mol",
+      "limits": [
+        "ideal_dilute_activity_assumption"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.statistical_boltzmann.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:13.998705+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "derived_id": "d82163ed-3541-5e28-9911-af7b02f9cf8d",
+      "boltzmann_ratio": 0.3684522952810066,
+      "unit": "dimensionless",
+      "limits": [
+        "canonical_ensemble_thermal_equilibrium"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "relations.substantial_expand.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.029280+00:00",
+    "summary": {
+      "relations_created": 2,
+      "lexical_only_rejected": 0,
+      "reciprocity_is_symmetry": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "relations.meta_network_compose.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.044084+00:00",
+    "summary": {
+      "meta_id": "62aebbfb-d7b7-5546-bfb6-7ae0d7705ac3",
+      "persisted": true,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_multiangle.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.056541+00:00",
+    "summary": {
+      "transform_id": "5dfeefa8-5779-5f2a-a58c-2b7336479aae",
+      "dimensions_count": 5,
+      "invariants": [
+        "unit_consistency",
+        "premise_provenance"
+      ],
+      "losses": [
+        "local_scalar_detail_on_macro"
+      ],
+      "unlocked_relations": [
+        "angle_Method",
+        "angle_Tools",
+        "angle_Scale",
+        "angle_Verification",
+        "angle_Laws_and_Structures"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "concept.g1_g2_g3_verify.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.056701+00:00",
+    "summary": {
+      "deepened_count": 6,
+      "synthesis_id": "09ce4402-64c4-51df-ace3-648a5f060bec",
+      "neighbor_auto_propagation_blocked": true,
+      "absent_facts_invented": false
+    }
+  },
+  {
+    "capability": "biology.network_deepen.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073011+00:00",
+    "summary": {
+      "retrieved_v065": true,
+      "deepened_network_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+      "domains_deepened": 10,
+      "analogy_is_cognitive_proof": false,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "language.history_network.consolidate_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073101+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems_linked": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets",
+        "math_notation"
+      ],
+      "succession_is_causality": false,
+      "brody_linguistique_rebuilt": false
+    }
+  },
+  {
+    "capability": "representation.cross_bridge.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073120+00:00",
+    "summary": {
+      "connected_count": 12,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_mutual.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073140+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_path",
+        "path_to_method",
+        "method_to_world"
+      ],
+      "mutual_transforms": 8,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "method.obsidia_riemann_ns.compose_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073158+00:00",
+    "summary": {
+      "executed_count": 20,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Anti_Ouroboros"
+      ],
+      "formalisms_invented": false,
+      "open_problem_solved": false,
+      "external_repos_modified": false
+    }
+  },
+  {
+    "capability": "propagation.anti_ouroboros_recursive.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.073190+00:00",
+    "summary": {
+      "triggered": true,
+      "reactivated_ids": [
+        "d8700fc0-cb2a-5779-9c7e-c23bf273207b",
+        "4c07fe20-acda-5f66-9662-151f4f5e593a",
+        "b0155900-e989-5aef-9cd9-6f8936246295",
+        "94c655d5-5b9c-5fd1-a6b0-d9cc1d011ef0",
+        "0a6890a5-9a5e-5e7a-9ddb-d3be640c160f",
+        "8e0baf87-b3f9-5c72-8b4c-bb1f9d6655e8"
+      ],
+      "self_justification_blocked": true,
+      "trace_loop_blocked": true
+    }
+  },
+  {
+    "capability": "derived.restart_reuse.verify_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.080518+00:00",
+    "summary": {
+      "verified_count": 5,
+      "missing_ids": [],
+      "all_readable": true
+    }
+  },
+  {
+    "capability": "acquisition.conditional_gate.check_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.080599+00:00",
+    "summary": {
+      "acquisition_authorized": false,
+      "default_mode": "internal_canonical_exploitation"
+    }
+  },
+  {
+    "capability": "campaign.v066_wave_step.exec_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.082554+00:00",
+    "summary": {
+      "waves_completed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "cursor_offset": 60000,
+      "status": "completed"
+    }
+  },
+  {
+    "capability": "storage.temp_cleanup.run_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:14.084317+00:00",
+    "summary": {
+      "cleaned_count": 0,
+      "historical_data_deleted": 0,
+      "wal_shm_deleted": 0
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:35.398769+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v066.json",
+      "manifest_updated": true,
+      "node_count": 172553,
+      "relation_count": 142584,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v066_transformation.compute_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:35.399362+00:00",
+    "summary": {
+      "metrics": {
+        "objects_scanned": 20000,
+        "objects_selected": 20000,
+        "objects_exploited": 120,
+        "objects_transformed": 120,
+        "cumulative_distinct_ids_covered": 60000,
+        "disciplines_covered": 3,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "knowledge_deepened": 126,
+        "relations_created": 123,
+        "meta_relations_created": 1,
+        "network_to_network_relations": 1,
+        "networks_executed": 2,
+        "paths_built_and_reused": 2,
+        "transformations_executed": 120,
+        "methods_executed": 20,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "derived_knowledge_created": 4,
+        "results_reused_after_restart": 5,
+        "propagation_results": 6,
+        "new_business_responsibilities": 28,
+        "historical_operators_deepened": 1,
+        "canonical_patrimony_growth_nodes": 127,
+        "disk_free_gb": 114.482
+      },
+      "named_examples": [
+        {
+          "name": "Numerical_Confrontation_Li_100000_V066",
+          "v065_source_id": "0e1a45dc-b949-56e9-a679-824221bc1079",
+          "derived_id": "36313e32-58c7-5327-978c-f119d9b26675",
+          "diagnosis": "V0.65 uniform Simpson (steps=2000, h~50) overshot steep 1/(t*ln(t)^2) gradient near t=2 by ~15.01; log-substitution u=ln(t) adaptive quadrature matches exact integral 9628.763837270681 and li(100000)=9629.809001050798.",
+          "v065_li_x": 9644.819165,
+          "integral_2_to_100000_logsub": 9628.763837270682,
+          "li_100000_recomputed": 9629.8090010508,
+          "exact_pi_100000": 9592,
+          "residual_pi_minus_li_recomputed": -37.8090010508,
+          "v065_preserved_untouched": true
+        },
+        {
+          "name": "Chemical_And_Boltzmann_Thermal_Scale_V066",
+          "derived_ids": [
+            "3116475a-14fc-5e3e-a5f3-0a3e92fb41ca",
+            "d82163ed-3541-5e28-9911-af7b02f9cf8d"
+          ],
+          "delta_G0_J_mol": -12421.149585,
+          "boltzmann_ratio": 0.3684522952810066,
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Biology_10_Domain_Deepening_V066",
+          "upstream_v065_id": "31184eb2-4a95-5b01-8355-5476796571a0",
+          "derived_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+          "domains_deepened": 10,
+          "analogy_is_cognitive_proof": false
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v066_invariants.verify_v066",
+    "ok": true,
+    "timestamp": "2026-12-09T19:26:35.421452+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v066_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2701
+    }
+  }
+]

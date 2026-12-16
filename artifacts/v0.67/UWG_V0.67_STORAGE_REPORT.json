@@ -1,0 +1,23 @@
+{
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "manifest_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\manifest.json",
+  "revision": {
+    "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v067.json",
+    "manifest_updated": true,
+    "node_count": 174107,
+    "relation_count": 144111,
+    "integrity": "ok"
+  },
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v067_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2723
+  }
+}

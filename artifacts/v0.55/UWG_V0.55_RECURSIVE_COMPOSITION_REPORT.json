@@ -1,0 +1,78 @@
+{
+  "version": "0.55",
+  "v54_reused_paths": 20,
+  "recursive_composed_count": 6,
+  "multi_route_compare": {
+    "multi_route_targets": [
+      "950b4b85-8349-4fc4-a4df-795706c24a91",
+      "a8194808-8f13-472c-8db9-0028155a242f",
+      "fcfa195b-3e4b-4db1-9660-47febd4462f8"
+    ],
+    "comparisons": [
+      {
+        "target": "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+        "route_count": 15,
+        "lengths": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "target": "a8194808-8f13-472c-8db9-0028155a242f",
+        "route_count": 7,
+        "lengths": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5
+        ]
+      },
+      {
+        "target": "950b4b85-8349-4fc4-a4df-795706c24a91",
+        "route_count": 3,
+        "lengths": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "routes_count": 26
+  },
+  "bifurcations": {
+    "bifurcations": [
+      "a8194808-8f13-472c-8db9-0028155a242f",
+      "950b4b85-8349-4fc4-a4df-795706c24a91",
+      "fcfa195b-3e4b-4db1-9660-47febd4462f8",
+      "57d6ff19-4834-4b90-ba02-63c36d0d43bd",
+      "53b4912b-c428-4bfa-9298-ac9eb4e4a4c9",
+      "376af177-e082-49c5-b444-ab4b1a05c3b3"
+    ],
+    "alternative_pairs": 19,
+    "open_paths_preserved": true
+  },
+  "meta_twelve_ops": {
+    "detected_relations": [
+      "conditional"
+    ],
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false,
+    "invented_relations_blocked": true
+  }
+}

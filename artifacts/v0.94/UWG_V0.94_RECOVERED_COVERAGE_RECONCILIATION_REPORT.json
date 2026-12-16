@@ -1,0 +1,14 @@
+{
+  "version": "0.94",
+  "timestamp": "2026-12-14T14:41:31.024450+00:00",
+  "recovered_historical_nodes_v086": 26108,
+  "reported_cumulative_v093": 26604,
+  "apparent_gap_explained": "Union of source+target endpoints across V0.87-V0.93 bridges includes anchor/derived target nodes and prior canonical nodes alongside recovered nodes; +1 in V0.93 (7462 vs 7461) came from adding the new V0.92 anchor target ID into the endpoint set.",
+  "distinct_source_ids_activated": 26581,
+  "distinct_target_anchor_ids": 24,
+  "distinct_union_endpoints": 26605,
+  "derived_nodes_in_endpoints": 4,
+  "non_derived_distinct_activated": 26581,
+  "technical_nodes_in_db": 0,
+  "synthetic_nodes_excluded": 298
+}

@@ -1,0 +1,187 @@
+{
+  "version": "0.96",
+  "timestamp": "2026-12-14T19:46:55.875166+00:00",
+  "contracts_executed": [
+    "exploration.transversal",
+    "science.novel_compositions_v089.exec_v089",
+    "science.interdisciplinary_v090.exec_v090",
+    "science.bio_history_interdisciplinary_v091.exec_v091",
+    "model.dynamical_coupling_v094.exec_v094",
+    "generalization.cross_domain_and_network_v095.exec_v095"
+  ],
+  "receipt": {
+    "status": "OK",
+    "version": "0.96",
+    "total_contracts": 3074,
+    "new_contracts_added_v096": 0,
+    "canonical_nodes": 208290,
+    "canonical_relations": 207712,
+    "before_db_size_mb": 1742.73,
+    "after_db_size_mb": 1743.91,
+    "before_disk_free_gb": 106.229,
+    "after_disk_free_gb": 106.241,
+    "sqlite_integrity_check": "ok",
+    "new_v096_structural_nodes_created": 3,
+    "structure_of_structures_edges_created": 3,
+    "specialized_relations_created": 1500,
+    "specialized_predicate_breakdown": {
+      "PROPERTY_MECHANISM_V096": 300,
+      "CONSTITUENT_FUNCTION_V096": 300,
+      "CONDITION_LAW_V096": 300,
+      "METHOD_PATH_V096": 300,
+      "STRUCTURE_REPRESENTATION_V096": 300
+    },
+    "generic_activation_majority": false,
+    "method_transfers": [
+      {
+        "initial_problem": "mechanical_damped_oscillation",
+        "target_problem": "biological_negative_feedback_regulation",
+        "common_structure": "second_order_linear_relaxation_around_equilibrium",
+        "original_method": "dimensionless_damping_and_loop_gain_stability",
+        "transformations": [
+          "m,c,k -> tau,G,H",
+          "local_linearization_around_steady_state"
+        ],
+        "compatibility_conditions": [
+          "small_perturbation_around_equilibrium",
+          "positive_damping"
+        ],
+        "incompatibilities": [
+          "fails_under_global_saturation_or_delay_bifurcation"
+        ],
+        "operators_executed": [
+          "science.novel_compositions_v089.exec_v089",
+          "model.dynamical_coupling_v094.exec_v094"
+        ],
+        "result": {
+          "closed_loop_gain": 2.857143,
+          "sensitivity": 0.285714
+        },
+        "invariants": [
+          "exponential_envelope_decay",
+          "negative_real_eigenvalue_sign"
+        ],
+        "residues": {
+          "nonlinear_saturation_residual": 0.0
+        },
+        "limits": [
+          "local_linear_regime_only",
+          "empirical_validation_not_claimed"
+        ],
+        "status": "conditional_transfer"
+      },
+      {
+        "initial_problem": "linear_superposition_oscillator",
+        "target_problem": "high_reynolds_navier_stokes_turbulence",
+        "common_structure": "partial_structural_similarity_in_dissipation_only",
+        "original_method": "global_linear_superposition",
+        "transformations": [],
+        "compatibility_conditions": [
+          "linear_operator"
+        ],
+        "incompatibilities": [
+          "nonlinear_advection_u_grad_u"
+        ],
+        "operators_executed": [
+          "generalization.cross_domain_and_network_v095.exec_v095"
+        ],
+        "result": null,
+        "invariants": [],
+        "residues": {},
+        "limits": [
+          "justified_abstention_nonlinear_incompatibility"
+        ],
+        "status": "blocked_incompatible"
+      }
+    ],
+    "msd_v095_25s_reused_m2": 0.0012,
+    "unseen_3d_diffusion_msd_m2": 0.00432,
+    "distinct_operators_executed": 6,
+    "operator_execution_traces": [
+      {
+        "operator": "exploration.transversal",
+        "status": "contextual_candidate_comparisons",
+        "keys": [
+          "candidate_count",
+          "comparisons",
+          "limitations",
+          "refused_count",
+          "status",
+          "truncated"
+        ]
+      },
+      {
+        "operator": "science.novel_compositions_v089.exec_v089",
+        "status": "OK",
+        "keys": [
+          "derived_1au_solar_constant_w_m2",
+          "derived_planetary_t_eq_k",
+          "empirical_validation_claimed",
+          "hill_fractional_saturation",
+          "historical_reproductions_only",
+          "novel_compositions_count"
+        ]
+      },
+      {
+        "operator": "science.interdisciplinary_v090.exec_v090",
+        "status": "OK",
+        "keys": [
+          "biological_nodes_observed",
+          "empirical_validation_claimed",
+          "kolmogorov_microscale_m",
+          "navier_stokes_reynolds_number",
+          "open_problem_proof_claimed",
+          "riemann_mean_zero_spacing_at_t100"
+        ]
+      },
+      {
+        "operator": "science.bio_history_interdisciplinary_v091.exec_v091",
+        "status": "OK",
+        "keys": [
+          "biological_nodes_observed",
+          "empirical_validation_claimed",
+          "equilibrium_constant_k_eq",
+          "gibbs_delta_g_j_mol",
+          "open_problem_proof_claimed",
+          "second_runtime_built"
+        ]
+      },
+      {
+        "operator": "model.dynamical_coupling_v094.exec_v094",
+        "status": "OK",
+        "keys": [
+          "brody_selector_rebuilt",
+          "brody_world_physics_rebuilt",
+          "coupled_arrhenius_growth_rate",
+          "distinct_operators_executed",
+          "empirical_validation_claimed",
+          "global_equivalence_claimed"
+        ]
+      },
+      {
+        "operator": "generalization.cross_domain_and_network_v095.exec_v095",
+        "status": "OK",
+        "keys": [
+          "brody_selector_rebuilt",
+          "brody_world_physics_rebuilt",
+          "compatible_method_transfer",
+          "distinct_operators_executed",
+          "empirical_validation_claimed",
+          "generic_activation_majority"
+        ]
+      }
+    ],
+    "synthetic_nodes_qualified": 298,
+    "synthetic_dependent_edges_qualified": 138,
+    "quarantine_second_memory_created": false,
+    "open_problem_proof_claimed": false,
+    "empirical_validation_claimed": false,
+    "brody_world_physics_rebuilt": false,
+    "brody_selector_rebuilt": false,
+    "second_runtime_built": false,
+    "kx108_authority_preserved": true,
+    "freeze": "HOLD",
+    "release": "HOLD",
+    "fixed_contract_quota": "NONE"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "baseline_v044": {
+    "contracts": 1156,
+    "nodes": 166299,
+    "relations": 125390,
+    "tests_fail": 0,
+    "tests_pass": 336,
+    "tests_skipped": 1
+  },
+  "codebase_counts": {
+    "classes": 100,
+    "functions": 1122,
+    "modules": 87
+  },
+  "final_checkpoint": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_final_checkpoint.sqlite3",
+  "final_checkpoint_integrity": "ok",
+  "freeze": "HOLD",
+  "junit_regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 340,
+    "skipped": 1,
+    "tests": 341
+  },
+  "release": "HOLD",
+  "status": "IMPLEMENTED_AND_EXECUTED",
+  "v045_counts": {
+    "contracts": 1256,
+    "delta_nodes": 15,
+    "delta_relations": 1,
+    "executed_campaign_ops": 28,
+    "new_contracts": 100,
+    "nodes": 166314,
+    "relations": 125391
+  },
+  "version": "V0.45"
+}

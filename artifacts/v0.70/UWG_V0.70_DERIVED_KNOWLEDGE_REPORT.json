@@ -1,0 +1,27 @@
+{
+  "named_examples": [
+    {
+      "name": "Orbital_Energy_Escape_And_Bandwidth_V070",
+      "upstream_ids": [
+        "5559247b-f4fb-59d7-9ef4-e6e7004ebd27",
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+        "eaa7b984-3eae-575b-a391-09817acff60d"
+      ],
+      "derived_ids": [
+        "1a8c8870-db6a-5951-8a3c-2713dc1e6815"
+      ],
+      "specific_energy_J_kg": -443577347.94,
+      "escape_velocity_m_s": 42122.5521,
+      "oscillator_fractional_bandwidth": 0.2,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "V069_Relation_And_Composition_Reuse_V070",
+      "v069_relations_retrieved": 200,
+      "compositions_opened": 50,
+      "v069_comp_retrieved": 20,
+      "higher_order_links_created": 19,
+      "manual_recreation_used": false
+    }
+  ]
+}

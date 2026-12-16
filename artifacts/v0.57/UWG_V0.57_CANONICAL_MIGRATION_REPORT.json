@@ -1,0 +1,450 @@
+{
+  "version": "0.57",
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "initial_migrate": {
+    "migrated": true,
+    "source_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.53\\uwg_v053_candidate.sqlite3",
+    "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+    "nodes": 166512,
+    "relations": 125604
+  },
+  "batch_unify_all": {
+    "databases_examined": 68,
+    "databases_integrated": 68,
+    "total_nodes_recovered": 5649,
+    "total_edges_recovered": 16648,
+    "total_conflicts": 1532,
+    "per_db_results": [
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\historical_memory_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.18\\v018_execution_candidate.sqlite3",
+        "nodes_recovered": 50,
+        "edges_recovered": 60,
+        "conflicts": 38
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_cognitive_quality.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 36
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle.sqlite3",
+        "nodes_recovered": 234,
+        "edges_recovered": 308,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v2.sqlite3",
+        "nodes_recovered": 225,
+        "edges_recovered": 688,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v3.sqlite3",
+        "nodes_recovered": 239,
+        "edges_recovered": 433,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v4.sqlite3",
+        "nodes_recovered": 10,
+        "edges_recovered": 373,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.19\\usgs_water_cycle_quality_v5.sqlite3",
+        "nodes_recovered": 4,
+        "edges_recovered": 48,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate.sqlite3",
+        "nodes_recovered": 1179,
+        "edges_recovered": 2005,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v10.sqlite3",
+        "nodes_recovered": 1179,
+        "edges_recovered": 1873,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v11.sqlite3",
+        "nodes_recovered": 8,
+        "edges_recovered": 1059,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v12.sqlite3",
+        "nodes_recovered": 3,
+        "edges_recovered": 98,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v2.sqlite3",
+        "nodes_recovered": 55,
+        "edges_recovered": 403,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v3.sqlite3",
+        "nodes_recovered": 192,
+        "edges_recovered": 362,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v4.sqlite3",
+        "nodes_recovered": 14,
+        "edges_recovered": 1750,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v5.sqlite3",
+        "nodes_recovered": 12,
+        "edges_recovered": 1150,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v6.sqlite3",
+        "nodes_recovered": 1041,
+        "edges_recovered": 1865,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v7.sqlite3",
+        "nodes_recovered": 1179,
+        "edges_recovered": 1873,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v8.sqlite3",
+        "nodes_recovered": 12,
+        "edges_recovered": 1150,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.20\\uwg_v020_candidate_v9.sqlite3",
+        "nodes_recovered": 12,
+        "edges_recovered": 1150,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.21\\uwg_v021_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.22\\uwg_v022_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.23\\uwg_v023_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.24\\uwg_v024_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.25\\uwg_v025_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.26\\uwg_v026_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.27\\uwg_v027_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.28\\uwg_v028_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\snapshots\\uwg_v029_candidate.continuation_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.29\\uwg_v029_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.30\\uwg_v030_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 50
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.31\\uwg_v031_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.32\\uwg_v032_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.33\\uwg_v033_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.34\\uwg_v034_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.35\\uwg_v035_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.36\\uwg_v036_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.37\\uwg_v037_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.38\\uwg_v038_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_after_convergence_block_001.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\checkpoints\\uwg_v040_baseline_from_v038.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\checkpoints\\uwg_v041_final.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.41\\uwg_v041_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.42\\uwg_v042_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.43\\uwg_v043_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.45\\uwg_v045_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.48\\uwg_v048_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.50\\uwg_v050_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.51\\uwg_v051_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_candidate.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.52\\uwg_v052_final_checkpoint.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 1
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v03-cli-smoke.sqlite3",
+        "nodes_recovered": 1,
+        "edges_recovered": 0,
+        "conflicts": 0
+      },
+      {
+        "db": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v04-cli-smoke.sqlite3",
+        "nodes_recovered": 0,
+        "edges_recovered": 0,
+        "conflicts": 0
+      }
+    ]
+  },
+  "journals_reunify": {
+    "reunified_count": 7,
+    "already_present": 2,
+    "relations_reunified": 1,
+    "consumed_ids": [
+      "7fd316b8-4d4c-5070-a196-062ce961f11e",
+      "3947bdc9-96a7-5b3c-a604-1f14d40da851",
+      "7fd316b8-4d4c-5070-a196-062ce961f11e",
+      "3947bdc9-96a7-5b3c-a604-1f14d40da851",
+      "c469de98-e71e-5742-9001-098344a44f40",
+      "5ea2fce9-f60e-593a-b10e-fdc6a2bfc1c7",
+      "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+      "c0043ab1-dfc2-519a-9587-ecc0de479feb",
+      "77b3fc38-c466-5c37-9fc0-49712de35adf"
+    ]
+  },
+  "post_cleanup_integrity": {
+    "integrity": "ok",
+    "nodes": 172170,
+    "relations": 142252,
+    "passed": true
+  }
+}

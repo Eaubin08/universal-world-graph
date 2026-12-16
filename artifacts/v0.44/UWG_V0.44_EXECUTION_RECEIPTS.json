@@ -1,0 +1,501 @@
+{
+  "candidate": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_candidate.sqlite3",
+  "executions": {
+    "bio_intelligence": {
+      "analogies_kept_distinct": true,
+      "mechanism_count": 2,
+      "record_id": "300bc512-da63-5fd7-8590-e3b3dc25120e",
+      "system_name": "Mycelial & Ant Swarm Networks"
+    },
+    "bio_obsidia_analogy": {
+      "candidate_id": "8aa8a24f-9871-5593-a7a8-0c9a3e8b5816",
+      "epistemic_status": "candidate_analogy",
+      "is_computational_proof": false
+    },
+    "calculus": {
+      "antiderivative": "3.41625*t**2 + 30.092*t",
+      "definite_integral": 45.1293,
+      "derivative": "6.83250000000000"
+    },
+    "civ_global": {
+      "civ_id": "69f622e0-331e-5a84-811b-a239b76f91fd",
+      "civilization": "Indus Valley / Harappan",
+      "eurocentric_restricted": false,
+      "region": "South Asia"
+    },
+    "computing_patrimony": {
+      "concept_count": 2,
+      "rebuilds_obsidia": false,
+      "record_id": "00d72fff-2a3e-5f00-aae2-89ff69310616",
+      "subdomain": "formal_verification_and_replay"
+    },
+    "cosmo_epoch": {
+      "epistemic_status": "established_model",
+      "epoch": "Recombination (CMB)",
+      "epoch_id": "dc4a6e87-806a-50f5-a111-a53778d0219a",
+      "scale_m": 1e+23
+    },
+    "coupled_sim": {
+      "energy_or_mass_drift": -8.441028733296996e-05,
+      "final_state": {
+        "v": -0.9186588337123425,
+        "x": 0.7602292833966647
+      },
+      "simulation_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+      "steps_run": 25
+    },
+    "dag_composition": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "dag_id": "uwg-v044-core-dag",
+      "executed": [
+        "step_avdr",
+        "step_balance",
+        "step_obsidia"
+      ],
+      "partial_results": {
+        "step_avdr": {
+          "avdr_id": "fdbd19e7-bc79-5545-9264-0fa06be5838f",
+          "business_status": "BUSINESS_RESULT_COMPLETE",
+          "continuum_transitions": [
+            {
+              "from": "acquisition",
+              "to": "verification"
+            },
+            {
+              "from": "verification",
+              "to": "derivation"
+            },
+            {
+              "from": "derivation",
+              "to": "restitution"
+            }
+          ],
+          "stages_completed": [
+            "acquisition",
+            "verification",
+            "derivation",
+            "restitution"
+          ]
+        },
+        "step_balance": {
+          "balanced_score": 3.5,
+          "invented_weights": false,
+          "scale_distribution": {
+            "macro": 1,
+            "meso": 1,
+            "micro": 1
+          }
+        },
+        "step_obsidia": {
+          "bundle_version": "0.44",
+          "consumer": "obsidia_native_memory",
+          "coupled_to_obsidia": false,
+          "kx108_unchanged": true,
+          "records": [
+            {
+              "id": "0008f97b-d745-5388-852e-106d72de0554",
+              "kind": "phenomenon",
+              "record": {
+                "conditions": [],
+                "content": "Explicit phenomenon/process cue detected at segment:0001/sentence:98; definition and mechanism require review.",
+                "context": {
+                  "extraction": "lexical_marker",
+                  "source_locator": "segment:0001/sentence:98",
+                  "source_locators": [
+                    "segment:0001/sentence:98"
+                  ]
+                },
+                "domain": "biology_and_earth_sciences",
+                "epistemic_status": "candidate",
+                "evidence_ids": [
+                  "a7ee7aff-be6b-5625-9fcc-b509711b7e1e"
+                ],
+                "id": "0008f97b-d745-5388-852e-106d72de0554",
+                "label": "Phenomenon candidate (process) at segment:0001/sentence:98",
+                "object_value": null,
+                "predicate": "",
+                "provenance_ids": [
+                  "9652e4aa-8e91-55e8-b9ca-cc3d5804c410"
+                ],
+                "record_type": "phenomenon_candidate",
+                "schema_version": "1.0",
+                "subject": "",
+                "uncertainty": 0.8,
+                "unit": "",
+                "valid_time": {}
+              }
+            }
+          ]
+        }
+      },
+      "resumable_state": {
+        "completed_nodes": [
+          "step_avdr",
+          "step_balance",
+          "step_obsidia"
+        ]
+      },
+      "skipped_by_condition": []
+    },
+    "earth_geo": {
+      "eon_or_period": "Archean_Oxygenation",
+      "process_count": 2,
+      "record_id": "4541ed86-f1a8-55ec-8f4d-4d695bdf3c9c"
+    },
+    "g123_chain": {
+      "chain_id": "6cb35ace-957b-5b1b-9e05-902c89c3f6e8",
+      "completeness_ratio": 0.8571,
+      "missing_slots": [
+        "observations"
+      ],
+      "model_tiers": {
+        "calculable": true,
+        "descriptive": true,
+        "explanatory": true,
+        "simulable": true
+      }
+    },
+    "governance_rule": {
+      "invented_rules": false,
+      "jurisdiction": "US Federal / Public Domain Data",
+      "period": "contemporary",
+      "record_id": "ee48796d-14db-5d0b-b516-9fc76dd8d62b"
+    },
+    "indirect_connections": {
+      "bridge_paths": [],
+      "fact_promoted": false,
+      "left_id": "9d97fd28-6750-5fc1-9da7-bbf321969f6f",
+      "right_id": "0008f97b-d745-5388-852e-106d72de0554"
+    },
+    "interdisc_tier": {
+      "auto_promoted_to_fact": false,
+      "tier": "sourced_relation"
+    },
+    "life_branch": {
+      "branch_id": "b95c0fa5-d85d-519e-bbcc-17e7e35ada1f",
+      "clade_or_event": "Eukaryogenesis & Multicellularity",
+      "linear_progression_claimed": false
+    },
+    "math_patrimony": {
+      "built_count": 2,
+      "conjectures": [
+        "d73ce53f-62e0-5cde-93ac-4f8d7ce47774"
+      ],
+      "proof_distinction_preserved": true,
+      "theorems": [
+        "eb3307a1-9c87-56d6-be3e-45d9f83a190b"
+      ]
+    },
+    "matrix_spectral": {
+      "condition_number": 1.938748901931751,
+      "determinant": 11.000000000000002,
+      "eigenvalues_real": [
+        4.618033988749895,
+        2.381966011250105
+      ],
+      "shape": [
+        2,
+        2
+      ],
+      "spectral_radius": 4.618033988749895
+    },
+    "ode_rk4": {
+      "bounded_ok": true,
+      "final_state": [
+        6.065306761801415
+      ],
+      "step_count": 10,
+      "trajectory": [
+        [
+          10.0
+        ],
+        [
+          9.512294270833333
+        ],
+        [
+          9.048374229492866
+        ],
+        [
+          8.607079834356098
+        ],
+        [
+          8.187307619695062
+        ],
+        [
+          7.788007936437544
+        ],
+        [
+          7.408182327497938
+        ],
+        [
+          7.046881031114738
+        ],
+        [
+          6.7032006059516815
+        ],
+        [
+          6.376281672024071
+        ],
+        [
+          6.065306761801415
+        ]
+      ]
+    },
+    "physics_fluid": {
+      "dimensionless": true,
+      "regime_candidate": "turbulent_candidate",
+      "reynolds_number": 59879.99999999999
+    },
+    "primes_zeta": {
+      "largest_prime": 199,
+      "prime_count": 46,
+      "proof_claimed": false,
+      "zeta_partial_sum": {
+        "imag": 0.0,
+        "real": 1.6349839001848923
+      }
+    },
+    "reverse_lookup": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "match_count": 6,
+      "matched_records": [
+        {
+          "id": "5e2dc1bf-f7da-598a-9e67-37b174c215e9",
+          "kind": "scientific_model",
+          "score": 3
+        },
+        {
+          "id": "9b395368-0c9f-59d7-902a-659882a9b1db",
+          "kind": "scientific_model",
+          "score": 3
+        },
+        {
+          "id": "f0f5a5a5-af4a-54b5-b737-35a61a20e4f7",
+          "kind": "scientific_model",
+          "score": 3
+        },
+        {
+          "id": "ffc280d2-e609-5f20-a78f-7ef191ca9825",
+          "kind": "scientific_model",
+          "score": 3
+        },
+        {
+          "id": "166ae11c-a746-5f56-a36a-57e0df522d60",
+          "kind": "concept",
+          "score": 1
+        },
+        {
+          "id": "87a684e3-9320-5224-8fd6-d790bd5b7b28",
+          "kind": "knowledge_summary",
+          "score": 1
+        }
+      ]
+    },
+    "riemann_navier_link": {
+      "link_id": "13e2a172-12c5-5616-aaa8-6409d901fab4",
+      "linked_methods": [
+        "invariants",
+        "changement_echelle",
+        "residus",
+        "spectral"
+      ],
+      "solution_claimed": false,
+      "target_problem": "navier_stokes_regularity"
+    },
+    "sci_discovery": {
+      "biographical_only": false,
+      "discovery_id": "0aea094b-55f7-5144-bcfb-ae075a9a7dba",
+      "distinct_dates_recorded": [
+        "phenomenon_date",
+        "observation_date",
+        "formalization_date",
+        "uwg_acquisition_date"
+      ]
+    },
+    "strategic_queue": {
+      "enqueued_count": 2,
+      "queue_ids": [
+        "cdb4bfe6-d924-5dfc-bdb6-14baeec88ccf",
+        "4e1fbf8f-5d94-58d8-872d-8502a046e883"
+      ]
+    },
+    "system_solve": {
+      "equation_count": 2,
+      "solutions": [
+        {
+          "P": "100000.000000000",
+          "V": "0.0831400000000000"
+        }
+      ],
+      "variable_count": 2
+    },
+    "universal_frieze": {
+      "dimensions_populated": [
+        "time_range",
+        "space",
+        "scale",
+        "concepts",
+        "phenomena",
+        "laws",
+        "methods",
+        "tree_ids",
+        "provenance_ids"
+      ],
+      "frieze_id": "9604646c-bfd5-5a7c-b005-cc09e079e268",
+      "invented_weights": false
+    },
+    "writing_system": {
+      "encoding_type": "mixed",
+      "representation_mechanisms": [
+        "phonetic_complement",
+        "semantic_determinative"
+      ],
+      "scientific_status": "established_linguistic_taxonomy",
+      "system_name": "Chinese Hanzi & Mesopotamian Cuneiform"
+    }
+  },
+  "final_integrity": {
+    "bytes": 1643573248,
+    "events": 10931,
+    "integrity": "ok",
+    "jobs": 6,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 259,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9912,
+      "concept_characterization_candidate": 56,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "independence_assessment": 1025,
+      "knowledge": 1414,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 101,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 180,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 176,
+      "knowledge_synthesis_v040": 2,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 599,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 387,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 331,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 249,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 6,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5046,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 206,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 72,
+      "world_period": 364,
+      "world_state": 9
+    },
+    "nodes": 166299,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.44\\uwg_v044_candidate.sqlite3",
+    "relations": 125390,
+    "revisions": 614,
+    "sha256": "405887ea8e2b6995d06f4c003d431355719d5802c66a21898e245735638bd06a"
+  },
+  "version": "V0.44"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "OK",
+  "representations_available": 15,
+  "representation_names": [
+    "symbolic",
+    "relational_graph",
+    "algebraic",
+    "geometric",
+    "topological",
+    "temporal_sequence",
+    "spatial_map",
+    "procedural_method",
+    "path_trajectory",
+    "hierarchical_tree",
+    "fractal_scale",
+    "causal_network",
+    "linguistic",
+    "physical_law",
+    "epistemic_provenance"
+  ],
+  "composed_transformations_executed": 3,
+  "transforms": [
+    {
+      "chain": [
+        "relational_graph",
+        "spectral_point_cloud",
+        "topological"
+      ],
+      "complementary_gain": "Spectral embedding exposes community clusters invisible in raw adjacency lists.",
+      "bidirectional": false,
+      "lost_on_transform": [
+        "edge_direction",
+        "predicate_labels",
+        "validity_conditions"
+      ],
+      "node_identity_duplicated": false
+    },
+    {
+      "chain": [
+        "physical_law",
+        "algebraic",
+        "procedural_method"
+      ],
+      "complementary_gain": "Algebraic equation enables sensitivity and inverse parameter recovery from procedural execution.",
+      "bidirectional": true,
+      "lost_on_transform": [],
+      "node_identity_duplicated": false
+    },
+    {
+      "chain": [
+        "hierarchical_tree",
+        "fractal_scale",
+        "temporal_sequence"
+      ],
+      "complementary_gain": "Tree34 branches linked to 7 historical temporalities reveal cross-epoch transmission paths.",
+      "bidirectional": false,
+      "lost_on_transform": [
+        "intra_branch_fine_ordering"
+      ],
+      "node_identity_duplicated": false
+    }
+  ],
+  "obsidia_native_memory_rebuilt": false
+}

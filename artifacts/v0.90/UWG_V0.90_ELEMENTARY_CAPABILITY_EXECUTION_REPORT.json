@@ -1,0 +1,41 @@
+{
+  "version": "0.90",
+  "timestamp": "2026-12-11T13:58:14.197296+00:00",
+  "status": "OK",
+  "total_registered_contracts": 3055,
+  "pre_v075_capabilities": 2796,
+  "v075_plus_capabilities": 259,
+  "functional_domains_covered": 191,
+  "distinct_historical_capabilities_executed": 2,
+  "executed_operators": [
+    "exploration.transversal",
+    "science.novel_compositions_v089.exec_v089"
+  ],
+  "pipeline_outputs": {
+    "exploration.transversal": {
+      "keys": [
+        "candidate_count",
+        "comparisons",
+        "limitations",
+        "refused_count",
+        "status",
+        "truncated"
+      ],
+      "status": "contextual_candidate_comparisons"
+    },
+    "science.novel_compositions_v089.exec_v089": {
+      "keys": [
+        "derived_1au_solar_constant_w_m2",
+        "derived_planetary_t_eq_k",
+        "empirical_validation_claimed",
+        "hill_fractional_saturation",
+        "historical_reproductions_only",
+        "novel_compositions_count",
+        "reused_v088_solar_flux_w_m2",
+        "status"
+      ],
+      "status": "OK"
+    }
+  },
+  "brody_selector_rebuilt": false
+}

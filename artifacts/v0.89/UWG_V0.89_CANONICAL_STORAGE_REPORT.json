@@ -1,0 +1,21 @@
+{
+  "version": "0.89",
+  "timestamp": "2026-12-11T13:22:52.594061+00:00",
+  "status": "OK",
+  "canonical_nodes": 208267,
+  "canonical_relations": 176720,
+  "sqlite_integrity_check": "ok",
+  "revision_file": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v089.json",
+  "manifest_file": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\manifest.json",
+  "canonical_runtime": "UNIFIED",
+  "legacy_production_path": "FORBIDDEN",
+  "test_database_isolation": "MANDATORY",
+  "synthetic_dependency_isolation": "MANDATORY",
+  "kx108_authority_preserved": true,
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "fixed_contract_quota": "NONE",
+  "fixed_enrichment_quota": "NONE",
+  "fixed_derived_node_quota": "NONE",
+  "disk_free_gb": 105.607
+}

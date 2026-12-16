@@ -1,0 +1,220 @@
+{
+  "all_new_operators_exercised_in_persisted_campaign": true,
+  "all_new_operators_runtime_connected": true,
+  "business_results": {
+    "compatible_observation_comparison": false,
+    "gap_reactivation": true,
+    "qualified_correspondences": 100,
+    "shomate_calculation": "BUSINESS_RESULT_COMPLETE"
+  },
+  "candidate_relationships_asserted_from_similarity": 0,
+  "capability_states": {
+    "concept.explanation.compose.v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "connection.candidate.qualify_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "connection.candidate.revisit_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "connection.candidates.batch.persist_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "domain.vertical.exploit_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "history.event.context.resolve_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "knowledge.gap.reactivate_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "phenomenon.g3.assemble.v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "relation.candidates.from_paths.v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "relation.source.record_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "representation.g123.crosswalk.v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "science.calculation.observation.compare_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": false
+    },
+    "science.shomate.dataset.validate_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "science.shomate.evaluate_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "science.shomate.interval.compare_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    },
+    "science.shomate.source.extract_v042": {
+      "BLOCKED": false,
+      "EXECUTED": true,
+      "EXTERNAL_DEPENDENCY_REQUIRED": false,
+      "IMPLEMENTED": true,
+      "PARTIAL": false,
+      "PLANNED": false,
+      "RUNTIME_CONNECTED": true,
+      "TESTED_PASS": true
+    }
+  },
+  "contracts_after": 1036,
+  "contracts_before": 1020,
+  "deepened_existing_capabilities": [
+    "knowledge.connections.discover_v041 (reused and consumed through detailed qualification)",
+    "knowledge.gap.close.local_v041 (cursor continuation after source/model records were persisted)"
+  ],
+  "executed_operators": [
+    "concept.explanation.compose.v042",
+    "connection.candidate.qualify_v042",
+    "connection.candidate.revisit_v042",
+    "connection.candidates.batch.persist_v042",
+    "domain.vertical.exploit_v042",
+    "history.event.context.resolve_v042",
+    "knowledge.gap.reactivate_v042",
+    "phenomenon.g3.assemble.v042",
+    "relation.candidates.from_paths.v042",
+    "relation.source.record_v042",
+    "representation.g123.crosswalk.v042",
+    "science.calculation.observation.compare_v042",
+    "science.shomate.dataset.validate_v042",
+    "science.shomate.evaluate_v042",
+    "science.shomate.interval.compare_v042",
+    "science.shomate.source.extract_v042"
+  ],
+  "families_with_new_native_operations": [
+    "F01",
+    "F02",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F11",
+    "F14",
+    "F15",
+    "F16"
+  ],
+  "family_count_with_new_native_operations": 10,
+  "limitations": [
+    "A runtime invocation can still return a partial or prerequisite-missing business result.",
+    "The V0.42 historical and multimodal routes do not establish all requested links.",
+    "No claim of universal completion or scientific validation is made."
+  ],
+  "new_contracts": 16,
+  "new_unique_operation_responsibilities": 16,
+  "persisted_path_relation_candidates": 4,
+  "source_attributed_relations_persisted": 37,
+  "version": "V0.42"
+}

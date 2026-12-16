@@ -1,0 +1,64 @@
+{
+  "version": "0.56",
+  "generations": {
+    "gen1": {
+      "derived_id": "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+      "generation": 1,
+      "premise_chain": [
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "result_payload": {
+        "operation": "mean",
+        "value": 6.0,
+        "conditions": [
+          "same_scale"
+        ]
+      },
+      "self_justification_blocked": true
+    },
+    "gen2": {
+      "derived_id": "ea5a543f-18bd-5c78-973c-c8dd39767523",
+      "generation": 2,
+      "premise_chain": [
+        "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "result_payload": {
+        "operation": "mean",
+        "value": 6.0,
+        "conditions": [
+          "same_scale"
+        ]
+      },
+      "self_justification_blocked": true
+    },
+    "gen3": {
+      "derived_id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+      "generation": 3,
+      "premise_chain": [
+        "ea5a543f-18bd-5c78-973c-c8dd39767523",
+        "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "result_payload": {
+        "operation": "mean",
+        "value": 6.0,
+        "conditions": [
+          "same_scale"
+        ]
+      },
+      "self_justification_blocked": true
+    }
+  },
+  "independence_guard": {
+    "shared_premises": [
+      "680a8077-32d3-5061-830b-661ee08a7945",
+      "89cf6c37-e62f-5d69-934d-d43071092f4d"
+    ],
+    "independent_confirmations": false,
+    "reason": "shared_premises_prevent_independent_confirmation"
+  }
+}

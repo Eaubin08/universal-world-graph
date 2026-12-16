@@ -1,0 +1,121 @@
+{
+  "version": "0.70",
+  "generated_at": "2026-12-10T07:54:56.361487+00:00",
+  "total_contracts": 2790,
+  "canonical_nodes": 179139,
+  "canonical_relations": 151584,
+  "metrics": {
+    "objects_scanned": 20000,
+    "objects_selected": 20000,
+    "objects_exploited": 1500,
+    "objects_transformed": 1500,
+    "knowledge_deepened": 1540,
+    "source_to_derived_relations": 1500,
+    "preexisting_intellectual_relations": 250,
+    "documentary_technical_relations": 0,
+    "candidate_relations": 1,
+    "established_relations": 1,
+    "meta_relations_created": 69,
+    "network_to_network_relations": 5,
+    "path_to_path_relations": 1,
+    "method_to_method_relations": 1,
+    "multi_angle_relations": 3,
+    "interdisciplinary_relations": 5,
+    "cross_version_compositions": 1,
+    "historical_capabilities_executed": 3,
+    "paths_built": 1,
+    "paths_exploited": 5,
+    "transformations_executed": 1500,
+    "mechanisms_composed": 3,
+    "methods_executed": 11,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "representations_connected": 15,
+    "derived_knowledge_created": 1,
+    "recursive_wave_results": 30,
+    "useful_reactivations": 30,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "disciplines_covered": 4,
+    "cumulative_distinct_ids_covered": 140000,
+    "canonical_patrimony_growth_nodes": 1503,
+    "disk_free_gb": 113.913
+  },
+  "before_after_density": {
+    "subgraph_size": 300,
+    "isolated_before": 297,
+    "isolated_after": 0,
+    "avg_relations_before": 3.383,
+    "avg_relations_after": 6.05,
+    "technical_traces_excluded": true
+  },
+  "relation_breakdown": {
+    "by_predicate": {
+      "transformed_and_deepened_v070": 1500,
+      "preexisting_combinatorial_bridge_v070": 250,
+      "v069_relation_composed_v070": 50,
+      "higher_order_network_link_v070": 19,
+      "orbital_velocity_derivation": 1,
+      "quality_factor_resonance_link": 1,
+      "dissipative_network_analogy": 1
+    },
+    "by_nature": {
+      "source_to_derived": 1500,
+      "preexisting_to_preexisting_intellectual": 250,
+      "higher_order_composition": 69,
+      "scientific_derivation": 1,
+      "methodological": 1,
+      "interdisciplinary_candidate": 1
+    },
+    "by_epistemic_status": {
+      "derived": 1820,
+      "established": 1,
+      "candidate": 1
+    }
+  },
+  "named_examples": [
+    {
+      "name": "Orbital_Energy_Escape_And_Bandwidth_V070",
+      "upstream_ids": [
+        "5559247b-f4fb-59d7-9ef4-e6e7004ebd27",
+        "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+        "eaa7b984-3eae-575b-a391-09817acff60d"
+      ],
+      "derived_ids": [
+        "1a8c8870-db6a-5951-8a3c-2713dc1e6815"
+      ],
+      "specific_energy_J_kg": -443577347.94,
+      "escape_velocity_m_s": 42122.5521,
+      "oscillator_fractional_bandwidth": 0.2,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "V069_Relation_And_Composition_Reuse_V070",
+      "v069_relations_retrieved": 200,
+      "compositions_opened": 50,
+      "v069_comp_retrieved": 20,
+      "higher_order_links_created": 19,
+      "manual_recreation_used": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v070_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2790
+  },
+  "pytest": {
+    "tests": 424,
+    "passed": 423,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-10T08:02:03.374639+00:00"
+}

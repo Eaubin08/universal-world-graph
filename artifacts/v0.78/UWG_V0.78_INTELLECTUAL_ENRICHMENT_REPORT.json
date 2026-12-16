@@ -1,0 +1,137 @@
+{
+  "status": "OK",
+  "enriched_directly_count": 1500,
+  "new_derived_nodes_created": 3,
+  "next_offset": 6100,
+  "persisted": true,
+  "samples": [
+    {
+      "node_id": "a34f496a-9783-5e31-aabd-3804c2236857",
+      "label": "1515",
+      "initial_content": {
+        "kind": "entity",
+        "label": "1515",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "fc3bedda-335c-5917-b89a-65d6e62d230b",
+      "label": "Foodwebs",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Foodwebs",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "b397017a-2dc4-5afb-8549-4fea9b1b2456",
+      "label": "Pimm",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Pimm",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "fe923d50-8e5c-5113-b470-d9048aa05885",
+      "label": "1299",
+      "initial_content": {
+        "kind": "entity",
+        "label": "1299",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "bbd251c6-15a7-56b8-b1bc-6ae27dada385",
+      "label": "S0169-5347",
+      "initial_content": {
+        "kind": "entity",
+        "label": "S0169-5347",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "685b1fe7-dbd6-526d-81d8-0cc12cd16e0a",
+      "label": "Outline",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Outline",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "b1a9323f-4a6e-5156-b34c-a2e6511d79f9",
+      "label": "Philosophy",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Philosophy",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    },
+    {
+      "node_id": "ba17b1e8-6676-5189-92f9-0633afc9284b",
+      "label": "Russell",
+      "initial_content": {
+        "kind": "entity",
+        "label": "Russell",
+        "prior_v077_enriched": false,
+        "property_count": 9
+      },
+      "new_intellectual_gain": {
+        "domain": "ecology",
+        "semantic_role": "concept",
+        "combinatorial_readiness": "eligible_for_multi_premise_composition",
+        "revision": "0.78"
+      }
+    }
+  ]
+}

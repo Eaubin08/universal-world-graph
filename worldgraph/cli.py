@@ -55,7 +55,8 @@ def main(argv=None):
     if os.getenv("WORLDGRAPH_VISION_ENABLED","0").strip().casefold() in {"1","true","yes"}:
         from .vision import OllamaVisionClient
         vision_client=OllamaVisionClient(os.getenv("WORLDGRAPH_VISION_MODEL","qwen2.5vl:3b"),os.getenv("WORLDGRAPH_OLLAMA_URL","http://127.0.0.1:11434"))
-    engine=RuntimeEngine(os.getenv("WORLDGRAPH_DB","data/worldgraph.sqlite3"),hosts,roots,model_client,vision_client)
+    from .canonical_storage import resolve_cli_db_path
+    engine=RuntimeEngine(resolve_cli_db_path(),hosts,roots,model_client,vision_client)
     try:
         if args.command=="status": result={"runtime":engine.lifecycle.state,"version":__import__("worldgraph").__version__,"capabilities":engine.registry.descriptors(),"storage":"sqlite","http_api":"disabled"}
         elif args.command=="summaries": result=engine.public_api.retrieve_summaries(args.query,args.limit)

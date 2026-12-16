@@ -1,0 +1,102 @@
+{
+  "status": "OK",
+  "subgraph_nodes": 80,
+  "subgraph_edges": 2,
+  "algebraic_connectivity_lambda2": 0.0,
+  "point_cloud_samples": [
+    {
+      "node_id": "b2579f96-bdad-50ec-a225-16312d0561fc",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "e5aae2e6-b97d-4456-aacd-e3d956b5e47d",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "dd366d59-c405-50ee-b7d4-7d348450487f",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "749417ab-c20e-5ef0-973a-77914d5e6549",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "node_id": "36ec7ccd-bdca-5db0-933e-a45580678390",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "35ca1ebe-df55-5034-98ef-7b66643d4339",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "c2ffdfab-5264-5b77-872f-6484c5bf46e4",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "d4ed4781-c059-50cf-9fbd-6856b9524e32",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "d5bfcd47-b7a5-5ef6-85da-f7ee69a4506f",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node_id": "d20c395b-f47f-5a84-9e35-fbb6aee538ef",
+      "coordinate_type": "calculated_laplacian_spectral_embedding",
+      "coords": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "coordinate_classification": "calculated_spectral_not_physical",
+  "invented_coordinates_or_weights": false,
+  "geometric_proximity_is_semantic_equivalence": false,
+  "topological_connectivity_is_semantic_validity": false
+}

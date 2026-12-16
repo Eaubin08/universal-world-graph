@@ -1,0 +1,15 @@
+{
+  "new_typed_projection": {
+    "predicates": [
+      "STRUCTURALLY_RELATES",
+      "PROPERTY_TO_PROPERTY_RELATION",
+      "MECHANISM_TO_MECHANISM_RELATION",
+      "KNOWLEDGE_SPACE_NETWORK_LINK",
+      "DERIVED_FROM_COMPOSITION"
+    ],
+    "projected_nodes": 144,
+    "projected_edges": 130,
+    "connected_components_count": 16,
+    "largest_component_size": 42
+  }
+}

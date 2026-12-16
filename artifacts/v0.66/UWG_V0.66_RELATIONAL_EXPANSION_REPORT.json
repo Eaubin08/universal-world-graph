@@ -1,0 +1,36 @@
+{
+  "relations_expanded": {
+    "relations_created": 2,
+    "edge_ids": [
+      "96265a51-47bf-54aa-b566-e2b640f2b2c5",
+      "3680a42a-ff0d-53d5-a086-0639d442d0bc"
+    ],
+    "lexical_only_rejected": 0,
+    "reciprocity_is_symmetry": false,
+    "universal_transitivity_assumed": false
+  },
+  "meta_network": {
+    "meta_id": "62aebbfb-d7b7-5546-bfb6-7ae0d7705ac3",
+    "persisted": true,
+    "universal_transitivity_assumed": false
+  },
+  "fifteen_d": {
+    "transform_id": "5dfeefa8-5779-5f2a-a58c-2b7336479aae",
+    "dimensions_count": 5,
+    "invariants": [
+      "unit_consistency",
+      "premise_provenance"
+    ],
+    "losses": [
+      "local_scalar_detail_on_macro"
+    ],
+    "unlocked_relations": [
+      "angle_Method",
+      "angle_Tools",
+      "angle_Scale",
+      "angle_Verification",
+      "angle_Laws_and_Structures"
+    ],
+    "metadata_only_rejected": true
+  }
+}

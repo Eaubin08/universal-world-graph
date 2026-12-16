@@ -1,0 +1,55 @@
+{
+  "status": "OK",
+  "nodes_analyzed": 500,
+  "total_structural_relations_created": 168,
+  "counts_by_predicate": {
+    "PROPERTY_TO_PROPERTY_RELATION": 86,
+    "MECHANISM_TO_MECHANISM_RELATION": 49,
+    "CONDITION_TO_CONDITION_RELATION": 33
+  },
+  "auto_copied_neighbor_properties": false,
+  "examples": [
+    {
+      "subject": "GBIF",
+      "object": "Europe PMC",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    },
+    {
+      "subject": "Europe PMC",
+      "object": "NCBI E-utilities",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    },
+    {
+      "subject": "NCBI E-utilities",
+      "object": "exploration:69387359-6e6",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    },
+    {
+      "subject": "exploration:69387359-6e6",
+      "object": "forward exploration of Lasius niger ant taxonomy",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    },
+    {
+      "subject": "forward exploration of Lasius niger ant taxonomy",
+      "object": "reverse exploration of Lasius niger ant taxonomy",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    },
+    {
+      "subject": "reverse exploration of Lasius niger ant taxonomy",
+      "object": "cross_domain exploration of Lasius niger ant taxonomy",
+      "domain": "biology",
+      "relation_type": "PROPERTY_TO_PROPERTY_RELATION",
+      "auto_copied_neighbor_props": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "OK",
+  "projection_spec": {
+    "predicates_retained": [
+      "INTELLECTUAL_DOMAIN_BRIDGE",
+      "PHYSICALLY_GOVERNS",
+      "MATHEMATICALLY_MODELS",
+      "NETWORK_OF_NETWORKS_COMPOSITION",
+      "INTER_NETWORK_CONVERGENCE"
+    ],
+    "edges_sampled": 800,
+    "orientation_handling": "directed_edges_symmetrized_for_laplacian",
+    "multi_relations_collapsed": 89,
+    "self_loops_removed": 1,
+    "invented_weights": false,
+    "conserved_info": [
+      "topological_incidence",
+      "connected_components",
+      "degree_distribution"
+    ],
+    "lost_info": [
+      "edge_direction",
+      "predicate_distinction_on_collapsed_pairs",
+      "edge_payload_conditions"
+    ]
+  },
+  "sparse_graph_metrics": {
+    "projected_nodes": 666,
+    "projected_edges": 710,
+    "connected_components_count": 4,
+    "largest_component_size": 659
+  },
+  "spectral_metrics": {
+    "subgraph_nodes": 120,
+    "subgraph_edges": 34,
+    "algebraic_connectivity_lambda2": 0.0,
+    "spectral_radius_laplacian": 35.0,
+    "normalized_laplacian_lambda2": 1.0
+  },
+  "topological_connectivity_is_semantic_validity": false,
+  "dense_full_matrix_built": false
+}

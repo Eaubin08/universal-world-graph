@@ -1,0 +1,41 @@
+{
+  "status": "OK",
+  "early_historical_nodes_mobilized": 30,
+  "derived_nodes_mobilized": 8,
+  "distinct_node_kinds_observed": 228,
+  "distinct_edge_predicates_observed": 1710,
+  "four_forms_converged": [
+    "world",
+    "conceptual",
+    "methodological",
+    "path"
+  ],
+  "single_fixed_sequence": false,
+  "early_sample": [
+    {
+      "id": "wikidata_entities",
+      "kind": "source_capability",
+      "label": "Wikidata"
+    },
+    {
+      "id": "gbif_species_match",
+      "kind": "source_capability",
+      "label": "GBIF"
+    },
+    {
+      "id": "europe_pmc_search",
+      "kind": "source_capability",
+      "label": "Europe PMC"
+    },
+    {
+      "id": "openalex_works",
+      "kind": "source_capability",
+      "label": "OpenAlex"
+    },
+    {
+      "id": "crossref_works",
+      "kind": "source_capability",
+      "label": "Crossref"
+    }
+  ]
+}

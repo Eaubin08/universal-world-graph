@@ -1,0 +1,28 @@
+{
+  "status": "OK",
+  "structural_transfers": [
+    {
+      "pair": "Riemann<->SpectralRep",
+      "epistemic_level": "structural_correspondence",
+      "graph_spectrum_equals_pde_spectrum": false,
+      "open_problem_solved_claimed": false
+    },
+    {
+      "pair": "NavierStokes<->MultiscaleFlux",
+      "epistemic_level": "structural_correspondence",
+      "graph_spectrum_equals_pde_spectrum": false,
+      "open_problem_solved_claimed": false
+    },
+    {
+      "pair": "BioMemory<->ObsidiaMultirep",
+      "epistemic_level": "conditional_formal_equivalence",
+      "open_problem_solved_claimed": false
+    }
+  ],
+  "external_repos_modified": false,
+  "engines_rebuilt": false,
+  "full_rescan_by_default": false,
+  "edges_propagated": 19,
+  "ouroboros_anti_self_justification": true,
+  "prior_evaluation_reports_capitalized": 9
+}

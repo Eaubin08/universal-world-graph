@@ -1,0 +1,34 @@
+{
+  "version": "0.61",
+  "scientific_law_calc": {
+    "derived_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+    "executed": true,
+    "law_name": "Reynolds Number (Fluid Inertia vs Viscosity)",
+    "result_value": 74715.5689,
+    "unit": "dimensionless",
+    "invariants": [
+      "dimensionless_similarity_Pi_group"
+    ],
+    "limits": [
+      "valid_for_newtonian_incompressible_continuum_only"
+    ],
+    "empirical_validation_claimed": false,
+    "epistemic_status": "calculated_result"
+  },
+  "propagation": {
+    "triggered": true,
+    "reactivated_ids": [
+      "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "02952d87-ad60-584f-9538-3d1a46238a11"
+    ],
+    "opened_channels": [
+      "adjacent_networks",
+      "applicable_methods",
+      "open_paths",
+      "extra_transforms"
+    ],
+    "trace_loop_blocked": true
+  }
+}

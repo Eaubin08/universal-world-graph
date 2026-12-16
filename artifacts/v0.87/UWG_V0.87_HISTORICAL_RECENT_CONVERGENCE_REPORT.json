@@ -1,0 +1,45 @@
+{
+  "status": "OK",
+  "historical_nodes_sampled": 200,
+  "recent_nodes_sampled": 20,
+  "convergence_bridges_created": 120,
+  "auto_merged_by_label": false,
+  "examples": [
+    {
+      "historical_node": "Native representation for 11.1 What Is a Fluid? - College Physics 2e | OpenStax Search Search Search",
+      "recent_node": "Acoustic-Thermodynamic Coupled Dispersion Synthesis V0.78",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    },
+    {
+      "historical_node": "Native representation for 12.1 Flow Rate and Its Relation to Velocity - College Physics 2e | OpenStax Search Search Search",
+      "recent_node": "Multi-Premise Specialized Network-of-Networks Synthesis V0.78",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    },
+    {
+      "historical_node": "Native representation for 18.1 Understanding Evolution - Biology 2e | OpenStax Search Search Search",
+      "recent_node": "Biological Feedback to Obsidia Multi-Scale Correspondence V0.78",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    },
+    {
+      "historical_node": "Native representation for Ch. 19 Introduction - Biology 2e | OpenStax Search Search Search",
+      "recent_node": "Unified Law-Model Alignment Mechanism V0.79",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    },
+    {
+      "historical_node": "Composed semantic summary",
+      "recent_node": "Methodological Concept Extension Operator V0.79",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    },
+    {
+      "historical_node": "Native representation for 12.4 Viscosity and Laminar Flow; Poiseuille’s Law - College Physics 2e | OpenStax Search Search Search",
+      "recent_node": "Physical-Conceptual Structural Synthesis V0.79",
+      "predicate": "HISTORICAL_RECENT_CONVERGENCE",
+      "domain": "MemoryRepresentation"
+    }
+  ]
+}

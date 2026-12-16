@@ -1,0 +1,18 @@
+{
+  "version": "0.90",
+  "timestamp": "2026-12-11T13:58:14.197296+00:00",
+  "status": "OK",
+  "scanned_objects": 98926,
+  "classified_intellectual_objects": 8049,
+  "excluded_synthetic_test_rows": 30,
+  "prior_distinct_activated": 140,
+  "newly_activated_v090": 8000,
+  "cumulative_distinct_activated": 8140,
+  "responsibility_breakdown": {
+    "method": 339,
+    "path": 2619,
+    "knowledge": 995,
+    "concept": 4047
+  },
+  "edges_persisted": 8000
+}

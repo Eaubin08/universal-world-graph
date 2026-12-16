@@ -1,0 +1,1088 @@
+{
+  "discover_fluid": {
+    "matched_count": 25,
+    "matches": [
+      {
+        "name": "derived.downstream_fluid_regime.exec_v062",
+        "version": "0.62",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "reynolds_id",
+          "reynolds_value",
+          "persist"
+        ],
+        "outputs": [
+          "derived_id",
+          "executed",
+          "reynolds_reused",
+          "regime",
+          "friction_factor_blasius",
+          "law_formula",
+          "unit",
+          "empirical_validation_claimed",
+          "epistemic_status"
+        ]
+      },
+      {
+        "name": "science.darcy_weisbach_chain.exec_v063",
+        "version": "0.63",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "reynolds_id",
+          "blasius_id",
+          "diameter_m",
+          "velocity_m_s",
+          "density_kg_m3",
+          "gravity_m_s2",
+          "friction_factor",
+          "reynolds_value",
+          "persist"
+        ],
+        "outputs": [
+          "executed",
+          "blocked",
+          "derived_id",
+          "reynolds_reused",
+          "blasius_reused",
+          "dp_per_L_pa_m",
+          "hf_per_L_dimless",
+          "law_formula",
+          "unit_dp",
+          "unit_hf",
+          "hypotheses",
+          "limits",
+          "empirical_validation_claimed",
+          "epistemic_status"
+        ]
+      },
+      {
+        "name": "physics.domain_chain.assemble_v044",
+        "version": "0.44",
+        "score": 2,
+        "inputs": [
+          "field: subdiscipline",
+          "field: phenomenon",
+          "field: constituents",
+          "field: laws",
+          "field: equations",
+          "field: persist"
+        ],
+        "outputs": [
+          "result: record_id",
+          "result: subdiscipline",
+          "result: phenomenon",
+          "result: law_count"
+        ]
+      },
+      {
+        "name": "physics.fluid.bernoulli_compressible_v048",
+        "version": "0.48",
+        "score": 2,
+        "inputs": [
+          "field: payload",
+          "field: persist"
+        ],
+        "outputs": [
+          "result: status",
+          "result: details"
+        ]
+      },
+      {
+        "name": "physics.fluid.stokes_drag_v049",
+        "version": "0.49",
+        "score": 2,
+        "inputs": [
+          "field: payload",
+          "field: persist"
+        ],
+        "outputs": [
+          "result: status",
+          "result: details"
+        ]
+      },
+      {
+        "name": "physics.fluid_navier_stokes.scale_v046",
+        "version": "0.46",
+        "score": 2,
+        "inputs": [
+          "field: rho",
+          "field: mu",
+          "field: u",
+          "field: L",
+          "field: freq"
+        ],
+        "outputs": [
+          "result: reynolds",
+          "result: strouhal",
+          "result: viscous_dissipation_scale",
+          "result: regularity_solved"
+        ]
+      },
+      {
+        "name": "physics.fluid_vorticity.eval_v050",
+        "version": "0.50",
+        "score": 2,
+        "inputs": [
+          "field: payload",
+          "field: persist"
+        ],
+        "outputs": [
+          "result: status",
+          "result: details"
+        ]
+      },
+      {
+        "name": "physics.thermodynamics_fluid.evaluate_v044",
+        "version": "0.44",
+        "score": 2,
+        "inputs": [
+          "field: density",
+          "field: velocity",
+          "field: length",
+          "field: viscosity"
+        ],
+        "outputs": [
+          "result: reynolds_number",
+          "result: regime_candidate",
+          "result: dimensionless"
+        ]
+      },
+      {
+        "name": "science.coupled_simulation.run_v044",
+        "version": "0.44",
+        "score": 2,
+        "inputs": [
+          "field: mode",
+          "field: initial_state",
+          "field: parameters",
+          "field: dt",
+          "field: steps",
+          "field: persist"
+        ],
+        "outputs": [
+          "result: simulation_id",
+          "result: final_state",
+          "result: energy_or_mass_drift",
+          "result: steps_run"
+        ]
+      },
+      {
+        "name": "science.obsidia_pillars.connect_v052",
+        "version": "0.52",
+        "score": 2,
+        "inputs": [
+          "field: limit"
+        ],
+        "outputs": [
+          "result: pillar_counts",
+          "result: proof_claimed"
+        ]
+      },
+      {
+        "name": "science.obsidia_riemann_ns.converge_v053",
+        "version": "0.53",
+        "score": 2,
+        "inputs": [
+          "limit",
+          "persist"
+        ],
+        "outputs": [
+          "domains_connected",
+          "structural_links_created",
+          "proof_claimed",
+          "analogy_is_proof"
+        ]
+      },
+      {
+        "name": "campaign.universal_canonical_open.v062",
+        "version": "0.62",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "queue_path",
+          "sample_per_stratum"
+        ],
+        "outputs": [
+          "queue_id",
+          "strata_counts",
+          "total_queued",
+          "campaign_opened"
+        ]
+      },
+      {
+        "name": "campaign.v058_restart.verify_v058",
+        "version": "0.58",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "expected_ids"
+        ],
+        "outputs": [
+          "verified_count",
+          "missing_ids",
+          "passed"
+        ]
+      },
+      {
+        "name": "campaign.v059_restart.verify_v059",
+        "version": "0.59",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "expected_ids"
+        ],
+        "outputs": [
+          "verified_count",
+          "missing_ids",
+          "passed"
+        ]
+      },
+      {
+        "name": "canonical.all_forms_audit.verify_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db"
+        ],
+        "outputs": [
+          "total_nodes",
+          "total_edges",
+          "kind_counts",
+          "representations_present"
+        ]
+      },
+      {
+        "name": "canonical.alt_paths_discover.v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "seed_id",
+          "budget"
+        ],
+        "outputs": [
+          "paths_found",
+          "seed_id"
+        ]
+      },
+      {
+        "name": "canonical.campaign_wave.step_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "queue_path",
+          "waves"
+        ],
+        "outputs": [
+          "waves_completed",
+          "new_knowledge",
+          "new_compositions"
+        ]
+      },
+      {
+        "name": "canonical.comb_exploit_v056.run_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "v056_comb_report"
+        ],
+        "outputs": [
+          "exploited_combinations",
+          "exploited_generations",
+          "canonical_enriched"
+        ]
+      },
+      {
+        "name": "canonical.concept_deepen.run_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "concept_ids"
+        ],
+        "outputs": [
+          "deepened_count",
+          "neighbor_copy_blocked"
+        ]
+      },
+      {
+        "name": "canonical.conflict_detect.v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "record_id",
+          "incoming_hash"
+        ],
+        "outputs": [
+          "conflict_detected",
+          "action"
+        ]
+      },
+      {
+        "name": "canonical.continuity_v058.verify_v058",
+        "version": "0.58",
+        "score": 1,
+        "inputs": [
+          "canonical_db"
+        ],
+        "outputs": [
+          "canonical_db",
+          "exists",
+          "nodes",
+          "relations",
+          "no_copy_guard_active"
+        ]
+      },
+      {
+        "name": "canonical.crystallize_commit_tx.v060",
+        "version": "0.60",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "nodes",
+          "edges"
+        ],
+        "outputs": [
+          "committed",
+          "nodes_written",
+          "edges_written"
+        ]
+      },
+      {
+        "name": "canonical.derived_chain.extend_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "parent_ids",
+          "operation"
+        ],
+        "outputs": [
+          "derived_id",
+          "generation",
+          "persisted"
+        ]
+      },
+      {
+        "name": "canonical.four_forms_34trees.bridge_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db"
+        ],
+        "outputs": [
+          "trees_present",
+          "four_forms_bridged"
+        ]
+      },
+      {
+        "name": "canonical.gain_propagate.run_v057",
+        "version": "0.57",
+        "score": 1,
+        "inputs": [
+          "canonical_db",
+          "composition_ids"
+        ],
+        "outputs": [
+          "propagated_count",
+          "reactivated_ids"
+        ]
+      }
+    ],
+    "versions_spanned": [
+      "0.44",
+      "0.46",
+      "0.48",
+      "0.49",
+      "0.50",
+      "0.52",
+      "0.53",
+      "0.57",
+      "0.58",
+      "0.59",
+      "0.60",
+      "0.61",
+      "0.62",
+      "0.63"
+    ],
+    "sovereign_selector_built": false
+  },
+  "discover_concept": {
+    "matched_count": 25,
+    "matches": [
+      {
+        "name": "campaign.universal_canonical_open.v062",
+        "version": "0.62",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "queue_path",
+          "sample_per_stratum"
+        ],
+        "outputs": [
+          "queue_id",
+          "strata_counts",
+          "total_queued",
+          "campaign_opened"
+        ]
+      },
+      {
+        "name": "canonical.all_forms_audit.verify_v057",
+        "version": "0.57",
+        "score": 3,
+        "inputs": [
+          "canonical_db"
+        ],
+        "outputs": [
+          "total_nodes",
+          "total_edges",
+          "kind_counts",
+          "representations_present"
+        ]
+      },
+      {
+        "name": "canonical.concept_deepen.run_v057",
+        "version": "0.57",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids"
+        ],
+        "outputs": [
+          "deepened_count",
+          "neighbor_copy_blocked"
+        ]
+      },
+      {
+        "name": "canonical.crystallize_commit_tx.v060",
+        "version": "0.60",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "nodes",
+          "edges"
+        ],
+        "outputs": [
+          "committed",
+          "nodes_written",
+          "edges_written"
+        ]
+      },
+      {
+        "name": "canonical.gain_propagate.run_v057",
+        "version": "0.57",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "composition_ids"
+        ],
+        "outputs": [
+          "propagated_count",
+          "reactivated_ids"
+        ]
+      },
+      {
+        "name": "canonical.v061_network_commit.v061",
+        "version": "0.61",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "nodes",
+          "edges"
+        ],
+        "outputs": [
+          "committed",
+          "nodes_written",
+          "edges_written"
+        ]
+      },
+      {
+        "name": "concept.crystallize_deep.run_v060",
+        "version": "0.60",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_id",
+          "persist"
+        ],
+        "outputs": [
+          "concept_id",
+          "crystal_id",
+          "essential_properties",
+          "contextual_properties",
+          "invariants",
+          "mechanisms",
+          "contradictions",
+          "source_fragments_preserved"
+        ]
+      },
+      {
+        "name": "concept.crystallized_chain.extend_v063",
+        "version": "0.63",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids",
+          "relation_predicate",
+          "persist"
+        ],
+        "outputs": [
+          "chain_id",
+          "linked_concepts",
+          "relations_created",
+          "historical_fragments_preserved",
+          "persisted"
+        ]
+      },
+      {
+        "name": "concept.deepen_15slots_canonical.v058",
+        "version": "0.58",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids",
+          "persist"
+        ],
+        "outputs": [
+          "deepened_count",
+          "neighbor_copy_blocked",
+          "invented_fields"
+        ]
+      },
+      {
+        "name": "concept.deepen_from_fractal.v059",
+        "version": "0.59",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids",
+          "persist"
+        ],
+        "outputs": [
+          "deepened_count",
+          "invented_fields",
+          "neighbor_copy_blocked"
+        ]
+      },
+      {
+        "name": "concept.g123_deep_passage.v058",
+        "version": "0.58",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "limit"
+        ],
+        "outputs": [
+          "phenomena_checked",
+          "g3_ready_count",
+          "brody_reconstructed"
+        ]
+      },
+      {
+        "name": "concept.linguistic_filter.qualify_v063",
+        "version": "0.63",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "node_ids"
+        ],
+        "outputs": [
+          "checked_count",
+          "linguistic_filtered",
+          "conceptual_allowed",
+          "destructive_deletions"
+        ]
+      },
+      {
+        "name": "concept.ownership_and_g123.verify_v059",
+        "version": "0.59",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_id"
+        ],
+        "outputs": [
+          "concept_id",
+          "slots_found",
+          "g123_connected"
+        ]
+      },
+      {
+        "name": "concept.synthesis_canonical.build_v058",
+        "version": "0.58",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_id",
+          "persist"
+        ],
+        "outputs": [
+          "synthesis_id",
+          "persisted",
+          "is_concatenation"
+        ]
+      },
+      {
+        "name": "crystallization.v060_retrieve_connect.run_v061",
+        "version": "0.61",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "persist"
+        ],
+        "outputs": [
+          "concept_crystals_found",
+          "phenomenon_crystals_found",
+          "crystal_records",
+          "connections_built",
+          "contradictions_found"
+        ]
+      },
+      {
+        "name": "fractal.global_to_local.project_v059",
+        "version": "0.59",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "domain",
+          "limit"
+        ],
+        "outputs": [
+          "domain",
+          "local_concepts",
+          "local_properties",
+          "levels"
+        ]
+      },
+      {
+        "name": "fractal.local_to_global.synthesize_v059",
+        "version": "0.59",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids"
+        ],
+        "outputs": [
+          "invariants_found",
+          "domains_reached",
+          "ordinary_tree_is_fractal"
+        ]
+      },
+      {
+        "name": "fractal.scale_navigate.run_v059",
+        "version": "0.59",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "anchor_id",
+          "direction"
+        ],
+        "outputs": [
+          "anchor_id",
+          "direction",
+          "levels_traversed",
+          "unlocked_relations",
+          "ordinary_tree_is_fractal"
+        ]
+      },
+      {
+        "name": "historical.complement_pairs.find_v058",
+        "version": "0.58",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "limit"
+        ],
+        "outputs": [
+          "pairs_found",
+          "pairs"
+        ]
+      },
+      {
+        "name": "history.world_to_knowledge.connect_v058",
+        "version": "0.58",
+        "score": 3,
+        "inputs": [
+          "canonical_db"
+        ],
+        "outputs": [
+          "events",
+          "methods",
+          "linked"
+        ]
+      },
+      {
+        "name": "linguistic.knowledge_distinguish.run_v062",
+        "version": "0.62",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "record_ids",
+          "persist"
+        ],
+        "outputs": [
+          "inspected",
+          "by_semantic_role",
+          "unresolved_pronouns",
+          "non_destructive",
+          "brody_reconstructed"
+        ]
+      },
+      {
+        "name": "network.conceptual_deep.build_v061",
+        "version": "0.61",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids",
+          "persist"
+        ],
+        "outputs": [
+          "network_id",
+          "concepts_linked",
+          "edges_built",
+          "lexical_only_rejected",
+          "neighbor_copy_blocked"
+        ]
+      },
+      {
+        "name": "network.inter_network_link.v062",
+        "version": "0.62",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "network_a",
+          "network_b",
+          "basis",
+          "persist"
+        ],
+        "outputs": [
+          "linked",
+          "link_id"
+        ]
+      },
+      {
+        "name": "network.substantive_non_lexical.build_v062",
+        "version": "0.62",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "concept_ids",
+          "persist"
+        ],
+        "outputs": [
+          "network_id",
+          "qualified_concepts",
+          "excluded_linguistic",
+          "edges_built"
+        ]
+      },
+      {
+        "name": "relation.multi_angle_simultaneous.build_v060",
+        "version": "0.60",
+        "score": 3,
+        "inputs": [
+          "canonical_db",
+          "left_id",
+          "right_id",
+          "angles",
+          "basis",
+          "conditions",
+          "persist"
+        ],
+        "outputs": [
+          "relations_built",
+          "relation_ids",
+          "angles_qualified",
+          "lexical_only_rejected"
+        ]
+      }
+    ],
+    "versions_spanned": [
+      "0.11",
+      "0.24",
+      "0.32",
+      "0.33",
+      "0.34",
+      "0.35",
+      "0.36",
+      "0.37",
+      "0.38",
+      "0.39",
+      "0.40",
+      "0.41",
+      "0.42",
+      "0.43",
+      "0.44",
+      "0.45",
+      "0.46",
+      "0.47",
+      "0.48",
+      "0.49",
+      "0.50",
+      "0.51",
+      "0.52",
+      "0.53",
+      "0.54",
+      "0.55",
+      "0.56",
+      "0.57",
+      "0.58",
+      "0.59",
+      "0.60",
+      "0.61",
+      "0.62",
+      "0.63",
+      "1.0"
+    ],
+    "sovereign_selector_built": false
+  },
+  "cross_version_composition": {
+    "executed_steps": 3,
+    "all_succeeded": true,
+    "versions_used": [
+      "0.63",
+      "0.63",
+      "0.63"
+    ],
+    "intermediate_results": [
+      {
+        "capability": "universal.patrimony_index.build_v063",
+        "version": "0.63",
+        "ok": true,
+        "result": {
+          "indexed_total": 172399,
+          "by_category": {
+            "linguistic_frame": 36199,
+            "evidence": 27321,
+            "memory_payload_reference_v027": 25817,
+            "LearnedLinguisticStructure": 15726,
+            "entity": 14036,
+            "concept": 10513,
+            "assertion": 8110,
+            "memory_payload_canonical_v027": 6015,
+            "semantic_proposition": 5442,
+            "semantic_knowledge_candidate": 3275,
+            "exploration_path": 2468,
+            "exploration_step": 2138,
+            "cognitive_method_step_execution": 2124,
+            "knowledge": 1428,
+            "independence_assessment": 1025,
+            "dynamic_path_candidate": 977,
+            "observation": 754,
+            "origin": 699,
+            "method": 603,
+            "mathematical_expression": 464,
+            "method_trajectory": 392,
+            "cognitive_method_experience": 385,
+            "method_composition_execution": 385,
+            "path": 375,
+            "dynamic_method_composition": 374,
+            "world_period": 365,
+            "provenance": 354,
+            "knowledge_gap": 310,
+            "SymbolInterpretation": 264,
+            "SymbolRecord": 261,
+            "phenomenon": 251,
+            "knowledge_summary": 238,
+            "source": 228,
+            "ContinuumContext": 176,
+            "PathMemoryRecord": 169,
+            "PointCloudRecord": 169,
+            "contextual_reference_resolution": 162,
+            "scientific_acquisition_job": 154,
+            "MemoryRepresentation": 137,
+            "FractalStructure": 104,
+            "exploration_outcome": 103,
+            "cognitive_reconstruction_problem": 102,
+            "knowledge_connection_candidate_v042": 102,
+            "semantic_repetition_audit": 99,
+            "ContinuumTransition": 88,
+            "linguistic_analysis": 80,
+            "phenomenon_structure_candidate": 79,
+            "world_event": 79,
+            "source_interpretation": 75,
+            "exploration": 66,
+            "concept_characterization_candidate": 56,
+            "knowledge_synthesis_v040": 53,
+            "doctrine_source_reference": 42,
+            "knowledge_composition": 42,
+            "revision_variant_v060": 40,
+            "revision_variant_v061": 40,
+            "revision_variant_v062": 40,
+            "typed_world_representation": 36,
+            "scientific_parameter": 34,
+            "taxonomy_tree": 34,
+            "taxonomy_tree_variant_entry": 34,
+            "CollectiveSignal": 32,
+            "ARDState": 31,
+            "ARSRepresentation": 31,
+            "explanatory_path_candidate": 31,
+            "explanatory_path_experience": 31,
+            "exploration_dimension": 30,
+            "method_execution": 30,
+            "native_answer_candidate": 30,
+            "revision_variant_v059": 30,
+            "revision_variant_v058": 25,
+            "explanatory_model": 23,
+            "method_experience": 22,
+            "scientific_acquisition_campaign": 22,
+            "semantic_relation_structure_candidate": 20,
+            "semantic_structure_v062": 19,
+            "source_capability": 19,
+            "method_result_v034": 13,
+            "scientific_model": 13,
+            "temporal_frame": 11,
+            "WorldTransformationCandidate": 10,
+            "historical_period": 9,
+            "world_state": 9,
+            "canonical_structure": 8,
+            "cognitive_problem": 8,
+            "structural_summary_candidate": 8,
+            "taxonomy_category": 8,
+            "composition_receipt": 7,
+            "functional_composition_v035": 7,
+            "math_expression_segment": 6,
+            "scientific_condition": 6,
+            "conceptual_crystal_v060": 5,
+            "math_segment_result": 5,
+            "phenomenon_crystal_v060": 5,
+            "NativeProcedureBundleV029": 4,
+            "NativeProcedureReplayV029": 4,
+            "knowledge_representation_v032": 4,
+            "knowledge_transformation": 4,
+            "path_relation_candidate_v042": 4,
+            "physical_quantity": 4,
+            "scientific_calculation_v042": 4,
+            "scientific_simulation": 4,
+            "unresolved_semantic_candidate": 4,
+            "OrderedMeaningFlow": 3,
+            "derived_scientific_v063": 3,
+            "domain_schema_v032": 3,
+            "fixture_entity": 3,
+            "scientific_variable": 3,
+            "anti_ouroboros_finding": 2,
+            "etymological_knowledge": 2,
+            "explanatory_problem": 2,
+            "geographic_region": 2,
+            "method_plan_execution": 2,
+            "multimodal_science_chain_v032": 2,
+            "native_explanation_candidate": 2,
+            "scientific_calculation": 2,
+            "taxonomy_registry_variant": 2,
+            "MethodMemoryRecord": 1,
+            "PointCloudComparisonV029": 1,
+            "adaptive_acquisition": 1,
+            "canonical_cursor_v059": 1,
+            "capitalized_knowledge": 1,
+            "combinatorial_batch_v056": 1,
+            "composed_path_chain_v063": 1,
+            "conceptual_chain_v063": 1,
+            "conceptual_network_v061": 1,
+            "consolidation_wave_queue_v052": 1,
+            "cross_version_composition_v063": 1,
+            "derived_from_derived_v055": 1,
+            "derived_gen3_v056": 1,
+            "dimension_chain_v063": 1,
+            "domain_schema_comparison_v032": 1,
+            "domain_schema_v043": 1,
+            "exact_duplicate_assessment_v032": 1,
+            "executable_knowledge_chain_v063": 1,
+            "executed_derivations": 1,
+            "executed_mechanism_chain_v062": 1,
+            "executed_mechanism_chain_v063": 1,
+            "explanatory_synthesis_v052": 1,
+            "functional_pass_receipt": 1,
+            "grounded_answer": 1,
+            "higher_order_chain_v063": 1,
+            "higher_order_network_v062": 1,
+            "higher_order_relation_v056": 1,
+            "historical_assertion_correction": 1,
+            "knowledge_circulation_view_v041": 1,
+            "knowledge_convergence_bundle_v040": 1,
+            "mechanism_composition_v061": 1,
+            "meta_relation_v053": 1,
+            "meta_relation_v057": 1,
+            "meta_relation_v058": 1,
+            "meta_relation_v059": 1,
+            "meta_relation_v060": 1,
+            "method_experience_v035": 1,
+            "method_procedure_generalization": 1,
+            "path_association_v035": 1,
+            "path_composition_batch": 1,
+            "patrimony_cursor_v053": 1,
+            "procedural_knowledge": 1,
+            "propagation_queue_v053": 1,
+            "recursive_path_composition_v055": 1,
+            "representation": 1,
+            "representation_comparison_v032": 1,
+            "revision_candidate_v035": 1,
+            "revision_impact_candidate_v032": 1,
+            "scientific_calculation_v035": 1,
+            "scientific_model_readiness_v032": 1,
+            "set_relation_v061": 1,
+            "structure_transformation": 1,
+            "substantive_network_v062": 1,
+            "taxonomy_registry": 1,
+            "v023_campaign_evidence": 1
+          },
+          "index_ready": true,
+          "cartesian_avoided": true
+        }
+      },
+      {
+        "capability": "science.obsidia_chain.converge_v063",
+        "version": "0.63",
+        "ok": true,
+        "result": {
+          "pillars_present": [
+            "mathematics",
+            "physics",
+            "riemann",
+            "navier_stokes",
+            "cosmology",
+            "geology",
+            "biology",
+            "bio_memory",
+            "collective_intelligence",
+            "cognition",
+            "language",
+            "symbolism",
+            "computing",
+            "complex_systems"
+          ],
+          "active_chains": 10,
+          "analogy_is_proof": false,
+          "open_problem_solved": false
+        }
+      },
+      {
+        "capability": "history.tree34_7temp_chain.exec_v063",
+        "version": "0.63",
+        "ok": true,
+        "result": {
+          "trees": 34,
+          "categories": 8,
+          "events": 79,
+          "periods": 374,
+          "seven_temporalities_preserved": true,
+          "succession_is_causality": false
+        }
+      }
+    ],
+    "final_result": {
+      "trees": 34,
+      "categories": 8,
+      "events": 79,
+      "periods": 374,
+      "seven_temporalities_preserved": true,
+      "succession_is_causality": false
+    },
+    "composition_id": "4201750e-f3b6-55cb-bd8d-00a30c6bbea2"
+  }
+}

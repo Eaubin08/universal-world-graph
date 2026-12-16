@@ -1,0 +1,44 @@
+{
+  "transformations": [
+    {
+      "direction": "global_to_local",
+      "source_scale": "global_patrimony",
+      "target_scale": "subnetwork",
+      "conserved": [
+        "epistemic_provenance",
+        "predicate_semantics"
+      ],
+      "modified": [
+        "scope_granularity",
+        "contextual_filtering"
+      ],
+      "lost": [
+        "cross_domain_global_context"
+      ],
+      "newly_accessible": [
+        "local_community_structure",
+        "tractable_spectral_analysis"
+      ]
+    },
+    {
+      "direction": "local_to_global",
+      "source_scale": "mechanism",
+      "target_scale": "network_of_networks",
+      "conserved": [
+        "validity_conditions",
+        "input_output_contracts"
+      ],
+      "modified": [
+        "abstraction_level",
+        "composability_scope"
+      ],
+      "lost": [
+        "fine_grained_parameter_constants"
+      ],
+      "newly_accessible": [
+        "interdisciplinary_structural_transfer",
+        "multi_premise_composition"
+      ]
+    }
+  ]
+}

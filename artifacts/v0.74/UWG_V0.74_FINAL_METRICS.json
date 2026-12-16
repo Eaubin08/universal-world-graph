@@ -1,0 +1,96 @@
+{
+  "version": "0.74",
+  "generated_at": "2026-12-10T10:05:40.542213+00:00",
+  "total_contracts": 2878,
+  "canonical_nodes": 181163,
+  "canonical_relations": 154073,
+  "metrics": {
+    "unprepared_problems_treated": 2,
+    "conceptual_scientific_historical_queries": 2,
+    "knowledge_retrieved_without_caller_ids": 8,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "alternative_paths_built_and_executed": 2,
+    "structural_transfers_succeeded": 1,
+    "structural_transfers_failed": 1,
+    "conceptual_knowledge_deepened": 3,
+    "mechanisms_composed": 3,
+    "preexisting_intellectual_relations": 1,
+    "meta_relations": 1,
+    "multidimensional_transforms": 2,
+    "representation_transforms": 15,
+    "revisions_propagated_multi_gen": 2,
+    "recomputed_derived_results": 2,
+    "unaffected_branches_skipped": 3,
+    "useful_reactivations": 2,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "results_reused_after_restart": 3,
+    "canonical_runtime_accessible_contracts": 2878,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 4,
+    "disk_free_gb": 109.632
+  },
+  "named_examples": [
+    {
+      "name": "Unprepared_Pipe_Drop_Autonomous_Discovery_V074",
+      "ids_supplied_by_caller": false,
+      "operators_supplied_by_caller": false,
+      "discovered_node_ids": [
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "d8df52c4-cf47-59f6-a587-4bab34bbb3f4"
+      ],
+      "selected_operator": "problem.patrimony_enabled.solve_v073",
+      "with_patrimony_possible": true,
+      "without_patrimony_possible": false,
+      "total_pressure_drop_pa": 51576.8942,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "V073_Helmholtz_Barometric_Pipe_Extension_V074",
+      "upstream_ids": [
+        "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+        "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+        "35eef9bf-34bf-52e2-9c51-a06e0c792cee"
+      ],
+      "derived_ids": [
+        "bee61c51-38b2-53e7-9440-ee958f59827d"
+      ],
+      "helmholtz_wavelength_m": 2.221441,
+      "barometric_recovered_altitude_m": 5500.0,
+      "pipe_head_loss_m": 10.9768,
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Structural_Transfer_Barometric_to_Boltzmann_V074",
+      "transfer_succeeded": true,
+      "epistemic_level": "formal_equivalence_under_conditions",
+      "conserved_invariants": [
+        "dimensionless_exponential_decay_form"
+      ],
+      "failed_transfer_example": "scale_or_equilibrium_regime_incompatible",
+      "analogy_is_proof": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v074_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2878
+  },
+  "pytest": {
+    "tests": 440,
+    "passed": 439,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-10T10:12:51.099773+00:00"
+}

@@ -1,0 +1,87 @@
+{
+  "version": "0.67",
+  "generated_at": "2026-12-09T19:44:21.387737+00:00",
+  "total_contracts": 2723,
+  "canonical_nodes": 174107,
+  "canonical_relations": 144111,
+  "metrics": {
+    "objects_scanned": 20000,
+    "objects_selected": 20000,
+    "objects_exploited": 1500,
+    "objects_transformed": 1500,
+    "knowledge_deepened": 1550,
+    "relations_created": 1527,
+    "meta_relations_created": 27,
+    "network_to_network_relations": 2,
+    "cross_version_compositions": 1,
+    "historical_capabilities_executed": 3,
+    "multidimensional_transforms": 2,
+    "methods_executed": 20,
+    "mechanisms_composed": 4,
+    "representations_connected": 12,
+    "derived_knowledge_created": 3,
+    "residuals_computed": 1,
+    "invariants_verified": 2,
+    "results_reused": 4,
+    "recursive_wave_results": 25,
+    "method_transfers_on_fresh_objects": 2,
+    "cumulative_distinct_ids_covered": 80000,
+    "disciplines_covered": 2,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 1554,
+    "disk_free_gb": 114.409
+  },
+  "named_examples": [
+    {
+      "name": "Fresh_Generalization_Prime_And_Fluid_V067",
+      "derived_ids": [
+        "920bdff7-0952-5421-8444-268ee872112c",
+        "2d77483a-da0a-50d5-ba00-0a8f780ca93a"
+      ],
+      "x_fresh": 50000,
+      "exact_pi_x_fresh": 5133,
+      "li_x_fresh": 5166.5467639375,
+      "residual_fresh": -33.5467639375,
+      "reynolds_fresh": 87666.2675,
+      "blasius_f_fresh": 0.018388,
+      "fresh_regime": "turbulent_blasius_pipe_flow",
+      "failure_bound_check": "Re=1200.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "V066_Relation_Reuse_And_Propagation_V067",
+      "v066_relations_retrieved": 120,
+      "justified_count": 120,
+      "new_higher_order_links": 25,
+      "manual_recreation_used": false
+    },
+    {
+      "name": "Biological_Multilevel_Network_V067",
+      "upstream_v066_id": "64211f0e-144b-5df6-8f99-87f5e684ba95",
+      "network_id": "60b6c131-0669-5621-8016-26839c85ccc8",
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v067_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2723
+  },
+  "pytest": {
+    "tests": 412,
+    "passed": 411,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-09T19:54:14.396190+00:00"
+}

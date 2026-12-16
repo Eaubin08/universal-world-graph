@@ -1,0 +1,444 @@
+[
+  {
+    "capability": "transformation.massive_scale.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.260124+00:00",
+    "summary": {
+      "scanned_count": 20000,
+      "next_offset": 100000,
+      "selected_count": 20000,
+      "exploited_count": 2000,
+      "transformed_count": 2000,
+      "deepened_count": 2000,
+      "source_to_derived_links": 2000,
+      "preexisting_intellectual_links": 100,
+      "by_discipline": {
+        "conceptual": 19979,
+        "mathematics": 8,
+        "physics": 13
+      }
+    }
+  },
+  {
+    "capability": "relations.v067_exploit.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.457392+00:00",
+    "summary": {
+      "v067_relations_retrieved": 200,
+      "intellectual_relations_count": 200,
+      "traceability_links_skipped": 0,
+      "new_composed_relations": 40,
+      "manual_recreation_used": false
+    }
+  },
+  {
+    "capability": "relations.multidirectional.build_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.468564+00:00",
+    "summary": {
+      "relations_created": 3,
+      "by_predicate": {
+        "asymptotic_scaling_parallel": 1,
+        "quadrature_vs_analytic_method": 1,
+        "transport_flux_structural_analogy": 1
+      },
+      "by_nature": {
+        "intellectual_preexisting": 1,
+        "methodological": 1,
+        "interdisciplinary_candidate": 1
+      },
+      "by_epistemic_status": {
+        "derived": 1,
+        "established": 1,
+        "candidate": 1
+      },
+      "lexical_only_rejected": 0
+    }
+  },
+  {
+    "capability": "relations.of_relations_compose.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.477967+00:00",
+    "summary": {
+      "meta_relations_created": 2,
+      "transform_of_transform_count": 1,
+      "reciprocity_is_symmetry": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "propagation.multi_wave_cycle.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.478095+00:00",
+    "summary": {
+      "generations_executed": 1,
+      "reactivated_count": 30,
+      "trace_loops_blocked": 1,
+      "alternative_branches_preserved": true
+    }
+  },
+  {
+    "capability": "capability.rare_mobilize.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.498806+00:00",
+    "summary": {
+      "rare_capabilities_found": 30,
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_mobilized": [
+        "0.64",
+        "0.68"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "concept.multi_relation_deepen.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.498863+00:00",
+    "summary": {
+      "deepened_count": 40,
+      "neighbor_auto_propagation_blocked": true,
+      "absent_facts_invented": false
+    }
+  },
+  {
+    "capability": "phenomenon.g123_network.compose_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.498955+00:00",
+    "summary": {
+      "network_id": "9506e3b7-c14b-551b-aba1-456358bbe897",
+      "phenomena_composed": 2,
+      "descriptive_vs_operational_distinguished": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_relations.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.498973+00:00",
+    "summary": {
+      "transform_id": "73fb4169-1bd6-5923-b118-027ad17ee789",
+      "pairs_executed": 2,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "representation.converge_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.498982+00:00",
+    "summary": {
+      "connected_count": 12,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "path.multi_method.compose_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.506097+00:00",
+    "summary": {
+      "composed_path_id": "517cdc2c-0ffe-51c9-8f86-1b87e9e5fe56",
+      "paths_linked": 3,
+      "topological_is_logical_rejected": true,
+      "persisted": true
+    }
+  },
+  {
+    "capability": "science.fresh_domains.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.515797+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "model_kind": "kepler_orbital_period",
+      "derived_id": "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+      "result_value": 31557718.872966,
+      "unit": "s",
+      "formula": "T = 2*pi*sqrt(a^3/(G*M))",
+      "limits": [
+        "two_body_newtonian_point_mass_approximation"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.fresh_domains.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.524287+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "model_kind": "michaelis_menten_kinetics",
+      "derived_id": "f7c4daee-91e3-5362-b21a-b0900d72f0ee",
+      "result_value": 8.0,
+      "unit": "mol/(L*s)",
+      "formula": "v = V_max*[S]/(K_m+[S])",
+      "limits": [
+        "quasi_steady_state_single_substrate_enzyme_kinetics"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.fresh_domains.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.533572+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "model_kind": "damped_oscillator_decrement",
+      "derived_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+      "result_value": 0.631484,
+      "unit": "dimensionless",
+      "formula": "delta = 2*pi*zeta/sqrt(1-zeta^2)",
+      "limits": [
+        "linear_viscous_underdamped_single_dof_oscillator"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_bidirectional.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.533638+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_method",
+        "method_to_concept",
+        "concept_to_path",
+        "path_to_world"
+      ],
+      "passages": 8,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "biology.documented_mechanisms.deepen_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.537700+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "documented_mechanisms": [
+        "chemotaxis_gradient_sensing",
+        "mycelial_hyphal_flux_routing",
+        "stigmergic_pheromone_feedback",
+        "synaptic_plasticity_consolidation"
+      ],
+      "levels_linked": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "method.obsidia_transfer.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.537782+00:00",
+    "summary": {
+      "executed_count": 20,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Anti_Ouroboros"
+      ],
+      "formalisms_invented": false,
+      "external_repos_modified": false
+    }
+  },
+  {
+    "capability": "history.symbolic_tree34.consolidate_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.537802+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.claim_qualify.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.537816+00:00",
+    "summary": {
+      "qualified": true,
+      "claim_level": "formal_parameterized_law",
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "derived.restart_reuse.verify_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.541115+00:00",
+    "summary": {
+      "verified_count": 4,
+      "missing_ids": [],
+      "all_readable": true
+    }
+  },
+  {
+    "capability": "campaign.v068_wave_step.exec_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:28.542159+00:00",
+    "summary": {
+      "waves_completed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "cursor_offset": 100000,
+      "status": "completed"
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:44.094094+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v068.json",
+      "manifest_updated": true,
+      "node_count": 176114,
+      "relation_count": 146254,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v068_relational.compute_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:44.094666+00:00",
+    "summary": {
+      "metrics": {
+        "objects_scanned": 20000,
+        "objects_selected": 20000,
+        "objects_exploited": 2000,
+        "objects_transformed": 2000,
+        "knowledge_deepened": 2040,
+        "intellectual_relations_created": 2143,
+        "documentary_technical_relations": 0,
+        "candidate_relations": 1,
+        "meta_relations_created": 2,
+        "network_to_network_relations": 1,
+        "multi_angle_relations": 3,
+        "paths_built_and_reused": 3,
+        "transformations_executed": 2000,
+        "transform_of_transform_count": 1,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "methods_executed": 20,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "mechanisms_composed": 4,
+        "representations_connected": 12,
+        "derived_knowledge_created": 3,
+        "recursive_wave_results": 30,
+        "useful_reactivations": 30,
+        "method_transfers": 3,
+        "cumulative_distinct_ids_covered": 100000,
+        "disciplines_covered": 3,
+        "new_business_responsibilities": 23,
+        "historical_operators_deepened": 2,
+        "canonical_patrimony_growth_nodes": 2007,
+        "disk_free_gb": 114.179
+      },
+      "relation_breakdown": {
+        "by_predicate": {
+          "transformed_and_deepened_v068": 2000,
+          "shared_discipline_structural_complement_v068": 100,
+          "v067_relation_composed_v068": 40,
+          "asymptotic_scaling_parallel": 1,
+          "quadrature_vs_analytic_method": 1,
+          "transport_flux_structural_analogy": 1
+        },
+        "by_nature": {
+          "source_to_derived": 2000,
+          "preexisting_to_preexisting_intellectual": 101,
+          "higher_order_composition": 40,
+          "methodological": 1,
+          "interdisciplinary_candidate": 1
+        },
+        "by_epistemic_status": {
+          "derived": 2141,
+          "established": 1,
+          "candidate": 1
+        }
+      },
+      "named_examples": [
+        {
+          "name": "Kepler_Orbital_Period_1AU_V068",
+          "derived_id": "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+          "period_s": 31557718.872966,
+          "unit": "s",
+          "formula": "T = 2*pi*sqrt(a^3/(G*M))",
+          "limits": [
+            "two_body_newtonian_point_mass_approximation"
+          ],
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Michaelis_Menten_Kinetics_V068",
+          "derived_id": "f7c4daee-91e3-5362-b21a-b0900d72f0ee",
+          "rate": 8.0,
+          "unit": "mol/(L*s)",
+          "formula": "v = V_max*[S]/(K_m+[S])",
+          "limits": [
+            "quasi_steady_state_single_substrate_enzyme_kinetics"
+          ],
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Damped_Harmonic_Decrement_V068",
+          "derived_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "decrement": 0.631484,
+          "unit": "dimensionless",
+          "formula": "delta = 2*pi*zeta/sqrt(1-zeta^2)",
+          "limits": [
+            "linear_viscous_underdamped_single_dof_oscillator"
+          ],
+          "empirical_validation_claimed": false
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v068_invariants.verify_v068",
+    "ok": true,
+    "timestamp": "2026-12-09T20:01:44.114646+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v068_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2746
+    }
+  }
+]

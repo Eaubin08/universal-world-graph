@@ -1,0 +1,33 @@
+{
+  "status": "OK",
+  "recurrent_predicates_observed": [
+    {
+      "predicate": "SOURCE_FOR",
+      "count": 33396
+    },
+    {
+      "predicate": "SOURCE_HAS_PARSED_CLAUSE",
+      "count": 26131
+    },
+    {
+      "predicate": "SOURCE_HAS_DONOR_ANALYSIS_FRAME",
+      "count": 15189
+    },
+    {
+      "predicate": "NATIVE_MEMORY_REFERENCES",
+      "count": 11394
+    },
+    {
+      "predicate": "SUMMARY_REFERENCES_PROPOSITION",
+      "count": 6629
+    },
+    {
+      "predicate": "HAS_SOURCE_ASSERTION",
+      "count": 5983
+    }
+  ],
+  "recursion_equated_with_fractal": false,
+  "hierarchy_equated_with_fractal": false,
+  "cross_version_pipelines_executed": 1,
+  "brody_rebuilt": false
+}

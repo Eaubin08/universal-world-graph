@@ -1,0 +1,53 @@
+{
+  "named_problems": [
+    {
+      "name": "Patrimony_Enabled_250m_Pipe_Drop_V073",
+      "initial_question": "Compute total pressure drop and pumping power for a 250m smooth pipe using persisted Darcy-Weisbach & Fluid Network",
+      "patrimony_reused": [
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "d8df52c4-cf47-59f6-a587-4bab34bbb3f4"
+      ],
+      "impossible_from_query_alone": true,
+      "derived_id": "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+      "total_pressure_drop_pa": 107451.863,
+      "total_hydraulic_power_W": 316.4717,
+      "limits": [
+        "inherits_blasius_smooth_pipe_bounds",
+        "analytic_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Helmholtz_Acoustic_Resonator_V073",
+      "initial_question": "Compute Helmholtz cavity resonant frequency",
+      "derived_id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+      "result_value": 154.404248,
+      "unit": "Hz",
+      "formula": "f0 = (c/(2*pi))*sqrt(A/(V*L_eff))",
+      "limits": [
+        "lumped_acoustic_wavelength_much_larger_than_cavity_dimensions"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Barometric_Scale_Height_V073",
+      "initial_question": "Compute isothermal hydrostatic atmospheric pressure at 5500m",
+      "derived_id": "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+      "result_value": 53052.094664,
+      "unit": "Pa",
+      "formula": "P = P0 * exp(-h/H)",
+      "limits": [
+        "isothermal_hydrostatic_ideal_gas_atmosphere"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Blocked_Incomplete_Barometric_Query_V073",
+      "initial_question": "Compute barometric pressure with missing altitude & scale height",
+      "blocked": true,
+      "limits": [
+        "blocked: missing P0_Pa, altitude_m, or positive scale_height_m"
+      ]
+    }
+  ]
+}

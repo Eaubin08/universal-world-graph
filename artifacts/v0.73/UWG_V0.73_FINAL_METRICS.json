@@ -1,0 +1,109 @@
+{
+  "version": "0.73",
+  "generated_at": "2026-12-10T09:11:40.739369+00:00",
+  "total_contracts": 2856,
+  "canonical_nodes": 181159,
+  "canonical_relations": 154072,
+  "metrics": {
+    "new_problems_treated": 4,
+    "problems_solved_in_scope": 3,
+    "problems_partially_solved": 0,
+    "problems_blocked_missing_data": 1,
+    "historical_knowledge_mobilized": 3,
+    "relations_effectively_exploited": 2,
+    "historical_capabilities_executed": 3,
+    "cross_version_compositions": 1,
+    "alternative_paths_built": 3,
+    "paths_executed": 2,
+    "angle_shifts_performed": 2,
+    "intellectual_transformations_executed": 3,
+    "derived_knowledge_created": 3,
+    "preexisting_intellectual_relations": 1,
+    "meta_relations": 1,
+    "useful_differential_reactivations": 3,
+    "revision_affected_dependencies": 1,
+    "recomputed_derived_results": 1,
+    "unaffected_branches_skipped": 4,
+    "branches_stopped_no_gain": 1,
+    "method_transfers": 3,
+    "invariants_verified": 2,
+    "residuals_computed": 1,
+    "results_retrieved_after_restart": 2,
+    "consumer_accessible_capabilities": 2856,
+    "new_business_responsibilities": 22,
+    "historical_operators_deepened": 2,
+    "canonical_patrimony_growth_nodes": 7,
+    "disk_free_gb": 112.166
+  },
+  "named_problems": [
+    {
+      "name": "Patrimony_Enabled_250m_Pipe_Drop_V073",
+      "initial_question": "Compute total pressure drop and pumping power for a 250m smooth pipe using persisted Darcy-Weisbach & Fluid Network",
+      "patrimony_reused": [
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "d8df52c4-cf47-59f6-a587-4bab34bbb3f4"
+      ],
+      "impossible_from_query_alone": true,
+      "derived_id": "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+      "total_pressure_drop_pa": 107451.863,
+      "total_hydraulic_power_W": 316.4717,
+      "limits": [
+        "inherits_blasius_smooth_pipe_bounds",
+        "analytic_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Helmholtz_Acoustic_Resonator_V073",
+      "initial_question": "Compute Helmholtz cavity resonant frequency",
+      "derived_id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+      "result_value": 154.404248,
+      "unit": "Hz",
+      "formula": "f0 = (c/(2*pi))*sqrt(A/(V*L_eff))",
+      "limits": [
+        "lumped_acoustic_wavelength_much_larger_than_cavity_dimensions"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Barometric_Scale_Height_V073",
+      "initial_question": "Compute isothermal hydrostatic atmospheric pressure at 5500m",
+      "derived_id": "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+      "result_value": 53052.094664,
+      "unit": "Pa",
+      "formula": "P = P0 * exp(-h/H)",
+      "limits": [
+        "isothermal_hydrostatic_ideal_gas_atmosphere"
+      ],
+      "empirical_validation_claimed": false
+    },
+    {
+      "name": "Blocked_Incomplete_Barometric_Query_V073",
+      "initial_question": "Compute barometric pressure with missing altitude & scale height",
+      "blocked": true,
+      "limits": [
+        "blocked: missing P0_Pa, altitude_m, or positive scale_height_m"
+      ]
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "canonical_db_exists": true,
+      "zero_v073_sqlite_copies": true,
+      "manifest_exists": true,
+      "kx108_untouched": true,
+      "freeze_hold": true,
+      "release_hold": true
+    },
+    "total_contracts": 2856
+  },
+  "pytest": {
+    "tests": 436,
+    "passed": 435,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "finalized_at": "2026-12-10T09:18:35.838737+00:00"
+}

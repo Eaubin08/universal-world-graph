@@ -1,0 +1,25 @@
+{
+  "version": "0.86",
+  "timestamp": "2026-12-11T12:30:20.349189+00:00",
+  "canonical_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "nodes_before": 181687,
+  "nodes_after": 207795,
+  "nodes_integrated": 26108,
+  "edges_before": 159668,
+  "edges_after": 176112,
+  "edges_integrated": 16444,
+  "sqlite_integrity_check": "ok",
+  "legacy_production_db": {
+    "source_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\worldgraph.sqlite3",
+    "total_src_nodes": 19794,
+    "total_src_edges": 1341,
+    "inserted_unique_nodes": 16207,
+    "skipped_synthetic_nodes": 0,
+    "inserted_unique_edges": 555,
+    "divergent_common_nodes_preserved": 0,
+    "present": true,
+    "removed_after_verified_integration": true
+  },
+  "residual_v012_v017_processed": 31,
+  "residual_v012_v017_removed_redundant": 31
+}

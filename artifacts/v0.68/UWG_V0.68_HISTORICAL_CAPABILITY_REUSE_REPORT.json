@@ -1,0 +1,34 @@
+{
+  "rare_mobilized": {
+    "rare_capabilities_found": 30,
+    "executed_steps": 3,
+    "all_succeeded": true,
+    "versions_mobilized": [
+      "0.64",
+      "0.68"
+    ],
+    "brody_reconstructed": false
+  },
+  "historical_methods": {
+    "executed_count": 20,
+    "methods_executed": [
+      "Reciprocity",
+      "Exponential_Balance",
+      "Fractal_Inference",
+      "Mirror",
+      "Automorphism",
+      "Invariants",
+      "Residuals",
+      "AVDR",
+      "Continuum",
+      "Anti_Ouroboros"
+    ],
+    "formalisms_invented": false,
+    "external_repos_modified": false
+  },
+  "restart_reuse": {
+    "verified_count": 4,
+    "missing_ids": [],
+    "all_readable": true
+  }
+}

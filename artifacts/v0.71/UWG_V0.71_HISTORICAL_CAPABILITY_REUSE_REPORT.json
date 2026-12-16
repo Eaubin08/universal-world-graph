@@ -1,0 +1,39 @@
+{
+  "cv_act": {
+    "executed_steps": 3,
+    "all_succeeded": true,
+    "versions_activated": [
+      "0.64",
+      "0.71"
+    ],
+    "brody_reconstructed": false
+  },
+  "hmeth": {
+    "executed_count": 11,
+    "methods_executed": [
+      "Reciprocity",
+      "Exponential_Balance",
+      "Fractal_Inference",
+      "Mirror",
+      "Automorphism",
+      "Invariants",
+      "Residuals",
+      "AVDR",
+      "Continuum",
+      "Ouroboros",
+      "Anti_Ouroboros"
+    ],
+    "topological_is_logical_rejected": true,
+    "formalisms_invented": false
+  },
+  "circ": {
+    "executed_directions": [
+      "world_to_concept",
+      "concept_to_method",
+      "method_to_path",
+      "path_to_world"
+    ],
+    "passages": 4,
+    "single_sequence_enforced": false
+  }
+}

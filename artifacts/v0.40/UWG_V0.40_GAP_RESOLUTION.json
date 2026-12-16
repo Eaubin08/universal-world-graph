@@ -1,0 +1,77 @@
+{
+  "blocked": 0,
+  "closure_semantics": "Local lexical hits and complete form coverage do not establish that a natural-language question has been answered. Knowledge gaps remain open until evidence-bearing business results resolve the declared need.",
+  "complete_knowledge_gaps": 0,
+  "form_coverage_results_requiring_review": 0,
+  "gap_related_execution_receipts": [
+    {
+      "business_status": "PARTIAL_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world",
+        "methodological"
+      ],
+      "operation": "knowledge.gap.triage.local",
+      "persisted": false,
+      "result_keys": [
+        "acquisition_required",
+        "business_status",
+        "coverage_status",
+        "form_coverage",
+        "local_matches",
+        "missing_forms",
+        "need",
+        "network_requested",
+        "search_scope",
+        "semantic_question_resolved"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world",
+        "methodological"
+      ],
+      "operation": "knowledge.gap.workflow.start",
+      "persisted": false,
+      "result_keys": [
+        "business_status",
+        "initial_matches",
+        "job_id",
+        "missing_forms",
+        "network_requested",
+        "resume_available",
+        "semantic_question_resolved",
+        "status"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "FORMS_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world"
+      ],
+      "network_requested": false,
+      "newly_seen_records": 1,
+      "operation": "knowledge.gap.workflow.resume",
+      "result_keys": [
+        "acquired_record_ids_consumed",
+        "business_status",
+        "form_coverage",
+        "job_id",
+        "missing_forms",
+        "network_requested",
+        "newly_seen_records",
+        "resume_available",
+        "semantic_question_resolved",
+        "status"
+      ]
+    }
+  ],
+  "gap_related_invocations": 3,
+  "gaps_with_missing_forms": 3,
+  "version": "V0.40"
+}

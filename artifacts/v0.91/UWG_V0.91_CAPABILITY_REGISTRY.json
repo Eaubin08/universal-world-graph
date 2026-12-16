@@ -1,0 +1,98 @@
+{
+  "version": "0.91",
+  "timestamp": "2026-12-11T14:32:08.717760+00:00",
+  "total_contracts": 3061,
+  "v091_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.activation_network_transform_v091.exec_v091",
+      "version": "0.91",
+      "description": "Transform V0.90 activation connections into specialized semantic relations and continue adaptive activation.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "batch_limit": "int",
+        "transform_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "specialized_relations_created": "int",
+        "newly_activated_v091": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "relation.network_of_networks_v091.exec_v091",
+      "version": "0.91",
+      "description": "Compose V0.90 compositions and historical compositions into compositions-of-compositions and networks-of-networks.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool",
+        "max_compositions": "int"
+      },
+      "outputs": {
+        "compositions_of_compositions_created": "int",
+        "network_of_networks_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "interoperability.elementary_pipeline_v091.exec_v091",
+      "version": "0.91",
+      "description": "Execute cross-version pipelines mobilizing elementary pre-V0.75 and recent capabilities.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "distinct_historical_capabilities_executed": "int",
+        "brody_selector_rebuilt": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "knowledge.recursive_g123_repres_v091.exec_v091",
+      "version": "0.91",
+      "description": "Reuse V0.90/V0.89 derived nodes and converge G1/G2/G3, 15 components, 15 reps, 15D & 4 forms.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v091_derived_nodes_created": "int",
+        "derived_recursive_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "science.bio_history_interdisciplinary_v091.exec_v091",
+      "version": "0.91",
+      "description": "Interdisciplinary Gibbs thermodynamics, biology, and Tree34 Universal History.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "gibbs_delta_g_j_mol": "float",
+        "open_problem_proof_claimed": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v091_epistemic_revision.exec_v091",
+      "version": "0.91",
+      "description": "Qualify synthetic dependencies, update rev_v091.json/manifest, and verify V0.91 invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

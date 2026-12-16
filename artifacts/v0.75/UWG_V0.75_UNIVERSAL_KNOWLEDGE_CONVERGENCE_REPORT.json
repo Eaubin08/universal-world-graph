@@ -1,0 +1,19 @@
+{
+  "four_forms": {
+    "executed_directions": [
+      "world_to_concept",
+      "concept_to_method",
+      "method_to_path",
+      "path_to_world"
+    ],
+    "passages": 8,
+    "single_sequence_enforced": false,
+    "obsidia_rebuilt": false
+  },
+  "obsidia": {
+    "bridges_built": 6,
+    "open_problem_solved": false,
+    "external_repos_modified": false,
+    "analogy_is_proof": false
+  }
+}

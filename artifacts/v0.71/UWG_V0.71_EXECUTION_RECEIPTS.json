@@ -1,0 +1,445 @@
+[
+  {
+    "capability": "campaign.coverage_complete.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.774861+00:00",
+    "summary": {
+      "scanned_count": 39139,
+      "last_rowid": 179139,
+      "first_pass_complete": true,
+      "selected_count": 39129,
+      "transformed_count": 1500,
+      "source_to_derived_links": 1500,
+      "preexisting_links": 262,
+      "by_discipline": {
+        "conceptual": 38845,
+        "mathematics": 115,
+        "physics": 136,
+        "history": 30,
+        "biology": 3
+      }
+    }
+  },
+  {
+    "capability": "relations.historical_compose.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.906883+00:00",
+    "summary": {
+      "retrieved_count": 200,
+      "compositions_executed": 60,
+      "composed_node_ids": [
+        "900cc99f-a7c1-50ec-be30-4fbdc7946fc4",
+        "ea4ee17a-e17d-5b00-b3d8-85c23d8d845b",
+        "0a40e5c4-6119-52d0-a24d-ddee26228e73",
+        "80a584a6-355c-56f2-bfe9-36d84f72e78a",
+        "c2054a1e-a87d-55b4-8d21-85a9f426ac26",
+        "820dee0b-fce6-590e-a159-8246dabc18cf",
+        "45d881cc-fe34-5aeb-9011-f8b527a704e6",
+        "b6b7aa28-abe7-52c3-bca2-0d55d50c32a4",
+        "0cecb817-4872-527a-8fd5-794849512e6c",
+        "5142db43-5b3e-50e5-b5a4-0327ab09c2f9",
+        "79bb8533-073b-5247-b462-6c316a862d69",
+        "0aaeafc1-26e8-5505-a30b-501e1904cfb9",
+        "aa935230-3f38-52f8-8f28-3e91ba022867",
+        "a2ed7e59-2dd5-56ea-8043-68576017fbc9",
+        "18082edf-9356-5058-a574-67bd07ca9a84",
+        "806b6fbc-c87e-5922-9f74-fd539ddfe745",
+        "4c9d7818-5d36-54b9-b5d4-1428bbf381d4",
+        "b2439491-fd38-557c-a6de-42ba3d5401ea",
+        "3189893d-0bf4-5b77-a79c-3308a6be1225",
+        "748fc860-ea0d-5c3f-9f17-1bf7b0a69a3d",
+        "a435407a-bf8b-55e9-bc84-3fb13ba4404b",
+        "0f3f99ba-bb0e-5638-9346-b179ddcb5b55",
+        "9dbec3c3-32ae-5d2f-be2e-e2e7f2d737f5",
+        "dd281797-817b-5ba9-8476-6a56f96dcb33",
+        "96460c8d-122d-5939-85e8-d449ac8a4cc0",
+        "6a9f9883-4b95-5925-af10-9d6159b277c0",
+        "a8bd774c-9ca6-5f19-bee3-2bc8d5bd4465",
+        "2e610a71-790a-5c43-8f51-f89ae54eef79",
+        "2c172410-3734-508a-85ed-bc13c1683f53",
+        "92277aa0-21db-5806-b174-a75d87fec6c3"
+      ],
+      "manual_recreation_used": false
+    }
+  },
+  {
+    "capability": "relations.higher_order_recursive.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.933329+00:00",
+    "summary": {
+      "upstream_higher_retrieved": 60,
+      "recursive_links_created": 59,
+      "universal_transitivity_assumed": false,
+      "reciprocity_is_symmetry": false
+    }
+  },
+  {
+    "capability": "relations.diversified_network.build_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.940223+00:00",
+    "summary": {
+      "relations_created": 3,
+      "by_predicate": {
+        "specific_angular_momentum_conservation": 1,
+        "characteristic_timescale_analogy": 1,
+        "metabolic_enzyme_kinetics_grounding": 1
+      },
+      "by_nature": {
+        "scientific_derivation": 1,
+        "interdisciplinary_candidate": 1,
+        "biological_mechanism": 1
+      },
+      "by_epistemic_status": {
+        "derived": 1,
+        "candidate": 1,
+        "established": 1
+      },
+      "overwrites_performed": 0
+    }
+  },
+  {
+    "capability": "capability.cross_version_activate.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.958485+00:00",
+    "summary": {
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_activated": [
+        "0.64",
+        "0.71"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "concept.deep_intellectual.synthesize_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.958515+00:00",
+    "summary": {
+      "deepened_count": 50,
+      "explicit_gains": [
+        "convergent_relation_alignment",
+        "domain_boundary_clarification"
+      ],
+      "neighbor_auto_propagation_blocked": true,
+      "absent_facts_invented": false
+    }
+  },
+  {
+    "capability": "phenomenon.g123_operational.compose_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.958559+00:00",
+    "summary": {
+      "network_id": "79c77991-0cc7-5c50-bcc9-7378813e1df2",
+      "mechanisms_composed": 3,
+      "descriptive_vs_operational_distinguished": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "science.emergent_compositions.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.962382+00:00",
+    "summary": {
+      "executed": true,
+      "retrieved_count": 3,
+      "specific_angular_momentum_m2_s": 4455793851616713.5,
+      "hohmann_dv1_m_s": 2946.0997,
+      "oscillator_decay_tau_s": 1.0,
+      "inverse_mm_substrate": 6.0,
+      "derived_ids": [
+        "848b07ff-a18e-5f54-b1fb-11b263646e86"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.cross_domain_generalize.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.962430+00:00",
+    "summary": {
+      "mm_inverse_valid": false,
+      "mm_failure_condition": "v/V_max=1.1 >= 1.0 violates Michaelis-Menten asymptotic saturation bound",
+      "blasius_valid": false,
+      "blasius_failure_condition": "Re=2000.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+      "generalization_from_single_case": false
+    }
+  },
+  {
+    "capability": "biology.multilevel_info.deepen_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965091+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "processes_deepened": 6,
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_deep.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965175+00:00",
+    "summary": {
+      "transform_id": "233481cb-4f16-581c-bb76-62cb6e0b7c9c",
+      "dimensions_applied": 5,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "representation.fifteen_bridge.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965187+00:00",
+    "summary": {
+      "connected_count": 15,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_deep.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965196+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "passages": 4,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "method.path_transfer.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965204+00:00",
+    "summary": {
+      "executed_count": 11,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Ouroboros",
+        "Anti_Ouroboros"
+      ],
+      "topological_is_logical_rejected": true,
+      "formalisms_invented": false
+    }
+  },
+  {
+    "capability": "history.symbolic_tree34.consolidate_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965209+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.riemann_ns_deep.converge_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965214+00:00",
+    "summary": {
+      "bridges_built": 5,
+      "open_problem_solved": false,
+      "external_repos_modified": false,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "propagation.multi_gen_waves.exec_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.965239+00:00",
+    "summary": {
+      "generations_executed": 1,
+      "reactivated_count": 35,
+      "self_justification_blocked": true,
+      "trace_loops_blocked": 1
+    }
+  },
+  {
+    "capability": "metrics.intellectual_utility.compute_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:17.972918+00:00",
+    "summary": {
+      "subgraph_size": 300,
+      "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+      "isolated_before": 0,
+      "isolated_after": 0,
+      "avg_rel_before": 1.0,
+      "avg_rel_after": 5.097,
+      "internal_edges": 440,
+      "outgoing_edges": 570,
+      "incoming_edges": 79,
+      "technical_edges_excluded": true,
+      "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:30.737247+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v071.json",
+      "manifest_updated": true,
+      "node_count": 180701,
+      "relation_count": 153408,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v071_deep.compute_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:30.737578+00:00",
+    "summary": {
+      "metrics": {
+        "objects_scanned": 39139,
+        "objects_selected": 39129,
+        "objects_exploited": 1500,
+        "objects_transformed": 1500,
+        "knowledge_deepened": 1550,
+        "source_to_derived_relations": 1500,
+        "preexisting_intellectual_relations": 262,
+        "documentary_technical_relations": 0,
+        "candidate_relations": 1,
+        "established_relations": 1,
+        "meta_relations_created": 59,
+        "network_to_network_relations": 5,
+        "method_relations": 1,
+        "path_relations": 1,
+        "multi_angle_relations": 3,
+        "interdisciplinary_relations": 5,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "paths_built_and_exploited": 2,
+        "transformations_executed": 1500,
+        "mechanisms_composed": 3,
+        "methods_executed": 11,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "representations_connected": 15,
+        "derived_knowledge_created": 1,
+        "recursive_wave_results": 35,
+        "useful_reactivations": 35,
+        "historical_relations_reused": 200,
+        "new_business_responsibilities": 22,
+        "historical_operators_deepened": 2,
+        "disciplines_covered": 5,
+        "cumulative_distinct_ids_covered": 179139,
+        "first_pass_complete": true,
+        "canonical_patrimony_growth_nodes": 1562,
+        "disk_free_gb": 113.517
+      },
+      "utility_metrics": {
+        "subgraph_size": 300,
+        "isolated_definition": "intellectual_node_with_total_degree_zero_in_canonical_edges",
+        "isolated_before": 0,
+        "isolated_after": 0,
+        "avg_rel_before": 1.0,
+        "avg_rel_after": 5.097,
+        "internal_edges": 440,
+        "outgoing_edges": 570,
+        "incoming_edges": 79,
+        "technical_edges_excluded": true,
+        "v070_clarification": "In V0.70, 3 hub nodes held ~1015 preexisting edges (avg=3.383) while 297 nodes had degree 0 before densification; after densification all 300 nodes reached degree >= 1 (isolated_after=0, avg=6.05)."
+      },
+      "relation_breakdown": {
+        "by_predicate": {
+          "transformed_and_deepened_v071": 1500,
+          "preexisting_deep_bridge_v071": 262,
+          "higher_order_recursive_link_v071": 59,
+          "specific_angular_momentum_conservation": 1,
+          "characteristic_timescale_analogy": 1,
+          "metabolic_enzyme_kinetics_grounding": 1
+        },
+        "by_nature": {
+          "source_to_derived": 1500,
+          "preexisting_to_preexisting_intellectual": 262,
+          "higher_order_composition": 59,
+          "scientific_derivation": 1,
+          "interdisciplinary_candidate": 1,
+          "biological_mechanism": 1
+        },
+        "by_epistemic_status": {
+          "derived": 1822,
+          "established": 1,
+          "candidate": 1
+        }
+      },
+      "named_examples": [
+        {
+          "name": "Emergent_Orbital_Hohmann_Oscillator_MM_V071",
+          "upstream_ids": [
+            "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+            "5559247b-f4fb-59d7-9ef4-e6e7004ebd27",
+            "eaa7b984-3eae-575b-a391-09817acff60d",
+            "f7c4daee-91e3-5362-b21a-b0900d72f0ee"
+          ],
+          "derived_ids": [
+            "848b07ff-a18e-5f54-b1fb-11b263646e86"
+          ],
+          "specific_angular_momentum_m2_s": 4455793851616713.5,
+          "hohmann_dv1_m_s": 2946.0997,
+          "oscillator_decay_tau_s": 1.0,
+          "inverse_mm_substrate": 6.0,
+          "failure_checks": {
+            "mm_inverse_valid": false,
+            "mm_failure_condition": "v/V_max=1.1 >= 1.0 violates Michaelis-Menten asymptotic saturation bound",
+            "blasius_valid": false,
+            "blasius_failure_condition": "Re=2000.0 outside Blasius turbulent smooth-pipe bounds [4000, 100000]",
+            "generalization_from_single_case": false
+          },
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Historical_Relation_Composition_Execution_V071",
+          "retrieved_count": 200,
+          "compositions_executed": 60,
+          "manual_recreation_used": false
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v071_invariants.verify_v071",
+    "ok": true,
+    "timestamp": "2026-12-10T08:21:30.756574+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v071_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2812
+    }
+  }
+]

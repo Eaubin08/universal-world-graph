@@ -1,0 +1,38 @@
+{
+  "active_candidate": "artifacts\\v0.40\\uwg_v040_candidate.sqlite3",
+  "active_metrics": {
+    "integrity": "ok",
+    "jobs": 0,
+    "nodes": 166121,
+    "relations": 125351
+  },
+  "active_sha256": "dd798123a19b9120d93c1dd1c19e071415a82244ab2ce5871cd3d39b4a5e8581",
+  "available_bytes_before": 53068054528,
+  "baseline_checkpoint": "artifacts\\v0.40\\checkpoints\\uwg_v040_baseline_from_v038.sqlite3",
+  "baseline_checkpoint_metrics": {
+    "integrity": "ok",
+    "jobs": 0,
+    "nodes": 166121,
+    "relations": 125351
+  },
+  "baseline_sha256": "dd798123a19b9120d93c1dd1c19e071415a82244ab2ce5871cd3d39b4a5e8581",
+  "estimated_required_bytes": 7074308096,
+  "restore_strategy": "Close active runtime, verify active integrity and compare its hash/metrics to a coherent online SQLite backup; restore only by copying a verified versioned checkpoint to a new path. No historical database is overwritten.",
+  "source_checkpoint": "artifacts/v0.38/uwg_v038_candidate.sqlite3",
+  "source_metrics_after": {
+    "integrity": "ok",
+    "jobs": 0,
+    "nodes": 166121,
+    "relations": 125351
+  },
+  "source_metrics_before": {
+    "integrity": "ok",
+    "jobs": 0,
+    "nodes": 166121,
+    "relations": 125351
+  },
+  "source_mode": "read-only SQLite online backup",
+  "source_sha256": "dd798123a19b9120d93c1dd1c19e071415a82244ab2ce5871cd3d39b4a5e8581",
+  "status": "PERSISTED_CANDIDATE_CREATED",
+  "version": "V0.40"
+}

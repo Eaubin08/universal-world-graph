@@ -1,0 +1,46 @@
+{
+  "version": "0.56",
+  "propagation_trigger": {
+    "result_id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+    "opened_explorations": [
+      "concept_deepen",
+      "method_apply",
+      "repr_bridge",
+      "contradiction_check"
+    ],
+    "reactivation_targets": [
+      "ea5a543f-18bd-5c78-973c-c8dd39767523",
+      "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+      "89cf6c37-e62f-5d69-934d-d43071092f4d",
+      "680a8077-32d3-5061-830b-661ee08a7945"
+    ],
+    "candidate_auto_promoted": false
+  },
+  "restart_verify": {
+    "restart_verified": true,
+    "distinct_reusable_entries": 7,
+    "baseline_present": true
+  },
+  "post_restart_reuse": {
+    "reusable": true,
+    "retrieved_record": {
+      "id": "f17b8ea5-e059-55a6-a5f4-e45e6a10fd1e",
+      "type": "derived_gen3_v056",
+      "depends_on": [
+        "ea5a543f-18bd-5c78-973c-c8dd39767523",
+        "368cd7a8-c5f3-55ff-b59b-df8dd47832ae",
+        "89cf6c37-e62f-5d69-934d-d43071092f4d",
+        "680a8077-32d3-5061-830b-661ee08a7945"
+      ],
+      "payload": {
+        "operation": "mean",
+        "value": 6.0,
+        "conditions": [
+          "same_scale"
+        ]
+      },
+      "ts": "2026-12-09T14:13:57.379114+00:00"
+    },
+    "total_reusable": 3
+  }
+}

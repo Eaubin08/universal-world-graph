@@ -1,0 +1,285 @@
+{
+  "candidate": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_candidate.sqlite3",
+  "executions": {
+    "arrhenius": {
+      "rate_constant_k": 345.18687032978636
+    },
+    "chinese_formation_usage": {
+      "distinction_preserved": true,
+      "formation_category": "pictograph",
+      "record_id": "97107949-8c21-57d9-b4fa-25e62ddf259f",
+      "usage_category": "phonetic_loan"
+    },
+    "dag_resume": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "executed": [
+        "s1"
+      ],
+      "inputs_hash": "91fae456-9232-5613-bd37-30fcdd8c1041",
+      "internal_partial": false,
+      "operator_versions_hash": "26b658a4-ce19-5298-bee8-d36484e048ce",
+      "plan_id": "uwg-v049-dag-plan",
+      "plan_version_hash": "a76bc7ec-0969-5a18-8e7d-f96a7b9cf275",
+      "reused_steps": [],
+      "stale_cache_invalidated": false
+    },
+    "g123_assemble": {
+      "calculable": false,
+      "g1_count": 2185,
+      "g2_count": 113,
+      "g3_roles": 0,
+      "phenomenon_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "simulable": false
+    },
+    "gov_invariants": {
+      "canonical_registry": true,
+      "kx108_authority": "UNCHANGED",
+      "obsidia_rebuilt": false,
+      "unified_runtime": true
+    },
+    "hardy_z_scan": {
+      "proof_claimed": false,
+      "samples_evaluated": 12,
+      "sign_change_brackets": [
+        {
+          "t_left": 14.118181818181819,
+          "t_right": 14.181818181818182
+        }
+      ]
+    },
+    "hess_cycle": {
+      "total_delta_h_kj_mol": -393.5
+    },
+    "method_to_modern": {
+      "documented": true,
+      "step_count": 3,
+      "trace_id": "7a7377f3-2f6c-52a4-912e-f8d29883ecf8"
+    },
+    "query_driven_ns": {
+      "discovered_urls": [
+        "https://en.wikipedia.org/api/rest_v1/page/summary/Navier-Stokes_equations",
+        "https://api.crossref.org/works?query=Navier-Stokes+equations&rows=2",
+        "https://export.arxiv.org/api/query?search_query=all:Navier-Stokes+equations&max_results=2"
+      ],
+      "http_succeeded": 3,
+      "interpreted_chars": 10126,
+      "materialized_nodes": 19,
+      "persisted_relations": 49,
+      "providers_exploited": [
+        "api.crossref.org",
+        "en.wikipedia.org",
+        "export.arxiv.org"
+      ],
+      "query": "Navier-Stokes equations",
+      "raw_bodies_retained": false,
+      "resource_types": [
+        {
+          "host": "en.wikipedia.org",
+          "resource_type": "scientific_abstract"
+        },
+        {
+          "host": "api.crossref.org",
+          "resource_type": "scientific_abstract"
+        },
+        {
+          "host": "export.arxiv.org",
+          "resource_type": "bibliographic_metadata"
+        }
+      ]
+    },
+    "query_driven_zeta": {
+      "discovered_urls": [
+        "https://dlmf.nist.gov/25.2",
+        "https://api.crossref.org/works?query=Riemann+zeta+function&rows=2",
+        "https://export.arxiv.org/api/query?search_query=all:Riemann+zeta+function&max_results=2"
+      ],
+      "http_succeeded": 3,
+      "interpreted_chars": 18931,
+      "materialized_nodes": 20,
+      "persisted_relations": 35,
+      "providers_exploited": [
+        "api.crossref.org",
+        "dlmf.nist.gov",
+        "export.arxiv.org"
+      ],
+      "query": "Riemann zeta function",
+      "raw_bodies_retained": false,
+      "resource_types": [
+        {
+          "host": "dlmf.nist.gov",
+          "resource_type": "chapter"
+        },
+        {
+          "host": "api.crossref.org",
+          "resource_type": "bibliographic_metadata"
+        },
+        {
+          "host": "export.arxiv.org",
+          "resource_type": "bibliographic_metadata"
+        }
+      ]
+    },
+    "singularity_residues": {
+      "poles": [
+        "1",
+        "2"
+      ],
+      "residues": {
+        "1": "-1",
+        "2": "1"
+      }
+    },
+    "sobolev_h1": {
+      "h1_norm": 2.091650066335189,
+      "h1_seminorm": 2.0,
+      "l2_norm": 0.6123724356957945
+    }
+  },
+  "final_integrity": {
+    "bytes": 1644015616,
+    "events": 10931,
+    "integrity": "ok",
+    "jobs": 14,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 263,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "capitalized_knowledge": 1,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9947,
+      "concept_characterization_candidate": 56,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "historical_period": 9,
+      "independence_assessment": 1025,
+      "knowledge": 1415,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 101,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 181,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 196,
+      "knowledge_synthesis_v040": 2,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 601,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 388,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 332,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 251,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation": 1,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 13,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5054,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 219,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 79,
+      "world_period": 365,
+      "world_state": 9
+    },
+    "nodes": 166413,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.49\\uwg_v049_candidate.sqlite3",
+    "relations": 125474,
+    "revisions": 614,
+    "sha256": "c545332065e52fadbcc23b5e52ce12fb69812946deaa226dcac90471b659ef37"
+  },
+  "version": "V0.49"
+}

@@ -1,0 +1,29 @@
+{
+  "before_after_density": {
+    "subgraph_size": 300,
+    "isolated_before": 297,
+    "isolated_after": 0,
+    "avg_relations_before": 3.383,
+    "avg_relations_after": 6.05,
+    "technical_traces_excluded": true
+  },
+  "batch_summary": {
+    "scanned_count": 20000,
+    "last_rowid": 140000,
+    "last_node_id": "ab39cb0a-73c7-5f60-93bd-5d2e5793391d",
+    "selected_count": 20000,
+    "transformed_count": 1500,
+    "source_to_derived_links": 1500,
+    "preexisting_links": 250,
+    "isolated_before": 297,
+    "isolated_after": 0,
+    "avg_rel_before": 3.383,
+    "avg_rel_after": 6.05,
+    "by_discipline": {
+      "conceptual": 19859,
+      "physics": 69,
+      "mathematics": 59,
+      "history": 13
+    }
+  }
+}

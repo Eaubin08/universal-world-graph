@@ -1,0 +1,359 @@
+{
+  "candidate": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_candidate.sqlite3",
+  "executions": {
+    "acq_mode_classification": {
+      "external_http_succeeded": [
+        "02f0f405-4312-57bd-8118-ea9093e2a40f",
+        "408d4b63-0e7e-5350-a808-11fe182e15e1"
+      ],
+      "local_ingestion": [],
+      "synthetic_fixture": []
+    },
+    "ant_bee_termite": {
+      "bio_analogy_is_proof": false,
+      "compared_taxa": [
+        "Formicidae (ants)",
+        "Apidae (bees)",
+        "Termitidae (termites)"
+      ]
+    },
+    "dag_v1": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "executed": [
+        "s1"
+      ],
+      "internal_partial": false,
+      "plan_id": "uwg-v047-versioned-plan",
+      "plan_version_hash": "94dc5910-8b9b-5d49-acc2-d8b6bf8df79f",
+      "reused_steps": [],
+      "stale_cache_invalidated": true
+    },
+    "dag_v2_invalidated": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "executed": [
+        "s1"
+      ],
+      "internal_partial": false,
+      "plan_id": "uwg-v047-versioned-plan",
+      "plan_version_hash": "84c87ad8-8e16-5dab-b2bb-98ea0ada90ac",
+      "reused_steps": [],
+      "stale_cache_invalidated": true
+    },
+    "external_bundle_cap": {
+      "bundle_id": "95e88b3f-aabd-5f60-af36-e0e3f6ad2b64",
+      "item_count": 1,
+      "raw_body_retained": false
+    },
+    "external_http_nist": {
+      "acquisition_mode": "external_http_succeeded",
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "comprehension_id": "408d4b63-0e7e-5350-a808-11fe182e15e1",
+      "extracted_count": 19,
+      "http_succeeded": true,
+      "raw_body_retained": false,
+      "source_id": "02f0f405-4312-57bd-8118-ea9093e2a40f"
+    },
+    "formal_verify": {
+      "record_id": "5e16dc14-0470-596b-8896-2b9384d42edc",
+      "status": "BUSINESS_RESULT_COMPLETE",
+      "topic": "Hoare Logic & SMT"
+    },
+    "g123_ground": {
+      "calculable": false,
+      "g1_count": 2182,
+      "g2_count": 98,
+      "g3_roles": 0,
+      "phenomenon_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "simulable": false
+    },
+    "gibbs": {
+      "delta_g_j_mol": -237142.105,
+      "equilibrium_K": 3.5115538860750046e+41,
+      "spontaneous_candidate": true
+    },
+    "hist_15_inv": {
+      "methods": [
+        "anti_ouroboros",
+        "automorphisme",
+        "avdr",
+        "balance_exponentielle",
+        "changement_angle",
+        "changement_echelle",
+        "changement_etage",
+        "changement_referentiel",
+        "continuum",
+        "inference_fractale",
+        "invariants",
+        "miroir",
+        "ouroboros",
+        "reciprocite",
+        "residus"
+      ],
+      "native_executable": [
+        "reciprocite",
+        "miroir",
+        "invariants",
+        "residus",
+        "anti_ouroboros",
+        "inference_fractale",
+        "changement_echelle",
+        "changement_angle",
+        "changement_etage",
+        "changement_referentiel"
+      ],
+      "open_paths": [
+        "balance_exponentielle",
+        "automorphisme",
+        "ouroboros",
+        "continuum",
+        "avdr"
+      ],
+      "total": 15
+    },
+    "hist_reuse": {
+      "event_ids": [
+        "b95c0fa5-d85d-519e-bbcc-17e7e35ada1f",
+        "4c7069bf-281c-5d1b-ae39-3196949215a2",
+        "b5894000-5ac3-5a64-8bce-ea11f8273015",
+        "7b34db10-16b4-5b62-83a9-09b6961db19a",
+        "7f80499e-6da8-52a1-8f68-4d8bf889d817",
+        "6bb1fdca-db76-5a32-a151-35167094a90f",
+        "ba7c28de-2a46-58d7-8263-db4f140f5ba1",
+        "27d77148-4e80-512c-b1ef-4d5e12a03866",
+        "13945289-e4be-51d1-a2af-3aaa1b03d7b9",
+        "10ffcc80-4273-59ce-b0dd-300d5e437d75"
+      ],
+      "reused_count": 10
+    },
+    "kx108_check": {
+      "kx108_authority": "UNCHANGED",
+      "obsidia_rebuilt": false,
+      "unified_runtime": true
+    },
+    "parseval": {
+      "freq_energy": 6.5,
+      "parseval_holds": true,
+      "relative_error": 0.0,
+      "time_energy": 6.5
+    },
+    "quantum_ho": {
+      "energy_j": 2.6364295425e-20,
+      "zero_point_energy_j": 5.272859085e-21
+    },
+    "relativity": {
+      "beta": 0.1,
+      "gamma": 1.005037815259212,
+      "rest_energy_j": 8.987551787368176e+16,
+      "total_energy_j": 9.032829412905538e+16
+    },
+    "restart_reactivate": {
+      "item_count": 1,
+      "reactivated": true
+    },
+    "writing_compare": {
+      "encoding_axes": [
+        "logographic",
+        "syllabic",
+        "phonemic",
+        "determinative"
+      ],
+      "script_count": 4
+    },
+    "zeta_error_analysis": {
+      "dirichlet_error": 1.4150276018409953,
+      "dirichlet_sum": {
+        "imag": -1.410240369664625,
+        "real": 0.11629795243278437
+      },
+      "eta_error": 0.010527294893401767,
+      "eta_zeta": {
+        "imag": 0.0034738210390248287,
+        "real": 0.009937630761981142
+      },
+      "mpmath_exact": {
+        "imag": 6.585259277605158e-16,
+        "real": -1.0483650805588237e-16
+      }
+    },
+    "zeta_eta": {
+      "convergent_domain": "Re(s) > 0",
+      "eta_value": {
+        "imag": 0.012760158373319945,
+        "real": 0.015923424766866145
+      },
+      "proof_claimed": false,
+      "zeta_from_eta": {
+        "imag": 0.006702950222064541,
+        "real": 0.005382480514083007
+      }
+    },
+    "zeta_functional_eq": {
+      "abs_difference": 2.3433604819000506e-37,
+      "dps": 30,
+      "lhs_zeta_s": "(2.16315963264359478731782823245e-10 - 0.00000000135877923058191227797606677375j)",
+      "rhs_functional_eq": "(2.16315963264359478731782823086e-10 - 0.00000000135877923058191227797606677393j)"
+    },
+    "zeta_high_precision": {
+      "dps": 30,
+      "hardy_z_t": 9.59361450179937e-16,
+      "proof_claimed": false,
+      "zeta_half_plus_it": {
+        "abs": 9.59361450179937e-16,
+        "imag": 9.474306154753388e-16,
+        "real": -1.5082977475078431e-16
+      }
+    },
+    "zeta_qualify_fix": {
+      "convergent_dirichlet_sum": false,
+      "qualification": "Finite Dirichlet partial sum does NOT converge to zeta(s) for Re(s) <= 1; use eta series or analytic continuation.",
+      "valid_domain": "Re(s) > 1"
+    }
+  },
+  "final_integrity": {
+    "bytes": 1643671552,
+    "events": 10931,
+    "integrity": "ok",
+    "jobs": 12,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 260,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "capitalized_knowledge": 1,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9920,
+      "concept_characterization_candidate": 56,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "historical_period": 9,
+      "independence_assessment": 1025,
+      "knowledge": 1415,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 101,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 181,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 186,
+      "knowledge_synthesis_v040": 2,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 601,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 387,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 332,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 251,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation": 1,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 13,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5046,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 207,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 79,
+      "world_period": 365,
+      "world_state": 9
+    },
+    "nodes": 166352,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.47\\uwg_v047_candidate.sqlite3",
+    "relations": 125395,
+    "revisions": 614,
+    "sha256": "98c1908634ba86d612e5a00a8bd5470b337739f247c2a0a294b353707236b392"
+  },
+  "version": "V0.47"
+}

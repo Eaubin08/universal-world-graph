@@ -1,0 +1,160 @@
+{
+  "status": "OK",
+  "kind_distribution_top": {
+    "linguistic_frame": 37297,
+    "evidence": 29541,
+    "memory_payload_reference_v027": 25817,
+    "LearnedLinguisticStructure": 15774,
+    "entity": 15095,
+    "concept": 11653,
+    "exploration_path": 10517,
+    "exploration_step": 9547,
+    "assertion": 8949,
+    "memory_payload_canonical_v027": 6015,
+    "semantic_proposition": 5940,
+    "semantic_knowledge_candidate": 3275,
+    "dynamic_path_candidate": 2184,
+    "cognitive_method_step_execution": 2124,
+    "knowledge": 2022,
+    "enriched_knowledge_v068": 2000,
+    "enriched_knowledge_v067": 1500,
+    "enriched_knowledge_v069": 1500,
+    "enriched_knowledge_v070": 1500,
+    "enriched_knowledge_v071": 1500,
+    "independence_assessment": 1038,
+    "mathematical_expression": 951,
+    "observation": 857,
+    "origin": 708,
+    "method": 670,
+    "knowledge_gap": 550,
+    "enriched_knowledge_v075": 500,
+    "path": 477,
+    "SymbolRecord": 465,
+    "provenance": 461
+  },
+  "recovered_nodes_activated_v087": 2500,
+  "skipped_synthetic_count": 0,
+  "all_recovered_assumed_new_knowledge": false,
+  "samples": [
+    {
+      "node_id": "05dde768-88ac-5eda-a7c1-b2f2e9c5ad0a",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for Special Publication 330 | NIST Lock",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "233441d4-5111-56e1-9b82-87766f202175",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for Calculus - SymPy 1.14.0 documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "bb470fbb-e87a-5f42-9bf5-9e73f56ee498",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for Water cycle | U.S. Geological Survey",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "82fdad4f-046b-53d1-b77f-b991ed6af957",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for The Water Cycle - NASA Science",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "bb0e2dc3-fb69-56b9-a518-08339d514fa0",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for SI Units | NIST Lock",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "a38bb438-e0c7-485c-9def-df7a114b4462",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "cli record",
+        "property_count": 12
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "970fa78d-7fe0-4745-8c63-37cda091b33d",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "cli record",
+        "property_count": 12
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    },
+    {
+      "node_id": "6b4e32c1-98c1-5b42-8d0f-86439b7c1346",
+      "kind": "MemoryRepresentation",
+      "before": {
+        "kind": "MemoryRepresentation",
+        "label": "Native representation for Groundwater Quality | U.S. Geological Survey",
+        "property_count": 16
+      },
+      "intellectual_gain": {
+        "domain": "MemoryRepresentation",
+        "semantic_role": "representation",
+        "recovered_patrimony_activated": true,
+        "revision": "0.87"
+      }
+    }
+  ]
+}

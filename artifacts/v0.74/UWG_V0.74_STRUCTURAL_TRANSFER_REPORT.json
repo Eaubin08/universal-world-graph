@@ -1,0 +1,24 @@
+{
+  "transfer_succeeded": {
+    "transfer_succeeded": true,
+    "epistemic_level": "formal_equivalence_under_conditions",
+    "conserved_invariants": [
+      "dimensionless_exponential_decay_form"
+    ],
+    "irreducible_differences": [
+      "barometric_atmosphere_physical_substratum_vs_statistical_boltzmann_physical_substratum"
+    ],
+    "failure_condition": null,
+    "analogy_is_proof": false
+  },
+  "transfer_failed": {
+    "transfer_succeeded": false,
+    "epistemic_level": "structural_correspondence_blocked_by_scale",
+    "conserved_invariants": [],
+    "irreducible_differences": [
+      "barometric_atmosphere_physical_substratum_vs_turbulent_pipe_blasius_physical_substratum"
+    ],
+    "failure_condition": "scale_or_equilibrium_regime_incompatible",
+    "analogy_is_proof": false
+  }
+}

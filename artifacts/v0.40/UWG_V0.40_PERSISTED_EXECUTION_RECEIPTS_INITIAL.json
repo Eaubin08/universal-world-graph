@@ -1,0 +1,332 @@
+{
+  "blocked": 0,
+  "business_complete": 0,
+  "candidate": "artifacts/v0.40/uwg_v040_candidate.sqlite3",
+  "candidate_metrics_after": {
+    "events": 10824,
+    "jobs": 1,
+    "nodes": 166123,
+    "relations": 125352,
+    "revisions": 614
+  },
+  "candidate_metrics_before": {
+    "events": 10820,
+    "jobs": 0,
+    "nodes": 166121,
+    "relations": 125351,
+    "revisions": 614
+  },
+  "invocations_executed": 13,
+  "network_requests": 0,
+  "new_history_events": 4,
+  "new_nodes": 2,
+  "new_relations": 1,
+  "partial_or_missing": 11,
+  "persisted_exercise_receipts": [
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "conceptual",
+        "methodological"
+      ],
+      "operation": "world.convergence.bundle.build",
+      "persisted": true,
+      "result_keys": [
+        "asserted_facts_added",
+        "bundle_id",
+        "business_status",
+        "derived_view_only",
+        "edge_pages",
+        "forms",
+        "missing_forms",
+        "persisted",
+        "relations",
+        "root",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "G1_propositions",
+        "G2_concepts",
+        "G3_world_structures"
+      ],
+      "operation": "phenomenon.g1g2g3.reconstruct",
+      "persisted": false,
+      "result_keys": [
+        "G1",
+        "G2",
+        "G3",
+        "business_status",
+        "missing_parts",
+        "phenomenon",
+        "relations",
+        "representation_equated",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "definition",
+        "properties",
+        "constituents",
+        "functions",
+        "mechanisms",
+        "conditions",
+        "exceptions",
+        "methods",
+        "sources"
+      ],
+      "operation": "concept.explanation.reconstruct.graph",
+      "persisted": false,
+      "result_keys": [
+        "business_status",
+        "concept",
+        "conditions",
+        "constituents",
+        "definition_records",
+        "exceptions",
+        "functions",
+        "lexical_merge_performed",
+        "mechanisms",
+        "methods",
+        "missing_parts",
+        "properties",
+        "provenance_ids",
+        "sources",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "linked_domain"
+      ],
+      "operation": "method.applicability.resolve.graph",
+      "persisted": false,
+      "result_keys": [
+        "applicability",
+        "applications",
+        "business_status",
+        "context_checks",
+        "domains",
+        "instruments",
+        "method",
+        "missing_parts",
+        "phenomena",
+        "prerequisites",
+        "transfer_inferred",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "resource_or_source",
+        "exploitation_method"
+      ],
+      "operation": "path.accessible.bundle.resolve",
+      "persisted": false,
+      "result_keys": [
+        "access_authorization_inferred",
+        "business_status",
+        "evidence",
+        "knowledge",
+        "methods",
+        "missing_parts",
+        "path",
+        "resources",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world",
+        "methodological"
+      ],
+      "operation": "knowledge.gap.triage.local",
+      "persisted": false,
+      "result_keys": [
+        "acquisition_required",
+        "business_status",
+        "form_coverage",
+        "local_matches",
+        "missing_forms",
+        "need",
+        "network_requested",
+        "search_scope"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world",
+        "methodological"
+      ],
+      "operation": "knowledge.gap.workflow.start",
+      "persisted": false,
+      "result_keys": [
+        "initial_matches",
+        "job_id",
+        "missing_forms",
+        "network_requested",
+        "resume_available",
+        "status"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "conceptual",
+        "methodological"
+      ],
+      "operation": "knowledge.relation.gap.candidates.discover",
+      "persisted": false,
+      "result_keys": [
+        "absence_claimed",
+        "candidate_connections",
+        "missing_forms",
+        "record_id",
+        "relation_asserted",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "operation": "knowledge.synthesis.from.structure.native",
+      "persisted": true,
+      "result_keys": [
+        "business_status",
+        "missing_sections",
+        "persisted",
+        "provenance_ids",
+        "synthesis"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "operation": "representation.forms.project.native",
+      "persisted": false,
+      "result_keys": [
+        "business_status",
+        "identity_map",
+        "losses",
+        "missing_views",
+        "projection_inferred",
+        "truncated",
+        "views"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "linked_law_or_model",
+        "expression",
+        "variables_and_parameters",
+        "conditions",
+        "units",
+        "applicable_method",
+        "compatible_observation"
+      ],
+      "operation": "science.world.chain.resolve",
+      "persisted": false,
+      "result_keys": [
+        "business_status",
+        "calculation",
+        "calculation_is_not_observation",
+        "conditions",
+        "expressions",
+        "laws",
+        "methods",
+        "missing_parts",
+        "models",
+        "observations",
+        "parameters",
+        "phenomenon",
+        "relations",
+        "scientific_validation_established",
+        "truncated",
+        "units",
+        "variables"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "operation": "representation.crossform.compare.graph",
+      "persisted": false,
+      "result_keys": [
+        "different_forms",
+        "different_predicates",
+        "equivalence_claimed",
+        "provenance_comparison",
+        "records_compared",
+        "shared_forms",
+        "shared_predicates",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PREREQUISITES_MISSING",
+      "execution_status": "EXECUTED",
+      "missing_parts": [
+        "world"
+      ],
+      "network_requested": false,
+      "newly_seen_records": 1,
+      "operation": "knowledge.gap.workflow.resume",
+      "result_keys": [
+        "acquired_record_ids_consumed",
+        "form_coverage",
+        "job_id",
+        "missing_forms",
+        "network_requested",
+        "newly_seen_records",
+        "resume_available",
+        "status"
+      ]
+    }
+  ],
+  "scientific_validation_claimed": false,
+  "source_records_used": {
+    "PathMemoryRecord": "05e8bca9-0af1-5a76-ad5c-3ab7af430629",
+    "concept": "00074293-858b-520b-a02c-8a1a9ff32fd6",
+    "entity": "0006a4db-407b-5526-823d-ad1ca3b5abf9",
+    "explanatory_model": "1180dbce-3bfe-5872-9017-71be45a25811",
+    "method": "002baa0e-bc3b-5253-8fb6-327365ebc5cf",
+    "phenomenon": "0008f97b-d745-5388-852e-106d72de0554",
+    "source": "005af854-d025-5b3a-869e-c7e575f079e1",
+    "world_event": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e"
+  },
+  "source_v038_written": false,
+  "version": "V0.40"
+}

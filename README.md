@@ -91,3 +91,10 @@ The runtime also exposes an allowlisted `method.execute` family (safe arithmetic
 Use a project-only environment: `.venv\Scripts\python.exe scripts\\prepare_environment.py` on Windows, or `.venv/bin/python scripts/prepare_environment.py` on POSIX. The bootstrap refuses to install outside a virtual environment. `requirements-runtime.lock` and `LINGUISTIC_MODEL_LOCK.md` record runtime and model pins. `language.analyze` exposes the parser through Python, CLI semantics analysis, and HTTP `/v1/semantics/analyze`; `semantic-learning execute_v017` and `weather_pointcloud` expose bounded runtime operations.
 
 V0.17 remains `FREEZE=HOLD`, `RELEASE=HOLD`, `GIT_PUSH=FALSE` until review. The dependency parser is statistical, etymologies remain dictionary-attributed candidates, corpus coverage and independent summary fidelity are limited, full ARS/ARD, cross-domain scientific explanation, and the requested large corpus remain partial.
+
+## Permanent Persistence Doctrine (V0.57+)
+
+- Single permanent canonical database: `data/canonical/worldgraph.sqlite3` with `data/canonical/manifest.json`, `data/canonical/revisions/`, and independent restorable backups in `data/canonical/backups/`.
+- All versions from V0.57 onward enrich `data/canonical/worldgraph.sqlite3` cumulatively and transactionally instead of creating per-version full SQLite copies in `artifacts/v0.xx/`.
+- `artifacts/v0.xx/` stores versioned reports, metrics, receipts, capability registries, revision manifests, tests, and resume queues only. See `docs/PERSISTENCE_DOCTRINE.md`.
+- **Unified Production Entrypoints (V0.86+)**: `RuntimeEngine`, `CLI`, and `HTTP` resolve exclusively to `CANONICAL_DB_PATH` (`data/canonical/worldgraph.sqlite3`); legacy `data/worldgraph.sqlite3` is forbidden and `WORLDGRAPH_DB` is restricted to isolated test databases.

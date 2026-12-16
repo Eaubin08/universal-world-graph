@@ -1,0 +1,31 @@
+{
+  "version": "0.58",
+  "cross_period_links": {
+    "evaluated": 0,
+    "links_built": 0,
+    "link_ids": []
+  },
+  "relation_expand": {
+    "inspected": 300,
+    "relations_created": 0,
+    "relation_ids": []
+  },
+  "higher_order": {
+    "meta_built": 1,
+    "meta_ids": [
+      "27f1e5b9-4039-5734-915f-2796bc2bfd60"
+    ],
+    "transitivity_assumed": false,
+    "reciprocity_is_symmetry": false
+  },
+  "conflict_relations_built": {
+    "relations_built": 25,
+    "auto_merged": false
+  },
+  "canonical_growth": {
+    "current_nodes": 172197,
+    "current_relations": 142277,
+    "node_delta": 27,
+    "relation_delta": 25
+  }
+}

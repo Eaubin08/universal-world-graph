@@ -1,6 +1,7 @@
 ﻿import pytest
 from worldgraph.runtime import RuntimeEngine, RuntimeContext
 from worldgraph.universal_representation_v034 import SPECS
+from worldgraph.universal_exploitation_v035 import SPECS as SPECS_V035
 
 @pytest.fixture
 def runtime():
@@ -17,8 +18,8 @@ def test_all_v034_capabilities_are_registered(runtime):
     registered={x['name'] for x in engine.registry.descriptors()}
     assert len(SPECS)==120
     assert all(key+'_v034' in registered for _,key,*_ in SPECS)
-    # V0.34 contributed 120 capabilities; V0.35 appends another 120 to the same runtime.
-    assert len(registered)==554
+    # Preserve the complete V0.34 contract set while later versions extend runtime.
+    assert all(key+'_v035' in registered for _,key,_,_ in SPECS_V035)
 
 def test_image_extraction_is_local_and_distinguished_from_supplied(runtime):
     from PIL import Image

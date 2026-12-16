@@ -1,0 +1,251 @@
+{
+  "version": "0.61",
+  "crystals_reused": {
+    "concept_crystals_found": 5,
+    "phenomenon_crystals_found": 5,
+    "crystal_records": [
+      {
+        "id": "eaa868a1-e44d-5fa4-8134-8bff5d28f284",
+        "kind": "concept_crystal",
+        "payload": {
+          "id": "eaa868a1-e44d-5fa4-8134-8bff5d28f284",
+          "kind": "conceptual_crystal_v060",
+          "concept_id": "028b405b-4e64-580a-a22d-3baef587b11b",
+          "essential_properties": [],
+          "contextual_properties": [],
+          "invariants": [],
+          "mechanisms": [],
+          "linked_edges": [
+            "87435275-34d6-4268-934e-369f40bbd6c0",
+            "d8201922-d975-45db-afd6-0deee7dff881"
+          ],
+          "contradictions_preserved": [],
+          "source_fragments_preserved": true,
+          "created_at": "2026-12-09T17:21:00.237206+00:00"
+        }
+      },
+      {
+        "id": "81b7237b-c444-5b63-b061-297e3fefa15e",
+        "kind": "concept_crystal",
+        "payload": {
+          "id": "81b7237b-c444-5b63-b061-297e3fefa15e",
+          "kind": "conceptual_crystal_v060",
+          "concept_id": "02952d87-ad60-584f-9538-3d1a46238a11",
+          "essential_properties": [],
+          "contextual_properties": [],
+          "invariants": [],
+          "mechanisms": [],
+          "linked_edges": [],
+          "contradictions_preserved": [],
+          "source_fragments_preserved": true,
+          "created_at": "2026-12-09T17:21:00.227518+00:00"
+        }
+      },
+      {
+        "id": "b1b3d6f2-25e7-54bb-9632-b5d15ffc14b0",
+        "kind": "concept_crystal",
+        "payload": {
+          "id": "b1b3d6f2-25e7-54bb-9632-b5d15ffc14b0",
+          "kind": "conceptual_crystal_v060",
+          "concept_id": "02a344f3-56c2-5d13-bd37-5d7932944369",
+          "essential_properties": [],
+          "contextual_properties": [],
+          "invariants": [],
+          "mechanisms": [],
+          "linked_edges": [
+            "c0b835ca-4937-46cd-a806-2bebae3e547a",
+            "e6de2692-ad00-49b7-b351-be71cf5564f7"
+          ],
+          "contradictions_preserved": [],
+          "source_fragments_preserved": true,
+          "created_at": "2026-12-09T17:21:00.215263+00:00"
+        }
+      },
+      {
+        "id": "f0453b27-cf41-537c-b650-b409a947458c",
+        "kind": "concept_crystal",
+        "payload": {
+          "id": "f0453b27-cf41-537c-b650-b409a947458c",
+          "kind": "conceptual_crystal_v060",
+          "concept_id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+          "essential_properties": [],
+          "contextual_properties": [],
+          "invariants": [],
+          "mechanisms": [],
+          "linked_edges": [
+            "a1bb2340-d0a3-49cd-8ff4-96c1b19703b0",
+            "dfd5a385-129d-40f1-9893-0eda1dca41ac"
+          ],
+          "contradictions_preserved": [],
+          "source_fragments_preserved": true,
+          "created_at": "2026-12-09T17:21:00.206471+00:00"
+        }
+      },
+      {
+        "id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+        "kind": "concept_crystal",
+        "payload": {
+          "id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+          "kind": "conceptual_crystal_v060",
+          "concept_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+          "essential_properties": [],
+          "contextual_properties": [],
+          "invariants": [],
+          "mechanisms": [],
+          "linked_edges": [],
+          "contradictions_preserved": [],
+          "source_fragments_preserved": true,
+          "created_at": "2026-12-09T17:21:00.197056+00:00"
+        }
+      },
+      {
+        "id": "a2b2dc33-ad1f-5de1-a280-733425a66aca",
+        "kind": "phenomenon_crystal",
+        "payload": {
+          "id": "a2b2dc33-ad1f-5de1-a280-733425a66aca",
+          "phenomenon_id": "351764b6-0a82-5087-9ad1-def578d1474c",
+          "g1_g2_g3": {},
+          "missing_components": [
+            "constituents",
+            "states",
+            "variables",
+            "interactions",
+            "laws",
+            "observations"
+          ],
+          "brody_reconstructed": false,
+          "created_at": "2026-12-09T17:21:00.281458+00:00"
+        }
+      },
+      {
+        "id": "22600093-3c08-53e8-a25d-48f8f25de04f",
+        "kind": "phenomenon_crystal",
+        "payload": {
+          "id": "22600093-3c08-53e8-a25d-48f8f25de04f",
+          "phenomenon_id": "300bc512-da63-5fd7-8590-e3b3dc25120e",
+          "g1_g2_g3": {
+            "limits": [
+              "not_equivalent_to_symbolic_proof"
+            ]
+          },
+          "missing_components": [
+            "constituents",
+            "states",
+            "variables",
+            "interactions",
+            "laws",
+            "observations"
+          ],
+          "brody_reconstructed": false,
+          "created_at": "2026-12-09T17:21:00.271544+00:00"
+        }
+      },
+      {
+        "id": "9b30614f-08cc-59a3-9bad-9918b5205996",
+        "kind": "phenomenon_crystal",
+        "payload": {
+          "id": "9b30614f-08cc-59a3-9bad-9918b5205996",
+          "phenomenon_id": "abf9961b-c0ba-5ffe-9f01-46d1bb4e0d42",
+          "g1_g2_g3": {
+            "limits": [
+              "Biological plasticity is metabolic and stochastic, not bit-exact RAM"
+            ]
+          },
+          "missing_components": [
+            "constituents",
+            "states",
+            "variables",
+            "interactions",
+            "laws",
+            "observations"
+          ],
+          "brody_reconstructed": false,
+          "created_at": "2026-12-09T17:21:00.262994+00:00"
+        }
+      },
+      {
+        "id": "4f3bfd63-4196-5f4c-9c33-27aefe825510",
+        "kind": "phenomenon_crystal",
+        "payload": {
+          "id": "4f3bfd63-4196-5f4c-9c33-27aefe825510",
+          "phenomenon_id": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+          "g1_g2_g3": {
+            "limits": [
+              "Biological substrate != deterministic silicon"
+            ]
+          },
+          "missing_components": [
+            "constituents",
+            "states",
+            "variables",
+            "interactions",
+            "laws",
+            "observations"
+          ],
+          "brody_reconstructed": false,
+          "created_at": "2026-12-09T17:21:00.254650+00:00"
+        }
+      },
+      {
+        "id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+        "kind": "phenomenon_crystal",
+        "payload": {
+          "id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+          "phenomenon_id": "0008f97b-d745-5388-852e-106d72de0554",
+          "g1_g2_g3": {},
+          "missing_components": [
+            "constituents",
+            "states",
+            "variables",
+            "interactions",
+            "laws",
+            "observations"
+          ],
+          "brody_reconstructed": false,
+          "created_at": "2026-12-09T17:21:00.245178+00:00"
+        }
+      }
+    ],
+    "connections_built": 1,
+    "contradictions_found": 0
+  },
+  "conceptual_network": {
+    "network_id": "c2cec68d-3f76-5cc8-97e1-89a28368f25e",
+    "concepts_linked": 8,
+    "edges_built": 6,
+    "lexical_only_rejected": true,
+    "neighbor_copy_blocked": true
+  },
+  "set_to_set": {
+    "set_relation_id": "cbe88433-b1cb-5888-8b2b-b24a7ffbbbc9",
+    "persisted": true,
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false
+  },
+  "named_concepts": [
+    {
+      "id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "name": "them",
+      "domain": "hydrology",
+      "invariants": []
+    },
+    {
+      "id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "name": "Spring water",
+      "domain": "earth_science",
+      "invariants": []
+    },
+    {
+      "id": "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "name": "Another type",
+      "domain": "biology",
+      "invariants": []
+    },
+    {
+      "id": "02952d87-ad60-584f-9538-3d1a46238a11",
+      "name": "one element",
+      "domain": "biology_and_chemistry",
+      "invariants": []
+    }
+  ]
+}

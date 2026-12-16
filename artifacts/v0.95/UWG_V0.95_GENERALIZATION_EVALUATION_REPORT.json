@@ -1,0 +1,31 @@
+{
+  "version": "0.95",
+  "timestamp": "2026-12-14T17:40:20.953596+00:00",
+  "unseen_case_msd_25s_m2": 0.0012,
+  "compatible_method_transfer": {
+    "source_domain": "mechanics",
+    "target_domain": "electromagnetism_rlc",
+    "method": "dimensionless_damping_eigenvalue_analysis",
+    "conditions_satisfied": [
+      "linear_second_order_ode",
+      "constant_positive_coefficients"
+    ],
+    "transferred": true,
+    "invariants_preserved": [
+      "damping_ratio_zeta",
+      "natural_frequency_omega_n"
+    ],
+    "residual": 0.0
+  },
+  "incompatible_method_transfer": {
+    "source_domain": "linear_oscillator",
+    "target_domain": "turbulent_navier_stokes",
+    "method": "global_linear_superposition",
+    "conditions_violated": [
+      "nonlinear_advection_u_grad_u",
+      "high_reynolds_regime"
+    ],
+    "transferred": false,
+    "reason": "Nonlinear convective term breaks linear superposition outside infinitesimal perturbation regime"
+  }
+}

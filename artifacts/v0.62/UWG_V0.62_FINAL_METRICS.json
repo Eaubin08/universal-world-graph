@@ -1,0 +1,95 @@
+{
+  "version": "V0.62",
+  "execution_agent": "AGY",
+  "generated_at": "2026-12-09T18:00:05.290247+00:00",
+  "baseline_contracts": 2563,
+  "contracts_total": 2589,
+  "contracts_v062": 26,
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "baseline_nodes": 172326,
+  "current_nodes": 172389,
+  "baseline_relations": 142404,
+  "current_relations": 142450,
+  "metrics": {
+    "cumulative_historical_distinct_ids": 5649,
+    "universal_canonical_objects_queued": 779,
+    "linguistic_objects_qualified": 60,
+    "referents_resolved": 59,
+    "ambiguities_preserved": 1,
+    "conceptual_knowledge_exploited": 16,
+    "knowledge_deepened": 19,
+    "substantive_conceptual_networks": 1,
+    "phenomena_reconstructed": 60,
+    "mechanisms_explicated": 2,
+    "mechanisms_composed": 1,
+    "new_relations": 46,
+    "meta_relations_built": 1,
+    "paths_composed": 1,
+    "methods_executed": 20,
+    "transformations_executed": 9,
+    "invariants_verified": 1,
+    "scientific_results_calculated": 1,
+    "derived_knowledge_built": 1,
+    "representations_connected": 9,
+    "useful_reactivations": 4,
+    "new_business_contracts_v062": 26,
+    "deepened_historical_operations": 13,
+    "canonical_node_growth": 63,
+    "canonical_relation_growth": 46,
+    "v062_disk_bytes": 7826,
+    "full_copies_avoided": 1
+  },
+  "named_examples": [
+    {
+      "epistemic_category": "linguistic_qualification_non_destructive",
+      "knowledge_name": "them",
+      "id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "classified_role": "pronoun_unresolved",
+      "preserved_in_graph": true,
+      "excluded_from_scientific_network": true
+    },
+    {
+      "epistemic_category": "established_real_concept_and_network",
+      "knowledge_name": "Spring water",
+      "id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "operator": "network.substantive_non_lexical.build_v062",
+      "output_network_id": "86b9140d-9995-5d54-ac04-db34549b1f6e"
+    },
+    {
+      "epistemic_category": "calculated_result_reusing_v061_reynolds",
+      "knowledge_name": "Blasius Smooth-Pipe Turbulent Friction Factor",
+      "law_formula": "f = 0.3164 * Re^(-0.25)",
+      "reused_reynolds_id": "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+      "reused_reynolds_value": 74715.5689,
+      "regime": "turbulent_pipe_flow",
+      "friction_factor_blasius": 0.019137,
+      "empirical_validation_claimed": false,
+      "output_id": "efbc6b3e-de31-56fb-923e-f118d1e55144"
+    }
+  ],
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "single_canonical_registry": true,
+      "canonical_db_present": true,
+      "no_v062_sqlite_copy": true,
+      "no_artificial_quota": true,
+      "kx108_authority_untouched": true
+    },
+    "total_contracts": 2589
+  },
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "finalized_at": "2026-12-09T18:06:26.648505+00:00",
+  "pytest": {
+    "tests": 391,
+    "passed": 390,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "disk_free_bytes": 123761995776,
+  "disk_free_gb": 123.762,
+  "status": "IMPLEMENTED",
+  "test_status": "TESTED_PASS"
+}

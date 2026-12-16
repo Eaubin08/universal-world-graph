@@ -1,0 +1,478 @@
+[
+  {
+    "capability": "problem.intellectual_cartography.map_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.672443+00:00",
+    "summary": {
+      "cartography_id": "d895e978-12cb-516b-893c-fc001708af6c",
+      "query_kind": "problem",
+      "retrieved_nodes_count": 1,
+      "substantive_contents": [
+        {
+          "id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+          "kind": "derived_scientific_v063",
+          "summary": {
+            "name": "Darcy-Weisbach Head Loss & Pressure Gradient",
+            "formula": "dp/L = f * (rho * U^2) / (2 * D); hf/L = f * U^2 / (2 * g * D)",
+            "limits": [
+              "valid_only_for_circular_smooth_pipes_within_blasius_Re_bounds",
+              "excludes_minor_fitting_losses_and_compressible_effects",
+              "computed_analytically_not_empirically_measured"
+            ]
+          }
+        }
+      ],
+      "available_data": {
+        "pipe_length_m": 250.0
+      },
+      "missing_data": [],
+      "applicable_laws": [
+        "darcy_weisbach_head_loss",
+        "kepler_vis_viva",
+        "helmholtz_acoustic_resonance"
+      ],
+      "compatible_methods": [
+        "Invariants",
+        "Dimensional_Analysis",
+        "Adaptive_Quadrature"
+      ],
+      "representations": [
+        "graph",
+        "equation",
+        "trajectory",
+        "model"
+      ],
+      "limits": [
+        "analytic_scope_only_no_empirical_measurement_claimed"
+      ]
+    }
+  },
+  {
+    "capability": "problem.multi_path.open_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.678957+00:00",
+    "summary": {
+      "paths_opened": 3,
+      "executable_paths": 2,
+      "path_ids": [
+        "e61d35a4-d789-5a15-9df4-f4161c642e13",
+        "1a33f2b6-991e-5d3c-a693-98d443a55a5a",
+        "8451333e-a57f-58c0-bb9d-9e3ce484e2b9"
+      ],
+      "topological_is_logical_rejected": true,
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "problem.patrimony_enabled.solve_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.685748+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "impossible_from_query_alone": true,
+      "patrimony_nodes_reused": [
+        "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "d8df52c4-cf47-59f6-a587-4bab34bbb3f4"
+      ],
+      "total_pressure_drop_pa": 107451.863,
+      "total_hydraulic_power_W": 316.4717,
+      "derived_id": "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+      "limits": [
+        "inherits_blasius_smooth_pipe_bounds",
+        "analytic_not_empirically_measured"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.new_problems.solve_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.691098+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "problem_kind": "helmholtz_resonator_freq",
+      "derived_id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+      "result_value": 154.404248,
+      "unit": "Hz",
+      "formula": "f0 = (c/(2*pi))*sqrt(A/(V*L_eff))",
+      "limits": [
+        "lumped_acoustic_wavelength_much_larger_than_cavity_dimensions"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.new_problems.solve_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.696171+00:00",
+    "summary": {
+      "executed": true,
+      "blocked": false,
+      "problem_kind": "barometric_pressure_scale",
+      "derived_id": "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+      "result_value": 53052.094664,
+      "unit": "Pa",
+      "formula": "P = P0 * exp(-h/H)",
+      "limits": [
+        "isothermal_hydrostatic_ideal_gas_atmosphere"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "science.new_problems.solve_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.696221+00:00",
+    "summary": {
+      "executed": false,
+      "blocked": true,
+      "problem_kind": "barometric_pressure_scale",
+      "derived_id": "",
+      "result_value": null,
+      "unit": "Pa",
+      "formula": "P = P0 * exp(-h/H)",
+      "limits": [
+        "blocked: missing P0_Pa, altitude_m, or positive scale_height_m"
+      ],
+      "empirical_validation_claimed": false
+    }
+  },
+  {
+    "capability": "capability.problem_mobilize.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.712887+00:00",
+    "summary": {
+      "executed_steps": 3,
+      "all_succeeded": true,
+      "versions_mobilized": [
+        "0.64",
+        "0.73"
+      ],
+      "brody_reconstructed": false
+    }
+  },
+  {
+    "capability": "knowledge.substantive_compose.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.716870+00:00",
+    "summary": {
+      "composed_id": "f2d4e526-e8e1-55b4-9502-5ba5109bb4ab",
+      "sources_count": 3,
+      "persisted": true,
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "relations.higher_order_expand.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724678+00:00",
+    "summary": {
+      "relations_created": 2,
+      "by_predicate": {
+        "patrimony_enabled_pipe_scaling": 1,
+        "characteristic_frequency_timescale_analogy": 1
+      },
+      "by_epistemic_status": {
+        "derived": 1,
+        "candidate": 1
+      },
+      "reciprocity_is_symmetry": false,
+      "universal_transitivity_assumed": false
+    }
+  },
+  {
+    "capability": "propagation.revision_impact.recompute_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724787+00:00",
+    "summary": {
+      "full_rescan_used": false,
+      "affected_count": 1,
+      "recomputed_ids": [
+        "40732754-910e-516f-ac74-9a30d676a638"
+      ],
+      "unaffected_branches_skipped": 4,
+      "historical_results_preserved": true
+    }
+  },
+  {
+    "capability": "propagation.anti_ouroboros_discover.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724815+00:00",
+    "summary": {
+      "generations_executed": 1,
+      "reactivated_ids": [
+        "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+        "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+        "b1d9b54f-56dc-579e-b47f-9bc18e5c044e"
+      ],
+      "branches_stopped_no_gain": 1,
+      "self_justification_blocked": true
+    }
+  },
+  {
+    "capability": "concept.g123_deep_synthesize.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724827+00:00",
+    "summary": {
+      "deepened_count": 3,
+      "neighbor_auto_propagation_blocked": true,
+      "linguistic_ambiguity_preserved": true,
+      "brody_world_rebuilt": false
+    }
+  },
+  {
+    "capability": "dimension.fifteen_angle_shift.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724860+00:00",
+    "summary": {
+      "transform_id": "8137c945-62fd-5f17-96d7-27dad5c2666e",
+      "dimensions_applied": 5,
+      "invariants": [
+        "unit_consistency",
+        "provenance_integrity"
+      ],
+      "losses": [
+        "local_detail_on_macro"
+      ],
+      "metadata_only_rejected": true
+    }
+  },
+  {
+    "capability": "representation.problem_converge.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724888+00:00",
+    "summary": {
+      "connected_count": 15,
+      "global_local_bridged": true,
+      "invented_coords_weights": false,
+      "obsidia_reconstructed": false
+    }
+  },
+  {
+    "capability": "circulation.four_forms_problem.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724900+00:00",
+    "summary": {
+      "executed_directions": [
+        "world_to_concept",
+        "concept_to_method",
+        "method_to_path",
+        "path_to_world"
+      ],
+      "passages": 8,
+      "single_sequence_enforced": false
+    }
+  },
+  {
+    "capability": "method.referential_transfer.exec_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.724912+00:00",
+    "summary": {
+      "executed_count": 33,
+      "methods_executed": [
+        "Reciprocity",
+        "Exponential_Balance",
+        "Fractal_Inference",
+        "Mirror",
+        "Automorphism",
+        "Invariants",
+        "Residuals",
+        "AVDR",
+        "Continuum",
+        "Ouroboros",
+        "Anti_Ouroboros"
+      ],
+      "formalisms_invented": false,
+      "external_engines_rebuilt": false
+    }
+  },
+  {
+    "capability": "biology.adaptive_mechanisms.deepen_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.728241+00:00",
+    "summary": {
+      "retrieved_upstream": true,
+      "mechanisms_deepened": 6,
+      "levels_connected": 4,
+      "analogy_is_cognitive_proof": false
+    }
+  },
+  {
+    "capability": "history.tree34_symbolic_paths.consolidate_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.728272+00:00",
+    "summary": {
+      "trees": 34,
+      "categories": 8,
+      "seven_temporalities_preserved": true,
+      "writing_systems": [
+        "cuneiform",
+        "hieroglyphs",
+        "chinese_writing",
+        "alphabets"
+      ],
+      "succession_is_causality": false
+    }
+  },
+  {
+    "capability": "interdisciplinary.obsidia_riemann_ns.converge_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.728277+00:00",
+    "summary": {
+      "bridges_built": 5,
+      "open_problem_solved": false,
+      "external_repos_modified": false,
+      "analogy_is_proof": false
+    }
+  },
+  {
+    "capability": "consumer.patrimony_interface.query_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:28.934616+00:00",
+    "summary": {
+      "problem_query": "Acoustic Helmholtz resonance and atmospheric barometric decay",
+      "knowledge_items": [
+        {
+          "id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+          "kind": "derived_scientific_v073"
+        }
+      ],
+      "compatible_methods": [
+        "Invariants",
+        "Dimensional_Analysis",
+        "Adaptive_Quadrature"
+      ],
+      "open_paths": [
+        "Cartography -> MultiPath -> PatrimonySolve"
+      ],
+      "validity_conditions": [
+        "explicit_units_and_bounds_preserved",
+        "empirical_validation_claimed=False"
+      ],
+      "missing_info": [],
+      "second_runtime_built": false,
+      "consumers_reconstructed": false
+    }
+  },
+  {
+    "capability": "patrimony.revision_manifest.update_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:40.721869+00:00",
+    "summary": {
+      "revision_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v073.json",
+      "manifest_updated": true,
+      "node_count": 181159,
+      "relation_count": 154072,
+      "integrity": "ok"
+    }
+  },
+  {
+    "capability": "metrics.v073_problem.compute_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:40.722066+00:00",
+    "summary": {
+      "metrics": {
+        "new_problems_treated": 4,
+        "problems_solved_in_scope": 3,
+        "problems_partially_solved": 0,
+        "problems_blocked_missing_data": 1,
+        "historical_knowledge_mobilized": 3,
+        "relations_effectively_exploited": 2,
+        "historical_capabilities_executed": 3,
+        "cross_version_compositions": 1,
+        "alternative_paths_built": 3,
+        "paths_executed": 2,
+        "angle_shifts_performed": 2,
+        "intellectual_transformations_executed": 3,
+        "derived_knowledge_created": 3,
+        "preexisting_intellectual_relations": 1,
+        "meta_relations": 1,
+        "useful_differential_reactivations": 3,
+        "revision_affected_dependencies": 1,
+        "recomputed_derived_results": 1,
+        "unaffected_branches_skipped": 4,
+        "branches_stopped_no_gain": 1,
+        "method_transfers": 3,
+        "invariants_verified": 2,
+        "residuals_computed": 1,
+        "results_retrieved_after_restart": 2,
+        "consumer_accessible_capabilities": 2856,
+        "new_business_responsibilities": 22,
+        "historical_operators_deepened": 2,
+        "canonical_patrimony_growth_nodes": 7,
+        "disk_free_gb": 112.166
+      },
+      "named_problems": [
+        {
+          "name": "Patrimony_Enabled_250m_Pipe_Drop_V073",
+          "initial_question": "Compute total pressure drop and pumping power for a 250m smooth pipe using persisted Darcy-Weisbach & Fluid Network",
+          "patrimony_reused": [
+            "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+            "d8df52c4-cf47-59f6-a587-4bab34bbb3f4"
+          ],
+          "impossible_from_query_alone": true,
+          "derived_id": "35eef9bf-34bf-52e2-9c51-a06e0c792cee",
+          "total_pressure_drop_pa": 107451.863,
+          "total_hydraulic_power_W": 316.4717,
+          "limits": [
+            "inherits_blasius_smooth_pipe_bounds",
+            "analytic_not_empirically_measured"
+          ],
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Helmholtz_Acoustic_Resonator_V073",
+          "initial_question": "Compute Helmholtz cavity resonant frequency",
+          "derived_id": "81ff301d-0f40-599f-bdda-ea39cb994bd7",
+          "result_value": 154.404248,
+          "unit": "Hz",
+          "formula": "f0 = (c/(2*pi))*sqrt(A/(V*L_eff))",
+          "limits": [
+            "lumped_acoustic_wavelength_much_larger_than_cavity_dimensions"
+          ],
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Barometric_Scale_Height_V073",
+          "initial_question": "Compute isothermal hydrostatic atmospheric pressure at 5500m",
+          "derived_id": "b1d9b54f-56dc-579e-b47f-9bc18e5c044e",
+          "result_value": 53052.094664,
+          "unit": "Pa",
+          "formula": "P = P0 * exp(-h/H)",
+          "limits": [
+            "isothermal_hydrostatic_ideal_gas_atmosphere"
+          ],
+          "empirical_validation_claimed": false
+        },
+        {
+          "name": "Blocked_Incomplete_Barometric_Query_V073",
+          "initial_question": "Compute barometric pressure with missing altitude & scale height",
+          "blocked": true,
+          "limits": [
+            "blocked: missing P0_Pa, altitude_m, or positive scale_height_m"
+          ]
+        }
+      ],
+      "status": "computed"
+    }
+  },
+  {
+    "capability": "governance.v073_invariants.verify_v073",
+    "ok": true,
+    "timestamp": "2026-12-10T09:11:40.731640+00:00",
+    "summary": {
+      "all_passed": true,
+      "checks": {
+        "canonical_db_exists": true,
+        "zero_v073_sqlite_copies": true,
+        "manifest_exists": true,
+        "kx108_untouched": true,
+        "freeze_hold": true,
+        "release_hold": true
+      },
+      "total_contracts": 2856
+    }
+  }
+]

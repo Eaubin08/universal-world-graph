@@ -1,0 +1,217 @@
+{
+  "covered_family_count": 18,
+  "families": [
+    {
+      "id": "F01",
+      "new_operations": 5,
+      "operation_ids": [
+        "source.cache.by_domain",
+        "source.links.resolve.bundle",
+        "source.format.detect.structured",
+        "source.reuse.license.assess",
+        "source.knowledge.bundle.build"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F02",
+      "new_operations": 3,
+      "operation_ids": [
+        "domain.records.classify.dynamic",
+        "domain.extension.reconcile.candidate",
+        "domain.constraints.evaluate.records"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F03",
+      "new_operations": 3,
+      "operation_ids": [
+        "document.citations.resolve.local",
+        "document.claim.graph.candidates",
+        "document.synthesis.compose.structured"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F04",
+      "new_operations": 4,
+      "operation_ids": [
+        "image.metadata.inspect.bytes",
+        "image.region.validate.geometry",
+        "diagram.topology.compare",
+        "sequence.observations.track.explicit"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F05",
+      "new_operations": 5,
+      "operation_ids": [
+        "knowledge.world.concept.bridge",
+        "concept.methods.applications.retrieve",
+        "concept.phenomena.retrieve",
+        "concept.deepening.path.plan",
+        "concept.definitions.qualify.context"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F06",
+      "new_operations": 5,
+      "operation_ids": [
+        "relation.candidate.construct.evidence",
+        "relation.provenance.resolve.graph",
+        "relation.chain.compose.typed",
+        "relation.conflicts.retrieve.contextual",
+        "relation.scope.compare.records"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F07",
+      "new_operations": 5,
+      "operation_ids": [
+        "phenomenon.fourform.reconstruct",
+        "state.observations.reconstruct.persisted",
+        "system.interactions.graph.reconstruct",
+        "model.structure.inspect.persisted",
+        "transformation.sequence.reconstruct.persisted"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F08",
+      "new_operations": 5,
+      "operation_ids": [
+        "representation.text.to.graph.candidates",
+        "representation.graph.to.symbolic.structure",
+        "representation.cross.compare.persisted",
+        "representation.transform.receipt.persist",
+        "representation.invariants.verify.exact"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F09",
+      "new_operations": 4,
+      "operation_ids": [
+        "multiscale.exploration.stage.persisted",
+        "multiscale.exploration.resume.persisted",
+        "multiscale.leaves.resolve.canonical",
+        "multiscale.structures.overlap.persisted"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F10",
+      "new_operations": 4,
+      "operation_ids": [
+        "cloud.persisted.project.typed",
+        "cloud.profiles.compare.multidomain",
+        "cloud.dimension.distance.strict",
+        "cloud.outlier.explain.fields"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F11",
+      "new_operations": 4,
+      "operation_ids": [
+        "timeline.entity.state.reconstruct",
+        "timeline.concept.version.path",
+        "timeline.parallel.events.compare",
+        "timeline.chronology.gaps.identify"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F12",
+      "new_operations": 4,
+      "operation_ids": [
+        "space.relations.path.reconstruct",
+        "space.containment.resolve.hierarchy",
+        "space.trajectory.resume.persisted",
+        "space.reference.compatibility.assess"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F13",
+      "new_operations": 4,
+      "operation_ids": [
+        "method.preconditions.resolve.graph",
+        "method.transfer.compare.contexts",
+        "method.contracts.compatibility.check",
+        "method.experience.retrieve.applications"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F14",
+      "new_operations": 4,
+      "operation_ids": [
+        "path.exploration.stage.persisted",
+        "path.exploration.resume.persisted",
+        "path.open.dependencies.resolve.graph",
+        "path.knowledge.accessible.resolve"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F15",
+      "new_operations": 6,
+      "operation_ids": [
+        "science.symbolic.system.solve.bounded",
+        "science.expression.evaluate.typed",
+        "science.model.conditions.assess.persisted",
+        "science.measurement.series.align.context",
+        "science.calculations.compare.provenance",
+        "science.residuals.qualify.limits"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F16",
+      "new_operations": 5,
+      "operation_ids": [
+        "knowledge.relation.gaps.identify.forms",
+        "knowledge.relation.gap.plan.sources",
+        "relation.candidate.reintegrate.reviewed",
+        "knowledge.source.corroboration.resolve.lineage",
+        "revision.dependencies.reconstruct.impact"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F17",
+      "new_operations": 5,
+      "operation_ids": [
+        "knowledge.canonical.subgraph.rebuild.paged",
+        "knowledge.condensation.reconstruct.references",
+        "knowledge.provenance.trace.transitive",
+        "knowledge.losses.propagate.transforms",
+        "knowledge.chain.reactivate.persisted"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    },
+    {
+      "id": "F18",
+      "new_operations": 9,
+      "operation_ids": [
+        "knowledge.forms.explore.composed",
+        "composite.world.to.method",
+        "composite.concept.to.paths",
+        "composite.method.to.world",
+        "composite.path.to.knowledge",
+        "composite.document.lifecycle",
+        "composite.domain.unknown.exercise.deep",
+        "interface.contract.compatibility.typed",
+        "interface.result.export.typed"
+      ],
+      "status": "IMPLEMENTED; targeted execution varies by operation"
+    }
+  ],
+  "universal_coverage_claimed": false,
+  "version": "V0.39"
+}

@@ -1,0 +1,19 @@
+{
+  "preexisting_densify": {
+    "nodes_evaluated": 600,
+    "preexisting_relations_created": 1800,
+    "cross_domain_links": 600,
+    "predicate_diversity": 3,
+    "isolated_before": 0,
+    "isolated_after": 0,
+    "avg_relations_per_node": 11.12
+  },
+  "density_metrics": {
+    "distinct_intellectual_linked": 400,
+    "avg_relations_per_node": 13.018,
+    "isolated_before": 0,
+    "isolated_after": 0,
+    "predicate_diversity": 21,
+    "technical_traces_excluded": true
+  }
+}

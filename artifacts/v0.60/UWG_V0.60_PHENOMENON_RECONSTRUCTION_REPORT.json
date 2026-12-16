@@ -1,0 +1,92 @@
+{
+  "version": "0.60",
+  "phenomenon_crystals": [
+    {
+      "phenomenon_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "crystal_id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+      "g1_g2_g3": {},
+      "missing_components": [
+        "constituents",
+        "states",
+        "variables",
+        "interactions",
+        "laws",
+        "observations"
+      ],
+      "mechanisms_explicated": 0,
+      "brody_reconstructed": false
+    },
+    {
+      "phenomenon_id": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+      "crystal_id": "4f3bfd63-4196-5f4c-9c33-27aefe825510",
+      "g1_g2_g3": {
+        "limits": [
+          "Biological substrate != deterministic silicon"
+        ]
+      },
+      "missing_components": [
+        "constituents",
+        "states",
+        "variables",
+        "interactions",
+        "laws",
+        "observations"
+      ],
+      "mechanisms_explicated": 3,
+      "brody_reconstructed": false
+    },
+    {
+      "phenomenon_id": "abf9961b-c0ba-5ffe-9f01-46d1bb4e0d42",
+      "crystal_id": "9b30614f-08cc-59a3-9bad-9918b5205996",
+      "g1_g2_g3": {
+        "limits": [
+          "Biological plasticity is metabolic and stochastic, not bit-exact RAM"
+        ]
+      },
+      "missing_components": [
+        "constituents",
+        "states",
+        "variables",
+        "interactions",
+        "laws",
+        "observations"
+      ],
+      "mechanisms_explicated": 3,
+      "brody_reconstructed": false
+    },
+    {
+      "phenomenon_id": "300bc512-da63-5fd7-8590-e3b3dc25120e",
+      "crystal_id": "22600093-3c08-53e8-a25d-48f8f25de04f",
+      "g1_g2_g3": {
+        "limits": [
+          "not_equivalent_to_symbolic_proof"
+        ]
+      },
+      "missing_components": [
+        "constituents",
+        "states",
+        "variables",
+        "interactions",
+        "laws",
+        "observations"
+      ],
+      "mechanisms_explicated": 2,
+      "brody_reconstructed": false
+    },
+    {
+      "phenomenon_id": "351764b6-0a82-5087-9ad1-def578d1474c",
+      "crystal_id": "a2b2dc33-ad1f-5de1-a280-733425a66aca",
+      "g1_g2_g3": {},
+      "missing_components": [
+        "constituents",
+        "states",
+        "variables",
+        "interactions",
+        "laws",
+        "observations"
+      ],
+      "mechanisms_explicated": 0,
+      "brody_reconstructed": false
+    }
+  ]
+}

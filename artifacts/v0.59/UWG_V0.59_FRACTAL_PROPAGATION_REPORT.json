@@ -1,0 +1,109 @@
+{
+  "version": "0.59",
+  "fractal_navigate": {
+    "anchor_id": "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+    "direction": "global_to_local",
+    "levels_traversed": [
+      "global_knowledge",
+      "domain",
+      "subdomain",
+      "structure",
+      "phenomenon",
+      "concept",
+      "property",
+      "relation",
+      "component"
+    ],
+    "unlocked_relations": [
+      "2f03b400-d88e-4bea-95de-d59a27ca2f65",
+      "8af2cb4a-08ba-588b-b5df-f87c60f8070e"
+    ],
+    "ordinary_tree_is_fractal": false
+  },
+  "fractal_g2l": {
+    "domain": "physics",
+    "local_concepts": [
+      "001c7b77-4565-50d5-9020-d00bde7e6f2a",
+      "000b5eec-462b-5756-a80c-f70475246f96",
+      "a823f05b-e32e-547c-a1bd-8938f6ff3a0b",
+      "2d92cfb6-fa6d-51be-ae98-80f435728dd0",
+      "e5b4c522-307e-5337-a542-d91707a71658",
+      "4b1d9c9d-22f3-5dc6-803e-25bcac000f7a",
+      "878788f1-f78f-59c7-8d79-3e1f4af4a360",
+      "cc68dd92-2614-5d05-9050-c588e28da457",
+      "751432ff-8d72-500b-98bb-6820ec49c4ba",
+      "2a8afc1f-f59a-570f-b3ac-140511471604",
+      "7d42e9e3-ce99-5cc7-8a9f-c3af098c93da",
+      "5dea002c-3ba8-5829-85c1-22b6ee5d2895",
+      "90a7abf0-418f-57c3-9961-f1049bc8f32c",
+      "5cc7de09-536e-5818-be13-37b383bbba11",
+      "8b581596-c4b7-562a-b341-b1d6fccf2830",
+      "1ac11a30-4196-53d5-8934-062d80555163",
+      "7aae7707-0665-5902-8b80-170ea40960d4",
+      "daa6714c-dbc1-5d22-b57b-4efeb921bd8f",
+      "f70ee0b8-e869-515e-9180-30e6ce60a74b",
+      "b6a062fa-791b-592b-a78b-ba993f46e515",
+      "01186ce7-d145-5176-8050-8899ec9fd7ae",
+      "f0f28ca2-092a-519f-a8be-01ef869bb45d",
+      "39540194-b1cf-58db-9637-9edf58f81fe3",
+      "934c9f69-c6ef-5092-acdd-32580835010f",
+      "58ba6507-dbaa-5d26-9a8d-e9653d97be12",
+      "024d8357-720d-5b39-9f87-a934e9c9a972",
+      "edb6c486-4cc7-5f24-8b6f-355869ca6660",
+      "839a856e-fbaf-5405-875b-3251c422bfe3",
+      "b719b37e-b35f-53bc-b424-9bc8273091ca",
+      "6ec4e6f5-3f67-5087-917f-dba92ec0ac60"
+    ],
+    "local_properties": [],
+    "levels": [
+      "domain",
+      "concept",
+      "property"
+    ]
+  },
+  "fractal_l2g": {
+    "invariants_found": [],
+    "domains_reached": [
+      "astronomy",
+      "biodiversity and palaeontology",
+      "biology",
+      "biology_and_chemistry",
+      "biology_and_earth_sciences",
+      "chemical kinetics and mathematical modelling",
+      "chemistry_and_thermochemistry",
+      "computer_science",
+      "earth_science",
+      "ecology",
+      "evolutionary biology",
+      "hydrology",
+      "mathematics",
+      "metrology",
+      "physics",
+      "world_history"
+    ],
+    "ordinary_tree_is_fractal": false
+  },
+  "fractal_branches": {
+    "branches_checked": 34,
+    "connections_found": 1
+  },
+  "propagation_trigger": {
+    "item_id": "4edcd9c4-0287-532f-b524-ea3255c91e9d",
+    "opened_channels": [
+      "concept_deepen",
+      "relation_expand",
+      "path_open",
+      "method_apply",
+      "repr_connect"
+    ],
+    "reactivation_targets": [
+      "026a0a78-9b1d-5070-9b2c-1c6b9ae153c9",
+      "026a678c-d5ae-5943-b73c-0c9885a6ea19",
+      "c52ff151-dc69-543f-a257-2a9d1845c5d4",
+      "b5939360-ab8f-5815-b2e1-03f5a093f7fa",
+      "invariants",
+      "residuals"
+    ],
+    "trace_loop_blocked": true
+  }
+}

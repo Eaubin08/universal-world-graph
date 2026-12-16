@@ -1,0 +1,56 @@
+{
+  "executable_chain": {
+    "chain_id": "d98df311-594c-58fb-970c-c70c39f12101",
+    "step_count": 3,
+    "persisted": true,
+    "prerequisites_verified": true,
+    "missing_prerequisites": [],
+    "blocked": false
+  },
+  "conceptual_chain": {
+    "chain_id": "72abb040-191c-5bf7-acea-05822954ce5e",
+    "linked_concepts": 5,
+    "relations_created": 4,
+    "historical_fragments_preserved": true,
+    "persisted": true
+  },
+  "mechanism_chain": {
+    "executed": true,
+    "chain_id": "38ef68f0-ab53-5221-a32c-f844a6e10cc7",
+    "composed_count": 2,
+    "shared_variables": [
+      "Re"
+    ],
+    "causality_from_correlation_rejected": true
+  },
+  "higher_order_chain": {
+    "meta_chain_id": "25206583-ff2b-5b21-ac6c-b3af9502245f",
+    "persisted": true,
+    "reciprocity_is_symmetry": false,
+    "transitivity_assumed": false
+  },
+  "path_chain": {
+    "composed_path_id": "d8855864-f6ac-5840-a715-6db7cb3e8897",
+    "source_paths": [
+      "d98df311-594c-58fb-970c-c70c39f12101",
+      "38ef68f0-ab53-5221-a32c-f844a6e10cc7"
+    ],
+    "step_count": 2,
+    "branches_preserved": true,
+    "persisted": true
+  },
+  "prerequisite_gate_blocked_sample": {
+    "ready": false,
+    "blocked": true,
+    "missing_vars": [
+      "f",
+      "D",
+      "U",
+      "rho"
+    ],
+    "unit_mismatches": [
+      "D"
+    ],
+    "invented_variables": false
+  }
+}

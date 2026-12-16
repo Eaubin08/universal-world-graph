@@ -1,0 +1,120 @@
+{
+  "version": "0.92",
+  "timestamp": "2026-12-14T13:50:23.226468+00:00",
+  "contracts_executed": [
+    "patrimony.historical_deepen_activate_v092.exec_v092",
+    "interoperability.cross_family_pipeline_v092.exec_v092",
+    "knowledge.explanatory_synthesis_g123_v092.exec_v092",
+    "governance.v092_epistemic_revision.exec_v092"
+  ],
+  "receipts": {
+    "act": {
+      "status": "OK",
+      "scanned_objects": 187161,
+      "classified_intellectual_objects": 19110,
+      "excluded_synthetic_test_rows": 68,
+      "newly_activated_v092": 5000,
+      "existing_objects_deepened": 300,
+      "used_as_premises": 12,
+      "cumulative_distinct_activated": 19142,
+      "edges_persisted": 5300
+    },
+    "pipe": {
+      "status": "OK",
+      "total_registered_contracts": 3065,
+      "pre_v075_capabilities": 2796,
+      "functional_families_covered": 191,
+      "distinct_capabilities_executed": 4,
+      "executed_operators": [
+        "exploration.transversal",
+        "science.novel_compositions_v089.exec_v089",
+        "science.interdisciplinary_v090.exec_v090",
+        "science.bio_history_interdisciplinary_v091.exec_v091"
+      ],
+      "pipeline_outputs": {
+        "exploration.transversal": {
+          "status": "contextual_candidate_comparisons",
+          "keys": [
+            "candidate_count",
+            "comparisons",
+            "limitations",
+            "refused_count",
+            "status",
+            "truncated"
+          ]
+        },
+        "science.novel_compositions_v089.exec_v089": {
+          "status": "OK",
+          "keys": [
+            "derived_1au_solar_constant_w_m2",
+            "derived_planetary_t_eq_k",
+            "empirical_validation_claimed",
+            "hill_fractional_saturation",
+            "historical_reproductions_only",
+            "novel_compositions_count"
+          ]
+        },
+        "science.interdisciplinary_v090.exec_v090": {
+          "status": "OK",
+          "keys": [
+            "biological_nodes_observed",
+            "empirical_validation_claimed",
+            "kolmogorov_microscale_m",
+            "navier_stokes_reynolds_number",
+            "open_problem_proof_claimed",
+            "riemann_mean_zero_spacing_at_t100"
+          ]
+        },
+        "science.bio_history_interdisciplinary_v091.exec_v091": {
+          "status": "OK",
+          "keys": [
+            "biological_nodes_observed",
+            "empirical_validation_claimed",
+            "equilibrium_constant_k_eq",
+            "gibbs_delta_g_j_mol",
+            "open_problem_proof_claimed",
+            "second_runtime_built"
+          ]
+        }
+      },
+      "carnot_efficiency": 0.625,
+      "open_problem_proof_claimed": false,
+      "empirical_validation_claimed": false,
+      "brody_selector_rebuilt": false
+    },
+    "syn": {
+      "status": "OK",
+      "reused_prior_premises": 12,
+      "new_v092_derived_nodes_created": 7,
+      "explanatory_synthesis_edges_created": 14,
+      "components_15_active": 15,
+      "representations_15_active": 15,
+      "dimensions_15_active": 15,
+      "founder_methods_active": 15,
+      "invented_coordinates_or_weights": false,
+      "founder_methods_redefined": false,
+      "brody_world_physics_rebuilt": false
+    },
+    "gov": {
+      "status": "OK",
+      "version": "0.92",
+      "canonical_nodes": 208281,
+      "canonical_relations": 196624,
+      "sqlite_integrity_check": "ok",
+      "synthetic_nodes_qualified": 298,
+      "synthetic_dependent_edges_qualified": 138,
+      "quarantine_second_memory_created": false,
+      "arbitrary_deletion_performed": false,
+      "canonical_runtime": "UNIFIED",
+      "legacy_production_path": "FORBIDDEN",
+      "test_database_isolation": "MANDATORY",
+      "kx108_authority_preserved": true,
+      "freeze": "HOLD",
+      "release": "HOLD",
+      "fixed_contract_quota": "NONE",
+      "fixed_enrichment_quota": "NONE",
+      "fixed_derived_node_quota": "NONE",
+      "disk_free_gb": 108.184
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "OK",
+  "analyzed_relations": 500,
+  "higher_order_relations_built": 1,
+  "reciprocity_equals_symmetry": false,
+  "universal_transitivity_assumed": false,
+  "samples": [
+    {
+      "meta_relation_id": "47fd62d6-f0a4-5ae8-89f2-464342c30d6c",
+      "base_predicate": "INTELLECTUAL_DOMAIN_BRIDGE",
+      "edge_a": "c6f98fef-54be-5e0a-9715-9ca140ae493c",
+      "edge_b": "5d34e7bb-e704-5687-8bdd-0bab9a7b1c57",
+      "reciprocity_equals_symmetry": false,
+      "declared_symmetric": false,
+      "universal_transitivity_assumed": false,
+      "conditional_transitivity": false,
+      "composition_rule": "conditional_predicate_alignment"
+    }
+  ]
+}

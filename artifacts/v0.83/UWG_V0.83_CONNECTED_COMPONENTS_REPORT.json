@@ -1,0 +1,33 @@
+{
+  "status": "OK",
+  "projected_nodes": 666,
+  "projected_edges": 710,
+  "connected_components_count": 4,
+  "largest_component_size": 659,
+  "articulation_points_count": 12,
+  "bridge_edges_count": 610,
+  "cycle_basis_count": 48,
+  "justified_cross_component_bridges_created": 18,
+  "unconfirmed_candidates_rejected": 400,
+  "artificial_connectivity_maximization": false,
+  "complete_chain_example": {
+    "mathematical_projection": "666_nodes_710_edges",
+    "revealed_structure": "disconnected_components_0_and_3",
+    "knowledge_a": {
+      "id": "8dcebd2d-ff5c-5dd6-8373-2ee725824f62",
+      "label": "Solids",
+      "domain": "mathematics"
+    },
+    "knowledge_b": {
+      "id": "a8194808-8f13-472c-8db9-0028155a242f",
+      "label": "reverse exploration of symmetry transformation invariance automorphism mathematics",
+      "domain": "mathematics"
+    },
+    "candidate_relation": "CROSS_COMPONENT_KNOWLEDGE_BRIDGE",
+    "intellectual_qualification": "justified_intellectual_complementarity",
+    "shared_tokens": [
+      "mathematics"
+    ],
+    "capitalized_edge_id": "c1e4513c-d23b-5135-82bf-dae452e7507f"
+  }
+}

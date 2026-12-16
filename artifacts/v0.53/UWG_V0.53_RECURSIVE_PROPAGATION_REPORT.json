@@ -1,0 +1,69 @@
+{
+  "version": "0.53",
+  "generated_at": "2026-12-09T12:39:41.830489+00:00",
+  "wave_steps": [
+    {
+      "queue_id": "uwg_v053_prop_queue_0df60fd7-79dc-54bc-bc0b-8fd6454eba50",
+      "swept": 5000,
+      "exploited": 1061,
+      "enriched": 0,
+      "new_relations": 0,
+      "reactivated": 0,
+      "waves_completed": 1
+    },
+    {
+      "queue_id": "uwg_v053_prop_queue_0df60fd7-79dc-54bc-bc0b-8fd6454eba50",
+      "swept": 5000,
+      "exploited": 1078,
+      "enriched": 0,
+      "new_relations": 0,
+      "reactivated": 0,
+      "waves_completed": 2
+    },
+    {
+      "queue_id": "uwg_v053_prop_queue_0df60fd7-79dc-54bc-bc0b-8fd6454eba50",
+      "swept": 5000,
+      "exploited": 1034,
+      "enriched": 2,
+      "new_relations": 0,
+      "reactivated": 0,
+      "waves_completed": 3
+    },
+    {
+      "queue_id": "uwg_v053_prop_queue_0df60fd7-79dc-54bc-bc0b-8fd6454eba50",
+      "swept": 5000,
+      "exploited": 1058,
+      "enriched": 2,
+      "new_relations": 0,
+      "reactivated": 0,
+      "waves_completed": 4
+    },
+    {
+      "queue_id": "uwg_v053_prop_queue_0df60fd7-79dc-54bc-bc0b-8fd6454eba50",
+      "swept": 5000,
+      "exploited": 1017,
+      "enriched": 0,
+      "new_relations": 0,
+      "reactivated": 0,
+      "waves_completed": 5
+    }
+  ],
+  "recursive_propagation": {
+    "waves_run": 1,
+    "relations_propagated": 8,
+    "compositions_found": 1,
+    "paths_unlocked": 1,
+    "reactivated_ids": [
+      "1e706d52-ae88-54c8-9fe5-deaf413688fc",
+      "3d41f557-59ad-5344-b977-3039ef50726a",
+      "3de303eb-61f5-51a2-aa11-29cb6fd616a2",
+      "b0118db0-aa78-5c8a-a10e-98ce9040550f"
+    ],
+    "halted_no_gain": 7
+  },
+  "gain_audit": {
+    "sterile_loops": 0,
+    "reuse_events": 0,
+    "clean": true
+  }
+}

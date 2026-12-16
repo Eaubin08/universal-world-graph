@@ -1,0 +1,103 @@
+{
+  "dag_build": {
+    "network_id": "f94ccfc8-a58e-5c14-94ba-72b5c81326b2",
+    "branch_count": 3,
+    "bifurcations": 2,
+    "convergences": 1,
+    "premises_preserved": true,
+    "convergence_is_confirmation": false,
+    "persisted": true
+  },
+  "dag_exec": {
+    "network_id": "2a240634-4910-5037-8ce7-900a0ea0c529",
+    "executed_branches": 2,
+    "branch_outputs": {
+      "flow_and_power": {
+        "source_id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "transform": "fluid_network_extend",
+        "premises": [
+          "8324c0ce-b6a1-50bd-890f-6577a4376ab7",
+          "efbc6b3e-de31-56fb-923e-f118d1e55144",
+          "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+        ],
+        "executed": true
+      },
+      "inverse_velocity": {
+        "source_id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+        "transform": "flow_rate_to_velocity",
+        "premises": [
+          "0e5e9bdf-e98d-5512-9203-6b569bc9d82a"
+        ],
+        "executed": true
+      }
+    },
+    "converged_summary": {
+      "source_id": "0e5e9bdf-e98d-5512-9203-6b569bc9d82a",
+      "branches": [
+        "flow_and_power",
+        "inverse_velocity"
+      ]
+    },
+    "persisted": true
+  },
+  "concept_mechanism_network": {
+    "network_id": "fcee5cfe-ec87-5d4c-ae6d-537a987fc8f6",
+    "concepts_linked": 4,
+    "mechanisms_composed": 2,
+    "causality_invented": false,
+    "linguistic_promoted": false,
+    "persisted": true
+  },
+  "higher_order_meta": {
+    "meta_id": "89120976-cbf5-56d4-b783-c6f9d0bb1973",
+    "persisted": true,
+    "universal_transitivity_assumed": false,
+    "reciprocity_is_symmetry": false
+  },
+  "fifteen_d": {
+    "transform_id": "5ba868ac-2528-535f-9550-f355ea325cdc",
+    "shifts_executed": 3,
+    "conserved": [
+      "unit_consistency",
+      "upstream_validity_limits"
+    ],
+    "modified": [
+      "view_via_scale_macro",
+      "view_via_method_inverse",
+      "view_via_representation_analytic"
+    ],
+    "lost": [
+      "local_coordinate_detail"
+    ],
+    "unlocked": [
+      "cross_domain_link_scale_macro",
+      "cross_domain_link_method_inverse",
+      "cross_domain_link_representation_analytic"
+    ],
+    "metadata_only_rejected": true
+  },
+  "representation_convergence": {
+    "connected_count": 6,
+    "representations": [
+      "graph",
+      "fractal",
+      "tree34",
+      "chronology",
+      "equation",
+      "model"
+    ],
+    "global_local_bridged": true,
+    "invented_coords_weights": false,
+    "obsidia_reconstructed": false
+  },
+  "four_form_circulation": {
+    "executed_directions": [
+      "world_to_concept",
+      "concept_to_method",
+      "method_to_path",
+      "path_to_world"
+    ],
+    "network_count": 2,
+    "single_order_enforced": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "all_families_remain_open": true,
+  "composed_existing_support_families": [
+    "F05",
+    "F07",
+    "F08",
+    "F13",
+    "F14",
+    "F15",
+    "F18"
+  ],
+  "family_responsibilities": {
+    "F06": [
+      "knowledge.connections.discover_v041"
+    ],
+    "F07": [
+      "phenomenon.reconstruct.multirepresentation_v041"
+    ],
+    "F08": [
+      "representation.circulation.project_v041"
+    ],
+    "F13": [
+      "method.knowledge.circulation_v041"
+    ],
+    "F14": [
+      "knowledge.gap.close.local_v041"
+    ],
+    "F18": [
+      "knowledge.circulation.resolve_v041"
+    ]
+  },
+  "implemented_count": 6,
+  "implemented_this_pass": [
+    "F06",
+    "F07",
+    "F08",
+    "F13",
+    "F14",
+    "F18"
+  ]
+}

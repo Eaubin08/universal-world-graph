@@ -1,0 +1,22 @@
+{
+  "version": "0.59",
+  "historical_exploit": {
+    "batch1": 800,
+    "batch2": 800,
+    "total_distinct": 1600,
+    "next_offset": 1800
+  },
+  "historical_edges_reactivated": {
+    "reactivated_count": 1500,
+    "next_offset": 1700
+  },
+  "conflicts_qualified": {
+    "total_pool": 1532,
+    "qualified_count": 300,
+    "next_offset": 400,
+    "by_category": {
+      "complementarity": 300
+    },
+    "auto_merged": false
+  }
+}

@@ -1,0 +1,1788 @@
+{
+  "version": "V0.36",
+  "candidate_path": "artifacts\\v0.36\\uwg_v036_candidate.sqlite3",
+  "registered_v036": 122,
+  "executed": 122,
+  "failed": 0,
+  "persisted_record_ids": {
+    "concept": "c3affafd-0305-5f56-af2e-9c3fd0a3ef63",
+    "method": "59017364-f70d-5dfe-9fe8-69f0eabc2986",
+    "entity": "abfc4e55-4d64-5928-8552-a9a5533c6840",
+    "geographic_region": "fixture:v032:region-a",
+    "assertion": "ff214524-0f97-56ff-a184-7605ef2d4dea"
+  },
+  "outcomes": [
+    {
+      "capability": "source.schema.infer_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "65cdcac267d5bdf5b9ac7e22e901c62e6a16ca14fe16cad0afd6a20e5b8feb60",
+      "output_keys": [
+        "inference",
+        "sample_count",
+        "schema",
+        "semantic_meaning_inferred"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.schema.fields_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "0e8d632bcdfc38389aceab624d22f18350e3f4f39397c1cb1a9933272c6daf8e",
+      "output_keys": [
+        "fields"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.schema.unmapped_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "8a0c223158a8af7577eb49bdde8d5b123149219918e9ebed351de6f8eb2bca5e",
+      "output_keys": [
+        "interpreted",
+        "unmapped_paths"
+      ],
+      "output_item_count": 9,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.schema.map_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "064d5712fee47f295ebb02565b295dac6954f17849a2801d915479ff77d336c1",
+      "output_keys": [
+        "mapped_fields",
+        "records",
+        "source_mutated",
+        "unmapped_source_fields"
+      ],
+      "output_item_count": 10,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.schema.mapping.validate_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "14397c88c9485b34c16c91acf90e09baf6f3774b0715323c01500f4b5c8936f2",
+      "output_keys": [
+        "collisions",
+        "missing_targets",
+        "source_paths_missing_in_samples",
+        "valid"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.schema.compare_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "9c79a964696e532cccbebfb944d24378d3f27fdabbce91c3b71edb4ff08fa3fc",
+      "output_keys": [
+        "left_only",
+        "right_only",
+        "semantic_equivalence_inferred",
+        "shared",
+        "type_differences"
+      ],
+      "output_item_count": 3,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.version.diff_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "50bc4591fae8343b33380118acff983f28eb574694a0cc85ba61874d2663cf68",
+      "output_keys": [
+        "added",
+        "changed",
+        "identity_field",
+        "removed"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.incremental.plan_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "205ba60a1e05808fc3d09582a87119f1ceb901ee5ae659346680b4d8590db70d",
+      "output_keys": [
+        "changed_ids",
+        "fetch_required_ids",
+        "network_request_performed",
+        "removed_ids",
+        "unchanged_ids"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.acquisition.resume_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "f07ba9dae738073437fa371c0086a5e12754a36d4d0c75658e726c46e93d0487",
+      "output_keys": [
+        "cursor",
+        "fetch_performed",
+        "job_id",
+        "resume_candidate",
+        "status"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "source.reference.resolve_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "f3b8bdeed23ec1de52cefb89d34f80680aea1ae623541ed826d2f23db81cf854",
+      "output_keys": [
+        "references"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.schema.extend_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "c7ad3de1a9d5812dc0fc9d107f5dc34cd6e0218d2301c2caddad348aa8468557",
+      "output_keys": [
+        "base_mutated",
+        "extended_schema"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.properties.validate_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "399bbf9e468d91be6233459fc1ca7137366b05c76d9d5785278ff57b815ef29d",
+      "output_keys": [
+        "checks",
+        "valid"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.relations.validate_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "83a56918ae0e6662f651c3185b20eb9f4f7acb1bd49d0db7a729c52fcaf5ad06",
+      "output_keys": [
+        "checks",
+        "valid"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.constraints.validate_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "d0b696367c2444a54ee1f5bb7065bfe09fa908081a77877f59b4fbdc57e62172",
+      "output_keys": [
+        "all_satisfied",
+        "checks"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.compatibility.assess_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "f6f0821368ffdc0e7692f73ab5a8c19f65f37ca891735da1f67535b5d9a32b3b",
+      "output_keys": [
+        "compatible_fields",
+        "field_type_conflicts",
+        "shared_fields",
+        "shared_relations",
+        "transfer_proven"
+      ],
+      "output_item_count": 3,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.requirements.diff_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "fe79b8b35d4b9a467f0190de162c8dfb875ea785ed358ebbb858ce3a9325f7ea",
+      "output_keys": [
+        "missing",
+        "requirements"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.record.reinterpret_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "9397ff77a0b8fa7f543ff2b4079f8d1359a070963fe33418394b8cc58abeb2dc",
+      "output_keys": [
+        "domain",
+        "epistemic_status",
+        "reinterpretation",
+        "source_id",
+        "source_overwritten",
+        "unmapped_fields"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "domain.version.compare_v036",
+      "family": "F01/F02",
+      "status": "EXECUTED",
+      "output_sha256": "cc61e649a6fc7ede8a97529baa417e48e1939cb535f42b78c788273819991d0b",
+      "output_keys": [
+        "added_properties",
+        "changed_properties",
+        "migration_executed",
+        "removed_properties",
+        "versions"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "document.outline.extract_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "1bbb29e7ecd0faaee64f27bb7a460a07bc309ee2b74b0879e879ba507e333a92",
+      "output_keys": [
+        "hierarchy",
+        "sections",
+        "text_retained"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "document.sections.link_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "b4a2052a7baa1d742820603930187ce776a0650cb0091a8b91e58787628ce3ea",
+      "output_keys": [
+        "causal_relation_inferred",
+        "links"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "document.references.extract_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "ca8916fa1db5ed3a15fc61153088653602c7eab9507fa67fe3e7a2227de3d6a7",
+      "output_keys": [
+        "references",
+        "verification_performed"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "document.segment.hierarchy_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "3324ca3464e74e2b55cadf8a3eee4615c6d94871b2ba65233f49f94bb68216e4",
+      "output_keys": [
+        "segments",
+        "source_offsets_preserved"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.decompose.persisted_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "911fea6a31b45a137d82a8eb95f6fa2422373d20f4090bc5c95bc341927f55dd",
+      "output_keys": [
+        "constituents",
+        "edge_page_truncated",
+        "interactions",
+        "properties",
+        "record",
+        "source"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.definition.reconstruct_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "6f6a528f93326877e8a1ca73d1aff612df08ed165e4b64240ffc04c9179ff8c2",
+      "output_keys": [
+        "concept_id",
+        "conditions",
+        "definition_complete",
+        "definitions",
+        "evidence_ids",
+        "label",
+        "missing_aspects",
+        "properties"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.properties.required.check_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "08fa409ac3ef095e4c2508e54609228da848809e2e09e03ae3ac62d603742155",
+      "output_keys": [
+        "complete",
+        "missing",
+        "present"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.properties.characteristic.compare_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "f09f37b1e6bae16bcdeac63acde8692f714456c9f98a38e4c17dfc75ce9eccf5",
+      "output_keys": [
+        "identity_inferred",
+        "left_only",
+        "right_only",
+        "shared"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.contextualize_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "69623638aab04d7c091b8537cfdffb21225a975bac532e517192adc8239611bc",
+      "output_keys": [
+        "concept_id",
+        "contexts",
+        "truncated"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.definitions.compare_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "701659f1580daccfb2a1b9d5f2c4c2132ad20cc1f3599aff83b1b034e6ced19c",
+      "output_keys": [
+        "comparison_is_lexical",
+        "definitions_equivalent",
+        "left_only",
+        "right_only",
+        "shared_terms"
+      ],
+      "output_item_count": 3,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.dependencies.graph_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "3f31836f1fa20d4de99798a5ea9d32476cec7aea4cf7e6ef7516dbaa174b02b3",
+      "output_keys": [
+        "edges",
+        "nodes",
+        "truncated"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.generalization.candidates_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "2d54d24496958edf88b00efec37452e94aeb75c5d4250c09813736163fb8607b",
+      "output_keys": [
+        "candidate_only",
+        "candidates",
+        "concept_id",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.specialization.candidates_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "2d54d24496958edf88b00efec37452e94aeb75c5d4250c09813736163fb8607b",
+      "output_keys": [
+        "candidate_only",
+        "candidates",
+        "concept_id",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.functions.reconstruct_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "0448b903ce3c0f443ea36a7620bd0e139e76559c894cdf52374dc45ec68db0e9",
+      "output_keys": [
+        "concept_id",
+        "functions",
+        "source",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.mechanism.reconstruct_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "01ef7773fe5c5faead2d2617bb7e1b2ccb1e7f479b37ecbd9ea777047251f3ce",
+      "output_keys": [
+        "concept_id",
+        "conditions",
+        "constituents",
+        "interactions",
+        "mechanism_candidate",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "concept.exceptions.reconstruct_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "df6f5a337b5f12530f53bb27c9c9fa87f694673faa2467a3ef7b89de9a0d2b05",
+      "output_keys": [
+        "concept_id",
+        "exceptions",
+        "limitations",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "knowledge.inverse.search_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "df8dde9bb82dfa3eb705af6361da4e44019e948e46b03b5b6f0e57e78fdace06",
+      "output_keys": [
+        "matches",
+        "retrieved_from",
+        "truncated"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "knowledge.subgraph.build_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "d717587770581fcd336a9f0ccd2f553d17e96590c5f64f0bd4a6d61128ca1d7f",
+      "output_keys": [
+        "depth",
+        "nodes",
+        "relations",
+        "truncated"
+      ],
+      "output_item_count": 212,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "summary.conceptual.compose_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "e1a1aee05518116a0d2618260adcfc93a012f4bc3b804227789798217f1895ec",
+      "output_keys": [
+        "is_passage_concatenation",
+        "missing_fields",
+        "source_id",
+        "source_relation_count",
+        "summary",
+        "truncated"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "summary.methodological.compose_v036",
+      "family": "F03/F05",
+      "status": "EXECUTED",
+      "output_sha256": "ed7ef74a1149fd033fff47a52c77cd99406927a17c8517a8038253942da43b12",
+      "output_keys": [
+        "is_passage_concatenation",
+        "missing_fields",
+        "source_id",
+        "source_relation_count",
+        "summary",
+        "truncated"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "graph.edges.page_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "39b893ac4a08175943ade5ea4df64412e29dea02c761c47b982a8b9e33d73c39",
+      "output_keys": [
+        "filter_applied",
+        "has_more",
+        "items",
+        "next_cursor",
+        "page_size"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "graph.edges.count_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "7d96412c03f7c9330f7a627eaf6d5fc862a34dfdee8b4ec1413222695779373c",
+      "output_keys": [
+        "count",
+        "exact_for_filters"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "graph.neighbors.page_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "39b893ac4a08175943ade5ea4df64412e29dea02c761c47b982a8b9e33d73c39",
+      "output_keys": [
+        "filter_applied",
+        "has_more",
+        "items",
+        "next_cursor",
+        "page_size"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "graph.node.degree_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "a0ba89d9c61947f31a794d32595c4db6bdf687b4b026cc0b5eb72c2b82389f7c",
+      "output_keys": [
+        "in_degree",
+        "incident_edge_count",
+        "node_id",
+        "out_degree"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.indexed.search_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "577f170287e7984f7917ee34252ad876e49f9c290c8735e66630fa22873577c0",
+      "output_keys": [
+        "absence_proven",
+        "complete",
+        "edge_page_truncated",
+        "expanded_nodes",
+        "found",
+        "network_access_performed",
+        "paths",
+        "pending_frontier",
+        "search_status"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.indexed.alternatives_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "bd6eb4254973feb600f038d7f3569d7d2995e51ec8b97faf9a5c8bc21417babb",
+      "output_keys": [
+        "absence_proven",
+        "complete",
+        "edge_page_truncated",
+        "expanded_nodes",
+        "found",
+        "network_access_performed",
+        "paths",
+        "pending_frontier",
+        "search_status"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.indexed.inverse_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "02d4bca2ff85bbc7f755882f6a4a0ff1b004eb2c6b96152e1bb2401a125dd548",
+      "output_keys": [
+        "absence_proven",
+        "complete",
+        "edge_page_truncated",
+        "expanded_nodes",
+        "found",
+        "network_access_performed",
+        "paths",
+        "pending_frontier",
+        "search_status"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.indexed.multidomain_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "bd6eb4254973feb600f038d7f3569d7d2995e51ec8b97faf9a5c8bc21417babb",
+      "output_keys": [
+        "absence_proven",
+        "complete",
+        "edge_page_truncated",
+        "expanded_nodes",
+        "found",
+        "network_access_performed",
+        "paths",
+        "pending_frontier",
+        "search_status"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.search.resume_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "1c2a12702eed66c7329223ac7eb889e09603487158ed6b6129a8707797d47fec",
+      "output_keys": [
+        "complete",
+        "paths",
+        "previous_path_state_preserved",
+        "resumed_frontier_count",
+        "start_id"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.search.compare_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "57e139e0592522d92cac6b09b3a2d12cf5cba3fad3a85ac1202cd7ee0e2f1058",
+      "output_keys": [
+        "best_path_inferred",
+        "comparisons"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.relation.compose_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "3324e4d79cdd10457a261d3b265d350df4dce4519ff8cc419081488af6497471",
+      "output_keys": [
+        "composed_fact_asserted",
+        "connected",
+        "missing_relation_ids",
+        "relation_ids",
+        "relations"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.relation.compatibility_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "2238078256ff8543305af90ad80324a6a6868ed4c08245f7ef631898e7f3f894",
+      "output_keys": [
+        "all_connected",
+        "all_rules_declared",
+        "pairs",
+        "transitivity_inferred"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.frontier.inspect_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "ab14433e9dea035dad7ad3626438a42805bd7fb1afac549dc134f9a548706732",
+      "output_keys": [
+        "edges",
+        "frontier_count",
+        "has_more",
+        "node_id"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.dependencies.inspect_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "78f33e4b71135faf53be5f7bed46d2b2724a6917794ae4c5efea2a32af0df0bb",
+      "output_keys": [
+        "requirements"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.representations.navigate_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "94819a01ef0a2e0da7c4e828650c22245324cc8caef6ff6a1e6a61af8e6ac515",
+      "output_keys": [
+        "absence_proven",
+        "complete",
+        "edge_page_truncated",
+        "expanded_nodes",
+        "found",
+        "paths",
+        "pending_frontier",
+        "representation_path_only",
+        "search_status"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.provenance.trace_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "c51aa006efacf6e50cfeb4d39fd9f88016747c5397cb630e10bec45bb511f8db",
+      "output_keys": [
+        "sources_verified",
+        "traces"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.reachability.classify_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "f0153013c2071c426590579e14a141e3268385ab9751ba27c0e8c0b13cc1cbeb",
+      "output_keys": [
+        "absence_proven",
+        "status"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "path.exploration.qualify_v036",
+      "family": "F06/F14",
+      "status": "EXECUTED",
+      "output_sha256": "3e9fc7faed6d55600dcf76d33538e2ec95e9d108716f789580acc06d1a4bd228",
+      "output_keys": [
+        "authorization_inferred",
+        "complete",
+        "edge_count",
+        "limits",
+        "restricted_or_permission_required"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "phenomenon.decompose.persisted_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "f328a48ba70c15d4d6d64b3b3d6f10c9af13db68d3b0712fffec40952d4babbe",
+      "output_keys": [
+        "components",
+        "interactions",
+        "phenomenon",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "phenomenon.interactions.reconstruct_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "bbe30e1d2cc6bf81f0102c551f18bb3df17e5ee2f0dde0801e81023e7095e67e",
+      "output_keys": [
+        "interactions",
+        "phenomenon_id",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "phenomenon.conditions.reconstruct_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "09e823aaaa368a2a42da8ba63b96105f2ed3bd86e345a48664b6c6690f8e56f8",
+      "output_keys": [
+        "conditions",
+        "phenomenon_id",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "state.from.observations_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "6a443fefaf60d3c9379179412813322b9b042efaf7c73837b60d711d0b0dc5e4",
+      "output_keys": [
+        "property_evidence",
+        "state",
+        "state_status",
+        "unknown_properties"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "state.compare_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "beab369101c4b45ab8882a465bc1963829df10c5f0e09ac12f9ebb27ce7944f7",
+      "output_keys": [
+        "changed_fields",
+        "left_only",
+        "right_only",
+        "shared_fields",
+        "unknown_fields"
+      ],
+      "output_item_count": 7,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "state.changes.identify_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "9782a8516892a43a3a1a8e0aa5d14bab7c0b5e38014848f7e217f10c96016893",
+      "output_keys": [
+        "causality_inferred",
+        "changes",
+        "ordered_by"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "state.properties.evolve_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "3dfaa76d47c6c2a2c18f999138d95020fe7401c7636404d44e652060f2465d0c",
+      "output_keys": [
+        "entity_id",
+        "property_history",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.fields.project_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "c3493ce3c6b829d593255dd9a62937ae9efc9094ac708cf792b09c0f7e6b821b",
+      "output_keys": [
+        "fields",
+        "losses",
+        "records",
+        "source_mutated"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.records.aggregate_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "f4fa3d685781aaac562ac62ac69bd358e635fd20131f11b90b91c5780b51ce6f",
+      "output_keys": [
+        "aggregation_is_scientific_validation",
+        "groups"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.representations.compare_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "a6832d7fe6c226e761201db89fa99cbbfb5ffd6ab4e6f921743467e85423b69c",
+      "output_keys": [
+        "comparison_complete",
+        "differences",
+        "same_reference",
+        "shared_equal_fields"
+      ],
+      "output_item_count": 10,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.invariants.identify_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "3981016edec5b3d170870a26f166551074c65682d83666e9ed28c2e0d093c9d6",
+      "output_keys": [
+        "invariant_candidates",
+        "invariants_domain_validated",
+        "representation_count"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.losses.report_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "45de8895a02ee5628fb560b2655d1ae572eb23ae17e34f5bf2868bd8719de7bf",
+      "output_keys": [
+        "added_fields",
+        "changed_fields",
+        "omitted_fields",
+        "reconstruction_from_after_complete"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.compose.execute_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "093b6aaa69ec0a1741beea07d1f1a57e01fc52056b5a1a28b459c8a47ab24f70",
+      "output_keys": [
+        "result",
+        "source_overwritten",
+        "status",
+        "trace"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.scale.change_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "5b32d170fc1d3d31c3988a05a51bf1980fb1e08c00f33fc1e46a78a852a079ed",
+      "output_keys": [
+        "factor",
+        "fields",
+        "losses",
+        "records",
+        "unit_scale_declared",
+        "units"
+      ],
+      "output_item_count": 5,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.reference.change_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "eb141c2928dc8338e15de1bd3f43f1e58d7e1712399d1a5fed4ed3cb87acd446",
+      "output_keys": [
+        "invertibility_established",
+        "matrix",
+        "records"
+      ],
+      "output_item_count": 3,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "transform.reconstruct.available_v036",
+      "family": "F07/F08",
+      "status": "EXECUTED",
+      "output_sha256": "81e468c5ee621cc30c7bd08c0257278c3d0ca748530f5f6839f4213c960d8e19",
+      "output_keys": [
+        "available_fields",
+        "record",
+        "snapshot_fallback_used",
+        "unavailable_fields"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "representation.correspondence.compare_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "d89f8e5d2e5a5bbfc2afcb93a05a1b7da9935ecf0c39dc61554e5b1eae861bae",
+      "output_keys": [
+        "correspondence_basis",
+        "identity_inferred",
+        "shared_entity_ids",
+        "shared_explicit_fields",
+        "shared_source_ids"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "observation.match.sequence_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "ec193e28a72e8eb9ef973e7681616f9b753509ca07dd420e3546e61eb8fe8f8f",
+      "output_keys": [
+        "matches",
+        "tracking_inferred",
+        "unmatched_left_ids"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "motion.trajectory.derive_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "16f1afe05fc1b9da681343fd4f9ef43186e1e1867a3970bba90f36f1a532bb64",
+      "output_keys": [
+        "compatible_frame_and_units",
+        "observed_motion_only",
+        "reference_system",
+        "segments",
+        "unit"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.parents.navigate_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "89de35fcdaa1d37db0c7be4f8e3f68ace4d3246c849856bf145d4ceed0b63851",
+      "output_keys": [
+        "node_id",
+        "parents",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.children.navigate_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "a3afdb23f1e45e19f16b0c1061a4d0da3338775197c62f13711234c58a0da33a",
+      "output_keys": [
+        "children",
+        "node_id",
+        "truncated"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.expand.local_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "b8c1cf7bf972b95b08429a4594258d514260ed322f8068995bc96fc8d8e4e750",
+      "output_keys": [
+        "node_id",
+        "one_level_members",
+        "relations",
+        "truncated"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.reduce.local_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "258203eaac2641448890216154c91e913deceb4c186e80f4c90fdc9dcab8a709",
+      "output_keys": [
+        "all_ancestors_searched",
+        "common_persisted_parents",
+        "node_ids"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.compare.levels_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "c506746149a08b76ce06914b169789b440427339ea5533b4e91bec8947a10271",
+      "output_keys": [
+        "left_only",
+        "levels",
+        "right_only",
+        "shared_members"
+      ],
+      "output_item_count": 5,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "multiscale.invariants.compare_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "afa767e1cf3c26fe597650a8e64b818bc37541995ed56c2a96b25766b32d4968",
+      "output_keys": [
+        "changed_fields",
+        "fractal_law_inferred",
+        "preserved_fields"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "cloud.project.dimensions_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "718418bf1bc2b6c368f84fc7be0d2dde2db742e3e5305af0f8f7ed24bb090a86",
+      "output_keys": [
+        "dimensions",
+        "points"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "cloud.compare.projections_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "0537e83638f9e11fc07d4cb68d4062c13bd522d5a5f69646975965a8ef6a54c1",
+      "output_keys": [
+        "comparison_performed",
+        "compatible",
+        "reason",
+        "shared_dimensions"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "cloud.neighbors.search_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "eb3e4191be63fb48eb635efe9157f86b842d718ba0f43d48c67ba22446cc8e37",
+      "output_keys": [
+        "distance_validity",
+        "metric",
+        "neighbors"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "cloud.memberships.resolve_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "e910fca9508be44179a8da975285f2756d63cefce2edae64832ac1b3fe218263",
+      "output_keys": [
+        "items",
+        "weights_invented"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "tree34.membership.query_v036",
+      "family": "F04/F09/F10",
+      "status": "EXECUTED",
+      "output_sha256": "e4f0163bae68225a16570b5d8ddfa1c75650a579dd6d0ce9319ffc693d29603b",
+      "output_keys": [
+        "items",
+        "tree_registry_authority",
+        "unasserted_memberships_created"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.events.page_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "403ec0faae456d655f5b8a9823af3b4eff12e5cd6412c16180825fa0757a24ba",
+      "output_keys": [
+        "events",
+        "has_more",
+        "next_cursor"
+      ],
+      "output_item_count": 20,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.entity.evolution_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "36ef2de666743b0e19abde07e20630e4513bbc27f75fb43b1f2aca476ede499f",
+      "output_keys": [
+        "causality_inferred",
+        "entity_id",
+        "history"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.properties.evolution_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "36ef2de666743b0e19abde07e20630e4513bbc27f75fb43b1f2aca476ede499f",
+      "output_keys": [
+        "causality_inferred",
+        "entity_id",
+        "history"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.intervals.compare_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "87b4632746e821cbe6ecdbe9cefedee2cb8a985259ffe623f6b889626b51a129",
+      "output_keys": [
+        "causality",
+        "relation",
+        "shared_scale",
+        "uncertainty"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.parallel.compare_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "a274229c317bb119cf4803862a541dd108c598b046f01db00c0d2183eb9ec4e3",
+      "output_keys": [
+        "causality_inferred",
+        "overlaps"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "timeline.territory.events_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "2b950b4c55767ac9eae976deadad8725270b629dc4555d6a603faa5c36fb981c",
+      "output_keys": [
+        "events",
+        "territory_geometry_inferred",
+        "territory_id"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "space.coordinates.validate_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "bc3cf9e07d91680a8275984c09b7b6fb980313dc0e0ea88becd56589b681c036",
+      "output_keys": [
+        "coordinate_count",
+        "coordinate_meaning_inferred",
+        "reference_system",
+        "reference_system_declared",
+        "unit",
+        "valid"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "space.regions.relate_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "672f3b71b8115d815272d338b0df7916d219d3bbd1bd5d2af9a8ee419cd376d3",
+      "output_keys": [
+        "left_contains_right",
+        "overlap",
+        "reference_system",
+        "status"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "space.trajectory.compare_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "a2eadbd3963687a3cc92274a5f05dcd52e5a9f7c2f608846768b6a726bb19f49",
+      "output_keys": [
+        "causality_inferred",
+        "compatible",
+        "left_points",
+        "pointwise_comparison_performed",
+        "right_points",
+        "shared_frame"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "spacetime.correlate_v036",
+      "family": "F11/F12",
+      "status": "EXECUTED",
+      "output_sha256": "4bdddae6ac1712158ecc59bec37c36668b3d27d1ffb8a3579ca6b90c56a4abc8",
+      "output_keys": [
+        "causal_relation_inferred",
+        "matches"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "method.problem.match_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "f04556211ceaa631fdd689fecda9318bd46df4e56171664d793721561e76495b",
+      "output_keys": [
+        "candidates",
+        "method_selected"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "method.applicability.persisted_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "d36cd1f616bbc973d96240ee8043ba0ee94697cc05fbbe1134c0903300c0ea64",
+      "output_keys": [
+        "applicable",
+        "checks",
+        "method_id",
+        "unknowns_preserved"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "method.prerequisites.resolve_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "e4e839b8d6917a393257cf640eec2cce76e9c6a0a0846ebbf793e2fbe98e6711",
+      "output_keys": [
+        "method_id",
+        "missing",
+        "resolved"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "method.procedure.compose_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "37b41ae835464089d2fb1062af213ff4df26624bfb4417e230e2966340d8568c",
+      "output_keys": [
+        "execution_performed",
+        "missing_dependencies",
+        "order",
+        "unresolved_cycle_nodes"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "method.intermediates.reuse_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "04476163c410884376524962a6b523d643706ba3b7a9f117aaed87cc3bdaff1e",
+      "output_keys": [
+        "execution_performed",
+        "results",
+        "reused"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.observation.classify_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "d6424a698fe4d18fd21ca3387a45f5b2e4359292d20b63d06e7871b7dd0bbb85",
+      "output_keys": [
+        "items",
+        "scientific_validity_assessed"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.measurements.retrieve_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "6b8c96110bdeb6132bd4f7bc180416342679fe7065dc84b1503bbaf1c8412579",
+      "output_keys": [
+        "items",
+        "metadata_not_promoted_to_measurement"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.parameters.missing_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "5a7186238acf81721c01f3b4e328d3fc8fe178207438981a0c66a790ce2551fa",
+      "output_keys": [
+        "available",
+        "missing_parameters",
+        "missing_variables",
+        "values_fabricated"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.measurements.compare_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "8e24ff0554760e826b9746e14d31cb3779d16006bbd63fd3e9586ab637a594ba",
+      "output_keys": [
+        "difference_range",
+        "measurements",
+        "statistical_inference",
+        "status"
+      ],
+      "output_item_count": 4,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.model.compare_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "16dc706af3384fcc81a3761a35518adf0150f1701c4f564516193e82c3e9cb7e",
+      "output_keys": [
+        "condition_differences",
+        "equation_equal",
+        "shared_variables",
+        "validation_established",
+        "variable_differences"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.sensitivity.local_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "9ba89615495959504eba9e962bed554f9c06cbcaaf6163aea4ac2ada22902216",
+      "output_keys": [
+        "base_output",
+        "finite_difference_sensitivity",
+        "method",
+        "step",
+        "validation_claimed",
+        "variable"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.uncertainty.interval_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "ac712706994ed3afd92d45b388628681809d605aab874bb64d15c9f02bb969ca",
+      "output_keys": [
+        "correlation_assumed",
+        "interval",
+        "operator"
+      ],
+      "output_item_count": 2,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.dimension.analyze_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "f1500e9815634c82a3acaf58a9342dc6b9f27e5b55f20d284f8a04878ee4abe9",
+      "output_keys": [
+        "dimensionally_compatible",
+        "expected_output_dimension",
+        "term_dimensions",
+        "unit_conversion_performed",
+        "variable_dimensions"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "science.residuals.persisted_v036",
+      "family": "F13/F15",
+      "status": "EXECUTED",
+      "output_sha256": "ffc3366ec95b7b46f056ba33ea67aa33dc2e4c3bf3fb0af567e08a4a918374a0",
+      "output_keys": [
+        "context_compatible",
+        "model_validation",
+        "observation_id",
+        "prediction_id",
+        "residual",
+        "unit"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "revision.conflicts.find_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "8caa72e7fcd3435f04306a491e088fdf1a590a9a94b71789d5dc763c020075d6",
+      "output_keys": [
+        "candidate_scope",
+        "complete",
+        "pairs"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "revision.context.differentiate_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "89d6ebd38f063fc8b9344d02ccac404383c7a8e4fac0fede0dd9ee391e149409",
+      "output_keys": [
+        "automatic_resolution",
+        "conflict_status",
+        "differences",
+        "same_claim_value"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "revision.impact.graph_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "454d9a67ca12fdbca743db1e325459fd063e8d40392fc7509bb89aa0d485edb7",
+      "output_keys": [
+        "potentially_affected_ids",
+        "record_id",
+        "rewrite_performed",
+        "search_complete"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "memory.subgraph.reconstruct.paged_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "34e65bbeef2fe7c1d655c02162c127fdc1cbc43e321c8a464d8eaf8793c4b350",
+      "output_keys": [
+        "nodes",
+        "relations",
+        "snapshot_fallback_used",
+        "truncated"
+      ],
+      "output_item_count": 212,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "memory.references.resolve.batch_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "d6c6518fba6951d7cc6b5b30c072db0c6f6c441ef1dbf6718a4525a62505b746",
+      "output_keys": [
+        "items",
+        "resolved_count"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "memory.duplicates.exact_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "18ba4197ada1aa0cae87abd2a3ff856cc5650512c1b083be2245f26c603eb9a6",
+      "output_keys": [
+        "exact_duplicate_groups",
+        "semantic_variants_merged"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "memory.summary.reconstruct_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "11daba302c2db6e7018724e23bdfd44a205bc41068f5f6d0b07d957297b9a4b3",
+      "output_keys": [
+        "missing_fields",
+        "reconstructed_fields",
+        "reconstruction_complete",
+        "snapshot_fallback_used",
+        "source_record_count"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "memory.experience.reactivate_v036",
+      "family": "F16/F17",
+      "status": "EXECUTED",
+      "output_sha256": "e06352b2b2a6cd064180edd49ac6981dd92d9eec0719c796ab6002e96f0cf798",
+      "output_keys": [
+        "found",
+        "record",
+        "record_id",
+        "replay_performed",
+        "reuse_candidate"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "api.capabilities.by_inputs_v036",
+      "family": "F18",
+      "status": "EXECUTED",
+      "output_sha256": "7313f97216b0343e98e0151a9cd8a11a5721b9aa100768f4ab70951c16168a7d",
+      "output_keys": [
+        "availability_is_policy",
+        "capabilities",
+        "total_registered"
+      ],
+      "output_item_count": 112,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "api.composition.execute_v036",
+      "family": "F18",
+      "status": "EXECUTED",
+      "output_sha256": "cefc9449cdd7cdf14270206add4dce0172c7fe45fbe9280abc337f0dd65604e2",
+      "output_keys": [
+        "authority_changed",
+        "receipt_id",
+        "status",
+        "trace",
+        "values"
+      ],
+      "output_item_count": 1,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "api.composition.resume_v036",
+      "family": "F18",
+      "status": "EXECUTED",
+      "output_sha256": "6af099fcd529aa28d4af12c3dcf7f3003cc4691d5ec32af890c9a876e27c0792",
+      "output_keys": [
+        "receipt",
+        "replay_requires_explicit_step_list",
+        "status"
+      ],
+      "output_item_count": 0,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    },
+    {
+      "capability": "api.representation.composite.export_v036",
+      "family": "F18",
+      "status": "EXECUTED",
+      "output_sha256": "9e355530e14dbb2b54667b6a6a880d53ba12e50a78be6f41a73132c79c1db5d2",
+      "output_keys": [
+        "format",
+        "graph",
+        "provenance",
+        "records_exported",
+        "truncated"
+      ],
+      "output_item_count": 141,
+      "basis": "persisted candidate plus bounded synthetic probe"
+    }
+  ],
+  "compositions": [
+    {
+      "id": "persisted-knowledge-subgraph-to-schema",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "step": 0,
+          "capability": "knowledge.subgraph.build_v036",
+          "status": "EXECUTED",
+          "save_as": "subgraph",
+          "result_hash": "49b2f86627b993189e669564dd5a53644ea7887417a18feffc83b22dea3e4435"
+        },
+        {
+          "step": 1,
+          "capability": "transform.fields.project_v036",
+          "status": "EXECUTED",
+          "save_as": "projection",
+          "result_hash": "6eabfa802ecf058ccb92f88cbcb4eaff8660de81765842ec131dcfdc9cbd0a4a"
+        },
+        {
+          "step": 2,
+          "capability": "source.schema.infer_v036",
+          "status": "EXECUTED",
+          "save_as": "inferred_schema",
+          "result_hash": "a3435a872775954b4078fd08991ab07a2407cf87b2e8c46348a9daf0307e65fc"
+        }
+      ],
+      "receipt_id": "146ff122-b0b0-59cd-8183-63523eccf715",
+      "result_hash": "08b12a320acbe833bb257f60ac7b4a27811fe3ab08677c5b75b86df9c7fd5d59"
+    },
+    {
+      "id": "document-segmentation-to-section-relations",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "step": 0,
+          "capability": "document.segment.hierarchy_v036",
+          "status": "EXECUTED",
+          "save_as": "segmentation",
+          "result_hash": "526a274e13319aca7758d542b1619455d8e8fa9f7c13198e8de7d3f4eb6a813b"
+        },
+        {
+          "step": 1,
+          "capability": "document.sections.link_v036",
+          "status": "EXECUTED",
+          "save_as": "section_links",
+          "result_hash": "5dffddcd363a17655fd2b866a693f88509743a6364ca63a1f740b99a3b024393"
+        }
+      ],
+      "receipt_id": "1f097edd-c6cd-5029-b799-3281a371094f",
+      "result_hash": "38163fbaffc23915f7f76756c758fca2ec7ea0fdd64c9404764bd54d0c1e2c12"
+    },
+    {
+      "id": "candidate-projection-to-schema-inference",
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "step": 0,
+          "capability": "transform.fields.project_v036",
+          "status": "EXECUTED",
+          "save_as": "projection",
+          "result_hash": "ab88f4666861dea298b49d29f16257d8424f1d6a7d1ee7bba4d50a237bb6ec98"
+        },
+        {
+          "step": 1,
+          "capability": "source.schema.infer_v036",
+          "status": "EXECUTED",
+          "save_as": "schema",
+          "result_hash": "36e206c6da552962557e39ba3f3c1fd5502ff4c0129442a9e0fce60f5c37b7a6"
+        }
+      ],
+      "receipt_id": "7d96e5a6-f4c9-57f8-910e-e0b33b79cd1a",
+      "result_hash": "127800d6193385787f32c445d37d85738e55c64ef021b8122a6fae779fe991fe"
+    }
+  ],
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "persisted_receipt_id": "uwg-v036-functional-pass"
+}

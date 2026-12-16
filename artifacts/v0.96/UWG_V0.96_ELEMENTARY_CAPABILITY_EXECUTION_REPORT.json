@@ -1,0 +1,82 @@
+{
+  "version": "0.96",
+  "timestamp": "2026-12-14T19:46:55.875166+00:00",
+  "total_contracts": 3074,
+  "new_contracts_added_v096": 0,
+  "distinct_operators_executed": 6,
+  "operator_execution_traces": [
+    {
+      "operator": "exploration.transversal",
+      "status": "contextual_candidate_comparisons",
+      "keys": [
+        "candidate_count",
+        "comparisons",
+        "limitations",
+        "refused_count",
+        "status",
+        "truncated"
+      ]
+    },
+    {
+      "operator": "science.novel_compositions_v089.exec_v089",
+      "status": "OK",
+      "keys": [
+        "derived_1au_solar_constant_w_m2",
+        "derived_planetary_t_eq_k",
+        "empirical_validation_claimed",
+        "hill_fractional_saturation",
+        "historical_reproductions_only",
+        "novel_compositions_count"
+      ]
+    },
+    {
+      "operator": "science.interdisciplinary_v090.exec_v090",
+      "status": "OK",
+      "keys": [
+        "biological_nodes_observed",
+        "empirical_validation_claimed",
+        "kolmogorov_microscale_m",
+        "navier_stokes_reynolds_number",
+        "open_problem_proof_claimed",
+        "riemann_mean_zero_spacing_at_t100"
+      ]
+    },
+    {
+      "operator": "science.bio_history_interdisciplinary_v091.exec_v091",
+      "status": "OK",
+      "keys": [
+        "biological_nodes_observed",
+        "empirical_validation_claimed",
+        "equilibrium_constant_k_eq",
+        "gibbs_delta_g_j_mol",
+        "open_problem_proof_claimed",
+        "second_runtime_built"
+      ]
+    },
+    {
+      "operator": "model.dynamical_coupling_v094.exec_v094",
+      "status": "OK",
+      "keys": [
+        "brody_selector_rebuilt",
+        "brody_world_physics_rebuilt",
+        "coupled_arrhenius_growth_rate",
+        "distinct_operators_executed",
+        "empirical_validation_claimed",
+        "global_equivalence_claimed"
+      ]
+    },
+    {
+      "operator": "generalization.cross_domain_and_network_v095.exec_v095",
+      "status": "OK",
+      "keys": [
+        "brody_selector_rebuilt",
+        "brody_world_physics_rebuilt",
+        "compatible_method_transfer",
+        "distinct_operators_executed",
+        "empirical_validation_claimed",
+        "generic_activation_majority"
+      ]
+    }
+  ],
+  "brody_selector_rebuilt": false
+}

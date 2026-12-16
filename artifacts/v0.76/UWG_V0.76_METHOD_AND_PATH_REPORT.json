@@ -1,0 +1,90 @@
+{
+  "status": "OK",
+  "historical_methods_retrieved": 20,
+  "historical_paths_retrieved": 20,
+  "founder_methods_redefined": false,
+  "methods_sample": [
+    {
+      "id": "ad068829-62fe-5f26-b4b3-c18cb0e7f57f",
+      "kind": "doctrine_source_reference",
+      "label": "UNIVERSAL_WORLD_GRAPH_PROTOCOLE_DIRECTION_V1.docx"
+    },
+    {
+      "id": "922df1ac-70cf-52dc-b861-57422fd4e369",
+      "kind": "doctrine_source_reference",
+      "label": "compte_rendu_origine_reciprocite_etienne.md"
+    },
+    {
+      "id": "18237d43-e420-54e2-9ec9-fef6538136c1",
+      "kind": "doctrine_source_reference",
+      "label": "CARTE_METHODES_DOMAINES_HISTORIQUES_2025_FEV2026.md"
+    },
+    {
+      "id": "d97b74e6-0c17-5d67-8d46-b77969e63949",
+      "kind": "doctrine_source_reference",
+      "label": "RAPPORT_INTEGRAL_OBSIDIA_ANTI_OUROBOROS_20261128.docx"
+    },
+    {
+      "id": "6bcb5457-7dc3-5bfa-b871-3366e64cb248",
+      "kind": "doctrine_source_reference",
+      "label": "DECLARATION_INTENTION_RETROACTIVE_PROTOCOLE_AVDR_2025.docx"
+    },
+    {
+      "id": "66e1f2dc-9959-5479-8f49-2f015f18b14b",
+      "kind": "doctrine_source_reference",
+      "label": "REVUE_SCIENTIFIQUE_AVDR_BLOC_1.docx"
+    },
+    {
+      "id": "afa865ad-baf5-57c4-8752-e19ace2c4622",
+      "kind": "method",
+      "label": "Réciprocité"
+    },
+    {
+      "id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+      "kind": "method",
+      "label": "Balance exponentielle"
+    }
+  ],
+  "paths_sample": [
+    {
+      "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+      "kind": "exploration_path",
+      "label": "forward exploration of Lasius niger ant taxonomy"
+    },
+    {
+      "id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+      "kind": "exploration_path",
+      "label": "reverse exploration of Lasius niger ant taxonomy"
+    },
+    {
+      "id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+      "kind": "exploration_path",
+      "label": "cross_domain exploration of Lasius niger ant taxonomy"
+    },
+    {
+      "id": "be6e9e4a-9f9a-4f2a-b6f0-428c06f5dd02",
+      "kind": "exploration_path",
+      "label": "upscale exploration of Lasius niger ant taxonomy"
+    },
+    {
+      "id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+      "kind": "exploration_path",
+      "label": "alternate_representation exploration of Lasius niger ant taxonomy"
+    },
+    {
+      "id": "da0b79a0-ee52-51f1-8859-548f14093f89",
+      "kind": "dynamic_path_candidate",
+      "label": "Objectif"
+    },
+    {
+      "id": "a55dcd8b-c6c7-5a53-bd52-57c522fee276",
+      "kind": "dynamic_path_candidate",
+      "label": "Informations"
+    },
+    {
+      "id": "6346e58c-3c9d-5355-9063-cd884a9cf073",
+      "kind": "dynamic_path_candidate",
+      "label": "Vérification"
+    }
+  ]
+}

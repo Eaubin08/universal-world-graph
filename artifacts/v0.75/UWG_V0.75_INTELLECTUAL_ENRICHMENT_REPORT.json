@@ -1,0 +1,34 @@
+{
+  "scanned_count": 5000,
+  "last_rowid": 175000,
+  "enriched_count": 500,
+  "preexisting_links_created": 250,
+  "source_to_derived_links": 500,
+  "initial_vs_gain_samples": [
+    {
+      "source_id": "f5318418-e100-52a6-b6eb-bb633bc8bc81",
+      "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+      "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+    },
+    {
+      "source_id": "79c89926-0a36-595b-8dde-38277cb6e0e3",
+      "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+      "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+    },
+    {
+      "source_id": "a10a855e-c41d-54c5-a15d-e82cd200cecd",
+      "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+      "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+    },
+    {
+      "source_id": "277b4bf5-c193-5b37-bdbb-3aca8e61a7cb",
+      "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+      "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+    },
+    {
+      "source_id": "bff09daa-4276-5b8f-a3a4-9205ae3bd025",
+      "initial_content": "{\"context\": {\"domain\": \"hydrology\", \"epistemic_status\": \"asserted_in_source_candidate\", \"source_body_retained\": false, \"",
+      "new_intellectual_gain": "cross_domain_and_g123_indexed_from_linguistic_frame"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "dimensions_15_active": 15,
+  "composed_15d_shift": {
+    "sequence": [
+      "angle_shift",
+      "stage_shift",
+      "scale_shift",
+      "frame_shift"
+    ],
+    "conserved": [
+      "epistemic_provenance",
+      "dimensional_units"
+    ],
+    "modified": [
+      "reference_frame",
+      "scale_resolution"
+    ],
+    "lost": [
+      "local_frame_only_shortcuts"
+    ],
+    "newly_accessible": [
+      "interdisciplinary_structural_bridge"
+    ]
+  }
+}

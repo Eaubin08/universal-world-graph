@@ -1,0 +1,41 @@
+{
+  "status": "OK",
+  "biological_nodes_observed": 2177,
+  "biological_levels": [
+    "molecule",
+    "cell",
+    "metabolism",
+    "membrane",
+    "tissue",
+    "organ",
+    "nervous_system",
+    "organism",
+    "population",
+    "ecosystem"
+  ],
+  "universal_history_symbolic_nodes_observed": 73,
+  "tree34_trees": 34,
+  "tree34_categories": 8,
+  "seven_temporalities_preserved": true,
+  "structural_transfers": [
+    {
+      "pair": "Riemann<->SpectralScale",
+      "epistemic_level": "structural_correspondence",
+      "graph_spectrum_equals_pde_spectrum": false,
+      "open_problem_solved_claimed": false
+    },
+    {
+      "pair": "NavierStokes<->MultiscaleCascade",
+      "epistemic_level": "structural_correspondence",
+      "graph_spectrum_equals_pde_spectrum": false,
+      "open_problem_solved_claimed": false
+    },
+    {
+      "pair": "BioAllometry<->ObsidiaScaleShift",
+      "epistemic_level": "conditional_formal_equivalence",
+      "open_problem_solved_claimed": false
+    }
+  ],
+  "external_repos_modified": false,
+  "engines_rebuilt": false
+}

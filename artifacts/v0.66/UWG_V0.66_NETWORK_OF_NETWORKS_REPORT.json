@@ -1,0 +1,36 @@
+{
+  "cross_version_pipeline": {
+    "executed_steps": 3,
+    "all_succeeded": true,
+    "versions_used": [
+      "0.64",
+      "0.66",
+      "0.66"
+    ],
+    "pipeline_id": "2a0a27ea-4b80-57ca-968a-6a1ffc416545",
+    "brody_reconstructed": false
+  },
+  "propagation": {
+    "triggered": true,
+    "reactivated_ids": [
+      "d8700fc0-cb2a-5779-9c7e-c23bf273207b",
+      "4c07fe20-acda-5f66-9662-151f4f5e593a",
+      "b0155900-e989-5aef-9cd9-6f8936246295",
+      "94c655d5-5b9c-5fd1-a6b0-d9cc1d011ef0",
+      "0a6890a5-9a5e-5e7a-9ddb-d3be640c160f",
+      "8e0baf87-b3f9-5c72-8b4c-bb1f9d6655e8"
+    ],
+    "self_justification_blocked": true,
+    "trace_loop_blocked": true
+  },
+  "circulation": {
+    "executed_directions": [
+      "world_to_concept",
+      "concept_to_path",
+      "path_to_method",
+      "method_to_world"
+    ],
+    "mutual_transforms": 8,
+    "single_sequence_enforced": false
+  }
+}

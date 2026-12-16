@@ -1,0 +1,95 @@
+{
+  "version": "0.90",
+  "timestamp": "2026-12-11T14:04:10.055374+00:00",
+  "total_contracts": 3055,
+  "v090_contracts": [
+    {
+      "schema_version": "1.0",
+      "name": "patrimony.integral_combinatorial_activate_v090.exec_v090",
+      "version": "0.90",
+      "description": "Adaptively activate unexploited recovered historical nodes beyond 5k cap without double-counting.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "batch_limit": "int",
+        "persist": "bool"
+      },
+      "outputs": {
+        "newly_activated_v090": "int",
+        "cumulative_distinct_activated": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "relation.combinatorial_network_v090.exec_v090",
+      "version": "0.90",
+      "description": "Compose activated knowledge and build higher-order relations-of-relations.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool",
+        "max_compositions": "int"
+      },
+      "outputs": {
+        "relation_compositions_created": "int",
+        "higher_order_relations_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "interoperability.elementary_mobilize_v090.exec_v090",
+      "version": "0.90",
+      "description": "Mobilize elementary pre-V0.75 and recent capabilities in cross-version pipelines.",
+      "status": "implemented",
+      "inputs": {},
+      "outputs": {
+        "distinct_historical_capabilities_executed": "int",
+        "brody_selector_rebuilt": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "knowledge.multigen_repres_v090.exec_v090",
+      "version": "0.90",
+      "description": "Reuse V0.89 derived nodes and converge 15 components, G1/G2/G3, 15 reps, 15D & 4 forms.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist": "bool"
+      },
+      "outputs": {
+        "new_v090_derived_nodes_created": "int",
+        "derived_multigen_edges_created": "int"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "science.interdisciplinary_v090.exec_v090",
+      "version": "0.90",
+      "description": "Interdisciplinary Navier-Stokes/Riemann structural analogies, biology, and Tree34 history.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str"
+      },
+      "outputs": {
+        "navier_stokes_reynolds_number": "float",
+        "open_problem_proof_claimed": "bool"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "name": "governance.v090_epistemic_revision.exec_v090",
+      "version": "0.90",
+      "description": "Qualify synthetic dependencies, update rev_v090.json/manifest, and verify V0.90 invariants.",
+      "status": "implemented",
+      "inputs": {
+        "db_path": "str",
+        "persist_manifest": "bool"
+      },
+      "outputs": {
+        "canonical_nodes": "int",
+        "release": "str"
+      }
+    }
+  ]
+}

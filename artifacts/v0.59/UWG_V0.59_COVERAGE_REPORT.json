@@ -1,0 +1,39 @@
+{
+  "version": "0.59",
+  "cumulative_coverage": {
+    "total_nodes": 172230,
+    "distinct_exploited": 1600,
+    "coverage_pct": 0.929
+  },
+  "obsidia_17_pillars": {
+    "pillars_present": [
+      "mathematics",
+      "physics",
+      "riemann",
+      "navier",
+      "cosmology",
+      "geology",
+      "biology",
+      "memory",
+      "swarm",
+      "cognition",
+      "language",
+      "symbol",
+      "writing",
+      "civilization",
+      "history",
+      "computing",
+      "complex"
+    ],
+    "analogy_is_proof": false,
+    "open_problem_solved": false
+  },
+  "history_tree34": {
+    "trees": 34,
+    "categories": 8,
+    "events": 79,
+    "periods": 374,
+    "seven_temporalities_preserved": true,
+    "succession_is_causality": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": "V0.57",
+  "execution_agent": "AGY",
+  "generated_at": "2026-12-09T14:50:57.462869+00:00",
+  "baseline_contracts": 2331,
+  "contracts_total": 2391,
+  "contracts_v057": 60,
+  "canonical_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "backup_db": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\backups\\worldgraph_v057_backup.sqlite3",
+  "metrics": {
+    "historical_dbs_examined": 69,
+    "historical_dbs_integrated": 69,
+    "historical_unique_objects_recovered": 5649,
+    "historical_unique_relations_recovered": 16648,
+    "methods_recovered": 0,
+    "paths_recovered": 0,
+    "representations_recovered": 0,
+    "differential_objects_integrated": 7,
+    "technical_duplicates_identified": 0,
+    "identity_conflicts_preserved": 1532,
+    "revisions_preserved": 1,
+    "non_integrated_objects": 0,
+    "canonical_distinct_objects": 172170,
+    "canonical_distinct_relations": 142252,
+    "new_knowledge_constructed": 1,
+    "new_compositions_executed": 3,
+    "new_business_contracts_v057": 60,
+    "canonical_disk_used_bytes": 1700085760,
+    "space_recovered_bytes": 69320708096,
+    "full_copies_avoided": 4
+  },
+  "restart_verified": true,
+  "doctrine_verified": true,
+  "governance": {
+    "all_passed": true,
+    "checks": {
+      "single_canonical_registry": true,
+      "canonical_db_exists": true,
+      "independent_backup_exists": true,
+      "no_copy_guard_registered": true,
+      "kx108_authority_untouched": true,
+      "no_parallel_engine": true
+    },
+    "total_contracts": 2391
+  },
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "finalized_at": "2026-12-09T14:55:07.519579+00:00",
+  "pytest": {
+    "tests": 381,
+    "passed": 380,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "disk_free_bytes": 115016421376,
+  "disk_free_gb": 115.016,
+  "status": "IMPLEMENTED",
+  "test_status": "TESTED_PASS"
+}

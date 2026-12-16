@@ -1,0 +1,218 @@
+{
+  "version": "0.89",
+  "timestamp": "2026-12-11T13:22:52.594061+00:00",
+  "contracts_executed": [
+    "patrimony.massive_historical_activate_v089.exec_v089",
+    "relation.historical_recovered_exploit_v089.exec_v089",
+    "interoperability.elementary_cross_version_v089.exec_v089",
+    "knowledge.deep_derived_g123_v089.exec_v089",
+    "science.novel_compositions_v089.exec_v089",
+    "patrimony.bio_history_interfaces_v089.exec_v089",
+    "isolation.synthetic_and_counters_v089.exec_v089",
+    "persistence.canonical_revision_v089.update_v089",
+    "governance.v089_invariants.check_v089"
+  ],
+  "receipts": {
+    "act": {
+      "status": "OK",
+      "previously_activated_v087": 2500,
+      "previously_activated_v088": 4998,
+      "newly_activated_v089": 4981,
+      "cumulative_distinct_activated": 12479,
+      "excluded_synthetic_test_rows": 19,
+      "samples": [
+        {
+          "node_id": "de516a9e-f875-5134-a6ef-b2b0792fbcb0",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "years",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        },
+        {
+          "node_id": "6a24c382-9b8e-59ad-9b34-3d96a69ab316",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "scale",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        },
+        {
+          "node_id": "474aa901-a8be-5bd2-a15e-e50905c005bb",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "earth's",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        },
+        {
+          "node_id": "af996302-1371-5ac7-afed-c7a9f176b7a7",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "even",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        },
+        {
+          "node_id": "bd34b022-7de9-5ba4-a4fd-59a7164b4d77",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "however",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        },
+        {
+          "node_id": "8e35d93a-9fb1-50c0-b0ae-d020ce72628c",
+          "kind": "concept",
+          "before": {
+            "kind": "concept",
+            "label": "its",
+            "property_count": 12
+          },
+          "intellectual_gain": {
+            "domain": "earth_sciences",
+            "semantic_role": "concept",
+            "massive_convergence_v089": true,
+            "revision": "0.89"
+          }
+        }
+      ]
+    },
+    "rel": {
+      "status": "OK",
+      "historical_relations_sampled": 300,
+      "historical_relation_compositions_created": 150,
+      "universal_transitivity_assumed": false,
+      "reciprocity_equals_symmetry": false
+    },
+    "interop": {
+      "status": "OK",
+      "elementary_and_recent_ops_executed": [
+        "exploitability.universal_query.exec_v074",
+        "retrieval.native_structural.query_v075"
+      ],
+      "pipelines_executed": 1,
+      "brody_rebuilt": false
+    },
+    "derived": {
+      "status": "OK",
+      "new_v089_derived_nodes_created": 5,
+      "derived_multigen_edges_created": 10,
+      "dimensions_15_active": 15,
+      "representations_15_active": 15,
+      "invented_coordinates_or_weights": false,
+      "founder_methods_redefined": false,
+      "historical_methods_observed": 4535,
+      "brody_world_physics_rebuilt": false
+    },
+    "sci": {
+      "status": "OK",
+      "reused_v088_solar_flux_w_m2": 63200699.73,
+      "derived_1au_solar_constant_w_m2": 1366.8318,
+      "derived_planetary_t_eq_k": 254.8504,
+      "hill_fractional_saturation": 0.672432,
+      "novel_compositions_count": 2,
+      "historical_reproductions_only": false,
+      "empirical_validation_claimed": false
+    },
+    "bio": {
+      "status": "OK",
+      "biological_nodes_observed": 2179,
+      "universal_history_symbolic_nodes_observed": 73,
+      "tree34_trees": 34,
+      "seven_temporalities_preserved": true,
+      "canonical_runtime_active": true,
+      "second_runtime_built": false,
+      "registered_contracts": 3049
+    },
+    "iso": {
+      "status": "OK",
+      "synthetic_nodes_identified": 298,
+      "synthetic_dependent_edges_identified": 101,
+      "quarantine_second_memory_created": false,
+      "arbitrary_deletion_performed": false,
+      "v087_to_v088_reconciliation": {
+        "v087_final": {
+          "nodes": 207951,
+          "relations": 176341
+        },
+        "v088_final": {
+          "nodes": 208262,
+          "relations": 176560
+        },
+        "total_delta": {
+          "nodes": 311,
+          "relations": 219
+        },
+        "v088_campaign_declared": {
+          "nodes": 3,
+          "relations": 209
+        },
+        "pre_campaign_gap_explained": {
+          "nodes": 308,
+          "relations": 10,
+          "cause": "Pre-fix pytest CLI runs at 2026-12-11 12:55 UTC before resolve_cli_db_path() isolation fix in V0.88",
+          "observed_12_55_nodes": 154
+        }
+      }
+    },
+    "rev": {
+      "status": "OK",
+      "canonical_nodes": 208267,
+      "canonical_relations": 176720,
+      "sqlite_integrity_check": "ok",
+      "revision_file": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\revisions\\rev_v089.json",
+      "manifest_file": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\manifest.json"
+    },
+    "gov": {
+      "status": "OK",
+      "version": "0.89",
+      "canonical_runtime": "UNIFIED",
+      "legacy_production_path": "FORBIDDEN",
+      "test_database_isolation": "MANDATORY",
+      "synthetic_dependency_isolation": "MANDATORY",
+      "kx108_authority_preserved": true,
+      "freeze": "HOLD",
+      "release": "HOLD",
+      "fixed_contract_quota": "NONE",
+      "fixed_enrichment_quota": "NONE",
+      "fixed_derived_node_quota": "NONE",
+      "disk_free_gb": 105.607
+    }
+  }
+}

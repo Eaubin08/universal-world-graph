@@ -1,0 +1,470 @@
+{
+  "candidate": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_candidate.sqlite3",
+  "executions": {
+    "acq_pipeline_thermo": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "capitalized_id": "234cee3e-613f-53fc-8578-4f568af7a7ae",
+      "comprehension_id": "d8ac8ea4-fd85-55bb-a51f-445aad8f361e",
+      "concepts_extracted": [],
+      "raw_body_retained": false,
+      "relations_linked": 1
+    },
+    "acq_reactivate": {
+      "reactivated": true,
+      "record_count": 1,
+      "survives_restart": true
+    },
+    "ancient_script": {
+      "deciphered": true,
+      "record_id": "8d82027e-47d6-582e-bbba-3d625ac7fdf4",
+      "script_name": "Sumerian Cuneiform"
+    },
+    "ast_complexity_blocked": {
+      "ast_depth": 3,
+      "ast_nodes": 5,
+      "rejected_reason": "exponent_limit_exceeded:999999>100.0",
+      "safe": false,
+      "sympy_expression": null
+    },
+    "ast_complexity_ok": {
+      "ast_depth": 6,
+      "ast_nodes": 22,
+      "rejected_reason": null,
+      "safe": true,
+      "sympy_expression": "A + B*t + C*t**2"
+    },
+    "carnot": {
+      "carnot_efficiency": 0.7,
+      "entropy_gen_ideal": 0.0,
+      "limits": [
+        "Ideal reversible Carnot limit; real cycles have entropy generation > 0."
+      ],
+      "max_work_j": 3500.0
+    },
+    "chinese_writing": {
+      "liu_shu_class": "compound_ideograph",
+      "record_id": "82ea4a9f-7875-5877-9d9b-7e2d54466a07"
+    },
+    "cross_matrix": {
+      "domain_count": 6,
+      "lexical_only": false,
+      "matrix_pairs": 15
+    },
+    "dag_cond": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "dag_id": "uwg-v046-canonical-dag",
+      "executed": [
+        "n_safe",
+        "n_cond"
+      ]
+    },
+    "discover_sources": {
+      "allowlisted_hosts": [
+        "webbook.nist.gov"
+      ],
+      "matched_count": 30,
+      "qualified_sources": [
+        {
+          "domain": "chemistry_and_thermochemistry",
+          "provider": "NIST Chemistry WebBook",
+          "score": 3,
+          "source_id": "4f5e4c34-0069-58e9-afd4-59fb125cf450",
+          "uri": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=1"
+        },
+        {
+          "domain": "chemistry",
+          "provider": "U.S. Geological Survey",
+          "score": 3,
+          "source_id": "5284fb00-976d-5326-b75b-365d4ecf1685",
+          "uri": "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water"
+        },
+        {
+          "domain": "chemistry_and_thermochemistry",
+          "provider": "NIST Chemistry WebBook",
+          "score": 3,
+          "source_id": "be8fd691-ad4a-57cc-8b2e-7f3a871e5bde",
+          "uri": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Table=on&Type=JANAFG&Units=SI"
+        },
+        {
+          "domain": "chemistry_and_thermochemistry",
+          "provider": "NIST Chemistry WebBook",
+          "score": 2,
+          "source_id": "0431a946-c3de-5335-a050-fb8aee7ad30d",
+          "uri": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74828&Mask=1"
+        },
+        {
+          "domain": "chemistry",
+          "provider": "National Institute of Standards and Technology",
+          "score": 2,
+          "source_id": "37915864-2a3e-54f5-a30d-55e26d795c06",
+          "uri": "https://webbook.nist.gov/chemistry/"
+        }
+      ]
+    },
+    "friedmann": {
+      "h_z_km_s_mpc": 120.66294294438539,
+      "model_assumptions": [
+        "Flat Lambda-CDM FLRW approximation; radiation density neglected at low z."
+      ]
+    },
+    "hist_ai": {
+      "record_id": "157198c5-a09d-501b-b24f-fa351cbf0105",
+      "year": 1936
+    },
+    "hist_civ": {
+      "record_id": "9e83d0fb-3f3b-525a-9349-492743760e81",
+      "region": "East Asia"
+    },
+    "hist_origin_audit": {
+      "delegation_is_fidelity_proof": false,
+      "deviation_notes": "Delegation to V0.43/V0.44 does not prove historical fidelity.",
+      "has_original_contract": false,
+      "method_name": "balance_exponentielle"
+    },
+    "hist_reuse": {
+      "event_ids": [
+        "b95c0fa5-d85d-519e-bbcc-17e7e35ada1f",
+        "4c7069bf-281c-5d1b-ae39-3196949215a2",
+        "b5894000-5ac3-5a64-8bce-ea11f8273015",
+        "7b34db10-16b4-5b62-83a9-09b6961db19a",
+        "7f80499e-6da8-52a1-8f68-4d8bf889d817",
+        "6bb1fdca-db76-5a32-a151-35167094a90f",
+        "ba7c28de-2a46-58d7-8263-db4f140f5ba1",
+        "27d77148-4e80-512c-b1ef-4d5e12a03866",
+        "13945289-e4be-51d1-a2af-3aaa1b03d7b9",
+        "10ffcc80-4273-59ce-b0dd-300d5e437d75"
+      ],
+      "reused_count": 10
+    },
+    "justified_reps": {
+      "absent_representations": [
+        "ard",
+        "ars",
+        "chronology",
+        "continuum",
+        "fractal",
+        "geography",
+        "image",
+        "memzum",
+        "point_cloud",
+        "scientific_model",
+        "symbol",
+        "trajectory",
+        "tree34"
+      ],
+      "invented_representations": false,
+      "present_representations": [
+        "equation",
+        "graph"
+      ],
+      "record_id": "0008f97b-d745-5388-852e-106d72de0554"
+    },
+    "living_mem": {
+      "analogy_is_proof": false,
+      "record_id": "2c4c7413-e349-5b77-bea9-be994ab751a6",
+      "subsystem": "Hippocampal Spatial & Associative Memory"
+    },
+    "lot15_status": {
+      "completed_count": 15,
+      "open_count": 0
+    },
+    "method_verify": {
+      "declarative_or_partial": [
+        "balance_exponentielle",
+        "automorphisme",
+        "ouroboros",
+        "continuum",
+        "avdr"
+      ],
+      "native_executable": [
+        "reciprocite",
+        "miroir",
+        "invariants",
+        "residus",
+        "anti_ouroboros",
+        "inference_fractale",
+        "changement_echelle",
+        "changement_angle",
+        "changement_etage",
+        "changement_referentiel"
+      ],
+      "total_historical_methods": 15
+    },
+    "montecarlo": {
+      "mean": 100010.03880731623,
+      "safe": true,
+      "std": 508.4764584830438
+    },
+    "no_raw_audit": {
+      "checked": 2,
+      "clean": true,
+      "violations": []
+    },
+    "ns_scale": {
+      "regularity_solved": false,
+      "reynolds": 39920.00000000001,
+      "strouhal": 0.125,
+      "viscous_dissipation_scale": 0.0002565130260521042
+    },
+    "ouro_anti": {
+      "circularity_clean": true,
+      "loops_found": 0
+    },
+    "pde_fd": {
+      "cfl_number": 0.09999999999999998,
+      "stable_cfl": true,
+      "u_final": [
+        0.0,
+        0.3284426512,
+        0.468983632,
+        0.3284426512,
+        0.0
+      ]
+    },
+    "prime_inv": {
+      "divisor_count": 16,
+      "is_prime": false,
+      "mobius": 1,
+      "n": 210,
+      "totient": 48
+    },
+    "prov_obs_verify": {
+      "empirical_validation_supported": false,
+      "missing": [
+        "verified_allowed_source_node",
+        "compatible_observation_node"
+      ],
+      "observation_verified": false,
+      "source_verified": false
+    },
+    "queue_drain": {
+      "drained_count": 0,
+      "results": []
+    },
+    "safe_ast_sys": {
+      "all_safe": true,
+      "rejected_equations": [],
+      "solutions": [
+        {
+          "x": "2",
+          "y": "3"
+        }
+      ]
+    },
+    "seven_temp_link": {
+      "record_id": "359d36a3-e47a-593d-869f-14d31b37577d",
+      "seven_present": true
+    },
+    "sobolev": {
+      "record_id": "55bdf913-5675-57ab-98e9-95ce059bf1db",
+      "space_name": "H^1(Omega)"
+    },
+    "spectral_laplacian": {
+      "eigenvalues": [
+        -2.220446049250313e-16,
+        1.9999999999999996,
+        2.0000000000000013,
+        3.9999999999999982
+      ],
+      "self_adjoint": true,
+      "spectral_gap": 1.9999999999999998
+    },
+    "stages_four_acq": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "capitalized_id": "081c7da0-e708-56c0-871d-7ba9d63389a3",
+      "content_exploited": true,
+      "content_retrieved": true,
+      "extracted_count": 1,
+      "source_authorized": true,
+      "source_discovered": true
+    },
+    "strict_dag_exec": {
+      "business_status": "BUSINESS_RESULT_COMPLETE",
+      "cycle_detected": false,
+      "dag_id": "uwg-v046-strict-dag",
+      "duplicate_ids": [],
+      "executed": [
+        "step_ast",
+        "step_ev"
+      ],
+      "missing_dependencies": [],
+      "resumed_intermediates": {
+        "step_ast": {
+          "ast_depth": 6,
+          "ast_nodes": 15,
+          "rejected_reason": null,
+          "safe": true,
+          "sympy_expression": "R*T*n/V"
+        },
+        "step_ev": {
+          "caller_list_trusted": false,
+          "persisted_edges": 125392,
+          "persisted_jobs": 9,
+          "persisted_nodes": 166326,
+          "source_nodes": 206
+        }
+      }
+    },
+    "swarm_colony": {
+      "bio_analogy_is_proof": false,
+      "record_id": "eaf22c56-7d4a-57d9-937f-bc4ec3a1f07b",
+      "taxon": "Termitidae (Macrotermes)"
+    },
+    "zeta_strip": {
+      "magnitude": 1.0013554786631713,
+      "partial_sum": {
+        "imag": 0.9071208462171129,
+        "real": -0.42408084725332496
+      },
+      "proof_claimed": false,
+      "s_value": {
+        "imag": 14.134725,
+        "real": 0.5
+      }
+    }
+  },
+  "final_integrity": {
+    "bytes": 1643634688,
+    "events": 10931,
+    "integrity": "ok",
+    "jobs": 10,
+    "node_kind_counts": {
+      "ARDState": 31,
+      "ARSRepresentation": 31,
+      "CollectiveSignal": 32,
+      "ContinuumContext": 153,
+      "ContinuumTransition": 77,
+      "FractalStructure": 87,
+      "LearnedLinguisticStructure": 15701,
+      "MemoryRepresentation": 120,
+      "MethodMemoryRecord": 1,
+      "NativeProcedureBundleV029": 4,
+      "NativeProcedureReplayV029": 4,
+      "OrderedMeaningFlow": 3,
+      "PathMemoryRecord": 145,
+      "PointCloudComparisonV029": 1,
+      "PointCloudRecord": 169,
+      "SymbolInterpretation": 260,
+      "SymbolRecord": 261,
+      "WorldTransformationCandidate": 10,
+      "adaptive_acquisition": 1,
+      "anti_ouroboros_finding": 2,
+      "assertion": 7725,
+      "canonical_structure": 8,
+      "cognitive_method_experience": 385,
+      "cognitive_method_step_execution": 2124,
+      "cognitive_problem": 8,
+      "cognitive_reconstruction_problem": 102,
+      "composition_receipt": 7,
+      "concept": 9917,
+      "concept_characterization_candidate": 56,
+      "contextual_reference_resolution": 32,
+      "doctrine_source_reference": 42,
+      "domain_schema_comparison_v032": 1,
+      "domain_schema_v032": 3,
+      "domain_schema_v043": 1,
+      "dynamic_method_composition": 374,
+      "dynamic_path_candidate": 977,
+      "entity": 13961,
+      "etymological_knowledge": 2,
+      "evidence": 26681,
+      "exact_duplicate_assessment_v032": 1,
+      "explanatory_model": 16,
+      "explanatory_path_candidate": 31,
+      "explanatory_path_experience": 31,
+      "explanatory_problem": 2,
+      "exploration": 66,
+      "exploration_dimension": 30,
+      "exploration_outcome": 103,
+      "exploration_path": 2468,
+      "exploration_step": 2138,
+      "fixture_entity": 3,
+      "functional_composition_v035": 7,
+      "functional_pass_receipt": 1,
+      "geographic_region": 2,
+      "grounded_answer": 1,
+      "historical_assertion_correction": 1,
+      "independence_assessment": 1025,
+      "knowledge": 1415,
+      "knowledge_circulation_view_v041": 1,
+      "knowledge_composition": 35,
+      "knowledge_connection_candidate_v042": 101,
+      "knowledge_convergence_bundle_v040": 1,
+      "knowledge_gap": 181,
+      "knowledge_representation_v032": 4,
+      "knowledge_summary": 183,
+      "knowledge_synthesis_v040": 2,
+      "knowledge_transformation": 1,
+      "linguistic_analysis": 73,
+      "linguistic_frame": 33117,
+      "math_expression_segment": 6,
+      "math_segment_result": 5,
+      "mathematical_expression": 464,
+      "memory_payload_canonical_v027": 6015,
+      "memory_payload_reference_v027": 25817,
+      "method": 599,
+      "method_composition_execution": 385,
+      "method_execution": 27,
+      "method_experience": 20,
+      "method_experience_v035": 1,
+      "method_plan_execution": 1,
+      "method_procedure_generalization": 1,
+      "method_result_v034": 13,
+      "method_trajectory": 387,
+      "multimodal_science_chain_v032": 2,
+      "native_answer_candidate": 30,
+      "native_explanation_candidate": 2,
+      "observation": 754,
+      "origin": 699,
+      "path": 331,
+      "path_association_v035": 1,
+      "path_relation_candidate_v042": 4,
+      "phenomenon": 251,
+      "phenomenon_structure_candidate": 79,
+      "physical_quantity": 4,
+      "procedural_knowledge": 1,
+      "provenance": 334,
+      "representation_comparison_v032": 1,
+      "revision_candidate_v035": 1,
+      "revision_impact_candidate_v032": 1,
+      "scientific_acquisition_campaign": 22,
+      "scientific_acquisition_job": 154,
+      "scientific_calculation": 2,
+      "scientific_calculation_v035": 1,
+      "scientific_calculation_v042": 4,
+      "scientific_condition": 6,
+      "scientific_model": 8,
+      "scientific_model_readiness_v032": 1,
+      "scientific_parameter": 34,
+      "scientific_simulation": 4,
+      "scientific_variable": 3,
+      "semantic_knowledge_candidate": 3275,
+      "semantic_proposition": 5046,
+      "semantic_relation_structure_candidate": 20,
+      "semantic_repetition_audit": 78,
+      "source": 206,
+      "source_capability": 19,
+      "source_interpretation": 75,
+      "structural_summary_candidate": 8,
+      "structure_transformation": 1,
+      "taxonomy_category": 8,
+      "taxonomy_registry": 1,
+      "taxonomy_registry_variant": 2,
+      "taxonomy_tree": 34,
+      "taxonomy_tree_variant_entry": 34,
+      "temporal_frame": 11,
+      "typed_world_representation": 36,
+      "unresolved_semantic_candidate": 4,
+      "v023_campaign_evidence": 1,
+      "world_event": 79,
+      "world_period": 365,
+      "world_state": 9
+    },
+    "nodes": 166326,
+    "path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v0.46\\uwg_v046_candidate.sqlite3",
+    "relations": 125392,
+    "revisions": 614,
+    "sha256": "55535a02d06f19ded0e012914cf77464c2651a3ad561e5aa39111a6aec651c12"
+  },
+  "version": "V0.46"
+}

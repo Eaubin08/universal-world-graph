@@ -1,0 +1,177 @@
+{
+  "families": [
+    {
+      "contract_count_current": 24,
+      "family": "F01",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "knowledge.gap.triage.local"
+      ]
+    },
+    {
+      "contract_count_current": 29,
+      "family": "F02",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 14,
+      "family": "F03",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 11,
+      "family": "F04",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 26,
+      "family": "F05",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "concept.explanation.reconstruct.graph"
+      ]
+    },
+    {
+      "contract_count_current": 17,
+      "family": "F06",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 2,
+      "v040_operation_ids": [
+        "knowledge.relation.gap.candidates.discover",
+        "representation.crossform.compare.graph"
+      ]
+    },
+    {
+      "contract_count_current": 32,
+      "family": "F07",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "phenomenon.g1g2g3.reconstruct"
+      ]
+    },
+    {
+      "contract_count_current": 24,
+      "family": "F08",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "representation.forms.project.native"
+      ]
+    },
+    {
+      "contract_count_current": 16,
+      "family": "F09",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 14,
+      "family": "F10",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 15,
+      "family": "F11",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 12,
+      "family": "F12",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 0,
+      "v040_operation_ids": []
+    },
+    {
+      "contract_count_current": 17,
+      "family": "F13",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "method.applicability.resolve.graph"
+      ]
+    },
+    {
+      "contract_count_current": 27,
+      "family": "F14",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 3,
+      "v040_operation_ids": [
+        "path.accessible.bundle.resolve",
+        "knowledge.gap.workflow.start",
+        "knowledge.gap.workflow.resume"
+      ]
+    },
+    {
+      "contract_count_current": 40,
+      "family": "F15",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "science.world.chain.resolve"
+      ]
+    },
+    {
+      "contract_count_current": 15,
+      "family": "F16",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "knowledge.relation.reviewed.integrate"
+      ]
+    },
+    {
+      "contract_count_current": 19,
+      "family": "F17",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "knowledge.synthesis.from.structure.native"
+      ]
+    },
+    {
+      "contract_count_current": 36,
+      "family": "F18",
+      "status": "historical contracts preserved; V0.40 adds operators only where selected for this phase",
+      "universal_family_completion_claimed": false,
+      "v040_new_operations": 1,
+      "v040_operation_ids": [
+        "world.convergence.bundle.build"
+      ]
+    }
+  ],
+  "families_with_new_operators": 11,
+  "family_count": 18,
+  "scope": "synthetic runtime tests plus bounded persisted candidate exercises; not a universal domain-completeness proof",
+  "version": "V0.40"
+}

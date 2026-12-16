@@ -1,0 +1,2593 @@
+{
+  "completion_policy": "An invocation is not a business-complete result; missing persisted forms remain explicit.",
+  "compositions_tested_on_runtime_fixtures": [
+    "four-form bridge to methods, concepts and path records",
+    "resumable paged path traversal",
+    "document claims and citation/synthesis workflow",
+    "domain extension with unknown-field preservation",
+    "typed scientific calculation and dimensional distance refusals"
+  ],
+  "family_operations": {
+    "F01": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Retrieve locally cached source records and linked knowledge by declared domain; no network access.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F01",
+        "inputs": [
+          "domain",
+          "limit"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "source.cache.by_domain_v039",
+        "operation_id": "source.cache.by_domain",
+        "outputs": [
+          "domain",
+          "network_requested",
+          "records",
+          "search_scope"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct source, evidence, knowledge, and locator links from persisted graph relations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F01",
+        "inputs": [
+          "limit",
+          "source_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "source.links.resolve.bundle_v039",
+        "operation_id": "source.links.resolve.bundle",
+        "outputs": [
+          "linked_records",
+          "links",
+          "provenance_inferred",
+          "source",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Detect structured content format from supplied bytes or declared media type without interpreting its meaning.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F01",
+        "inputs": [
+          "content",
+          "media_type"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "source.format.detect.structured_v039",
+        "operation_id": "source.format.detect.structured",
+        "outputs": [
+          "bytes_inspected",
+          "declared_media_type",
+          "format",
+          "semantic_interpretation_performed"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Assess recorded consultation and reuse conditions separately; unknown terms never grant permission.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F01",
+        "inputs": [
+          "explicit_permission",
+          "source",
+          "source_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "source.reuse.license.assess_v039",
+        "operation_id": "source.reuse.license.assess",
+        "outputs": [
+          "conditions",
+          "consultation_status",
+          "license",
+          "permission_inferred",
+          "reuse_status",
+          "source_id"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Build a provenance-bearing reusable bundle from a persisted source and its linked records.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F01",
+        "inputs": [
+          "explicit_permission"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "source.knowledge.bundle.build_v039",
+        "operation_id": "source.knowledge.bundle.build",
+        "outputs": [
+          "bundle",
+          "record_count",
+          "reuse_status",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F02": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Classify records against a domain schema while preserving unknown properties and membership candidates.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F02",
+        "inputs": [
+          "records",
+          "schema"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "domain.records.classify.dynamic_v039",
+        "operation_id": "domain.records.classify.dynamic",
+        "outputs": [
+          "domain",
+          "items",
+          "schema_version",
+          "unknowns_preserved"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconcile a proposed domain extension with an existing schema and return conflicts and a versioned candidate.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F02",
+        "inputs": [
+          "extension",
+          "provenance_ids",
+          "schema",
+          "version"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "domain.extension.reconcile.candidate_v039",
+        "operation_id": "domain.extension.reconcile.candidate",
+        "outputs": [
+          "added_relations",
+          "candidate_schema",
+          "persisted",
+          "property_conflicts",
+          "removed_fields",
+          "semantic_merge_performed"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Evaluate declared domain constraints against records and preserve unknown conditions.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F02",
+        "inputs": [
+          "constraints",
+          "records"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "domain.constraints.evaluate.records_v039",
+        "operation_id": "domain.constraints.evaluate.records",
+        "outputs": [
+          "constraints_executed",
+          "records"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F03": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve explicit cited record IDs against the shared graph and report unresolved references.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F03",
+        "inputs": [
+          "references"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "document.citations.resolve.local_v039",
+        "operation_id": "document.citations.resolve.local",
+        "outputs": [
+          "network_requested",
+          "references",
+          "unresolved"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Build candidate claim nodes and support links from explicit claim/evidence inputs.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F03",
+        "inputs": [
+          "claims",
+          "source_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "document.claim.graph.candidates_v039",
+        "operation_id": "document.claim.graph.candidates",
+        "outputs": [
+          "claim_ids",
+          "claims_created",
+          "evidence_links_created",
+          "promoted_to_assertion"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose a section-aware synthesis from explicit claims, methods, conditions, and open questions.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F03",
+        "inputs": [
+          "claims",
+          "conditions",
+          "methods",
+          "open_questions",
+          "title"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "document.synthesis.compose.structured_v039",
+        "operation_id": "document.synthesis.compose.structured",
+        "outputs": [
+          "claim_count",
+          "loss_report",
+          "passage_concatenation",
+          "synthesis",
+          "unconsulted_content_included"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F04": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Read image format, dimensions, and color mode from supplied bytes using a local image library.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F04",
+        "inputs": [
+          "image_bytes"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "image.metadata.inspect.bytes_v039",
+        "operation_id": "image.metadata.inspect.bytes",
+        "outputs": [
+          "bytes_inspected",
+          "object_recognition_performed",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Validate supplied image-region bounds and coordinate frame without identifying depicted objects.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F04",
+        "inputs": [
+          "coordinate_frame",
+          "image_height",
+          "image_width",
+          "regions"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "image.region.validate.geometry_v039",
+        "operation_id": "image.region.validate.geometry",
+        "outputs": [
+          "all_valid",
+          "recognition_claimed",
+          "regions"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare supplied diagram component/link graphs using exact identifiers and edge roles.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F04",
+        "inputs": [
+          "edges",
+          "left",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "diagram.topology.compare_v039",
+        "operation_id": "diagram.topology.compare",
+        "outputs": [
+          "left_only_edges",
+          "right_only_edges",
+          "semantic_equivalence_inferred",
+          "shared_edges",
+          "shared_nodes",
+          "topological_equivalence"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Track observations across frames only through stable IDs or caller-declared correspondence fields.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F04",
+        "inputs": [
+          "correspondence_field",
+          "frames",
+          "observations"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "sequence.observations.track.explicit_v039",
+        "operation_id": "sequence.observations.track.explicit",
+        "outputs": [
+          "identity_basis",
+          "motion_inferred",
+          "tracks",
+          "unmatched"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F05": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve a persisted world record into linked concepts, definitions, properties, and source-backed knowledge.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F05",
+        "inputs": [
+          "edge_limit",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.world.concept.bridge_v039",
+        "operation_id": "knowledge.world.concept.bridge",
+        "outputs": [],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Retrieve methods explicitly linked to a concept and their persisted application records.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F05",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "missing_aspects"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "concept.methods.applications.retrieve_v039",
+        "operation_id": "concept.methods.applications.retrieve",
+        "outputs": [
+          "acquisition_started",
+          "cached_sources",
+          "candidate_methods",
+          "concept",
+          "concept_id",
+          "context_partitions",
+          "definitions",
+          "evidence_ids",
+          "methods",
+          "missing_aspects",
+          "phenomena",
+          "plan_status",
+          "relation_inferred",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Retrieve phenomena linked to a concept through explicit relations and preserve relation provenance.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F05",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "missing_aspects"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "concept.phenomena.retrieve_v039",
+        "operation_id": "concept.phenomena.retrieve",
+        "outputs": [
+          "acquisition_started",
+          "cached_sources",
+          "candidate_methods",
+          "concept",
+          "concept_id",
+          "context_partitions",
+          "definitions",
+          "evidence_ids",
+          "methods",
+          "missing_aspects",
+          "phenomena",
+          "plan_status",
+          "relation_inferred",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Plan further concept research from its missing aspects, linked methods, source paths, and evidence.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F05",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "missing_aspects"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "concept.deepening.path.plan_v039",
+        "operation_id": "concept.deepening.path.plan",
+        "outputs": [
+          "acquisition_started",
+          "cached_sources",
+          "candidate_methods",
+          "concept",
+          "concept_id",
+          "context_partitions",
+          "definitions",
+          "evidence_ids",
+          "methods",
+          "missing_aspects",
+          "phenomena",
+          "plan_status",
+          "relation_inferred",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Qualify a definition by persisted domain, period, language, conditions, and evidence.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F05",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "missing_aspects"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "concept.definitions.qualify.context_v039",
+        "operation_id": "concept.definitions.qualify.context",
+        "outputs": [
+          "acquisition_started",
+          "cached_sources",
+          "candidate_methods",
+          "concept",
+          "concept_id",
+          "context_partitions",
+          "definitions",
+          "evidence_ids",
+          "methods",
+          "missing_aspects",
+          "phenomena",
+          "plan_status",
+          "relation_inferred",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F06": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Construct a persisted candidate relation only from explicit endpoints, predicate, and resolvable evidence.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F06",
+        "inputs": [
+          "conditions",
+          "context",
+          "evidence_ids",
+          "object_id",
+          "persist_candidate",
+          "predicate",
+          "semantic",
+          "source_ids",
+          "subject_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.candidate.construct.evidence_v039",
+        "operation_id": "relation.candidate.construct.evidence",
+        "outputs": [
+          "business_status",
+          "candidate",
+          "epistemic_status",
+          "execution_status",
+          "missing_parts",
+          "persisted",
+          "truth_demonstrated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve relation provenance IDs to their source and evidence records, retaining missing IDs.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F06",
+        "inputs": [
+          "relation"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.provenance.resolve.graph_v039",
+        "operation_id": "relation.provenance.resolve.graph",
+        "outputs": [
+          "independent_origins",
+          "lineage",
+          "missing_ids",
+          "relation_id"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose an ordered relation chain when endpoints and declared composition rules agree.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F06",
+        "inputs": [
+          "composition_rules",
+          "relations"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.chain.compose.typed_v039",
+        "operation_id": "relation.chain.compose.typed",
+        "outputs": [
+          "composed_paths",
+          "transitive_edges_persisted",
+          "uncomposable_steps"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Retrieve conflicting relation candidates under a matching explicit context and validity interval.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F06",
+        "inputs": [
+          "context",
+          "limit",
+          "predicate",
+          "subject_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.conflicts.retrieve.contextual_v039",
+        "operation_id": "relation.conflicts.retrieve.contextual",
+        "outputs": [
+          "context_exact_match",
+          "distinct_targets",
+          "relations",
+          "resolution_performed"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare relation scope across domain, time, place, conditions, and epistemic status.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F06",
+        "inputs": [
+          "left",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.scope.compare.records_v039",
+        "operation_id": "relation.scope.compare.records",
+        "outputs": [
+          "equivalence_claimed",
+          "same_endpoints",
+          "same_predicate",
+          "scope_differences"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F07": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct a phenomenon's linked concepts, methods, sources, states, and representations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F07",
+        "inputs": [
+          "edge_limit",
+          "model_id",
+          "phenomenon_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "phenomenon.fourform.reconstruct_v039",
+        "operation_id": "phenomenon.fourform.reconstruct",
+        "outputs": [
+          "assumptions",
+          "business_status",
+          "causality_inferred",
+          "conceptual_form",
+          "conditions",
+          "cycles_preserved",
+          "empirical_validity_established",
+          "equation",
+          "execution_class",
+          "execution_status",
+          "interactions",
+          "method_form",
+          "missing_forms",
+          "missing_observations",
+          "model",
+          "models",
+          "nodes",
+          "observations",
+          "parameters",
+          "path_form",
+          "provenance",
+          "record",
+          "record_id",
+          "sequence",
+          "state_variables",
+          "system",
+          "truncated",
+          "unobserved_values_fabricated",
+          "variables",
+          "world_construction",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Build candidate state variables from persisted quantitative observations and relation provenance.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F07",
+        "inputs": [
+          "edge_limit",
+          "model_id",
+          "phenomenon_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "state.observations.reconstruct.persisted_v039",
+        "operation_id": "state.observations.reconstruct.persisted",
+        "outputs": [
+          "assumptions",
+          "business_status",
+          "causality_inferred",
+          "conceptual_form",
+          "conditions",
+          "cycles_preserved",
+          "empirical_validity_established",
+          "equation",
+          "execution_class",
+          "execution_status",
+          "interactions",
+          "method_form",
+          "missing_forms",
+          "missing_observations",
+          "model",
+          "models",
+          "nodes",
+          "observations",
+          "parameters",
+          "path_form",
+          "provenance",
+          "record",
+          "record_id",
+          "sequence",
+          "state_variables",
+          "system",
+          "truncated",
+          "unobserved_values_fabricated",
+          "variables",
+          "world_construction",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Build a bounded interaction/dependency graph from explicit persisted system relations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F07",
+        "inputs": [
+          "edge_limit",
+          "model_id",
+          "phenomenon_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "system.interactions.graph.reconstruct_v039",
+        "operation_id": "system.interactions.graph.reconstruct",
+        "outputs": [
+          "assumptions",
+          "business_status",
+          "causality_inferred",
+          "conceptual_form",
+          "conditions",
+          "cycles_preserved",
+          "empirical_validity_established",
+          "equation",
+          "execution_class",
+          "execution_status",
+          "interactions",
+          "method_form",
+          "missing_forms",
+          "missing_observations",
+          "model",
+          "models",
+          "nodes",
+          "observations",
+          "parameters",
+          "path_form",
+          "provenance",
+          "record",
+          "record_id",
+          "sequence",
+          "state_variables",
+          "system",
+          "truncated",
+          "unobserved_values_fabricated",
+          "variables",
+          "world_construction",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Inspect persisted model equations, variables, assumptions, conditions, and execution classification.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F07",
+        "inputs": [
+          "edge_limit",
+          "model_id",
+          "phenomenon_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "model.structure.inspect.persisted_v039",
+        "operation_id": "model.structure.inspect.persisted",
+        "outputs": [
+          "assumptions",
+          "business_status",
+          "causality_inferred",
+          "conceptual_form",
+          "conditions",
+          "cycles_preserved",
+          "empirical_validity_established",
+          "equation",
+          "execution_class",
+          "execution_status",
+          "interactions",
+          "method_form",
+          "missing_forms",
+          "missing_observations",
+          "model",
+          "models",
+          "nodes",
+          "observations",
+          "parameters",
+          "path_form",
+          "provenance",
+          "record",
+          "record_id",
+          "sequence",
+          "state_variables",
+          "system",
+          "truncated",
+          "unobserved_values_fabricated",
+          "variables",
+          "world_construction",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct an explicitly linked transformation sequence with temporal and provenance boundaries.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F07",
+        "inputs": [
+          "edge_limit",
+          "model_id",
+          "phenomenon_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "transformation.sequence.reconstruct.persisted_v039",
+        "operation_id": "transformation.sequence.reconstruct.persisted",
+        "outputs": [
+          "assumptions",
+          "business_status",
+          "causality_inferred",
+          "conceptual_form",
+          "conditions",
+          "cycles_preserved",
+          "empirical_validity_established",
+          "equation",
+          "execution_class",
+          "execution_status",
+          "interactions",
+          "method_form",
+          "missing_forms",
+          "missing_observations",
+          "model",
+          "models",
+          "nodes",
+          "observations",
+          "parameters",
+          "path_form",
+          "provenance",
+          "record",
+          "record_id",
+          "sequence",
+          "state_variables",
+          "system",
+          "truncated",
+          "unobserved_values_fabricated",
+          "variables",
+          "world_construction",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F08": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Transform supplied text claim spans into a candidate graph while preserving offsets and epistemic status.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F08",
+        "inputs": [
+          "claims",
+          "source_id",
+          "text"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "representation.text.to.graph.candidates_v039",
+        "operation_id": "representation.text.to.graph.candidates",
+        "outputs": [],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Project a typed graph into a symbolic structure from explicit node and relation mappings.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F08",
+        "inputs": [
+          "mapping",
+          "nodes",
+          "relations"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "representation.graph.to.symbolic.structure_v039",
+        "operation_id": "representation.graph.to.symbolic.structure",
+        "outputs": [
+          "equations_inferred",
+          "mapping_is_candidate",
+          "relations",
+          "symbols",
+          "unresolved_nodes"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare persisted representations of a shared record and expose exact correspondences and losses.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F08",
+        "inputs": [
+          "edge_limit",
+          "record_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "representation.cross.compare.persisted_v039",
+        "operation_id": "representation.cross.compare.persisted",
+        "outputs": [
+          "identity_merged",
+          "items",
+          "unmatched_ids"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Persist a transform receipt with source, output, invariants, losses, and reversibility assessment.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F08",
+        "inputs": [
+          "receipt"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "representation.transform.receipt.persist_v039",
+        "operation_id": "representation.transform.receipt.persist",
+        "outputs": [
+          "losses",
+          "persisted",
+          "receipt_id",
+          "source_mutated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Verify caller-declared candidate invariants across original and transformed representations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F08",
+        "inputs": [
+          "after",
+          "before",
+          "invariants"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "representation.invariants.verify.exact_v039",
+        "operation_id": "representation.invariants.verify.exact",
+        "outputs": [
+          "all_declared_invariants_preserved",
+          "checks",
+          "unlisted_properties_examined"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F09": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Persist a resumable multiscale graph exploration with frontier, cursor, depth, and budget.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F09",
+        "inputs": [
+          "batch_pages",
+          "direction",
+          "job_id",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "root_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "multiscale.exploration.stage.persisted_v039",
+        "operation_id": "multiscale.exploration.stage.persisted",
+        "outputs": [
+          "cursor",
+          "frontier_count",
+          "job_id",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Continue a persisted multiscale exploration from its active keyset cursor and frontier.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F09",
+        "inputs": [
+          "batch_pages",
+          "direction",
+          "job_id",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "root_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "multiscale.exploration.resume.persisted_v039",
+        "operation_id": "multiscale.exploration.resume.persisted",
+        "outputs": [
+          "cursor",
+          "frontier_count",
+          "job_id",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve terminal members of a persisted hierarchy with explicit completeness boundaries.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F09",
+        "inputs": [
+          "budget",
+          "page_size",
+          "predicate",
+          "root_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "multiscale.leaves.resolve.canonical_v039",
+        "operation_id": "multiscale.leaves.resolve.canonical",
+        "outputs": [
+          "fractal_math_claimed",
+          "frontier_remaining",
+          "leaf_ids",
+          "pages_read",
+          "truncated",
+          "visited_count"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare persisted hierarchical memberships and return exact shared and divergent branches.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F09",
+        "inputs": [
+          "left_ids",
+          "right_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "multiscale.structures.overlap.persisted_v039",
+        "operation_id": "multiscale.structures.overlap.persisted",
+        "outputs": [
+          "left_only",
+          "metric",
+          "overlap_ratio",
+          "right_only",
+          "shared_ids"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F10": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Project persisted point records onto declared compatible dimensions and retain excluded axes.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F10",
+        "inputs": [
+          "dimensions",
+          "record_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "cloud.persisted.project.typed_v039",
+        "operation_id": "cloud.persisted.project.typed",
+        "outputs": [
+          "dimensions",
+          "missing_ids",
+          "points",
+          "projection_is_lossy"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare point profiles over explicitly shared compatible dimensions without semantic equivalence claims.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F10",
+        "inputs": [
+          "left",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "cloud.profiles.compare.multidomain_v039",
+        "operation_id": "cloud.profiles.compare.multidomain",
+        "outputs": [
+          "comparable_dimensions",
+          "differences",
+          "domain_equivalence_inferred",
+          "excluded_dimensions",
+          "shared_dimensions"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compute distance only for shared numeric dimensions, units, and reference systems.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F10",
+        "inputs": [
+          "dimensions",
+          "left",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "cloud.dimension.distance.strict_v039",
+        "operation_id": "cloud.dimension.distance.strict",
+        "outputs": [
+          "dimensions_used",
+          "distance",
+          "distance_status",
+          "metric",
+          "reference_system_compatible",
+          "unknown_or_incompatible_dimensions"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Explain a candidate outlier by its declared coordinates and peer-range differences.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F10",
+        "inputs": [
+          "dimensions",
+          "peers",
+          "target"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "cloud.outlier.explain.fields_v039",
+        "operation_id": "cloud.outlier.explain.fields",
+        "outputs": [
+          "dimensions",
+          "outlier_is_candidate",
+          "statistical_significance_established"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F11": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct an entity's dated states from persisted temporal claims and observations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F11",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "entity_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "timeline.entity.state.reconstruct_v039",
+        "operation_id": "timeline.entity.state.reconstruct",
+        "outputs": [
+          "causal_inference",
+          "history",
+          "missing_record",
+          "record",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct dated concept/model revisions from explicit version and predecessor links.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F11",
+        "inputs": [
+          "concept_id",
+          "edge_limit",
+          "entity_id",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "timeline.concept.version.path_v039",
+        "operation_id": "timeline.concept.version.path",
+        "outputs": [
+          "causal_inference",
+          "history",
+          "missing_record",
+          "record",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare two event sequences by interval overlap and shared references without causal inference.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F11",
+        "inputs": [
+          "left_events",
+          "right_events"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "timeline.parallel.events.compare_v039",
+        "operation_id": "timeline.parallel.events.compare",
+        "outputs": [
+          "causality_inferred",
+          "incomparable_pairs_not_reported",
+          "overlaps"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Identify uncovered intervals inside a declared chronology range and time scale.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F11",
+        "inputs": [
+          "end",
+          "events",
+          "scale",
+          "start"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "timeline.chronology.gaps.identify_v039",
+        "operation_id": "timeline.chronology.gaps.identify",
+        "outputs": [
+          "absolute_history_absence_claimed",
+          "events_used",
+          "gaps",
+          "scale",
+          "scope"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F12": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct persisted containment and adjacency paths between declared regions.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F12",
+        "inputs": [
+          "batch_pages",
+          "budget",
+          "goal_id",
+          "job_id",
+          "left",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "region_id",
+          "right",
+          "start_id",
+          "target_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "space.relations.path.reconstruct_v039",
+        "operation_id": "space.relations.path.reconstruct",
+        "outputs": [
+          "absolute_absence_proven",
+          "compatible",
+          "complete_within_budget",
+          "coordinates_transformed",
+          "left_reference",
+          "pages_read",
+          "paths",
+          "right_reference",
+          "transformation_required",
+          "visited"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve region containment ancestors and descendants from explicit spatial relations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F12",
+        "inputs": [
+          "batch_pages",
+          "budget",
+          "goal_id",
+          "job_id",
+          "left",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "region_id",
+          "right",
+          "start_id",
+          "target_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "space.containment.resolve.hierarchy_v039",
+        "operation_id": "space.containment.resolve.hierarchy",
+        "outputs": [
+          "absolute_absence_proven",
+          "compatible",
+          "complete_within_budget",
+          "coordinates_transformed",
+          "left_reference",
+          "pages_read",
+          "paths",
+          "right_reference",
+          "transformation_required",
+          "visited"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resume a persisted trajectory scan from its keyset cursor and time/frame filters.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F12",
+        "inputs": [
+          "batch_pages",
+          "budget",
+          "direction",
+          "goal_id",
+          "job_id",
+          "left",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "region_id",
+          "right",
+          "start_id",
+          "target_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "space.trajectory.resume.persisted_v039",
+        "operation_id": "space.trajectory.resume.persisted",
+        "outputs": [
+          "absolute_absence_proven",
+          "compatible",
+          "complete_within_budget",
+          "coordinates_transformed",
+          "frontier_count",
+          "job_id",
+          "left_reference",
+          "network_requested",
+          "pages_read",
+          "paths",
+          "right_reference",
+          "status",
+          "transformation_required",
+          "visited"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Assess coordinate-reference compatibility from explicit coordinate systems and units.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F12",
+        "inputs": [
+          "batch_pages",
+          "budget",
+          "goal_id",
+          "job_id",
+          "left",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "region_id",
+          "right",
+          "start_id",
+          "target_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "space.reference.compatibility.assess_v039",
+        "operation_id": "space.reference.compatibility.assess",
+        "outputs": [
+          "absolute_absence_proven",
+          "compatible",
+          "complete_within_budget",
+          "coordinates_transformed",
+          "left_reference",
+          "pages_read",
+          "paths",
+          "right_reference",
+          "transformation_required",
+          "visited"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F13": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve method preconditions, instruments, domains, and evidence from persisted relations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F13",
+        "inputs": [
+          "edge_limit",
+          "method_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "method.preconditions.resolve.graph_v039",
+        "operation_id": "method.preconditions.resolve.graph",
+        "outputs": [
+          "declared_prerequisites",
+          "linked_records",
+          "method",
+          "missing_method",
+          "resolved_links",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare method application and target contexts; transfer remains conditional until all required conditions match.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F13",
+        "inputs": [
+          "method",
+          "source_context",
+          "target_context"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "method.transfer.compare.contexts_v039",
+        "operation_id": "method.transfer.compare.contexts",
+        "outputs": [
+          "equivalence_inferred",
+          "shared_conditions",
+          "source_domain",
+          "target_domain",
+          "transfer_status",
+          "unmatched_method_conditions"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Check input/output contracts for composable method operations and report unmatched fields.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F13",
+        "inputs": [
+          "left",
+          "mapping",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "method.contracts.compatibility.check_v039",
+        "operation_id": "method.contracts.compatibility.check",
+        "outputs": [
+          "compatible",
+          "field_meaning_verified",
+          "matched_fields",
+          "unmatched_outputs"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Retrieve persisted method experiences with conditions, outcomes, and limitations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F13",
+        "inputs": [
+          "limit",
+          "method_id",
+          "query"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "method.experience.retrieve.applications_v039",
+        "operation_id": "method.experience.retrieve.applications",
+        "outputs": [
+          "experiences",
+          "method_id",
+          "performance_inferred",
+          "ranking"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F14": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Persist a resumable keyset graph search with frontier, active node, cursor, and limits.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F14",
+        "inputs": [
+          "batch_pages",
+          "direction",
+          "goal_id",
+          "job_id",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "start_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "path.exploration.stage.persisted_v039",
+        "operation_id": "path.exploration.stage.persisted",
+        "outputs": [
+          "frontier_count",
+          "job_id",
+          "network_requested",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Continue a graph search from its saved cursor and return only newly discovered paths and nodes.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F14",
+        "inputs": [
+          "batch_pages",
+          "direction",
+          "goal_id",
+          "job_id",
+          "max_depth",
+          "page_size",
+          "predicate",
+          "start_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "path.exploration.resume.persisted_v039",
+        "operation_id": "path.exploration.resume.persisted",
+        "outputs": [
+          "frontier_count",
+          "job_id",
+          "network_requested",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve open path dependencies against available records and identify missing source or method links.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F14",
+        "inputs": [
+          "edge_limit",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "path.open.dependencies.resolve.graph_v039",
+        "operation_id": "path.open.dependencies.resolve.graph",
+        "outputs": [
+          "missing_references",
+          "network_requested",
+          "record",
+          "truncated",
+          "unresolved_links"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve knowledge records reachable from a path and the methods declared necessary to exploit them.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F14",
+        "inputs": [
+          "edge_limit",
+          "path_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "path.knowledge.accessible.resolve_v039",
+        "operation_id": "path.knowledge.accessible.resolve",
+        "outputs": [
+          "access_authorization_inferred",
+          "knowledge",
+          "methods",
+          "path",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F15": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Solve a bounded explicit linear symbolic system with local SymPy and return unresolved symbols.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "equations",
+          "symbols"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.symbolic.system.solve.bounded_v039",
+        "operation_id": "science.symbolic.system.solve.bounded",
+        "outputs": [
+          "dependency",
+          "reason",
+          "solutions",
+          "status",
+          "symbolic_solution_not_empirical_validation",
+          "unresolved_symbols"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Evaluate an allowlisted expression from explicit finite typed values and declared output units.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "expression",
+          "output_unit",
+          "values"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.expression.evaluate.typed_v039",
+        "operation_id": "science.expression.evaluate.typed",
+        "outputs": [
+          "execution_kind",
+          "output_unit",
+          "result",
+          "typed_inputs",
+          "unit_propagation_performed"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Assess model application conditions against persisted observations and caller-supplied context.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "context",
+          "model_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.model.conditions.assess.persisted_v039",
+        "operation_id": "science.model.conditions.assess.persisted",
+        "outputs": [
+          "applicability_complete",
+          "checks",
+          "model",
+          "unknown",
+          "unmet"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Align measurement series only on compatible time, unit, reference, and conditions.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "items",
+          "join_key",
+          "reference_system",
+          "series",
+          "units"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.measurement.series.align.context_v039",
+        "operation_id": "science.measurement.series.align.context",
+        "outputs": [
+          "aligned",
+          "alignment_key",
+          "excluded",
+          "unit_conversion_performed",
+          "unmatched_keys"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compare calculation records by expression, inputs, units, engine, and source lineage.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "left",
+          "right"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.calculations.compare.provenance_v039",
+        "operation_id": "science.calculations.compare.provenance",
+        "outputs": [
+          "all_differences",
+          "empirical_validation_claimed",
+          "identical_calculation_inputs",
+          "provenance_differences"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Qualify residuals by alignment, domain, uncertainty, sample count, and non-validation limits.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F15",
+        "inputs": [
+          "limits",
+          "residuals"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "science.residuals.qualify.limits_v039",
+        "operation_id": "science.residuals.qualify.limits",
+        "outputs": [
+          "excluded_count",
+          "limits",
+          "max_absolute_residual",
+          "mean_absolute_residual",
+          "uncertainty_available",
+          "usable_count",
+          "validation_status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F16": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Identify missing relation types needed to connect world, concept, method, and path records.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F16",
+        "inputs": [
+          "edge_limit",
+          "record_id",
+          "required_forms"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.relation.gaps.identify.forms_v039",
+        "operation_id": "knowledge.relation.gaps.identify.forms",
+        "outputs": [
+          "absence_claimed",
+          "missing_forms",
+          "present_forms",
+          "record_id",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Plan source and method retrieval for relation gaps without asserting the missing relation.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F16",
+        "inputs": [
+          "missing_relation_types",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.relation.gap.plan.sources_v039",
+        "operation_id": "knowledge.relation.gap.plan.sources",
+        "outputs": [
+          "acquisition_required",
+          "cached_sources",
+          "candidate_methods",
+          "missing_relation_types",
+          "network_requested",
+          "record_id",
+          "relation_asserted"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reintegrate a candidate relation only after explicit review state and resolvable provenance are supplied.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F16",
+        "inputs": [
+          "candidate",
+          "review_status",
+          "reviewer_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "relation.candidate.reintegrate.reviewed_v039",
+        "operation_id": "relation.candidate.reintegrate.reviewed",
+        "outputs": [
+          "epistemic_status",
+          "missing_parts",
+          "original_candidate_preserved",
+          "persisted",
+          "relation_id",
+          "scientific_truth_authority_inferred",
+          "status"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Resolve independent-origin lineage for supporting sources without counting derivative records twice.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F16",
+        "inputs": [
+          "source_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.source.corroboration.resolve.lineage_v039",
+        "operation_id": "knowledge.source.corroboration.resolve.lineage",
+        "outputs": [
+          "distinct_origin_count",
+          "independence_established",
+          "lineage",
+          "missing_source_ids"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct directly affected relations and representations for a conditional revision candidate.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F16",
+        "inputs": [
+          "budget",
+          "depth",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "revision.dependencies.reconstruct.impact_v039",
+        "operation_id": "revision.dependencies.reconstruct.impact",
+        "outputs": [
+          "affected_relations",
+          "direct_and_indirect_records",
+          "record_id",
+          "rewrite_performed",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F17": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Rebuild a typed subgraph from canonical records using all successive indexed pages within a declared budget.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F17",
+        "inputs": [
+          "depth",
+          "edge_page_budget",
+          "max_nodes",
+          "page_size",
+          "record_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.canonical.subgraph.rebuild.paged_v039",
+        "operation_id": "knowledge.canonical.subgraph.rebuild.paged",
+        "outputs": [
+          "depth",
+          "edge_pages",
+          "frontier_remaining",
+          "nodes",
+          "relations",
+          "snapshot_fallback_used",
+          "truncated",
+          "visited_count"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reconstruct a condensed representation only from its listed canonical references and report losses.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F17",
+        "inputs": [
+          "canonical_references",
+          "condensed"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.condensation.reconstruct.references_v039",
+        "operation_id": "knowledge.condensation.reconstruct.references",
+        "outputs": [
+          "canonical_records",
+          "condensed",
+          "content_source",
+          "exact_reconstruction_claimed",
+          "missing_references",
+          "reconstructed_records"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Trace source/evidence lineage through persisted derivation links with cycle and budget reporting.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F17",
+        "inputs": [
+          "budget",
+          "depth",
+          "predicates",
+          "record_ids"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.provenance.trace.transitive_v039",
+        "operation_id": "knowledge.provenance.trace.transitive",
+        "outputs": [
+          "cycles_or_revisit_count",
+          "lineage_relations",
+          "origin_independence_inferred",
+          "records",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Propagate known representation losses through a declared sequence of transforms.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F17",
+        "inputs": [
+          "available_fields",
+          "initial_losses",
+          "transforms"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.losses.propagate.transforms_v039",
+        "operation_id": "knowledge.losses.propagate.transforms",
+        "outputs": [
+          "cumulative_losses",
+          "full_reversibility",
+          "reconstructable_fields",
+          "steps"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Reactivate an incomplete knowledge chain from persisted intermediate records and unresolved dependencies.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F17",
+        "inputs": [
+          "chain_id",
+          "intermediate_ids",
+          "job_id",
+          "next_requirements"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.chain.reactivate.persisted_v039",
+        "operation_id": "knowledge.chain.reactivate.persisted",
+        "outputs": [
+          "business_status",
+          "chain",
+          "job_id",
+          "missing_ids",
+          "resolved_intermediates",
+          "resume_state_persisted"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ],
+    "F18": [
+      {
+        "classification": "new_substantial_capability",
+        "description": "Traverse world, concept, method, and path forms for one persisted record and report substantive content.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "edge_limit",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "knowledge.forms.explore.composed_v039",
+        "operation_id": "knowledge.forms.explore.composed",
+        "outputs": [],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose world record retrieval, concept links, and applicable methods with conditions and evidence.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "edge_limit",
+          "record_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.world.to.method_v039",
+        "operation_id": "composite.world.to.method",
+        "outputs": [
+          "business_status",
+          "concepts",
+          "methods",
+          "missing_forms",
+          "paths",
+          "truncated",
+          "world_record"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose concept structure, missing aspects, source paths, and methods for deepening.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "concept_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.concept.to.paths_v039",
+        "operation_id": "composite.concept.to.paths",
+        "outputs": [
+          "business_status",
+          "concept",
+          "deepening_plan",
+          "explanation"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose a method with its phenomena, observations, domains, and source-backed applications.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "edge_limit",
+          "method_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.method.to.world_v039",
+        "operation_id": "composite.method.to.world",
+        "outputs": [
+          "business_status",
+          "concepts",
+          "method",
+          "missing_method",
+          "relations",
+          "sources",
+          "truncated",
+          "world_applications"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose a persisted path with reachable knowledge, evidence, and exploitation methods.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "path_id"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.path.to.knowledge_v039",
+        "operation_id": "composite.path.to.knowledge",
+        "outputs": [
+          "business_status",
+          "knowledge",
+          "methods",
+          "path",
+          "truncated"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Compose supplied document segmentation, claim candidates, citation resolution, synthesis, and inverse references.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "claim_limit",
+          "conditions",
+          "methods",
+          "open_questions",
+          "references",
+          "source_id",
+          "text",
+          "title"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.document.lifecycle_v039",
+        "operation_id": "composite.document.lifecycle",
+        "outputs": [
+          "business_status",
+          "citations",
+          "claims",
+          "execution_status",
+          "missing_parts",
+          "sections",
+          "source",
+          "synthesis",
+          "unconsulted_content_claimed"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Exercise an unanticipated domain through schema, properties, relations, concepts, methods, and representations.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "records",
+          "schema"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "composite.domain.unknown.exercise.deep_v039",
+        "operation_id": "composite.domain.unknown.exercise.deep",
+        "outputs": [
+          "business_status",
+          "classification",
+          "concepts",
+          "domain",
+          "methods",
+          "relations",
+          "specialized_engine_created"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Check operation input/output compatibility by declared contract fields without executing side effects.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "field_mapping",
+          "source_contract",
+          "target_contract"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "interface.contract.compatibility.typed_v039",
+        "operation_id": "interface.contract.compatibility.typed",
+        "outputs": [
+          "compatible",
+          "field_semantics_verified",
+          "missing_inputs",
+          "side_effects_performed",
+          "unused_outputs"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "TESTED_PASS",
+        "version": "0.39"
+      },
+      {
+        "classification": "new_substantial_capability",
+        "description": "Export a bounded typed result and provenance links in a consumer-neutral structure.",
+        "execution_status": "REGISTERED; execution receipts reported separately",
+        "family": "F18",
+        "inputs": [
+          "fields",
+          "result"
+        ],
+        "limits": "Registration and invocation do not establish semantic completeness or scientific validity.",
+        "name": "interface.result.export.typed_v039",
+        "operation_id": "interface.result.export.typed",
+        "outputs": [
+          "export",
+          "loss_reported",
+          "omitted_fields"
+        ],
+        "runtime_connected": true,
+        "schema_version": "1.0",
+        "status": "IMPLEMENTED",
+        "test_status": "IMPLEMENTED_NOT_INDIVIDUALLY_ASSERTED",
+        "version": "0.39"
+      }
+    ]
+  },
+  "four_knowledge_forms": {
+    "conceptual": "concepts, properties, mechanisms, laws and representations",
+    "methodological": "methods, prerequisites, instruments and applications",
+    "paths": "sources, evidence and routes to further knowledge",
+    "world": "world phenomena, events, states and observations"
+  },
+  "persisted_candidate_exercises": [
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "knowledge.world.concept.bridge_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "result_keys": [
+        "forms",
+        "missing_forms",
+        "record",
+        "semantic_links_inferred",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "PARTIAL_RESULT",
+      "capability": "phenomenon.fourform.reconstruct_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "business_status",
+        "conceptual_form",
+        "method_form",
+        "missing_forms",
+        "models",
+        "observations",
+        "path_form",
+        "truncated",
+        "world_construction",
+        "world_record"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "knowledge.relation.gaps.identify.forms_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": "054f9c22-a8a0-51fc-a5b9-66e2a2bf3a4e",
+      "result_keys": [
+        "absence_claimed",
+        "missing_forms",
+        "present_forms",
+        "record_id",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "knowledge.canonical.subgraph.rebuild.paged_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "depth",
+        "edge_pages",
+        "frontier_remaining",
+        "nodes",
+        "relations",
+        "snapshot_fallback_used",
+        "truncated",
+        "visited_count"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "timeline.entity.state.reconstruct_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "causal_inference",
+        "history",
+        "missing_record",
+        "record",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "model.structure.inspect.persisted_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": "1180dbce-3bfe-5872-9017-71be45a25811",
+      "result_keys": [
+        "assumptions",
+        "conditions",
+        "empirical_validity_established",
+        "equation",
+        "execution_class",
+        "execution_status",
+        "model",
+        "parameters",
+        "variables"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "path.knowledge.accessible.resolve_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "access_authorization_inferred",
+        "knowledge",
+        "methods",
+        "path",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "method.preconditions.resolve.graph_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "declared_prerequisites",
+        "linked_records",
+        "method",
+        "missing_method",
+        "resolved_links",
+        "truncated"
+      ],
+      "truncated": false
+    },
+    {
+      "business_status": "STRUCTURED_RESULT",
+      "capability": "knowledge.provenance.trace.transitive_v039",
+      "execution_status": "EXECUTED",
+      "missing_parts": [],
+      "record_id": null,
+      "result_keys": [
+        "cycles_or_revisit_count",
+        "lineage_relations",
+        "origin_independence_inferred",
+        "records",
+        "truncated"
+      ],
+      "truncated": false
+    }
+  ],
+  "version": "V0.39"
+}

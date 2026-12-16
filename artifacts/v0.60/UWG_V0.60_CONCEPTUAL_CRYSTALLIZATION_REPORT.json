@@ -1,0 +1,82 @@
+{
+  "version": "0.60",
+  "concept_crystals": [
+    {
+      "concept_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "crystal_id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+      "essential_properties": [],
+      "contextual_properties": [],
+      "invariants": [],
+      "mechanisms": [],
+      "contradictions": [],
+      "source_fragments_preserved": true
+    },
+    {
+      "concept_id": "02b5da0c-721d-5c8d-8481-afd64dffe476",
+      "crystal_id": "f0453b27-cf41-537c-b650-b409a947458c",
+      "essential_properties": [],
+      "contextual_properties": [],
+      "invariants": [],
+      "mechanisms": [],
+      "contradictions": [],
+      "source_fragments_preserved": true
+    },
+    {
+      "concept_id": "02a344f3-56c2-5d13-bd37-5d7932944369",
+      "crystal_id": "b1b3d6f2-25e7-54bb-9632-b5d15ffc14b0",
+      "essential_properties": [],
+      "contextual_properties": [],
+      "invariants": [],
+      "mechanisms": [],
+      "contradictions": [],
+      "source_fragments_preserved": true
+    },
+    {
+      "concept_id": "02952d87-ad60-584f-9538-3d1a46238a11",
+      "crystal_id": "81b7237b-c444-5b63-b061-297e3fefa15e",
+      "essential_properties": [],
+      "contextual_properties": [],
+      "invariants": [],
+      "mechanisms": [],
+      "contradictions": [],
+      "source_fragments_preserved": true
+    },
+    {
+      "concept_id": "028b405b-4e64-580a-a22d-3baef587b11b",
+      "crystal_id": "eaa868a1-e44d-5fa4-8134-8bff5d28f284",
+      "essential_properties": [],
+      "contextual_properties": [],
+      "invariants": [],
+      "mechanisms": [],
+      "contradictions": [],
+      "source_fragments_preserved": true
+    }
+  ],
+  "concrete_examples": [
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "concept.crystallize_deep.run_v060",
+      "input_id": "02b77ffd-bf33-57d8-829a-f3700f43c640",
+      "output_crystal_id": "48699af1-4143-5b55-9df3-fe4cf1e62bde",
+      "reused_in": "derived.execute_scientific_calc.v060"
+    },
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "phenomenon.reconstruct_g123.run_v060",
+      "input_id": "0008f97b-d745-5388-852e-106d72de0554",
+      "output_crystal_id": "fab17949-3428-5fc9-93e7-544da3c1069e",
+      "reused_in": "relation.multi_angle_simultaneous.build_v060"
+    },
+    {
+      "data_origin": "real_canonical_sqlite3",
+      "operator": "derived.execute_scientific_calc.v060",
+      "premises": [
+        "02b77ffd-bf33-57d8-829a-f3700f43c640",
+        "02b5da0c-721d-5c8d-8481-afd64dffe476"
+      ],
+      "output_id": "6086308d-304c-5653-96a4-262d7d8eb91f",
+      "result_value": 7.5,
+      "reused_in": "propagation.gain_crystallize.trigger_v060"
+    }
+  ]
+}
