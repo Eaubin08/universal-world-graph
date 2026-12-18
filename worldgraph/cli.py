@@ -41,7 +41,7 @@ def main(argv=None):
     campaign=sub.add_parser("scientific-campaign",help="Create, run, resume, or inspect a persistent campaign through UWG's canonical runtime")
     campaign.add_argument("action",choices=["create","run","resume","status","resume_dependencies","attach_local_file","reconcile"]); campaign.add_argument("payload",help="JSON object for the campaign action")
     patrimony=sub.add_parser("patrimony",help="Classify intellectual, experiential, methodological and operational graph records")
-    patrimony.add_argument("action",choices=["metrics","classify"]); patrimony.add_argument("payload",nargs="?",default="{}",help="JSON object; node_id required for classify")
+    patrimony.add_argument("action",choices=["metrics","classify","query"]); patrimony.add_argument("payload",nargs="?",default="{}",help="JSON object; node_id required for classify, query for query")
     structural=sub.add_parser("structural",help="Characterize concepts, extract/compare structures, transform them, or answer from grounded internal records")
     structural.add_argument("action",choices=["characterize","extract","from_propositions","invariants","compare","compare_subgraphs","discover","transform","parse_math","summary_structure","summary_transversal","answer"]); structural.add_argument("payload",help="JSON object for the selected structural operation")
     vertical=sub.add_parser("vertical-cognition",help="Run content segmentation and G1/G2/G3 transitions in the canonical graph")
@@ -69,7 +69,11 @@ def main(argv=None):
             try: payload=json.loads(args.payload)
             except json.JSONDecodeError as exc: parser.error(f"patrimony payload must be valid JSON: {exc}")
             if not isinstance(payload,dict): parser.error("patrimony payload must be a JSON object")
-            result=engine.public_api.patrimony(args.action,**payload)
+            if args.action=="query":
+                from .generic_exploitation_v097 import query_patrimony_by_content_v097
+                result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db)
+            else:
+                result=engine.public_api.patrimony(args.action,**payload)
         elif args.command=="structural":
             try: payload=json.loads(args.payload)
             except json.JSONDecodeError as exc: parser.error(f"structural payload must be valid JSON: {exc}")

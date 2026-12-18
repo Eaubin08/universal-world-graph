@@ -1,0 +1,104 @@
+{
+  "version": "0.98",
+  "timestamp": "2026-12-18T18:40:10.128957+00:00",
+  "http_endpoint": "/v1/patrimony/query",
+  "cli_command": "worldgraph patrimony query",
+  "read_only_verified": true,
+  "http_results": {
+    "thermal_coupled": {
+      "status": "OK",
+      "query": "thermal logistic coupled model",
+      "receipt_id": "feccc4f0-4856-5821-be92-6ff8f646da0b",
+      "matched_nodes": [
+        {
+          "id": "46bb0963-69fd-536d-a285-9cb47f9f1bf2",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "domain": "biology"
+        },
+        {
+          "id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+          "kind": "evidence",
+          "label": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+          "domain": "multidisciplinary"
+        },
+        {
+          "id": "8e94fc01-0586-4367-957a-8fb0167bc0ae",
+          "kind": "provenance",
+          "label": "8e94fc01-0586-4367-957a-8fb0167bc0ae",
+          "domain": "multidisciplinary"
+        },
+        {
+          "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "domain": "physics"
+        },
+        {
+          "id": "daabede5-b6e2-54c5-a8fb-37d10972c638",
+          "kind": "entity",
+          "label": "Isothermal",
+          "domain": "physics"
+        }
+      ],
+      "relations_traversed": 36,
+      "operators_dispatched": [
+        "exploration.transversal",
+        "model.dynamical_coupling_v094.exec_v094"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    "oscillator_diffusion": {
+      "status": "OK",
+      "query": "oscillator rlc diffusion",
+      "receipt_id": "bfec6837-4950-5be8-b805-4c47b7982b60",
+      "matched_nodes": [
+        {
+          "id": "02bde48d-7c4d-5c9d-9880-7c636391130d",
+          "kind": "linguistic_frame",
+          "label": "Parsed clause: derived",
+          "domain": "multidisciplinary"
+        },
+        {
+          "id": "8f9575c9-65fb-51cd-98d1-8459e4b0a976",
+          "kind": "linguistic_frame",
+          "label": "Recovered grammar frame: fr",
+          "domain": "multidisciplinary"
+        },
+        {
+          "id": "7d91431f-7d4b-50c4-8ed1-dc75a1297f66",
+          "kind": "knowledge",
+          "label": "law of diffusion",
+          "domain": "biology_and_earth_sciences"
+        },
+        {
+          "id": "61bc4d13-3de9-558f-9511-fea3b591bc43",
+          "kind": "knowledge",
+          "label": "Mathematical expression in Microsensors Measurements",
+          "domain": "biology_and_earth_sciences"
+        },
+        {
+          "id": "a3395afa-9cbf-5a86-b241-7bba07458cc3",
+          "kind": "linguistic_frame",
+          "label": "Parsed clause: =",
+          "domain": "multidisciplinary"
+        }
+      ],
+      "relations_traversed": 16,
+      "operators_dispatched": [
+        "exploration.transversal",
+        "generalization.cross_domain_and_network_v095.exec_v095"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    "riemann_abstention": {
+      "status": "justified_abstention",
+      "query": "riemann proof",
+      "reason": "Open mathematical problem cannot be claimed as solved without formal proof.",
+      "open_problem_proof_claimed": false,
+      "matched_nodes": [],
+      "relations_traversed": 0,
+      "operators_dispatched": []
+    }
+  }
+}

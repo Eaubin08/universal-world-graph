@@ -72,6 +72,10 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
                 if self.path=="/v1/patrimony/classify":
                     result=engine.public_api.patrimony("classify",node_id=payload.get("node_id",""))
                     self._json(200,result); return
+                if self.path=="/v1/patrimony/query":
+                    from .generic_exploitation_v097 import query_patrimony_by_content_v097
+                    result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db)
+                    self._json(200,result); return
                 if self.path=="/v1/summaries/compose":
                     result=engine.registry.invoke("summary.compose",engine.public_api._context("http-summary-compose"),payload)
                     self._json(200,result); return
