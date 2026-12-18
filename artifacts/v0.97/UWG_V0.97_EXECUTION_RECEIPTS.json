@@ -1,0 +1,164 @@
+{
+  "version": "0.97",
+  "timestamp": "2026-12-18T18:30:29.753865+00:00",
+  "receipt": {
+    "status": "OK",
+    "version": "0.97",
+    "total_contracts": 3074,
+    "new_contracts_added_v097": 0,
+    "canonical_nodes": 208292,
+    "canonical_relations": 207912,
+    "before_db_size_mb": 1743.91,
+    "after_db_size_mb": 1744.14,
+    "before_disk_free_gb": 65.385,
+    "after_disk_free_gb": 65.402,
+    "sqlite_integrity_check": "ok",
+    "generic_queries": {
+      "thermal_bio": {
+        "status": "OK",
+        "query": "thermal logistic coupled model",
+        "receipt_id": "feccc4f0-4856-5821-be92-6ff8f646da0b",
+        "matched_nodes": [
+          {
+            "id": "46bb0963-69fd-536d-a285-9cb47f9f1bf2",
+            "kind": "knowledge",
+            "label": "Acquired source representation",
+            "domain": "biology"
+          },
+          {
+            "id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+            "kind": "evidence",
+            "label": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "8e94fc01-0586-4367-957a-8fb0167bc0ae",
+            "kind": "provenance",
+            "label": "8e94fc01-0586-4367-957a-8fb0167bc0ae",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+            "kind": "knowledge",
+            "label": "Acquired source representation",
+            "domain": "physics"
+          },
+          {
+            "id": "daabede5-b6e2-54c5-a8fb-37d10972c638",
+            "kind": "entity",
+            "label": "Isothermal",
+            "domain": "physics"
+          },
+          {
+            "id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+            "kind": "evidence",
+            "label": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+            "kind": "provenance",
+            "label": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "59426aa0-81ed-5c0b-8022-a3701a484871",
+            "kind": "knowledge",
+            "label": "Source segment representation (segment:0001)",
+            "domain": "physics"
+          }
+        ],
+        "relations_traversed": 59,
+        "operators_dispatched": [
+          "exploration.transversal",
+          "model.dynamical_coupling_v094.exec_v094"
+        ],
+        "open_problem_proof_claimed": false
+      },
+      "oscillator_diffusion": {
+        "status": "OK",
+        "query": "oscillator rlc diffusion isomorphism",
+        "receipt_id": "7ff571b1-cba0-5af2-9fa7-a1e5dbb8a6d4",
+        "matched_nodes": [
+          {
+            "id": "02bde48d-7c4d-5c9d-9880-7c636391130d",
+            "kind": "linguistic_frame",
+            "label": "Parsed clause: derived",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "8f9575c9-65fb-51cd-98d1-8459e4b0a976",
+            "kind": "linguistic_frame",
+            "label": "Recovered grammar frame: fr",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "7d91431f-7d4b-50c4-8ed1-dc75a1297f66",
+            "kind": "knowledge",
+            "label": "law of diffusion",
+            "domain": "biology_and_earth_sciences"
+          },
+          {
+            "id": "61bc4d13-3de9-558f-9511-fea3b591bc43",
+            "kind": "knowledge",
+            "label": "Mathematical expression in Microsensors Measurements",
+            "domain": "biology_and_earth_sciences"
+          },
+          {
+            "id": "a3395afa-9cbf-5a86-b241-7bba07458cc3",
+            "kind": "linguistic_frame",
+            "label": "Parsed clause: =",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "8b2e1629-6cf5-51cf-8ae7-fb9260315fe6",
+            "kind": "linguistic_frame",
+            "label": "Recovered grammar frame: fr",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "39a77fb9-8aa7-5539-ae82-b531e6bddabc",
+            "kind": "linguistic_frame",
+            "label": "Recovered grammar frame: fr",
+            "domain": "multidisciplinary"
+          },
+          {
+            "id": "9549eec8-7fca-5647-a168-48c5df52c5f2",
+            "kind": "linguistic_frame",
+            "label": "Recovered grammar frame: fr",
+            "domain": "multidisciplinary"
+          }
+        ],
+        "relations_traversed": 19,
+        "operators_dispatched": [
+          "exploration.transversal",
+          "generalization.cross_domain_and_network_v095.exec_v095"
+        ],
+        "open_problem_proof_claimed": false
+      },
+      "abstention": {
+        "status": "justified_abstention",
+        "query": "riemann proof open problem",
+        "reason": "Open mathematical problem cannot be claimed as solved without formal proof.",
+        "open_problem_proof_claimed": false,
+        "matched_nodes": [],
+        "relations_traversed": 0,
+        "operators_dispatched": []
+      }
+    },
+    "restart_persistence_verified": true,
+    "unblocking": {
+      "status": "OK",
+      "blocked_candidates_observed": 200,
+      "nodes_unblocked_v097": 200,
+      "unblock_edges_created": 200
+    },
+    "synthetic_nodes_qualified": 298,
+    "synthetic_dependent_edges_qualified": 138,
+    "quarantine_second_memory_created": false,
+    "kx108_authority_preserved": true,
+    "freeze": "HOLD",
+    "release": "HOLD",
+    "release_readiness_recommendation": "READY_FOR_FOUNDER_RELEASE_REVIEW"
+  }
+}
