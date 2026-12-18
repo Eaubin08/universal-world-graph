@@ -1,0 +1,22 @@
+{
+  "version": "0.99",
+  "timestamp": "2026-12-18T18:56:31.377631+00:00",
+  "before": {
+    "nodes": 208292,
+    "relations": 207912,
+    "db_size_mb": 1744.14,
+    "disk_free_gb": 64.623
+  },
+  "after": {
+    "nodes": 208292,
+    "relations": 208601,
+    "db_size_mb": 1744.78,
+    "disk_free_gb": 64.623
+  },
+  "status": "OK",
+  "blocked_candidates_observed": 689,
+  "nodes_unblocked": 689,
+  "nodes_unblocked_v097": 689,
+  "unblock_edges_created": 689,
+  "remaining_blocked_after": 0
+}
