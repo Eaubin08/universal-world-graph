@@ -1,0 +1,73 @@
+{
+  "version": "1.01",
+  "timestamp": "2026-12-18T19:23:35.345191+00:00",
+  "fts5_index": {
+    "status": "OK",
+    "fts5_indexed_nodes": 207994
+  },
+  "read_only_verified": true,
+  "benchmark_results": [
+    {
+      "label": "physics_oscillator_rlc",
+      "query": "oscillator rlc diffusion isomorphism",
+      "latency_ms": 28.39,
+      "fts5_used": true,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 15
+    },
+    {
+      "label": "biology_thermal_coupled",
+      "query": "thermal logistic coupled feedback regulation",
+      "latency_ms": 5.05,
+      "fts5_used": true,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 20
+    },
+    {
+      "label": "history_gibbs_tree34",
+      "query": "gibbs equilibrium tree34 history",
+      "latency_ms": 4.35,
+      "fts5_used": true,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 45
+    },
+    {
+      "label": "math_conservation_topology",
+      "query": "conservation symmetry invariance topology",
+      "latency_ms": 2.85,
+      "fts5_used": true,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 80
+    },
+    {
+      "label": "abstention_riemann",
+      "query": "riemann proof",
+      "latency_ms": 1.83,
+      "fts5_used": false,
+      "status": "justified_abstention",
+      "matched_count": 0,
+      "relations_traversed": 0
+    },
+    {
+      "label": "abstention_navier_stokes",
+      "query": "navier-stokes global regularity proof",
+      "latency_ms": 26.55,
+      "fts5_used": false,
+      "status": "justified_abstention",
+      "matched_count": 0,
+      "relations_traversed": 0
+    }
+  ],
+  "execute_true_sample": {
+    "status": "OK",
+    "fts5_used": true,
+    "operators_executed": [
+      "exploration.transversal",
+      "generalization.cross_domain_and_network_v095.exec_v095"
+    ]
+  }
+}

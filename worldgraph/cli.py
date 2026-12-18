@@ -71,7 +71,7 @@ def main(argv=None):
             if not isinstance(payload,dict): parser.error("patrimony payload must be a JSON object")
             if args.action=="query":
                 from .generic_exploitation_v097 import query_patrimony_by_content_v097
-                result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db)
+                result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db,execute=bool(payload.get("execute",False)),engine=engine)
             else:
                 result=engine.public_api.patrimony(args.action,**payload)
         elif args.command=="structural":
