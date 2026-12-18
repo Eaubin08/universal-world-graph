@@ -132,16 +132,20 @@ def exec_bio_history_interdisciplinary_v091(ctx: Any, payload: dict[str, Any]) -
     delta_g_j = delta_h_j - temp_k * delta_s_j_k
     k_eq = math.exp(-delta_g_j / (gas_r * temp_k))
 
-    conn = _connect(db_path)
-    try:
-        bio_count = conn.execute(
-            "SELECT COUNT(*) FROM nodes WHERE lower(kind) LIKE '%biolog%' OR lower(payload) LIKE '%cellular%' OR lower(payload) LIKE '%mycelium%'"
-        ).fetchone()[0]
-        hist_count = conn.execute(
-            "SELECT COUNT(*) FROM nodes WHERE lower(kind) IN ('historical_event','period','civilization','symbol') OR lower(payload) LIKE '%cuneiform%'"
-        ).fetchone()[0]
-    finally:
-        conn.close()
+    if payload.get("read_only_fast", False):
+        bio_count = 0
+        hist_count = 0
+    else:
+        conn = _connect(db_path)
+        try:
+            bio_count = conn.execute(
+                "SELECT COUNT(*) FROM nodes WHERE lower(kind) LIKE '%biolog%' OR lower(payload) LIKE '%cellular%' OR lower(payload) LIKE '%mycelium%'"
+            ).fetchone()[0]
+            hist_count = conn.execute(
+                "SELECT COUNT(*) FROM nodes WHERE lower(kind) IN ('historical_event','period','civilization','symbol') OR lower(payload) LIKE '%cuneiform%'"
+            ).fetchone()[0]
+        finally:
+            conn.close()
 
     return {
         "status": "OK",

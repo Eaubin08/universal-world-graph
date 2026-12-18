@@ -1,0 +1,37 @@
+{
+  "version": "1.02",
+  "timestamp": "2026-12-18T19:37:52.017795+00:00",
+  "fts5_index": {
+    "status": "OK",
+    "fts5_indexed_nodes": 207994,
+    "fts5_triggers_active": true
+  },
+  "fts5_triggers_count": 3,
+  "strict_read_only_verified": true,
+  "exec_benchmarks": [
+    {
+      "label": "exec_physics_oscillator_rlc",
+      "latency_ms": 53.83,
+      "fts5_used": true,
+      "operators_executed": [
+        "generalization.cross_domain_and_network_v095.exec_v095"
+      ]
+    },
+    {
+      "label": "exec_biology_thermal_coupled",
+      "latency_ms": 16306.25,
+      "fts5_used": true,
+      "operators_executed": [
+        "model.dynamical_coupling_v094.exec_v094"
+      ]
+    },
+    {
+      "label": "exec_history_gibbs_tree34",
+      "latency_ms": 14.12,
+      "fts5_used": true,
+      "operators_executed": [
+        "science.bio_history_interdisciplinary_v091.exec_v091"
+      ]
+    }
+  ]
+}

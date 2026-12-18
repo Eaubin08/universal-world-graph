@@ -104,9 +104,9 @@ def exec_cross_domain_and_network_v095(ctx: Any, payload: dict[str, Any]) -> dic
         "reason": "Nonlinear convective term breaks linear superposition outside infinitesimal perturbation regime",
     }
 
-    # 4. Execute cross-version operators with real traces
+    # 4. Execute cross-version operators with real traces (skipped in fast read-only mode)
     operator_traces: list[dict[str, Any]] = []
-    if registry is not None:
+    if registry is not None and not payload.get("read_only_fast", False):
         for op_name, op_payload in [
             ("exploration.transversal", {}),
             ("science.novel_compositions_v089.exec_v089", {}),
@@ -125,31 +125,34 @@ def exec_cross_domain_and_network_v095(ctx: Any, payload: dict[str, Any]) -> dic
         v094_nodes = [
             r["id"]
             for r in conn.execute(
-                "SELECT id FROM nodes WHERE id LIKE 'v094-derived-%' ORDER BY updated_at DESC LIMIT 6"
+                "SELECT id FROM nodes WHERE id LIKE 'v094-derived-%' LIMIT 6"
             ).fetchall()
         ]
         if not v094_nodes:
             v094_nodes = ["v094-derived-fallback"]
 
-        # Specialize >500 network bridges (V0.90-V0.94)
-        bridge_rows = conn.execute(
-            """
-            SELECT e.id, e.source, e.target, e.semantic_domain, n1.payload AS src_payload
-            FROM edges e
-            LEFT JOIN nodes n1 ON n1.id = e.source
-            WHERE e.predicate IN (
-                'INTEGRAL_COMBINATORIAL_BRIDGE_V090',
-                'MASSIVE_ACTIVATION_BRIDGE_V091',
-                'HISTORICAL_ACTIVATION_BRIDGE_V092',
-                'FIRST_PASS_COMPLETION_BRIDGE_V093',
-                'PROPERTY_MECHANISM_V094',
-                'CONDITION_LAW_V094'
-            )
-            ORDER BY e.rowid DESC
-            LIMIT ?
-            """,
-            (specialize_limit,),
-        ).fetchall()
+        # Specialize >500 network bridges (V0.90-V0.94); skipped in fast read-only consumer mode
+        if payload.get("read_only_fast", False):
+            bridge_rows = []
+        else:
+            bridge_rows = conn.execute(
+                """
+                SELECT e.id, e.source, e.target, e.semantic_domain, n1.payload AS src_payload
+                FROM edges e
+                LEFT JOIN nodes n1 ON n1.id = e.source
+                WHERE e.predicate IN (
+                    'INTEGRAL_COMBINATORIAL_BRIDGE_V090',
+                    'MASSIVE_ACTIVATION_BRIDGE_V091',
+                    'HISTORICAL_ACTIVATION_BRIDGE_V092',
+                    'FIRST_PASS_COMPLETION_BRIDGE_V093',
+                    'PROPERTY_MECHANISM_V094',
+                    'CONDITION_LAW_V094'
+                )
+                ORDER BY e.rowid DESC
+                LIMIT ?
+                """,
+                (specialize_limit,),
+            ).fetchall()
 
         specialized_edges = []
         predicate_counts: dict[str, int] = {}
