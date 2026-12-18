@@ -1,0 +1,20 @@
+{
+  "version": "1.00",
+  "timestamp": "2026-12-18T19:12:32.822073+00:00",
+  "canonical_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "canonical_nodes": 208292,
+  "canonical_relations": 208601,
+  "total_contracts": 3074,
+  "remaining_blocked_intellectual_nodes": 0,
+  "sqlite_integrity_check": "ok",
+  "read_only_consumer_facade": "READY",
+  "http_endpoint": "POST /v1/patrimony/query",
+  "cli_command": "worldgraph patrimony query",
+  "kx108_authority_preserved": true,
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "founder_decision_options": [
+    "Approve read-only consumer facade for Obsidia engines while keeping FREEZE=HOLD on mutations",
+    "Keep global RELEASE=HOLD pending additional external confrontation"
+  ]
+}

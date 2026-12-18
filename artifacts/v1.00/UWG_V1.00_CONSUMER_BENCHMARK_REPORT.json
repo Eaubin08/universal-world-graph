@@ -1,0 +1,79 @@
+{
+  "version": "1.00",
+  "timestamp": "2026-12-18T19:12:32.822073+00:00",
+  "read_only_verified": true,
+  "queries_tested": 6,
+  "benchmark_results": [
+    {
+      "label": "physics_oscillator_rlc",
+      "query": "oscillator rlc diffusion isomorphism",
+      "latency_ms": 10035.95,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 16,
+      "operators_dispatched": [
+        "exploration.transversal",
+        "generalization.cross_domain_and_network_v095.exec_v095"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    {
+      "label": "biology_thermal_coupled",
+      "query": "thermal logistic coupled feedback regulation",
+      "latency_ms": 8186.42,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 16,
+      "operators_dispatched": [
+        "exploration.transversal",
+        "model.dynamical_coupling_v094.exec_v094"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    {
+      "label": "history_gibbs_tree34",
+      "query": "gibbs equilibrium tree34 history",
+      "latency_ms": 20.25,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 45,
+      "operators_dispatched": [
+        "exploration.transversal",
+        "science.bio_history_interdisciplinary_v091.exec_v091"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    {
+      "label": "math_conservation_topology",
+      "query": "conservation symmetry invariance topology",
+      "latency_ms": 12.23,
+      "status": "OK",
+      "matched_count": 5,
+      "relations_traversed": 80,
+      "operators_dispatched": [
+        "exploration.transversal"
+      ],
+      "open_problem_proof_claimed": false
+    },
+    {
+      "label": "abstention_riemann",
+      "query": "riemann proof",
+      "latency_ms": 1.54,
+      "status": "justified_abstention",
+      "matched_count": 0,
+      "relations_traversed": 0,
+      "operators_dispatched": [],
+      "open_problem_proof_claimed": false
+    },
+    {
+      "label": "abstention_navier_stokes",
+      "query": "navier-stokes global regularity proof",
+      "latency_ms": 1.44,
+      "status": "justified_abstention",
+      "matched_count": 0,
+      "relations_traversed": 0,
+      "operators_dispatched": [],
+      "open_problem_proof_claimed": false
+    }
+  ]
+}
