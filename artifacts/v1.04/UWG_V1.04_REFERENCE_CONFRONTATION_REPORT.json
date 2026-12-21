@@ -1,0 +1,36 @@
+{
+  "version": "1.04",
+  "timestamp": "2026-12-21T18:44:31.769738+00:00",
+  "strict_read_only_verified": true,
+  "confrontations": [
+    {
+      "model": "science.novel_compositions_v089.exec_v089",
+      "reference": "IAU 2012 nominal Total Solar Irradiance (1361.0 W/m^2)",
+      "computed_value": 1366.8318,
+      "reference_value": 1361.0,
+      "relative_error_pct": 0.4285,
+      "within_tolerance": true
+    },
+    {
+      "model": "science.bio_history_interdisciplinary_v091.exec_v091",
+      "reference": "Thermodynamic identity Delta G = -R*T*ln(K_eq) at 298.15 K",
+      "computed_value": -32957.6,
+      "reference_value": -32957.59,
+      "absolute_error_j_mol": 0.005,
+      "within_tolerance": true
+    },
+    {
+      "model": "model.dynamical_coupling_v094.exec_v094",
+      "reference": "Local linearization residual > 0 and global_equivalence_claimed == False",
+      "computed_value": 0.64111,
+      "within_tolerance": true
+    },
+    {
+      "model": "generalization.cross_domain_and_network_v095.exec_v095",
+      "reference": "Oscillator <-> RLC isomorphism residual < 1e-6 & nonlinear turbulence blocked",
+      "computed_value": 0.0,
+      "within_tolerance": true
+    }
+  ],
+  "all_within_tolerance": true
+}

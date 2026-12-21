@@ -1,0 +1,23 @@
+{
+  "version": "1.04",
+  "timestamp": "2026-12-21T18:52:36.241114+00:00",
+  "status": "TESTED_PASS",
+  "total_contracts": 3074,
+  "canonical_nodes": 208292,
+  "canonical_relations": 208677,
+  "confrontations_passed": 4,
+  "confrontations_total": 4,
+  "before_db_size_mb": 3328.59,
+  "after_db_size_mb": 3328.59,
+  "before_disk_free_gb": 54.189,
+  "after_disk_free_gb": 54.187,
+  "strict_read_only_verified": true,
+  "kx108_authority_preserved": true,
+  "freeze": "HOLD",
+  "release": "HOLD",
+  "post_pytest_isolation_verified": true,
+  "pytest_passed": 492,
+  "pytest_skipped": 1,
+  "pytest_failed": 0,
+  "per_version_sqlite_copies": 0
+}
