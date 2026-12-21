@@ -191,9 +191,9 @@ def exec_dynamical_coupling_v094(ctx: Any, payload: dict[str, Any]) -> dict[str,
     ea_over_r = 4500.0  # K
     r_coupled = r_bio * math.exp(-ea_over_r * ((1.0 / t_coupled) - (1.0 / t_ref)))
 
-    # 2. Execute real cross-version operators if registry is available
+    # 2. Execute real cross-version operators if registry is available (skipped in fast read-only mode)
     operator_traces: list[dict[str, Any]] = []
-    if registry is not None:
+    if registry is not None and not payload.get("read_only_fast", False):
         for op_name, op_payload in [
             ("exploration.transversal", {}),
             ("science.novel_compositions_v089.exec_v089", {}),
@@ -211,7 +211,7 @@ def exec_dynamical_coupling_v094(ctx: Any, payload: dict[str, Any]) -> dict[str,
         v093_models = [
             r["id"]
             for r in conn.execute(
-                "SELECT id FROM nodes WHERE id LIKE 'v093-derived-%' ORDER BY updated_at DESC LIMIT 6"
+                "SELECT id FROM nodes WHERE id LIKE 'v093-derived-%' LIMIT 6"
             ).fetchall()
         ]
         if not v093_models:
