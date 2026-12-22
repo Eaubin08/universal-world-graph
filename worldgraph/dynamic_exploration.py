@@ -83,8 +83,9 @@ def _compose_graph_paths(store, starts, max_depth, operation_budget):
 
 def _active_source_profiles(engine, catalog):
     profiles=[]
-    for profile in catalog["sources"]:
-        engine.store.put_node({"id":profile["id"],"record_type":"source_capability","label":profile["provider"],"domain":profile["domains"][0] if profile["domains"] else "unknown","payload":profile,"epistemic_status":"documented_interface","provenance_ids":[]},"source_capability")
+    if not getattr(engine, "read_only", False):
+        for profile in catalog["sources"]:
+            engine.store.put_node({"id":profile["id"],"record_type":"source_capability","label":profile["provider"],"domain":profile["domains"][0] if profile["domains"] else "unknown","payload":profile,"epistemic_status":"documented_interface","provenance_ids":[]},"source_capability")
     # These researched connectors are scoped to dynamic exploration. They must
     # not silently expand the legacy/general acquisition allowlist.
     return [p for p in catalog["sources"] if p.get("enabled") and _build_url(p,"test query",1)]

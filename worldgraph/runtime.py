@@ -70,10 +70,11 @@ class Orchestrator:
         return result
 
 class RuntimeEngine:
-    def __init__(self, database: str | Path | None = None, allowed_hosts: set[str] | None = None, allowed_file_roots: set[str] | None = None, semantic_model_client=None, vision_model_client=None):
+    def __init__(self, database: str | Path | None = None, allowed_hosts: set[str] | None = None, allowed_file_roots: set[str] | None = None, semantic_model_client=None, vision_model_client=None, *, read_only: bool = False):
         from .canonical_storage import resolve_runtime_db_path
         resolved_db = resolve_runtime_db_path(database, allow_implicit_in_test=False)
-        self.store=GraphStore(resolved_db); self.registry=CapabilityRegistry(); self.events=EventDispatcher()
+        self.read_only=bool(read_only)
+        self.store=GraphStore(resolved_db, read_only=self.read_only); self.registry=CapabilityRegistry(); self.events=EventDispatcher()
         self.scheduler=TaskScheduler(self.store); self.lifecycle=LifecycleManager()
         from .acquisition import SourceRegistry
         self.source_registry=SourceRegistry()
@@ -88,8 +89,9 @@ class RuntimeEngine:
         from .capabilities import install_capabilities
         install_capabilities(self)
         # Idempotently seed the sourced V0.9 method/dimension catalog in the
-        # same graph so method lookup is useful on first run and after restart.
-        self.registry.invoke("doctrine.materialize",RuntimeContext(self.store,"uwg-v0.9-doctrine-bootstrap"),{})
+        # same graph when running in read-write mode; never write in read_only mode.
+        if not self.read_only:
+            self.registry.invoke("doctrine.materialize",RuntimeContext(self.store,"uwg-v0.9-doctrine-bootstrap"),{})
         self.orchestrator=Orchestrator(self.registry,self.events); self.lifecycle.start()
         from .public_api import WorldGraphAPI
         self.public_api=WorldGraphAPI(self)

@@ -5,11 +5,21 @@ import json, sqlite3, threading
 from .contracts import to_json
 
 class GraphStore:
-    def __init__(self, path: str | Path):
+    def __init__(self, path: str | Path, *, read_only: bool = False):
         self.path=str(path)
+        self.read_only=bool(read_only)
+        self._lock=threading.RLock()
+        if self.read_only:
+            if self.path == ":memory:":
+                self.db=sqlite3.connect(self.path,check_same_thread=False)
+            else:
+                uri=f"file:{Path(self.path).resolve().as_posix()}?mode=ro"
+                self.db=sqlite3.connect(uri,uri=True,check_same_thread=False)
+            self.db.row_factory=sqlite3.Row
+            self.db.execute("PRAGMA query_only = ON")
+            return
         if self.path != ":memory:": Path(self.path).parent.mkdir(parents=True,exist_ok=True)
         self.db=sqlite3.connect(self.path,check_same_thread=False); self.db.row_factory=sqlite3.Row
-        self._lock=threading.RLock()
         self.db.executescript('''
           PRAGMA journal_mode=WAL;
           CREATE TABLE IF NOT EXISTS nodes(id TEXT PRIMARY KEY, kind TEXT NOT NULL, payload TEXT NOT NULL, updated_at TEXT DEFAULT CURRENT_TIMESTAMP);

@@ -11,6 +11,7 @@ def main(argv=None):
     epistemic.add_argument("operation",choices=["independence","corroborate","semantic-repetition","audit-legacy"]); epistemic.add_argument("payload",help="JSON object for the selected operation")
     serve=sub.add_parser("serve",help="Start the optional loopback JSON API")
     serve.add_argument("--enable-http",action="store_true",help="Explicitly enable the optional HTTP listener")
+    serve.add_argument("--read-only-consumer",action="store_true",help="Enforce GO_READONLY_CONSUMER allowlist and SQLite PRAGMA query_only=ON")
     serve.add_argument("--host",default="127.0.0.1"); serve.add_argument("--port",type=int,default=8765)
     doctrine=sub.add_parser("doctrine",help="Inspect or load the sourced V0.9 method and question catalog")
     doctrine_sub=doctrine.add_subparsers(dest="doctrine_action",required=True)
@@ -56,7 +57,12 @@ def main(argv=None):
         from .vision import OllamaVisionClient
         vision_client=OllamaVisionClient(os.getenv("WORLDGRAPH_VISION_MODEL","qwen2.5vl:3b"),os.getenv("WORLDGRAPH_OLLAMA_URL","http://127.0.0.1:11434"))
     from .canonical_storage import resolve_cli_db_path
-    engine=RuntimeEngine(resolve_cli_db_path(),hosts,roots,model_client,vision_client)
+    resolved_cli_db = resolve_cli_db_path()
+    use_read_only = (
+        (args.command=="serve" and getattr(args,"read_only_consumer",False))
+        or (args.command=="patrimony" and args.action in {"metrics","query","timeline","consumer-contract"} and os.path.exists(resolved_cli_db))
+    )
+    engine=RuntimeEngine(resolved_cli_db,hosts,roots,model_client,vision_client,read_only=use_read_only)
     try:
         if args.command=="status": result={"runtime":engine.lifecycle.state,"version":__import__("worldgraph").__version__,"capabilities":engine.registry.descriptors(),"storage":"sqlite","http_api":"disabled"}
         elif args.command=="summaries": result=engine.public_api.retrieve_summaries(args.query,args.limit)
@@ -148,7 +154,7 @@ def main(argv=None):
         elif args.command=="serve":
             if not args.enable_http: parser.error("HTTP is disabled; pass --enable-http to start the loopback API explicitly")
             from .http_api import serve as serve_http
-            serve_http(engine,args.host,args.port,enabled=True)
+            serve_http(engine,args.host,args.port,enabled=True,read_only_consumer=args.read_only_consumer)
             return 0
         else:
             context={"domain":args.domain}

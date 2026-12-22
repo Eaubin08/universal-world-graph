@@ -1,0 +1,102 @@
+"""UWG V1.10 Loopback Read-Only Consumer Client for external Obsidia engines."""
+from __future__ import annotations
+
+import json
+import urllib.request
+from typing import Any
+from urllib.parse import urlparse
+
+LOOPBACK_HOSTS = frozenset({"127.0.0.1", "localhost", "::1"})
+
+
+class ObsidiaReadOnlyConsumerClient:
+    """Zero-dependency loopback HTTP client restricted to UWG's GO_READONLY_CONSUMER surface.
+
+    Preserves KX108 authority unchanged and never invokes mutation endpoints.
+    """
+
+    def __init__(self, base_url: str = "http://127.0.0.1:8765", *, timeout: float = 15.0) -> None:
+        parsed = urlparse(base_url)
+        if parsed.scheme not in {"http"}:
+            raise ValueError(f"Unsupported scheme for loopback consumer client: {parsed.scheme!r}")
+        if (parsed.hostname or "").lower() not in LOOPBACK_HOSTS:
+            raise ValueError(f"Consumer client may only target loopback hosts, got: {parsed.hostname!r}")
+        self.base_url = base_url.rstrip("/")
+        self.timeout = float(timeout)
+
+    def _get_json(self, path: str) -> dict[str, Any]:
+        with urllib.request.urlopen(f"{self.base_url}{path}", timeout=self.timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    def _post_json(self, path: str, payload: dict[str, Any]) -> dict[str, Any]:
+        data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        req = urllib.request.Request(
+            f"{self.base_url}{path}",
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    def contract(self) -> dict[str, Any]:
+        """Inspect UWG's read-only consumer contract and governance flags."""
+        return self._get_json("/v1/consumer/contract")
+
+    def metrics(self) -> dict[str, Any]:
+        """Retrieve canonical patrimony metrics (strict read-only)."""
+        return self._get_json("/v1/patrimony/metrics")
+
+    def query(self, query_text: str, *, limit: int = 8, execute: bool = True) -> dict[str, Any]:
+        """Run an FTS5 patrimony query with optional fast read-only execution."""
+        return self._post_json(
+            "/v1/patrimony/query",
+            {"query": query_text, "limit": int(limit), "execute": bool(execute)},
+        )
+
+    def timeline(
+        self,
+        *,
+        temporality: str | None = None,
+        domain: str | None = None,
+        start_year: int | None = None,
+        end_year: int | None = None,
+        trace_from: str | None = None,
+        max_depth: int = 4,
+        limit: int = 50,
+    ) -> dict[str, Any]:
+        """Query the Universal Chronological Frieze and trace interdependency chains."""
+        payload: dict[str, Any] = {"max_depth": int(max_depth), "limit": int(limit)}
+        if temporality is not None:
+            payload["temporality"] = temporality
+        if domain is not None:
+            payload["domain"] = domain
+        if start_year is not None:
+            payload["start_year"] = int(start_year)
+        if end_year is not None:
+            payload["end_year"] = int(end_year)
+        if trace_from is not None:
+            payload["trace_from"] = trace_from
+        return self._post_json("/v1/frieze/timeline", payload)
+
+    def verify_ready(self) -> dict[str, Any]:
+        """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
+        c = self.contract()
+        gov = c.get("governance", {})
+        snap = c.get("patrimony_snapshot", {})
+        checks = {
+            "readonly_consumer_release_go": gov.get("readonly_consumer_release") == "GO_READONLY_CONSUMER",
+            "binding_active": gov.get("read_only_consumer_binding_status") == "ACTIVE_READONLY_CONSUMER",
+            "freeze_mutations_hold": gov.get("freeze_mutations") == "HOLD",
+            "write_release_hold": gov.get("write_release") == "HOLD",
+            "kx108_unchanged": gov.get("kx108_authority") == "UNCHANGED",
+            "http_allowlist_enforced": bool(gov.get("http_readonly_allowlist_enforced")),
+            "sqlite_query_only_active": bool(gov.get("sqlite_query_only_active")),
+            "mutation_endpoints_hidden": c.get("mutation_endpoints_exposed_to_consumers") is False,
+            "fts5_ready": bool(snap.get("fts5_ready")),
+        }
+        return {
+            "ready": all(checks.values()),
+            "checks": checks,
+            "contract": c,
+        }

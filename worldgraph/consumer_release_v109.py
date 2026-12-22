@@ -25,11 +25,34 @@ READ_ONLY_CLI_COMMANDS = [
 ]
 
 
+READ_ONLY_GET_PATHS = frozenset({
+    "/v1/consumer/contract",
+    "/v1/patrimony/metrics",
+    "/v1/frieze/timeline",
+})
+
+READ_ONLY_POST_PATHS = frozenset({
+    "/v1/patrimony/query",
+    "/v1/frieze/timeline",
+})
+
+FOUNDER_READONLY_CONSUMER_SIGNOFF = {
+    "approved": True,
+    "decision": "GO_READONLY_CONSUMER",
+    "approved_by": "FOUNDER",
+    "approved_at": "2026-12-22T14:56:40+01:00",
+    "scope": "READ_ONLY_LOOPBACK_CONSUMER_ONLY",
+    "writes_frozen": True,
+    "kx108_unchanged": True,
+}
+
+
 def build_consumer_contract_v109(
     db_path: str | Path | None = None,
     *,
     conn: sqlite3.Connection | None = None,
     total_contracts: int | None = None,
+    read_only_consumer_enforced: bool | None = None,
 ) -> dict[str, Any]:
     """Return the verified read-only consumer contract for external Obsidia engines."""
     own_conn = conn is None
@@ -51,6 +74,7 @@ def build_consumer_contract_v109(
         frieze_periods = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'historical_period'").fetchone()[0]
         frieze_events = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'historical_event'").fetchone()[0]
         geo_problems = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'geopolitical_problem'").fetchone()[0]
+        query_only_pragma = bool(conn.execute("PRAGMA query_only").fetchone()[0])
     finally:
         if own_conn:
             conn.close()
@@ -58,6 +82,7 @@ def build_consumer_contract_v109(
     return {
         "status": "OK",
         "version": "1.09",
+        "activation_version": "1.10",
         "timestamp": utc_now(),
         "canonical_runtime": "UNIFIED",
         "canonical_db_path": str(db_path or resolve_canonical_db_path()),
@@ -79,7 +104,12 @@ def build_consumer_contract_v109(
             "kx108_authority": "UNCHANGED",
             "freeze_mutations": "HOLD",
             "release": "HOLD",
-            "read_only_consumer_binding_status": "READY_FOR_FOUNDER_ACTIVATION",
+            "write_release": "HOLD",
+            "readonly_consumer_release": "GO_READONLY_CONSUMER",
+            "read_only_consumer_binding_status": "ACTIVE_READONLY_CONSUMER",
+            "founder_signoff_readonly_consumer": dict(FOUNDER_READONLY_CONSUMER_SIGNOFF),
+            "http_readonly_allowlist_enforced": bool(read_only_consumer_enforced) if read_only_consumer_enforced is not None else False,
+            "sqlite_query_only_active": query_only_pragma,
             "per_version_sqlite_copies": 0,
             "synthetic_isolation": "MANDATORY",
         },

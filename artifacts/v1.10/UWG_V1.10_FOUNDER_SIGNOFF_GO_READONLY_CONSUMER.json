@@ -1,0 +1,56 @@
+{
+  "version": "1.10",
+  "timestamp": "2026-12-22T14:08:37.353888+00:00",
+  "founder_signoff": {
+    "approved": true,
+    "decision": "GO_READONLY_CONSUMER",
+    "approved_by": "FOUNDER",
+    "approved_at": "2026-12-22T14:56:40+01:00",
+    "scope": "READ_ONLY_LOOPBACK_CONSUMER_ONLY",
+    "writes_frozen": true,
+    "kx108_unchanged": true
+  },
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "read_only_consumer_binding_status": "ACTIVE_READONLY_CONSUMER"
+  },
+  "loopback_launch_command": "worldgraph serve --enable-http --read-only-consumer --host 127.0.0.1 --port 8765",
+  "python_client_module": "worldgraph.obsidia_consumer_client_v110.ObsidiaReadOnlyConsumerClient",
+  "allowed_http_endpoints": [
+    {
+      "method": "GET",
+      "path": "/v1/consumer/contract",
+      "purpose": "Inspect read-only consumer contract & governance flags"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/patrimony/metrics",
+      "purpose": "Inspect canonical patrimony counts and categories"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/patrimony/query",
+      "purpose": "FTS5 content query + optional read_only_fast execute=true"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/frieze/timeline",
+      "purpose": "Chronological frieze query by temporality/domain/years/trace"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/frieze/timeline",
+      "purpose": "JSON chronological frieze query & interdependency chain traversal"
+    }
+  ],
+  "allowed_cli_commands": [
+    "worldgraph patrimony metrics",
+    "worldgraph patrimony query '{\"query\": \"...\", \"execute\": true}'",
+    "worldgraph patrimony timeline '{\"domain\": \"physics\", \"trace_from\": \"...\"}'",
+    "worldgraph patrimony consumer-contract"
+  ]
+}

@@ -4,13 +4,28 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from .contracts import WorldGraphRequest
 
-def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
+def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_only_consumer=False):
     if not enabled: raise RuntimeError("HTTP API is disabled; pass enabled=True explicitly")
     if host not in {"127.0.0.1","::1","localhost"}: raise ValueError("HTTP API may bind only to loopback")
+    from .consumer_release_v109 import READ_ONLY_GET_PATHS, READ_ONLY_POST_PATHS, READ_ONLY_HTTP_ENDPOINTS
+    if read_only_consumer:
+        engine.store.db.execute("PRAGMA query_only = ON")
     class Handler(BaseHTTPRequestHandler):
         def _json(self, status, value):
             body=json.dumps(value,ensure_ascii=False).encode()
             self.send_response(status); self.send_header("Content-Type","application/json; charset=utf-8"); self.send_header("Content-Length",str(len(body))); self.end_headers(); self.wfile.write(body)
+        def _forbidden_readonly(self, method, path):
+            self._json(403,{
+                "status":"FORBIDDEN",
+                "error":"READ_ONLY_CONSUMER_MODE",
+                "method":method,
+                "path":path,
+                "freeze_mutations":"HOLD",
+                "write_release":"HOLD",
+                "readonly_consumer_release":"GO_READONLY_CONSUMER",
+                "kx108_authority":"UNCHANGED",
+                "allowed_endpoints":READ_ONLY_HTTP_ENDPOINTS,
+            })
         def _body(self):
             length=int(self.headers.get("Content-Length","0"))
             if length<=0 or length>1_000_000: raise ValueError("Invalid request body size")
@@ -18,6 +33,8 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
         def do_GET(self):
             from urllib.parse import urlparse,parse_qs
             parsed=urlparse(self.path)
+            if read_only_consumer and parsed.path not in READ_ONLY_GET_PATHS:
+                self._forbidden_readonly("GET", parsed.path); return
             query=parse_qs(parsed.query)
             try:
                 if parsed.path=="/v1/records":
@@ -55,12 +72,16 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
                     )
                 elif parsed.path=="/v1/consumer/contract":
                     from .consumer_release_v109 import build_consumer_contract_v109
-                    result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()))
+                    result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()),read_only_consumer_enforced=read_only_consumer)
                 else:
                     self.send_error(404); return
                 self._json(200,result)
             except Exception as exc: self.send_error(400,str(exc))
         def do_POST(self):
+            from urllib.parse import urlparse
+            req_path=urlparse(self.path).path
+            if read_only_consumer and req_path not in READ_ONLY_POST_PATHS:
+                self._forbidden_readonly("POST", req_path); return
             try:
                 payload=self._body()
                 if self.path=="/v1/semantics/analyze":
@@ -166,6 +187,6 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
         def log_message(self, fmt, *args): return
     return ThreadingHTTPServer((host,port),Handler)
 
-def serve(engine, host="127.0.0.1", port=8765, *, enabled=False):
-    server=create_server(engine,host,port,enabled=enabled)
+def serve(engine, host="127.0.0.1", port=8765, *, enabled=False, read_only_consumer=False):
+    server=create_server(engine,host,port,enabled=enabled,read_only_consumer=read_only_consumer)
     server.serve_forever()
