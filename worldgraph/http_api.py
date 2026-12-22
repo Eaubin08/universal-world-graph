@@ -78,6 +78,17 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/explore/overview":
+                    from .universe_overview_v113 import build_universe_overview_v113
+                    result=build_universe_overview_v113(engine.store.db,registry=engine.registry)
+                elif parsed.path=="/v1/explore/cluster":
+                    from .universe_overview_v113 import explore_cluster_v113
+                    result=explore_cluster_v113(
+                        engine.store.db,
+                        group_id=query.get("group",[None])[0],
+                        domain_group=query.get("domain_group",[None])[0],
+                        limit=int(query.get("limit",[24])[0]),
+                    )
                 elif parsed.path=="/v1/explore/graph":
                     from .interactive_explorer_v112 import explore_graph_v112
                     result=explore_graph_v112(

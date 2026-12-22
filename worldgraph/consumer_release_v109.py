@@ -10,7 +10,9 @@ from .canonical_storage import resolve_canonical_db_path
 from .contracts import utc_now
 
 READ_ONLY_HTTP_ENDPOINTS = [
-    {"method": "GET", "path": "/", "purpose": "Interactive visual mind-map explorer UI (strict read-only)"},
+    {"method": "GET", "path": "/", "purpose": "Complete UWG core & visual mind-map explorer UI (strict read-only)"},
+    {"method": "GET", "path": "/v1/explore/overview", "purpose": "Complete macro overview of 100% of nodes by UWG groups, relations by domains, capabilities, dimensions & frieze"},
+    {"method": "GET", "path": "/v1/explore/cluster", "purpose": "Drill-down constellation for any UWG core group or scientific domain group"},
     {"method": "GET", "path": "/v1/explore/graph", "purpose": "Interactive neighborhood graph & French cross-domain link resolver"},
     {"method": "GET", "path": "/v1/consumer/contract", "purpose": "Inspect read-only consumer contract & governance flags"},
     {"method": "GET", "path": "/v1/patrimony/metrics", "purpose": "Inspect canonical patrimony counts and categories"},
@@ -31,6 +33,8 @@ READ_ONLY_GET_PATHS = frozenset({
     "/",
     "/ui",
     "/favicon.ico",
+    "/v1/explore/overview",
+    "/v1/explore/cluster",
     "/v1/explore/graph",
     "/v1/consumer/contract",
     "/v1/patrimony/metrics",
