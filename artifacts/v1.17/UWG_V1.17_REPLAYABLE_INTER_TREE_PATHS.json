@@ -1,0 +1,2235 @@
+{
+  "version": "1.17",
+  "timestamp": "2026-12-22T18:21:35.858726+00:00",
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "canonical_promotion_status": "PENDING_FOUNDER_APPROVAL",
+    "ui_changes_in_v117": false,
+    "zero_duplicate_deletions": true,
+    "zero_fictive_targets": true
+  },
+  "summary": {
+    "total_qualified_replayable_paths": 29,
+    "pairs_covered": [
+      "T04<->T10",
+      "T11<->T12",
+      "T11<->T27",
+      "T11<->T31",
+      "T12<->T17",
+      "T18<->T24",
+      "T23<->T25",
+      "T31<->T32"
+    ],
+    "all_replays_passed": true,
+    "reciprocal_status_counts": {
+      "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION": 27,
+      "EXACT_RECIPROCAL_DIRECTED_EDGE": 2
+    }
+  },
+  "paths": [
+    {
+      "path_id": "v117-path-T11-T12-01",
+      "pair_key": "T11<->T12",
+      "pair_label": "Science <-> Technique",
+      "start_node": {
+        "id": "9b7abcab-d319-54e4-ae9a-722dc4458e84",
+        "label": "code and",
+        "kind": "concept",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "42f62fc1-c15d-4870-a36c-690ce0127833",
+          "source_id": "9b7abcab-d319-54e4-ae9a-722dc4458e84",
+          "target_id": "c4645f89-d5b4-54e4-accf-38e8fd9baf48",
+          "predicate": "CAUSES",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique CAUSES reliant T11 (concept) à T12 (concept)."
+        }
+      ],
+      "end_node": {
+        "id": "c4645f89-d5b4-54e4-accf-38e8fd9baf48",
+        "label": "an error if entered at a Python prompt",
+        "kind": "concept",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "9443b83f-ede3-50e8-8456-2c4447e38c09",
+          "kind": "assertion",
+          "label": "9443b83f-ede3-50e8-8",
+          "relation": "HAS_SOURCE_ASSERTION"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T12-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "42f62fc1-c15d-4870-a36c-690ce0127833",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "42f62fc1-c15d-4870-a36c-690ce0127833",
+            "source_id": "c4645f89-d5b4-54e4-accf-38e8fd9baf48",
+            "target_id": "9b7abcab-d319-54e4-ae9a-722dc4458e84",
+            "predicate": "INV(CAUSES)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T12-02",
+      "pair_key": "T11<->T12",
+      "pair_label": "Science <-> Technique",
+      "start_node": {
+        "id": "424b2c97-c838-5a25-a0cd-cf39425a67f2",
+        "label": "“heterogeneous”, meaning that they",
+        "kind": "concept",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "8c4b502c-edb0-4c30-92d7-a8ee9dc75d17",
+          "source_id": "424b2c97-c838-5a25-a0cd-cf39425a67f2",
+          "target_id": "fc93d4e1-3ae3-567f-92eb-f395503becb1",
+          "predicate": "CONTAINS",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique CONTAINS reliant T11 (concept) à T12 (concept)."
+        }
+      ],
+      "end_node": {
+        "id": "fc93d4e1-3ae3-567f-92eb-f395503becb1",
+        "label": "elements of a variety of types",
+        "kind": "concept",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "240556b8-92d6-518b-8314-f4ae7eb00d5b",
+          "kind": "assertion",
+          "label": "240556b8-92d6-518b-8",
+          "relation": "HAS_SOURCE_ASSERTION"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T12-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "8c4b502c-edb0-4c30-92d7-a8ee9dc75d17",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "8c4b502c-edb0-4c30-92d7-a8ee9dc75d17",
+            "source_id": "fc93d4e1-3ae3-567f-92eb-f395503becb1",
+            "target_id": "424b2c97-c838-5a25-a0cd-cf39425a67f2",
+            "predicate": "INV(CONTAINS)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T12-03",
+      "pair_key": "T11<->T12",
+      "pair_label": "Science <-> Technique",
+      "start_node": {
+        "id": "e9088400-b16a-5ffd-91f5-72db85a97e34",
+        "label": "a new list, but slicing an array returns a view : an object that",
+        "kind": "concept",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "ad22ba90-4e42-4c37-acd0-97d79df75c11",
+          "source_id": "e9088400-b16a-5ffd-91f5-72db85a97e34",
+          "target_id": "f8e70282-addb-5610-9827-73a2076a7225",
+          "predicate": "REFERS_TO",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique REFERS_TO reliant T11 (concept) à T12 (concept)."
+        }
+      ],
+      "end_node": {
+        "id": "f8e70282-addb-5610-9827-73a2076a7225",
+        "label": "the",
+        "kind": "concept",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "5e910507-3203-5dde-82fc-1a14b5001a5e",
+          "kind": "assertion",
+          "label": "5e910507-3203-5dde-8",
+          "relation": "HAS_SOURCE_ASSERTION"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T12-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "ad22ba90-4e42-4c37-acd0-97d79df75c11",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "ad22ba90-4e42-4c37-acd0-97d79df75c11",
+            "source_id": "f8e70282-addb-5610-9827-73a2076a7225",
+            "target_id": "e9088400-b16a-5ffd-91f5-72db85a97e34",
+            "predicate": "INV(REFERS_TO)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T12-04",
+      "pair_key": "T11<->T12",
+      "pair_label": "Science <-> Technique",
+      "start_node": {
+        "id": "994b2b79-6ae5-5515-9be8-643bcf73284a",
+        "label": "The shape of an array",
+        "kind": "concept",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "006e57e5-5ba3-4282-b9f4-210babac15e3",
+          "source_id": "994b2b79-6ae5-5515-9be8-643bcf73284a",
+          "target_id": "a75bc5ac-b8d2-520e-9b67-469f9fa6f18d",
+          "predicate": "IS_A",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique IS_A reliant T11 (concept) à T12 (concept)."
+        }
+      ],
+      "end_node": {
+        "id": "a75bc5ac-b8d2-520e-9b67-469f9fa6f18d",
+        "label": "tuple of non-negative integers that specify the",
+        "kind": "concept",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "b9ce2eef-7608-57fa-a8eb-218931073501",
+          "kind": "assertion",
+          "label": "b9ce2eef-7608-57fa-a",
+          "relation": "HAS_SOURCE_ASSERTION"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T12-04",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "006e57e5-5ba3-4282-b9f4-210babac15e3",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "006e57e5-5ba3-4282-b9f4-210babac15e3",
+            "source_id": "a75bc5ac-b8d2-520e-9b67-469f9fa6f18d",
+            "target_id": "994b2b79-6ae5-5515-9be8-643bcf73284a",
+            "predicate": "INV(IS_A)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T04-T10-01",
+      "pair_key": "T04<->T10",
+      "pair_label": "Langage <-> Sens",
+      "start_node": {
+        "id": "71ad5de7-4248-5842-acf6-78ce29e9efd3",
+        "label": "71ad5de7-4248-5842-a",
+        "kind": "semantic_proposition",
+        "tree_id": 4,
+        "tree_code": "T04",
+        "tree_name": "Arbre du Sens",
+        "branch_id": "T04.B1_MAPPING_SEMANTIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "ff059de5-228c-4ad1-b05c-0dded8a6fd4b",
+          "source_id": "71ad5de7-4248-5842-acf6-78ce29e9efd3",
+          "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "predicate": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (SOURCE_SUPPORTS_PROPOSITION_CANDIDATE) depuis T04 vers le pivot intermédiaire Groundwater Quality | U.S. Geological Survey."
+        },
+        {
+          "step": 2,
+          "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+          "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "target_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+          "predicate": "SOURCE_HAS_DONOR_ANALYSIS_FRAME",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (SOURCE_HAS_DONOR_ANALYSIS_FRAME) depuis le pivot intermédiaire vers T10."
+        }
+      ],
+      "end_node": {
+        "id": "6604358d-5749-5157-af4f-1efa8304d20c",
+        "label": "Recovered grammar frame: en",
+        "kind": "linguistic_frame",
+        "tree_id": 10,
+        "tree_code": "T10",
+        "tree_name": "Arbre du Langage",
+        "branch_id": "T10.B1_CADRES_LINGUISTIQUES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE"
+        },
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_HAS_DONOR_ANALYSIS_FRAME"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T04-T10-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "ff059de5-228c-4ad1-b05c-0dded8a6fd4b",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "source_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+            "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "predicate": "INV(SOURCE_HAS_DONOR_ANALYSIS_FRAME)"
+          },
+          {
+            "edge_id": "ff059de5-228c-4ad1-b05c-0dded8a6fd4b",
+            "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "target_id": "71ad5de7-4248-5842-acf6-78ce29e9efd3",
+            "predicate": "INV(SOURCE_SUPPORTS_PROPOSITION_CANDIDATE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T04-T10-02",
+      "pair_key": "T04<->T10",
+      "pair_label": "Langage <-> Sens",
+      "start_node": {
+        "id": "8193ee54-c2ec-59fd-bf8a-0e92ec9d5404",
+        "label": "8193ee54-c2ec-59fd-b",
+        "kind": "semantic_proposition",
+        "tree_id": 4,
+        "tree_code": "T04",
+        "tree_name": "Arbre du Sens",
+        "branch_id": "T04.B1_MAPPING_SEMANTIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "3f778d5a-acbb-4bd0-aa88-576d1f4ef272",
+          "source_id": "8193ee54-c2ec-59fd-bf8a-0e92ec9d5404",
+          "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "predicate": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (SOURCE_SUPPORTS_PROPOSITION_CANDIDATE) depuis T04 vers le pivot intermédiaire Groundwater Quality | U.S. Geological Survey."
+        },
+        {
+          "step": 2,
+          "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+          "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "target_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+          "predicate": "SOURCE_HAS_DONOR_ANALYSIS_FRAME",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (SOURCE_HAS_DONOR_ANALYSIS_FRAME) depuis le pivot intermédiaire vers T10."
+        }
+      ],
+      "end_node": {
+        "id": "6604358d-5749-5157-af4f-1efa8304d20c",
+        "label": "Recovered grammar frame: en",
+        "kind": "linguistic_frame",
+        "tree_id": 10,
+        "tree_code": "T10",
+        "tree_name": "Arbre du Langage",
+        "branch_id": "T10.B1_CADRES_LINGUISTIQUES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE"
+        },
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_HAS_DONOR_ANALYSIS_FRAME"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T04-T10-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "3f778d5a-acbb-4bd0-aa88-576d1f4ef272",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "source_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+            "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "predicate": "INV(SOURCE_HAS_DONOR_ANALYSIS_FRAME)"
+          },
+          {
+            "edge_id": "3f778d5a-acbb-4bd0-aa88-576d1f4ef272",
+            "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "target_id": "8193ee54-c2ec-59fd-bf8a-0e92ec9d5404",
+            "predicate": "INV(SOURCE_SUPPORTS_PROPOSITION_CANDIDATE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T04-T10-03",
+      "pair_key": "T04<->T10",
+      "pair_label": "Langage <-> Sens",
+      "start_node": {
+        "id": "b757e7bc-d104-5624-bb82-464e8b685874",
+        "label": "b757e7bc-d104-5624-b",
+        "kind": "semantic_proposition",
+        "tree_id": 4,
+        "tree_code": "T04",
+        "tree_name": "Arbre du Sens",
+        "branch_id": "T04.B1_MAPPING_SEMANTIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "ff521ded-e492-4c8e-a35a-3e7ca482fd50",
+          "source_id": "b757e7bc-d104-5624-bb82-464e8b685874",
+          "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "predicate": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (SOURCE_SUPPORTS_PROPOSITION_CANDIDATE) depuis T04 vers le pivot intermédiaire Groundwater Quality | U.S. Geological Survey."
+        },
+        {
+          "step": 2,
+          "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+          "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "target_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+          "predicate": "SOURCE_HAS_DONOR_ANALYSIS_FRAME",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (SOURCE_HAS_DONOR_ANALYSIS_FRAME) depuis le pivot intermédiaire vers T10."
+        }
+      ],
+      "end_node": {
+        "id": "6604358d-5749-5157-af4f-1efa8304d20c",
+        "label": "Recovered grammar frame: en",
+        "kind": "linguistic_frame",
+        "tree_id": 10,
+        "tree_code": "T10",
+        "tree_name": "Arbre du Langage",
+        "branch_id": "T10.B1_CADRES_LINGUISTIQUES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE"
+        },
+        {
+          "id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+          "kind": "source",
+          "label": "Groundwater Quality | U.S. Geological Survey",
+          "relation": "SOURCE_HAS_DONOR_ANALYSIS_FRAME"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T04-T10-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "ff521ded-e492-4c8e-a35a-3e7ca482fd50",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "e5760c16-a854-473b-ab39-3cda7c2bef4f",
+            "source_id": "6604358d-5749-5157-af4f-1efa8304d20c",
+            "target_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "predicate": "INV(SOURCE_HAS_DONOR_ANALYSIS_FRAME)"
+          },
+          {
+            "edge_id": "ff521ded-e492-4c8e-a35a-3e7ca482fd50",
+            "source_id": "429ac183-f187-5fde-9cd4-e9726466ed28",
+            "target_id": "b757e7bc-d104-5624-bb82-464e8b685874",
+            "predicate": "INV(SOURCE_SUPPORTS_PROPOSITION_CANDIDATE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T18-T24-01",
+      "pair_key": "T18<->T24",
+      "pair_label": "Mémoire <-> Transmission",
+      "start_node": {
+        "id": "6d257eb4-099c-5629-a463-9e68721f1d7e",
+        "label": "Cuneiform writing emerges in Sumer (OpenStax source claim)",
+        "kind": "world_event",
+        "tree_id": 18,
+        "tree_code": "T18",
+        "tree_name": "Arbre de la Transmission",
+        "branch_id": "ARBRE_18__Arbre_de_la_Transmission",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "674f2b21-cbb9-5436-abec-c53701a17aaf",
+          "source_id": "6d257eb4-099c-5629-a463-9e68721f1d7e",
+          "target_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+          "predicate": "HAS_TEMPORAL_FRAME",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (HAS_TEMPORAL_FRAME) depuis T18 vers le pivot intermédiaire Proleptic Gregorian astronomical year numbering (year 0 = 1 BCE)."
+        },
+        {
+          "step": 2,
+          "edge_id": "681ccc1c-0d99-54b0-b4a2-772815a339a3",
+          "source_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+          "target_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+          "predicate": "HAS_TEMPORAL_FRAME",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (HAS_TEMPORAL_FRAME) depuis le pivot intermédiaire vers T24."
+        }
+      ],
+      "end_node": {
+        "id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+        "label": "Cuneiform writing emerges in Sumer (OpenStax source claim)",
+        "kind": "world_event",
+        "tree_id": 24,
+        "tree_code": "T24",
+        "tree_name": "Arbre de la Mémoire",
+        "branch_id": "ARBRE_24__Arbre_de_la_Memoire",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T18-T24-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "674f2b21-cbb9-5436-abec-c53701a17aaf",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "681ccc1c-0d99-54b0-b4a2-772815a339a3",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "681ccc1c-0d99-54b0-b4a2-772815a339a3",
+            "source_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+            "target_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+            "predicate": "INV(HAS_TEMPORAL_FRAME)"
+          },
+          {
+            "edge_id": "674f2b21-cbb9-5436-abec-c53701a17aaf",
+            "source_id": "fda4ec36-7fb2-548b-982b-b9136a265fe0",
+            "target_id": "6d257eb4-099c-5629-a463-9e68721f1d7e",
+            "predicate": "INV(HAS_TEMPORAL_FRAME)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T18-T24-02",
+      "pair_key": "T18<->T24",
+      "pair_label": "Mémoire <-> Transmission",
+      "start_node": {
+        "id": "v107-phys-ligo-grav-waves",
+        "label": "Laser Interferometry & Direct Detection of Gravitational Waves",
+        "kind": "historical_event",
+        "tree_id": 18,
+        "tree_code": "T18",
+        "tree_name": "Arbre de la Transmission",
+        "branch_id": "ARBRE_18__Arbre_de_la_Transmission",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "e9f92a2b-7e86-56a5-9af1-cc51908b85be",
+          "source_id": "v107-phys-ligo-grav-waves",
+          "target_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+          "predicate": "LINKED_TO_TREE34_V107",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (LINKED_TO_TREE34_V107) depuis T18 vers le pivot intermédiaire Arbre de la Transmission."
+        },
+        {
+          "step": 2,
+          "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+          "source_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+          "target_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+          "predicate": "HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP) depuis le pivot intermédiaire vers T24."
+        }
+      ],
+      "end_node": {
+        "id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+        "label": "Cuneiform writing emerges in Sumer (OpenStax source claim)",
+        "kind": "world_event",
+        "tree_id": 24,
+        "tree_code": "T24",
+        "tree_name": "Arbre de la Mémoire",
+        "branch_id": "ARBRE_24__Arbre_de_la_Memoire",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T18-T24-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "e9f92a2b-7e86-56a5-9af1-cc51908b85be",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+            "source_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+            "target_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+            "predicate": "INV(HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP)"
+          },
+          {
+            "edge_id": "e9f92a2b-7e86-56a5-9af1-cc51908b85be",
+            "source_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+            "target_id": "v107-phys-ligo-grav-waves",
+            "predicate": "INV(LINKED_TO_TREE34_V107)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T18-T24-03",
+      "pair_key": "T18<->T24",
+      "pair_label": "Mémoire <-> Transmission",
+      "start_node": {
+        "id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+        "label": "Arbre de la Transmission",
+        "kind": "taxonomy_tree",
+        "tree_id": 18,
+        "tree_code": "T18",
+        "tree_name": "Arbre de la Transmission",
+        "branch_id": "ARBRE_18__Arbre_de_la_Transmission",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+          "source_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+          "target_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+          "predicate": "HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP reliant T18 à T24."
+        }
+      ],
+      "end_node": {
+        "id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+        "label": "Cuneiform writing emerges in Sumer (OpenStax source claim)",
+        "kind": "world_event",
+        "tree_id": 24,
+        "tree_code": "T24",
+        "tree_name": "Arbre de la Mémoire",
+        "branch_id": "ARBRE_24__Arbre_de_la_Memoire",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T18-T24-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "EXACT_RECIPROCAL_DIRECTED_EDGE",
+        "reciprocal_hops": [
+          {
+            "edge_id": "0de033ba-cd9a-5002-bff6-882fbaa42a9c",
+            "source_id": "b1f7d3ef-bd35-522a-8cc9-02f5be8bf545",
+            "target_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+            "predicate": "HAS_VERSIONED_COGNITIVE_TREE_MEMBERSHIP"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T27-T11-01",
+      "pair_key": "T11<->T27",
+      "pair_label": "Science <-> Vérité",
+      "start_node": {
+        "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+        "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressure+physics&rows=5",
+        "kind": "source",
+        "tree_id": 27,
+        "tree_code": "T27",
+        "tree_name": "Arbre de la Vérité",
+        "branch_id": "T27.B2_PROVENANCE_INDEPENDANCE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "4cd6d92f-88f2-5716-862f-945443c3393c",
+          "source_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "target_id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T27 (source) à T11 (knowledge)."
+        }
+      ],
+      "end_node": {
+        "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+        "label": "Acquired source representation",
+        "kind": "knowledge",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "202844af-e8b8-5336-a93f-939f5d602948",
+          "kind": "entity",
+          "label": "PeerJ",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressur",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T27-T11-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "4cd6d92f-88f2-5716-862f-945443c3393c",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "4cd6d92f-88f2-5716-862f-945443c3393c",
+            "source_id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+            "target_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T27-T11-02",
+      "pair_key": "T11<->T27",
+      "pair_label": "Science <-> Vérité",
+      "start_node": {
+        "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+        "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressure+physics&rows=5",
+        "kind": "source",
+        "tree_id": 27,
+        "tree_code": "T27",
+        "tree_name": "Arbre de la Vérité",
+        "branch_id": "T27.B2_PROVENANCE_INDEPENDANCE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "9d80a0f2-64d9-57bf-a2e4-c24439f70272",
+          "source_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "target_id": "202844af-e8b8-5336-a93f-939f5d602948",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T27 (source) à T11 (entity)."
+        }
+      ],
+      "end_node": {
+        "id": "202844af-e8b8-5336-a93f-939f5d602948",
+        "label": "PeerJ",
+        "kind": "entity",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "202844af-e8b8-5336-a93f-939f5d602948",
+          "kind": "entity",
+          "label": "PeerJ",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressur",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T27-T11-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "9d80a0f2-64d9-57bf-a2e4-c24439f70272",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "9d80a0f2-64d9-57bf-a2e4-c24439f70272",
+            "source_id": "202844af-e8b8-5336-a93f-939f5d602948",
+            "target_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T27-T11-03",
+      "pair_key": "T11<->T27",
+      "pair_label": "Science <-> Vérité",
+      "start_node": {
+        "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+        "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressure+physics&rows=5",
+        "kind": "source",
+        "tree_id": 27,
+        "tree_code": "T27",
+        "tree_name": "Arbre de la Vérité",
+        "branch_id": "T27.B2_PROVENANCE_INDEPENDANCE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "c928c154-fa57-5130-860d-876b31b550f1",
+          "source_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "target_id": "5996ffef-6f5c-5967-ac4b-d1bf88338e96",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T27 (source) à T11 (entity)."
+        }
+      ],
+      "end_node": {
+        "id": "5996ffef-6f5c-5967-ac4b-d1bf88338e96",
+        "label": "False",
+        "kind": "entity",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "202844af-e8b8-5336-a93f-939f5d602948",
+          "kind": "entity",
+          "label": "PeerJ",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressur",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T27-T11-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "c928c154-fa57-5130-860d-876b31b550f1",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "c928c154-fa57-5130-860d-876b31b550f1",
+            "source_id": "5996ffef-6f5c-5967-ac4b-d1bf88338e96",
+            "target_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T27-T11-04",
+      "pair_key": "T11<->T27",
+      "pair_label": "Science <-> Vérité",
+      "start_node": {
+        "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+        "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressure+physics&rows=5",
+        "kind": "source",
+        "tree_id": 27,
+        "tree_code": "T27",
+        "tree_name": "Arbre de la Vérité",
+        "branch_id": "T27.B2_PROVENANCE_INDEPENDANCE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "abedaecd-78c9-561b-b2ca-fb51ac624831",
+          "source_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "target_id": "2eacae4d-e3b4-5141-ae02-7510c093e932",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T27 (source) à T11 (entity)."
+        }
+      ],
+      "end_node": {
+        "id": "2eacae4d-e3b4-5141-ae02-7510c093e932",
+        "label": "DOI",
+        "kind": "entity",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "3c4e1803-0d04-5b2c-a562-dc6ac0eca491",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "202844af-e8b8-5336-a93f-939f5d602948",
+          "kind": "entity",
+          "label": "PeerJ",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressur",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T27-T11-04",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "abedaecd-78c9-561b-b2ca-fb51ac624831",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "abedaecd-78c9-561b-b2ca-fb51ac624831",
+            "source_id": "2eacae4d-e3b4-5141-ae02-7510c093e932",
+            "target_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T25-T23-01",
+      "pair_key": "T23<->T25",
+      "pair_label": "Histoire <-> Temps",
+      "start_node": {
+        "id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+        "label": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ada+Lovelace+history+computing&language=en&format=json",
+        "kind": "source",
+        "tree_id": 25,
+        "tree_code": "T25",
+        "tree_name": "Arbre de l’Histoire",
+        "branch_id": "T25.B1_HISTOIRE_TRAJECTOIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "e2f1941e-d6f2-5882-8868-3da28c86ec36",
+          "source_id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+          "target_id": "edc19336-f92d-50d8-94e3-70ce77dc6098",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T25 (source) à T23 (knowledge)."
+        }
+      ],
+      "end_node": {
+        "id": "edc19336-f92d-50d8-94e3-70ce77dc6098",
+        "label": "Acquired source representation",
+        "kind": "knowledge",
+        "tree_id": 23,
+        "tree_code": "T23",
+        "tree_name": "Arbre du Temps",
+        "branch_id": "T23.B1_CHRONOLOGIE_TEMPS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "edc19336-f92d-50d8-94e3-70ce77dc6098",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "f8e5a570-77dd-54a9-a8a9-42c776fce5f8",
+          "kind": "entity",
+          "label": "Ada Lovelace",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+          "kind": "source",
+          "label": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ada+Lovelace+history+com",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T25-T23-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "e2f1941e-d6f2-5882-8868-3da28c86ec36",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "e2f1941e-d6f2-5882-8868-3da28c86ec36",
+            "source_id": "edc19336-f92d-50d8-94e3-70ce77dc6098",
+            "target_id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T23-T25-02",
+      "pair_key": "T23<->T25",
+      "pair_label": "Histoire <-> Temps",
+      "start_node": {
+        "id": "dd639c58-35b8-4aa4-80db-875ab0e1d028",
+        "label": "Research path: Ada Lovelace history computing",
+        "kind": "path",
+        "tree_id": 23,
+        "tree_code": "T23",
+        "tree_name": "Arbre du Temps",
+        "branch_id": "T23.B1_CHRONOLOGIE_TEMPS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "a16bc56c-c95b-40d9-8d5f-f4d799801603",
+          "source_id": "dd639c58-35b8-4aa4-80db-875ab0e1d028",
+          "target_id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+          "predicate": "RETRIEVED_VIA",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique RETRIEVED_VIA reliant T23 (path) à T25 (source)."
+        }
+      ],
+      "end_node": {
+        "id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+        "label": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ada+Lovelace+history+computing&language=en&format=json",
+        "kind": "source",
+        "tree_id": 25,
+        "tree_code": "T25",
+        "tree_name": "Arbre de l’Histoire",
+        "branch_id": "T25.B1_HISTOIRE_TRAJECTOIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "edc19336-f92d-50d8-94e3-70ce77dc6098",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "f8e5a570-77dd-54a9-a8a9-42c776fce5f8",
+          "kind": "entity",
+          "label": "Ada Lovelace",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T23-T25-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "a16bc56c-c95b-40d9-8d5f-f4d799801603",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "a16bc56c-c95b-40d9-8d5f-f4d799801603",
+            "source_id": "579e95fa-2d01-5262-81f9-51b72e2fe402",
+            "target_id": "dd639c58-35b8-4aa4-80db-875ab0e1d028",
+            "predicate": "INV(RETRIEVED_VIA)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T25-T23-03",
+      "pair_key": "T23<->T25",
+      "pair_label": "Histoire <-> Temps",
+      "start_node": {
+        "id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+        "label": "https://api.crossref.org/works?query.bibliographic=Ada+Lovelace+history+computing&rows=5",
+        "kind": "source",
+        "tree_id": 25,
+        "tree_code": "T25",
+        "tree_name": "Arbre de l’Histoire",
+        "branch_id": "T25.B1_HISTOIRE_TRAJECTOIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "2c09ce3f-f9b9-5291-a895-2cbe9a8d5122",
+          "source_id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+          "target_id": "ecb37487-3e73-5b42-948f-b55da5541592",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T25 (source) à T23 (knowledge)."
+        }
+      ],
+      "end_node": {
+        "id": "ecb37487-3e73-5b42-948f-b55da5541592",
+        "label": "Acquired source representation",
+        "kind": "knowledge",
+        "tree_id": 23,
+        "tree_code": "T23",
+        "tree_name": "Arbre du Temps",
+        "branch_id": "T23.B1_CHRONOLOGIE_TEMPS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "ecb37487-3e73-5b42-948f-b55da5541592",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "be096fd6-cefc-5ef4-a44a-399bd250f31e",
+          "kind": "entity",
+          "label": "New York",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=Ada+Lovelace+history+computing&rows=5",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T25-T23-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "2c09ce3f-f9b9-5291-a895-2cbe9a8d5122",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "2c09ce3f-f9b9-5291-a895-2cbe9a8d5122",
+            "source_id": "ecb37487-3e73-5b42-948f-b55da5541592",
+            "target_id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T25-T23-04",
+      "pair_key": "T23<->T25",
+      "pair_label": "Histoire <-> Temps",
+      "start_node": {
+        "id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+        "label": "https://api.crossref.org/works?query.bibliographic=Ada+Lovelace+history+computing&rows=5",
+        "kind": "source",
+        "tree_id": 25,
+        "tree_code": "T25",
+        "tree_name": "Arbre de l’Histoire",
+        "branch_id": "T25.B1_HISTOIRE_TRAJECTOIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "a2d050d9-30dc-5797-b312-3f754f475f78",
+          "source_id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+          "target_id": "e1b719e5-a05e-5509-a58e-e6d6b89a198d",
+          "predicate": "SOURCE_FOR",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SOURCE_FOR reliant T25 (source) à T23 (concept)."
+        }
+      ],
+      "end_node": {
+        "id": "e1b719e5-a05e-5509-a58e-e6d6b89a198d",
+        "label": "message",
+        "kind": "concept",
+        "tree_id": 23,
+        "tree_code": "T23",
+        "tree_name": "Arbre du Temps",
+        "branch_id": "T23.B1_CHRONOLOGIE_TEMPS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [
+        {
+          "id": "ecb37487-3e73-5b42-948f-b55da5541592",
+          "kind": "knowledge",
+          "label": "Acquired source representation",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "be096fd6-cefc-5ef4-a44a-399bd250f31e",
+          "kind": "entity",
+          "label": "New York",
+          "relation": "SOURCE_FOR"
+        },
+        {
+          "id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+          "kind": "source",
+          "label": "https://api.crossref.org/works?query.bibliographic=Ada+Lovelace+history+computing&rows=5",
+          "relation": "SOURCE_FOR"
+        }
+      ],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T25-T23-04",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "a2d050d9-30dc-5797-b312-3f754f475f78",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "a2d050d9-30dc-5797-b312-3f754f475f78",
+            "source_id": "e1b719e5-a05e-5509-a58e-e6d6b89a198d",
+            "target_id": "279adbae-b568-5c5c-bbd9-f4cae32e7090",
+            "predicate": "INV(SOURCE_FOR)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T12-T17-01",
+      "pair_key": "T12<->T17",
+      "pair_label": "Technique <-> Collectif",
+      "start_node": {
+        "id": "v106-sys-von-neumann-os",
+        "label": "Stored-Program Architecture, Operating Systems & Concurrency",
+        "kind": "historical_event",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "e75eb962-1ef7-5d60-b052-73f9a920b406",
+          "source_id": "v106-sys-von-neumann-os",
+          "target_id": "882e120d-d135-5aec-bd0e-4e23f0cd69a5",
+          "predicate": "LINKED_TO_TREE34_V106",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique LINKED_TO_TREE34_V106 reliant T12 (historical_event) à T17 (taxonomy_tree)."
+        }
+      ],
+      "end_node": {
+        "id": "882e120d-d135-5aec-bd0e-4e23f0cd69a5",
+        "label": "Arbre du Collectif",
+        "kind": "taxonomy_tree",
+        "tree_id": 17,
+        "tree_code": "T17",
+        "tree_name": "Arbre du Collectif",
+        "branch_id": "ARBRE_17__Arbre_du_Collectif",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T12-T17-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "e75eb962-1ef7-5d60-b052-73f9a920b406",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "e75eb962-1ef7-5d60-b052-73f9a920b406",
+            "source_id": "882e120d-d135-5aec-bd0e-4e23f0cd69a5",
+            "target_id": "v106-sys-von-neumann-os",
+            "predicate": "INV(LINKED_TO_TREE34_V106)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T12-T17-02",
+      "pair_key": "T12<->T17",
+      "pair_label": "Technique <-> Collectif",
+      "start_node": {
+        "id": "v106-sys-tcpip-internet",
+        "label": "Packet-Switched Networks, TCP/IP & Global Internet Architecture",
+        "kind": "historical_event",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "bc49b9f9-aacd-51ce-a9a2-3621991f4247",
+          "source_id": "v106-sys-tcpip-internet",
+          "target_id": "v106-geo-cyber-sovereignty",
+          "predicate": "SYSTEMIC_INTERDEPENDENCE_V106",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SYSTEMIC_INTERDEPENDENCE_V106 reliant T12 (historical_event) à T17 (geopolitical_problem)."
+        }
+      ],
+      "end_node": {
+        "id": "v106-geo-cyber-sovereignty",
+        "label": "Cyber-Sovereignty, Submarine Cables & Information Infrastructure",
+        "kind": "geopolitical_problem",
+        "tree_id": 17,
+        "tree_code": "T17",
+        "tree_name": "Arbre du Collectif",
+        "branch_id": "T17.B1_COLLECTIF_GEOPOLITIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T12-T17-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "bc49b9f9-aacd-51ce-a9a2-3621991f4247",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "bc49b9f9-aacd-51ce-a9a2-3621991f4247",
+            "source_id": "v106-geo-cyber-sovereignty",
+            "target_id": "v106-sys-tcpip-internet",
+            "predicate": "INV(SYSTEMIC_INTERDEPENDENCE_V106)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T17-T12-03",
+      "pair_key": "T12<->T17",
+      "pair_label": "Technique <-> Collectif",
+      "start_node": {
+        "id": "v106-geo-energy-critical-minerals",
+        "label": "Energy Transition, Critical Minerals & Maritime Strait Chokepoints",
+        "kind": "geopolitical_problem",
+        "tree_id": 17,
+        "tree_code": "T17",
+        "tree_name": "Arbre du Collectif",
+        "branch_id": "T17.B1_COLLECTIF_GEOPOLITIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "13c1471c-1a4e-59bb-b8e2-8b6a4499a52e",
+          "source_id": "v106-geo-energy-critical-minerals",
+          "target_id": "v106-geo-semiconductor-chokepoints",
+          "predicate": "SYSTEMIC_INTERDEPENDENCE_V106",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique SYSTEMIC_INTERDEPENDENCE_V106 reliant T17 (geopolitical_problem) à T12 (geopolitical_problem)."
+        }
+      ],
+      "end_node": {
+        "id": "v106-geo-semiconductor-chokepoints",
+        "label": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+        "kind": "geopolitical_problem",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "T12.B1_OUTILS_SYSTEMES_PROCEDES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T17-T12-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "13c1471c-1a4e-59bb-b8e2-8b6a4499a52e",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "13c1471c-1a4e-59bb-b8e2-8b6a4499a52e",
+            "source_id": "v106-geo-semiconductor-chokepoints",
+            "target_id": "v106-geo-energy-critical-minerals",
+            "predicate": "INV(SYSTEMIC_INTERDEPENDENCE_V106)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T17-T12-04",
+      "pair_key": "T12<->T17",
+      "pair_label": "Technique <-> Collectif",
+      "start_node": {
+        "id": "v107-geo-npt-arms-control",
+        "label": "Nuclear Non-Proliferation Treaty (NPT) & Strategic Arms Control",
+        "kind": "historical_event",
+        "tree_id": 17,
+        "tree_code": "T17",
+        "tree_name": "Arbre du Collectif",
+        "branch_id": "T17.B1_COLLECTIF_GEOPOLITIQUE",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "63319e03-0bf8-51fb-b775-18e4f3e8c468",
+          "source_id": "v107-geo-npt-arms-control",
+          "target_id": "91c783c2-107f-557e-bf69-ebb3b6548118",
+          "predicate": "LINKED_TO_TREE34_V107",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique LINKED_TO_TREE34_V107 reliant T17 (historical_event) à T12 (taxonomy_tree)."
+        }
+      ],
+      "end_node": {
+        "id": "91c783c2-107f-557e-bf69-ebb3b6548118",
+        "label": "Arbre de la Technique",
+        "kind": "taxonomy_tree",
+        "tree_id": 12,
+        "tree_code": "T12",
+        "tree_name": "Arbre de la Technique",
+        "branch_id": "ARBRE_12__Arbre_de_la_Technique",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T17-T12-04",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "63319e03-0bf8-51fb-b775-18e4f3e8c468",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "63319e03-0bf8-51fb-b775-18e4f3e8c468",
+            "source_id": "91c783c2-107f-557e-bf69-ebb3b6548118",
+            "target_id": "v107-geo-npt-arms-control",
+            "predicate": "INV(LINKED_TO_TREE34_V107)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T31-01",
+      "pair_key": "T11<->T31",
+      "pair_label": "Science <-> Flux",
+      "start_node": {
+        "id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+        "label": "reverse exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "dc3a6270-00da-5f4a-a806-8b7aaeeaec76",
+          "source_id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+          "target_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "predicate": "INTELLECTUAL_DOMAIN_BRIDGE",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique INTELLECTUAL_DOMAIN_BRIDGE reliant T11 (exploration_path) à T31 (exploration_path)."
+        }
+      ],
+      "end_node": {
+        "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+        "label": "forward exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "T31.B1_CHEMINS_OUROBOROS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T31-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "dc3a6270-00da-5f4a-a806-8b7aaeeaec76",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "EXACT_RECIPROCAL_DIRECTED_EDGE",
+        "reciprocal_hops": [
+          {
+            "edge_id": "7168d2a7-784d-5d21-9042-f6844177572e",
+            "source_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+            "target_id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+            "predicate": "PROPERTY_TO_PROPERTY_RELATION"
+          },
+          {
+            "edge_id": "ee6f0748-4c5b-5480-b079-50011541e2e6",
+            "source_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+            "target_id": "e83ff396-ab44-4d94-8754-c486ab6ae259",
+            "predicate": "MECHANISM_TO_MECHANISM_RELATION"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T31-02",
+      "pair_key": "T11<->T31",
+      "pair_label": "Science <-> Flux",
+      "start_node": {
+        "id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+        "label": "cross_domain exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "a7c4afd1-008a-5eb4-bad4-aa5be36a7732",
+          "source_id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+          "target_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "predicate": "INTELLECTUAL_DOMAIN_BRIDGE",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique INTELLECTUAL_DOMAIN_BRIDGE reliant T11 (exploration_path) à T31 (exploration_path)."
+        }
+      ],
+      "end_node": {
+        "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+        "label": "forward exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "T31.B1_CHEMINS_OUROBOROS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T31-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "a7c4afd1-008a-5eb4-bad4-aa5be36a7732",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "a7c4afd1-008a-5eb4-bad4-aa5be36a7732",
+            "source_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+            "target_id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+            "predicate": "INV(INTELLECTUAL_DOMAIN_BRIDGE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T31-03",
+      "pair_key": "T11<->T31",
+      "pair_label": "Science <-> Flux",
+      "start_node": {
+        "id": "be6e9e4a-9f9a-4f2a-b6f0-428c06f5dd02",
+        "label": "upscale exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "8c9df2d7-0037-5c71-8631-6d87bfcda3f6",
+          "source_id": "be6e9e4a-9f9a-4f2a-b6f0-428c06f5dd02",
+          "target_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "predicate": "INTELLECTUAL_DOMAIN_BRIDGE",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique INTELLECTUAL_DOMAIN_BRIDGE reliant T11 (exploration_path) à T31 (exploration_path)."
+        }
+      ],
+      "end_node": {
+        "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+        "label": "forward exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "T31.B1_CHEMINS_OUROBOROS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T31-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "8c9df2d7-0037-5c71-8631-6d87bfcda3f6",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "8c9df2d7-0037-5c71-8631-6d87bfcda3f6",
+            "source_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+            "target_id": "be6e9e4a-9f9a-4f2a-b6f0-428c06f5dd02",
+            "predicate": "INV(INTELLECTUAL_DOMAIN_BRIDGE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T11-T31-04",
+      "pair_key": "T11<->T31",
+      "pair_label": "Science <-> Flux",
+      "start_node": {
+        "id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+        "label": "alternate_representation exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 11,
+        "tree_code": "T11",
+        "tree_name": "Arbre de la Science",
+        "branch_id": "T11.B2_CONNAISSANCES_DISCIPLINAIRES",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "c08946e0-c745-5128-a571-111505630f56",
+          "source_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+          "target_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "predicate": "INTELLECTUAL_DOMAIN_BRIDGE",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique INTELLECTUAL_DOMAIN_BRIDGE reliant T11 (exploration_path) à T31 (exploration_path)."
+        }
+      ],
+      "end_node": {
+        "id": "72696919-6215-45d1-9a7c-93403330e0b4",
+        "label": "forward exploration of Lasius niger ant taxonomy",
+        "kind": "exploration_path",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "T31.B1_CHEMINS_OUROBOROS",
+        "branch_origin": "DERIVED_CANDIDATE",
+        "verification_status": "CONFIRMED_ANTI_OUROBOROS"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T11-T31-04",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "c08946e0-c745-5128-a571-111505630f56",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "c08946e0-c745-5128-a571-111505630f56",
+            "source_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+            "target_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+            "predicate": "INV(INTELLECTUAL_DOMAIN_BRIDGE)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T31-T32-01",
+      "pair_key": "T31<->T32",
+      "pair_label": "Flux <-> Connexions",
+      "start_node": {
+        "id": "993f20cb-ed01-5e9d-96c3-87329dcb519d",
+        "label": "Arbre des Flux",
+        "kind": "taxonomy_tree",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "ARBRE_31__Arbre_des_Flux",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "85e363ad-6a48-54ff-980d-e1451975380e",
+          "source_id": "993f20cb-ed01-5e9d-96c3-87329dcb519d",
+          "target_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+          "predicate": "MEMBER_OF_VERSIONED_TREE_CATEGORY",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique MEMBER_OF_VERSIONED_TREE_CATEGORY reliant T31 (taxonomy_tree) à T32 (taxonomy_category)."
+        }
+      ],
+      "end_node": {
+        "id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+        "label": "Arbres liés à Obsidia / AGI",
+        "kind": "taxonomy_category",
+        "tree_id": 32,
+        "tree_code": "T32",
+        "tree_name": "Arbre des Connexions",
+        "branch_id": "ARBRE_32__Arbre_des_Connexions",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T31-T32-01",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "85e363ad-6a48-54ff-980d-e1451975380e",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "85e363ad-6a48-54ff-980d-e1451975380e",
+            "source_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+            "target_id": "993f20cb-ed01-5e9d-96c3-87329dcb519d",
+            "predicate": "INV(MEMBER_OF_VERSIONED_TREE_CATEGORY)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-path-T32-T31-02",
+      "pair_key": "T31<->T32",
+      "pair_label": "Flux <-> Connexions",
+      "start_node": {
+        "id": "2598f6d3-5382-598f-a26f-26851bc32627",
+        "label": "Arbre des Connexions",
+        "kind": "taxonomy_tree",
+        "tree_id": 32,
+        "tree_code": "T32",
+        "tree_name": "Arbre des Connexions",
+        "branch_id": "ARBRE_32__Arbre_des_Connexions",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+          "source_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+          "target_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+          "predicate": "MEMBER_OF_VERSIONED_TREE_CATEGORY",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Arête canonique MEMBER_OF_VERSIONED_TREE_CATEGORY reliant T32 (taxonomy_tree) à T31 (taxonomy_category)."
+        }
+      ],
+      "end_node": {
+        "id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+        "label": "Arbres liés à Obsidia / AGI",
+        "kind": "taxonomy_category",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "ARBRE_31__Arbre_des_Flux",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_DIRECT_EDGE_PATH",
+      "replay_verification": {
+        "path_id": "v117-path-T32-T31-02",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+            "source_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+            "target_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+            "predicate": "INV(MEMBER_OF_VERSIONED_TREE_CATEGORY)"
+          }
+        ]
+      }
+    },
+    {
+      "path_id": "v117-mhop-T32-T31-03",
+      "pair_key": "T31<->T32",
+      "pair_label": "Flux <-> Connexions",
+      "start_node": {
+        "id": "2e7c4051-bca1-5908-b25e-6e3c8c705d43",
+        "label": "ARBRE_32__Arbre_des_Connexions",
+        "kind": "taxonomy_tree_variant_entry",
+        "tree_id": 32,
+        "tree_code": "T32",
+        "tree_name": "Arbre des Connexions",
+        "branch_id": "ARBRE_32__Arbre_des_Connexions",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "hops": [
+        {
+          "step": 1,
+          "edge_id": "6791e72b-e35b-5eee-827b-ff634d91d553",
+          "source_id": "2e7c4051-bca1-5908-b25e-6e3c8c705d43",
+          "target_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+          "predicate": "SAME_ID_NAME_ACROSS_VERSIONED_REGISTRIES",
+          "direction": "reverse",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 1 (SAME_ID_NAME_ACROSS_VERSIONED_REGISTRIES) depuis T32 vers le pivot intermédiaire Arbre des Connexions."
+        },
+        {
+          "step": 2,
+          "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+          "source_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+          "target_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+          "predicate": "MEMBER_OF_VERSIONED_TREE_CATEGORY",
+          "direction": "forward",
+          "relation_source": "SQLITE_EDGE",
+          "justification": "Étape 2 (MEMBER_OF_VERSIONED_TREE_CATEGORY) depuis le pivot intermédiaire vers T31."
+        }
+      ],
+      "end_node": {
+        "id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+        "label": "Arbres liés à Obsidia / AGI",
+        "kind": "taxonomy_category",
+        "tree_id": 31,
+        "tree_code": "T31",
+        "tree_name": "Arbre des Flux",
+        "branch_id": "ARBRE_31__Arbre_des_Flux",
+        "branch_origin": "HISTORICAL_CANONICAL",
+        "verification_status": "ESTABLISHED_CANONICAL"
+      },
+      "sources": [],
+      "epistemic_status": "VERIFIED_CANONICAL_MULTI_HOP_PATH",
+      "replay_verification": {
+        "path_id": "v117-mhop-T32-T31-03",
+        "replay_verified": true,
+        "all_nodes_exist_in_canonical": true,
+        "all_hops_verified_in_canonical": true,
+        "verified_hops": [
+          {
+            "step": 1,
+            "edge_id": "6791e72b-e35b-5eee-827b-ff634d91d553",
+            "verified_in_canonical": true
+          },
+          {
+            "step": 2,
+            "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+            "verified_in_canonical": true
+          }
+        ],
+        "reciprocal_exists": true,
+        "reciprocal_status": "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION",
+        "reciprocal_hops": [
+          {
+            "edge_id": "35038d1f-6d31-596c-b7ba-e5fbbefc3525",
+            "source_id": "a0401576-4ee0-5c9a-bb88-b89c3d5a31f2",
+            "target_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+            "predicate": "INV(MEMBER_OF_VERSIONED_TREE_CATEGORY)"
+          },
+          {
+            "edge_id": "6791e72b-e35b-5eee-827b-ff634d91d553",
+            "source_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+            "target_id": "2e7c4051-bca1-5908-b25e-6e3c8c705d43",
+            "predicate": "INV(SAME_ID_NAME_ACROSS_VERSIONED_REGISTRIES)"
+          }
+        ]
+      }
+    }
+  ]
+}

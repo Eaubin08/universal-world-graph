@@ -122,6 +122,27 @@ class ObsidiaReadOnlyConsumerClient:
         from urllib.parse import quote
         return self._get_json(f"/v1/backbone/tree34/trace?node_id={quote(str(node_id), safe='')}")
 
+    def v117_bilan(self) -> dict[str, Any]:
+        """Retrieve the V1.17 Anti-Ouroboros Tree34 before/after bilan & LOFO ablation."""
+        return self._get_json("/v1/backbone/v117/bilan")
+
+    def v117_paths(self, *, pair: str | None = None, limit: int = 40) -> dict[str, Any]:
+        """Retrieve concrete replayable inter-tree paths with provenance & epistemic status."""
+        from urllib.parse import quote
+        q = f"limit={int(limit)}"
+        if pair:
+            q += f"&pair={quote(pair, safe='')}"
+        return self._get_json(f"/v1/backbone/v117/paths?{q}")
+
+    def v117_replay_path(self, path_id: str) -> dict[str, Any]:
+        """Live-replay a V1.17 qualified inter-tree path against canonical DB and check its reciprocal."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/backbone/v117/replay?path_id={quote(path_id, safe='')}")
+
+    def v117_orphans(self) -> dict[str, Any]:
+        """Retrieve the V1.17 audit of orphan edges and broken native pointers."""
+        return self._get_json("/v1/backbone/v117/orphans")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()

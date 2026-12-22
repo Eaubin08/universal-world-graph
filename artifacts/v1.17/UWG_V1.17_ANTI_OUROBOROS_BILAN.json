@@ -1,0 +1,948 @@
+{
+  "version": "1.17",
+  "timestamp": "2026-12-22T18:21:35.858726+00:00",
+  "elapsed_seconds": 247.68,
+  "canonical_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "canonical_db_bytes_unchanged": 3490471936,
+  "strict_read_only_canonical_verified": true,
+  "derived_v117_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v1.17\\uwg_v117_tree34_anti_ouroboros.sqlite3",
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "canonical_promotion_status": "PENDING_FOUNDER_APPROVAL",
+    "ui_changes_in_v117": false,
+    "zero_duplicate_deletions": true,
+    "zero_fictive_targets": true
+  },
+  "referential_audit": {
+    "historical_bundle_present": true,
+    "historical_variant_present": true,
+    "canonical_repository": "Eaubin08/obsidia-x108-proofs",
+    "canonical_commit": "48f0c2fbcfe097c213b2783bc7b4d0fba78e6621",
+    "historical_levels_canonical": [
+      "taxonomy_registry (1)",
+      "taxonomy_category (8 categories I..VIII)",
+      "runtime_domains (9 domains)",
+      "taxonomy_tree (34 trees T01..T34)",
+      "taxonomy_tree_variant_entry (34 entries)"
+    ],
+    "historical_subbranches_present_in_canonical_corpus": 0,
+    "v116_added_subbranches_count": 43,
+    "v116_added_subbranches_status": "DERIVED_CANDIDATE",
+    "doctrine_compliance": "All 44 sub-branches introduced in V1.16 are explicitly marked branch_origin='DERIVED_CANDIDATE' because arbes_34.canon.json defines trees & categories without sub-branch nodes."
+  },
+  "qualification_criteria": {
+    "ESTABLISHED_CANONICAL": "Present in historical Tree34 roots/variants/categories or direct canonical Tree34 edge (P0).",
+    "CONFIRMED_ANTI_OUROBOROS": "At least 2 strictly independent non-cyclic provenance classes among {P1_OWN_EXPLICIT_DISCIPLINE, P2_NATIVE_STRUCTURAL_ROLE, P3_CONTENT_SEMANTIC_SIGNAL, P4_ACYCLIC_INDEPENDENT_LINK}; same-rule echo cycles and single-edge double-counting explicitly blocked.",
+    "DOWNGRADED_CANDIDATE_OUROBOROS": "Was VERIFIED_STRUCTURAL in V1.16 but dropped below 2 truly independent classes under Anti-Ouroboros audit.",
+    "CANDIDATE_UNVERIFIED": "Single legitimate evidence class only; preserved honestly as candidate.",
+    "UNCLASSIFIED_ISOLATED": "No legitimate Tree34 evidence; preserved unclassified without artificial balancing."
+  },
+  "distinct_nodes_summary": {
+    "total_nodes": 208346,
+    "established_canonical": 174,
+    "confirmed_anti_ouroboros": 56367,
+    "downgraded_ouroboros_only": 63023,
+    "candidate_unverified_only": 86651,
+    "unclassified_isolated": 2131,
+    "unclassified_pct": 1.02
+  },
+  "anti_ouroboros_audit": {
+    "v116_to_v117_link_transitions": {
+      "V116_VERIFIED_CONFIRMED_ANTI_OUROBOROS": 46173,
+      "V116_CANDIDATE_REMAINED_CANDIDATE": 352989,
+      "V116_CANDIDATE_PROMOTED_MULTI_EVIDENCE": 14494,
+      "V116_VERIFIED_DOWNGRADED_ANTI_OUROBOROS": 93680,
+      "NEW_IN_V117_CANDIDATE_UNVERIFIED": 24942,
+      "NEW_IN_V117_CONFIRMED_ANTI_OUROBOROS": 197,
+      "NEW_IN_V117_ESTABLISHED_CANONICAL": 235
+    },
+    "artificial_corroborations_blocked": {
+      "POINTER_SAME_RULE_ECHO_BLOCKED": 100448,
+      "SAME_RULE_ECHO_CYCLE_BLOCKED": 116021,
+      "SINGLE_EDGE_DOUBLE_COUNT_BLOCKED": 12604
+    },
+    "lofo_ablation_replay": {
+      "without_P1_OWN_EXPLICIT_DISCIPLINE": {
+        "established_canonical_links": 235,
+        "confirmed_multi_evidence_links": 19123,
+        "candidate_only_links": 479153,
+        "dropped_links": 34199
+      },
+      "without_P2_NATIVE_STRUCTURAL_ROLE": {
+        "established_canonical_links": 235,
+        "confirmed_multi_evidence_links": 42060,
+        "candidate_only_links": 250418,
+        "dropped_links": 239997
+      },
+      "without_P3_CONTENT_SEMANTIC_SIGNAL": {
+        "established_canonical_links": 235,
+        "confirmed_multi_evidence_links": 45776,
+        "candidate_only_links": 479128,
+        "dropped_links": 7571
+      },
+      "without_P4_ACYCLIC_INDEPENDENT_LINK": {
+        "established_canonical_links": 235,
+        "confirmed_multi_evidence_links": 16577,
+        "candidate_only_links": 326054,
+        "dropped_links": 189844
+      }
+    }
+  },
+  "orphan_and_pointer_consolidation": {
+    "orphan_edges_total": 1229,
+    "orphan_edges_classification": {
+      "TARGET_RECOVERED_IN_CANONICAL_EVENTS": 261,
+      "ABSENT_OBJECT": 966,
+      "TARGET_RECOVERED_ALIAS": 2
+    },
+    "broken_native_pointers_total": 1367,
+    "broken_native_pointers_classification": {
+      "TARGET_RECOVERED_IN_CANONICAL_EVENTS": 1153,
+      "ABSENT_OBJECT": 214
+    },
+    "broken_pointers_by_type_and_status": {
+      "OUROBOROS_PATH_END:TARGET_RECOVERED_IN_CANONICAL_EVENTS": 958,
+      "EVIDENCE_CLAIM_POINTER:ABSENT_OBJECT": 177,
+      "EVIDENCE_CLAIM_POINTER:TARGET_RECOVERED_IN_CANONICAL_EVENTS": 129,
+      "OUROBOROS_STEP_INPUT:TARGET_RECOVERED_IN_CANONICAL_EVENTS": 66,
+      "PAYLOAD_PROVENANCE_IDS:ABSENT_OBJECT": 29,
+      "PAYLOAD_EVIDENCE_IDS:ABSENT_OBJECT": 8
+    },
+    "recovered_tree34_alias_edges": [
+      {
+        "edge_id": "39f0b5cf-1cb5-576d-955b-1b3970face23",
+        "source_node_id": "5b2344c3-a385-5071-8159-aba3e4d8b5c3",
+        "resolved_tree_code": "T19",
+        "resolved_tree_node_id": "11ff764d-e1e4-572d-a8d2-ed4f562afadd"
+      },
+      {
+        "edge_id": "434418e5-c084-533e-8a07-6904728b3ecd",
+        "source_node_id": "5b2344c3-a385-5071-8159-aba3e4d8b5c3",
+        "resolved_tree_code": "T24",
+        "resolved_tree_node_id": "13112ea1-16c0-5e3c-a45d-a1c8e970ffec"
+      }
+    ],
+    "zero_fictive_targets_created": true
+  },
+  "batch_qualification_summary": {
+    "BATCH_CHEMINS_COGNITIFS": {
+      "CONFIRMED_ANTI_OUROBOROS": 16153,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 28111,
+      "CANDIDATE_UNVERIFIED": 82948
+    },
+    "BATCH_DOMAIN_GENERAL": {
+      "CONFIRMED_ANTI_OUROBOROS": 25444,
+      "CANDIDATE_UNVERIFIED": 81781,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 24208,
+      "ESTABLISHED_CANONICAL": 235
+    },
+    "BATCH_LANGAGE": {
+      "CANDIDATE_UNVERIFIED": 90276,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 4307,
+      "CONFIRMED_ANTI_OUROBOROS": 13917
+    },
+    "BATCH_MEMOIRE": {
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 30829,
+      "CONFIRMED_ANTI_OUROBOROS": 1567,
+      "CANDIDATE_UNVERIFIED": 15862
+    },
+    "BATCH_METHODES": {
+      "CONFIRMED_ANTI_OUROBOROS": 709,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 588,
+      "CANDIDATE_UNVERIFIED": 9802
+    },
+    "BATCH_PREUVES": {
+      "CONFIRMED_ANTI_OUROBOROS": 1172,
+      "CANDIDATE_UNVERIFIED": 71679,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 5290
+    },
+    "BATCH_SCIENCE": {
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 48,
+      "CONFIRMED_ANTI_OUROBOROS": 1832,
+      "CANDIDATE_UNVERIFIED": 3908
+    },
+    "BATCH_TRANSFORMATIONS": {
+      "CONFIRMED_ANTI_OUROBOROS": 70,
+      "DOWNGRADED_CANDIDATE_OUROBOROS": 299,
+      "CANDIDATE_UNVERIFIED": 21675
+    }
+  },
+  "replayable_paths_summary": {
+    "total_qualified_replayable_paths": 29,
+    "pairs_covered": [
+      "T04<->T10",
+      "T11<->T12",
+      "T11<->T27",
+      "T11<->T31",
+      "T12<->T17",
+      "T18<->T24",
+      "T23<->T25",
+      "T31<->T32"
+    ],
+    "all_replays_passed": true,
+    "reciprocal_status_counts": {
+      "REVERSE_TRAVERSAL_VERIFIED_ASYMMETRIC_DIRECTION": 27,
+      "EXACT_RECIPROCAL_DIRECTED_EDGE": 2
+    }
+  },
+  "per_tree_before_after": [
+    {
+      "tree_id": 1,
+      "tree_code": "T01",
+      "tree_node_id": "bf2ad4af-cc3f-59a9-b09d-fa88872674dd",
+      "tree_name": "Arbre de l’Humain",
+      "category_id": "I",
+      "category_name": "Arbres Fondamentaux",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "source_tree_folder": "ARBRE_01__Arbre_de_l_Humain",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 193,
+        "candidate_unverified": 155
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 52,
+        "downgraded_ouroboros": 141,
+        "candidate_unverified": 248,
+        "total_links": 445
+      }
+    },
+    {
+      "tree_id": 2,
+      "tree_code": "T02",
+      "tree_node_id": "2bb74d3e-627a-5269-a226-10f61d0b4e6d",
+      "tree_name": "Arbre de la Conscience",
+      "category_id": "I",
+      "category_name": "Arbres Fondamentaux",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "source_tree_folder": "ARBRE_02__Arbre_de_la_Conscience",
+      "v116_before": {
+        "established": 6,
+        "verified_structural": 0,
+        "candidate_unverified": 7
+      },
+      "v117_after": {
+        "established_canonical": 6,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 0,
+        "total_links": 6
+      }
+    },
+    {
+      "tree_id": 3,
+      "tree_code": "T03",
+      "tree_node_id": "4d9ba5f5-5620-5d22-8887-7335dfb863d0",
+      "tree_name": "Arbre de la Perception",
+      "category_id": "I",
+      "category_name": "Arbres Fondamentaux",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "source_tree_folder": "ARBRE_03__Arbre_de_la_Perception",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 3,
+        "candidate_unverified": 959
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 3,
+        "candidate_unverified": 970,
+        "total_links": 978
+      }
+    },
+    {
+      "tree_id": 4,
+      "tree_code": "T04",
+      "tree_node_id": "d12a0091-2b6e-5bbf-b067-45d1088689d4",
+      "tree_name": "Arbre du Sens",
+      "category_id": "I",
+      "category_name": "Arbres Fondamentaux",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "source_tree_folder": "ARBRE_04__Arbre_du_Sens",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 1832,
+        "candidate_unverified": 7839
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 325,
+        "downgraded_ouroboros": 1682,
+        "candidate_unverified": 12031,
+        "total_links": 14042
+      }
+    },
+    {
+      "tree_id": 5,
+      "tree_code": "T05",
+      "tree_node_id": "c4c99958-e8c8-5c41-b497-23fceb4d96bb",
+      "tree_name": "Arbre de l’Identité",
+      "category_id": "I",
+      "category_name": "Arbres Fondamentaux",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "source_tree_folder": "ARBRE_05__Arbre_de_l_Identite",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 0,
+        "candidate_unverified": 5
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 0,
+        "total_links": 4
+      }
+    },
+    {
+      "tree_id": 6,
+      "tree_code": "T06",
+      "tree_node_id": "7bbd9810-d749-5fc3-8121-1e7841656760",
+      "tree_name": "Arbre de la Compréhension",
+      "category_id": "II",
+      "category_name": "Arbres Cognitifs",
+      "runtime_domain": "COGNITION",
+      "source_tree_folder": "ARBRE_06__Arbre_de_la_Comprehension",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 641,
+        "candidate_unverified": 56430
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 641,
+        "candidate_unverified": 56612,
+        "total_links": 57258
+      }
+    },
+    {
+      "tree_id": 7,
+      "tree_code": "T07",
+      "tree_node_id": "452e2267-48a7-558e-b583-08eac9970018",
+      "tree_name": "Arbre de l’Organisation",
+      "category_id": "II",
+      "category_name": "Arbres Cognitifs",
+      "runtime_domain": "COGNITION",
+      "source_tree_folder": "ARBRE_07__Arbre_de_l_Organisation",
+      "v116_before": {
+        "established": 7,
+        "verified_structural": 0,
+        "candidate_unverified": 17
+      },
+      "v117_after": {
+        "established_canonical": 7,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 401,
+        "total_links": 408
+      }
+    },
+    {
+      "tree_id": 8,
+      "tree_code": "T08",
+      "tree_node_id": "df91bb82-e7d0-5ad3-949d-352efadd62ec",
+      "tree_name": "Arbre de la Pensée",
+      "category_id": "II",
+      "category_name": "Arbres Cognitifs",
+      "runtime_domain": "COGNITION",
+      "source_tree_folder": "ARBRE_08__Arbre_de_la_Pensee",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 79,
+        "candidate_unverified": 3861
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 79,
+        "candidate_unverified": 4928,
+        "total_links": 5011
+      }
+    },
+    {
+      "tree_id": 9,
+      "tree_code": "T09",
+      "tree_node_id": "7b7809e1-6e05-520f-b6ee-87b430a93e3d",
+      "tree_name": "Arbre de l’Intelligence",
+      "category_id": "II",
+      "category_name": "Arbres Cognitifs",
+      "runtime_domain": "COGNITION",
+      "source_tree_folder": "ARBRE_09__Arbre_de_l_Intelligence",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 19,
+        "candidate_unverified": 5860
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 6,
+        "downgraded_ouroboros": 13,
+        "candidate_unverified": 5866,
+        "total_links": 5890
+      }
+    },
+    {
+      "tree_id": 10,
+      "tree_code": "T10",
+      "tree_node_id": "5909f4ed-d201-5dd3-90ab-dd5d1d2efb38",
+      "tree_name": "Arbre du Langage",
+      "category_id": "II",
+      "category_name": "Arbres Cognitifs",
+      "runtime_domain": "COGNITION",
+      "source_tree_folder": "ARBRE_10__Arbre_du_Langage",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 9792,
+        "candidate_unverified": 56612
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 14634,
+        "downgraded_ouroboros": 8798,
+        "candidate_unverified": 42979,
+        "total_links": 66416
+      }
+    },
+    {
+      "tree_id": 11,
+      "tree_code": "T11",
+      "tree_node_id": "15b44315-2f98-5928-9853-6fd522afc296",
+      "tree_name": "Arbre de la Science",
+      "category_id": "III",
+      "category_name": "Arbres de Connaissance",
+      "runtime_domain": "EPISTEMICS",
+      "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+      "v116_before": {
+        "established": 16,
+        "verified_structural": 54640,
+        "candidate_unverified": 42300
+      },
+      "v117_after": {
+        "established_canonical": 16,
+        "confirmed_anti_ouroboros": 35591,
+        "downgraded_ouroboros": 19258,
+        "candidate_unverified": 39017,
+        "total_links": 93882
+      }
+    },
+    {
+      "tree_id": 12,
+      "tree_code": "T12",
+      "tree_node_id": "91c783c2-107f-557e-bf69-ebb3b6548118",
+      "tree_name": "Arbre de la Technique",
+      "category_id": "III",
+      "category_name": "Arbres de Connaissance",
+      "runtime_domain": "EPISTEMICS",
+      "source_tree_folder": "ARBRE_12__Arbre_de_la_Technique",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 2524,
+        "candidate_unverified": 2259
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 816,
+        "downgraded_ouroboros": 1712,
+        "candidate_unverified": 2445,
+        "total_links": 4978
+      }
+    },
+    {
+      "tree_id": 13,
+      "tree_code": "T13",
+      "tree_node_id": "4767021a-185e-5ed1-b750-0a451d769716",
+      "tree_name": "Arbre de l’Art",
+      "category_id": "III",
+      "category_name": "Arbres de Connaissance",
+      "runtime_domain": "EPISTEMICS",
+      "source_tree_folder": "ARBRE_13__Arbre_de_l_Art",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 4621,
+        "candidate_unverified": 3203
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 1642,
+        "downgraded_ouroboros": 2980,
+        "candidate_unverified": 3886,
+        "total_links": 8513
+      }
+    },
+    {
+      "tree_id": 14,
+      "tree_code": "T14",
+      "tree_node_id": "bd1f0bc6-269d-5586-b585-604a5eaf4804",
+      "tree_name": "Arbre de la Philosophie",
+      "category_id": "III",
+      "category_name": "Arbres de Connaissance",
+      "runtime_domain": "EPISTEMICS",
+      "source_tree_folder": "ARBRE_14__Arbre_de_la_Philosophie",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 126,
+        "candidate_unverified": 8
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 45,
+        "downgraded_ouroboros": 81,
+        "candidate_unverified": 16,
+        "total_links": 146
+      }
+    },
+    {
+      "tree_id": 15,
+      "tree_code": "T15",
+      "tree_node_id": "e6e08764-09fa-5bf6-9263-949cfdb88f12",
+      "tree_name": "Arbre de la Spiritualité",
+      "category_id": "III",
+      "category_name": "Arbres de Connaissance",
+      "runtime_domain": "EPISTEMICS",
+      "source_tree_folder": "ARBRE_15__Arbre_de_la_Spiritualite",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 0,
+        "candidate_unverified": 3
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 3,
+        "total_links": 7
+      }
+    },
+    {
+      "tree_id": 16,
+      "tree_code": "T16",
+      "tree_node_id": "ffb077c2-5408-57bc-aa04-677a5babfebc",
+      "tree_name": "Arbre de la Relation",
+      "category_id": "IV",
+      "category_name": "Arbres Relationnels & Sociaux",
+      "runtime_domain": "SOCIAL",
+      "source_tree_folder": "ARBRE_16__Arbre_de_la_Relation",
+      "v116_before": {
+        "established": 3,
+        "verified_structural": 38,
+        "candidate_unverified": 0
+      },
+      "v117_after": {
+        "established_canonical": 3,
+        "confirmed_anti_ouroboros": 12,
+        "downgraded_ouroboros": 26,
+        "candidate_unverified": 1,
+        "total_links": 42
+      }
+    },
+    {
+      "tree_id": 17,
+      "tree_code": "T17",
+      "tree_node_id": "882e120d-d135-5aec-bd0e-4e23f0cd69a5",
+      "tree_name": "Arbre du Collectif",
+      "category_id": "IV",
+      "category_name": "Arbres Relationnels & Sociaux",
+      "runtime_domain": "SOCIAL",
+      "source_tree_folder": "ARBRE_17__Arbre_du_Collectif",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 36,
+        "candidate_unverified": 0
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 11,
+        "downgraded_ouroboros": 25,
+        "candidate_unverified": 9,
+        "total_links": 50
+      }
+    },
+    {
+      "tree_id": 18,
+      "tree_code": "T18",
+      "tree_node_id": "541a9510-8306-5e09-996b-44e9abc21c1d",
+      "tree_name": "Arbre de la Transmission",
+      "category_id": "IV",
+      "category_name": "Arbres Relationnels & Sociaux",
+      "runtime_domain": "SOCIAL",
+      "source_tree_folder": "ARBRE_18__Arbre_de_la_Transmission",
+      "v116_before": {
+        "established": 7,
+        "verified_structural": 794,
+        "candidate_unverified": 49760
+      },
+      "v117_after": {
+        "established_canonical": 7,
+        "confirmed_anti_ouroboros": 90,
+        "downgraded_ouroboros": 792,
+        "candidate_unverified": 48747,
+        "total_links": 49636
+      }
+    },
+    {
+      "tree_id": 19,
+      "tree_code": "T19",
+      "tree_node_id": "11ff764d-e1e4-572d-a8d2-ed4f562afadd",
+      "tree_name": "Arbre de la Culture",
+      "category_id": "IV",
+      "category_name": "Arbres Relationnels & Sociaux",
+      "runtime_domain": "SOCIAL",
+      "source_tree_folder": "ARBRE_19__Arbre_de_la_Culture",
+      "v116_before": {
+        "established": 28,
+        "verified_structural": 0,
+        "candidate_unverified": 321
+      },
+      "v117_after": {
+        "established_canonical": 28,
+        "confirmed_anti_ouroboros": 12,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 507,
+        "total_links": 547
+      }
+    },
+    {
+      "tree_id": 20,
+      "tree_code": "T20",
+      "tree_node_id": "81c52269-d955-5d26-8769-f2d300533ea4",
+      "tree_name": "Arbre de l’Action",
+      "category_id": "V",
+      "category_name": "Arbres d’Action & de Transformation",
+      "runtime_domain": "PLANNING",
+      "source_tree_folder": "ARBRE_20__Arbre_de_l_Action",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 1467,
+        "candidate_unverified": 23539
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 1467,
+        "candidate_unverified": 23481,
+        "total_links": 24953
+      }
+    },
+    {
+      "tree_id": 21,
+      "tree_code": "T21",
+      "tree_node_id": "752b5ed4-c187-58f0-851b-6d2311c35a26",
+      "tree_name": "Arbre de la Création",
+      "category_id": "V",
+      "category_name": "Arbres d’Action & de Transformation",
+      "runtime_domain": "PLANNING",
+      "source_tree_folder": "ARBRE_21__Arbre_de_la_Creation",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 0,
+        "candidate_unverified": 3
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 12,
+        "total_links": 17
+      }
+    },
+    {
+      "tree_id": 22,
+      "tree_code": "T22",
+      "tree_node_id": "47068fb9-ea03-5a6c-8691-ac0a20649e83",
+      "tree_name": "Arbre de la Transformation",
+      "category_id": "V",
+      "category_name": "Arbres d’Action & de Transformation",
+      "runtime_domain": "PLANNING",
+      "source_tree_folder": "ARBRE_22__Arbre_de_la_Transformation",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 200,
+        "candidate_unverified": 8306
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 200,
+        "candidate_unverified": 8478,
+        "total_links": 8683
+      }
+    },
+    {
+      "tree_id": 23,
+      "tree_code": "T23",
+      "tree_node_id": "e1b766dc-bffc-5a77-8ec2-50a5d6abef07",
+      "tree_name": "Arbre du Temps",
+      "category_id": "VI",
+      "category_name": "Arbres Temporels & Mémoriels",
+      "runtime_domain": "TEMPORAL",
+      "source_tree_folder": "ARBRE_23__Arbre_du_Temps",
+      "v116_before": {
+        "established": 6,
+        "verified_structural": 6067,
+        "candidate_unverified": 4068
+      },
+      "v117_after": {
+        "established_canonical": 6,
+        "confirmed_anti_ouroboros": 1514,
+        "downgraded_ouroboros": 4564,
+        "candidate_unverified": 4457,
+        "total_links": 10541
+      }
+    },
+    {
+      "tree_id": 24,
+      "tree_code": "T24",
+      "tree_node_id": "13112ea1-16c0-5e3c-a45d-a1c8e970ffec",
+      "tree_name": "Arbre de la Mémoire",
+      "category_id": "VI",
+      "category_name": "Arbres Temporels & Mémoriels",
+      "runtime_domain": "TEMPORAL",
+      "source_tree_folder": "ARBRE_24__Arbre_de_la_Memoire",
+      "v116_before": {
+        "established": 6,
+        "verified_structural": 32551,
+        "candidate_unverified": 2291
+      },
+      "v117_after": {
+        "established_canonical": 6,
+        "confirmed_anti_ouroboros": 1547,
+        "downgraded_ouroboros": 31005,
+        "candidate_unverified": 2807,
+        "total_links": 35365
+      }
+    },
+    {
+      "tree_id": 25,
+      "tree_code": "T25",
+      "tree_node_id": "0049274f-5618-5895-a8e5-124c09802034",
+      "tree_name": "Arbre de l’Histoire",
+      "category_id": "VI",
+      "category_name": "Arbres Temporels & Mémoriels",
+      "runtime_domain": "TEMPORAL",
+      "source_tree_folder": "ARBRE_25__Arbre_de_l_Histoire",
+      "v116_before": {
+        "established": 43,
+        "verified_structural": 6234,
+        "candidate_unverified": 4254
+      },
+      "v117_after": {
+        "established_canonical": 43,
+        "confirmed_anti_ouroboros": 3261,
+        "downgraded_ouroboros": 3071,
+        "candidate_unverified": 4809,
+        "total_links": 11184
+      }
+    },
+    {
+      "tree_id": 26,
+      "tree_code": "T26",
+      "tree_node_id": "dc28e60b-2dfb-5137-8f6e-faa5fa7b949b",
+      "tree_name": "Arbre de la Cohérence",
+      "category_id": "VII",
+      "category_name": "Arbres Méta-Structurels",
+      "runtime_domain": "GOVERNANCE",
+      "source_tree_folder": "ARBRE_26__Arbre_de_la_Coherence",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 3,
+        "candidate_unverified": 1122
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 3,
+        "candidate_unverified": 1520,
+        "total_links": 1527
+      }
+    },
+    {
+      "tree_id": 27,
+      "tree_code": "T27",
+      "tree_node_id": "6ce1ff1e-db3a-5aa3-920b-97660b246b2e",
+      "tree_name": "Arbre de la Vérité",
+      "category_id": "VII",
+      "category_name": "Arbres Méta-Structurels",
+      "runtime_domain": "GOVERNANCE",
+      "source_tree_folder": "ARBRE_27__Arbre_de_la_Verite",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 5219,
+        "candidate_unverified": 76067
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 879,
+        "downgraded_ouroboros": 4382,
+        "candidate_unverified": 85447,
+        "total_links": 90713
+      }
+    },
+    {
+      "tree_id": 28,
+      "tree_code": "T28",
+      "tree_node_id": "f60da833-abbc-54d0-ad5f-1bdd43d60370",
+      "tree_name": "Arbre de la Valeur",
+      "category_id": "VII",
+      "category_name": "Arbres Méta-Structurels",
+      "runtime_domain": "GOVERNANCE",
+      "source_tree_folder": "ARBRE_28__Arbre_de_la_Valeur",
+      "v116_before": {
+        "established": 3,
+        "verified_structural": 0,
+        "candidate_unverified": 0
+      },
+      "v117_after": {
+        "established_canonical": 3,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 4,
+        "total_links": 7
+      }
+    },
+    {
+      "tree_id": 29,
+      "tree_code": "T29",
+      "tree_node_id": "ab76e5a2-8d81-557c-8055-c4101095bf32",
+      "tree_name": "Arbre de la Finalité",
+      "category_id": "VII",
+      "category_name": "Arbres Méta-Structurels",
+      "runtime_domain": "GOVERNANCE",
+      "source_tree_folder": "ARBRE_29__Arbre_de_la_Finalite",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 5,
+        "candidate_unverified": 554
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 2,
+        "downgraded_ouroboros": 5,
+        "candidate_unverified": 616,
+        "total_links": 628
+      }
+    },
+    {
+      "tree_id": 30,
+      "tree_code": "T30",
+      "tree_node_id": "4d834a39-6ac8-50ac-9a00-84723a4c91cc",
+      "tree_name": "Arbre Cognitif Global",
+      "category_id": "VIII",
+      "category_name": "Arbres liés à Obsidia / AGI",
+      "runtime_domain": "META",
+      "source_tree_folder": "ARBRE_30__Arbre_Cognitif_Global",
+      "v116_before": {
+        "established": 6,
+        "verified_structural": 20,
+        "candidate_unverified": 5
+      },
+      "v117_after": {
+        "established_canonical": 6,
+        "confirmed_anti_ouroboros": 14,
+        "downgraded_ouroboros": 9,
+        "candidate_unverified": 73,
+        "total_links": 102
+      }
+    },
+    {
+      "tree_id": 31,
+      "tree_code": "T31",
+      "tree_node_id": "993f20cb-ed01-5e9d-96c3-87329dcb519d",
+      "tree_name": "Arbre des Flux",
+      "category_id": "VIII",
+      "category_name": "Arbres liés à Obsidia / AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "source_tree_folder": "ARBRE_31__Arbre_des_Flux",
+      "v116_before": {
+        "established": 5,
+        "verified_structural": 9009,
+        "candidate_unverified": 17797
+      },
+      "v117_after": {
+        "established_canonical": 5,
+        "confirmed_anti_ouroboros": 408,
+        "downgraded_ouroboros": 9004,
+        "candidate_unverified": 17852,
+        "total_links": 27269
+      }
+    },
+    {
+      "tree_id": 32,
+      "tree_code": "T32",
+      "tree_node_id": "2598f6d3-5382-598f-a26f-26851bc32627",
+      "tree_name": "Arbre des Connexions",
+      "category_id": "VIII",
+      "category_name": "Arbres liés à Obsidia / AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "source_tree_folder": "ARBRE_32__Arbre_des_Connexions",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 3738,
+        "candidate_unverified": 9587
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 2,
+        "downgraded_ouroboros": 3737,
+        "candidate_unverified": 9585,
+        "total_links": 13328
+      }
+    },
+    {
+      "tree_id": 33,
+      "tree_code": "T33",
+      "tree_node_id": "f77b5f8c-357e-51c4-a764-6f7de2dcf8d4",
+      "tree_name": "Arbre de l’Optimisation",
+      "category_id": "VIII",
+      "category_name": "Arbres liés à Obsidia / AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "source_tree_folder": "ARBRE_33__Arbre_de_l_Optimisation",
+      "v116_before": {
+        "established": 3,
+        "verified_structural": 0,
+        "candidate_unverified": 0
+      },
+      "v117_after": {
+        "established_canonical": 3,
+        "confirmed_anti_ouroboros": 0,
+        "downgraded_ouroboros": 0,
+        "candidate_unverified": 20,
+        "total_links": 23
+      }
+    },
+    {
+      "tree_id": 34,
+      "tree_code": "T34",
+      "tree_node_id": "c2cf9222-5cbd-5337-a49a-89bf9cd8092c",
+      "tree_name": "Arbre de la Stabilité",
+      "category_id": "VIII",
+      "category_name": "Arbres liés à Obsidia / AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "source_tree_folder": "ARBRE_34__Arbre_de_la_Stabilite",
+      "v116_before": {
+        "established": 4,
+        "verified_structural": 2,
+        "candidate_unverified": 46
+      },
+      "v117_after": {
+        "established_canonical": 4,
+        "confirmed_anti_ouroboros": 1,
+        "downgraded_ouroboros": 2,
+        "candidate_unverified": 104,
+        "total_links": 111
+      }
+    }
+  ],
+  "remaining_locks": [
+    "FREEZE=HOLD and WRITE_RELEASE=HOLD preserved: canonical DB not rewritten.",
+    "All 44 sub-branches from V1.16 remain DERIVED_CANDIDATE pending founder validation.",
+    "966 orphan edges and 214 broken native pointers refer to genuinely absent UUIDs (no fictive targets created).",
+    "63023 V1.16 objects were downgraded from VERIFIED_STRUCTURAL to DOWNGRADED_CANDIDATE_OUROBOROS after removing circular/same-rule corroboration."
+  ],
+  "derived_v117_db_size_mb": 194.9
+}

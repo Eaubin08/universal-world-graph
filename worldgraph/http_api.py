@@ -84,6 +84,27 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/backbone/v117/bilan":
+                    from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
+                    result=ObsidiaTree34V117Reader().get_bilan()
+                elif parsed.path=="/v1/backbone/v117/paths":
+                    from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
+                    result={
+                        "status":"OK",
+                        "read_only":True,
+                        "paths":ObsidiaTree34V117Reader().get_paths(
+                            pair=query.get("pair",[None])[0],
+                            limit=int(query.get("limit",[40])[0]),
+                        ),
+                    }
+                elif parsed.path=="/v1/backbone/v117/replay":
+                    from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
+                    pid=query.get("path_id",[""])[0]
+                    if not pid: raise ValueError("path_id is required")
+                    result=ObsidiaTree34V117Reader().replay_path_live(engine.store.db,pid)
+                elif parsed.path=="/v1/backbone/v117/orphans":
+                    from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
+                    result=ObsidiaTree34V117Reader().get_orphan_report()
                 elif parsed.path=="/v1/backbone/tree34/bilan":
                     from .tree34_backbone_v116 import ObsidiaTree34BackboneReader
                     result=ObsidiaTree34BackboneReader().get_summary()
