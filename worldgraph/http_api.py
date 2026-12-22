@@ -78,6 +78,15 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/explore/graph":
+                    from .interactive_explorer_v112 import explore_graph_v112
+                    result=explore_graph_v112(
+                        engine.store.db,
+                        query=query.get("q",[None])[0],
+                        node_id=query.get("node_id",[None])[0],
+                        depth=int(query.get("depth",[2])[0]),
+                        max_nodes=int(query.get("max_nodes",[24])[0]),
+                    )
                 elif parsed.path=="/v1/consumer/contract":
                     from .consumer_release_v109 import build_consumer_contract_v109
                     result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()),read_only_consumer_enforced=read_only_consumer)

@@ -1,4 +1,4 @@
-"""UWG V1.11 Zero-Dependency Read-Only HTML Explorer UI (Loopback Consumer Mode)."""
+"""UWG V1.12 Dynamic Visual Mind-Map Explorer UI (Zero-Dependency, Strict Read-Only)."""
 from __future__ import annotations
 
 _EXPLORER_HTML = r"""<!DOCTYPE html>
@@ -6,793 +6,990 @@ _EXPLORER_HTML = r"""<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universal World Graph — Explorateur Lecture Seule</title>
+  <title>Universal World Graph — Carte Vivante</title>
   <style>
     :root {
-      --bg: #0b1020;
-      --surface: #131a2e;
-      --surface-2: #1a2340;
-      --border: #273358;
-      --text: #e8eefc;
-      --muted: #98a6c8;
-      --accent: #60a5fa;
-      --accent-2: #34d399;
-      --warn: #fbbf24;
-      --danger: #f87171;
-      --purple: #a78bfa;
+      --bg: #070b16;
+      --surface: #101729;
+      --surface-2: #17213a;
+      --border: #253457;
+      --text: #eef3ff;
+      --muted: #93a4c7;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
     }
     * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
+      padding: 0;
+      height: 100%;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
     }
-    header {
-      background: linear-gradient(135deg, #101833 0%, #162142 100%);
-      border-bottom: 1px solid var(--border);
-      padding: 18px 24px;
-    }
-    .header-top {
+    .app {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    /* TOP HEADER + SEARCH */
+    .topbar {
+      background: linear-gradient(180deg, #0f172d 0%, #0a1020 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px 12px;
+    }
+    .topbar-inner {
+      max-width: 1480px;
+      margin: 0 auto;
+    }
+    .brand-row {
+      display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      max-width: 1320px;
-      margin: 0 auto;
-    }
-    h1 {
-      margin: 0;
-      font-size: 1.35rem;
-      letter-spacing: 0.2px;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.88rem;
-      margin-top: 2px;
-    }
-    .badges {
-      display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
-    .badge {
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-    }
-    .badge.ok { border-color: #1f6f54; background: #0e2e24; color: var(--accent-2); }
-    .badge.hold { border-color: #7c5c19; background: #2c220c; color: var(--warn); }
-    .badge.info { border-color: #2c4f85; background: #10203d; color: var(--accent); }
-    .kpi-bar {
-      max-width: 1320px;
-      margin: 14px auto 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    .brand {
+      display: flex;
+      align-items: center;
       gap: 10px;
     }
-    .kpi {
-      background: rgba(19, 26, 46, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 14px;
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 12px var(--green);
     }
-    .kpi .label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
-    .kpi .value { font-size: 1.25rem; font-weight: 700; margin-top: 2px; color: #fff; }
-    main {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 20px 24px 48px;
+    .brand h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
     }
-    .tabs {
+    .status-pill {
+      font-size: 0.78rem;
+      color: #b7f5de;
+      background: #0d2b22;
+      border: 1px solid #1e6b53;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-weight: 600;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1;
+      background: #060a14;
+      color: #fff;
+      border: 1.5px solid #2e4270;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 1rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: #050b16;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 20px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .starter-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-      margin-bottom: 20px;
+      align-items: center;
+      gap: 7px;
+      margin-top: 10px;
     }
-    .tab-btn {
-      background: var(--surface);
+    .starter-label {
+      font-size: 0.78rem;
       color: var(--muted);
+      margin-right: 4px;
+    }
+    .starter-chip {
+      background: var(--surface-2);
+      color: #d8e5ff;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 16px;
-      font-size: 0.92rem;
-      font-weight: 600;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .tab-btn:hover { color: var(--text); border-color: var(--accent); }
-    .tab-btn.active {
-      background: #1d3566;
-      color: #fff;
+    .starter-chip:hover {
       border-color: var(--accent);
+      background: #1d2f54;
+      color: #fff;
     }
-    .panel { display: none; }
-    .panel.active { display: block; }
-    .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: flex-end;
-    }
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-      min-width: 150px;
-      flex: 1 1 160px;
-    }
-    .field.wide { flex: 2 1 300px; }
-    label { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
-    input, select {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      font-size: 0.9rem;
-    }
-    input:focus, select:focus { outline: none; border-color: var(--accent); }
-    .btn {
-      background: var(--accent);
-      color: #081120;
-      border: none;
-      border-radius: 8px;
-      padding: 9px 16px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn:hover { filter: brightness(1.08); }
-    .btn.secondary {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      font-weight: 600;
-    }
-    .btn.small { padding: 5px 10px; font-size: 0.8rem; }
-    .presets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-    .chip {
-      background: var(--surface-2);
-      color: var(--accent);
-      border: 1px solid #2b4475;
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-    .chip:hover { background: #233863; color: #fff; }
-    .status-line {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .cards {
+
+    /* 3-STEP LIVE STACK PIPELINE */
+    .steps-strip {
+      max-width: 1480px;
+      width: 100%;
+      margin: 12px auto 0;
+      padding: 0 20px;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 14px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 15px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
     }
-    .year-pill {
-      background: #1c2e54;
+    @media (max-width: 900px) {
+      .steps-strip { grid-template-columns: 1fr; }
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .step-title {
+      font-size: 0.78rem;
+      font-weight: 700;
       color: var(--accent);
-      border: 1px solid #30508f;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+    .step-detail {
+      font-size: 0.84rem;
+      color: #d9e4fb;
+    }
+
+    /* MAIN WORKSPACE */
+    .workspace {
+      flex: 1;
+      max-width: 1480px;
+      width: 100%;
+      margin: 12px auto 18px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.95fr) minmax(320px, 1fr);
+      gap: 14px;
+      min-height: 600px;
+    }
+    @media (max-width: 1024px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    /* LEFT: VISUAL CONSTELLATION CANVAS */
+    .canvas-card {
+      background: radial-gradient(circle at 50% 45%, #121c36 0%, #090e1c 75%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      min-height: 580px;
+    }
+    .canvas-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      background: rgba(16, 23, 41, 0.9);
+      border-bottom: 1px solid var(--border);
+      z-index: 2;
+    }
+    .breadcrumbs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.82rem;
+    }
+    .crumb {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: #dbe7ff;
       border-radius: 6px;
-      padding: 2px 8px;
+      padding: 3px 8px;
+      cursor: pointer;
+      max-width: 190px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .crumb:hover { border-color: var(--accent); color: #fff; }
+    .crumb.current { border-color: var(--accent); background: #193159; color: #fff; font-weight: 700; }
+    .crumb-sep { color: var(--muted); }
+    .tool-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tool-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tool-btn:hover { border-color: var(--accent); }
+    .tool-btn.active { background: #1d3560; border-color: var(--accent); color: #fff; }
+    .svg-wrap {
+      flex: 1;
+      position: relative;
+      min-height: 470px;
+      cursor: grab;
+      user-select: none;
+    }
+    .svg-wrap:active { cursor: grabbing; }
+    svg#graph-svg {
+      width: 100%;
+      height: 100%;
+      min-height: 470px;
+      display: block;
+    }
+    .hint-float {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: rgba(7, 11, 22, 0.78);
+      border: 1px solid rgba(37, 52, 87, 0.8);
+      border-radius: 8px;
+      padding: 5px 10px;
+      pointer-events: none;
+    }
+    .edge-tooltip {
+      position: absolute;
+      display: none;
+      pointer-events: none;
+      background: rgba(9, 14, 28, 0.96);
+      border: 1px solid var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      padding: 7px 10px;
       font-size: 0.8rem;
+      max-width: 280px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      z-index: 10;
+    }
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 9px 14px;
+      background: rgba(16, 23, 41, 0.92);
+      border-top: 1px solid var(--border);
+      font-size: 0.77rem;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      color: #dce7ff;
+    }
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* RIGHT: HUMAN-READABLE INSPECTOR */
+    .inspector {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+      max-height: 760px;
+    }
+    .node-head {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .dom-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: #050b16;
+    }
+    .meta-pill {
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .node-title {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: #fff;
+    }
+    .node-summary {
+      font-size: 0.88rem;
+      color: #cfdaf3;
+      line-height: 1.5;
+    }
+    .center-action {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, #34d399, #38bdf8);
+      color: #04101c;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .center-action:hover { filter: brightness(1.06); }
+    .section-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .link-row {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .link-row:hover {
+      border-color: var(--accent);
+      background: #1d2c4f;
+      transform: translateX(2px);
+    }
+    .link-why {
+      font-size: 0.75rem;
+      color: var(--amber);
+      font-weight: 600;
+    }
+    .link-target {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .link-dom {
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      color: #060b16;
       font-weight: 700;
       white-space: nowrap;
     }
-    .card-title { font-weight: 700; font-size: 1rem; color: #fff; }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.76rem; }
-    .tag {
-      background: var(--surface-2);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 2px 7px;
-    }
-    .tag.domain { color: var(--accent-2); border-color: #1f5c49; }
-    .tag.temp { color: var(--purple); border-color: #4b3b7c; }
-    .card-summary { font-size: 0.88rem; color: #cfd8ee; }
-    .card-foot {
+    details.stack-box {
       margin-top: auto;
-      padding-top: 6px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      border-top: 1px solid rgba(39, 51, 88, 0.55);
-    }
-    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.78rem; color: var(--muted); word-break: break-all; }
-    .hop-group {
-      background: var(--surface);
+      background: #0a1020;
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 14px;
+      border-radius: 10px;
+      padding: 9px 12px;
     }
-    .hop-title {
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 10px;
-      font-size: 0.95rem;
-    }
-    .edge-item {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      margin-bottom: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.88rem;
-    }
-    .edge-node {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 4px 9px;
-      color: #fff;
+    details.stack-box summary {
       cursor: pointer;
-    }
-    .edge-node:hover { border-color: var(--accent); color: var(--accent); }
-    .edge-pred {
-      background: #231c42;
-      color: var(--purple);
-      border: 1px solid #4c3b85;
-      border-radius: 6px;
-      padding: 3px 8px;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
+      color: var(--accent);
       font-weight: 600;
     }
-    .banner {
-      border-radius: 10px;
-      padding: 12px 15px;
-      margin-bottom: 14px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      font-size: 0.9rem;
-    }
-    .banner.warn { border-color: #7c5c19; background: #2c220c; color: #fde68a; }
-    .banner.err { border-color: #7f2929; background: #2d1212; color: #fecaca; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      margin-top: 12px;
-    }
-    th, td {
-      text-align: left;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.88rem;
-    }
-    th { background: var(--surface-2); color: var(--muted); font-size: 0.78rem; text-transform: uppercase; }
-    pre {
-      background: #080d1a;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-      overflow: auto;
-      max-height: 420px;
-      font-size: 0.82rem;
-      color: #cbd5f5;
+    details.stack-box pre {
+      margin: 8px 0 0;
+      font-size: 0.75rem;
+      color: #bfd1f5;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="header-top">
-      <div>
-        <h1>Universal World Graph — Explorateur Lecture Seule</h1>
-        <div class="subtitle">Interface locale loopback sur la base canonique unique (zéro écriture, SQLite mode=ro + query_only)</div>
-      </div>
-      <div class="badges" id="gov-badges">
-        <span class="badge info">Chargement du contrat…</span>
+  <div class="app">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-row">
+          <div class="brand">
+            <span class="brand-dot"></span>
+            <h1>Universal World Graph — Carte Vivante des Connaissances</h1>
+          </div>
+          <div class="status-pill" id="status-pill">Connexion en lecture seule…</div>
+        </div>
+
+        <div class="search-row">
+          <input
+            id="search-input"
+            class="search-input"
+            type="text"
+            placeholder="Pose une question ou tape un sujet (ex : semi-conducteurs, quantique, IA, cybersouveraineté, nucléaire, eau, climat…)"
+          />
+          <button class="btn-primary" id="btn-search">Explorer</button>
+        </div>
+
+        <div class="starter-row">
+          <span class="starter-label">Idées de départ :</span>
+          <button class="starter-chip" data-node="v107-phys-quantum-mechanics">Physique quantique → Puces → Géopolitique</button>
+          <button class="starter-chip" data-node="v107-phys-maxwell-electromagnetism">Maxwell → Fibre optique → Cybersouveraineté</button>
+          <button class="starter-chip" data-node="v106-ai-transformers-multimodal">IA / Transformers → Alignement</button>
+          <button class="starter-chip" data-node="v107-phys-nuclear-fission">Nucléaire → Traités &amp; Dissuasion</button>
+          <button class="starter-chip" data-node="v107-tech-steam-thermodynamics">Vapeur &amp; Énergie → Climat &amp; Eau</button>
+          <button class="starter-chip" data-node="v107-tech-crispr-cas9">Génétique CRISPR</button>
+        </div>
       </div>
     </div>
-    <div class="kpi-bar" id="kpi-bar">
-      <div class="kpi"><div class="label">Nœuds canoniques</div><div class="value" id="kpi-nodes">—</div></div>
-      <div class="kpi"><div class="label">Relations</div><div class="value" id="kpi-edges">—</div></div>
-      <div class="kpi"><div class="label">Contrats actifs</div><div class="value" id="kpi-contracts">—</div></div>
-      <div class="kpi"><div class="label">Périodes frise</div><div class="value" id="kpi-periods">—</div></div>
-      <div class="kpi"><div class="label">Événements</div><div class="value" id="kpi-events">—</div></div>
-      <div class="kpi"><div class="label">Enjeux géopolitiques</div><div class="value" id="kpi-geo">—</div></div>
-    </div>
-  </header>
 
-  <main>
-    <div class="tabs">
-      <button class="tab-btn active" data-tab="frieze">Frise Chronologique</button>
-      <button class="tab-btn" data-tab="chains">Chaînes d'Interdépendance</button>
-      <button class="tab-btn" data-tab="search">Recherche Universelle (208k FTS5)</button>
-      <button class="tab-btn" data-tab="gov">Contrat &amp; Métriques</button>
+    <!-- LIVE 3-STEP REASONING STRIP -->
+    <div class="steps-strip" id="steps-strip">
+      <div class="step-card"><div class="step-title">1. Trouver le point d'entrée</div><div class="step-detail">Chargement…</div></div>
+      <div class="step-card"><div class="step-title">2. Relier aux autres domaines</div><div class="step-detail">Chargement…</div></div>
+      <div class="step-card"><div class="step-title">3. Livrer à ta stack (lecture seule)</div><div class="step-detail">Chargement…</div></div>
     </div>
 
-    <!-- TAB 1: FRIEZE -->
-    <section id="tab-frieze" class="panel active">
-      <div class="controls">
-        <div class="field">
-          <label for="f-temp">Temporalité</label>
-          <select id="f-temp">
-            <option value="">Toutes</option>
-            <option value="cosmological">cosmological</option>
-            <option value="geological">geological</option>
-            <option value="biological">biological</option>
-            <option value="prehistoric_anthropological">prehistoric_anthropological</option>
-            <option value="civilizational_historical">civilizational_historical</option>
-            <option value="scientific_technological">scientific_technological</option>
-            <option value="contemporary_digital">contemporary_digital</option>
-          </select>
+    <!-- MAIN DYNAMIC SPLIT -->
+    <div class="workspace">
+      <div class="canvas-card">
+        <div class="canvas-toolbar">
+          <div class="breadcrumbs" id="breadcrumbs"></div>
+          <div class="tool-group">
+            <button class="tool-btn active" id="btn-depth-2" title="Afficher 2 niveaux de connexions">2 niveaux</button>
+            <button class="tool-btn" id="btn-depth-1" title="Afficher uniquement les liens directs">1 niveau</button>
+            <button class="tool-btn active" id="btn-labels" title="Afficher le texte sur les flèches">Texte des liens</button>
+            <button class="tool-btn" id="btn-zoom-in">+</button>
+            <button class="tool-btn" id="btn-zoom-out">−</button>
+            <button class="tool-btn" id="btn-reset-view">Recentrer</button>
+          </div>
         </div>
-        <div class="field">
-          <label for="f-domain">Domaine</label>
-          <select id="f-domain">
-            <option value="">Tous</option>
-            <option value="physics">physics</option>
-            <option value="artificial_intelligence">artificial_intelligence</option>
-            <option value="systems_technology">systems_technology</option>
-            <option value="technology">technology</option>
-            <option value="geopolitics">geopolitics</option>
-            <option value="cosmology">cosmology</option>
-            <option value="cosmology_geology">cosmology_geology</option>
-            <option value="biological_evolution">biological_evolution</option>
-            <option value="biotechnology">biotechnology</option>
-            <option value="chemistry_technology">chemistry_technology</option>
-            <option value="computing_history">computing_history</option>
-            <option value="knowledge_history">knowledge_history</option>
-            <option value="writing_systems">writing_systems</option>
-            <option value="universal_history">universal_history</option>
-            <option value="world_history">world_history</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="f-start">Année début</label>
-          <input id="f-start" type="number" placeholder="ex. 1800" />
-        </div>
-        <div class="field">
-          <label for="f-end">Année fin</label>
-          <input id="f-end" type="number" placeholder="ex. 2025" />
-        </div>
-        <div class="field wide">
-          <label for="f-filter">Filtre texte local</label>
-          <input id="f-filter" type="text" placeholder="Filtrer par mot-clé dans les résultats affichés…" />
-        </div>
-        <div>
-          <button class="btn" id="btn-load-frieze">Filtrer la frise</button>
-        </div>
-      </div>
-      <div class="status-line" id="frieze-status">Chargement de la frise…</div>
-      <div class="cards" id="frieze-cards"></div>
-    </section>
 
-    <!-- TAB 2: INTERDEPENDENCY CHAINS -->
-    <section id="tab-chains" class="panel">
-      <div class="presets">
-        <button class="chip" data-trace="v107-phys-quantum-mechanics" data-depth="4">Quantique → Transistor → VLSI → Semi-conducteurs</button>
-        <button class="chip" data-trace="v107-phys-maxwell-electromagnetism" data-depth="4">Maxwell → Laser/Fibre → Cybersouveraineté</button>
-        <button class="chip" data-trace="v107-phys-nuclear-fission" data-depth="4">Fission nucléaire → TNP → Dissuasion multipolaire</button>
-        <button class="chip" data-trace="v106-sys-von-neumann-os" data-depth="4">Von Neumann → Internet / IA → Alignement</button>
-        <button class="chip" data-trace="v107-tech-steam-thermodynamics" data-depth="4">Thermodynamique → Climat &amp; Énergie</button>
-      </div>
-      <div class="controls">
-        <div class="field wide">
-          <label for="c-root">Identifiant du nœud racine (`trace_from`)</label>
-          <input id="c-root" type="text" value="v107-phys-quantum-mechanics" />
+        <div class="svg-wrap" id="svg-wrap">
+          <svg id="graph-svg" viewBox="0 0 960 560" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="edge-tooltip" id="edge-tooltip"></div>
+          <div class="hint-float">Clic = voir la fiche · Double-clic = naviguer vers cette bulle · Glisser = déplacer</div>
         </div>
-        <div class="field">
-          <label for="c-depth">Profondeur (`max_depth`)</label>
-          <select id="c-depth">
-            <option value="1">1 saut</option>
-            <option value="2">2 sauts</option>
-            <option value="3">3 sauts</option>
-            <option value="4" selected>4 sauts</option>
-            <option value="5">5 sauts</option>
-            <option value="6">6 sauts</option>
-          </select>
-        </div>
-        <div>
-          <button class="btn" id="btn-trace-chain">Tracer la chaîne</button>
-        </div>
-      </div>
-      <div class="status-line" id="chain-status">Choisis un préréglage ou clique sur « Tracer la chaîne ».</div>
-      <div id="chain-output"></div>
-    </section>
 
-    <!-- TAB 3: UNIVERSAL FTS5 SEARCH -->
-    <section id="tab-search" class="panel">
-      <div class="presets">
-        <button class="chip" data-query="quantum mechanics semiconductor">quantum mechanics semiconductor</button>
-        <button class="chip" data-query="artificial intelligence alignment">artificial intelligence alignment</button>
-        <button class="chip" data-query="electromagnetism optical fiber">electromagnetism optical fiber</button>
-        <button class="chip" data-query="feedback regulation stability">feedback regulation stability</button>
-        <button class="chip" data-query="water cycle thermodynamics">water cycle thermodynamics</button>
-        <button class="chip" data-query="riemann proof">riemann proof (abstention justifiée)</button>
+        <div class="legend-bar" id="legend-bar"></div>
       </div>
-      <div class="controls">
-        <div class="field wide">
-          <label for="q-input">Requête sur les 208 346 nœuds (index FTS5)</label>
-          <input id="q-input" type="text" value="quantum mechanics semiconductor" placeholder="Mots-clés scientifiques, historiques, géopolitiques…" />
-        </div>
-        <div class="field">
-          <label for="q-limit">Limite</label>
-          <select id="q-limit">
-            <option value="6" selected>6 résultats</option>
-            <option value="12">12 résultats</option>
-            <option value="25">25 résultats</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="q-exec">Exécution opérateurs</label>
-          <select id="q-exec">
-            <option value="true" selected>Activée (read_only_fast)</option>
-            <option value="false">Recherche seule</option>
-          </select>
-        </div>
-        <div>
-          <button class="btn" id="btn-run-query">Rechercher</button>
-        </div>
-      </div>
-      <div class="status-line" id="query-status">Prêt pour une recherche FTS5 instantanée.</div>
-      <div id="query-output"></div>
-    </section>
 
-    <!-- TAB 4: GOVERNANCE & METRICS -->
-    <section id="tab-gov" class="panel">
-      <div class="controls" style="justify-content: space-between; align-items: center;">
-        <div>
-          <div style="font-weight:700;">Contrat consommateur lecture seule &amp; métriques complètes</div>
-          <div class="subtitle">Le calcul complet par catégorie parcourt les 3,3 Go de la base (~20 s, strictement lecture seule).</div>
+      <aside class="inspector" id="inspector">
+        <div class="node-head">
+          <div class="node-title">Chargement de la carte…</div>
         </div>
-        <div style="display:flex; gap:10px;">
-          <button class="btn secondary" id="btn-refresh-contract">Actualiser le contrat</button>
-          <button class="btn" id="btn-load-metrics">Charger les métriques complètes (~20 s)</button>
-        </div>
-      </div>
-      <div id="metrics-output"></div>
-      <h3 style="margin-top:20px; margin-bottom:8px;">JSON du contrat consommateur (`/v1/consumer/contract`)</h3>
-      <pre id="contract-json">Chargement…</pre>
-    </section>
-  </main>
+      </aside>
+    </div>
+  </div>
 
   <script>
-    const friezeIndex = {};
-    let lastFriezeEntries = [];
+    const state = {
+      graph: null,
+      selectedId: null,
+      depth: 2,
+      showEdgeLabels: true,
+      trail: [],
+      positions: {},
+      pan: { x: 0, y: 0 },
+      zoom: 1,
+      draggingNode: null,
+      panning: false,
+      panStart: { x: 0, y: 0 },
+    };
 
     function esc(s) {
       return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
     }
-    function fmtNum(n) {
-      return typeof n === "number" ? n.toLocaleString("fr-FR") : "—";
-    }
     function fmtYear(y) {
-      if (y === null || y === undefined) return "—";
-      if (Math.abs(y) >= 1e9) return (y / 1e9).toFixed(2).replace(".", ",") + " Ga";
-      if (Math.abs(y) >= 1e6) return (y / 1e6).toFixed(1).replace(".", ",") + " Ma";
+      if (y === null || y === undefined) return "";
+      if (Math.abs(y) >= 1e9) return (y / 1e9).toFixed(1).replace(".", ",") + " Ga";
+      if (Math.abs(y) >= 1e6) return (y / 1e6).toFixed(0) + " Ma";
       return String(y);
     }
-    function labelFor(id) {
-      const e = friezeIndex[id];
-      if (!e) return id;
-      const yr = e.start_year !== null && e.start_year !== undefined ? ` (${fmtYear(e.start_year)})` : "";
-      return `${e.label}${yr}`;
+    function shortLabel(text, maxLen = 28) {
+      const s = String(text || "");
+      return s.length > maxLen ? s.slice(0, maxLen - 1) + "…" : s;
     }
 
-    // Tab switching
-    function openTab(name) {
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + name));
-    }
-    document.querySelectorAll(".tab-btn").forEach(b => b.addEventListener("click", () => openTab(b.dataset.tab)));
-
-    // 1. Load consumer contract
-    async function loadContract() {
-      const t0 = performance.now();
+    async function loadStatus() {
       try {
         const res = await fetch("/v1/consumer/contract");
-        const data = await res.json();
-        const ms = (performance.now() - t0).toFixed(1);
-        const snap = data.patrimony_snapshot || {};
-        const gov = data.governance || {};
-
-        document.getElementById("kpi-nodes").textContent = fmtNum(snap.canonical_nodes);
-        document.getElementById("kpi-edges").textContent = fmtNum(snap.canonical_relations);
-        document.getElementById("kpi-contracts").textContent = fmtNum(snap.total_contracts);
-        document.getElementById("kpi-periods").textContent = fmtNum(snap.historical_periods);
-        document.getElementById("kpi-events").textContent = fmtNum(snap.historical_events);
-        document.getElementById("kpi-geo").textContent = fmtNum(snap.geopolitical_problems);
-
-        const badges = [
-          `<span class="badge ok">${esc(gov.readonly_consumer_release || "READONLY")}</span>`,
-          `<span class="badge hold">FREEZE=${esc(gov.freeze_mutations || "HOLD")}</span>`,
-          `<span class="badge info">KX108=${esc(gov.kx108_authority || "UNCHANGED")}</span>`,
-          `<span class="badge ${gov.sqlite_query_only_active ? "ok" : "hold"}">SQLite query_only=${gov.sqlite_query_only_active ? "ON" : "OFF"}</span>`,
-          `<span class="badge ok">FTS5=${snap.fts5_ready ? "ACTIF" : "INACTIF"} (${ms} ms)</span>`
-        ];
-        document.getElementById("gov-badges").innerHTML = badges.join("");
-        document.getElementById("contract-json").textContent = JSON.stringify(data, null, 2);
-      } catch (err) {
-        document.getElementById("gov-badges").innerHTML = `<span class="badge hold">Erreur contrat : ${esc(err)}</span>`;
+        const c = await res.json();
+        const s = c.patrimony_snapshot || {};
+        const n = (s.canonical_nodes || 0).toLocaleString("fr-FR");
+        const e = (s.canonical_relations || 0).toLocaleString("fr-FR");
+        document.getElementById("status-pill").textContent =
+          `Lecture seule active · ${n} fiches · ${e} liens · KX108 intact`;
+      } catch {
+        document.getElementById("status-pill").textContent = "Lecture seule active";
       }
     }
 
-    // 2. Load frieze
-    function renderFriezeCards() {
-      const q = (document.getElementById("f-filter").value || "").trim().toLowerCase();
-      const filtered = q
-        ? lastFriezeEntries.filter(e =>
-            `${e.id} ${e.label} ${e.domain} ${e.temporality} ${e.summary || ""} ${e.region || ""}`.toLowerCase().includes(q)
-          )
-        : lastFriezeEntries;
+    async function loadGraph({ query = null, nodeId = null, pushTrail = true } = {}) {
+      const params = new URLSearchParams();
+      params.set("depth", String(state.depth));
+      params.set("max_nodes", "24");
+      if (nodeId) params.set("node_id", nodeId);
+      else if (query) params.set("q", query);
 
-      const box = document.getElementById("frieze-cards");
-      if (!filtered.length) {
-        box.innerHTML = `<div class="banner warn">Aucune entrée trouvée pour ces filtres.</div>`;
+      const res = await fetch("/v1/explore/graph?" + params.toString());
+      const data = await res.json();
+      if (!data || !data.nodes || !data.nodes.length) {
+        document.getElementById("inspector").innerHTML = `
+          <div class="node-head">
+            <h2 class="node-title">Aucun résultat pour « ${esc(query || nodeId)} »</h2>
+            <div class="node-summary">Essaie un autre mot-clé (ex : quantique, semi-conducteurs, IA, nucléaire, climat, eau) ou clique sur une idée de départ en haut.</div>
+          </div>`;
         return;
       }
-      box.innerHTML = filtered.map(e => {
-        const range = e.end_year !== null && e.end_year !== undefined && e.end_year !== e.start_year
-          ? `${fmtYear(e.start_year)} → ${fmtYear(e.end_year)}`
-          : fmtYear(e.start_year);
-        return `
-          <div class="card">
-            <div class="card-head">
-              <div class="card-title">${esc(e.label)}</div>
-              <span class="year-pill">${esc(range)}</span>
-            </div>
-            <div class="meta-row">
-              <span class="tag domain">${esc(e.domain || "general")}</span>
-              <span class="tag temp">${esc(e.temporality || "n/a")}</span>
-              <span class="tag">${esc(e.kind)}</span>
-              ${e.region ? `<span class="tag">${esc(e.region)}</span>` : ""}
-            </div>
-            <div class="card-summary">${esc(e.summary || "")}</div>
-            <div class="card-foot">
-              <span class="mono">${esc(e.id)}</span>
-              <button class="btn small secondary" onclick="jumpToTrace('${esc(e.id)}')">Tracer la chaîne →</button>
+
+      state.graph = data;
+      state.selectedId = data.center_id;
+      state.pan = { x: 0, y: 0 };
+      state.zoom = 1;
+
+      const centerNode = data.nodes.find(n => n.id === data.center_id) || data.nodes[0];
+      if (pushTrail) {
+        const existingIdx = state.trail.findIndex(t => t.id === centerNode.id);
+        if (existingIdx >= 0) {
+          state.trail = state.trail.slice(0, existingIdx + 1);
+        } else {
+          state.trail.push({ id: centerNode.id, label: centerNode.label });
+          if (state.trail.length > 7) state.trail.shift();
+        }
+      }
+
+      computeLayout(data);
+      renderSteps(data.steps || []);
+      renderBreadcrumbs();
+      renderLegend(data.domains_connected || []);
+      renderGraph();
+      renderInspector(state.selectedId);
+    }
+
+    function computeLayout(data) {
+      const W = 960, H = 560, cx = W / 2, cy = H / 2;
+      const pos = {};
+      const hop1 = data.nodes.filter(n => n.hop === 1).sort((a, b) => a.domain.localeCompare(b.domain));
+      const hop2 = data.nodes.filter(n => n.hop >= 2).sort((a, b) => a.domain.localeCompare(b.domain));
+
+      pos[data.center_id] = { x: cx, y: cy };
+
+      hop1.forEach((n, i) => {
+        const angle = (i / Math.max(hop1.length, 1)) * Math.PI * 2 - Math.PI / 2;
+        const rx = 215, ry = 155;
+        pos[n.id] = { x: cx + Math.cos(angle) * rx, y: cy + Math.sin(angle) * ry };
+      });
+
+      // Place hop 2 nodes radially outward near their parent hop 1 node
+      const parentOf = {};
+      data.edges.forEach(e => {
+        if (pos[e.source] && !pos[e.target]) parentOf[e.target] = e.source;
+        if (pos[e.target] && !pos[e.source]) parentOf[e.source] = e.target;
+      });
+
+      const byParent = {};
+      hop2.forEach(n => {
+        const pid = parentOf[n.id] || data.center_id;
+        (byParent[pid] = byParent[pid] || []).push(n);
+      });
+
+      Object.entries(byParent).forEach(([pid, kids]) => {
+        const p = pos[pid] || { x: cx, y: cy };
+        const baseAngle = Math.atan2(p.y - cy, p.x - cx);
+        kids.forEach((n, idx) => {
+          const spread = (idx - (kids.length - 1) / 2) * 0.42;
+          const ang = baseAngle + spread;
+          const dist = 165;
+          pos[n.id] = {
+            x: Math.max(70, Math.min(W - 70, p.x + Math.cos(ang) * dist)),
+            y: Math.max(55, Math.min(H - 55, p.y + Math.sin(ang) * dist)),
+          };
+        });
+      });
+
+      // Simple repulsion pass so bubbles never overlap
+      const ids = Object.keys(pos);
+      for (let iter = 0; iter < 35; iter++) {
+        for (let i = 0; i < ids.length; i++) {
+          for (let j = i + 1; j < ids.length; j++) {
+            const a = pos[ids[i]], b = pos[ids[j]];
+            const dx = b.x - a.x, dy = b.y - a.y;
+            const d = Math.hypot(dx, dy) || 1;
+            const minD = 92;
+            if (d < minD) {
+              const push = (minD - d) * 0.35;
+              const ux = dx / d, uy = dy / d;
+              if (ids[i] !== data.center_id) { a.x -= ux * push; a.y -= uy * push; }
+              if (ids[j] !== data.center_id) { b.x += ux * push; b.y += uy * push; }
+            }
+          }
+        }
+      }
+      state.positions = pos;
+    }
+
+    function renderSteps(steps) {
+      const el = document.getElementById("steps-strip");
+      el.innerHTML = steps.map(s => `
+        <div class="step-card">
+          <div class="step-title">${esc(s.title)}</div>
+          <div class="step-detail">${esc(s.detail)}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderBreadcrumbs() {
+      const el = document.getElementById("breadcrumbs");
+      if (!state.trail.length) { el.innerHTML = ""; return; }
+      el.innerHTML = `<span style="color:var(--muted); margin-right:4px;">Parcours :</span>` + state.trail.map((t, idx) => {
+        const isLast = idx === state.trail.length - 1;
+        return `${idx > 0 ? '<span class="crumb-sep">›</span>' : ''}<span class="crumb ${isLast ? 'current' : ''}" data-jump="${esc(t.id)}" title="${esc(t.label)}">${esc(shortLabel(t.label, 24))}</span>`;
+      }).join("");
+      el.querySelectorAll("[data-jump]").forEach(c => {
+        c.addEventListener("click", () => loadGraph({ nodeId: c.dataset.jump }));
+      });
+    }
+
+    function renderLegend(domains) {
+      const el = document.getElementById("legend-bar");
+      el.innerHTML = `<span style="color:var(--muted); align-self:center; margin-right:4px;">Domaines reliés :</span>` +
+        domains.map(d => `
+          <span class="legend-item">
+            <span class="legend-dot" style="background:${esc(d.color)};"></span>
+            <span>${esc(d.label_fr)} (${d.count})</span>
+          </span>
+        `).join("");
+    }
+
+    function renderGraph() {
+      const svg = document.getElementById("graph-svg");
+      const data = state.graph;
+      if (!data) return;
+
+      const selected = state.selectedId;
+      const connectedToSelected = new Set([selected]);
+      data.edges.forEach(e => {
+        if (e.source === selected) connectedToSelected.add(e.target);
+        if (e.target === selected) connectedToSelected.add(e.source);
+      });
+
+      const tx = state.pan.x, ty = state.pan.y, z = state.zoom;
+      let parts = [];
+      parts.push(`
+        <defs>
+          <marker id="arrow-cross" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+          </marker>
+          <marker id="arrow-same" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+          </marker>
+          <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+      `);
+      parts.push(`<g id="viewport" transform="translate(${tx},${ty}) scale(${z})">`);
+
+      // Edges
+      data.edges.forEach((e, idx) => {
+        const a = state.positions[e.source], b = state.positions[e.target];
+        if (!a || !b) return;
+        const isHi = e.source === selected || e.target === selected;
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const dist = Math.hypot(dx, dy) || 1;
+        const rEnd = e.target === data.center_id ? 34 : 24;
+        const ex = b.x - (dx / dist) * rEnd;
+        const ey = b.y - (dy / dist) * rEnd;
+        const mx = (a.x + ex) / 2 - (dy / dist) * 18;
+        const my = (a.y + ey) / 2 + (dx / dist) * 18;
+        const stroke = isHi ? (e.cross_domain ? "#38bdf8" : "#94a3b8") : (e.cross_domain ? "rgba(56,189,248,0.35)" : "rgba(100,116,139,0.28)");
+        const width = isHi ? (e.cross_domain ? 2.6 : 2.0) : 1.3;
+        const dash = e.cross_domain ? 'stroke-dasharray="6 4"' : "";
+
+        parts.push(
+          `<path class="edge-path" data-edge-idx="${idx}" d="M ${a.x} ${a.y} Q ${mx} ${my} ${ex} ${ey}" fill="none" stroke="${stroke}" stroke-width="${width}" ${dash} marker-end="url(#${e.cross_domain ? 'arrow-cross' : 'arrow-same'})" style="cursor:pointer;" />`
+        );
+
+        if (state.showEdgeLabels && isHi) {
+          parts.push(`
+            <g transform="translate(${mx},${my})" style="pointer-events:none;">
+              <rect x="-78" y="-10" width="156" height="19" rx="6" fill="rgba(7,11,22,0.88)" stroke="rgba(56,189,248,0.5)" />
+              <text text-anchor="middle" y="3" fill="#e2edff" font-size="10" font-weight="600">${esc(shortLabel(e.label_fr, 26))}</text>
+            </g>
+          `);
+        }
+      });
+
+      // Nodes
+      data.nodes.forEach(n => {
+        const p = state.positions[n.id];
+        if (!p) return;
+        const isCenter = n.id === data.center_id;
+        const isSel = n.id === selected;
+        const dimmed = selected && !connectedToSelected.has(n.id);
+        const r = isCenter ? 28 : (n.hop === 1 ? 19 : 14);
+        const opacity = dimmed ? 0.35 : 1.0;
+
+        parts.push(`<g class="node-group" data-node-id="${esc(n.id)}" transform="translate(${p.x},${p.y})" opacity="${opacity}" style="cursor:pointer;">`);
+        if (isCenter || isSel) {
+          parts.push(`<circle r="${r + 7}" fill="none" stroke="${esc(n.color)}" stroke-width="2" stroke-opacity="0.65" filter="url(#glow)" />`);
+        }
+        parts.push(`<circle r="${r}" fill="${esc(n.color)}" stroke="#070b16" stroke-width="2.5" />`);
+        if (n.year !== null && n.year !== undefined) {
+          parts.push(`<text text-anchor="middle" y="4" fill="#050b16" font-size="${isCenter ? 10 : 8.5}" font-weight="800" style="pointer-events:none;">${esc(fmtYear(n.year))}</text>`);
+        }
+        const lblY = r + 15;
+        const lbl = shortLabel(n.label, isCenter ? 32 : 24);
+        const boxW = Math.max(76, lbl.length * 6.4 + 14);
+        parts.push(`
+          <rect x="${-boxW / 2}" y="${lblY - 11}" width="${boxW}" height="18" rx="6" fill="rgba(7,11,22,0.88)" stroke="${isSel ? '#38bdf8' : 'rgba(37,52,87,0.85)'}" />
+          <text text-anchor="middle" y="${lblY + 2}" fill="#ffffff" font-size="${isCenter ? 11.5 : 10.5}" font-weight="${isCenter || isSel ? 700 : 600}" style="pointer-events:none;">${esc(lbl)}</text>
+        `);
+        parts.push(`</g>`);
+      });
+
+      parts.push(`</g>`);
+      svg.innerHTML = parts.join("");
+
+      // Bind node clicks, double-clicks, and drag
+      svg.querySelectorAll(".node-group").forEach(g => {
+        const nid = g.dataset.nodeId;
+        g.addEventListener("mousedown", ev => {
+          ev.stopPropagation();
+          state.draggingNode = { id: nid, moved: false, startX: ev.clientX, startY: ev.clientY };
+        });
+        g.addEventListener("click", ev => {
+          ev.stopPropagation();
+          if (state.draggingNode && state.draggingNode.moved) return;
+          state.selectedId = nid;
+          renderGraph();
+          renderInspector(nid);
+        });
+        g.addEventListener("dblclick", ev => {
+          ev.stopPropagation();
+          loadGraph({ nodeId: nid });
+        });
+      });
+
+      // Bind edge hover tooltip
+      const tip = document.getElementById("edge-tooltip");
+      const wrap = document.getElementById("svg-wrap");
+      svg.querySelectorAll(".edge-path").forEach(path => {
+        const edge = data.edges[Number(path.dataset.edgeIdx)];
+        path.addEventListener("mouseenter", ev => {
+          const srcN = data.nodes.find(n => n.id === edge.source);
+          const tgtN = data.nodes.find(n => n.id === edge.target);
+          tip.innerHTML = `<strong>${esc(srcN?.label)}</strong><br/>↓ <em>${esc(edge.label_fr)}</em><br/><strong>${esc(tgtN?.label)}</strong>`;
+          tip.style.display = "block";
+        });
+        path.addEventListener("mousemove", ev => {
+          const r = wrap.getBoundingClientRect();
+          tip.style.left = (ev.clientX - r.left + 12) + "px";
+          tip.style.top = (ev.clientY - r.top + 12) + "px";
+        });
+        path.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderInspector(nodeId) {
+      const data = state.graph;
+      const box = document.getElementById("inspector");
+      const node = data.nodes.find(n => n.id === nodeId) || data.nodes[0];
+      if (!node) return;
+
+      const nodeById = Object.fromEntries(data.nodes.map(n => [n.id, n]));
+      const directLinks = [];
+      data.edges.forEach(e => {
+        if (e.source === node.id && nodeById[e.target]) {
+          directLinks.push({ dir: "→", why: e.label_fr, other: nodeById[e.target], cross: e.cross_domain });
+        } else if (e.target === node.id && nodeById[e.source]) {
+          directLinks.push({ dir: "←", why: e.label_fr, other: nodeById[e.source], cross: e.cross_domain });
+        }
+      });
+      directLinks.sort((a, b) => Number(b.cross) - Number(a.cross));
+
+      const isCenter = node.id === data.center_id;
+      const hits = (data.search_hits || []).filter(h => h.id !== node.id);
+
+      const pySnippet =
+`from worldgraph.obsidia_consumer_client_v110 import ObsidiaReadOnlyConsumerClient
+uwg = ObsidiaReadOnlyConsumerClient("${location.origin}")
+# Recherche + opérateurs en lecture seule :
+rep = uwg.query("${(data.query || node.label).replace(/"/g, '\\"')}", limit=6, execute=True)
+# Ou parcours de la chaîne autour de cette fiche :
+chaine = uwg.timeline(trace_from="${node.id}", max_depth=4)`;
+
+      box.innerHTML = `
+        <div class="node-head">
+          <div class="pill-row">
+            <span class="dom-pill" style="background:${esc(node.color)};">${esc(node.domain_fr)}</span>
+            <span class="meta-pill">${esc(node.kind_fr)}</span>
+            ${node.year !== null && node.year !== undefined ? `<span class="meta-pill">${esc(fmtYear(node.year))}</span>` : ""}
+          </div>
+          <h2 class="node-title">${esc(node.label)}</h2>
+          <div class="node-summary">${esc(node.summary)}</div>
+          ${!isCenter ? `<button class="center-action" id="btn-fly-here">Explorer autour de cette fiche →</button>` : ""}
+        </div>
+
+        <div>
+          <div class="section-title">Connecté à (${directLinks.length} liens visibles)</div>
+          <div class="link-list">
+            ${directLinks.length ? directLinks.map(l => `
+              <div class="link-row" data-fly="${esc(l.other.id)}">
+                <div class="link-why">${l.cross ? "Pont inter-domaines · " : ""}${esc(l.why)}</div>
+                <div class="link-target">
+                  <span>${l.dir} ${esc(l.other.label)}</span>
+                  <span class="link-dom" style="background:${esc(l.other.color)};">${esc(l.other.domain_fr)}</span>
+                </div>
+              </div>
+            `).join("") : `<div style="font-size:0.84rem; color:var(--muted);">Double-clique sur la bulle pour étendre ses connexions.</div>`}
+          </div>
+        </div>
+
+        ${hits.length ? `
+          <div>
+            <div class="section-title">Autres fiches trouvées pour « ${esc(data.query)} »</div>
+            <div class="link-list">
+              ${hits.slice(0, 5).map(h => `
+                <div class="link-row" data-fly="${esc(h.id)}">
+                  <div class="link-target">
+                    <span>${esc(h.label)}</span>
+                    <span class="link-dom" style="background:${esc(h.color)};">${esc(h.domain_fr)}</span>
+                  </div>
+                </div>
+              `).join("")}
             </div>
           </div>
-        `;
-      }).join("");
+        ` : ""}
+
+        <details class="stack-box">
+          <summary>Comment ta stack Obsidia appelle cette vue (3 lignes Python)</summary>
+          <pre>${esc(pySnippet)}</pre>
+        </details>
+      `;
+
+      const flyBtn = document.getElementById("btn-fly-here");
+      if (flyBtn) flyBtn.addEventListener("click", () => loadGraph({ nodeId: node.id }));
+      box.querySelectorAll("[data-fly]").forEach(row => {
+        row.addEventListener("click", () => loadGraph({ nodeId: row.dataset.fly }));
+      });
     }
 
-    async function loadFrieze() {
-      const params = new URLSearchParams();
-      params.set("limit", "200");
-      const temp = document.getElementById("f-temp").value;
-      const dom = document.getElementById("f-domain").value;
-      const sy = document.getElementById("f-start").value;
-      const ey = document.getElementById("f-end").value;
-      if (temp) params.set("temporality", temp);
-      if (dom) params.set("domain", dom);
-      if (sy !== "") params.set("start_year", sy);
-      if (ey !== "") params.set("end_year", ey);
-
-      const t0 = performance.now();
-      document.getElementById("frieze-status").textContent = "Chargement de la frise…";
-      try {
-        const res = await fetch("/v1/frieze/timeline?" + params.toString());
-        const data = await res.json();
-        const ms = (performance.now() - t0).toFixed(1);
-        lastFriezeEntries = data.entries || [];
-        lastFriezeEntries.forEach(e => { friezeIndex[e.id] = e; });
-        document.getElementById("frieze-status").innerHTML =
-          `<span><strong>${fmtNum(data.count)}</strong> entrées chronologiques chargées en <strong>${ms} ms</strong> (lecture seule).</span>` +
-          `<span><code>succession_is_causality=${data.succession_is_causality}</code></span>`;
-        renderFriezeCards();
-      } catch (err) {
-        document.getElementById("frieze-status").textContent = "Erreur : " + err;
-      }
-    }
-
-    // 3. Interdependency chain tracer
-    window.jumpToTrace = function(nodeId) {
-      document.getElementById("c-root").value = nodeId;
-      openTab("chains");
-      traceChain();
-    };
-
-    async function traceChain() {
-      const root = (document.getElementById("c-root").value || "").trim();
-      const maxDepth = parseInt(document.getElementById("c-depth").value, 10) || 4;
-      if (!root) return;
-      const t0 = performance.now();
-      document.getElementById("chain-status").textContent = `Traçage depuis ${root}…`;
-      try {
-        const res = await fetch("/v1/frieze/timeline", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ trace_from: root, max_depth: maxDepth, limit: 10 })
-        });
-        const data = await res.json();
-        const ms = (performance.now() - t0).toFixed(1);
-        const nodes = data.chain_nodes || [];
-        const edges = data.chain_edges || [];
-
-        document.getElementById("chain-status").innerHTML =
-          `<span>Racine résolue : <strong>${esc(labelFor(data.trace_root_resolved || root))}</strong> — <strong>${nodes.length}</strong> nœuds, <strong>${edges.length}</strong> arêtes en <strong>${ms} ms</strong>.</span>`;
-
-        const out = document.getElementById("chain-output");
-        if (!edges.length) {
-          out.innerHTML = `<div class="banner warn">Aucune arête sortante/voisine trouvée pour <code>${esc(root)}</code> à profondeur ${maxDepth}.</div>`;
-          return;
+    // Pan & drag interactions on SVG
+    const wrapEl = document.getElementById("svg-wrap");
+    wrapEl.addEventListener("mousedown", ev => {
+      if (state.draggingNode) return;
+      state.panning = true;
+      state.panStart = { x: ev.clientX - state.pan.x, y: ev.clientY - state.pan.y };
+    });
+    window.addEventListener("mousemove", ev => {
+      if (state.draggingNode) {
+        const dx = (ev.clientX - state.draggingNode.startX) / state.zoom;
+        const dy = (ev.clientY - state.draggingNode.startY) / state.zoom;
+        if (Math.hypot(dx, dy) > 3) state.draggingNode.moved = true;
+        const p = state.positions[state.draggingNode.id];
+        if (p) {
+          p.x += dx; p.y += dy;
+          state.draggingNode.startX = ev.clientX;
+          state.draggingNode.startY = ev.clientY;
+          renderGraph();
         }
-        const byDepth = {};
-        edges.forEach(ed => {
-          const d = ed.depth || 1;
-          (byDepth[d] = byDepth[d] || []).push(ed);
-        });
-        const html = Object.keys(byDepth).sort((a, b) => Number(a) - Number(b)).map(d => {
-          const items = byDepth[d].map(ed => `
-            <div class="edge-item">
-              <span class="edge-node" onclick="jumpToTrace('${esc(ed.source)}')" title="${esc(ed.source)}">${esc(labelFor(ed.source))}</span>
-              <span class="edge-pred">${esc(ed.predicate)}${ed.relation ? " · " + esc(ed.relation) : ""}</span>
-              <span>→</span>
-              <span class="edge-node" onclick="jumpToTrace('${esc(ed.target)}')" title="${esc(ed.target)}">${esc(labelFor(ed.target))}</span>
-              ${ed.domain ? `<span class="tag domain">${esc(ed.domain)}</span>` : ""}
-            </div>
-          `).join("");
-          return `<div class="hop-group"><div class="hop-title">Saut ${esc(d)} (${byDepth[d].length} relations)</div>${items}</div>`;
-        }).join("");
-        out.innerHTML = html;
-      } catch (err) {
-        document.getElementById("chain-status").textContent = "Erreur traçage : " + err;
+      } else if (state.panning) {
+        state.pan.x = ev.clientX - state.panStart.x;
+        state.pan.y = ev.clientY - state.panStart.y;
+        renderGraph();
       }
-    }
+    });
+    window.addEventListener("mouseup", () => {
+      state.panning = false;
+      setTimeout(() => { state.draggingNode = null; }, 20);
+    });
 
-    // 4. Universal FTS5 Search
-    async function runQuery() {
-      const q = (document.getElementById("q-input").value || "").trim();
-      const limit = parseInt(document.getElementById("q-limit").value, 10) || 6;
-      const execute = document.getElementById("q-exec").value === "true";
+    // Search & controls
+    function triggerSearch() {
+      const q = (document.getElementById("search-input").value || "").trim();
       if (!q) return;
-      const t0 = performance.now();
-      document.getElementById("query-status").textContent = "Recherche FTS5 en cours…";
-      try {
-        const res = await fetch("/v1/patrimony/query", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ query: q, limit, execute })
-        });
-        const data = await res.json();
-        const ms = (performance.now() - t0).toFixed(1);
-        const matched = data.matched_nodes || [];
-        const ops = data.operators_dispatched || [];
-        document.getElementById("query-status").innerHTML =
-          `<span>Statut : <strong>${esc(data.status)}</strong> — <strong>${matched.length}</strong> nœuds trouvés, <strong>${ops.length}</strong> opérateurs mobilisés en <strong>${ms} ms</strong> (FTS5=${data.fts5_used ? "OUI" : "NON"}).</span>`;
-
-        const out = document.getElementById("query-output");
-        let html = "";
-        if (data.status === "justified_abstention") {
-          html += `<div class="banner warn"><strong>Abstention justifiée :</strong> problème ouvert ou preuve non établie dans le patrimoine (<code>open_problem_proof_claimed=${data.open_problem_proof_claimed}</code>).</div>`;
-        }
-        if (matched.length) {
-          html += `<div class="cards">` + matched.map(m => `
-            <div class="card">
-              <div class="card-title">${esc(m.label || m.id)}</div>
-              <div class="meta-row">
-                <span class="tag">${esc(m.kind || "node")}</span>
-                <span class="tag domain">${esc(m.domain || "general")}</span>
-              </div>
-              <div class="card-foot">
-                <span class="mono">${esc(m.id)}</span>
-                <button class="btn small secondary" onclick="jumpToTrace('${esc(m.id)}')">Explorer →</button>
-              </div>
-            </div>
-          `).join("") + `</div>`;
-        }
-        if (ops.length) {
-          html += `<div class="hop-group" style="margin-top:16px;"><div class="hop-title">Opérateurs mobilisés (${ops.length})</div>` +
-            `<div class="meta-row">${ops.map(op => `<span class="tag temp">${esc(op)}</span>`).join("")}</div>` +
-            `<details style="margin-top:10px;"><summary style="cursor:pointer; color:var(--accent);">Voir les résultats détaillés JSON</summary><pre>${esc(JSON.stringify(data.operator_results || [], null, 2))}</pre></details></div>`;
-        }
-        out.innerHTML = html || `<div class="banner">Aucun nœud correspondant.</div>`;
-      } catch (err) {
-        document.getElementById("query-status").textContent = "Erreur recherche : " + err;
-      }
+      loadGraph({ query: q });
     }
+    document.getElementById("btn-search").addEventListener("click", triggerSearch);
+    document.getElementById("search-input").addEventListener("keydown", e => { if (e.key === "Enter") triggerSearch(); });
 
-    // 5. Full metrics (on demand)
-    async function loadMetrics() {
-      const box = document.getElementById("metrics-output");
-      box.innerHTML = `<div class="banner">Scan complet en lecture seule de la base canonique (3,3 Go)… merci de patienter ~20 secondes.</div>`;
-      const t0 = performance.now();
-      try {
-        const res = await fetch("/v1/patrimony/metrics");
-        const data = await res.json();
-        const ms = ((performance.now() - t0) / 1000).toFixed(2);
-        const cats = data.categories || {};
-        const rows = Object.entries(cats)
-          .sort((a, b) => (b[1].node_count || 0) - (a[1].node_count || 0))
-          .map(([name, info]) => `
-            <tr>
-              <td><strong>${esc(name)}</strong></td>
-              <td>${fmtNum(info.node_count)}</td>
-              <td>${((info.serialized_payload_bytes || 0) / (1024 * 1024)).toFixed(2)} Mo</td>
-              <td class="mono">${Object.keys(info.kinds || {}).slice(0, 6).join(", ")}</td>
-            </tr>
-          `).join("");
-        box.innerHTML = `
-          <div class="banner">Chargé en <strong>${ms} s</strong> — <strong>${fmtNum(data.edge_count)}</strong> relations canoniques.</div>
-          <table>
-            <thead><tr><th>Catégorie</th><th>Nœuds</th><th>Payload sérialisé</th><th>Types principaux</th></tr></thead>
-            <tbody>${rows}</tbody>
-          </table>
-        `;
-      } catch (err) {
-        box.innerHTML = `<div class="banner err">Erreur chargement métriques : ${esc(err)}</div>`;
-      }
-    }
-
-    // Bind events
-    document.getElementById("btn-load-frieze").addEventListener("click", loadFrieze);
-    document.getElementById("f-filter").addEventListener("input", renderFriezeCards);
-    document.getElementById("btn-trace-chain").addEventListener("click", traceChain);
-    document.getElementById("btn-run-query").addEventListener("click", runQuery);
-    document.getElementById("q-input").addEventListener("keydown", e => { if (e.key === "Enter") runQuery(); });
-    document.getElementById("btn-refresh-contract").addEventListener("click", loadContract);
-    document.getElementById("btn-load-metrics").addEventListener("click", loadMetrics);
-
-    document.querySelectorAll("[data-trace]").forEach(btn => {
+    document.querySelectorAll(".starter-chip").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.getElementById("c-root").value = btn.dataset.trace;
-        document.getElementById("c-depth").value = btn.dataset.depth || "4";
-        traceChain();
-      });
-    });
-    document.querySelectorAll("[data-query]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.getElementById("q-input").value = btn.dataset.query;
-        runQuery();
+        document.getElementById("search-input").value = "";
+        loadGraph({ nodeId: btn.dataset.node });
       });
     });
 
-    // Initial boot
-    loadContract();
-    loadFrieze();
-    traceChain();
+    document.getElementById("btn-depth-1").addEventListener("click", () => {
+      state.depth = 1;
+      document.getElementById("btn-depth-1").classList.add("active");
+      document.getElementById("btn-depth-2").classList.remove("active");
+      if (state.graph) loadGraph({ nodeId: state.graph.center_id, pushTrail: false });
+    });
+    document.getElementById("btn-depth-2").addEventListener("click", () => {
+      state.depth = 2;
+      document.getElementById("btn-depth-2").classList.add("active");
+      document.getElementById("btn-depth-1").classList.remove("active");
+      if (state.graph) loadGraph({ nodeId: state.graph.center_id, pushTrail: false });
+    });
+    document.getElementById("btn-labels").addEventListener("click", ev => {
+      state.showEdgeLabels = !state.showEdgeLabels;
+      ev.currentTarget.classList.toggle("active", state.showEdgeLabels);
+      renderGraph();
+    });
+    document.getElementById("btn-zoom-in").addEventListener("click", () => { state.zoom = Math.min(2.2, state.zoom * 1.18); renderGraph(); });
+    document.getElementById("btn-zoom-out").addEventListener("click", () => { state.zoom = Math.max(0.5, state.zoom / 1.18); renderGraph(); });
+    document.getElementById("btn-reset-view").addEventListener("click", () => {
+      state.pan = { x: 0, y: 0 }; state.zoom = 1;
+      if (state.graph) { computeLayout(state.graph); renderGraph(); }
+    });
+
+    // Boot
+    loadStatus();
+    loadGraph({ nodeId: "v107-phys-quantum-mechanics" });
   </script>
 </body>
 </html>
@@ -800,5 +997,5 @@ _EXPLORER_HTML = r"""<!DOCTYPE html>
 
 
 def render_readonly_explorer_html() -> str:
-    """Return the self-contained, strictly read-only loopback explorer HTML."""
+    """Return the self-contained, strictly read-only interactive visual explorer HTML."""
     return _EXPLORER_HTML
