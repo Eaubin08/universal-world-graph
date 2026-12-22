@@ -22,6 +22,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -121,38 +122,105 @@ def _load_obsidia_p1_adapter(capabilities_dir: Path, folder_name: str, module_al
         sys.modules.update(saved_brody)
 
 
+_UUID_PAT = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
+
+_NATURE_TO_UI_LAYER = {
+    "COMPLETE_NOTION": "KNOWLEDGE",
+    "LAW_OR_EQUATION": "KNOWLEDGE",
+    "PROPOSITION": "KNOWLEDGE",
+    "METHOD_OR_OPERATOR": "KNOWLEDGE",
+    "PROOF_OR_EVIDENCE": "PROOF",
+    "MEMORY_OR_SOURCE": "MEMORY_SOURCE",
+    "EXECUTION_TRACE": "TRACE",
+    "LINGUISTIC_FRAGMENT": "FRAGMENT",
+    "TAXONOMY_META": "TRACE",
+}
+
+_NATURE_FR = {
+    "COMPLETE_NOTION": "Notion",
+    "LAW_OR_EQUATION": "Loi / Équation",
+    "PROPOSITION": "Proposition",
+    "METHOD_OR_OPERATOR": "Méthode / Opérateur",
+    "PROOF_OR_EVIDENCE": "Preuve / Évidence",
+    "MEMORY_OR_SOURCE": "Mémoire / Source",
+    "EXECUTION_TRACE": "Trace technique",
+    "LINGUISTIC_FRAGMENT": "Fragment linguistique",
+    "TAXONOMY_META": "Méta-taxonomie",
+}
+
+
+def _safe_display_title(reconstructed: str, original: str, kind: str, nature: str) -> tuple[str, bool]:
+    """Never expose a raw UUID as title; signal explicitly when meaning/title is missing."""
+    cand = (reconstructed or original or "").strip()
+    if cand and not _UUID_PAT.match(cand):
+        return cand[:150], False
+    nat_fr = _NATURE_FR.get(nature, nature)
+    return f"Sens non reconstitué ({nat_fr} · {kind})", True
+
+
 def navigate_tree34_v120(
     canonical_conn: sqlite3.Connection,
     *,
     tax_id: str | None = None,
     v118_db_path: str | Path = DEFAULT_V118_DB_PATH,
     v119_db_path: str | Path = DEFAULT_V119_DB_PATH,
-    limit: int = 12,
+    limit: int = 24,
+    page: int = 1,
+    include_technical: bool = False,
+    nature_filter: str = "ALL",
+    tier_filter: str = "ALL",
+    search_q: str = "",
 ) -> dict[str, Any]:
-    """Allow Obsidia/Brody to navigate all 34 trees, V1.18/V1.19/V1.20 sub-domains, and inspect math representations."""
+    """Allow Obsidia/Brody & V1.21 UI to navigate all 34 trees, V1.18/V1.19/V1.20 sub-domains, with pagination, filters & math representations."""
     v118_p = Path(v118_db_path).resolve()
     v119_p = Path(v119_db_path).resolve()
     if not v118_p.exists() or not v119_p.exists():
         return {"status": "DERIVED_LAYERS_NOT_BUILT"}
 
+    page = max(1, int(page))
+    page_size = max(1, min(int(limit), 60))
+    offset = (page - 1) * page_size
+
     c18 = sqlite3.connect(f"file:{v118_p.as_posix()}?mode=ro", uri=True)
     c19 = sqlite3.connect(f"file:{v119_p.as_posix()}?mode=ro", uri=True)
     try:
+        # Load V1.18 global summary for honest root coverage badges & category metadata
+        v18_meta_row = c18.execute("SELECT value FROM v118_meta WHERE key='summary_json'").fetchone()
+        v18_summary = json.loads(v18_meta_row[0]) if v18_meta_row else {}
+        root_cats: dict[int, tuple[str, str]] = {}
+        for _, raw in canonical_conn.execute("SELECT id, payload FROM nodes WHERE kind='taxonomy_tree'"):
+            pl = json.loads(raw) if raw else {}
+            if str(pl.get("tree_id", "")).isdigit():
+                root_cats[int(pl["tree_id"])] = (
+                    str(pl.get("category_id") or ""),
+                    str(pl.get("category_name") or ""),
+                )
+
         v18_nodes = [
             {
                 "tax_id": r[0], "parent_id": r[1], "tree_id": r[2], "depth": r[3],
                 "name_fr": r[4], "definition_fr": r[5], "origin_status": r[6],
-                "cumulative_objects": r[7], "layer": "V1.18",
+                "cumulative_objects": r[7], "established": r[8], "confirmed": r[9], "candidate": r[10],
+                "category_id": root_cats.get(r[2], ("", ""))[0],
+                "category_name": root_cats.get(r[2], ("", ""))[1],
+                "layer": "V1.18",
             }
             for r in c18.execute(
-                "SELECT tax_id, parent_id, tree_id, depth, name_fr, definition_fr, origin_status, cumulative_distinct_objects FROM taxonomy_nodes ORDER BY tree_id, depth, tax_id"
+                """
+                SELECT tax_id, parent_id, tree_id, depth, name_fr, definition_fr, origin_status,
+                       cumulative_distinct_objects, established_count, confirmed_count, candidate_count
+                FROM taxonomy_nodes ORDER BY tree_id, depth, tax_id
+                """
             )
         ]
         v19_nodes = [
             {
                 "tax_id": r[0], "parent_id": r[1], "tree_id": r[2], "depth": r[3],
                 "name_fr": r[4], "definition_fr": r[5], "origin_status": r[6],
-                "cumulative_objects": r[7], "layer": "V1.19",
+                "cumulative_objects": r[7], "established": 0, "confirmed": r[7], "candidate": 0,
+                "category_id": root_cats.get(r[2], ("", ""))[0],
+                "category_name": root_cats.get(r[2], ("", ""))[1],
+                "layer": "V1.19",
             }
             for r in c19.execute(
                 "SELECT tax_id, parent_id, tree_id, depth, name_fr, definition_fr, origin_status, attached_objects_count FROM v119_enriched_subdomains"
@@ -179,6 +247,11 @@ def navigate_tree34_v120(
                     "definition_fr": sub["definition_fr"],
                     "origin_status": sub["origin_status"],
                     "cumulative_objects": cnt,
+                    "established": 0,
+                    "confirmed": cnt,
+                    "candidate": 0,
+                    "category_id": root_cats.get(sub["tree_id"], ("", ""))[0],
+                    "category_name": root_cats.get(sub["tree_id"], ("", ""))[1],
                     "stack_need": sub["stack_need"],
                     "layer": "V1.20",
                 }
@@ -187,16 +260,34 @@ def navigate_tree34_v120(
         all_nodes = v18_nodes + v19_nodes + v20_nodes
         by_id = {n["tax_id"]: n for n in all_nodes}
 
+        bridges_all = [
+            {
+                "bridge_id": r[0], "source_tax_id": r[1], "source_name": r[2],
+                "target_tax_id": r[3], "target_name": r[4], "bridge_type": r[5],
+                "justification": r[6], "canonical_backing_edges": r[7],
+                "shared_multi_attached_objects": r[8], "verification_status": r[9],
+                "source_tree": int(r[1].split(".")[0][1:]),
+                "target_tree": int(r[3].split(".")[0][1:]),
+            }
+            for r in c18.execute(
+                "SELECT bridge_id, source_tax_id, source_name, target_tax_id, target_name, bridge_type, justification, canonical_backing_edges, shared_multi_attached_objects, verification_status FROM transversal_bridges ORDER BY canonical_backing_edges DESC, shared_multi_attached_objects DESC"
+            )
+        ]
+
         if not tax_id:
             return {
                 "status": "OK",
-                "version": "1.20",
+                "version": "1.21",
                 "read_only": True,
                 "total_taxonomy_nodes": len(all_nodes),
                 "counts_by_layer": {"V1.18": len(v18_nodes), "V1.19": len(v19_nodes), "V1.20": len(v20_nodes)},
+                "honest_coverage": v18_summary.get("object_classification_summary", {}),
+                "support_links_summary": v18_summary.get("support_layer_documentation_links", {}),
                 "roots": [n for n in all_nodes if n["depth"] == 0],
+                "all_nodes": all_nodes,
                 "v119_enriched": v19_nodes,
                 "v120_stack_driven": v20_nodes,
+                "transversal_bridges": bridges_all,
             }
 
         target = by_id.get(tax_id)
@@ -211,37 +302,30 @@ def navigate_tree34_v120(
             cur_p = by_id[cur_p]["parent_id"]
         lineage.reverse()
 
-        # Fetch qualified objects + explicit mathematical representations for this discipline
+        # Build subtree tax_ids for root/branch queries so clicking T11 shows objects from T11 and all its sub-disciplines
+        subtree_ids = {tax_id}
+        stack = [tax_id]
+        while stack:
+            curr = stack.pop()
+            for ch in all_nodes:
+                if ch["parent_id"] == curr and ch["tax_id"] not in subtree_ids:
+                    subtree_ids.add(ch["tax_id"])
+                    stack.append(ch["tax_id"])
+
+        # Collect candidate (node_id -> verification_tier) within this tax_id / subtree
+        node_tiers: dict[str, str] = {}
+        tier_rank = {"ESTABLISHED_CANONICAL": 0, "CONFIRMED_MULTI_EVIDENCE": 1, "CANDIDATE_SINGLE_SIGNAL": 2}
         if target["layer"] == "V1.20":
             sub = next(s for s in V120_STACK_DRIVEN_SUBDOMAINS if s["tax_id"] == tax_id)
             like_clauses = " OR ".join("lower(original_title || ' ' || reconstructed_title || ' ' || substantive_content) LIKE ?" for _ in sub["match_terms"])
-            params = [f"%{t}%" for t in sub["match_terms"]] + [int(limit)]
-            qrows = c19.execute(
-                f"""
-                SELECT node_id, kind, semantic_nature, reconstructed_title, formula, conditions_json, domain
-                FROM object_semantic_qualification
-                WHERE semantic_nature IN ('LAW_OR_EQUATION','COMPLETE_NOTION','METHOD_OR_OPERATOR') AND ({like_clauses})
-                ORDER BY has_formula DESC, has_conditions DESC, node_id
-                LIMIT ?
-                """,
-                params,
-            ).fetchall()
+            for (nid,) in c19.execute(
+                f"SELECT node_id FROM object_semantic_qualification WHERE semantic_nature IN ('LAW_OR_EQUATION','COMPLETE_NOTION','METHOD_OR_OPERATOR') AND ({like_clauses}) LIMIT 2000",
+                [f"%{t}%" for t in sub["match_terms"]],
+            ):
+                node_tiers[nid] = "CONFIRMED_MULTI_EVIDENCE"
         elif target["layer"] == "V1.19":
-            qrows = list(
-                c19.execute(
-                    """
-                    SELECT q.node_id, q.kind, q.semantic_nature, q.reconstructed_title, q.formula, q.conditions_json, q.domain
-                    FROM v119_enriched_attachments a
-                    JOIN object_semantic_qualification q ON q.node_id = a.node_id
-                    WHERE a.tax_id=?
-                    ORDER BY q.has_formula DESC, q.has_conditions DESC, q.node_id
-                    LIMIT ?
-                    """,
-                    (tax_id, int(limit)),
-                ).fetchall()
-            )
-            # Also surface formula-bearing objects whose underscore-delimited model_kind matches this sub-domain (e.g. snell_refraction, damped_oscillator_decrement)
-            seen_qids = {r[0] for r in qrows}
+            for (nid,) in c19.execute("SELECT node_id FROM v119_enriched_attachments WHERE tax_id=? LIMIT 3000", (tax_id,)):
+                node_tiers[nid] = "CONFIRMED_MULTI_EVIDENCE"
             extra_kw_map = {
                 "T11.1.2.1": ("snell", "refraction", "optics"),
                 "T11.1.4.1": ("oscillator", "damped", "harmonic"),
@@ -250,77 +334,488 @@ def navigate_tree34_v120(
             if tax_id in extra_kw_map:
                 kws = extra_kw_map[tax_id]
                 lc = " OR ".join("lower(reconstructed_title || ' ' || formula) LIKE ?" for _ in kws)
-                for er in c19.execute(
-                    f"""
-                    SELECT node_id, kind, semantic_nature, reconstructed_title, formula, conditions_json, domain
-                    FROM object_semantic_qualification
-                    WHERE has_formula=1 AND ({lc})
-                    LIMIT 6
-                    """,
+                for (nid,) in c19.execute(
+                    f"SELECT node_id FROM object_semantic_qualification WHERE has_formula=1 AND ({lc}) LIMIT 30",
                     [f"%{k}%" for k in kws],
                 ):
-                    if er[0] not in seen_qids:
-                        qrows.insert(0, er)
-                        seen_qids.add(er[0])
-                qrows = qrows[: int(limit)]
+                    node_tiers[nid] = "CONFIRMED_MULTI_EVIDENCE"
         else:
-            nids = [
-                r[0]
-                for r in c18.execute(
-                    "SELECT node_id FROM object_taxonomy_attachments WHERE tax_id=? AND object_role='PRIMARY_KNOWLEDGE' LIMIT ?",
-                    (tax_id, int(limit * 2)),
-                )
-            ]
-            qrows = []
-            if nids:
-                ph = ",".join("?" for _ in nids)
-                qrows = c19.execute(
-                    f"""
-                    SELECT node_id, kind, semantic_nature, reconstructed_title, formula, conditions_json, domain
-                    FROM object_semantic_qualification
-                    WHERE node_id IN ({ph}) AND semantic_nature NOT IN ('TAXONOMY_META','EXECUTION_TRACE')
-                    ORDER BY has_formula DESC, has_conditions DESC, node_id
-                    LIMIT ?
-                    """,
-                    (*nids, int(limit)),
-                ).fetchall()
+            v18_sub_ids = [t for t in subtree_ids if by_id[t]["layer"] == "V1.18"]
+            if v18_sub_ids:
+                ph = ",".join("?" for _ in v18_sub_ids)
+                for nid, tr in c18.execute(
+                    f"SELECT node_id, verification_tier FROM object_taxonomy_attachments WHERE tax_id IN ({ph}) LIMIT 8000",
+                    v18_sub_ids,
+                ):
+                    if nid not in node_tiers or tier_rank.get(tr, 9) < tier_rank.get(node_tiers[nid], 9):
+                        node_tiers[nid] = tr
+
+        # Apply tier filter before querying V1.19 qualification table
+        if tier_filter and tier_filter != "ALL":
+            candidate_nids = [nid for nid, tr in node_tiers.items() if tr == tier_filter]
+        else:
+            candidate_nids = list(node_tiers.keys())
+
+        # Query V1.19 qualification details with nature / technical / search filters & pagination
+        allowed_natures: set[str] | None = None
+        if nature_filter and nature_filter != "ALL":
+            if nature_filter == "KNOWLEDGE":
+                allowed_natures = {"COMPLETE_NOTION", "LAW_OR_EQUATION", "PROPOSITION", "METHOD_OR_OPERATOR"}
+            elif nature_filter == "SUPPORT":
+                allowed_natures = {"PROOF_OR_EVIDENCE", "MEMORY_OR_SOURCE"}
+            else:
+                allowed_natures = {nature_filter}
+        elif not include_technical:
+            allowed_natures = {"COMPLETE_NOTION", "LAW_OR_EQUATION", "PROPOSITION", "METHOD_OR_OPERATOR", "PROOF_OR_EVIDENCE", "MEMORY_OR_SOURCE"}
+
+        q_low = (search_q or "").strip().lower()
+        filtered_rows: list[tuple[Any, ...]] = []
+        layer_counts = {"KNOWLEDGE": 0, "PROOF": 0, "MEMORY_SOURCE": 0, "TRACE": 0, "FRAGMENT": 0}
+        tier_breakdown = {"ESTABLISHED_CANONICAL": 0, "CONFIRMED_MULTI_EVIDENCE": 0, "CANDIDATE_SINGLE_SIGNAL": 0}
+
+        # Chunk IN queries safely (SQLite max 999 params)
+        for i in range(0, len(candidate_nids), 800):
+            chunk = candidate_nids[i : i + 800]
+            ph = ",".join("?" for _ in chunk)
+            for row in c19.execute(
+                f"""
+                SELECT node_id, kind, semantic_nature, original_title, reconstructed_title,
+                       title_status, formula, conditions_json, domain, substantive_content, has_formula, has_conditions
+                FROM object_semantic_qualification
+                WHERE node_id IN ({ph})
+                """,
+                chunk,
+            ):
+                nid, kind, nat, otitle, rtitle, tstat, formula, cjson, dom, scont, hform, hcond = row
+                ui_layer = _NATURE_TO_UI_LAYER.get(nat, "TRACE")
+                layer_counts[ui_layer] = layer_counts.get(ui_layer, 0) + 1
+                tr = node_tiers.get(nid, "CANDIDATE_SINGLE_SIGNAL")
+                if tr in tier_breakdown:
+                    tier_breakdown[tr] += 1
+                if allowed_natures is not None and nat not in allowed_natures:
+                    continue
+                disp_title, is_gap = _safe_display_title(rtitle, otitle, kind, nat)
+                if q_low and q_low not in f"{disp_title} {scont} {formula} {dom} {kind}".lower():
+                    continue
+                filtered_rows.append((row, disp_title, is_gap, tr, ui_layer))
+
+        # Sort: formulas first, then knowledge over support, then established/confirmed, then title
+        layer_order = {"KNOWLEDGE": 0, "PROOF": 1, "MEMORY_SOURCE": 2, "FRAGMENT": 3, "TRACE": 4}
+        filtered_rows.sort(
+            key=lambda x: (
+                0 if x[0][10] else 1,
+                layer_order.get(x[4], 9),
+                tier_rank.get(x[3], 9),
+                0 if not x[2] else 1,
+                x[1].lower(),
+            )
+        )
+
+        total_matching = len(filtered_rows)
+        total_pages = max(1, (total_matching + page_size - 1) // page_size)
+        page_slice = filtered_rows[offset : offset + page_size]
 
         sample_objects = []
         math_representations = []
-        for nid, kind, nat, rtitle, formula, cond_json, dom in qrows:
-            conds = json.loads(cond_json) if cond_json else []
-            obj = {
-                "id": nid, "kind": kind, "semantic_nature": nat,
-                "title": rtitle or nid, "domain": dom,
-                "formula": formula, "conditions": conds,
-            }
-            sample_objects.append(obj)
+        for row, disp_title, is_gap, tr, ui_layer in page_slice:
+            nid, kind, nat, otitle, rtitle, tstat, formula, cjson, dom, scont, hform, hcond = row
+            conds = json.loads(cjson) if cjson else []
+            sup_rows = c18.execute(
+                "SELECT support_role, COUNT(*) FROM support_documents_knowledge WHERE knowledge_node_id=? GROUP BY support_role",
+                (nid,),
+            ).fetchall()
+            sup_map = {r[0]: r[1] for r in sup_rows}
+            sample_objects.append(
+                {
+                    "id": nid,
+                    "kind": kind,
+                    "semantic_nature": nat,
+                    "nature_fr": _NATURE_FR.get(nat, nat),
+                    "ui_layer": ui_layer,
+                    "title": disp_title,
+                    "is_title_gap": is_gap,
+                    "title_status": tstat,
+                    "verification_tier": tr,
+                    "domain": dom,
+                    "formula": formula,
+                    "conditions": conds[:4],
+                    "excerpt": (scont or "")[:180],
+                    "support_counts": {
+                        "proofs": sup_map.get("DOCUMENTS_PROOF", 0),
+                        "sources": sup_map.get("DOCUMENTS_SOURCE", 0),
+                        "memories": sup_map.get("MEMORIZES_RECORD", 0),
+                        "traces": sup_map.get("TRACES_EXECUTION", 0),
+                    },
+                }
+            )
             if formula:
                 crow = canonical_conn.execute("SELECT payload FROM nodes WHERE id=?", (nid,)).fetchone()
                 pl = json.loads(crow[0]) if (crow and crow[0]) else {}
                 math_representations.append(
                     {
                         "node_id": nid,
-                        "title": rtitle or nid,
+                        "title": disp_title,
                         "formula": formula,
                         "params": pl.get("params") or ({k: pl[k] for k in ("omega_mech", "zeta_mech", "omega_rlc", "zeta_rlc", "isomorphism_residual") if k in pl} or None),
                         "conditions_and_limits": conds,
                     }
                 )
 
+        # Bridges touching this tree or subtree
+        rel_bridges = [
+            b for b in bridges_all
+            if b["source_tax_id"] in subtree_ids
+            or b["target_tax_id"] in subtree_ids
+            or b["source_tree"] == target["tree_id"]
+            or b["target_tree"] == target["tree_id"]
+        ]
+
         return {
             "status": "OK",
-            "version": "1.20",
+            "version": "1.21",
             "read_only": True,
             "node": target,
             "lineage": lineage,
             "children": children,
+            "pagination": {
+                "page": page,
+                "page_size": page_size,
+                "total_matching": total_matching,
+                "total_pages": total_pages,
+                "has_prev": page > 1,
+                "has_next": page < total_pages,
+            },
+            "layer_counts": layer_counts,
+            "tier_breakdown": tier_breakdown,
+            "transversal_bridges": rel_bridges[:12],
             "sample_qualified_objects": sample_objects,
             "mathematical_representations": math_representations,
         }
     finally:
         c18.close()
         c19.close()
+
+
+def inspect_object_v121(
+    canonical_conn: sqlite3.Connection,
+    node_id: str,
+    *,
+    v118_db_path: str | Path = DEFAULT_V118_DB_PATH,
+    v119_db_path: str | Path = DEFAULT_V119_DB_PATH,
+    max_relations: int = 18,
+) -> dict[str, Any]:
+    """Full V1.21 object detail grounded in V1.18 + V1.19 + canonical DB (no raw UUID titles, support separated)."""
+    crow = canonical_conn.execute("SELECT id, kind, payload, updated_at FROM nodes WHERE id=?", (node_id,)).fetchone()
+    if not crow:
+        return {"status": "NOT_FOUND", "id": node_id}
+
+    nid, kind, raw_pl, updated_at = crow
+    pl = json.loads(raw_pl) if raw_pl else {}
+    ctx = pl.get("context") if isinstance(pl.get("context"), dict) else {}
+    hc = ctx.get("historical_consolidation") if isinstance(ctx.get("historical_consolidation"), dict) else {}
+
+    v118_p = Path(v118_db_path).resolve()
+    v119_p = Path(v119_db_path).resolve()
+    c18 = sqlite3.connect(f"file:{v118_p.as_posix()}?mode=ro", uri=True) if v118_p.exists() else None
+    c19 = sqlite3.connect(f"file:{v119_p.as_posix()}?mode=ro", uri=True) if v119_p.exists() else None
+
+    try:
+        qrow = c19.execute(
+            """
+            SELECT semantic_nature, original_title, reconstructed_title, title_status,
+                   title_source_ids_json, domain, epistemic_status, formula,
+                   substantive_content, has_conditions, conditions_json
+            FROM object_semantic_qualification WHERE node_id=?
+            """,
+            (nid,),
+        ).fetchone() if c19 else None
+
+        if qrow:
+            nat, otitle, rtitle, tstat, tsrc_json, dom, epst, formula, scont, hcond, cjson = qrow
+            conditions = json.loads(cjson) if cjson else []
+            title_src_ids = json.loads(tsrc_json) if tsrc_json else []
+        else:
+            nat, otitle, rtitle, tstat, dom, epst, formula, scont = "COMPLETE_NOTION", str(pl.get("label") or ""), "", "NATIVE_COMPLETE", str(pl.get("domain") or ""), "", "", str(pl.get("definition") or pl.get("summary") or "")
+            conditions, title_src_ids = [], []
+
+        disp_title, is_title_gap = _safe_display_title(rtitle, otitle, kind, nat)
+        ui_layer = _NATURE_TO_UI_LAYER.get(nat, "TRACE")
+
+        # Taxonomy attachments (honest: empty -> UNCLASSIFIED_UNCERTAIN!)
+        tax_attach: list[dict[str, Any]] = []
+        own_trees: set[int] = set()
+        if c18:
+            for tid, nm, tr_id, dp, role, tier, ev_json in c18.execute(
+                """
+                SELECT a.tax_id, n.name_fr, a.tree_id, n.depth, a.object_role, a.verification_tier, a.evidence_classes_json
+                FROM object_taxonomy_attachments a
+                JOIN taxonomy_nodes n ON n.tax_id = a.tax_id
+                WHERE a.node_id=?
+                ORDER BY CASE a.verification_tier WHEN 'ESTABLISHED_CANONICAL' THEN 0 WHEN 'CONFIRMED_MULTI_EVIDENCE' THEN 1 ELSE 2 END, n.depth DESC
+                """,
+                (nid,),
+            ):
+                own_trees.add(int(tr_id))
+                tax_attach.append(
+                    {
+                        "tax_id": tid, "name_fr": nm, "tree_id": int(tr_id), "depth": int(dp),
+                        "object_role": role, "verification_tier": tier, "evidence_classes": json.loads(ev_json),
+                    }
+                )
+
+        # Separated documenting support (proofs, sources, memories, traces)
+        support = {"proofs": [], "sources": [], "memories": [], "traces": []}
+        role_bucket = {
+            "DOCUMENTS_PROOF": "proofs",
+            "DOCUMENTS_SOURCE": "sources",
+            "MEMORIZES_RECORD": "memories",
+            "TRACES_EXECUTION": "traces",
+        }
+        if c18:
+            for sid, srole, orig in c18.execute(
+                "SELECT support_node_id, support_role, link_origin FROM support_documents_knowledge WHERE knowledge_node_id=? LIMIT 28",
+                (nid,),
+            ):
+                bname = role_bucket.get(srole, "traces")
+                if len(support[bname]) >= 8:
+                    continue
+                sq = c19.execute(
+                    "SELECT kind, semantic_nature, original_title, reconstructed_title, substantive_content FROM object_semantic_qualification WHERE node_id=?",
+                    (sid,),
+                ).fetchone() if c19 else None
+                if sq:
+                    stitle, _ = _safe_display_title(sq[3], sq[2], sq[0], sq[1])
+                    sexc = (sq[4] or "")[:140]
+                    skind = sq[0]
+                else:
+                    stitle, sexc, skind = f"Élément support ({srole})", "", srole
+                support[bname].append({"id": sid, "title": stitle, "kind": skind, "link_origin": orig, "excerpt": sexc})
+
+        # Typed relations with cross-tree detection & neighbor human-readable titles
+        relations = []
+        for eid, src, pred, tgt, sdom in canonical_conn.execute(
+            "SELECT id, source, predicate, target, semantic_domain FROM edges WHERE source=? OR target=? LIMIT ?",
+            (nid, nid, int(max_relations)),
+        ):
+            direction = "OUTGOING" if src == nid else "INCOMING"
+            other_id = tgt if src == nid else src
+            oq = c19.execute(
+                "SELECT kind, semantic_nature, original_title, reconstructed_title FROM object_semantic_qualification WHERE node_id=?",
+                (other_id,),
+            ).fetchone() if c19 else None
+            if oq:
+                ot_disp, o_gap = _safe_display_title(oq[3], oq[2], oq[0], oq[1])
+                okind, onat, olayer = oq[0], oq[1], _NATURE_TO_UI_LAYER.get(oq[1], "TRACE")
+            else:
+                ot_disp, o_gap, okind, onat, olayer = "Cible absente (arête orpheline)", True, "MISSING", "TAXONOMY_META", "TRACE"
+            ntrees = sorted({int(r[0]) for r in c18.execute("SELECT DISTINCT tree_id FROM object_taxonomy_attachments WHERE node_id=?", (other_id,))}) if c18 else []
+            is_cross = bool(own_trees and ntrees and not (own_trees & set(ntrees)))
+            relations.append(
+                {
+                    "edge_id": eid,
+                    "direction": direction,
+                    "predicate": pred,
+                    "neighbor_id": other_id,
+                    "neighbor_title": ot_disp,
+                    "neighbor_is_title_gap": o_gap,
+                    "neighbor_kind": okind,
+                    "neighbor_nature": onat,
+                    "neighbor_nature_fr": _NATURE_FR.get(onat, onat),
+                    "neighbor_ui_layer": olayer,
+                    "neighbor_trees": [f"T{t:02d}" for t in ntrees[:4]],
+                    "is_cross_tree": is_cross,
+                    "semantic_domain": sdom or "",
+                }
+            )
+
+        math_rep = None
+        if formula:
+            math_rep = {
+                "formula": formula,
+                "params": pl.get("params") or ({k: pl[k] for k in ("omega_mech", "zeta_mech", "omega_rlc", "zeta_rlc", "isomorphism_residual") if k in pl} or None),
+                "unit": pl.get("unit"),
+                "result_value": pl.get("result_value"),
+                "conditions_and_limits": conditions,
+            }
+
+        provenance = {
+            k: v
+            for k, v in {
+                "source_id": pl.get("source_id") or ctx.get("source_id"),
+                "source_record_id": pl.get("source_record_id"),
+                "claim_id": pl.get("claim_id"),
+                "archive": ctx.get("archive"),
+                "doctrine_status": ctx.get("doctrine_status"),
+                "source_database": hc.get("source_database"),
+                "source_sentence_sha256": ctx.get("source_sentence_sha256"),
+                "title_source_ids": title_src_ids or None,
+            }.items()
+            if v
+        }
+
+        return {
+            "status": "OK",
+            "version": "1.21",
+            "read_only": True,
+            "id": nid,
+            "display_title": disp_title,
+            "is_title_gap": is_title_gap,
+            "original_title": otitle,
+            "reconstructed_title": rtitle,
+            "title_status": tstat,
+            "kind": kind,
+            "semantic_nature": nat,
+            "nature_fr": _NATURE_FR.get(nat, nat),
+            "ui_layer": ui_layer,
+            "domain": dom,
+            "epistemic_status": epst or "NON_DÉCLARÉ",
+            "updated_at": updated_at,
+            "definition_or_excerpt": scont or ("" if is_title_gap else disp_title),
+            "conditions": {
+                "declared_in_canonical": len(conditions) > 0,
+                "status": "DECLARED" if conditions else "NONE_DECLARED_IN_CANONICAL",
+                "items": conditions,
+            },
+            "mathematical_representation": math_rep,
+            "classification_status": "CLASSIFIED" if tax_attach else "UNCLASSIFIED_UNCERTAIN",
+            "taxonomy_attachments": tax_attach,
+            "relations": relations,
+            "documenting_support": support,
+            "provenance": provenance,
+        }
+    finally:
+        if c18:
+            c18.close()
+        if c19:
+            c19.close()
+
+
+def search_patrimony_paginated_v121(
+    canonical_conn: sqlite3.Connection,
+    q: str,
+    *,
+    v118_db_path: str | Path = DEFAULT_V118_DB_PATH,
+    v119_db_path: str | Path = DEFAULT_V119_DB_PATH,
+    include_technical: bool = False,
+    nature_filter: str = "ALL",
+    page: int = 1,
+    page_size: int = 20,
+) -> dict[str, Any]:
+    """Exhaustive paginated search across V1.19 qualified objects (honest NO_RESULTS on zero hit)."""
+    q_clean = (q or "").strip()
+    if not q_clean:
+        return {"status": "NO_RESULTS", "query": q, "items": [], "pagination": {"page": 1, "page_size": page_size, "total_matching": 0, "total_pages": 0}}
+
+    page = max(1, int(page))
+    page_size = max(1, min(int(page_size), 50))
+    offset = (page - 1) * page_size
+    v118_p = Path(v118_db_path).resolve()
+    v119_p = Path(v119_db_path).resolve()
+    c18 = sqlite3.connect(f"file:{v118_p.as_posix()}?mode=ro", uri=True) if v118_p.exists() else None
+    c19 = sqlite3.connect(f"file:{v119_p.as_posix()}?mode=ro", uri=True) if v119_p.exists() else None
+    try:
+        # Use canonical FTS5 for speed + V1.19 reconstructed_title LIKE fallback
+        toks = [t for t in re.findall(r"[a-zA-Z0-9_]{2,}", q_clean)]
+        cand_ids: list[str] = []
+        seen: set[str] = set()
+        if toks:
+            fts_q = " AND ".join(f'"{t}"' for t in toks[:5])
+            try:
+                for (nid,) in canonical_conn.execute("SELECT node_id FROM nodes_fts WHERE nodes_fts MATCH ? LIMIT 400", (fts_q,)):
+                    if nid not in seen:
+                        seen.add(nid)
+                        cand_ids.append(nid)
+            except sqlite3.OperationalError:
+                pass
+            if not cand_ids and len(toks) > 1:
+                fts_or = " OR ".join(f'"{t}"' for t in toks[:5])
+                try:
+                    for (nid,) in canonical_conn.execute("SELECT node_id FROM nodes_fts WHERE nodes_fts MATCH ? LIMIT 400", (fts_or,)):
+                        if nid not in seen:
+                            seen.add(nid)
+                            cand_ids.append(nid)
+                except sqlite3.OperationalError:
+                    pass
+        if c19:
+            for (nid,) in c19.execute(
+                "SELECT node_id FROM object_semantic_qualification WHERE lower(reconstructed_title) LIKE ? OR lower(formula) LIKE ? LIMIT 120",
+                (f"%{q_clean.lower()}%", f"%{q_clean.lower()}%"),
+            ):
+                if nid not in seen:
+                    seen.add(nid)
+                    cand_ids.append(nid)
+
+        if not cand_ids:
+            return {"status": "NO_RESULTS", "query": q_clean, "items": [], "pagination": {"page": 1, "page_size": page_size, "total_matching": 0, "total_pages": 0}}
+
+        allowed: set[str] | None = None
+        if nature_filter and nature_filter != "ALL":
+            allowed = {"COMPLETE_NOTION", "LAW_OR_EQUATION", "PROPOSITION", "METHOD_OR_OPERATOR"} if nature_filter == "KNOWLEDGE" else {nature_filter}
+        elif not include_technical:
+            allowed = {"COMPLETE_NOTION", "LAW_OR_EQUATION", "PROPOSITION", "METHOD_OR_OPERATOR", "PROOF_OR_EVIDENCE", "MEMORY_OR_SOURCE"}
+
+        matched = []
+        if c19:
+            for i in range(0, len(cand_ids), 400):
+                chunk = cand_ids[i : i + 400]
+                ph = ",".join("?" for _ in chunk)
+                for row in c19.execute(
+                    f"""
+                    SELECT node_id, kind, semantic_nature, original_title, reconstructed_title,
+                           title_status, formula, domain, substantive_content, has_formula
+                    FROM object_semantic_qualification WHERE node_id IN ({ph})
+                    """,
+                    chunk,
+                ):
+                    nid, kind, nat, otitle, rtitle, tstat, formula, dom, scont, hform = row
+                    if allowed is not None and nat not in allowed:
+                        continue
+                    disp, is_gap = _safe_display_title(rtitle, otitle, kind, nat)
+                    matched.append((row, disp, is_gap))
+
+        if not matched:
+            return {"status": "NO_RESULTS", "query": q_clean, "items": [], "pagination": {"page": 1, "page_size": page_size, "total_matching": 0, "total_pages": 0}}
+
+        layer_order = {"KNOWLEDGE": 0, "PROOF": 1, "MEMORY_SOURCE": 2, "FRAGMENT": 3, "TRACE": 4}
+        matched.sort(key=lambda x: (0 if x[0][9] else 1, layer_order.get(_NATURE_TO_UI_LAYER.get(x[0][2], "TRACE"), 9), 0 if not x[2] else 1, x[1].lower()))
+        total = len(matched)
+        total_pages = max(1, (total + page_size - 1) // page_size)
+        items = []
+        for row, disp, is_gap in matched[offset : offset + page_size]:
+            nid, kind, nat, otitle, rtitle, tstat, formula, dom, scont, _ = row
+            t_info = c18.execute(
+                "SELECT tax_id, verification_tier FROM object_taxonomy_attachments WHERE node_id=? ORDER BY CASE verification_tier WHEN 'ESTABLISHED_CANONICAL' THEN 0 WHEN 'CONFIRMED_MULTI_EVIDENCE' THEN 1 ELSE 2 END LIMIT 1",
+                (nid,),
+            ).fetchone() if c18 else None
+            items.append(
+                {
+                    "id": nid,
+                    "title": disp,
+                    "is_title_gap": is_gap,
+                    "kind": kind,
+                    "semantic_nature": nat,
+                    "nature_fr": _NATURE_FR.get(nat, nat),
+                    "ui_layer": _NATURE_TO_UI_LAYER.get(nat, "TRACE"),
+                    "primary_tax_id": t_info[0] if t_info else None,
+                    "verification_tier": t_info[1] if t_info else "UNCLASSIFIED_UNCERTAIN",
+                    "formula": formula,
+                    "domain": dom,
+                    "excerpt": (scont or "")[:160],
+                }
+            )
+        return {
+            "status": "OK",
+            "version": "1.21",
+            "read_only": True,
+            "query": q_clean,
+            "pagination": {"page": page, "page_size": page_size, "total_matching": total, "total_pages": total_pages, "has_prev": page > 1, "has_next": page < total_pages},
+            "items": items,
+        }
+    finally:
+        if c18:
+            c18.close()
+        if c19:
+            c19.close()
 
 
 def project_uwg_to_obsidia_contracts_v120(

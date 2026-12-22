@@ -1,0 +1,106 @@
+{
+  "version": "1.21",
+  "timestamp": "2026-12-22T22:15:24.882656+00:00",
+  "browser_binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "canonical_db_bytes_unchanged": 3490471936,
+  "governance": {
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "kx108_authority": "UNCHANGED",
+    "brody_modified": false,
+    "p1_modified": false,
+    "parallel_runtime_created": false
+  },
+  "browser_console_errors": 0,
+  "journeys_passed": 8,
+  "journeys": [
+    {
+      "journey": "J1_ROOT_34_TREES_AND_98_SUBDOMAINS",
+      "status": "PASS",
+      "observed": {
+        "sidebar_title": "34 Arbres & 98 Sous-domaines (V1.20)",
+        "tab_buttons": [
+          "Vision globale",
+          "Stack Obsidia"
+        ],
+        "tech_checked_default": false,
+        "root_tree_items": 132,
+        "breadcrumbs": "34 Arbres (Racine)",
+        "pager_info": "34 arbres canoniques · 98 sous-domaines · 25 ponts transversaux vérifiés"
+      }
+    },
+    {
+      "journey": "J2_PROGRESSIVE_TREE34_DRILLDOWN_AND_BROWSER_HISTORY",
+      "status": "PASS",
+      "observed": {
+        "url": "?tab=global&tax=T11.1.4.1&node=v095-derived-oscillator-rlc-isomorphism",
+        "heading": "Damped Oscillator <-> RLC Structural Isomorphism",
+        "has_math_box": true,
+        "math_text": "omega_mech=3.0, zeta_mech=0.1 <-> omega_rlc=3.0, zeta_rlc=0.1 (residual=0.0)",
+        "has_conditions": true,
+        "breadcrumbs": "34 Arbres (Racine)›T11.1.4 Mécanique, Ondes & Systèmes oscillants›Damped Oscillator <-> RLC Structural Isomorphism",
+        "after_back_url": "?tab=global&tax=T11.1.4.1",
+        "after_fwd_url": "?tab=global&tax=T11.1.4.1&node=v095-derived-oscillator-rlc-isomorphism"
+      }
+    },
+    {
+      "journey": "J3_STACK_OSCILLATOR_RLC_CLICK_JUMP_AND_BACK",
+      "status": "PASS",
+      "observed": {
+        "has_brody_honest_banner": true,
+        "has_p1_proven": true,
+        "rejected_visible": true,
+        "qualified_cards": 22,
+        "jumped_global": {
+          "tab_global_active": true,
+          "url": "?tab=global&tax=T11.1.4.1&node=v095-derived-oscillator-rlc-isomorphism&sq=Comment+transf%C3%A9rer+le+mod%C3%A8le+math%C3%A9matique+d%27un+oscillateur+m%C3%A9canique+vers+un+circuit+%C3%A9lectrique+RLC+%3F"
+        },
+        "back_to_stack": true
+      }
+    },
+    {
+      "journey": "J4_STACK_GRAMMAR_SENSE_CHAIN",
+      "status": "PASS",
+      "observed": {
+        "has_pipeline": true,
+        "has_4step_chain": true,
+        "no_continuum_in_qualified": true
+      }
+    },
+    {
+      "journey": "J5_STACK_HYPOTHESIS_VS_PROOF",
+      "status": "PASS",
+      "observed": {
+        "has_distinction": true,
+        "has_epistemic": true,
+        "no_genetic_drift": true
+      }
+    },
+    {
+      "journey": "J6_STACK_BLUE_SKY_GAP_VERIFIED",
+      "status": "PASS",
+      "observed": {
+        "has_rayleigh_gap": true,
+        "has_missing_lock": true,
+        "no_timestamp_qualified": true
+      }
+    },
+    {
+      "journey": "J7_STACK_UNSEEN_CLIMATE_GREENHOUSE",
+      "status": "PASS",
+      "observed": {
+        "has_p1_influence": true,
+        "qualified_count": 14
+      }
+    },
+    {
+      "journey": "J8_GLOBAL_ZERO_HIT_HONEST_NO_DEFAULT",
+      "status": "PASS",
+      "observed": {
+        "overlay_visible": true,
+        "overlay_title": "Aucun résultat dans le patrimoine qualifié"
+      }
+    }
+  ]
+}

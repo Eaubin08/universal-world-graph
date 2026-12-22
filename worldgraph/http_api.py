@@ -147,30 +147,57 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         _c.close()
                 elif parsed.path=="/v1/semantic/v119/search":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
-                    result=search_semantic_relevance_v119(
-                        engine.store.db,
-                        query.get("q",[""])[0],
-                        limit_qualified=int(query.get("limit_qualified",[8])[0]),
-                        limit_rejected=int(query.get("limit_rejected",[10])[0]),
-                    )
+                    with engine.store._lock:
+                        result=search_semantic_relevance_v119(
+                            engine.store.db,
+                            query.get("q",[""])[0],
+                            limit_qualified=int(query.get("limit_qualified",[8])[0]),
+                            limit_rejected=int(query.get("limit_rejected",[10])[0]),
+                        )
                 elif parsed.path=="/v1/semantic/v119/battery":
                     from .semantic_relevance_v119 import run_v119_generalization_battery
-                    result=run_v119_generalization_battery(engine.store.db)
+                    with engine.store._lock:
+                        result=run_v119_generalization_battery(engine.store.db)
                 elif parsed.path=="/v1/obsidia/v120/tree34":
                     from .obsidia_native_bridge_v120 import navigate_tree34_v120
-                    result=navigate_tree34_v120(
-                        engine.store.db,
-                        tax_id=query.get("tax_id",[None])[0],
-                        limit=int(query.get("limit",[12])[0]),
-                    )
+                    with engine.store._lock:
+                        result=navigate_tree34_v120(
+                            engine.store.db,
+                            tax_id=query.get("tax_id",[None])[0],
+                            limit=int(query.get("limit",[24])[0]),
+                            page=int(query.get("page",[1])[0]),
+                            include_technical=query.get("include_technical",["0"])[0].lower() in {"1","true","yes"},
+                            nature_filter=query.get("nature",["ALL"])[0],
+                            tier_filter=query.get("tier",["ALL"])[0],
+                            search_q=query.get("q",[""])[0],
+                        )
+                elif parsed.path=="/v1/obsidia/v120/object":
+                    from .obsidia_native_bridge_v120 import inspect_object_v121
+                    nid=query.get("node_id",[""])[0]
+                    if not nid: raise ValueError("node_id is required")
+                    with engine.store._lock:
+                        result=inspect_object_v121(engine.store.db,nid)
+                elif parsed.path=="/v1/obsidia/v120/search-objects":
+                    from .obsidia_native_bridge_v120 import search_patrimony_paginated_v121
+                    with engine.store._lock:
+                        result=search_patrimony_paginated_v121(
+                            engine.store.db,
+                            query.get("q",[""])[0],
+                            include_technical=query.get("include_technical",["0"])[0].lower() in {"1","true","yes"},
+                            nature_filter=query.get("nature",["ALL"])[0],
+                            page=int(query.get("page",[1])[0]),
+                            page_size=int(query.get("page_size",[20])[0]),
+                        )
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120
-                    _v19=search_semantic_relevance_v119(engine.store.db,query.get("q",[""])[0])
-                    result={"status":"OK","version":"1.20","read_only":True,"question":query.get("q",[""])[0],"uwg_v119":_v19,"obsidia_contracts":project_uwg_to_obsidia_contracts_v120(_v19,engine.store.db)}
+                    with engine.store._lock:
+                        _v19=search_semantic_relevance_v119(engine.store.db,query.get("q",[""])[0])
+                        result={"status":"OK","version":"1.20","read_only":True,"question":query.get("q",[""])[0],"uwg_v119":_v19,"obsidia_contracts":project_uwg_to_obsidia_contracts_v120(_v19,engine.store.db)}
                 elif parsed.path=="/v1/obsidia/v120/verify-influence":
                     from .obsidia_native_bridge_v120 import verify_obsidia_consumer_influence_v120
-                    result=verify_obsidia_consumer_influence_v120(engine.store.db,query.get("q",[""])[0])
+                    with engine.store._lock:
+                        result=verify_obsidia_consumer_influence_v120(engine.store.db,query.get("q",[""])[0])
                 elif parsed.path=="/v1/obsidia/v120/handoff":
                     from .obsidia_native_bridge_v120 import get_brody_handoff_contract_v120
                     result=get_brody_handoff_contract_v120()
