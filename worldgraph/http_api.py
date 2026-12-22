@@ -38,6 +38,24 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
                     result=engine.public_api.scientific_campaign("status",campaign_id=query.get("campaign_id",[""])[0])
                 elif parsed.path=="/v1/patrimony/metrics":
                     result=engine.public_api.patrimony("metrics")
+                elif parsed.path=="/v1/frieze/timeline":
+                    from .frieze_query_v108 import query_frieze_timeline_v108
+                    sy=query.get("start_year",[None])[0]
+                    ey=query.get("end_year",[None])[0]
+                    result=query_frieze_timeline_v108(
+                        None,
+                        temporality=query.get("temporality",[None])[0],
+                        domain=query.get("domain",[None])[0],
+                        start_year=int(sy) if sy is not None else None,
+                        end_year=int(ey) if ey is not None else None,
+                        trace_from=query.get("trace_from",[None])[0],
+                        max_depth=int(query.get("max_depth",[4])[0]),
+                        limit=int(query.get("limit",[50])[0]),
+                        conn=engine.store.db,
+                    )
+                elif parsed.path=="/v1/consumer/contract":
+                    from .consumer_release_v109 import build_consumer_contract_v109
+                    result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()))
                 else:
                     self.send_error(404); return
                 self._json(200,result)
@@ -75,6 +93,20 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False):
                 if self.path=="/v1/patrimony/query":
                     from .generic_exploitation_v097 import query_patrimony_by_content_v097
                     result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db,execute=bool(payload.get("execute",False)),engine=engine)
+                    self._json(200,result); return
+                if self.path=="/v1/frieze/timeline":
+                    from .frieze_query_v108 import query_frieze_timeline_v108
+                    result=query_frieze_timeline_v108(
+                        None,
+                        temporality=payload.get("temporality"),
+                        domain=payload.get("domain"),
+                        start_year=int(payload["start_year"]) if payload.get("start_year") is not None else None,
+                        end_year=int(payload["end_year"]) if payload.get("end_year") is not None else None,
+                        trace_from=payload.get("trace_from"),
+                        max_depth=int(payload.get("max_depth",4)),
+                        limit=int(payload.get("limit",50)),
+                        conn=engine.store.db,
+                    )
                     self._json(200,result); return
                 if self.path=="/v1/summaries/compose":
                     result=engine.registry.invoke("summary.compose",engine.public_api._context("http-summary-compose"),payload)

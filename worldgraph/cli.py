@@ -41,7 +41,7 @@ def main(argv=None):
     campaign=sub.add_parser("scientific-campaign",help="Create, run, resume, or inspect a persistent campaign through UWG's canonical runtime")
     campaign.add_argument("action",choices=["create","run","resume","status","resume_dependencies","attach_local_file","reconcile"]); campaign.add_argument("payload",help="JSON object for the campaign action")
     patrimony=sub.add_parser("patrimony",help="Classify intellectual, experiential, methodological and operational graph records")
-    patrimony.add_argument("action",choices=["metrics","classify","query"]); patrimony.add_argument("payload",nargs="?",default="{}",help="JSON object; node_id required for classify, query for query")
+    patrimony.add_argument("action",choices=["metrics","classify","query","timeline","consumer-contract"]); patrimony.add_argument("payload",nargs="?",default="{}",help="JSON object; node_id for classify, query for query, filters/trace_from for timeline")
     structural=sub.add_parser("structural",help="Characterize concepts, extract/compare structures, transform them, or answer from grounded internal records")
     structural.add_argument("action",choices=["characterize","extract","from_propositions","invariants","compare","compare_subgraphs","discover","transform","parse_math","summary_structure","summary_transversal","answer"]); structural.add_argument("payload",help="JSON object for the selected structural operation")
     vertical=sub.add_parser("vertical-cognition",help="Run content segmentation and G1/G2/G3 transitions in the canonical graph")
@@ -72,6 +72,22 @@ def main(argv=None):
             if args.action=="query":
                 from .generic_exploitation_v097 import query_patrimony_by_content_v097
                 result=query_patrimony_by_content_v097(None,str(payload.get("query","")),limit=int(payload.get("limit",8)),persist_receipt=False,conn=engine.store.db,execute=bool(payload.get("execute",False)),engine=engine)
+            elif args.action=="timeline":
+                from .frieze_query_v108 import query_frieze_timeline_v108
+                result=query_frieze_timeline_v108(
+                    None,
+                    temporality=payload.get("temporality"),
+                    domain=payload.get("domain"),
+                    start_year=int(payload["start_year"]) if payload.get("start_year") is not None else None,
+                    end_year=int(payload["end_year"]) if payload.get("end_year") is not None else None,
+                    trace_from=payload.get("trace_from"),
+                    max_depth=int(payload.get("max_depth",4)),
+                    limit=int(payload.get("limit",50)),
+                    conn=engine.store.db,
+                )
+            elif args.action=="consumer-contract":
+                from .consumer_release_v109 import build_consumer_contract_v109
+                result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()))
             else:
                 result=engine.public_api.patrimony(args.action,**payload)
         elif args.command=="structural":

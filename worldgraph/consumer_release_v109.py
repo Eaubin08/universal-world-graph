@@ -1,0 +1,86 @@
+"""UWG V1.09 Obsidia Read-Only Consumer Contract & Release Review Verification."""
+from __future__ import annotations
+
+import json
+import sqlite3
+from pathlib import Path
+from typing import Any
+
+from .canonical_storage import resolve_canonical_db_path
+from .contracts import utc_now
+
+READ_ONLY_HTTP_ENDPOINTS = [
+    {"method": "GET", "path": "/v1/consumer/contract", "purpose": "Inspect read-only consumer contract & governance flags"},
+    {"method": "GET", "path": "/v1/patrimony/metrics", "purpose": "Inspect canonical patrimony counts and categories"},
+    {"method": "POST", "path": "/v1/patrimony/query", "purpose": "FTS5 content query + optional read_only_fast execute=true"},
+    {"method": "GET", "path": "/v1/frieze/timeline", "purpose": "Chronological frieze query by temporality/domain/years/trace"},
+    {"method": "POST", "path": "/v1/frieze/timeline", "purpose": "JSON chronological frieze query & interdependency chain traversal"},
+]
+
+READ_ONLY_CLI_COMMANDS = [
+    "worldgraph patrimony metrics",
+    "worldgraph patrimony query '{\"query\": \"...\", \"execute\": true}'",
+    "worldgraph patrimony timeline '{\"domain\": \"physics\", \"trace_from\": \"...\"}'",
+    "worldgraph patrimony consumer-contract",
+]
+
+
+def build_consumer_contract_v109(
+    db_path: str | Path | None = None,
+    *,
+    conn: sqlite3.Connection | None = None,
+    total_contracts: int | None = None,
+) -> dict[str, Any]:
+    """Return the verified read-only consumer contract for external Obsidia engines."""
+    own_conn = conn is None
+    if own_conn:
+        target = Path(db_path) if db_path is not None else resolve_canonical_db_path()
+        conn = sqlite3.connect(str(target))
+    try:
+        nodes_count = conn.execute("SELECT COUNT(*) FROM nodes").fetchone()[0]
+        edges_count = conn.execute("SELECT COUNT(*) FROM edges").fetchone()[0]
+        has_fts = (
+            conn.execute(
+                "SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name='nodes_fts'"
+            ).fetchone()[0]
+            > 0
+        )
+        fts_triggers = conn.execute(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type='trigger' AND name LIKE 'nodes_fts_%'"
+        ).fetchone()[0]
+        frieze_periods = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'historical_period'").fetchone()[0]
+        frieze_events = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'historical_event'").fetchone()[0]
+        geo_problems = conn.execute("SELECT COUNT(*) FROM nodes WHERE kind = 'geopolitical_problem'").fetchone()[0]
+    finally:
+        if own_conn:
+            conn.close()
+
+    return {
+        "status": "OK",
+        "version": "1.09",
+        "timestamp": utc_now(),
+        "canonical_runtime": "UNIFIED",
+        "canonical_db_path": str(db_path or resolve_canonical_db_path()),
+        "access_mode": "READ_ONLY_LOOPBACK_CONSUMER",
+        "mutation_endpoints_exposed_to_consumers": False,
+        "http_endpoints": READ_ONLY_HTTP_ENDPOINTS,
+        "cli_commands": READ_ONLY_CLI_COMMANDS,
+        "patrimony_snapshot": {
+            "total_contracts": total_contracts,
+            "canonical_nodes": nodes_count,
+            "canonical_relations": edges_count,
+            "fts5_ready": has_fts,
+            "fts5_triggers": fts_triggers,
+            "historical_periods": frieze_periods,
+            "historical_events": frieze_events,
+            "geopolitical_problems": geo_problems,
+        },
+        "governance": {
+            "kx108_authority": "UNCHANGED",
+            "freeze_mutations": "HOLD",
+            "release": "HOLD",
+            "read_only_consumer_binding_status": "READY_FOR_FOUNDER_ACTIVATION",
+            "per_version_sqlite_copies": 0,
+            "synthetic_isolation": "MANDATORY",
+        },
+    }

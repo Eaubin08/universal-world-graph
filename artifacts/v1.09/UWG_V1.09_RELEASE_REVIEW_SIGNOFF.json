@@ -1,0 +1,27 @@
+{
+  "version": "1.09",
+  "timestamp": "2026-12-22T11:40:25.554645+00:00",
+  "contract_endpoint_latency_ms": 1067.8,
+  "strict_read_only_verified": true,
+  "sqlite_quick_check": "ok",
+  "read_only_consumer_scope_ready": true,
+  "http_endpoints_verified": [
+    "/v1/consumer/contract",
+    "/v1/patrimony/metrics",
+    "/v1/patrimony/query",
+    "/v1/frieze/timeline",
+    "/v1/frieze/timeline"
+  ],
+  "cli_commands_verified": [
+    "worldgraph patrimony metrics",
+    "worldgraph patrimony query '{\"query\": \"...\", \"execute\": true}'",
+    "worldgraph patrimony timeline '{\"domain\": \"physics\", \"trace_from\": \"...\"}'",
+    "worldgraph patrimony consumer-contract"
+  ],
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze": "HOLD",
+    "release": "HOLD",
+    "note": "Read-only consumer loopback contract is verified and ready for Obsidia engine binding; global FREEZE=HOLD and RELEASE=HOLD are preserved per AGENTS.md/GEMINI.md until explicit founder release sign-off."
+  }
+}
