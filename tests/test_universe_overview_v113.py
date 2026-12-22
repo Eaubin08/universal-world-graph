@@ -95,7 +95,7 @@ def test_v113_complete_overview_and_group_domain_drilldown(tmp_path: Path):
             html = resp.read().decode("utf-8")
             assert "/v1/explore/overview" in html
             assert "/v1/explore/cluster" in html
-            assert "Simulateur Live" in html
+            assert "/static/cytoscape.min.js" in html
 
         # 5. Mutations remain strictly blocked and DB unchanged byte-for-byte
         req = urllib.request.Request(

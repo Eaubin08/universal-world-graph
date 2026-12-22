@@ -14,6 +14,15 @@ from typing import Any
 
 # French -> English / canonical keyword expansion so French queries find English & French nodes seamlessly
 FR_EN_SYNONYMS: dict[str, list[str]] = {
+    "oscillateur": ["oscillator", "rlc", "damped", "harmonic"],
+    "rlc": ["rlc", "oscillator", "circuit"],
+    "circuit": ["rlc", "circuit", "transistor", "semiconductor"],
+    "electronique": ["rlc", "transistor", "semiconductor", "vlsi"],
+    "électronique": ["rlc", "transistor", "semiconductor", "vlsi"],
+    "diffusion": ["diffusion", "laplacian", "thermal"],
+    "conservation": ["conservation", "invariance", "symmetry"],
+    "regulation": ["feedback", "regulation", "stability"],
+    "régulation": ["feedback", "regulation", "stability"],
     "quantique": ["quantum", "mechanics"],
     "semi-conducteur": ["semiconductor", "vlsi", "lithography"],
     "semi-conducteurs": ["semiconductor", "vlsi", "lithography"],
@@ -121,6 +130,11 @@ RELATION_TEXT_FR: dict[str, str] = {
 }
 
 PREDICATE_FR: dict[str, str] = {
+    "GENERALIZATION_PREMISE_BRIDGE_V095": "isomorphisme / généralisation structurelle",
+    "STRUCTURE_PREMISE_BRIDGE_V096": "structure partagée / prémisse",
+    "CONSERVATION_INVARIANCE_V096": "invariant de conservation partagé",
+    "FEEDBACK_REGULATION_V096": "boucle de rétroaction / régulation",
+    "UNBLOCKED_ENRICHMENT_V097": "enrichissement relié",
     "DISCOVERY_INTERDEPENDENCE_V107": "rend possible / transforme",
     "TECH_AI_GEOPOLITICS_LINK_V106": "impacte directement",
     "LINKED_TO_TREE34_V107": "relié à l'arbre du savoir",
@@ -219,6 +233,19 @@ def _extract_node_view(node_id: str, kind: str, payload_raw: str) -> dict[str, A
         raw_domain = "geopolitics"
     dom_key, dom_fr, color = _domain_info(str(raw_domain) if raw_domain else None, kind)
 
+    raw_sources: list[str] = []
+    for key in ("provenance_ids", "source_ids"):
+        val = p.get(key)
+        if isinstance(val, list):
+            raw_sources.extend(str(x) for x in val if x)
+        elif isinstance(val, str) and val.startswith("["):
+            try:
+                parsed = json.loads(val.replace("'", '"'))
+                if isinstance(parsed, list):
+                    raw_sources.extend(str(x) for x in parsed if x)
+            except Exception:
+                pass
+
     return {
         "id": node_id,
         "label": label,
@@ -230,7 +257,131 @@ def _extract_node_view(node_id: str, kind: str, payload_raw: str) -> dict[str, A
         "year": year,
         "summary": summary or f"Fiche de type {KIND_FR.get(kind, kind)} dans le domaine {dom_fr}.",
         "region": p.get("region"),
+        "epistemic_status": p.get("epistemic_status"),
+        "source_locator": p.get("definition_source_locator") or p.get("source_url") or p.get("url"),
+        "raw_source_ids": list(dict.fromkeys(raw_sources))[:8],
         "synthetic": _is_synthetic(node_id, p),
+    }
+
+
+def get_node_sources_v114(conn: sqlite3.Connection, node_id: str, limit: int = 10) -> list[dict[str, Any]]:
+    """Fetch real documentary sources, provenances, and evidence linked to a node (zero invention)."""
+    sources: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    nrow = conn.execute("SELECT kind, payload FROM nodes WHERE id=?", (node_id,)).fetchone()
+    if nrow:
+        view = _extract_node_view(node_id, nrow[0], nrow[1])
+        if view.get("source_locator"):
+            sources.append(
+                {
+                    "id": f"locator:{node_id}",
+                    "label": str(view["source_locator"]),
+                    "kind_fr": "Référence documentaire",
+                    "relation": "citation directe",
+                }
+            )
+            seen.add(f"locator:{node_id}")
+        for sid in view.get("raw_source_ids", []):
+            if sid in seen or len(sources) >= limit:
+                continue
+            srow = conn.execute("SELECT id, kind, payload FROM nodes WHERE id=?", (sid,)).fetchone()
+            if srow:
+                sv = _extract_node_view(srow[0], srow[1], srow[2])
+                sources.append(
+                    {
+                        "id": sv["id"],
+                        "label": sv["label"],
+                        "kind_fr": sv["kind_fr"],
+                        "relation": "source déclarée dans la fiche",
+                    }
+                )
+            else:
+                sources.append({"id": sid, "label": sid, "kind_fr": "Identifiant de source", "relation": "référence déclarée"})
+            seen.add(sid)
+
+    # Check real SQLite edges connecting this node to source/evidence/provenance records
+    erows = conn.execute(
+        """
+        SELECT source, predicate, target FROM edges
+        WHERE (source=? OR target=?)
+          AND (predicate LIKE '%SOURCE%' OR predicate LIKE '%PROVENANCE%' OR predicate LIKE '%EVIDENCE%')
+        LIMIT ?
+        """,
+        (node_id, node_id, limit * 2),
+    ).fetchall()
+    for src, pred, tgt in erows:
+        if len(sources) >= limit:
+            break
+        other = tgt if src == node_id else src
+        if other in seen or other == node_id:
+            continue
+        srow = conn.execute("SELECT id, kind, payload FROM nodes WHERE id=?", (other,)).fetchone()
+        if not srow:
+            continue
+        sv = _extract_node_view(srow[0], srow[1], srow[2])
+        if sv["synthetic"]:
+            continue
+        sources.append(
+            {
+                "id": sv["id"],
+                "label": sv["label"],
+                "kind_fr": sv["kind_fr"],
+                "relation": _humanize_edge_label(pred, None),
+            }
+        )
+        seen.add(other)
+    return sources
+
+
+def get_node_detail_v114(conn: sqlite3.Connection, node_id: str) -> dict[str, Any]:
+    """Return full read-only detail for a single node: metadata, real sources, and real direct relations."""
+    nrow = conn.execute("SELECT id, kind, payload FROM nodes WHERE id=?", (node_id,)).fetchone()
+    if not nrow:
+        return {"status": "NOT_FOUND", "read_only": True, "node": None, "sources": [], "direct_links": []}
+    node = _extract_node_view(nrow[0], nrow[1], nrow[2])
+    sources = get_node_sources_v114(conn, node_id, limit=10)
+
+    out_rows = conn.execute(
+        "SELECT id, source, predicate, target, payload FROM edges WHERE source=? LIMIT 18", (node_id,)
+    ).fetchall()
+    in_rows = conn.execute(
+        "SELECT id, source, predicate, target, payload FROM edges WHERE target=? LIMIT 18", (node_id,)
+    ).fetchall()
+
+    links: list[dict[str, Any]] = []
+    seen_links: set[tuple[str, str, str]] = set()
+    for eid, src, pred, tgt, epayload in list(out_rows) + list(in_rows):
+        other_id = tgt if src == node_id else src
+        if other_id == node_id:
+            continue
+        lkey = (src, pred, tgt)
+        if lkey in seen_links:
+            continue
+        orow = conn.execute("SELECT id, kind, payload FROM nodes WHERE id=?", (other_id,)).fetchone()
+        if not orow or orow[1] in EXCLUDED_KINDS:
+            continue
+        ov = _extract_node_view(orow[0], orow[1], orow[2])
+        if ov["synthetic"]:
+            continue
+        seen_links.add(lkey)
+        links.append(
+            {
+                "edge_id": eid,
+                "direction": "out" if src == node_id else "in",
+                "predicate": pred,
+                "label_fr": _humanize_edge_label(pred, epayload),
+                "cross_domain": ov["domain"] != node["domain"],
+                "target": ov,
+            }
+        )
+    links.sort(key=lambda l: (not l["cross_domain"], l["target"]["label"]))
+    return {
+        "status": "OK",
+        "read_only": True,
+        "node": node,
+        "sources": sources,
+        "direct_links": links,
     }
 
 
@@ -304,16 +455,16 @@ def _search_candidates(conn: sqlite3.Connection, query: str, limit: int = 24) ->
         fts_used = True
         fts_expr = " OR ".join(f'"{t}"' for t in tokens)
         try:
-            # 1. Prioritize rich frieze/geopolitical/curated nodes matching the query first
+            # Query the real nodes_fts virtual table (columns: node_id UNINDEXED, kind, content)
             rows = conn.execute(
                 """
                 SELECT n.id, n.kind, n.payload
                 FROM nodes_fts f
-                JOIN nodes n ON n.id = f.id
+                JOIN nodes n ON n.id = f.node_id
                 WHERE nodes_fts MATCH ?
                 LIMIT ?
                 """,
-                (fts_expr, limit * 4),
+                (fts_expr, limit * 5),
             ).fetchall()
         except sqlite3.OperationalError:
             rows = []
@@ -365,14 +516,15 @@ def _search_candidates(conn: sqlite3.Connection, query: str, limit: int = 24) ->
         kind_bonus = {
             "historical_event": 4.0,
             "geopolitical_problem": 4.0,
+            "derived_knowledge": 3.5,
             "historical_period": 2.5,
-            "taxonomy_tree": 2.0,
-            "scientific_law": 2.0,
-            "explanatory_model": 1.8,
-            "concept": 1.4,
-            "knowledge": 1.2,
+            "taxonomy_tree": 2.5,
+            "scientific_law": 2.4,
+            "explanatory_model": 2.0,
+            "concept": 1.6,
+            "knowledge": 1.4,
         }.get(kind, 0.4)
-        v_bonus = 2.0 if nid.startswith(("v105-", "v106-", "v107-")) else 0.0
+        v_bonus = 2.0 if nid.startswith(("v094-", "v095-", "v096-", "v105-", "v106-", "v107-")) else 0.0
         score = lbl_hits * 5.0 + sum_hits * 1.5 + kind_bonus + v_bonus
         view["_score"] = score
         scored.append((score, view))
@@ -584,14 +736,17 @@ def explore_graph_v112(
         },
     ]
 
+    center_sources = get_node_sources_v114(conn, center_id, limit=10)
+
     return {
         "status": "OK",
-        "version": "1.12",
+        "version": "1.14",
         "read_only": True,
         "query": query,
         "fts5_used": fts_used,
         "total_ms": total_ms,
         "center_id": center_id,
+        "center_sources": center_sources,
         "nodes": list(nodes_map.values()),
         "edges": edges_list,
         "domains_connected": domains_connected,

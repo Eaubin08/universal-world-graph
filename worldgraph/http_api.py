@@ -17,6 +17,8 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
         def _html(self, status, html_text):
             body=html_text.encode("utf-8")
             self.send_response(status); self.send_header("Content-Type","text/html; charset=utf-8"); self.send_header("Content-Length",str(len(body))); self.end_headers(); self.wfile.write(body)
+        def _static_bytes(self, status, data, content_type):
+            self.send_response(status); self.send_header("Content-Type",content_type); self.send_header("Cache-Control","public, max-age=86400"); self.send_header("Content-Length",str(len(data))); self.end_headers(); self.wfile.write(data)
         def _forbidden_readonly(self, method, path):
             self._json(403,{
                 "status":"FORBIDDEN",
@@ -43,6 +45,10 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 if parsed.path in {"/","/ui"}:
                     from .readonly_ui_v111 import render_readonly_explorer_html
                     self._html(200,render_readonly_explorer_html()); return
+                if parsed.path=="/static/cytoscape.min.js":
+                    from pathlib import Path as _P
+                    js_file=_P(__file__).resolve().parent/"static"/"cytoscape.min.js"
+                    self._static_bytes(200,js_file.read_bytes(),"application/javascript; charset=utf-8"); return
                 if parsed.path=="/favicon.ico":
                     self.send_response(204); self.end_headers(); return
                 if parsed.path=="/v1/records":
@@ -87,8 +93,14 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         engine.store.db,
                         group_id=query.get("group",[None])[0],
                         domain_group=query.get("domain_group",[None])[0],
+                        subdomain=query.get("subdomain",[None])[0],
                         limit=int(query.get("limit",[24])[0]),
                     )
+                elif parsed.path=="/v1/explore/node":
+                    from .interactive_explorer_v112 import get_node_detail_v114
+                    nid=query.get("node_id",[""])[0]
+                    if not nid: raise ValueError("node_id is required")
+                    result=get_node_detail_v114(engine.store.db,nid)
                 elif parsed.path=="/v1/explore/graph":
                     from .interactive_explorer_v112 import explore_graph_v112
                     result=explore_graph_v112(

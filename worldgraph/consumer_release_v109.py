@@ -10,10 +10,12 @@ from .canonical_storage import resolve_canonical_db_path
 from .contracts import utc_now
 
 READ_ONLY_HTTP_ENDPOINTS = [
-    {"method": "GET", "path": "/", "purpose": "Complete UWG core & visual mind-map explorer UI (strict read-only)"},
-    {"method": "GET", "path": "/v1/explore/overview", "purpose": "Complete macro overview of 100% of nodes by UWG groups, relations by domains, capabilities, dimensions & frieze"},
-    {"method": "GET", "path": "/v1/explore/cluster", "purpose": "Drill-down constellation for any UWG core group or scientific domain group"},
-    {"method": "GET", "path": "/v1/explore/graph", "purpose": "Interactive neighborhood graph & French cross-domain link resolver"},
+    {"method": "GET", "path": "/", "purpose": "Unified Knowledge Maps UI powered by local Cytoscape.js (strict read-only)"},
+    {"method": "GET", "path": "/static/cytoscape.min.js", "purpose": "Local MIT Cytoscape.js graph rendering library (zero external CDN)"},
+    {"method": "GET", "path": "/v1/explore/overview", "purpose": "Complete macro overview of 100% of nodes by UWG groups, relations by domains, 34 trees, capabilities, dimensions & frieze"},
+    {"method": "GET", "path": "/v1/explore/cluster", "purpose": "Progressive drill-down for any UWG group, scientific domain, or discipline subdomain"},
+    {"method": "GET", "path": "/v1/explore/graph", "purpose": "Progressive neighborhood graph, FTS5 search & French cross-domain link resolver"},
+    {"method": "GET", "path": "/v1/explore/node", "purpose": "Node detail with real SQLite documentary sources/provenances & direct relations"},
     {"method": "GET", "path": "/v1/consumer/contract", "purpose": "Inspect read-only consumer contract & governance flags"},
     {"method": "GET", "path": "/v1/patrimony/metrics", "purpose": "Inspect canonical patrimony counts and categories"},
     {"method": "POST", "path": "/v1/patrimony/query", "purpose": "FTS5 content query + optional read_only_fast execute=true"},
@@ -33,9 +35,11 @@ READ_ONLY_GET_PATHS = frozenset({
     "/",
     "/ui",
     "/favicon.ico",
+    "/static/cytoscape.min.js",
     "/v1/explore/overview",
     "/v1/explore/cluster",
     "/v1/explore/graph",
+    "/v1/explore/node",
     "/v1/consumer/contract",
     "/v1/patrimony/metrics",
     "/v1/frieze/timeline",

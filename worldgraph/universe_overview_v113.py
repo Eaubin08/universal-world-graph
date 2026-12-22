@@ -7,6 +7,7 @@ with fast covering-index queries and in-memory read-only caching.
 """
 from __future__ import annotations
 
+import json
 import sqlite3
 import time
 from collections import Counter
@@ -279,10 +280,37 @@ def build_universe_overview_v113(
             frieze_items.append(v)
     frieze_items.sort(key=lambda x: (x["year"] if isinstance(x["year"], (int, float)) else 999999, x["id"]))
 
+    # 6. All 34 Tree34 trees grouped cleanly into their 8 historical categories
+    tree_rows = conn.execute("SELECT id, payload FROM nodes WHERE kind='taxonomy_tree'").fetchall()
+    tree_cats_map: dict[str, dict[str, Any]] = {}
+    for tid, raw in tree_rows:
+        try:
+            p = json.loads(raw) if raw else {}
+        except Exception:
+            p = {}
+        cat_id = str(p.get("category_id") or "0")
+        cat_name = str(p.get("category_name") or "Arbres du Savoir")
+        tree_num = int(p["tree_id"]) if str(p.get("tree_id", "")).isdigit() else 999
+        tree_name = str(p.get("name") or p.get("label") or tid)
+        if cat_name not in tree_cats_map:
+            tree_cats_map[cat_name] = {"category_id": cat_id, "category_name": cat_name, "trees": []}
+        tree_cats_map[cat_name]["trees"].append(
+            {
+                "id": tid,
+                "tree_id": tree_num,
+                "name": tree_name,
+                "summary": str(p.get("documentary_definition") or "")[:180],
+            }
+        )
+    tree34_categories = []
+    for cat in sorted(tree_cats_map.values(), key=lambda c: (c["category_id"], c["category_name"])):
+        cat["trees"].sort(key=lambda t: (t["tree_id"], t["name"]))
+        tree34_categories.append(cat)
+
     compute_ms = round((time.perf_counter() - t0) * 1000, 2)
     result = {
         "status": "OK",
-        "version": "1.13",
+        "version": "1.14",
         "read_only": True,
         "cached": False,
         "compute_ms": compute_ms,
@@ -294,9 +322,11 @@ def build_universe_overview_v113(
             "edge_domains_count": len(dom_rows),
             "dimensions_count": len(dims_out),
             "frieze_count": len(frieze_items),
+            "tree34_count": len(tree_rows),
         },
         "groups": groups_out,
         "domain_groups": domains_out,
+        "tree34_categories": tree34_categories,
         "four_forms": FOUR_FORMS_OF_KNOWLEDGE,
         "dimensions": dims_out,
         "capabilities_families": cap_families,
@@ -311,9 +341,10 @@ def explore_cluster_v113(
     *,
     group_id: str | None = None,
     domain_group: str | None = None,
+    subdomain: str | None = None,
     limit: int = 24,
 ) -> dict[str, Any]:
-    """Drill down into any UWG Core Group or Scientific Domain Group as an interactive visual constellation."""
+    """Drill down into any UWG Core Group, Scientific Domain Group, or specific Subdomain as a visual constellation."""
     t0 = time.perf_counter()
     limit = max(8, min(int(limit), 36))
 
@@ -323,7 +354,46 @@ def explore_cluster_v113(
     cluster_title = ""
     cluster_color = "#38bdf8"
 
-    if domain_group:
+    if subdomain:
+        cluster_title = subdomain.replace("_", " ").capitalize()
+        dg_id = _classify_domain_group(subdomain)
+        dg_meta = next((d for d in DOMAIN_GROUPS if d["id"] == dg_id), None)
+        if dg_meta:
+            cluster_color = dg_meta["color"]
+        edge_rows = conn.execute(
+            "SELECT id, source, predicate, target, payload FROM edges WHERE semantic_domain=? LIMIT ?",
+            (subdomain, limit * 4),
+        ).fetchall()
+        for eid, src, pred, tgt, epayload in edge_rows:
+            if len(nodes_map) >= limit:
+                break
+            for nid in (src, tgt):
+                if nid not in nodes_map and len(nodes_map) < limit:
+                    nrow = conn.execute("SELECT id, kind, payload FROM nodes WHERE id=?", (nid,)).fetchone()
+                    if not nrow or nrow[1] in EXCLUDED_KINDS:
+                        continue
+                    v = _extract_node_view(nrow[0], nrow[1], nrow[2])
+                    if not v["synthetic"]:
+                        v["hop"] = 1
+                        v["is_center"] = False
+                        nodes_map[nid] = v
+            if src in nodes_map and tgt in nodes_map:
+                ekey = (src, tgt, pred)
+                if ekey not in seen_edges:
+                    seen_edges.add(ekey)
+                    edges_list.append(
+                        {
+                            "id": eid,
+                            "source": src,
+                            "target": tgt,
+                            "label_fr": _humanize_edge_label(pred, epayload),
+                            "raw_predicate": pred,
+                            "cross_domain": nodes_map[src]["domain"] != nodes_map[tgt]["domain"],
+                            "hop": 1,
+                        }
+                    )
+
+    elif domain_group:
         dg_meta = next((d for d in DOMAIN_GROUPS if d["id"] == domain_group), None)
         if not dg_meta:
             return {"status": "NOT_FOUND", "read_only": True, "nodes": [], "edges": [], "domains_connected": [], "steps": []}

@@ -60,7 +60,7 @@ def test_v111_readonly_explorer_ui_and_strict_mutation_block(tmp_path: Path):
                 html = resp.read().decode("utf-8")
                 assert "Universal World Graph" in html
                 assert "/v1/explore/graph" in html
-                assert "/v1/consumer/contract" in html
+                assert "/static/cytoscape.min.js" in html
 
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/favicon.ico", timeout=5) as resp:
             assert resp.status == 204
