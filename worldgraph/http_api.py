@@ -84,6 +84,58 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/taxonomy/v118/tree":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    result=ObsidiaSemanticTaxonomyReader().get_taxonomy_tree()
+                elif parsed.path=="/v1/taxonomy/v118/node":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    tid=query.get("tax_id",[""])[0]
+                    if not tid: raise ValueError("tax_id is required")
+                    result=ObsidiaSemanticTaxonomyReader().get_discipline_detail(
+                        engine.store.db,
+                        tid,
+                        limit=int(query.get("limit",[20])[0]),
+                    )
+                elif parsed.path=="/v1/taxonomy/v118/bridges":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    result={
+                        "status":"OK",
+                        "read_only":True,
+                        "bridges":ObsidiaSemanticTaxonomyReader().get_bridges(
+                            tax_id=query.get("tax_id",[None])[0],
+                        ),
+                    }
+                elif parsed.path=="/v1/taxonomy/v118/search-context":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    result=ObsidiaSemanticTaxonomyReader().search_by_semantic_context(
+                        engine.store.db,
+                        query.get("q",[""])[0],
+                        limit=int(query.get("limit",[8])[0]),
+                    )
+                elif parsed.path=="/v1/brody/v118/contract":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    from .brody_knowledge_interface_v118 import get_brody_read_contract_v118
+                    result=get_brody_read_contract_v118(ObsidiaSemanticTaxonomyReader())
+                elif parsed.path=="/v1/brody/v118/unit":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    from .brody_knowledge_interface_v118 import get_typed_knowledge_unit_v118
+                    nid=query.get("node_id",[""])[0]
+                    if not nid: raise ValueError("node_id is required")
+                    result=get_typed_knowledge_unit_v118(engine.store.db,ObsidiaSemanticTaxonomyReader(),nid)
+                elif parsed.path=="/v1/brody/v118/mobilize":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    from .brody_knowledge_interface_v118 import mobilize_knowledge_for_brody_v118
+                    result=mobilize_knowledge_for_brody_v118(
+                        engine.store.db,
+                        ObsidiaSemanticTaxonomyReader(),
+                        query.get("q",[""])[0],
+                        limit_used=int(query.get("limit_used",[8])[0]),
+                        limit_retrieved_only=int(query.get("limit_retrieved_only",[8])[0]),
+                    )
+                elif parsed.path=="/v1/brody/v118/cases":
+                    from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
+                    from .brody_knowledge_interface_v118 import run_brody_research_cases_v118
+                    result=run_brody_research_cases_v118(engine.store.db,ObsidiaSemanticTaxonomyReader())
                 elif parsed.path=="/v1/backbone/v117/bilan":
                     from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
                     result=ObsidiaTree34V117Reader().get_bilan()

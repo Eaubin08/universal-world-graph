@@ -143,6 +143,47 @@ class ObsidiaReadOnlyConsumerClient:
         """Retrieve the V1.17 audit of orphan edges and broken native pointers."""
         return self._get_json("/v1/backbone/v117/orphans")
 
+    def v118_taxonomy_tree(self) -> dict[str, Any]:
+        """Retrieve the V1.18 variable-depth Tree34 semantic taxonomy & Anti-Ouroboros stats."""
+        return self._get_json("/v1/taxonomy/v118/tree")
+
+    def v118_discipline(self, tax_id: str, *, limit: int = 20) -> dict[str, Any]:
+        """Retrieve a V1.18 discipline with lineage, children, transversal bridges & supporting proofs."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/taxonomy/v118/node?tax_id={quote(tax_id, safe='')}&limit={int(limit)}")
+
+    def v118_bridges(self, *, tax_id: str | None = None) -> dict[str, Any]:
+        """Retrieve verified V1.18 transversal bridges across disciplines in different trees."""
+        from urllib.parse import quote
+        if tax_id:
+            return self._get_json(f"/v1/taxonomy/v118/bridges?tax_id={quote(tax_id, safe='')}")
+        return self._get_json("/v1/taxonomy/v118/bridges")
+
+    def v118_search_context(self, query: str, *, limit: int = 8) -> dict[str, Any]:
+        """Search V1.18 by semantic context (meaning, disciplines, transversal bridges, primary objects & proofs)."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/taxonomy/v118/search-context?q={quote(query, safe='')}&limit={int(limit)}")
+
+    def v118_brody_contract(self) -> dict[str, Any]:
+        """Inspect the V1.18 typed read-only contract and 8 capability pillars for Brody."""
+        return self._get_json("/v1/brody/v118/contract")
+
+    def v118_brody_unit(self, node_id: str) -> dict[str, Any]:
+        """Fetch a typed knowledge unit with conditions, relations, provenance & usage_status."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/brody/v118/unit?node_id={quote(str(node_id), safe='')}")
+
+    def v118_brody_mobilize(self, question: str, *, limit_used: int = 8, limit_retrieved_only: int = 8) -> dict[str, Any]:
+        """Mobilize typed knowledge for Brody, separating USED_IN_REASONING vs RETRIEVED_ONLY."""
+        from urllib.parse import quote
+        return self._get_json(
+            f"/v1/brody/v118/mobilize?q={quote(question, safe='')}&limit_used={int(limit_used)}&limit_retrieved_only={int(limit_retrieved_only)}"
+        )
+
+    def v118_brody_cases(self) -> dict[str, Any]:
+        """Run the 4 Brody benchmark research cases live against canonical UWG."""
+        return self._get_json("/v1/brody/v118/cases")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()
