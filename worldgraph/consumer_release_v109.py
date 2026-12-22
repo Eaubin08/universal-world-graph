@@ -10,6 +10,7 @@ from .canonical_storage import resolve_canonical_db_path
 from .contracts import utc_now
 
 READ_ONLY_HTTP_ENDPOINTS = [
+    {"method": "GET", "path": "/", "purpose": "Interactive read-only HTML explorer UI (frieze, chains, FTS5 search, governance)"},
     {"method": "GET", "path": "/v1/consumer/contract", "purpose": "Inspect read-only consumer contract & governance flags"},
     {"method": "GET", "path": "/v1/patrimony/metrics", "purpose": "Inspect canonical patrimony counts and categories"},
     {"method": "POST", "path": "/v1/patrimony/query", "purpose": "FTS5 content query + optional read_only_fast execute=true"},
@@ -26,6 +27,9 @@ READ_ONLY_CLI_COMMANDS = [
 
 
 READ_ONLY_GET_PATHS = frozenset({
+    "/",
+    "/ui",
+    "/favicon.ico",
     "/v1/consumer/contract",
     "/v1/patrimony/metrics",
     "/v1/frieze/timeline",

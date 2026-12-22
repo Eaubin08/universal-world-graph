@@ -14,6 +14,9 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
         def _json(self, status, value):
             body=json.dumps(value,ensure_ascii=False).encode()
             self.send_response(status); self.send_header("Content-Type","application/json; charset=utf-8"); self.send_header("Content-Length",str(len(body))); self.end_headers(); self.wfile.write(body)
+        def _html(self, status, html_text):
+            body=html_text.encode("utf-8")
+            self.send_response(status); self.send_header("Content-Type","text/html; charset=utf-8"); self.send_header("Content-Length",str(len(body))); self.end_headers(); self.wfile.write(body)
         def _forbidden_readonly(self, method, path):
             self._json(403,{
                 "status":"FORBIDDEN",
@@ -37,6 +40,11 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 self._forbidden_readonly("GET", parsed.path); return
             query=parse_qs(parsed.query)
             try:
+                if parsed.path in {"/","/ui"}:
+                    from .readonly_ui_v111 import render_readonly_explorer_html
+                    self._html(200,render_readonly_explorer_html()); return
+                if parsed.path=="/favicon.ico":
+                    self.send_response(204); self.end_headers(); return
                 if parsed.path=="/v1/records":
                     result=engine.public_api.records(query.get("kind",["knowledge"])[0],int(query.get("limit",[100])[0]))
                 elif parsed.path=="/v1/explorations":
