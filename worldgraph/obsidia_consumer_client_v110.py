@@ -199,6 +199,27 @@ class ObsidiaReadOnlyConsumerClient:
         """Run the V1.19 12-query generalization & adversarial verification battery."""
         return self._get_json("/v1/semantic/v119/battery")
 
+    def v120_tree34(self, *, tax_id: str | None = None, limit: int = 12) -> dict[str, Any]:
+        """Navigate Tree34 (V1.18+V1.19+V1.20) with qualified objects & mathematical representations."""
+        from urllib.parse import quote
+        if tax_id:
+            return self._get_json(f"/v1/obsidia/v120/tree34?tax_id={quote(tax_id, safe='')}&limit={int(limit)}")
+        return self._get_json(f"/v1/obsidia/v120/tree34?limit={int(limit)}")
+
+    def v120_context_packet(self, question: str) -> dict[str, Any]:
+        """Project UWG V1.19 qualified premises into native Obsidia CAP-CTX-01/CAP-COMP-01/Brody schemas."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/obsidia/v120/context-packet?q={quote(question, safe='')}")
+
+    def v120_verify_influence(self, question: str) -> dict[str, Any]:
+        """Verify live A/B causal influence of UWG objects on Obsidia P1 capabilities & diagnose locks."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/obsidia/v120/verify-influence?q={quote(question, safe='')}")
+
+    def v120_handoff_contract(self) -> dict[str, Any]:
+        """Retrieve the public-safe V1.20 read-only integration handoff contract for Brody MEGA10/MEGA11."""
+        return self._get_json("/v1/obsidia/v120/handoff")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()

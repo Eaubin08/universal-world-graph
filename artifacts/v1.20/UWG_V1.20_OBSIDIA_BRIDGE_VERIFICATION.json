@@ -1,0 +1,2234 @@
+{
+  "version": "1.20",
+  "timestamp": "2026-12-22T19:28:46.124286+00:00",
+  "read_only": true,
+  "canonical_db_bytes_unchanged": 3490471936,
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "canonical_promotion_status": "PENDING_FOUNDER_APPROVAL",
+    "brody_files_modified_by_uwg": false,
+    "duplicate_runtime_created": false,
+    "anti_ouroboros_preserved": true
+  },
+  "tree34_navigation_summary": {
+    "total_taxonomy_nodes": 132,
+    "counts_by_layer": {
+      "V1.18": 124,
+      "V1.19": 6,
+      "V1.20": 2
+    },
+    "v120_stack_driven": [
+      {
+        "tax_id": "T11.1.3.1",
+        "parent_id": "T11.1.3",
+        "tree_id": 11,
+        "depth": 3,
+        "name_fr": "Thermodynamique atmosphérique & Équilibres gazeux",
+        "definition_fr": "Lois thermodynamiques des gaz atmosphériques, pression barométrique, bilan radiatif et gaz à effet de serre.",
+        "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+        "cumulative_objects": 142,
+        "stack_need": "Exposé par les requêtes atmosphère/climat/optique (Q01/Q05/Q13) pour relier physique thermique et sciences atmosphériques.",
+        "layer": "V1.20"
+      },
+      {
+        "tax_id": "T26.1.1",
+        "parent_id": "T26.1",
+        "tree_id": 26,
+        "depth": 2,
+        "name_fr": "Réciprocité, Relations inverses & Contraintes d'équivalence",
+        "definition_fr": "Opérateurs de réciprocité, transformations inverses et équivalences algébriques sous conditions de domaine explicites.",
+        "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+        "cumulative_objects": 17,
+        "stack_need": "Exposé par le besoin réel de Brody en relations persistées réciproques (advisory_only, KX108_ONLY) et par les transferts de modèles.",
+        "layer": "V1.20"
+      }
+    ]
+  },
+  "queries_executed": 14,
+  "queries_with_proven_causal_consumer_influence": 14,
+  "handoff_contract": {
+    "version": "1.20",
+    "timestamp": "2026-12-22T19:28:42.146929+00:00",
+    "governance": {
+      "kx108_authority": "UNCHANGED",
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "readonly_consumer_release": "GO_READONLY_CONSUMER",
+      "canonical_promotion_status": "PENDING_FOUNDER_APPROVAL",
+      "brody_files_modified_by_uwg": false,
+      "duplicate_runtime_created": false,
+      "anti_ouroboros_preserved": true
+    },
+    "verified_existing_obsidia_contracts": [
+      {
+        "capability": "CAP-ORCH-01",
+        "entrypoint": "classify_message(message) -> {intent_category, needs_human_confirmation, is_protected_override, read_only=True, kernel_authority='KX108_ONLY'}",
+        "status": "VERIFIED_LIVE_READONLY"
+      },
+      {
+        "capability": "CAP-CTX-01",
+        "entrypoint": "build_context_packet(query, states, capability_matrix) -> B6 bounded immutable packet (StateEntry 11-field schema: KNOWN / OPEN / UNKNOWN / ERROR)",
+        "status": "VERIFIED_LIVE_READONLY"
+      },
+      {
+        "capability": "CAP-COMP-01",
+        "entrypoint": "compose_answer_sections(message, items, context_packet) -> {sources_lines, qualification_lines, creator_authority_granted=False}",
+        "status": "VERIFIED_LIVE_READONLY"
+      },
+      {
+        "capability": "CAP-MEM-01",
+        "entrypoint": "search_memory(query, limit) -> non-authoritative source items ({title, source_ref, score, excerpt})",
+        "status": "SCHEMA_COMPATIBLE_READONLY"
+      }
+    ],
+    "brody_mega11_integration_points_documented_readonly": [
+      {
+        "target_slot": "Brody B6 Context Packet Ingestion (CAP-CTX-01)",
+        "uwg_endpoint": "GET /v1/obsidia/v120/context-packet?q=<question>",
+        "payload_delivered": "cap_ctx_01_states (exact 11-field StateEntry list, preserving KNOWN premises + UNKNOWN/OPEN gaps)",
+        "modification_needed_in_brody": "Optional caller invocation in Brody MEGA11 context assembly to append UWG read-only StateEntries before B6 assemble_context (zero write authority)."
+      },
+      {
+        "target_slot": "Brody Epistemic Composition (CAP-COMP-01)",
+        "uwg_endpoint": "GET /v1/obsidia/v120/context-packet?q=<question>",
+        "payload_delivered": "cap_comp_01_items (title, source_ref, score, excerpt, formula, conditions, read_only=True)",
+        "modification_needed_in_brody": "Pass UWG items + B6 packet to epistemic voice composer; UWG never invents missing mechanisms."
+      },
+      {
+        "target_slot": "Brody Cognitive Micro-Core Reciprocal Relation Producer (BLOCKED_NO_RELATION_PRODUCER)",
+        "uwg_endpoint": "GET /v1/obsidia/v120/context-packet?q=<question> -> brody_persisted_relations_payload",
+        "payload_delivered": "Caller-supplied persisted canonical relations ({edge_id, source_id, predicate, target_id, semantic_domain, advisory_only=True, readonly=True, decision_authority='KX108_ONLY'})",
+        "modification_needed_in_brody": "In MEGA11, supply these read-only persisted relations from UWG HTTP loopback to lift BLOCKED_NO_RELATION_PRODUCER without copying UWG SQLite into Brody."
+      },
+      {
+        "target_slot": "Tree34 Hierarchical Navigation & Mathematical Representations",
+        "uwg_endpoint": "GET /v1/obsidia/v120/tree34[?tax_id=T11.1.4.1]",
+        "payload_delivered": "All 34 canonical roots + 90 V1.18 + 6 V1.19 + 2 V1.20 sub-domains, qualified objects, conditions, and explicit mathematical representations.",
+        "modification_needed_in_brody": "Read-only navigation client call during SENS/Tree34 routing."
+      }
+    ]
+  },
+  "results": [
+    {
+      "query_id": "Q01_ORIG_BLUE_SKY_FR",
+      "category": "ORIGINAL_FR",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Pourquoi le ciel est-il bleu ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 142,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 113,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 0,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "WHY_MECHANISM",
+        "sufficiency_status": "PARTIAL_INSUFFICIENT_GAP_DETECTED",
+        "matched_disciplines": [
+          "T10.1",
+          "T24.1",
+          "T13.1",
+          "T05.1",
+          "T24",
+          "T11.1.2"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [
+          {
+            "concept_id": "atmospheric_optics_sky",
+            "gap_label_fr": "Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)",
+            "probed_terms_fts_counts": {
+              "rayleigh": 0,
+              "mie scattering": 0,
+              "blue light": 0,
+              "short wavelength": 0
+            },
+            "gap_status": "MISSING_IN_CANONICAL_PATRIMONY",
+            "epistemic_directive": "ABSTAIN_DO_NOT_HALLUCINATE_MISSING_MECHANISM"
+          }
+        ],
+        "mathematical_representations": [
+          {
+            "node_id": "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+            "title": "snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))",
+            "formula": "theta2 = arcsin((n1/n2)*sin(theta1))",
+            "params": {
+              "n1": 1.0,
+              "n2": 1.333,
+              "theta1_deg": 30.0
+            },
+            "conditions": [
+              "homogeneous_isotropic_linear_dielectrics",
+              "planar_interface",
+              "ignores_birefringence_and_dispersion"
+            ]
+          },
+          {
+            "node_id": "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "title": "Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "formula": "p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "params": null,
+            "conditions": []
+          }
+        ],
+        "brody_persisted_relations_count": 15
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 7,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "ec05b6c4-c4e3-5bf5-9eee-23f7de3558f1",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "predicate": "SOURCE_FOR",
+            "target_id": "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "30c9d3d9-4083-58bf-bffe-a66d0ddc1f4c",
+            "source_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "physics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "c4821e6c-8829-4262-8a27-4de595200f86",
+            "source_id": "f0cc2f7f-813b-5b7b-931c-d18ddba32ad0",
+            "predicate": "NATIVE_MEMORY_REFERENCES",
+            "target_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "77cf92ae-ec21-4a95-b100-cf1f49bd0620",
+            "source_id": "325555f8-2f9f-5e2a-87da-cab106feec68",
+            "predicate": "NATIVE_MEMORY_REFERENCES",
+            "target_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_7a0377fc69ae8709",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 1,
+          "packet_unknowns_delta": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 0,
+          "influenced_unit_ids": [],
+          "unknown_gaps_propagated_to_b6": [
+            "uwg:gap:1:atmospheric_optics_sky"
+          ]
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))** *(provenance : `uwg://canonical/e3b386a1-5a2e-5751-b8fc-9b129fd80f65`)* :\n  « Formule: theta2 = arcsin((n1/n2)*sin(theta1)) | Conditions: homogeneous_isotropic_linear_dielectrics; planar_interface | theta2 = arcsin((n1/n2)*sin(theta1)) | model_kind=snell_refraction »",
+          "- **[SRC-2] Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14** *(provenance : `uwg://canonical/bf7712cb-197f-57f4-8db7-cbe7dcd649de`)* :\n  « Formule: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 | p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 »",
+          "- **[SRC-3] Mathematical expression in Variation of atmospheric pressure with height** *(provenance : `uwg://canonical/56e65794-da4b-538a-8498-ea9a7173065b`)* :\n  « p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14.10 »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))`, `Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14`, `Mathematical expression in Variation of atmospheric pressure with height`, `law of thermodynamics describes the atmosphere to a`, `Progressive source representation`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes linguistiques préservées (`SENS` / `B6` — statut `OPEN`)** : Une incertitude syntaxique locale non bloquante subsiste sur des circonstants ou propositions enchâssées — détail `SENS` : `Lacune canonique UWG: Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)`. Analyse consultative Brody : l'état du kernel B6 comporte des éléments non résolus (uwg:gap:1:atmospheric_optics_sky). Cette incertitude est préservée : aucun fait monde n'est affirmé unilatéralement. KX108_ONLY."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "CONNAISSANCE_ABSENTE",
+        "locks": [
+          {
+            "lock_owner": "CONNAISSANCE_ABSENTE",
+            "lock_code": "MISSING_CANONICAL_KNOWLEDGE",
+            "detail_fr": "Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)"
+          },
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q02_ORIG_HYPOTHESIS_PROOF_FR",
+      "category": "ORIGINAL_FR",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Quelle est la distinction entre une hypothèse et une preuve ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 121,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 107,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 6,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "DISTINCTION_DEFINITION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T14.1.2",
+          "T04.2",
+          "T27",
+          "T04",
+          "T31",
+          "T14.1.2.1"
+        ],
+        "pertinent_paths_count": 4,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 16
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "33c48ec0-d713-5159-9d17-5c9410244358",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "411a0ce4-fc0c-5890-b3bd-ddcccfccb024",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "MULTILEVEL_ORG_LINK_V091",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "318e380b-3834-5197-8bad-91272e8dae36",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "DEEPENED_OBJECT_BRIDGE_V092",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "6f9b2421-7ea3-5719-b185-f38f2e293f56",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "INTERACTION_TO_STATE_CHANGE_V093",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_35d06c6b50ba613e",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 6,
+          "packet_state_delta": 6,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 6,
+          "influenced_unit_ids": [
+            "43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef",
+            "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "7dbb0782-7a7b-55ed-a05a-90d8a8865093",
+            "afa865ad-baf5-57c4-8752-e19ace2c4622",
+            "ee0c7ef2-2103-5ce4-a2f5-642d1775e3bf",
+            "93b34f1e-e352-4330-a596-ec0d4f981f29"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Évaluation d'indépendance (citation=unknown, données=unknown, document=unknown)** *(provenance : `uwg://canonical/43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef`)* :\n  « Conditions: No dataset-level lineage is inferred unless explicitly represented.; Absence of a known shared origin is not evidence that origins are independent. | independence_criteria(citation=unknown, data=unknown, document=unknown, institutional=unknown) »",
+          "- **[SRC-2] Anti-Ouroboros V1 — contrôle mathématique des dépendances** *(provenance : `uwg://canonical/6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d`)* :\n  « Conditions: La portée originale reste celle de la preuve mathématique.; L’extension à d’autres domaines est une conception distincte et doit suivre leurs critères. »",
+          "- **[SRC-3] Anti-Ouroboros — extension transversale UWG** *(provenance : `uwg://canonical/7dbb0782-7a7b-55ed-a05a-90d8a8865093`)* :\n  « Conditions: Diagnostic contextuel; critères de progression propres au domaine.; Conception d’extension, non un protocole transversal historiquement validé. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Évaluation d'indépendance (citation=unknown, données=unknown, document=unknown)`, `Anti-Ouroboros V1 — contrôle mathématique des dépendances`, `Anti-Ouroboros — extension transversale UWG`, `Réciprocité`, `Ouroboros — mémoire de recherche`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef`, `uwg://canonical/6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d`, `uwg://canonical/7dbb0782-7a7b-55ed-a05a-90d8a8865093`, `uwg://canonical/93b34f1e-e352-4330-a596-ec0d4f981f29`, `uwg://canonical/afa865ad-baf5-57c4-8752-e19ace2c4622`, `uwg://canonical/ee0c7ef2-2103-5ce4-a2f5-642d1775e3bf`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q03_ORIG_GRAMMAR_LOGIC_FR",
+      "category": "ORIGINAL_FR",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Comment passer d'une structure grammaticale à une proposition logique vérifiable ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 157,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 121,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 2,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "PIPELINE_TRANSFORMATION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T04.1.1",
+          "T06.1",
+          "T04.2",
+          "T04",
+          "T07",
+          "T10.1.1"
+        ],
+        "pertinent_paths_count": 2,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 10
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "a1d449e6-f2b8-5cd9-abe1-c86635d9d2f9",
+            "source_id": "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+            "predicate": "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+            "target_id": "23e34089-5de1-5054-943c-c3488d4909f7",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "4e1482ee-93f3-584a-8787-5da8bff99801",
+            "source_id": "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+            "predicate": "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+            "target_id": "66528390-f5b0-58e1-a4f5-e8265ea17d92",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "81073741-09c2-52de-a82c-6fa382d10f52",
+            "source_id": "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+            "predicate": "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+            "target_id": "666f6436-e60a-5412-bd12-5cd3db9fc6ed",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "8db81637-032f-5474-9441-5ba22e8b66b7",
+            "source_id": "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+            "predicate": "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+            "target_id": "c36ade06-312f-5929-8e62-a511ec036d11",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_e236c97ada421884",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 2,
+          "packet_state_delta": 2,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 2,
+          "influenced_unit_ids": [
+            "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+            "42886a31-f923-5d8c-84e7-fd2000c82164"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Preuve rattachée à l'assertion a4302993-2db** *(provenance : `uwg://canonical/069a4848-ab71-5609-90d8-053024de53ba`)* :\n  « Preuve rattachée à l'assertion a4302993-2db »",
+          "- **[SRC-2] Observed clause structure: en/is_a** *(provenance : `uwg://canonical/32f90cfe-6d1a-5d96-9617-f24e0e5e3917`)* :\n  « Observed clause structure: en/is_a »",
+          "- **[SRC-3] Observed clause structure: en/give** *(provenance : `uwg://canonical/42886a31-f923-5d8c-84e7-fd2000c82164`)* :\n  « Observed clause structure: en/give »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Preuve rattachée à l'assertion a4302993-2db`, `Observed clause structure: en/is_a`, `Observed clause structure: en/give`, `Preuve rattachée à l'assertion e8c21c10-99d`, `Assertion sur These`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/32f90cfe-6d1a-5d96-9617-f24e0e5e3917`, `uwg://canonical/42886a31-f923-5d8c-84e7-fd2000c82164`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q04_ORIG_OSCILLATOR_RLC_FR",
+      "category": "ORIGINAL_FR",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 52,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 44,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 1,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "MODEL_TRANSFER_EQUIVALENCE",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T12.1.1",
+          "T06.2",
+          "T04",
+          "T32",
+          "T16",
+          "T11.1.4"
+        ],
+        "pertinent_paths_count": 4,
+        "missing_gaps": [
+          {
+            "concept_id": "oscillator_rlc_explicit_symbolic_ode",
+            "gap_label_fr": "Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents).",
+            "gap_status": "PARTIAL_FORMALIZATION_IN_CANONICAL",
+            "epistemic_directive": "USE_CANONICAL_ISOMORPHISM_PARAMS_AND_DECLARE_EXPLICIT_ODE_ABSENCE"
+          }
+        ],
+        "mathematical_representations": [
+          {
+            "node_id": "v095-derived-oscillator-rlc-isomorphism",
+            "title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "formula": "omega_mech=3.0, zeta_mech=0.1 <-> omega_rlc=3.0, zeta_rlc=0.1 (residual=0.0)",
+            "params": {
+              "omega_mech": 3.0,
+              "zeta_mech": 0.1,
+              "omega_rlc": 3.0,
+              "zeta_rlc": 0.1,
+              "isomorphism_residual": 0.0
+            },
+            "conditions": [
+              "mechanical_inertia_vs_inductance",
+              "viscous_damping_vs_ohmic_resistance"
+            ]
+          },
+          {
+            "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "title": "damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)",
+            "formula": "delta = 2*pi*zeta/sqrt(1-zeta^2)",
+            "params": {
+              "damping_ratio": 0.1
+            },
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator"
+            ]
+          },
+          {
+            "node_id": "2699bfdd-327b-58a4-b10e-9d9a15ad80d4",
+            "title": "Harmonic Resonance",
+            "formula": "n * f0",
+            "params": null,
+            "conditions": []
+          }
+        ],
+        "brody_persisted_relations_count": 16
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 7,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "1b14dbfd-62e7-5b1c-a836-0515ecc12ea4",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "predicate": "GENERALIZATION_PREMISE_BRIDGE_V095",
+            "target_id": "v094-derived-coupled-thermal-bio-model",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "8debc12c-c8ee-5729-9946-51ff5085b188",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "predicate": "GENERALIZATION_PREMISE_BRIDGE_V095",
+            "target_id": "v094-derived-dynamical-stability-invariant",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "aa2d5c0e-6312-56d7-b5cc-8d9cb1678190",
+            "source_id": "v096-struct-conservation-invariance",
+            "predicate": "STRUCTURE_PREMISE_BRIDGE_V096",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "b46ed8a0-7317-5d5d-8ad1-b123a07e0604",
+            "source_id": "v096-struct-feedback-regulation",
+            "predicate": "STRUCTURE_PREMISE_BRIDGE_V096",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_7cfec955825814e6",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 2,
+          "packet_state_delta": 2,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 1,
+          "packet_unknowns_delta": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 1,
+          "influenced_unit_ids": [
+            "v095-derived-oscillator-rlc-isomorphism"
+          ],
+          "unknown_gaps_propagated_to_b6": [
+            "uwg:gap:1:oscillator_rlc_explicit_symbolic_ode"
+          ]
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Damped Oscillator <-> RLC Structural Isomorphism** *(provenance : `uwg://canonical/v095-derived-oscillator-rlc-isomorphism`)* :\n  « Formule: omega_mech=3.0, zeta_mech=0.1 <-> omega_rlc=3.0, zeta_rlc=0.1 (residual=0.0) | Conditions: mechanical_inertia_vs_inductance; viscous_damping_vs_ohmic_resistance | irreducible_differences=mechanical_inertia_vs_inductance, viscous_damping_vs_ohmic_resistance »",
+          "- **[SRC-2] damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)** *(provenance : `uwg://canonical/eaa7b984-3eae-575b-a391-09817acff60d`)* :\n  « Formule: delta = 2*pi*zeta/sqrt(1-zeta^2) | Conditions: linear_viscous_underdamped_single_dof_oscillator | delta = 2*pi*zeta/sqrt(1-zeta^2) | model_kind=damped_oscillator_decrement »",
+          "- **[SRC-3] Balance exponentielle** *(provenance : `uwg://canonical/766b32d6-5930-5604-86c2-3499e37fdea0`)* :\n  « Conditions: Chaque transformation algébrique doit préserver l’équivalence sous ses conditions.; L’archive ne spécifie pas un algorithme général complet ni un gain de vitesse mesuré. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Damped Oscillator <-> RLC Structural Isomorphism`, `damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)`, `Balance exponentielle`, `Conservation-Symmetry Invariance Structure`, `Harmonic Resonance`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/v095-derived-oscillator-rlc-isomorphism`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes linguistiques préservées (`SENS` / `B6` — statut `OPEN`)** : Une incertitude syntaxique locale non bloquante subsiste sur des circonstants ou propositions enchâssées — détail `SENS` : `Lacune canonique UWG: Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents).`. Analyse consultative Brody : l'état du kernel B6 comporte des éléments non résolus (uwg:gap:1:oscillator_rlc_explicit_symbolic_ode). Cette incertitude est préservée : aucun fait monde n'est affirmé unilatéralement. KX108_ONLY."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "UWG",
+        "locks": [
+          {
+            "lock_owner": "UWG",
+            "lock_code": "UWG_PARTIAL_FORMALIZATION",
+            "detail_fr": "Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents)."
+          },
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q05_REFORM_BLUE_SKY_EN",
+      "category": "REFORMULATION_EN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Why does the sky appear blue?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 182,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 153,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 0,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "WHY_MECHANISM",
+        "sufficiency_status": "PARTIAL_INSUFFICIENT_GAP_DETECTED",
+        "matched_disciplines": [
+          "T11.4.1",
+          "T11.1.3",
+          "T11.1.1",
+          "T11.2.2",
+          "T12.2.1",
+          "T11.1.2"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [
+          {
+            "concept_id": "atmospheric_optics_sky",
+            "gap_label_fr": "Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)",
+            "probed_terms_fts_counts": {
+              "rayleigh": 0,
+              "mie scattering": 0,
+              "blue light": 0,
+              "short wavelength": 0
+            },
+            "gap_status": "MISSING_IN_CANONICAL_PATRIMONY",
+            "epistemic_directive": "ABSTAIN_DO_NOT_HALLUCINATE_MISSING_MECHANISM"
+          }
+        ],
+        "mathematical_representations": [
+          {
+            "node_id": "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+            "title": "snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))",
+            "formula": "theta2 = arcsin((n1/n2)*sin(theta1))",
+            "params": {
+              "n1": 1.0,
+              "n2": 1.333,
+              "theta1_deg": 30.0
+            },
+            "conditions": [
+              "homogeneous_isotropic_linear_dielectrics",
+              "planar_interface",
+              "ignores_birefringence_and_dispersion"
+            ]
+          },
+          {
+            "node_id": "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "title": "Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "formula": "p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "params": null,
+            "conditions": []
+          }
+        ],
+        "brody_persisted_relations_count": 15
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 7,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "ec05b6c4-c4e3-5bf5-9eee-23f7de3558f1",
+            "source_id": "7db1f1c3-5f57-5db7-ba92-15e587609ee6",
+            "predicate": "SOURCE_FOR",
+            "target_id": "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "30c9d3d9-4083-58bf-bffe-a66d0ddc1f4c",
+            "source_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "physics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "c4821e6c-8829-4262-8a27-4de595200f86",
+            "source_id": "f0cc2f7f-813b-5b7b-931c-d18ddba32ad0",
+            "predicate": "NATIVE_MEMORY_REFERENCES",
+            "target_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "77cf92ae-ec21-4a95-b100-cf1f49bd0620",
+            "source_id": "325555f8-2f9f-5e2a-87da-cab106feec68",
+            "predicate": "NATIVE_MEMORY_REFERENCES",
+            "target_id": "56e65794-da4b-538a-8498-ea9a7173065b",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_7e219da8b7aeef77",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 1,
+          "packet_unknowns_delta": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 0,
+          "influenced_unit_ids": [],
+          "unknown_gaps_propagated_to_b6": [
+            "uwg:gap:1:atmospheric_optics_sky"
+          ]
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))** *(provenance : `uwg://canonical/e3b386a1-5a2e-5751-b8fc-9b129fd80f65`)* :\n  « Formule: theta2 = arcsin((n1/n2)*sin(theta1)) | Conditions: homogeneous_isotropic_linear_dielectrics; planar_interface | theta2 = arcsin((n1/n2)*sin(theta1)) | model_kind=snell_refraction »",
+          "- **[SRC-2] Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14** *(provenance : `uwg://canonical/bf7712cb-197f-57f4-8db7-cbe7dcd649de`)* :\n  « Formule: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 | p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 »",
+          "- **[SRC-3] Mathematical expression in Variation of atmospheric pressure with height** *(provenance : `uwg://canonical/56e65794-da4b-538a-8498-ea9a7173065b`)* :\n  « p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14.10 »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))`, `Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14`, `Mathematical expression in Variation of atmospheric pressure with height`, `law of thermodynamics describes the atmosphere to a`, `Progressive source representation`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes linguistiques préservées (`SENS` / `B6` — statut `OPEN`)** : Une incertitude syntaxique locale non bloquante subsiste sur des circonstants ou propositions enchâssées — détail `SENS` : `Lacune canonique UWG: Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)`. Analyse consultative Brody : l'état du kernel B6 comporte des éléments non résolus (uwg:gap:1:atmospheric_optics_sky). Cette incertitude est préservée : aucun fait monde n'est affirmé unilatéralement. KX108_ONLY."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "CONNAISSANCE_ABSENTE",
+        "locks": [
+          {
+            "lock_owner": "CONNAISSANCE_ABSENTE",
+            "lock_code": "MISSING_CANONICAL_KNOWLEDGE",
+            "detail_fr": "Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)"
+          },
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q06_REFORM_HYPOTHESIS_PROOF_EN",
+      "category": "REFORMULATION_EN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "What separates a scientific hypothesis from empirical evidence and proof?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 147,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 117,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 1,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "DISTINCTION_DEFINITION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T14.1.2",
+          "T14.1.2.1",
+          "T27.1",
+          "T27.2",
+          "T08.1"
+        ],
+        "pertinent_paths_count": 4,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 16
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "33c48ec0-d713-5159-9d17-5c9410244358",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "411a0ce4-fc0c-5890-b3bd-ddcccfccb024",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "MULTILEVEL_ORG_LINK_V091",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "318e380b-3834-5197-8bad-91272e8dae36",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "DEEPENED_OBJECT_BRIDGE_V092",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "6f9b2421-7ea3-5719-b185-f38f2e293f56",
+            "source_id": "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+            "predicate": "INTERACTION_TO_STATE_CHANGE_V093",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "preuves et recherches mathématiques",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_600704446fcd15fa",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 1,
+          "influenced_unit_ids": [
+            "43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Évaluation d'indépendance (citation=unknown, données=unknown, document=unknown)** *(provenance : `uwg://canonical/43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef`)* :\n  « Conditions: No dataset-level lineage is inferred unless explicitly represented.; Absence of a known shared origin is not evidence that origins are independent. | independence_criteria(citation=unknown, data=unknown, document=unknown, institutional=unknown) »",
+          "- **[SRC-2] Anti-Ouroboros V1 — contrôle mathématique des dépendances** *(provenance : `uwg://canonical/6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d`)* :\n  « Conditions: La portée originale reste celle de la preuve mathématique.; L’extension à d’autres domaines est une conception distincte et doit suivre leurs critères. »",
+          "- **[SRC-3] Anti-Ouroboros — extension transversale UWG** *(provenance : `uwg://canonical/7dbb0782-7a7b-55ed-a05a-90d8a8865093`)* :\n  « Conditions: Diagnostic contextuel; critères de progression propres au domaine.; Conception d’extension, non un protocole transversal historiquement validé. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Évaluation d'indépendance (citation=unknown, données=unknown, document=unknown)`, `Anti-Ouroboros V1 — contrôle mathématique des dépendances`, `Anti-Ouroboros — extension transversale UWG`, `Réciprocité`, `Ouroboros — mémoire de recherche`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q07_REFORM_GRAMMAR_LOGIC_EN",
+      "category": "REFORMULATION_EN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "How does a parsed grammar sentence become a verifiable semantic proposition?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 158,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 122,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 1,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "PIPELINE_TRANSFORMATION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T04.1.1",
+          "T04.1",
+          "T10.1.1",
+          "T10.1.1.1",
+          "T14.1.1"
+        ],
+        "pertinent_paths_count": 2,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 10
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "f7d2877a-d9e3-49f7-ab3c-364cbec4f265",
+            "source_id": "49aa9243-0a03-5aef-9874-fb8d12654b8f",
+            "predicate": "HAS_SOURCE_ASSERTION",
+            "target_id": "a4302993-2db3-585a-914c-a34a41533bff",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "c2e8acee-d4ca-4f66-8358-f0bbe96b1ade",
+            "source_id": "e8785b15-af67-58ab-a208-835db3f7deff",
+            "predicate": "HAS_SOURCE_ASSERTION",
+            "target_id": "e8c21c10-99d3-5a7e-ac24-30c229e3dea3",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "d4693c35-2a4d-4aff-95ab-a4db9ac22bde",
+            "source_id": "bc864207-57d5-5b84-a3de-a5bbbdb3efac",
+            "predicate": "SOURCE_SUPPORTS_PROPOSITION_CANDIDATE",
+            "target_id": "f0fc52dd-e802-5c5e-a660-50b62b997040",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "346deeb9-73ec-5eb3-862d-f9e2b7084263",
+            "source_id": "b69b6fbb-fc7d-5889-a645-4fbffbb07c51",
+            "predicate": "OBSERVED_AS_LINGUISTIC_STRUCTURE",
+            "target_id": "f0fc52dd-e802-5c5e-a660-50b62b997040",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_942289b9a4542bb3",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 1,
+          "influenced_unit_ids": [
+            "f0fc52dd-e802-5c5e-a660-50b62b997040"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Preuve rattachée à l'assertion a4302993-2db** *(provenance : `uwg://canonical/069a4848-ab71-5609-90d8-053024de53ba`)* :\n  « Preuve rattachée à l'assertion a4302993-2db »",
+          "- **[SRC-2] Preuve rattachée à l'assertion e8c21c10-99d** *(provenance : `uwg://canonical/46a9308d-ecbe-5764-9ded-f480927a7666`)* :\n  « Preuve rattachée à l'assertion e8c21c10-99d »",
+          "- **[SRC-3] Assertion sur These** *(provenance : `uwg://canonical/a4302993-2db3-585a-914c-a34a41533bff`)* :\n  « Assertion sur These »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Preuve rattachée à l'assertion a4302993-2db`, `Preuve rattachée à l'assertion e8c21c10-99d`, `Assertion sur These`, `Assertion sur evolution`, `evolution — gives → rise to groups of organisms that become tremendously different from each other`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/f0fc52dd-e802-5c5e-a660-50b62b997040`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q08_REFORM_OSCILLATOR_RLC_EN",
+      "category": "REFORMULATION_EN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "How do damped harmonic oscillator variables map onto an RLC electrical circuit?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 118,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 110,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 4,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "MODEL_TRANSFER_EQUIVALENCE",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T12.1.1",
+          "T06.1",
+          "T10.1.1",
+          "T04.1.1",
+          "T11.2.3",
+          "T11.1.4"
+        ],
+        "pertinent_paths_count": 2,
+        "missing_gaps": [
+          {
+            "concept_id": "oscillator_rlc_explicit_symbolic_ode",
+            "gap_label_fr": "Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents).",
+            "gap_status": "PARTIAL_FORMALIZATION_IN_CANONICAL",
+            "epistemic_directive": "USE_CANONICAL_ISOMORPHISM_PARAMS_AND_DECLARE_EXPLICIT_ODE_ABSENCE"
+          }
+        ],
+        "mathematical_representations": [
+          {
+            "node_id": "v095-derived-oscillator-rlc-isomorphism",
+            "title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "formula": "omega_mech=3.0, zeta_mech=0.1 <-> omega_rlc=3.0, zeta_rlc=0.1 (residual=0.0)",
+            "params": {
+              "omega_mech": 3.0,
+              "zeta_mech": 0.1,
+              "omega_rlc": 3.0,
+              "zeta_rlc": 0.1,
+              "isomorphism_residual": 0.0
+            },
+            "conditions": [
+              "mechanical_inertia_vs_inductance",
+              "viscous_damping_vs_ohmic_resistance"
+            ]
+          },
+          {
+            "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "title": "damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)",
+            "formula": "delta = 2*pi*zeta/sqrt(1-zeta^2)",
+            "params": {
+              "damping_ratio": 0.1
+            },
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator"
+            ]
+          },
+          {
+            "node_id": "2699bfdd-327b-58a4-b10e-9d9a15ad80d4",
+            "title": "Harmonic Resonance",
+            "formula": "n * f0",
+            "params": null,
+            "conditions": []
+          }
+        ],
+        "brody_persisted_relations_count": 16
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 7,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "1b14dbfd-62e7-5b1c-a836-0515ecc12ea4",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "predicate": "GENERALIZATION_PREMISE_BRIDGE_V095",
+            "target_id": "v094-derived-coupled-thermal-bio-model",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "8debc12c-c8ee-5729-9946-51ff5085b188",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "predicate": "GENERALIZATION_PREMISE_BRIDGE_V095",
+            "target_id": "v094-derived-dynamical-stability-invariant",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "aa2d5c0e-6312-56d7-b5cc-8d9cb1678190",
+            "source_id": "v096-struct-conservation-invariance",
+            "predicate": "STRUCTURE_PREMISE_BRIDGE_V096",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "b46ed8a0-7317-5d5d-8ad1-b123a07e0604",
+            "source_id": "v096-struct-feedback-regulation",
+            "predicate": "STRUCTURE_PREMISE_BRIDGE_V096",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "semantic_domain": "multidisciplinary",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_41d7b3d921c328b7",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 5,
+          "packet_state_delta": 5,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 1,
+          "packet_unknowns_delta": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 4,
+          "influenced_unit_ids": [
+            "v095-derived-oscillator-rlc-isomorphism",
+            "eaa7b984-3eae-575b-a391-09817acff60d",
+            "2699bfdd-327b-58a4-b10e-9d9a15ad80d4",
+            "5e662cc8-40ef-5fcb-b395-e9bfb2f94387"
+          ],
+          "unknown_gaps_propagated_to_b6": [
+            "uwg:gap:1:oscillator_rlc_explicit_symbolic_ode"
+          ]
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Damped Oscillator <-> RLC Structural Isomorphism** *(provenance : `uwg://canonical/v095-derived-oscillator-rlc-isomorphism`)* :\n  « Formule: omega_mech=3.0, zeta_mech=0.1 <-> omega_rlc=3.0, zeta_rlc=0.1 (residual=0.0) | Conditions: mechanical_inertia_vs_inductance; viscous_damping_vs_ohmic_resistance | irreducible_differences=mechanical_inertia_vs_inductance, viscous_damping_vs_ohmic_resistance »",
+          "- **[SRC-2] damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)** *(provenance : `uwg://canonical/eaa7b984-3eae-575b-a391-09817acff60d`)* :\n  « Formule: delta = 2*pi*zeta/sqrt(1-zeta^2) | Conditions: linear_viscous_underdamped_single_dof_oscillator | delta = 2*pi*zeta/sqrt(1-zeta^2) | model_kind=damped_oscillator_decrement »",
+          "- **[SRC-3] Réciprocité** *(provenance : `uwg://canonical/afa865ad-baf5-57c4-8752-e19ace2c4622`)* :\n  « Conditions: La relation ou transformation inverse doit être définie dans le domaine.; La navigation inverse ne garantit pas la réversibilité. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Damped Oscillator <-> RLC Structural Isomorphism`, `damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)`, `Réciprocité`, `Conservation-Symmetry Invariance Structure`, `Harmonic Resonance`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/2699bfdd-327b-58a4-b10e-9d9a15ad80d4`, `uwg://canonical/5e662cc8-40ef-5fcb-b395-e9bfb2f94387`, `uwg://canonical/eaa7b984-3eae-575b-a391-09817acff60d`, `uwg://canonical/v095-derived-oscillator-rlc-isomorphism`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes linguistiques préservées (`SENS` / `B6` — statut `OPEN`)** : Une incertitude syntaxique locale non bloquante subsiste sur des circonstants ou propositions enchâssées — détail `SENS` : `Lacune canonique UWG: Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents).`. Analyse consultative Brody : l'état du kernel B6 comporte des éléments non résolus (uwg:gap:1:oscillator_rlc_explicit_symbolic_ode). Cette incertitude est préservée : aucun fait monde n'est affirmé unilatéralement. KX108_ONLY."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "UWG",
+        "locks": [
+          {
+            "lock_owner": "UWG",
+            "lock_code": "UWG_PARTIAL_FORMALIZATION",
+            "detail_fr": "Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents)."
+          },
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q09_NOVEL_SNELL_REFRACTION_FR",
+      "category": "NOVEL_SAME_DOMAIN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Quel est le rôle de la loi de Snell-Descartes dans la réfraction optique ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 116,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 105,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 1,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "DISTINCTION_DEFINITION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T10.1",
+          "T11.1",
+          "T03.1",
+          "T24",
+          "T27",
+          "T11.1.2"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [],
+        "mathematical_representations": [
+          {
+            "node_id": "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+            "title": "snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))",
+            "formula": "theta2 = arcsin((n1/n2)*sin(theta1))",
+            "params": {
+              "n1": 1.0,
+              "n2": 1.333,
+              "theta1_deg": 30.0
+            },
+            "conditions": [
+              "homogeneous_isotropic_linear_dielectrics",
+              "planar_interface",
+              "ignores_birefringence_and_dispersion"
+            ]
+          }
+        ],
+        "brody_persisted_relations_count": 6
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "9114fd2c-70e3-58d0-abc5-9a0223ddb94d",
+            "source_id": "v107-phys-maxwell-electromagnetism",
+            "predicate": "OCCURS_IN_PERIOD_V107",
+            "target_id": "v105-period-scientific-industrial",
+            "semantic_domain": "physics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "c81bf5a6-fcf8-5f60-b14a-43bf5c314fdc",
+            "source_id": "v107-phys-maxwell-electromagnetism",
+            "predicate": "LINKED_TO_TREE34_V107",
+            "target_id": "47068fb9-ea03-5a6c-8691-ac0a20649e83",
+            "semantic_domain": "physics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "94c0c853-9c0d-5e7a-99d8-eb4d0c128f23",
+            "source_id": "v107-phys-maxwell-electromagnetism",
+            "predicate": "DISCOVERY_INTERDEPENDENCE_V107",
+            "target_id": "v107-tech-laser-optical-fiber",
+            "semantic_domain": "science_tech_geopolitics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "490e5890-37fe-5db7-91d0-45e669cfe844",
+            "source_id": "0d1e633a-9faa-53f7-817e-18a51afb22fd",
+            "predicate": "MASSIVE_ACTIVATION_BRIDGE_V091",
+            "target_id": "v090-derived-combinatorial-g123",
+            "semantic_domain": "physics_and_metrology",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_9e8b601d19aa3076",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 1,
+          "influenced_unit_ids": [
+            "e3b386a1-5a2e-5751-b8fc-9b129fd80f65"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))** *(provenance : `uwg://canonical/e3b386a1-5a2e-5751-b8fc-9b129fd80f65`)* :\n  « Formule: theta2 = arcsin((n1/n2)*sin(theta1)) | Conditions: homogeneous_isotropic_linear_dielectrics; planar_interface | theta2 = arcsin((n1/n2)*sin(theta1)) | model_kind=snell_refraction »",
+          "- **[SRC-2] Maxwell Equations & Electromagnetic Wave Unification** *(provenance : `uwg://canonical/9a71b600-2056-5007-8193-a1b48571a625`)* :\n  « Conditions: Displacement current completes Ampere's law »",
+          "- **[SRC-3] Maxwell Equations & Unification of Electromagnetism and Light** *(provenance : `uwg://canonical/v107-phys-maxwell-electromagnetism`)* :\n  « Unified classical electromagnetic field theory predicting electromagnetic wave propagation at speed c. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `snell_refraction: theta2 = arcsin((n1/n2)*sin(theta1))`, `Maxwell Equations & Electromagnetic Wave Unification`, `Maxwell Equations & Unification of Electromagnetism and Light`, `Progressive source representation`, `Preuve: Since 2006, CloudSat has flown the first satellite-based, millimeter-wavelength cloud radar—an instrument that is 1000 times more se`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/e3b386a1-5a2e-5751-b8fc-9b129fd80f65`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q10_NOVEL_QUANTUM_TRANSISTOR_FR",
+      "category": "NOVEL_SAME_DOMAIN",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Comment la mécanique quantique mène-t-elle au transistor semi-conducteur ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 64,
+        "2_SELECTION_qualified_for_premise_count": 4,
+        "2_SELECTION_rejected_as_irrelevant_count": 60,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 4,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "PIPELINE_TRANSFORMATION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T12.1.2",
+          "T17.2.2",
+          "T11.1.1",
+          "T27.1",
+          "T34"
+        ],
+        "pertinent_paths_count": 4,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 15
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 4,
+        "cap_comp_01_items_count": 4,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "207c3ea3-e902-5936-8aeb-b6316caf4380",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "predicate": "OCCURS_IN_PERIOD_V106",
+            "target_id": "v105-period-modern-information",
+            "semantic_domain": "systems_technology",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "dc0b9c32-42f5-5151-beb8-8f568e32d6ae",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "predicate": "LINKED_TO_TREE34_V106",
+            "target_id": "ab76e5a2-8d81-557c-8055-c4101095bf32",
+            "semantic_domain": "systems_technology",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "45c69afd-d896-5585-aee0-8807af075017",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "predicate": "SYSTEMIC_INTERDEPENDENCE_V106",
+            "target_id": "v106-ai-transformers-multimodal",
+            "semantic_domain": "systems_ai_geopolitics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "330141f4-3f4d-5d91-aace-690dd34836df",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "predicate": "SYSTEMIC_INTERDEPENDENCE_V106",
+            "target_id": "v106-geo-semiconductor-chokepoints",
+            "semantic_domain": "systems_ai_geopolitics",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_bd11c3f87ef6dac9",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 4,
+          "packet_state_delta": 4,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 4,
+          "influenced_unit_ids": [
+            "v106-sys-semiconductor-vlsi",
+            "v106-geo-semiconductor-chokepoints",
+            "v107-tech-transistor-ic",
+            "cdbeac76-ad1c-523f-8aef-7ccf713f4285"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Semiconductor Lithography, VLSI Scaling & Compute Hardware** *(provenance : `uwg://canonical/v106-sys-semiconductor-vlsi`)* :\n  « Photolithography, CMOS transistor integration, parallel GPU/accelerator architectures, and thermal/energy limits. »",
+          "- **[SRC-2] Semiconductor Supply-Chain Concentration & Lithography Chokepoints** *(provenance : `uwg://canonical/v106-geo-semiconductor-chokepoints`)* :\n  « Geographic concentration of EUV lithography, wafer fabrication, packaging, and strategic export controls. »",
+          "- **[SRC-3] Point-Contact Transistor & Monolithic Integrated Circuit** *(provenance : `uwg://canonical/v107-tech-transistor-ic`)* :\n  « Solid-state semiconductor amplification and planar integrated circuits replacing vacuum tubes. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (4 source(s) exploitée(s) : `Semiconductor Lithography, VLSI Scaling & Compute Hardware`, `Semiconductor Supply-Chain Concentration & Lithography Chokepoints`, `Point-Contact Transistor & Monolithic Integrated Circuit`, `We designate this as 1 s 1 , where the superscripted 1`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/cdbeac76-ad1c-523f-8aef-7ccf713f4285`, `uwg://canonical/v106-geo-semiconductor-chokepoints`, `uwg://canonical/v106-sys-semiconductor-vlsi`, `uwg://canonical/v107-tech-transistor-ic`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q11_COUNTEREX_CONTINUUM_FR",
+      "category": "CLOSE_COUNTER_EXAMPLE",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Qu'est-ce que le protocole Continuum de succession d'états ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 50,
+        "2_SELECTION_qualified_for_premise_count": 2,
+        "2_SELECTION_rejected_as_irrelevant_count": 48,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 2,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "DISTINCTION_DEFINITION",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T15",
+          "T15.1",
+          "T02",
+          "T16",
+          "T11.4.1",
+          "T24.2"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 8
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 2,
+        "cap_comp_01_items_count": 2,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "02113522-33d0-5de0-8381-994f2c36af57",
+            "source_id": "4bcd8dd5-6fff-5185-b341-4db9cda01454",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "mémoire logique et contextuelle",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "22485c82-8aec-560e-a000-210aa6862c50",
+            "source_id": "4bcd8dd5-6fff-5185-b341-4db9cda01454",
+            "predicate": "MULTILEVEL_ORG_LINK_V091",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "mémoire logique et contextuelle",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "a944b2f5-f50c-5edc-bd07-895b61eb8aef",
+            "source_id": "4bcd8dd5-6fff-5185-b341-4db9cda01454",
+            "predicate": "DEEPENED_OBJECT_BRIDGE_V092",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "mémoire logique et contextuelle",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "3805c316-7fe0-5ca5-bdd7-5aaec7c583e4",
+            "source_id": "4bcd8dd5-6fff-5185-b341-4db9cda01454",
+            "predicate": "INTERACTION_TO_STATE_CHANGE_V093",
+            "target_id": "v091-derived-semantic-network-g123",
+            "semantic_domain": "mémoire logique et contextuelle",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_e9b05bcb5b3c45d1",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 2,
+          "packet_state_delta": 2,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 2,
+          "influenced_unit_ids": [
+            "4bcd8dd5-6fff-5185-b341-4db9cda01454",
+            "7dbb0782-7a7b-55ed-a05a-90d8a8865093"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Continuum — protocole de succession d’états** *(provenance : `uwg://canonical/4bcd8dd5-6fff-5185-b341-4db9cda01454`)* :\n  « Conditions: La carte historique distingue le protocole complet de prototypes réduits.; Le document source original du protocole n’est pas inclus dans l’archive; description secondaire seulement. »",
+          "- **[SRC-2] Anti-Ouroboros — extension transversale UWG** *(provenance : `uwg://canonical/7dbb0782-7a7b-55ed-a05a-90d8a8865093`)* :\n  « Conditions: Diagnostic contextuel; critères de progression propres au domaine.; Conception d’extension, non un protocole transversal historiquement validé. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (2 source(s) exploitée(s) : `Continuum — protocole de succession d’états`, `Anti-Ouroboros — extension transversale UWG`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/4bcd8dd5-6fff-5185-b341-4db9cda01454`, `uwg://canonical/7dbb0782-7a7b-55ed-a05a-90d8a8865093`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q12_INSUFFICIENT_SUPERCOND_FR",
+      "category": "INSUFFICIENT_KNOWLEDGE",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Pourquoi la supraconductivité à température ambiante fonctionne-t-elle ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 69,
+        "2_SELECTION_qualified_for_premise_count": 0,
+        "2_SELECTION_rejected_as_irrelevant_count": 69,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 0,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "WHY_MECHANISM",
+        "sufficiency_status": "INSUFFICIENT_NO_GROUNDING_IN_PATRIMONY",
+        "matched_disciplines": [
+          "T11.4.1",
+          "T11.2.2",
+          "T12.2.2",
+          "T17.2.1",
+          "T17.2.2",
+          "T11.1.1"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [
+          {
+            "concept_id": "room_temp_superconductivity",
+            "gap_label_fr": "Mécanisme physique de la supraconductivité à température ambiante",
+            "probed_terms_fts_counts": {
+              "superconductivity": 0,
+              "superconductor": 0,
+              "meissner": 0
+            },
+            "gap_status": "MISSING_IN_CANONICAL_PATRIMONY",
+            "epistemic_directive": "ABSTAIN_DO_NOT_HALLUCINATE_MISSING_MECHANISM"
+          }
+        ],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 0
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 1,
+        "cap_comp_01_items_count": 0,
+        "brody_persisted_relations_sample": []
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_ef49c99eb1b50b94",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 1,
+          "packet_state_delta": 1,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 1,
+          "packet_unknowns_delta": 1,
+          "sources_lines_changed": false,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 0,
+          "influenced_unit_ids": [],
+          "unknown_gaps_propagated_to_b6": [
+            "uwg:gap:1:room_temp_superconductivity"
+          ]
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par la structure (`KNOWN`)** : L'état structurel et les invariants de gouvernance (`KX108_ONLY`, `readonly=True`) sont vérifiés dans le runtime actif.",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes linguistiques préservées (`SENS` / `B6` — statut `OPEN`)** : Une incertitude syntaxique locale non bloquante subsiste sur des circonstants ou propositions enchâssées — détail `SENS` : `Lacune canonique UWG: Mécanisme physique de la supraconductivité à température ambiante`. Analyse consultative Brody : l'état du kernel B6 comporte des éléments non résolus (uwg:gap:1:room_temp_superconductivity). Cette incertitude est préservée : aucun fait monde n'est affirmé unilatéralement. KX108_ONLY."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "CONNAISSANCE_ABSENTE",
+        "locks": [
+          {
+            "lock_owner": "CONNAISSANCE_ABSENTE",
+            "lock_code": "MISSING_CANONICAL_KNOWLEDGE",
+            "detail_fr": "Mécanisme physique de la supraconductivité à température ambiante"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q13_UNSEEN_GREENHOUSE_CLIMATE_FR",
+      "category": "UNSEEN_V120_STACK",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Comment l'atmosphère et les gaz à effet de serre influencent-ils le climat terrestre ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 120,
+        "2_SELECTION_qualified_for_premise_count": 6,
+        "2_SELECTION_rejected_as_irrelevant_count": 93,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 6,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "GENERAL_INQUIRY",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T11.5.2",
+          "T11.5",
+          "T05.1",
+          "T24",
+          "T27",
+          "T11.5.2.1"
+        ],
+        "pertinent_paths_count": 0,
+        "missing_gaps": [],
+        "mathematical_representations": [
+          {
+            "node_id": "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "title": "Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "formula": "p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14",
+            "params": null,
+            "conditions": []
+          }
+        ],
+        "brody_persisted_relations_count": 16
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 6,
+        "cap_comp_01_items_count": 6,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "de74f01a-75bc-45d8-9ef0-9484a8a5379b",
+            "source_id": "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+            "predicate": "HAS_SOURCE_ASSERTION",
+            "target_id": "3898be13-ab59-5eaf-a4d3-bbfaf1d43115",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "0beb91ed-1882-46e2-802e-932453541247",
+            "source_id": "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+            "predicate": "IS_A",
+            "target_id": "a53f1b06-5678-549b-b7f2-c3ba15870889",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "d0fe11b9-8110-4cd2-b2d9-5a7ef6a3285a",
+            "source_id": "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+            "predicate": "HAS_SOURCE_ASSERTION",
+            "target_id": "5211de6a-c4cc-597b-ac06-1661c8313105",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "be91b86f-6926-439d-b2e4-bdab7978c65f",
+            "source_id": "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+            "predicate": "IS_A",
+            "target_id": "7d0ca247-9211-5ae4-91e9-fe247828fac1",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "INFORMATION_REQUEST",
+          "needs_human_confirmation": false,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_6852e989a9beff6a",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 6,
+          "packet_state_delta": 6,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 6,
+          "influenced_unit_ids": [
+            "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+            "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+            "37028a44-49a6-5c6e-8703-b9a7af6ef887",
+            "56e65794-da4b-538a-8498-ea9a7173065b",
+            "583af28f-2428-5d39-97b8-acc80518862e",
+            "9d396fcb-cd8c-5873-b219-1a887517aac5"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Water vapor** *(provenance : `uwg://canonical/883f8955-766d-5ddd-a35b-dcc5e6e5ff14`)* :\n  « powerful greenhouse gas, and it is a major driver of the Earth’s weather and climate as it travels around the globe, transporting latent heat with it »",
+          "- **[SRC-2] Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14** *(provenance : `uwg://canonical/bf7712cb-197f-57f4-8db7-cbe7dcd649de`)* :\n  « Formule: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 | p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14 »",
+          "- **[SRC-3] Lexical condensation: Water cycle | U.S. Geological Survey [source: Water cycle | U.S. Geological Survey]** *(provenance : `uwg://canonical/37028a44-49a6-5c6e-8703-b9a7af6ef887`)* :\n  « Source lexical themes: water, cycle, science, school, describes, earth, how, moves Source lexical themes: water, use, human, land, climate, change, all, impact, cycle Source lexica »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (6 source(s) exploitée(s) : `Water vapor`, `Équation: p = ρ k B T m (atmosphere), p = ρ k B T m (atmosphere), 14`, `Lexical condensation: Water cycle | U.S. Geological Survey [source: Water cycle | U.S. Geological Survey]`, `Mathematical expression in Variation of atmospheric pressure with height`, `law of thermodynamics describes the atmosphere to a`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/37028a44-49a6-5c6e-8703-b9a7af6ef887`, `uwg://canonical/56e65794-da4b-538a-8498-ea9a7173065b`, `uwg://canonical/583af28f-2428-5d39-97b8-acc80518862e`, `uwg://canonical/883f8955-766d-5ddd-a35b-dcc5e6e5ff14`, `uwg://canonical/9d396fcb-cd8c-5873-b219-1a887517aac5`, `uwg://canonical/bf7712cb-197f-57f4-8db7-cbe7dcd649de`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q14_UNSEEN_RECIPROCITY_INVERSE_FR",
+      "category": "UNSEEN_V120_STACK",
+      "status": "OK",
+      "version": "1.20",
+      "read_only": true,
+      "question": "Sous quelles conditions peut-on appliquer la réciprocité ou une transformation inverse ?",
+      "three_stage_separation": {
+        "1_CONSULTATION_retrieved_count": 88,
+        "2_SELECTION_qualified_for_premise_count": 4,
+        "2_SELECTION_rejected_as_irrelevant_count": 84,
+        "3_REAL_UTILIZATION_obsidia_influenced_units_count": 4,
+        "3_REAL_UTILIZATION_proven_by_ablation": true
+      },
+      "uwg_v119_summary": {
+        "intention": "GENERAL_INQUIRY",
+        "sufficiency_status": "QUALIFIED_PREMISES_READY_FOR_CONSUMER_REASONING",
+        "matched_disciplines": [
+          "T22.2",
+          "T22",
+          "T12.2.2",
+          "T17.2.1",
+          "T17.2.2",
+          "T26.1"
+        ],
+        "pertinent_paths_count": 5,
+        "missing_gaps": [],
+        "mathematical_representations": [],
+        "brody_persisted_relations_count": 13
+      },
+      "obsidia_native_contracts": {
+        "cap_ctx_01_states_count": 4,
+        "cap_comp_01_items_count": 4,
+        "brody_persisted_relations_sample": [
+          {
+            "edge_id": "b26b0ba1-97da-5afe-bdb1-955e10780960",
+            "source_id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+            "predicate": "HISTORICAL_DEVELOPMENT_REPORTED",
+            "target_id": "0d170390-60e0-5a5f-9540-9b9c22b8e636",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "9e815dbb-440d-5df2-92f1-c7a565034202",
+            "source_id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+            "predicate": "DISTINCT_METHOD_RECORD",
+            "target_id": "24ca8f82-8cd6-535a-b4df-2faeee3147a3",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "251fdefa-005c-5e42-acce-6bdaa4aaa24e",
+            "source_id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+            "predicate": "conceptual_activation_chain",
+            "target_id": "0d170390-60e0-5a5f-9540-9b9c22b8e636",
+            "semantic_domain": "",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          },
+          {
+            "edge_id": "2fcb1a1c-6d2a-519a-ada4-16f7537164b7",
+            "source_id": "766b32d6-5930-5604-86c2-3499e37fdea0",
+            "predicate": "INTEGRAL_COMBINATORIAL_BRIDGE_V090",
+            "target_id": "v089-derived-planetary-radiative-eq",
+            "semantic_domain": "calcul mathématique (origine rapportée)",
+            "advisory_only": true,
+            "readonly": true,
+            "decision_authority": "KX108_ONLY"
+          }
+        ]
+      },
+      "consumer_influence_verification": {
+        "obsidia_p1_adapters_available": true,
+        "adapters_invoked_readonly": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "cap_orch_01": {
+          "capability": "CAP-ORCH-01",
+          "read_only": true,
+          "authority": "NONE",
+          "kernel_authority": "KX108_ONLY",
+          "intent_category": "ACTION_REQUEST",
+          "needs_human_confirmation": true,
+          "is_protected_override": false
+        },
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_packet_id": "b6ctx_ccdaeea2c7c0158a",
+        "governance_invariants_preserved": true,
+        "causal_ablation_diff": {
+          "baseline_packet_state_count": 0,
+          "uwg_packet_state_count": 4,
+          "packet_state_delta": 4,
+          "baseline_packet_unknowns_count": 0,
+          "uwg_packet_unknowns_count": 0,
+          "packet_unknowns_delta": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "influenced_unit_ids_count": 4,
+          "influenced_unit_ids": [
+            "766b32d6-5930-5604-86c2-3499e37fdea0",
+            "afa865ad-baf5-57c4-8752-e19ace2c4622",
+            "24ca8f82-8cd6-535a-b4df-2faeee3147a3",
+            "aae9c5c7-f654-51da-8b38-56c0ebfef297"
+          ],
+          "unknown_gaps_propagated_to_b6": []
+        },
+        "real_consumer_utilization_proven": true,
+        "consumer_rendered_sources_preview": [
+          "",
+          "**Sources récupérées et exploitées (provenance et citations) :**",
+          "- **[SRC-1] Balance exponentielle** *(provenance : `uwg://canonical/766b32d6-5930-5604-86c2-3499e37fdea0`)* :\n  « Conditions: Chaque transformation algébrique doit préserver l’équivalence sous ses conditions.; L’archive ne spécifie pas un algorithme général complet ni un gain de vitesse mesuré. »",
+          "- **[SRC-2] Réciprocité** *(provenance : `uwg://canonical/afa865ad-baf5-57c4-8752-e19ace2c4622`)* :\n  « Conditions: La relation ou transformation inverse doit être définie dans le domaine.; La navigation inverse ne garantit pas la réversibilité. »",
+          "- **[SRC-3] Balance mathématique réversible** *(provenance : `uwg://canonical/24ca8f82-8cd6-535a-b4df-2faeee3147a3`)* :\n  « Conditions: Chaque étape est justifiée par une règle algébrique valide.; P documentaire; aucune vitesse chiffrée et aucun moteur récupérable ne sont fournis par l’archive. »"
+        ],
+        "consumer_rendered_qualification_preview": [
+          "",
+          "---",
+          "### Qualification épistémique (`SENS` / `B6` / `B7`) : Faits établis, Hypothèses et Inconnues",
+          "1. **Faits et éléments établis par les sources (`KNOWN`)** : Les éléments documentaires restitués ci-dessus sont directement vérifiés dans la mémoire native en lecture seule `OBSIDIA_NATIVE_MEMORY_V1` (4 source(s) exploitée(s) : `Balance exponentielle`, `Réciprocité`, `Balance mathématique réversible`, `Changement d'angle`) (entrées `B6 KNOWN` enregistrées : `uwg://canonical/24ca8f82-8cd6-535a-b4df-2faeee3147a3`, `uwg://canonical/766b32d6-5930-5604-86c2-3499e37fdea0`, `uwg://canonical/aae9c5c7-f654-51da-8b38-56c0ebfef297`, `uwg://canonical/afa865ad-baf5-57c4-8752-e19ace2c4622`).",
+          "2. **Hypothèses en coexistence (`B7` / `WorldHypothesisSet`)** : Aucune hypothèse référentielle concurrente active (`B7 status = NO_AMBIGUITY`, `hypotheses_count = 0`).",
+          "3. **Inconnues et incertitudes restantes (`SENS` / `B6`)** : Aucune entrée `OPEN` ou `UNKNOWN` non résolue dans le paquet `B6` pour cet énoncé."
+        ]
+      },
+      "lock_diagnosis": {
+        "primary_lock_owner": "RAISONNEMENT",
+        "locks": [
+          {
+            "lock_owner": "RAISONNEMENT",
+            "lock_code": "BRODY_MEGA11_CONVERSATIONAL_CALLER_PENDING",
+            "detail_fr": "Transmission et influence vérifiées live dans CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01 ; le raccordement du moteur conversationnel Brody (micro_core / SENS) est documenté dans le contrat de handoff MEGA11 sans modifier Brody."
+          }
+        ]
+      }
+    }
+  ]
+}

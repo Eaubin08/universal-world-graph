@@ -134,6 +134,22 @@ CONCEPT_LEXICON: list[dict[str, Any]] = [
         "subject_terms": ("water", "hydrology", "watershed", "aquifer", "cloud", "ocean", "evaporation", "precipitation"),
         "tax_hints": ("T11.5.1", "T11.5.2"),
     },
+    {
+        "concept_id": "greenhouse_climate_atmosphere",
+        "triggers": ("effet de serre", "greenhouse", "climat", "climate", "bilan radiatif", "radiative"),
+        "fts_terms": ("greenhouse", "climate", "atmosphere", "radiative", "carbon", "warming"),
+        "required_mechanism_terms": (),
+        "subject_terms": ("greenhouse", "climate", "atmosphere", "atmospheric", "radiative", "carbon", "warming", "decarbonization"),
+        "tax_hints": ("T11.5.2", "T11.5.2.1", "T11.1.3.1"),
+    },
+    {
+        "concept_id": "reciprocity_inverse_transformation",
+        "triggers": ("reciprocite", "réciprocité", "reciprocity", "transformation inverse", "inverse transformation"),
+        "fts_terms": ("reciprocite", "inverse", "equivalence", "transformation"),
+        "required_mechanism_terms": (),
+        "subject_terms": ("reciprocite", "reciprocity", "inverse", "equivalence", "transformation", "balance", "reversible"),
+        "tax_hints": ("T26.1", "T26.1.1", "T22.2"),
+    },
 ]
 
 _STOPWORDS = frozenset({

@@ -156,6 +156,24 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 elif parsed.path=="/v1/semantic/v119/battery":
                     from .semantic_relevance_v119 import run_v119_generalization_battery
                     result=run_v119_generalization_battery(engine.store.db)
+                elif parsed.path=="/v1/obsidia/v120/tree34":
+                    from .obsidia_native_bridge_v120 import navigate_tree34_v120
+                    result=navigate_tree34_v120(
+                        engine.store.db,
+                        tax_id=query.get("tax_id",[None])[0],
+                        limit=int(query.get("limit",[12])[0]),
+                    )
+                elif parsed.path=="/v1/obsidia/v120/context-packet":
+                    from .semantic_relevance_v119 import search_semantic_relevance_v119
+                    from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120
+                    _v19=search_semantic_relevance_v119(engine.store.db,query.get("q",[""])[0])
+                    result={"status":"OK","version":"1.20","read_only":True,"question":query.get("q",[""])[0],"uwg_v119":_v19,"obsidia_contracts":project_uwg_to_obsidia_contracts_v120(_v19,engine.store.db)}
+                elif parsed.path=="/v1/obsidia/v120/verify-influence":
+                    from .obsidia_native_bridge_v120 import verify_obsidia_consumer_influence_v120
+                    result=verify_obsidia_consumer_influence_v120(engine.store.db,query.get("q",[""])[0])
+                elif parsed.path=="/v1/obsidia/v120/handoff":
+                    from .obsidia_native_bridge_v120 import get_brody_handoff_contract_v120
+                    result=get_brody_handoff_contract_v120()
                 elif parsed.path=="/v1/backbone/v117/bilan":
                     from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
                     result=ObsidiaTree34V117Reader().get_bilan()
