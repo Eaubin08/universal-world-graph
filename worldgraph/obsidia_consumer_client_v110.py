@@ -79,6 +79,25 @@ class ObsidiaReadOnlyConsumerClient:
             payload["trace_from"] = trace_from
         return self._post_json("/v1/frieze/timeline", payload)
 
+    def tree34_root(self, *, min_weight: int = 50) -> dict[str, Any]:
+        """Inspect the canonical Tree34 root (stable IDs T01..T34, metrics, inter-tree bridges)."""
+        return self._get_json(f"/v1/explore/tree34/root?min_weight={int(min_weight)}")
+
+    def tree34_branch(self, tree_id: int, *, status: str = "ALL", limit: int = 24) -> dict[str, Any]:
+        """Traverse a canonical Tree34 branch (ESTABLISHED / CANDIDATE / inter-tree bridges)."""
+        return self._get_json(
+            f"/v1/explore/tree34/branch?tree_id={int(tree_id)}&status={status}&limit={int(limit)}"
+        )
+
+    def node_detail(self, node_id: str) -> dict[str, Any]:
+        """Inspect a node's verified title, real SQLite sources/provenance, Tree34 attachments & typed relations."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/explore/node?node_id={quote(str(node_id), safe='')}")
+
+    def audit_report(self) -> dict[str, Any]:
+        """Retrieve the V1.15 patrimony quality audit & per-tree quantitative bilan."""
+        return self._get_json("/v1/explore/audit")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()

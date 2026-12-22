@@ -93,8 +93,8 @@ def test_v113_complete_overview_and_group_domain_drilldown(tmp_path: Path):
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=5) as resp:
             assert resp.status == 200
             html = resp.read().decode("utf-8")
-            assert "/v1/explore/overview" in html
-            assert "/v1/explore/cluster" in html
+            assert "/v1/explore/tree34/root" in html
+            assert "/v1/explore/tree34/branch" in html
             assert "/static/cytoscape.min.js" in html
 
         # 5. Mutations remain strictly blocked and DB unchanged byte-for-byte

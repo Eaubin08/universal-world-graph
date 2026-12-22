@@ -10,15 +10,18 @@ from .canonical_storage import resolve_canonical_db_path
 from .contracts import utc_now
 
 READ_ONLY_HTTP_ENDPOINTS = [
-    {"method": "GET", "path": "/", "purpose": "Unified Knowledge Maps UI powered by local Cytoscape.js (strict read-only)"},
+    {"method": "GET", "path": "/", "purpose": "Unified 2-tab Knowledge Maps UI (Vision globale + Stack Obsidia) powered by local Cytoscape.js"},
     {"method": "GET", "path": "/static/cytoscape.min.js", "purpose": "Local MIT Cytoscape.js graph rendering library (zero external CDN)"},
+    {"method": "GET", "path": "/v1/explore/tree34/root", "purpose": "Tree34 structural root map (34 canonical trees, 8 categories, per-tree bilan & inter-tree bridges)"},
+    {"method": "GET", "path": "/v1/explore/tree34/branch", "purpose": "Tree34 branch drill-down (ESTABLISHED / CANDIDATE / multi-tree bridges)"},
+    {"method": "GET", "path": "/v1/explore/audit", "purpose": "Full V1.15 quality audit (208,346 nodes, recovered titles, duplicates, orphan edges, Tree34 bilan)"},
     {"method": "GET", "path": "/v1/explore/overview", "purpose": "Complete macro overview of 100% of nodes by UWG groups, relations by domains, 34 trees, capabilities, dimensions & frieze"},
     {"method": "GET", "path": "/v1/explore/cluster", "purpose": "Progressive drill-down for any UWG group, scientific domain, or discipline subdomain"},
-    {"method": "GET", "path": "/v1/explore/graph", "purpose": "Progressive neighborhood graph, FTS5 search & French cross-domain link resolver"},
-    {"method": "GET", "path": "/v1/explore/node", "purpose": "Node detail with real SQLite documentary sources/provenances & direct relations"},
+    {"method": "GET", "path": "/v1/explore/graph", "purpose": "Progressive neighborhood graph, FTS5 search (honest NO_RESULTS) & French cross-domain link resolver"},
+    {"method": "GET", "path": "/v1/explore/node", "purpose": "Node detail with real SQLite sources/provenances, Tree34 multi-attachments & typed direct relations"},
     {"method": "GET", "path": "/v1/consumer/contract", "purpose": "Inspect read-only consumer contract & governance flags"},
     {"method": "GET", "path": "/v1/patrimony/metrics", "purpose": "Inspect canonical patrimony counts and categories"},
-    {"method": "POST", "path": "/v1/patrimony/query", "purpose": "FTS5 content query + optional read_only_fast execute=true"},
+    {"method": "POST", "path": "/v1/patrimony/query", "purpose": "FTS5 content query + real read_only_fast operator execution (executed vs proposed)"},
     {"method": "GET", "path": "/v1/frieze/timeline", "purpose": "Chronological frieze query by temporality/domain/years/trace"},
     {"method": "POST", "path": "/v1/frieze/timeline", "purpose": "JSON chronological frieze query & interdependency chain traversal"},
 ]
@@ -36,6 +39,9 @@ READ_ONLY_GET_PATHS = frozenset({
     "/ui",
     "/favicon.ico",
     "/static/cytoscape.min.js",
+    "/v1/explore/tree34/root",
+    "/v1/explore/tree34/branch",
+    "/v1/explore/audit",
     "/v1/explore/overview",
     "/v1/explore/cluster",
     "/v1/explore/graph",

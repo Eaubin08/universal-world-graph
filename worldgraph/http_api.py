@@ -84,6 +84,22 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/explore/tree34/root":
+                    from .tree34_overlay_reader_v115 import get_tree34_root_view_v115
+                    result=get_tree34_root_view_v115(engine.store.db,min_bridge_weight=int(query.get("min_weight",[50])[0]))
+                elif parsed.path=="/v1/explore/tree34/branch":
+                    from .tree34_overlay_reader_v115 import get_tree34_branch_view_v115
+                    tid_raw=query.get("tree_id",[None])[0]
+                    if not tid_raw: raise ValueError("tree_id is required")
+                    result=get_tree34_branch_view_v115(
+                        engine.store.db,
+                        tree_id=int(tid_raw),
+                        status_filter=query.get("status",["ALL"])[0],
+                        limit=int(query.get("limit",[26])[0]),
+                    )
+                elif parsed.path=="/v1/explore/audit":
+                    from .tree34_overlay_reader_v115 import get_audit_summary_v115
+                    result=get_audit_summary_v115()
                 elif parsed.path=="/v1/explore/overview":
                     from .universe_overview_v113 import build_universe_overview_v113
                     result=build_universe_overview_v113(engine.store.db,registry=engine.registry)

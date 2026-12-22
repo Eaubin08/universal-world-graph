@@ -86,7 +86,7 @@ def test_v112_interactive_explorer_french_search_and_cross_domain_links(tmp_path
             assert resp.status == 200
             html = resp.read().decode("utf-8")
             assert "/v1/explore/graph" in html
-            assert "Carte de la Connaissance" in html
+            assert "Vision globale" in html
 
         # 4. Mutations remain strictly blocked with 403 and zero bytes modified
         req = urllib.request.Request(

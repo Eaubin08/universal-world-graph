@@ -340,6 +340,22 @@ def get_node_detail_v114(conn: sqlite3.Connection, node_id: str) -> dict[str, An
     if not nrow:
         return {"status": "NOT_FOUND", "read_only": True, "node": None, "sources": [], "direct_links": []}
     node = _extract_node_view(nrow[0], nrow[1], nrow[2])
+    # Enrich from V1.15 derived overlay if present (recovered title/def + Tree34 multi-attachments)
+    try:
+        from .tree34_overlay_reader_v115 import get_node_overlay_enrichment_v115
+        ov_enr = get_node_overlay_enrichment_v115(node_id)
+        rec = ov_enr.get("recovery")
+        if rec:
+            node["quality_audit"] = rec
+            if rec.get("recovered_title"):
+                node["label"] = rec["recovered_title"]
+            if rec.get("recovered_definition") and (not node["summary"] or node["summary"].startswith("Fiche de type ")):
+                node["summary"] = rec["recovered_definition"]
+        node["tree34_attachments"] = ov_enr.get("tree34_attachments", [])
+        node["tree34_status"] = ov_enr.get("tree34_status", "UNCLASSIFIED")
+    except Exception:
+        node["tree34_attachments"] = []
+        node["tree34_status"] = "UNCLASSIFIED"
     sources = get_node_sources_v114(conn, node_id, limit=10)
 
     out_rows = conn.execute(
@@ -569,22 +585,29 @@ def explore_graph_v112(
             center_id = search_hits[0]["id"]
     search_ms = round((time.perf_counter() - t_search0) * 1000, 2)
 
-    if not center_id:
-        # Default engaging entry point when opening the app fresh
-        default_row = conn.execute(
-            "SELECT id FROM nodes WHERE id = 'v107-phys-quantum-mechanics'"
-        ).fetchone()
-        if default_row:
-            center_id = default_row[0]
-        else:
-            any_row = conn.execute(
-                "SELECT id FROM nodes WHERE kind IN ('historical_event','geopolitical_problem','concept') LIMIT 1"
-            ).fetchone()
-            center_id = any_row[0] if any_row else None
+    # Requirement V1.15: A search with zero matches MUST return NO_RESULTS (never open a default notion!)
+    if query and not center_id:
+        return {
+            "status": "NO_RESULTS",
+            "version": "1.15",
+            "read_only": True,
+            "query": query,
+            "fts5_used": fts_used,
+            "total_ms": search_ms,
+            "center_id": None,
+            "nodes": [],
+            "edges": [],
+            "domains_connected": [],
+            "cross_domain_edges_count": 0,
+            "search_hits": [],
+            "message": f"Aucun résultat trouvé dans le patrimoine canonique pour « {query} ».",
+            "steps": [],
+        }
 
     if not center_id:
         return {
             "status": "EMPTY",
+            "version": "1.15",
             "read_only": True,
             "query": query,
             "center_id": None,
