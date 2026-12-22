@@ -15,8 +15,12 @@ from typing import Any
 # French -> English / canonical keyword expansion so French queries find English & French nodes seamlessly
 FR_EN_SYNONYMS: dict[str, list[str]] = {
     "quantique": ["quantum", "mechanics"],
+    "semi-conducteur": ["semiconductor", "vlsi", "lithography"],
+    "semi-conducteurs": ["semiconductor", "vlsi", "lithography"],
     "semiconducteur": ["semiconductor", "vlsi", "lithography"],
     "semiconducteurs": ["semiconductor", "vlsi", "lithography"],
+    "conducteur": ["semiconductor", "vlsi", "transistor"],
+    "conducteurs": ["semiconductor", "vlsi", "transistor"],
     "puce": ["semiconductor", "transistor", "vlsi"],
     "puces": ["semiconductor", "transistor", "vlsi"],
     "nucleaire": ["nuclear", "fission", "npt"],
@@ -264,9 +268,16 @@ def _humanize_edge_label(predicate: str, payload_raw: str | None) -> str:
 
 
 def _tokenize_search(query: str) -> list[str]:
-    raw_tokens = re.findall(r"[a-zA-Z0-9àâäéèêëïîôöùûüçÀÂÄÉÈÊËÏÎÔÖÙÛÜÇ]+", query.lower())
-    stop = {"de", "du", "des", "la", "le", "les", "un", "une", "et", "ou", "en", "sur", "pour", "par", "avec", "dans", "the", "and", "of", "to", "in", "a"}
+    q_low = query.lower().strip()
+    stop = {"de", "du", "des", "la", "le", "les", "un", "une", "et", "ou", "en", "sur", "pour", "par", "avec", "dans", "the", "and", "of", "to", "in", "a", "semi"}
     expanded: list[str] = []
+    # Match compound French hyphenated expressions first (e.g. "semi-conducteurs")
+    for compound, syns in FR_EN_SYNONYMS.items():
+        if "-" in compound and compound in q_low:
+            for syn in syns:
+                if syn not in expanded:
+                    expanded.append(syn)
+    raw_tokens = re.findall(r"[a-zA-Z0-9àâäéèêëïîôöùûüçÀÂÄÉÈÊËÏÎÔÖÙÛÜÇ]+", q_low)
     for tok in raw_tokens:
         if len(tok) < 2 or tok in stop:
             continue
@@ -336,6 +347,7 @@ def _search_candidates(conn: sqlite3.Connection, query: str, limit: int = 24) ->
             rows.append(r)
             seen_ids.add(r[0])
 
+    token_patterns = [re.compile(rf"\b{re.escape(t)}\b", re.IGNORECASE) for t in tokens]
     scored: list[tuple[float, dict[str, Any]]] = []
     for nid, kind, payload_raw in rows:
         if kind in EXCLUDED_KINDS:
@@ -343,38 +355,41 @@ def _search_candidates(conn: sqlite3.Connection, query: str, limit: int = 24) ->
         view = _extract_node_view(nid, kind, payload_raw)
         if view["synthetic"]:
             continue
-        hay = f"{view['label']} {view['summary']} {view['domain']} {nid}".lower()
-        token_hits = sum(1 for t in tokens if t in hay)
-        if token_hits == 0:
+        lbl_low = view["label"].lower()
+        sum_low = f"{view['summary']} {view['domain']} {nid}".lower()
+        lbl_hits = sum(1 for pat in token_patterns if pat.search(lbl_low))
+        sum_hits = sum(1 for pat in token_patterns if pat.search(sum_low))
+        if lbl_hits == 0 and sum_hits == 0:
             continue
-        # Score: token hits + richness bonus for well-connected frieze/geopolitical/concept/law nodes
+        # Score: strong title match + summary match + richness bonus for curated/linked nodes
         kind_bonus = {
-            "historical_event": 3.5,
-            "geopolitical_problem": 3.5,
+            "historical_event": 4.0,
+            "geopolitical_problem": 4.0,
             "historical_period": 2.5,
             "taxonomy_tree": 2.0,
             "scientific_law": 2.0,
             "explanatory_model": 1.8,
             "concept": 1.4,
             "knowledge": 1.2,
-        }.get(kind, 0.5)
-        v_bonus = 1.5 if nid.startswith(("v105-", "v106-", "v107-")) else 0.0
-        score = token_hits * 3.0 + kind_bonus + v_bonus
+        }.get(kind, 0.4)
+        v_bonus = 2.0 if nid.startswith(("v105-", "v106-", "v107-")) else 0.0
+        score = lbl_hits * 5.0 + sum_hits * 1.5 + kind_bonus + v_bonus
+        view["_score"] = score
         scored.append((score, view))
 
     scored.sort(key=lambda item: (-item[0], item[1]["id"]))
     top = [v for _, v in scored[:limit]]
 
-    # Enrich top candidates with edge degree so we prefer a well-connected focal node
+    # Enrich top candidates with edge degree and add a bounded connectivity bonus (preserving relevance!)
     for v in top[:8]:
         deg = conn.execute(
             "SELECT (SELECT COUNT(*) FROM edges WHERE source=?) + (SELECT COUNT(*) FROM edges WHERE target=?)",
             (v["id"], v["id"]),
         ).fetchone()[0]
         v["degree"] = int(deg)
+        v["_final_score"] = v.get("_score", 0.0) + (2.0 if deg > 0 else -4.0) + min(deg, 10) * 0.2
 
-    # Re-sort top 8 so connected nodes win tie-breaks
-    head = sorted(top[:8], key=lambda v: (-(1 if v.get("degree", 0) > 0 else 0), -min(v.get("degree", 0), 20)))
+    head = sorted(top[:8], key=lambda v: (-v.get("_final_score", 0.0), v["id"]))
     return head + top[8:], fts_used
 
 
