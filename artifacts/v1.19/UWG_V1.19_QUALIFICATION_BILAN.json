@@ -1,0 +1,1126 @@
+{
+  "version": "1.19",
+  "timestamp": "2026-12-22T19:07:15.237176+00:00",
+  "elapsed_seconds": 106.3,
+  "canonical_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\data\\canonical\\worldgraph.sqlite3",
+  "canonical_db_bytes_unchanged": 3490471936,
+  "strict_read_only_canonical_verified": true,
+  "derived_v119_db_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\artifacts\\v1.19\\uwg_v119_semantic_qualification.sqlite3",
+  "governance": {
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "canonical_promotion_status": "PENDING_FOUNDER_APPROVAL",
+    "anti_ouroboros_preserved": true,
+    "brody_modified_from_uwg": false,
+    "ui_changes_in_v119": false
+  },
+  "total_canonical_objects_qualified": 208346,
+  "semantic_nature_distribution": {
+    "COMPLETE_NOTION": 25528,
+    "MEMORY_OR_SOURCE": 33906,
+    "METHOD_OR_OPERATOR": 34,
+    "EXECUTION_TRACE": 25347,
+    "LINGUISTIC_FRAGMENT": 76958,
+    "PROOF_OR_EVIDENCE": 30581,
+    "PROPOSITION": 14889,
+    "LAW_OR_EQUATION": 1024,
+    "TAXONOMY_META": 79
+  },
+  "title_reconstruction_summary": {
+    "NATIVE_COMPLETE": 54397,
+    "FRAGMENT_PRESERVED_UNRECONSTRUCTABLE": 61792,
+    "RECONSTRUCTED_FROM_NATIVE_CONTENT": 5725,
+    "RECONSTRUCTED_FROM_LINKED_SOURCE": 86432
+  },
+  "v119_enriched_subdomains": [
+    {
+      "tax_id": "T11.1.2.1",
+      "parent_id": "T11.1.2",
+      "tree_id": 11,
+      "depth": 3,
+      "name_fr": "Optique géométrique, Réfraction & Spectre lumineux",
+      "definition_fr": "Lois de réfraction (Snell-Descartes), dispersion, spectre électromagnétique et lacunes explicites en diffusion atmosphérique.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 33
+    },
+    {
+      "tax_id": "T11.1.4.1",
+      "parent_id": "T11.1.4",
+      "tree_id": 11,
+      "depth": 3,
+      "name_fr": "Oscillateurs amortis, Facteur de qualité & Décrément logarithmique",
+      "definition_fr": "Modèles différentiels d'oscillateurs harmoniques/amortis, décrément logarithmique, facteur Q et couplage RLC.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 1
+    },
+    {
+      "tax_id": "T11.5.2.1",
+      "parent_id": "T11.5.2",
+      "tree_id": 11,
+      "depth": 3,
+      "name_fr": "Physique de l'atmosphère, Pression & Rayonnement",
+      "definition_fr": "Structure verticale de l'atmosphère, pression atmosphérique, thermodynamique atmosphérique et bilan radiatif.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 266
+    },
+    {
+      "tax_id": "T10.1.1.1",
+      "parent_id": "T10.1.1",
+      "tree_id": 10,
+      "depth": 3,
+      "name_fr": "Alignement Syntaxe → Proposition sémantique → Assertion",
+      "definition_fr": "Chaînes canoniques reliant structures linguistiques apprises, propositions sémantiques sujet-prédicat-objet, assertions et preuves.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 21714
+    },
+    {
+      "tax_id": "T14.1.2.1",
+      "parent_id": "T14.1.2",
+      "tree_id": 14,
+      "depth": 3,
+      "name_fr": "Critères d'indépendance des sources & Contrôle Anti-Ouroboros",
+      "definition_fr": "Évaluations d'indépendance documentaire/citation/données et protocoles Anti-Ouroboros distinguant preuve et écho circulaire.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 4
+    },
+    {
+      "tax_id": "T22.2.1",
+      "parent_id": "T22.2",
+      "tree_id": 22,
+      "depth": 2,
+      "name_fr": "Isomorphismes différentiels & Correspondances de variables",
+      "definition_fr": "Équivalences structurelles entre domaines physiques/mathématiques, correspondances de variables et différences irréductibles.",
+      "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+      "attached_objects_count": 2
+    }
+  ],
+  "reconstructed_title_samples": [
+    {
+      "id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Acquired source representation]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "46bb0963-69fd-536d-a285-9cb47f9f1bf2"
+      ]
+    },
+    {
+      "id": "5e304a20-dd8d-55c5-a171-15c1996b870f",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Lasius]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "0f16c8bf-5eef-577e-83c7-d0045df21782"
+      ]
+    },
+    {
+      "id": "aef63f04-0a14-5865-8702-0031169dc581",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [All Names]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "d225a11f-e4a7-59df-8efe-98a88b6d9ce7"
+      ]
+    },
+    {
+      "id": "9ad3e1ae-2479-5673-bb82-235d88216cc4",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [esearchresult]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "36e62785-ac14-52fb-8f2c-d5431ddc8f58"
+      ]
+    },
+    {
+      "id": "c8f83bb5-0021-5a22-bb61-58f40d9305f1",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [errorlist]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "d6f0d70a-430b-5450-bb60-06180e66cd7b"
+      ]
+    },
+    {
+      "id": "87dd7128-71ad-543a-be27-9a6d4e6e2440",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [phrasesnotfound]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "a4e9bd6c-ee21-5346-9482-760698d6cfc6"
+      ]
+    },
+    {
+      "id": "fdbfe42e-794b-50a9-8e38-2bd9814d05bb",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [ant]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "2952a5bc-3471-5247-89c6-91cd22a1a05b"
+      ]
+    },
+    {
+      "id": "92317c6e-01ea-5cae-879d-35285b91c162",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [header]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "87fb678e-f115-5448-bbbf-9b57625dfd52"
+      ]
+    },
+    {
+      "id": "c7ddd69d-afee-5dc0-ad2f-fb23b34953d7",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [lasius]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "5dc7d0b6-7f3c-5722-a468-acd81149bf4e"
+      ]
+    },
+    {
+      "id": "8cd3bf79-d21c-554a-afe5-bdf3a5b9f1ea",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [niger]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "9b5470d2-492f-5f5b-8ff3-6944e7f5ca4d"
+      ]
+    },
+    {
+      "id": "1a868966-84a8-57b7-a1b4-2ad6721c29b4",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [species]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "8c03be9b-e43e-5aeb-a188-b7c85a0a0395"
+      ]
+    },
+    {
+      "id": "95f02dbc-3928-5d06-a7d5-6cc5e7475439",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [taxonomy]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "310b64db-4300-56cd-a0a1-9c514465edcc"
+      ]
+    },
+    {
+      "id": "4c25ef27-9695-50cf-a48d-845e2f1ec5a9",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Recovered observation (dda47653-15e8-5de6)]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "dda47653-15e8-5de6-8f6a-f926be3ca1f2"
+      ]
+    },
+    {
+      "id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Acquired source representation]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "3c4e1803-0d04-5b2c-a562-dc6ac0eca491"
+      ]
+    },
+    {
+      "id": "635aa2e1-3642-51e1-aab8-e5cb7f619b86",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [PeerJ]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "202844af-e8b8-5336-a93f-939f5d602948"
+      ]
+    },
+    {
+      "id": "82fbef95-42f6-5a30-a9f8-29bf1e01b9ad",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [False]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "5996ffef-6f5c-5967-ac4b-d1bf88338e96"
+      ]
+    },
+    {
+      "id": "98ee7fa8-2d9d-5d96-a1f8-0eca48834153",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [DOI]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "2eacae4d-e3b4-5141-ae02-7510c093e932"
+      ]
+    },
+    {
+      "id": "79ce750e-0466-5d0e-9361-06dc77d52d3f",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Crossref]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "086f8542-e84e-578b-897e-0a0341dba7b2"
+      ]
+    },
+    {
+      "id": "262ddd0c-db88-5425-bf64-2b7a656dffd5",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Temperature-pressure]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "fcf5ca9f-e0cc-598f-a223-e9b3d4fcc9f5"
+      ]
+    },
+    {
+      "id": "cb152d73-0f73-5903-a134-365a3afedfb1",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [2026]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "2b829d1c-ec3d-55d3-8192-631af904f7b9"
+      ]
+    },
+    {
+      "id": "811e046c-2cab-5d93-b90a-85636e86d0a9",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [2021]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "08a9e11a-33d7-5bfd-a40b-f4b1b3780fe6"
+      ]
+    },
+    {
+      "id": "a13e4456-5adb-59ed-8e55-f26b301b7458",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [URL]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "5533056c-92ae-583a-ae68-43954640dfa2"
+      ]
+    },
+    {
+      "id": "3f843e1b-34fe-5d47-907c-e60b7e0ed50a",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [None]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "4ea485cb-8212-5827-b0a5-72882deddc70"
+      ]
+    },
+    {
+      "id": "e623819b-47a4-551d-9651-84882344f675",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [Supplemental Information]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "e1c6a593-85ba-5616-aa62-b2f73588d0cd"
+      ]
+    },
+    {
+      "id": "1de83690-773f-5418-9a73-ab7b03183172",
+      "kind": "evidence",
+      "semantic_nature": "PROOF_OR_EVIDENCE",
+      "original_title": "",
+      "reconstructed_title": "Preuve pour [American Chemical Society]",
+      "title_status": "RECONSTRUCTED_FROM_LINKED_SOURCE",
+      "title_source_node_ids": [
+        "b2e8b19e-9e8d-536b-ad66-4cde4f61f6d8"
+      ]
+    }
+  ],
+  "per_tree_qualification_bilan": [
+    {
+      "tax_id": "T01",
+      "tree_id": 1,
+      "name_fr": "Arbre de l’Humain",
+      "total_attached_objects": 584,
+      "reconstructed_titles": 80,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 331,
+        "COMPLETE_NOTION": 168,
+        "PROPOSITION": 66,
+        "LAW_OR_EQUATION": 7,
+        "EXECUTION_TRACE": 9,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T02",
+      "tree_id": 2,
+      "name_fr": "Arbre de la Conscience",
+      "total_attached_objects": 6,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 3
+      }
+    },
+    {
+      "tax_id": "T03",
+      "tree_id": 3,
+      "name_fr": "Arbre de la Perception",
+      "total_attached_objects": 7241,
+      "reconstructed_titles": 1749,
+      "by_semantic_nature": {
+        "METHOD_OR_OPERATOR": 2,
+        "COMPLETE_NOTION": 2910,
+        "EXECUTION_TRACE": 46,
+        "LINGUISTIC_FRAGMENT": 2054,
+        "PROPOSITION": 1611,
+        "LAW_OR_EQUATION": 615,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T04",
+      "tree_id": 4,
+      "name_fr": "Arbre du Sens",
+      "total_attached_objects": 15962,
+      "reconstructed_titles": 5975,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 9938,
+        "LINGUISTIC_FRAGMENT": 74,
+        "EXECUTION_TRACE": 7,
+        "PROPOSITION": 5940,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T05",
+      "tree_id": 5,
+      "name_fr": "Arbre de l’Identité",
+      "total_attached_objects": 4,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 1
+      }
+    },
+    {
+      "tax_id": "T06",
+      "tree_id": 6,
+      "name_fr": "Arbre de la Compréhension",
+      "total_attached_objects": 165,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 130,
+        "LAW_OR_EQUATION": 23,
+        "LINGUISTIC_FRAGMENT": 9,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T07",
+      "tree_id": 7,
+      "name_fr": "Arbre de l’Organisation",
+      "total_attached_objects": 2166,
+      "reconstructed_titles": 709,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 87,
+        "COMPLETE_NOTION": 691,
+        "LINGUISTIC_FRAGMENT": 663,
+        "LAW_OR_EQUATION": 10,
+        "TAXONOMY_META": 13,
+        "PROPOSITION": 702
+      }
+    },
+    {
+      "tax_id": "T08",
+      "tree_id": 8,
+      "name_fr": "Arbre de la Pensée",
+      "total_attached_objects": 3809,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 3797,
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 9
+      }
+    },
+    {
+      "tax_id": "T09",
+      "tree_id": 9,
+      "name_fr": "Arbre de l’Intelligence",
+      "total_attached_objects": 529,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 1,
+        "COMPLETE_NOTION": 521,
+        "TAXONOMY_META": 7
+      }
+    },
+    {
+      "tax_id": "T10",
+      "tree_id": 10,
+      "name_fr": "Arbre du Langage",
+      "total_attached_objects": 56553,
+      "reconstructed_titles": 38337,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 129,
+        "COMPLETE_NOTION": 1267,
+        "LINGUISTIC_FRAGMENT": 54108,
+        "PROPOSITION": 88,
+        "LAW_OR_EQUATION": 958,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T11",
+      "tree_id": 11,
+      "name_fr": "Arbre de la Science",
+      "total_attached_objects": 50269,
+      "reconstructed_titles": 10614,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 8082,
+        "MEMORY_OR_SOURCE": 1,
+        "METHOD_OR_OPERATOR": 5,
+        "EXECUTION_TRACE": 12964,
+        "LINGUISTIC_FRAGMENT": 18493,
+        "PROPOSITION": 10354,
+        "LAW_OR_EQUATION": 360,
+        "TAXONOMY_META": 10
+      }
+    },
+    {
+      "tax_id": "T12",
+      "tree_id": 12,
+      "name_fr": "Arbre de la Technique",
+      "total_attached_objects": 2099,
+      "reconstructed_titles": 283,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 2,
+        "METHOD_OR_OPERATOR": 33,
+        "LINGUISTIC_FRAGMENT": 1439,
+        "COMPLETE_NOTION": 331,
+        "PROPOSITION": 266,
+        "LAW_OR_EQUATION": 7,
+        "EXECUTION_TRACE": 10,
+        "TAXONOMY_META": 11
+      }
+    },
+    {
+      "tax_id": "T13",
+      "tree_id": 13,
+      "name_fr": "Arbre de l’Art",
+      "total_attached_objects": 5226,
+      "reconstructed_titles": 1497,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 2638,
+        "COMPLETE_NOTION": 1052,
+        "PROPOSITION": 1492,
+        "EXECUTION_TRACE": 26,
+        "LAW_OR_EQUATION": 10,
+        "TAXONOMY_META": 8
+      }
+    },
+    {
+      "tax_id": "T14",
+      "tree_id": 14,
+      "name_fr": "Arbre de la Philosophie",
+      "total_attached_objects": 865,
+      "reconstructed_titles": 19,
+      "by_semantic_nature": {
+        "METHOD_OR_OPERATOR": 2,
+        "COMPLETE_NOTION": 67,
+        "EXECUTION_TRACE": 185,
+        "LINGUISTIC_FRAGMENT": 590,
+        "TAXONOMY_META": 3,
+        "PROPOSITION": 18
+      }
+    },
+    {
+      "tax_id": "T15",
+      "tree_id": 15,
+      "name_fr": "Arbre de la Spiritualité",
+      "total_attached_objects": 6,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 3
+      }
+    },
+    {
+      "tax_id": "T16",
+      "tree_id": 16,
+      "name_fr": "Arbre de la Relation",
+      "total_attached_objects": 4,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 1
+      }
+    },
+    {
+      "tax_id": "T17",
+      "tree_id": 17,
+      "name_fr": "Arbre du Collectif",
+      "total_attached_objects": 50,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 36,
+        "EXECUTION_TRACE": 1,
+        "LINGUISTIC_FRAGMENT": 1,
+        "TAXONOMY_META": 12
+      }
+    },
+    {
+      "tax_id": "T18",
+      "tree_id": 18,
+      "name_fr": "Arbre de la Transmission",
+      "total_attached_objects": 1448,
+      "reconstructed_titles": 15,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 168,
+        "EXECUTION_TRACE": 222,
+        "MEMORY_OR_SOURCE": 958,
+        "LINGUISTIC_FRAGMENT": 97,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T19",
+      "tree_id": 19,
+      "name_fr": "Arbre de la Culture",
+      "total_attached_objects": 220,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 134,
+        "LINGUISTIC_FRAGMENT": 48,
+        "EXECUTION_TRACE": 35
+      }
+    },
+    {
+      "tax_id": "T20",
+      "tree_id": 20,
+      "name_fr": "Arbre de l’Action",
+      "total_attached_objects": 11807,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 11799,
+        "TAXONOMY_META": 4,
+        "LINGUISTIC_FRAGMENT": 2,
+        "COMPLETE_NOTION": 2
+      }
+    },
+    {
+      "tax_id": "T21",
+      "tree_id": 21,
+      "name_fr": "Arbre de la Création",
+      "total_attached_objects": 108,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 3,
+        "COMPLETE_NOTION": 99,
+        "TAXONOMY_META": 3,
+        "LAW_OR_EQUATION": 1,
+        "EXECUTION_TRACE": 2
+      }
+    },
+    {
+      "tax_id": "T22",
+      "tree_id": 22,
+      "name_fr": "Arbre de la Transformation",
+      "total_attached_objects": 8508,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "METHOD_OR_OPERATOR": 1,
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 8502,
+        "LAW_OR_EQUATION": 1,
+        "EXECUTION_TRACE": 1
+      }
+    },
+    {
+      "tax_id": "T23",
+      "tree_id": 23,
+      "name_fr": "Arbre du Temps",
+      "total_attached_objects": 257,
+      "reconstructed_titles": 44,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 109,
+        "COMPLETE_NOTION": 97,
+        "TAXONOMY_META": 3,
+        "PROPOSITION": 42,
+        "EXECUTION_TRACE": 6
+      }
+    },
+    {
+      "tax_id": "T24",
+      "tree_id": 24,
+      "name_fr": "Arbre de la Mémoire",
+      "total_attached_objects": 32460,
+      "reconstructed_titles": 8590,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 32445,
+        "TAXONOMY_META": 3,
+        "COMPLETE_NOTION": 8,
+        "LINGUISTIC_FRAGMENT": 4
+      }
+    },
+    {
+      "tax_id": "T25",
+      "tree_id": 25,
+      "name_fr": "Arbre de l’Histoire",
+      "total_attached_objects": 6343,
+      "reconstructed_titles": 2916,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1308,
+        "EXECUTION_TRACE": 265,
+        "LINGUISTIC_FRAGMENT": 1833,
+        "PROPOSITION": 2910,
+        "LAW_OR_EQUATION": 8,
+        "TAXONOMY_META": 19
+      }
+    },
+    {
+      "tax_id": "T26",
+      "tree_id": 26,
+      "name_fr": "Arbre de la Cohérence",
+      "total_attached_objects": 110,
+      "reconstructed_titles": 1,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 66,
+        "LINGUISTIC_FRAGMENT": 9,
+        "COMPLETE_NOTION": 32,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T27",
+      "tree_id": 27,
+      "name_fr": "Arbre de la Vérité",
+      "total_attached_objects": 31071,
+      "reconstructed_titles": 30579,
+      "by_semantic_nature": {
+        "METHOD_OR_OPERATOR": 4,
+        "EXECUTION_TRACE": 20,
+        "PROOF_OR_EVIDENCE": 30579,
+        "MEMORY_OR_SOURCE": 461,
+        "TAXONOMY_META": 3,
+        "LINGUISTIC_FRAGMENT": 1,
+        "COMPLETE_NOTION": 3
+      }
+    },
+    {
+      "tax_id": "T28",
+      "tree_id": 28,
+      "name_fr": "Arbre de la Valeur",
+      "total_attached_objects": 4,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 1,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T29",
+      "tree_id": 29,
+      "name_fr": "Arbre de la Finalité",
+      "total_attached_objects": 602,
+      "reconstructed_titles": 553,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 577,
+        "EXECUTION_TRACE": 5,
+        "LINGUISTIC_FRAGMENT": 17,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T30",
+      "tree_id": 30,
+      "name_fr": "Arbre Cognitif Global",
+      "total_attached_objects": 10,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "TAXONOMY_META": 5,
+        "COMPLETE_NOTION": 5
+      }
+    },
+    {
+      "tax_id": "T31",
+      "tree_id": 31,
+      "name_fr": "Arbre des Flux",
+      "total_attached_objects": 13773,
+      "reconstructed_titles": 1,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 2,
+        "METHOD_OR_OPERATOR": 6,
+        "COMPLETE_NOTION": 412,
+        "EXECUTION_TRACE": 13350,
+        "TAXONOMY_META": 3
+      }
+    },
+    {
+      "tax_id": "T32",
+      "tree_id": 32,
+      "name_fr": "Arbre des Connexions",
+      "total_attached_objects": 1188,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 2,
+        "METHOD_OR_OPERATOR": 3,
+        "COMPLETE_NOTION": 914,
+        "EXECUTION_TRACE": 255,
+        "LINGUISTIC_FRAGMENT": 10,
+        "TAXONOMY_META": 3,
+        "LAW_OR_EQUATION": 1
+      }
+    },
+    {
+      "tax_id": "T33",
+      "tree_id": 33,
+      "name_fr": "Arbre de l’Optimisation",
+      "total_attached_objects": 20,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 14,
+        "TAXONOMY_META": 5,
+        "LINGUISTIC_FRAGMENT": 1
+      }
+    },
+    {
+      "tax_id": "T34",
+      "tree_id": 34,
+      "name_fr": "Arbre de la Stabilité",
+      "total_attached_objects": 47,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 17,
+        "COMPLETE_NOTION": 27,
+        "TAXONOMY_META": 3
+      }
+    }
+  ],
+  "per_family_qualification_bilan": [
+    {
+      "family_kind": "linguistic_frame",
+      "total": 37297,
+      "reconstructed_titles": 37297,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 37297
+      }
+    },
+    {
+      "family_kind": "evidence",
+      "total": 29541,
+      "reconstructed_titles": 29541,
+      "by_semantic_nature": {
+        "PROOF_OR_EVIDENCE": 29541
+      }
+    },
+    {
+      "family_kind": "memory_payload_reference_v027",
+      "total": 25817,
+      "reconstructed_titles": 8590,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 25817
+      }
+    },
+    {
+      "family_kind": "LearnedLinguisticStructure",
+      "total": 15774,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 15774
+      }
+    },
+    {
+      "family_kind": "entity",
+      "total": 15095,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 13685,
+        "COMPLETE_NOTION": 1410
+      }
+    },
+    {
+      "family_kind": "concept",
+      "total": 11653,
+      "reconstructed_titles": 46,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 6848,
+        "LINGUISTIC_FRAGMENT": 4805
+      }
+    },
+    {
+      "family_kind": "exploration_path",
+      "total": 10655,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 10655
+      }
+    },
+    {
+      "family_kind": "exploration_step",
+      "total": 9675,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 9675
+      }
+    },
+    {
+      "family_kind": "assertion",
+      "total": 8949,
+      "reconstructed_titles": 8092,
+      "by_semantic_nature": {
+        "PROPOSITION": 8949
+      }
+    },
+    {
+      "family_kind": "memory_payload_canonical_v027",
+      "total": 6015,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 6015
+      }
+    },
+    {
+      "family_kind": "semantic_proposition",
+      "total": 5940,
+      "reconstructed_titles": 5926,
+      "by_semantic_nature": {
+        "PROPOSITION": 5940
+      }
+    },
+    {
+      "family_kind": "semantic_knowledge_candidate",
+      "total": 3275,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 3275
+      }
+    },
+    {
+      "family_kind": "dynamic_path_candidate",
+      "total": 2218,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 2218
+      }
+    },
+    {
+      "family_kind": "cognitive_method_step_execution",
+      "total": 2124,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 2124
+      }
+    },
+    {
+      "family_kind": "knowledge",
+      "total": 2022,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1466,
+        "LINGUISTIC_FRAGMENT": 556
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v068",
+      "total": 2000,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 2000
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v067",
+      "total": 1500,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1500
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v069",
+      "total": 1500,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1500
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v070",
+      "total": 1500,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1500
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v071",
+      "total": 1500,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 1500
+      }
+    },
+    {
+      "family_kind": "independence_assessment",
+      "total": 1038,
+      "reconstructed_titles": 1038,
+      "by_semantic_nature": {
+        "PROOF_OR_EVIDENCE": 1038
+      }
+    },
+    {
+      "family_kind": "mathematical_expression",
+      "total": 951,
+      "reconstructed_titles": 948,
+      "by_semantic_nature": {
+        "LAW_OR_EQUATION": 951
+      }
+    },
+    {
+      "family_kind": "observation",
+      "total": 857,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 857
+      }
+    },
+    {
+      "family_kind": "origin",
+      "total": 708,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 708
+      }
+    },
+    {
+      "family_kind": "method",
+      "total": 670,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "METHOD_OR_OPERATOR": 33,
+        "LINGUISTIC_FRAGMENT": 637
+      }
+    },
+    {
+      "family_kind": "knowledge_gap",
+      "total": 554,
+      "reconstructed_titles": 549,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 554
+      }
+    },
+    {
+      "family_kind": "enriched_knowledge_v075",
+      "total": 500,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 500
+      }
+    },
+    {
+      "family_kind": "path",
+      "total": 477,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "EXECUTION_TRACE": 477
+      }
+    },
+    {
+      "family_kind": "SymbolRecord",
+      "total": 465,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "LINGUISTIC_FRAGMENT": 465
+      }
+    },
+    {
+      "family_kind": "provenance",
+      "total": 461,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "MEMORY_OR_SOURCE": 461
+      }
+    },
+    {
+      "family_kind": "SymbolInterpretation",
+      "total": 444,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 444
+      }
+    },
+    {
+      "family_kind": "differential_activated_v072",
+      "total": 400,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 400
+      }
+    },
+    {
+      "family_kind": "method_trajectory",
+      "total": 392,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 392
+      }
+    },
+    {
+      "family_kind": "cognitive_method_experience",
+      "total": 385,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 385
+      }
+    },
+    {
+      "family_kind": "method_composition_execution",
+      "total": 385,
+      "reconstructed_titles": 0,
+      "by_semantic_nature": {
+        "COMPLETE_NOTION": 385
+      }
+    }
+  ],
+  "derived_v119_db_size_mb": 94.57
+}

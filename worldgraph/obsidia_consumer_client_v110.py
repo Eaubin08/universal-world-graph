@@ -184,6 +184,21 @@ class ObsidiaReadOnlyConsumerClient:
         """Run the 4 Brody benchmark research cases live against canonical UWG."""
         return self._get_json("/v1/brody/v118/cases")
 
+    def v119_qualification_bilan(self) -> dict[str, Any]:
+        """Retrieve the V1.19 native-content semantic qualification bilan per Tree34 tree and family."""
+        return self._get_json("/v1/semantic/v119/bilan")
+
+    def v119_semantic_search(self, question: str, *, limit_qualified: int = 8, limit_rejected: int = 10) -> dict[str, Any]:
+        """Execute V1.19 8-stage semantic relevance search with 4-state epistemic lifecycle (zero Brody simulation)."""
+        from urllib.parse import quote
+        return self._get_json(
+            f"/v1/semantic/v119/search?q={quote(question, safe='')}&limit_qualified={int(limit_qualified)}&limit_rejected={int(limit_rejected)}"
+        )
+
+    def v119_verification_battery(self) -> dict[str, Any]:
+        """Run the V1.19 12-query generalization & adversarial verification battery."""
+        return self._get_json("/v1/semantic/v119/battery")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()

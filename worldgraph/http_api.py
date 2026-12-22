@@ -136,6 +136,26 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     from .tree34_taxonomy_v118 import ObsidiaSemanticTaxonomyReader
                     from .brody_knowledge_interface_v118 import run_brody_research_cases_v118
                     result=run_brody_research_cases_v118(engine.store.db,ObsidiaSemanticTaxonomyReader())
+                elif parsed.path=="/v1/semantic/v119/bilan":
+                    from .semantic_qualification_v119 import DEFAULT_V119_DB_PATH
+                    import sqlite3 as _sq
+                    _c=_sq.connect(f"file:{DEFAULT_V119_DB_PATH.resolve().as_posix()}?mode=ro",uri=True)
+                    try:
+                        _r=_c.execute("SELECT value FROM v119_meta WHERE key='summary_json'").fetchone()
+                        result=json.loads(_r[0]) if _r else {"status":"NOT_BUILT"}
+                    finally:
+                        _c.close()
+                elif parsed.path=="/v1/semantic/v119/search":
+                    from .semantic_relevance_v119 import search_semantic_relevance_v119
+                    result=search_semantic_relevance_v119(
+                        engine.store.db,
+                        query.get("q",[""])[0],
+                        limit_qualified=int(query.get("limit_qualified",[8])[0]),
+                        limit_rejected=int(query.get("limit_rejected",[10])[0]),
+                    )
+                elif parsed.path=="/v1/semantic/v119/battery":
+                    from .semantic_relevance_v119 import run_v119_generalization_battery
+                    result=run_v119_generalization_battery(engine.store.db)
                 elif parsed.path=="/v1/backbone/v117/bilan":
                     from .tree34_anti_ouroboros_v117 import ObsidiaTree34V117Reader
                     result=ObsidiaTree34V117Reader().get_bilan()
