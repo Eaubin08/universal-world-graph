@@ -84,6 +84,27 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(query.get("limit",[50])[0]),
                         conn=engine.store.db,
                     )
+                elif parsed.path=="/v1/backbone/tree34/bilan":
+                    from .tree34_backbone_v116 import ObsidiaTree34BackboneReader
+                    result=ObsidiaTree34BackboneReader().get_summary()
+                elif parsed.path=="/v1/backbone/tree34/paths":
+                    from .tree34_backbone_v116 import ObsidiaTree34BackboneReader
+                    st=query.get("source_tree",[None])[0]
+                    tt=query.get("target_tree",[None])[0]
+                    result={
+                        "status":"OK",
+                        "read_only":True,
+                        "paths":ObsidiaTree34BackboneReader().get_inter_tree_paths(
+                            int(st) if st is not None else None,
+                            int(tt) if tt is not None else None,
+                            limit=int(query.get("limit",[30])[0]),
+                        ),
+                    }
+                elif parsed.path=="/v1/backbone/tree34/trace":
+                    from .tree34_backbone_v116 import ObsidiaTree34BackboneReader
+                    nid=query.get("node_id",[""])[0]
+                    if not nid: raise ValueError("node_id is required")
+                    result=ObsidiaTree34BackboneReader().trace_node_backbone(nid)
                 elif parsed.path=="/v1/explore/tree34/root":
                     from .tree34_overlay_reader_v115 import get_tree34_root_view_v115
                     result=get_tree34_root_view_v115(engine.store.db,min_bridge_weight=int(query.get("min_weight",[50])[0]))

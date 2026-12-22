@@ -98,6 +98,30 @@ class ObsidiaReadOnlyConsumerClient:
         """Retrieve the V1.15 patrimony quality audit & per-tree quantitative bilan."""
         return self._get_json("/v1/explore/audit")
 
+    def backbone_bilan(self) -> dict[str, Any]:
+        """Retrieve the V1.16 Tree34 structural backbone bilan (34 trees, branches, families, verification tiers)."""
+        return self._get_json("/v1/backbone/tree34/bilan")
+
+    def backbone_inter_tree_paths(
+        self,
+        source_tree: int | None = None,
+        target_tree: int | None = None,
+        *,
+        limit: int = 30,
+    ) -> dict[str, Any]:
+        """Retrieve verified inter-tree semantic paths exploitable by Obsidia components."""
+        params = [f"limit={int(limit)}"]
+        if source_tree is not None:
+            params.append(f"source_tree={int(source_tree)}")
+        if target_tree is not None:
+            params.append(f"target_tree={int(target_tree)}")
+        return self._get_json("/v1/backbone/tree34/paths?" + "&".join(params))
+
+    def backbone_trace_node(self, node_id: str) -> dict[str, Any]:
+        """Trace a node's Tree34 branch(es), multi-evidence verification tier & provenance."""
+        from urllib.parse import quote
+        return self._get_json(f"/v1/backbone/tree34/trace?node_id={quote(str(node_id), safe='')}")
+
     def verify_ready(self) -> dict[str, Any]:
         """Verify that UWG is serving in active GO_READONLY_CONSUMER mode with writes frozen."""
         c = self.contract()
