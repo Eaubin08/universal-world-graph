@@ -1543,11 +1543,17 @@
     const bidir = (data.native_34_anchor && data.native_34_anchor.bidirectional_index) || {};
     const orgToTrees = bidir.organ_to_trees || {};
 
+    const br27Turns = (data.bridge_v127 && data.bridge_v127.brody_used_in_reasoning_attested_turns) || 0;
     orgEl.innerHTML = (data.organs || []).map(o => {
       const act = stackState.organ === o.organ_id;
-      const dotCol = o.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171";
+      const isBrodyAtt = o.organ_id === "BRODY_MEGA11" && br27Turns > 0;
+      const dotCol = (o.integration_level === "USED_IN_REASONING" || isBrodyAtt)
+        ? "#a78bfa"
+        : (o.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171");
       const touchedTrees = (orgToTrees[o.organ_id] || []).length;
-      const badgeTxt = o.active ? (touchedTrees + " arb.") : "0 · att.";
+      const badgeTxt = isBrodyAtt
+        ? (br27Turns + " tours")
+        : (o.active ? (touchedTrees + " arb.") : "0 · att.");
       return '<div class="tree-row ' + (act ? "active" : "") + '" data-stack-organ="' + esc(o.organ_id) + '" title="' + esc(o.role_fr) + '">' +
         '<span class="tree-color-dot" style="background:' + dotCol + '"></span>' +
         '<span class="tree-label">' + esc(o.organ_id) + '</span>' +
@@ -1838,7 +1844,11 @@
           '<h3>⚙ ' + esc(org.label_fr) + '</h3>' +
           '<p class="muted">' + esc(org.role_fr) + '</p>' +
           '<div class="muted" style="font-size:0.78rem;">Éléments visibles dans ce filtre : <b>' + items.length + '</b> · Arbres natifs touchés : <b>' + linkedTrees.length + '/34</b></div>' +
-          (org.organ_id === "BRODY_MEGA11" ? '<div class="link-row stack-not-acquired-card" style="margin-top:8px;"><b>Statut honnête Brody</b><div class="muted">USED_IN_REASONING = 0. Contrat V1.24 validé en schéma, attestation MEGA11 en attente.</div></div>' : '') +
+          (org.organ_id === "BRODY_MEGA11"
+            ? ((data.bridge_v127 && data.bridge_v127.brody_used_in_reasoning_attested_turns > 0)
+                ? '<div class="link-row" style="margin-top:8px;border-color:rgba(167,139,250,0.45);"><b>Statut attesté Brody MEGA11 (V1.27)</b><div class="muted">USED_IN_REASONING = ' + data.bridge_v127.brody_used_in_reasoning_attested_turns + ' tour(s) natif(s) attesté(s) sur <code>' + esc((data.bridge_v127.runtime_discovery && data.bridge_v127.runtime_discovery.brody_mega11 && data.bridge_v127.runtime_discovery.brody_mega11.workspace_name) || "BRODY_X138") + '</code> (lecture seule, KX108_ONLY).</div></div>'
+                : '<div class="link-row stack-not-acquired-card" style="margin-top:8px;"><b>Statut honnête Brody</b><div class="muted">USED_IN_REASONING = 0. Contrat V1.24 validé en schéma, attestation MEGA11 en attente.</div></div>')
+            : '') +
           '</div>' +
           '<div class="inspector-card">' +
           '<h4>Arbres natifs reliés à cet organe (' + linkedTrees.length + '/34)</h4>' +
@@ -1953,7 +1963,16 @@
     }
 
     // 3. Selected a Stack knowledge item / gap / excluded object (Bidirectional Connaissance -> Arbre -> Organe)
-    const selItem = items.find(x => x.id === stackState.selected_id) || items[0];
+    // Also allow inspecting any attested V1.27 Brody MEGA11 turn even when dropdown is filtered to ADAPTER_AVAILABLE!
+    let selItem = items.find(x => x.id === stackState.selected_id);
+    if (!selItem && stackState.selected_id && String(stackState.selected_id).startsWith("brody_mega11_turn::")) {
+      const cid = String(stackState.selected_id).slice("brody_mega11_turn::".length);
+      const foundTurn = ((data.bridge_v127 && data.bridge_v127.live_turns) || []).find(t => t.case_id === cid);
+      if (foundTurn) {
+        selItem = { id: stackState.selected_id, title: foundTurn.question, integration_level: "USED_IN_REASONING", v127_turn_evidence: foundTurn };
+      }
+    }
+    if (!selItem) selItem = items[0];
     if (!selItem) {
       const isBrodyZero = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11";
       box.innerHTML =
@@ -1968,6 +1987,44 @@
       document.getElementById("btnStackResetToP1").addEventListener("click", () => {
         navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null });
       });
+      return;
+    }
+
+    // 3b. Dedicated rich inspector when an attested V1.27 Brody MEGA11 turn item is selected
+    if (selItem.v127_turn_evidence) {
+      const tv = selItem.v127_turn_evidence;
+      const pt = tv.path_traversed || {};
+      const orgs = tv.organ_4stage_receipts || {};
+      const offS = tv.without_uwg || {};
+      const onS = tv.with_uwg || {};
+      const organRows = Object.keys(orgs).map(ok => {
+        const r = orgs[ok] || {};
+        const b = (v, lbl) => '<span class="tag ' + (v ? "t-est" : "t-cand") + '" style="font-size:0.65rem;">' + (v ? "✓ " : "○ ") + lbl + '</span>';
+        return '<div class="link-row" style="cursor:default;margin-bottom:5px;">' +
+          '<div class="link-target"><b>⚙ ' + esc(ok) + '</b><span class="meta-pill">' + esc(r.status || "") + '</span></div>' +
+          '<div class="pill-wrap" style="margin-top:4px;">' + b(r.stage_1_reception, "Récep.") + b(r.stage_2_selection, "Sélec.") + b(r.stage_3_utilization, "Util.") + b(r.stage_4_observable_consequence, "Effet") + '</div>' +
+          (r.detail_fr ? '<div class="muted" style="font-size:0.7rem;margin-top:3px;">' + esc(r.detail_fr) + '</div>' : '') +
+        '</div>';
+      }).join("");
+      box.innerHTML =
+        '<div class="inspector-card" style="border-color:rgba(167,139,250,0.45);">' +
+          '<div class="pill-row"><span class="tag t-mem">USED_IN_REASONING ATTESTÉ · BRODY MEGA11</span><span class="meta-pill">' + esc(tv.case_id) + '</span></div>' +
+          '<h3>' + esc(tv.question || selItem.title) + '</h3>' +
+          '<div class="pill-wrap" style="margin:6px 0;">' +
+            '<span class="tag t-cand">SANS UWG : ' + esc(offS.status || "?") + '</span>' +
+            '<span class="tag t-est">AVEC UWG : ' + esc(onS.status || "?") + '</span>' +
+            '<span class="tag t-proof">Réciproques : ' + (onS.reciprocal_candidate_count || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.75rem;margin-top:6px;"><b>Effet observable dans Brody :</b> ' + esc((orgs.BRODY_MEGA11 && orgs.BRODY_MEGA11.observable_effects || []).join(" · ")) + '</div>' +
+          '<div class="math-panel" style="margin-top:6px;font-size:0.74rem;">' + esc((onS.answer_text || "").slice(0, 320)) + '</div>' +
+        '</div>' +
+        '<div class="inspector-card"><h4>Chemin réellement emprunté &amp; qualification</h4>' +
+          '<div class="muted" style="font-size:0.74rem;">Intention : <code>' + esc(pt.intention || "—") + '</code> · Arbres Brody : <code>' + esc((pt.brody_dominant_trees || []).join(", ") || "—") + '</code></div>' +
+          '<div class="muted" style="font-size:0.74rem;margin-top:4px;">Relations retenues (Preuves + Structurelles) : <b>' + (pt.retained_relations_count || 0) + '</b> · Rejetées/déclassées (Doc. + Prox.) : <b>' + (pt.rejected_or_downgraded_count || 0) + '</b></div>' +
+          ((pt.controlled_paths || []).map(cp => '<div class="link-row" style="cursor:default;margin-top:5px;"><b>⇄ ' + esc(cp.path_title_fr) + '</b><div class="muted" style="font-size:0.7rem;">Arbres : ' + esc((cp.trees_crossed || []).join(" → ")) + '</div></div>').join("")) +
+          ((pt.rejected_or_downgraded_sample || []).slice(0, 3).map(rj => '<div class="muted" style="font-size:0.69rem;margin-top:3px;color:#fbbf24;">✕ Rejeté/déclassé (' + esc(rj.epistemic_stratum || "") + ') : ' + esc(rj.reason_fr || rj.decision || "") + '</div>').join("")) +
+        '</div>' +
+        '<div class="inspector-card"><h4>Reçus dynamiques 4 étapes par organe</h4>' + organRows + '</div>';
       return;
     }
 
@@ -2091,13 +2148,16 @@
     const iso26 = sp26.isolated_nodes_evolution || {};
     const totRels = rp26.combined_typed_relations_total || sp.typed_relations_total || 0;
     const totPaths = rp26.combined_exploitable_paths || sp.controlled_multihop_paths || 0;
+    const br27 = data.bridge_v127 || {};
+    const strata27 = (br27.epistemic_strata_audit && br27.epistemic_strata_audit.strata_counts) || {};
+    const brodyUsedCnt = c.used_in_reasoning || 0;
     document.getElementById("stackCountsBar").innerHTML =
       '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json connectés aux adaptateurs P1">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacune</span>' +
       '<span class="tag t-est">Adaptateur P1 : ' + (c.adapter_available || 0) + '</span>' +
-      (totRels ? '<span class="tag t-law" title="Relations typées cumulées V1.25+V1.26 (12 familles + 7 angles)">Relations : ' + fmtNum(totRels) + '</span>' : '') +
+      (totRels ? '<span class="tag t-law" title="225 412 relations qualifiées à la consommation en 4 strates (Preuves indépendantes: ' + fmtNum(strata27.INDEPENDENT_PROOF || 0) + ', Structurelles: ' + fmtNum(strata27.STRUCTURAL_RELATION || 0) + ', Proximités: ' + fmtNum(strata27.SEMANTIC_PROXIMITY || 0) + ', Documentaires: ' + fmtNum(strata27.DOCUMENTARY_REFERENCE || 0) + ') — pas 225 412 lois acquises">Strates : ' + fmtNum((strata27.INDEPENDENT_PROOF || 0) + (strata27.STRUCTURAL_RELATION || 0)) + ' struct./preuves</span>' : '') +
       (totPaths ? '<span class="tag t-proof" title="Chemins contrôlés ordres 1, 2 et 3 (Anti-Ouroboros)">Chemins : ' + totPaths + '</span>' : '') +
       (iso26.cumulative_reduction_pct ? '<span class="tag t-conf" title="Réduction cumulée des objets isolés (' + fmtNum(iso26.isolated_remaining_after_v126) + ' restants)">Isolés : -' + iso26.cumulative_reduction_pct + '%</span>' : '') +
-      '<span class="tag t-mem">Raisonnement Brody : ' + (c.used_in_reasoning || 0) + '</span>' +
+      '<span class="tag t-mem" title="Promu UNIQUEMENT sur tour natif attesté Brody MEGA11 (zéro promotion P1 seule)">Raisonnement Brody : ' + brodyUsedCnt + '</span>' +
       '<span class="tag t-gap">Non intégrés : ' + (c.not_integrated || 0) + '</span>';
 
     renderStackPathBar();
@@ -2124,7 +2184,9 @@
         '<div class="honest-bar"><b>Distinction réelle :</b> ' +
         'Adaptateurs P1 (<code>CAP-ORCH-01</code>, <code>CAP-CTX-01</code>/B6, <code>CAP-COMP-01</code>) : ' +
         '<span class="tag ' + (ab.real_consumer_utilization_proven ? "t-est" : "t-cand") + '">' + (ab.real_consumer_utilization_proven ? "Influence causale PROUVÉE en direct" : "P1 non monté") + '</span> · ' +
-        'Raisonnement Brody (<code>MEGA11</code>) : <span class="tag t-mem">Non raccordé (USED_IN_REASONING = 0)</span></div>' +
+        'Raisonnement Brody (<code>MEGA11</code>) : <span class="tag t-mem">' +
+        (brodyUsedCnt > 0 ? ('Attesté sur ' + brodyUsedCnt + ' tour(s) natif(s) BRODY_X138') : 'Non raccordé (USED_IN_REASONING = 0)') +
+        '</span></div>' +
 
         '<div class="sim-flow">' +
           '<div class="sim-stage done"><div class="sim-num">Étape 1 · Intention</div><div class="sim-head">' + esc(intent.intention || "GENERAL_INQUIRY") + '</div><div class="sim-body">' + esc(intent.description_fr || "") + '</div></div>' +
@@ -2155,6 +2217,45 @@
         ((v19.missing_gaps || []).map(g => '<div class="link-row stack-not-acquired-card" data-st-local-item="gap::' + esc(g.concept_id) + '"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">NON INTÉGRÉ · LACUNE</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '') +
         locks.map(l => '<div class="muted" style="font-size:0.77rem;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div>' +
         '</div>';
+    }
+
+    // V1.27 Real Brody MEGA11 Cognitive Bridge Panel (Path traversed, organs solicited, retained vs rejected, real A/B effect)
+    const liveTurns27 = (br27.live_turns || []);
+    if (liveTurns27.length || strata27.STRUCTURAL_RELATION) {
+      const bmInfo = (br27.runtime_discovery && br27.runtime_discovery.brody_mega11) || {};
+      const sum27 = br27.live_campaign_summary || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(167,139,250,0.4);">' +
+          '<div class="chain-kicker">Pont cognitif natif V1.27 · Brody MEGA11 (' + esc(bmInfo.workspace_name || "BRODY_X138") + ' @ ' + esc(bmInfo.git_head || "—") + ' · ' + (sum27.passed_cases || 0) + '/' + (sum27.total_cases || liveTurns27.length) + ' PASS)</div>' +
+          liveTurns27.map(t => {
+            const offSt = (t.without_uwg && t.without_uwg.status) || "?";
+            const onSt = (t.with_uwg && t.with_uwg.status) || "?";
+            const gmsSt = (t.organ_4stage_receipts && t.organ_4stage_receipts.GMS_21D && t.organ_4stage_receipts.GMS_21D.status) || "";
+            const pt = t.path_traversed || {};
+            const isUsed = t.used_in_reasoning_attested === true;
+            const itemAttr = isUsed ? (' data-st-local-item="brody_mega11_turn::' + esc(t.case_id) + '"') : '';
+            return '<div class="link-row" style="margin-bottom:5px;' + (isUsed ? 'border-color:rgba(167,139,250,0.4);' : 'cursor:default;') + '"' + itemAttr + '>' +
+              '<div class="link-target"><span><b>' + esc(t.case_id) + '</b></span>' +
+                '<span class="tag ' + (isUsed ? "t-mem" : "t-cand") + '">' + esc(offSt + " → " + onSt) + (isUsed ? " · USED" : " · HONEST") + '</span></div>' +
+              '<div class="muted" style="font-size:0.71rem;">Chemin : ' + esc(pt.intention || "—") + ' · Retenues : <b>' + (pt.retained_relations_count || 0) + '</b> / Rejetées : <b>' + (pt.rejected_or_downgraded_count || 0) + '</b> · Récip. : ' + ((t.with_uwg && t.with_uwg.reciprocal_candidate_count) || 0) + ' · GMS : <code>' + esc(gmsSt) + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Qualification V1.27 en 4 strates (' + fmtNum((br27.epistemic_strata_audit && br27.epistemic_strata_audit.total_exploitable_relations_audited) || 0) + ' relations ≠ lois acquises)</div>' +
+          '<div class="pill-wrap" style="margin-bottom:8px;">' +
+            '<span class="tag t-est">Preuves indép. : ' + fmtNum(strata27.INDEPENDENT_PROOF || 0) + '</span>' +
+            '<span class="tag t-law">Structurelles : ' + fmtNum(strata27.STRUCTURAL_RELATION || 0) + '</span>' +
+            '<span class="tag t-cand">Proximités (non causales) : ' + fmtNum(strata27.SEMANTIC_PROXIMITY || 0) + '</span>' +
+            '<span class="tag t-know">Réf. doc. / traces : ' + fmtNum(strata27.DOCUMENTARY_REFERENCE || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.72rem;margin-bottom:6px;">' + esc((br27.epistemic_strata_audit && br27.epistemic_strata_audit.doctrine_note_fr) || "") + '</div>' +
+          (sum27.organ_4stage_summary ? Object.keys(sum27.organ_4stage_summary).map(ok => {
+            const os = sum27.organ_4stage_summary[ok];
+            return '<div class="muted" style="font-size:0.71rem;margin-bottom:3px;">⚙ <b>' + esc(ok) + '</b> : Récep ' + os.stage_1_reception_count + '/' + os.turns_executed + ' · Sélec ' + os.stage_2_selection_count + ' · Util ' + os.stage_3_utilization_count + ' · Effet ' + os.stage_4_observable_consequence_count + '</div>';
+          }).join("") : '') +
+        '</div>' +
+      '</div>';
     }
 
     // Autonomous filtered Stack Cards Grid
@@ -2193,10 +2294,11 @@
       '<div class="cards-grid">' +
       (fItems.length ? fItems.map(it => {
         const isNo = it.integration_level === "NOT_INTEGRATED";
+        const isBrody = it.integration_level === "USED_IN_REASONING";
         const isSel = stackState.selected_id === it.id;
         return '<div class="gcard ' + (isSel ? "selected " : "") + (isNo ? "stack-not-acquired-card" : "") + '" data-st-local-item="' + esc(it.id) + '">' +
           '<div class="gcard-head"><span class="gcard-title">' + esc(it.title) + '</span>' +
-          '<span class="gcard-count" style="background:' + (isNo ? "#f87171" : "#34d399") + ';">' + (isNo ? "Non acquis" : "P1") + '</span></div>' +
+          '<span class="gcard-count" style="background:' + (isBrody ? "#a78bfa" : (isNo ? "#f87171" : "#34d399")) + ';">' + (isBrody ? "Brody" : (isNo ? "Non acquis" : "P1")) + '</span></div>' +
           '<div class="gcard-desc">' + esc(it.summary || it.status_note_fr) + '</div>' +
           '<div class="gcard-foot">' + stackIntegrationTag(it.integration_level, it.integration_label_fr) + '<span class="meta-pill">' + esc(it.tax_id) + '</span></div>' +
           '</div>';

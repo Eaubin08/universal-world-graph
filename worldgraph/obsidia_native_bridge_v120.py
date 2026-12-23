@@ -976,7 +976,7 @@ def project_uwg_to_obsidia_contracts_v120(
             }
         )
 
-    return {
+    projected = {
         "cap_ctx_01_states": ctx_states,
         "cap_comp_01_items": comp_items,
         "brody_persisted_relations_payload": brody_relations[:16],
@@ -988,6 +988,9 @@ def project_uwg_to_obsidia_contracts_v120(
             "decision_authority": "KX108_ONLY",
         },
     }
+    from .brody_mega11_bridge_v127 import enrich_obsidia_contracts_with_v127_spreading
+
+    return enrich_obsidia_contracts_with_v127_spreading(projected, v119_result, canonical_conn)
 
 
 def diagnose_lock_v120(
@@ -1821,6 +1824,7 @@ def build_obsidia_stack_scope_v122_2(
     tf = (tax_filter or "").strip()
 
     from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
+    from .brody_mega11_bridge_v127 import get_bridge_status_v127
     from .massive_spreading_contracts_v126 import (
         get_spreading_v126_summary,
         query_v126_higher_order_paths,
@@ -1836,11 +1840,73 @@ def build_obsidia_stack_scope_v122_2(
     tree_meta_by_tid = {t["tax_id"]: t for t in anchor_v124.get("trees", [])}
     spread_sum = get_spreading_summary_v125()
     spread_v126 = get_spreading_v126_summary()
+    bridge_v127 = get_bridge_status_v127(conn)
     selected_tree_num = int(tf.split(".")[0][1:]) if (tf.startswith("T") and tf.split(".")[0][1:].isdigit()) else None
     spread_rels = query_typed_relations_v125(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=16)
     spread_paths = query_controlled_paths_v125(tree_id=selected_tree_num, limit=6)
     ho_paths_v126 = query_v126_higher_order_paths(tree_id=selected_tree_num, limit=6)
     v126_rels_sample = query_v126_relations(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=8)
+
+    # V1.27 STRICT USED_IN_REASONING PROMOTION:
+    # Only promote items/turns attested on a REAL native Brody MEGA11 A/B turn (NEVER on P1-only or simulated runs).
+    attested_brody_turns = [t for t in (bridge_v127.get("live_turns") or []) if t.get("used_in_reasoning_attested") is True]
+    attested_brody_count = len(attested_brody_turns)
+    organs_out = [dict(o) for o in base["organs"]]
+    if attested_brody_count > 0:
+        for o in organs_out:
+            if o.get("organ_id") == "BRODY_MEGA11":
+                o["integration_level"] = "USED_IN_REASONING"
+                o["integration_label_fr"] = f"Raccordé nativement ({attested_brody_count} tours attestés)"
+        # Surface each attested real Brody MEGA11 turn as a first-class USED_IN_REASONING Stack item
+        existing_ids = {it["id"] for it in items}
+        for t in attested_brody_turns:
+            cid = t["case_id"]
+            item_id = f"brody_mega11_turn::{cid}"
+            if item_id in existing_ids:
+                continue
+            pt = t.get("path_traversed") or {}
+            discs = pt.get("uwg_matched_disciplines") or []
+            ptax = discs[0]["tax_id"] if discs else "T11"
+            ptax_name = discs[0]["name_fr"] if discs else "Arbre de la Science"
+            org_rcpts = t.get("organ_4stage_receipts") or {}
+            active_orgs = ["BRODY_MEGA11", "UWG_V119_QUALIFIER", "CAP-CTX-01", "CAP-COMP-01"]
+            if (org_rcpts.get("GMS_21D") or {}).get("live_executed"):
+                active_orgs.append("GMS_21D")
+            if (org_rcpts.get("B7_TRANSLATOR") or {}).get("stage_2_selection"):
+                active_orgs.append("B7_TRANSLATOR")
+            if (org_rcpts.get("NATIVE_MEMORY_CAP_MEM_01") or {}).get("stage_2_selection"):
+                active_orgs.append("CAP-MEM-01")
+            off_st = (t.get("without_uwg") or {}).get("status", "")
+            on_st = (t.get("with_uwg") or {}).get("status", "")
+            items.insert(
+                0,
+                {
+                    "id": item_id,
+                    "kind": "brody_mega11_attested_turn",
+                    "title": f"[Brody MEGA11] {cid} ({off_st} -> {on_st})",
+                    "semantic_nature": "PROOF_OR_EVIDENCE",
+                    "nature_fr": "Tour natif Brody MEGA11 attesté",
+                    "tax_id": ptax,
+                    "tax_name_fr": ptax_name,
+                    "integration_level": "USED_IN_REASONING",
+                    "integration_label_fr": "Mobilisé dans le raisonnement Brody",
+                    "acquired_by_stack": True,
+                    "used_in_reasoning": True,
+                    "organs": active_orgs,
+                    "intentions": [pt.get("intention") or "EXPLANATION"],
+                    "formula": "",
+                    "conditions": [f"SANS UWG: {off_st}", f"AVEC UWG: {on_st}"],
+                    "summary": t.get("question", ""),
+                    "status_note_fr": (
+                        f"Tour natif attesté sur BRODY_X138 : {off_st} -> {on_st} "
+                        f"| Réciproques={((t.get('with_uwg') or {}).get('reciprocal_candidate_count') or 0)} "
+                        f"| GMS={(org_rcpts.get('GMS_21D') or {}).get('status', 'N/A')}"
+                    ),
+                    "can_view_in_global_universe": False,
+                    "v127_turn_evidence": t,
+                },
+            )
+            existing_ids.add(item_id)
 
     # Enrich each Stack item with canonical arbres_34 root tree & family metadata (zero invention)
     for it in items:
@@ -1882,21 +1948,21 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.26",
+        "version": "1.27",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
             "freeze_mutations": "HOLD",
             "write_release": "HOLD",
             "kx108_authority": "UNCHANGED",
-            "brody_used_in_reasoning": 0,
-            "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION",
+            "brody_used_in_reasoning": attested_brody_count,
+            "mega11_attestation_status": "ATTESTED_LIVE_MEGA11_TURNS" if attested_brody_count > 0 else "PENDING_MEGA11_ATTESTATION",
             "non_integrated_never_marked_acquired": True,
             "tree34_non_decision": True,
         },
         "filters_applied": {"organ": org, "integration_level": integ, "tax_id": tf, "question": question or ""},
         "counts": counts_all,
-        "organs": base["organs"],
+        "organs": organs_out,
         "stack_tree": stack_tree,
         "native_34_anchor": {
             "canonical_source": anchor_v124["canonical_source"],
@@ -1908,9 +1974,14 @@ def build_obsidia_stack_scope_v122_2(
                 "brody_contract_schema_valid": anchor_v124["contracts_consumability"]["brody_contract_schema_valid"],
                 "brody_tree34_relations_count": anchor_v124["contracts_consumability"]["brody_tree34_relations_count"],
                 "p1_live_verification": anchor_v124["contracts_consumability"]["p1_live_verification"],
-                "honest_reasoning_attestation": anchor_v124["contracts_consumability"]["honest_reasoning_attestation"],
+                "honest_reasoning_attestation": (
+                    f"{attested_brody_count} tour(s) natif(s) attesté(s) sur BRODY_X138 (V1.27)"
+                    if attested_brody_count > 0
+                    else anchor_v124["contracts_consumability"]["honest_reasoning_attestation"]
+                ),
             },
         },
+        "bridge_v127": bridge_v127,
         "spreading_v125": {
             "available": spread_sum.get("status") == "OK",
             "before_after": spread_sum.get("before_after_enrichment", {}),

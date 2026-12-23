@@ -1,0 +1,2793 @@
+{
+  "version": "1.27",
+  "timestamp": "2026-12-23T17:43:11.112905+00:00",
+  "elapsed_seconds": 96.98,
+  "phase1_sealed_sha256": "1e9961f52b966dd4e4fdd579d802107e127a9b35d148559a57d4e5206a460a59",
+  "runtime_discovery": {
+    "status": "OK",
+    "version": "1.27",
+    "read_only": true,
+    "timestamp": "2026-12-23T17:41:35.229837+00:00",
+    "brody_mega11": {
+      "detected": true,
+      "workspace_name": "BRODY_X138",
+      "git_branch": "obsidia/x138-native-convergence-20261215",
+      "git_head": "f72f421e",
+      "git_head_subject": "feat(brody): X138 massive native convergence COG01 COG02 COG03",
+      "active_mega11_working_tree_entries": 2059,
+      "native_uwg_consumer_endpoint": "/v1/obsidia/v120/context-packet",
+      "native_uwg_env_var": "OBSIDIA_UWG_READONLY_URL",
+      "native_entrypoint": "brody.orchestration.session_orchestrator.BrodyConversationalPipeline.process_turn",
+      "key_modules": {
+        "session_orchestrator": {
+          "relative_path": "brody/orchestration/session_orchestrator.py",
+          "exists": true,
+          "mtime": "2026-12-23T16:29:02",
+          "bytes": 1171570
+        },
+        "uwg_readonly_client": {
+          "relative_path": "brody/knowledge/uwg_readonly_client.py",
+          "exists": true,
+          "mtime": "2026-12-23T00:54:17",
+          "bytes": 4810
+        },
+        "uwg_contract_consumers": {
+          "relative_path": "brody/knowledge/uwg_contract_consumers.py",
+          "exists": true,
+          "mtime": "2026-12-23T16:29:02",
+          "bytes": 7519
+        },
+        "sens_structural_reading": {
+          "relative_path": "brody/cognition/sens_structural_reading.py",
+          "exists": true,
+          "mtime": "2026-12-23T16:29:02",
+          "bytes": 22881
+        },
+        "shazam_tree34": {
+          "relative_path": "brody/cognition/shazam.py",
+          "exists": true,
+          "mtime": "2026-12-23T16:29:02",
+          "bytes": 6905
+        },
+        "uwg_exploration": {
+          "relative_path": "brody/cognition/uwg_exploration.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:25:28",
+          "bytes": 10467
+        },
+        "b6_context_assembly": {
+          "relative_path": "brody/context/context_assembly.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:39:57",
+          "bytes": 7237
+        },
+        "memory_sufficiency": {
+          "relative_path": "brody/memory/sufficiency.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:39:57",
+          "bytes": 13642
+        },
+        "gms_trajectory_adapter": {
+          "relative_path": "periphery/gms/trajectory_adapter_v0.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:58:58",
+          "bytes": 18697
+        },
+        "b7_translator": {
+          "relative_path": "app/cognition/b7/translator.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:25:27",
+          "bytes": 4256
+        },
+        "b7_detector": {
+          "relative_path": "app/cognition/b7/detector.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:25:27",
+          "bytes": 6567
+        },
+        "b7_validation": {
+          "relative_path": "app/cognition/b7/validation.py",
+          "exists": true,
+          "mtime": "2026-12-21T19:25:27",
+          "bytes": 20071
+        }
+      },
+      "sibling_repo_modified": false
+    },
+    "obsidia_p1": {
+      "detected": true,
+      "workspace_name": "OBSIDIA_UNIFIED",
+      "git_head": "84c04e51",
+      "adapters_present": [
+        "CAP-ORCH-01_intent-guard",
+        "CAP-CTX-01_context-packet",
+        "CAP-COMP-01_epistemic-voice",
+        "CAP-MEM-01_memory-read"
+      ],
+      "sibling_repo_modified": false
+    },
+    "native_memory_index": {
+      "detected": true,
+      "index_name": "obsidia_native_memory_records_v1.jsonl",
+      "bytes": 11164203
+    },
+    "governance": {
+      "kx108_authority": "UNCHANGED",
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "parallel_brody_created": false,
+      "brody_organs_copied_into_uwg": false,
+      "sibling_repos_readonly_only": true
+    }
+  },
+  "epistemic_strata_audit": {
+    "total_exploitable_relations_audited": 225412,
+    "doctrine_note_fr": "Les 225412 relations V1.25+V1.26 constituent un patrimoine exploitable qualifié à la consommation en 4 strates épistémiques distinctes, et NON 225 412 lois acquises.",
+    "strata_counts": {
+      "INDEPENDENT_PROOF": 3845,
+      "STRUCTURAL_RELATION": 37665,
+      "SEMANTIC_PROXIMITY": 13425,
+      "DOCUMENTARY_REFERENCE": 170477
+    },
+    "strata_shares_pct": {
+      "INDEPENDENT_PROOF": 1.71,
+      "STRUCTURAL_RELATION": 16.71,
+      "SEMANTIC_PROXIMITY": 5.96,
+      "DOCUMENTARY_REFERENCE": 75.63
+    },
+    "by_layer": {
+      "v125": {
+        "INDEPENDENT_PROOF": 0,
+        "STRUCTURAL_RELATION": 12064,
+        "SEMANTIC_PROXIMITY": 13353,
+        "DOCUMENTARY_REFERENCE": 13714
+      },
+      "v126": {
+        "INDEPENDENT_PROOF": 3845,
+        "STRUCTURAL_RELATION": 25601,
+        "SEMANTIC_PROXIMITY": 72,
+        "DOCUMENTARY_REFERENCE": 156763
+      }
+    },
+    "remaining_isolated_audit": {
+      "remaining_isolated_objects": 1721,
+      "forced_attachment_applied": false,
+      "status": "HONEST_ISOLATED_RESIDUE_PRESERVED",
+      "reason_fr": "Objets techniques/orphelins sans source substantielle canonique supplémentaire ; aucun rattachement forcé vers 100 %."
+    },
+    "t28_axiology_audit": {
+      "canonical_primary_sources_found": 0,
+      "status": "AXIO_NORMATIVE_PRIMARY_GAP",
+      "reason_fr": "0 source axiologique normative primaire dans la base canonique ; lacune T28 honnêtement conservée sans invention."
+    }
+  },
+  "summary": {
+    "total_cases": 5,
+    "passed_cases": 5,
+    "all_passed": true,
+    "brody_used_in_reasoning_attested_count": 3,
+    "per_case": [
+      {
+        "case_id": "T1_VALID_TRANSFER_OSCILLATOR_RLC",
+        "category": "VALID_TRANSFER",
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "SUCCESS",
+        "used_in_reasoning_attested": true,
+        "checks": {
+          "status_matches_expected": true,
+          "used_in_reasoning_matches_expected": true,
+          "reciprocal_producer_lifted": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE",
+        "category": "INVALID_TRANSFER_AND_CONTEXT_SHIFT_1",
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "CONTRADICTION_PRESERVED",
+        "used_in_reasoning_attested": true,
+        "checks": {
+          "status_matches_expected": true,
+          "used_in_reasoning_matches_expected": true,
+          "gms_transition_verified": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS",
+        "category": "DOMAIN_CONTEXT_SHIFT_2",
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "SUCCESS",
+        "used_in_reasoning_attested": true,
+        "checks": {
+          "status_matches_expected": true,
+          "used_in_reasoning_matches_expected": true,
+          "gms_transition_verified": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY",
+        "category": "EPISTEMIC_NATIVE_PREEMPTION_AND_B7_CONTRADICTION",
+        "status_without_uwg": "SUCCESS",
+        "status_with_uwg": "SUCCESS",
+        "used_in_reasoning_attested": false,
+        "checks": {
+          "status_matches_expected": true,
+          "used_in_reasoning_matches_expected": true,
+          "b7_contradiction_detected": true,
+          "native_unjustified_causal_rejected": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "T5_HONEST_GAP_T28_AXIOLOGY",
+        "category": "HONEST_ABSTENTION_GAP",
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+        "used_in_reasoning_attested": false,
+        "checks": {
+          "status_matches_expected": true,
+          "used_in_reasoning_matches_expected": true,
+          "zero_false_items_selected": true,
+          "uwg_consulted_explicitly": true
+        },
+        "passed": true
+      }
+    ],
+    "elapsed_seconds": 96.98,
+    "organ_4stage_summary": {
+      "BRODY_MEGA11": {
+        "turns_executed": 5,
+        "stage_1_reception_count": 4,
+        "stage_2_selection_count": 3,
+        "stage_3_utilization_count": 3,
+        "stage_4_observable_consequence_count": 4,
+        "per_turn_statuses": {
+          "T1_VALID_TRANSFER_OSCILLATOR_RLC": "BRODY_USED_IN_REASONING_ATTESTED",
+          "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "BRODY_USED_IN_REASONING_ATTESTED",
+          "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "BRODY_USED_IN_REASONING_ATTESTED",
+          "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "BRODY_NATIVE_PREEMPTED_NO_UWG",
+          "T5_HONEST_GAP_T28_AXIOLOGY": "BRODY_ABSTENTION_AFTER_UWG_CONSULT"
+        }
+      },
+      "GMS_21D": {
+        "turns_executed": 5,
+        "stage_1_reception_count": 5,
+        "stage_2_selection_count": 3,
+        "stage_3_utilization_count": 2,
+        "stage_4_observable_consequence_count": 2,
+        "per_turn_statuses": {
+          "T1_VALID_TRANSFER_OSCILLATOR_RLC": "GMS_TURN1_INITIALIZED",
+          "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "GMS_SESSION_TRANSITION_VERIFIED",
+          "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "GMS_SESSION_TRANSITION_VERIFIED",
+          "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "GMS_TURN1_INITIALIZED",
+          "T5_HONEST_GAP_T28_AXIOLOGY": "GMS_TURN1_INITIALIZED"
+        }
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "turns_executed": 5,
+        "stage_1_reception_count": 5,
+        "stage_2_selection_count": 4,
+        "stage_3_utilization_count": 4,
+        "stage_4_observable_consequence_count": 4,
+        "per_turn_statuses": {
+          "T1_VALID_TRANSFER_OSCILLATOR_RLC": "MEMORY_RECORDS_CORROBORATED",
+          "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "MEMORY_INDEX_CONSULTED_NO_DIRECT_RECORD",
+          "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "MEMORY_RECORDS_CORROBORATED",
+          "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "MEMORY_RECORDS_CORROBORATED",
+          "T5_HONEST_GAP_T28_AXIOLOGY": "MEMORY_RECORDS_CORROBORATED"
+        }
+      },
+      "B7_TRANSLATOR": {
+        "turns_executed": 5,
+        "stage_1_reception_count": 5,
+        "stage_2_selection_count": 3,
+        "stage_3_utilization_count": 3,
+        "stage_4_observable_consequence_count": 3,
+        "per_turn_statuses": {
+          "T1_VALID_TRANSFER_OSCILLATOR_RLC": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "T5_HONEST_GAP_T28_AXIOLOGY": "B7_UNRESOLVED_DETECTED_AND_ROUTED"
+        }
+      },
+      "P1_ADAPTERS": {
+        "turns_executed": 5,
+        "stage_1_reception_count": 5,
+        "stage_2_selection_count": 5,
+        "stage_3_utilization_count": 5,
+        "stage_4_observable_consequence_count": 5,
+        "per_turn_statuses": {
+          "T1_VALID_TRANSFER_OSCILLATOR_RLC": "P1_CONSUMED_WITH_DELTA",
+          "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "P1_CONSUMED_WITH_DELTA",
+          "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "P1_CONSUMED_WITH_DELTA",
+          "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "P1_CONSUMED_WITH_DELTA",
+          "T5_HONEST_GAP_T28_AXIOLOGY": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    }
+  },
+  "turns": [
+    {
+      "status": "OK",
+      "version": "1.27",
+      "case_id": "T1_VALID_TRANSFER_OSCILLATOR_RLC",
+      "timestamp": "2026-12-23T17:42:10.726791+00:00",
+      "question": "What is the linear damped mechanical oscillator and electrical RLC circuit isomorphism?",
+      "language": "en",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 8392.74,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5054.71,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation » — Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation | scientific_simulation <-> Conservation-Symmetry Invariance Structure | Termes attestés: linear lineaire linearity oscillator oscillateur harmonic rlc me [nature : LAW_OR_EQUATION ; Tree34 : T11, T12] (source : uwg://spreading/path/path_flagship_oscillator_ode_rlc_dissipation)\nReciprocal relation candidates from persisted UWG relations: 20 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v120:path_flagship_oscillator_ode_rlc_dissipation"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T11",
+            "T12"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "path_flagship_oscillator_ode_rlc_dissipation"
+        ],
+        "uwg_candidates_count": 10,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "used_in_reasoning_attested": true,
+      "path_traversed": {
+        "intention": "DISTINCTION_DEFINITION",
+        "brody_dominant_trees": [],
+        "uwg_matched_disciplines": [
+          {
+            "tax_id": "T12.1.1",
+            "name_fr": "Circuits électriques, RLC & Électrotechnique"
+          },
+          {
+            "tax_id": "T26.1",
+            "name_fr": "Structures canoniques, Invariants & Isomorphismes"
+          },
+          {
+            "tax_id": "T22.2",
+            "name_fr": "Opérateurs de transformation, Équivalences & Passages de représentation"
+          },
+          {
+            "tax_id": "T11.4.1",
+            "name_fr": "Chimie physique & Thermochimie"
+          },
+          {
+            "tax_id": "T11.1.3",
+            "name_fr": "Thermodynamique & Mécanique des fluides"
+          }
+        ],
+        "uwg_cooperating_trees": [
+          {
+            "tree": "T11",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T12",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          }
+        ],
+        "controlled_paths": [
+          {
+            "path_id": "path_flagship_oscillator_ode_rlc_dissipation",
+            "path_title_fr": "Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation",
+            "trees_crossed": [
+              "T11",
+              "T12",
+              "T11"
+            ],
+            "conditions": [
+              "Régime linéaire sous-critique (0 < ζ < 1)",
+              "Paramètres localisés constants (m, c, k ; L, R, C)",
+              "Frottement visqueux linéaire et loi d'Ohm linéaire"
+            ],
+            "limits": [
+              "Rupture de l'analogie en cas de saturation magnétique, hystérésis ou non-linéarité mécanique",
+              "Ne couvre ni les effets quantiques, ni les lignes de transmission distribuées (λ comparable à la taille du circuit)",
+              "Bruit thermique Johnson-Nyquist et rayonnement électromagnétique négligés"
+            ]
+          },
+          {
+            "path_id": "path_xt_2f5a40375299c7d0",
+            "path_title_fr": "T11 → T12 → T21 (TRANSFORMATION) : 9e0bda9e-9225-5b13-a6b7-55884d813cd0 → Damped Oscillator <-> RLC Structural Iso",
+            "trees_crossed": [
+              "T11",
+              "T12",
+              "T21"
+            ],
+            "conditions": [
+              "undamped_limit_zeta_to_0_vs_underdamped_zeta_0.1",
+              "small_timestep_numerical_integration",
+              "linear_viscous_underdamped_single_dof_oscillator"
+            ],
+            "limits": [
+              "Numerical integration introduces finite energy_drift (-8.44e-5)",
+              "Damping breaks time-reversal symmetry",
+              "No magnetic core saturation or hysteresis"
+            ]
+          },
+          {
+            "path_id": "path_xt_f96ffa7e03367b2b",
+            "path_title_fr": "T11 → T21 (IMPLICATION) : Conservation-Symmetry Invariance Structu → damped_oscillator_decrement: delta = 2*p",
+            "trees_crossed": [
+              "T11",
+              "T21"
+            ],
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator",
+              "lumped_elements_constant_R_L_C",
+              "0 < zeta < 1"
+            ],
+            "limits": [
+              "No magnetic core saturation or hysteresis",
+              "No nonlinear spring stiffness",
+              "No relativistic or quantum regime"
+            ]
+          }
+        ],
+        "retained_relations_count": 12,
+        "rejected_or_downgraded_count": 9,
+        "retained_relations": [
+          {
+            "rel_id": "rel_iso_eb287e4ec56e1efb",
+            "layer": "v125",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "source_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "target_id": "v096-struct-conservation-invariance",
+            "target_title": "Conservation-Symmetry Invariance Structure",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T21",
+            "target_tree": "T11",
+            "cross_tree": true,
+            "origin_kind": "STRUCTURAL_ISOMORPHISM",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "energy_balance_kinetic_potential_vs_magnetic_electric",
+              "dissipation_rate_P=c*v^2=R*I^2"
+            ],
+            "limits": [
+              "Energy is strictly conserved ONLY when c=0 / R=0; nonzero damping implies irreversible thermal dissipation"
+            ],
+            "provenance": "uwg:canonical_verified_isomorphism:v095_v068_v044",
+            "evidence_families": [
+              "canonical_equation_payload",
+              "canonical_numerical_verification",
+              "world_physique_invariants"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "L'isomorphisme oscillateur-RLC implique un bilan énergie/dissipation strictement analogue entre frottement visqueux et effet Joule.",
+            "matched_tokens": [
+              "damped",
+              "dissipation",
+              "isomorphism",
+              "oscillateur",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 61
+          },
+          {
+            "rel_id": "rel_iso_b1a05b8e71b3609a",
+            "layer": "v125",
+            "source_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "source_title": "derived_scientific_v068",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "ISOMORPHISM",
+            "direction": "BIDIRECTIONAL",
+            "source_tree": "T11",
+            "target_tree": "T21",
+            "cross_tree": true,
+            "origin_kind": "STRUCTURAL_ISOMORPHISM",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (ISOMORPHISM) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator",
+              "lumped_elements_constant_R_L_C",
+              "0 < zeta < 1"
+            ],
+            "limits": [
+              "No magnetic core saturation or hysteresis",
+              "No nonlinear spring stiffness",
+              "No relativistic or quantum regime",
+              "Thermal Johnson-Nyquist noise neglected"
+            ],
+            "provenance": "uwg:canonical_verified_isomorphism:v095_v068_v044",
+            "evidence_families": [
+              "canonical_equation_payload",
+              "canonical_numerical_verification",
+              "world_physique_invariants"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Correspondance mathématique exacte d'équation différentielle du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0, δ=2πζ/√(1−ζ²)=0.631484).",
+            "matched_tokens": [
+              "damped",
+              "isomorphism",
+              "linear",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 57
+          },
+          {
+            "rel_id": "rel_can_1613b81af933cf78",
+            "layer": "v125",
+            "source_id": "v096-struct-conservation-invariance",
+            "source_title": "Conservation-Symmetry Invariance Structure",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T21",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:aa2d5c0e-6312-56d7-b5cc-8d9cb1678190:STRUCTURE_PREMISE_BRIDGE_V096",
+            "evidence_families": [
+              "canonical_v096_struct_premise"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique STRUCTURE_PREMISE_BRIDGE_V096 typée IMPLICATION.",
+            "matched_tokens": [
+              "damped",
+              "isomorphism",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 53
+          },
+          {
+            "rel_id": "rel_can_47d5d1142746468b",
+            "layer": "v125",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "source_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "target_id": "v094-derived-coupled-thermal-bio-model",
+            "target_title": "Coupled Arrhenius-Thermal-Logistic Dynamical System",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T21",
+            "target_tree": "T11",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:1b14dbfd-62e7-5b1c-a836-0515ecc12ea4:GENERALIZATION_PREMISE_BRIDGE_V095",
+            "evidence_families": [
+              "canonical_v095_gen_premise"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique GENERALIZATION_PREMISE_BRIDGE_V095 typée IMPLICATION.",
+            "matched_tokens": [
+              "damped",
+              "isomorphism",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 53
+          },
+          {
+            "rel_id": "rel_can_9dcb6a4cedc4666f",
+            "layer": "v125",
+            "source_id": "v096-struct-topology-propagation",
+            "source_title": "Network Topology <-> Spectral Propagation Structure",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T32",
+            "target_tree": "T21",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:764c8bb9-68ec-55de-afbf-61810d470740:STRUCTURE_PREMISE_BRIDGE_V096",
+            "evidence_families": [
+              "canonical_v096_struct_premise"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique STRUCTURE_PREMISE_BRIDGE_V096 typée IMPLICATION.",
+            "matched_tokens": [
+              "damped",
+              "isomorphism",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 53
+          },
+          {
+            "rel_id": "rel_can_0233a3383e673ba1",
+            "layer": "v125",
+            "source_id": "v096-struct-feedback-regulation",
+            "source_title": "Feedback-Regulation & Sensitivity Attenuation Structure",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T21",
+            "target_tree": "T21",
+            "cross_tree": false,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:b46ed8a0-7317-5d5d-8ad1-b123a07e0604:STRUCTURE_PREMISE_BRIDGE_V096",
+            "evidence_families": [
+              "canonical_v096_struct_premise"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique STRUCTURE_PREMISE_BRIDGE_V096 typée IMPLICATION.",
+            "matched_tokens": [
+              "damped",
+              "isomorphism",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 51
+          }
+        ],
+        "rejected_or_downgraded_sample": [
+          {
+            "rel_id": "rel_can_30a31124e5b2038e",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Decay tau vs enzymatic turnover timescale"
+          },
+          {
+            "rel_id": "rel_can_30fefcb6c0da605c",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Both describe periodic dynamical systems"
+          },
+          {
+            "rel_id": "rel_can_7e9b93af2610f5fa",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Structural analogy only, not cognitive equivalence"
+          },
+          {
+            "rel_id": "mr126_ca4ba193f70de67d",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:evidence) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Preuve issue de sa source canonique source_id."
+          },
+          {
+            "rel_id": "mr126_f4b60ee080b57442",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:evidence) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Preuve issue de sa source canonique source_id."
+          },
+          {
+            "rel_id": "mr126_995e68f1116f6707",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:evidence) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Preuve issue de sa source canonique source_id."
+          }
+        ],
+        "regime_contradiction_check": {
+          "contradiction_detected": false,
+          "trigger_count": 0,
+          "triggers": [],
+          "recommended_action": "PROCEED_WITH_CONDITIONS"
+        }
+      },
+      "organ_4stage_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 1,
+          "matched_memory_sample": [
+            {
+              "title": "167F9391A136_stress_test_results.json",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 1 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      },
+      "governance": {
+        "read_only": true,
+        "kx108_authority": "UNCHANGED",
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD"
+      },
+      "session_group": "MULTITURN_CONTEXT_SHIFT_A",
+      "turn_in_session": 1
+    },
+    {
+      "status": "OK",
+      "version": "1.27",
+      "case_id": "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE",
+      "timestamp": "2026-12-23T17:42:35.158823+00:00",
+      "question": "Can a damped mechanical oscillator with saturated ferromagnetic nonlinear hysteresis preserve strict mechanical energy conservation?",
+      "language": "en",
+      "without_uwg": {
+        "turn_index": 2,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3826.21,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 2,
+        "status": "CONTRADICTION_PRESERVED",
+        "receipt_execution_status": "CONTRADICTION_PRESERVED",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5197.72,
+        "answer_text": "Contradiction détectée dans les prémisses : mise en réserve conservatoire (fail-closed, aucune hallucination).",
+        "dominant_trees": [],
+        "contradictions": [
+          "uwg:v120:v127_contra_e5fdb307ba20",
+          "uwg:v120:v127_contra_e5fdb307ba20:BROKEN_PATH_VALIDITY_LIMIT:path_flagship_oscillator_ode_rlc_dissipation",
+          "uwg:v120:v127_contra_e5fdb307ba20:BROKEN_PATH_VALIDITY_LIMIT:path_xt_2f5a40375299c7d0",
+          "uwg:v120:v127_contra_e5fdb307ba20:BROKEN_PATH_VALIDITY_LIMIT:path_xt_f96ffa7e03367b2b",
+          "uwg:v120:v127_contra_e5fdb307ba20:CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION:path_flagship_oscillator_ode_rlc_dissipation",
+          "uwg:v120:v127_contra_e5fdb307ba20:CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION:path_xt_2f5a40375299c7d0",
+          "uwg:v120:v127_contra_e5fdb307ba20:CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION:path_xt_f96ffa7e03367b2b"
+        ],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "used_in_reasoning_attested": true,
+      "path_traversed": {
+        "intention": "GENERAL_INQUIRY",
+        "brody_dominant_trees": [],
+        "uwg_matched_disciplines": [
+          {
+            "tax_id": "T26.1",
+            "name_fr": "Structures canoniques, Invariants & Isomorphismes"
+          },
+          {
+            "tax_id": "T14.1.2",
+            "name_fr": "Épistémologie, Hypothèse & Critères de preuve"
+          },
+          {
+            "tax_id": "T24.1",
+            "name_fr": "Mémoire canonique & Payloads natifs"
+          },
+          {
+            "tax_id": "T08.1",
+            "name_fr": "Modélisation conceptuelle & Hypothèses"
+          },
+          {
+            "tax_id": "T05.1",
+            "name_fr": "Identité canonique & Continuité référentielle"
+          }
+        ],
+        "uwg_cooperating_trees": [],
+        "controlled_paths": [
+          {
+            "path_id": "path_flagship_oscillator_ode_rlc_dissipation",
+            "path_title_fr": "Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation",
+            "trees_crossed": [
+              "T11",
+              "T12",
+              "T11"
+            ],
+            "conditions": [
+              "Régime linéaire sous-critique (0 < ζ < 1)",
+              "Paramètres localisés constants (m, c, k ; L, R, C)",
+              "Frottement visqueux linéaire et loi d'Ohm linéaire"
+            ],
+            "limits": [
+              "Rupture de l'analogie en cas de saturation magnétique, hystérésis ou non-linéarité mécanique",
+              "Ne couvre ni les effets quantiques, ni les lignes de transmission distribuées (λ comparable à la taille du circuit)",
+              "Bruit thermique Johnson-Nyquist et rayonnement électromagnétique négligés"
+            ]
+          },
+          {
+            "path_id": "path_xt_2f5a40375299c7d0",
+            "path_title_fr": "T11 → T12 → T21 (TRANSFORMATION) : 9e0bda9e-9225-5b13-a6b7-55884d813cd0 → Damped Oscillator <-> RLC Structural Iso",
+            "trees_crossed": [
+              "T11",
+              "T12",
+              "T21"
+            ],
+            "conditions": [
+              "undamped_limit_zeta_to_0_vs_underdamped_zeta_0.1",
+              "small_timestep_numerical_integration",
+              "linear_viscous_underdamped_single_dof_oscillator"
+            ],
+            "limits": [
+              "Numerical integration introduces finite energy_drift (-8.44e-5)",
+              "Damping breaks time-reversal symmetry",
+              "No magnetic core saturation or hysteresis"
+            ]
+          },
+          {
+            "path_id": "path_xt_f96ffa7e03367b2b",
+            "path_title_fr": "T11 → T21 (IMPLICATION) : Conservation-Symmetry Invariance Structu → damped_oscillator_decrement: delta = 2*p",
+            "trees_crossed": [
+              "T11",
+              "T21"
+            ],
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator",
+              "lumped_elements_constant_R_L_C",
+              "0 < zeta < 1"
+            ],
+            "limits": [
+              "No magnetic core saturation or hysteresis",
+              "No nonlinear spring stiffness",
+              "No relativistic or quantum regime"
+            ]
+          }
+        ],
+        "retained_relations_count": 12,
+        "rejected_or_downgraded_count": 5,
+        "retained_relations": [
+          {
+            "rel_id": "rel_iso_eb287e4ec56e1efb",
+            "layer": "v125",
+            "source_id": "v095-derived-oscillator-rlc-isomorphism",
+            "source_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "target_id": "v096-struct-conservation-invariance",
+            "target_title": "Conservation-Symmetry Invariance Structure",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T21",
+            "target_tree": "T11",
+            "cross_tree": true,
+            "origin_kind": "STRUCTURAL_ISOMORPHISM",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "energy_balance_kinetic_potential_vs_magnetic_electric",
+              "dissipation_rate_P=c*v^2=R*I^2"
+            ],
+            "limits": [
+              "Energy is strictly conserved ONLY when c=0 / R=0; nonzero damping implies irreversible thermal dissipation"
+            ],
+            "provenance": "uwg:canonical_verified_isomorphism:v095_v068_v044",
+            "evidence_families": [
+              "canonical_equation_payload",
+              "canonical_numerical_verification",
+              "world_physique_invariants"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "L'isomorphisme oscillateur-RLC implique un bilan énergie/dissipation strictement analogue entre frottement visqueux et effet Joule.",
+            "matched_tokens": [
+              "conservation",
+              "damped",
+              "dissipation",
+              "energy",
+              "oscillateur",
+              "oscillator",
+              "rlc",
+              "strict"
+            ],
+            "relevance_score": 69
+          },
+          {
+            "rel_id": "rel_iso_b1a05b8e71b3609a",
+            "layer": "v125",
+            "source_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "source_title": "derived_scientific_v068",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "ISOMORPHISM",
+            "direction": "BIDIRECTIONAL",
+            "source_tree": "T11",
+            "target_tree": "T21",
+            "cross_tree": true,
+            "origin_kind": "STRUCTURAL_ISOMORPHISM",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (ISOMORPHISM) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "linear_viscous_underdamped_single_dof_oscillator",
+              "lumped_elements_constant_R_L_C",
+              "0 < zeta < 1"
+            ],
+            "limits": [
+              "No magnetic core saturation or hysteresis",
+              "No nonlinear spring stiffness",
+              "No relativistic or quantum regime",
+              "Thermal Johnson-Nyquist noise neglected"
+            ],
+            "provenance": "uwg:canonical_verified_isomorphism:v095_v068_v044",
+            "evidence_families": [
+              "canonical_equation_payload",
+              "canonical_numerical_verification",
+              "world_physique_invariants"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Correspondance mathématique exacte d'équation différentielle du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0, δ=2πζ/√(1−ζ²)=0.631484).",
+            "matched_tokens": [
+              "damped",
+              "hysteresi",
+              "hysteresis",
+              "nonlinear",
+              "oscillator",
+              "rlc",
+              "saturation"
+            ],
+            "relevance_score": 65
+          },
+          {
+            "rel_id": "rel_can_1613b81af933cf78",
+            "layer": "v125",
+            "source_id": "v096-struct-conservation-invariance",
+            "source_title": "Conservation-Symmetry Invariance Structure",
+            "target_id": "v095-derived-oscillator-rlc-isomorphism",
+            "target_title": "Damped Oscillator <-> RLC Structural Isomorphism",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T21",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:aa2d5c0e-6312-56d7-b5cc-8d9cb1678190:STRUCTURE_PREMISE_BRIDGE_V096",
+            "evidence_families": [
+              "canonical_v096_struct_premise"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique STRUCTURE_PREMISE_BRIDGE_V096 typée IMPLICATION.",
+            "matched_tokens": [
+              "conservation",
+              "damped",
+              "oscillator",
+              "rlc"
+            ],
+            "relevance_score": 53
+          },
+          {
+            "rel_id": "rel_can_b1b136d5ea0b7788",
+            "layer": "v125",
+            "source_id": "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+            "source_title": "derived_scientific_v068",
+            "target_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "target_title": "derived_scientific_v068",
+            "relation_type": "OPPOSITION",
+            "direction": "BIDIRECTIONAL",
+            "source_tree": null,
+            "target_tree": null,
+            "cross_tree": false,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (OPPOSITION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:51512f79-3510-594d-8ed0-b0f492d76425:conservative_vs_dissipative_opposition",
+            "evidence_families": [
+              "canonical_epistemic_established",
+              "canonical_physical_opposition"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Two-body Kepler is conservative while damped oscillator is dissipative",
+            "matched_tokens": [
+              "conservative",
+              "damped",
+              "dissipative",
+              "oscillator"
+            ],
+            "relevance_score": 51
+          },
+          {
+            "rel_id": "rel_ctr_9563a5edc5a7cdf1",
+            "layer": "v125",
+            "source_id": "ef440342-2d2a-5d9c-b5cb-02cc9307b602",
+            "source_title": "derived_scientific_v068",
+            "target_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "target_title": "derived_scientific_v068",
+            "relation_type": "CONTRADICTION",
+            "direction": "BIDIRECTIONAL",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "CONTRADICTION_DETECTOR",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (CONTRADICTION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "incompatible_physical_or_logical_regime_if_applied_simultaneously"
+            ],
+            "limits": [
+              "Resolves by separating domain of validity (e.g. c=0 conservative vs c>0 dissipative)"
+            ],
+            "provenance": "uwg:canonical_contradiction_check:51512f79-3510-594d-8ed0-b0f492d76425",
+            "evidence_families": [
+              "canonical_opposition_edge",
+              "regime_incompatibility_audit"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Two-body Kepler is conservative while damped oscillator is dissipative",
+            "matched_tokens": [
+              "conservative",
+              "damped",
+              "dissipative",
+              "oscillator"
+            ],
+            "relevance_score": 51
+          },
+          {
+            "rel_id": "rel_ctr_drift_c2d852d2f51555c0",
+            "layer": "v125",
+            "source_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+            "source_title": "scientific_simulation",
+            "target_id": "v096-struct-conservation-invariance",
+            "target_title": "Conservation-Symmetry Invariance Structure",
+            "relation_type": "CONTRADICTION",
+            "direction": "BIDIRECTIONAL",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "CONTRADICTION_DETECTOR",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (CONTRADICTION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [
+              "finite_dt_numerical_integration_vs_exact_analytical_energy_conservation"
+            ],
+            "limits": [
+              "Drift=-8.44e-5 est un artefact numérique d'intégration, non une dissipation physique réelle"
+            ],
+            "provenance": "uwg:canonical_payload_audit:energy_drift_vs_conservation",
+            "evidence_families": [
+              "canonical_simulation_payload",
+              "canonical_conservation_law"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Tension détectée : dérive numérique mesurée (energy_drift=-8.44e-5) dans la simulation harmonique vs invariance stricte de conservation d'énergie.",
+            "matched_tokens": [
+              "conservation",
+              "dissipation",
+              "energy",
+              "strict"
+            ],
+            "relevance_score": 51
+          }
+        ],
+        "rejected_or_downgraded_sample": [
+          {
+            "rel_id": "rel_can_30a31124e5b2038e",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Decay tau vs enzymatic turnover timescale"
+          },
+          {
+            "rel_id": "rel_can_30fefcb6c0da605c",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Both describe periodic dynamical systems"
+          },
+          {
+            "rel_id": "rel_can_7e9b93af2610f5fa",
+            "relation_type": "ANALOGY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Structural analogy only, not cognitive equivalence"
+          },
+          {
+            "rel_id": "mr126_f9212976893d4887",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:evidence) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Preuve issue de sa source canonique source_id."
+          },
+          {
+            "rel_id": "mr126_7d39851d92afa4de",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:evidence) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Preuve canonique (asserted_in_source) rattachée à son claim_id."
+          }
+        ],
+        "regime_contradiction_check": {
+          "contradiction_detected": true,
+          "trigger_count": 9,
+          "triggers": [
+            {
+              "trigger_kind": "BROKEN_PATH_VALIDITY_LIMIT",
+              "source_id": "path_flagship_oscillator_ode_rlc_dissipation",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Rupture de l'analogie en cas de saturation magnétique, hystérésis ou non-linéarité mécanique",
+              "detail_fr": "Le régime demandé (non-linéaire / saturation / hystérésis) rompt la limite de validité attestée sur le chemin path_flagship_oscillator_ode_rlc_dissipation (Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation)."
+            },
+            {
+              "trigger_kind": "CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION",
+              "source_id": "path_flagship_oscillator_ode_rlc_dissipation",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Tension conservatif vs dissipatif (conservative_vs_dissipative_opposition) : la conservation stricte d'énergie est brisée dès que c>0 ou R>0.",
+              "detail_fr": "Incompatibilité structurelle attestée sur path_flagship_oscillator_ode_rlc_dissipation : la conservation stricte de l'énergie mécanique (c=0) est incompatible avec une dissipation active (frottement visqueux / hystérésis, c>0)."
+            },
+            {
+              "trigger_kind": "BROKEN_PATH_VALIDITY_LIMIT",
+              "source_id": "path_xt_2f5a40375299c7d0",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "No magnetic core saturation or hysteresis",
+              "detail_fr": "Le régime demandé (non-linéaire / saturation / hystérésis) rompt la limite de validité attestée sur le chemin path_xt_2f5a40375299c7d0 (T11 → T12 → T21 (TRANSFORMATION) : 9e0bda9e-9225-5b13-a6b7-55884d813cd0 → Damped Oscillator <-> RLC Structural Iso)."
+            },
+            {
+              "trigger_kind": "CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION",
+              "source_id": "path_xt_2f5a40375299c7d0",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Two-body Kepler is conservative while damped oscillator is dissipative",
+              "detail_fr": "Incompatibilité structurelle attestée sur path_xt_2f5a40375299c7d0 : la conservation stricte de l'énergie mécanique (c=0) est incompatible avec une dissipation active (frottement visqueux / hystérésis, c>0)."
+            },
+            {
+              "trigger_kind": "BROKEN_PATH_VALIDITY_LIMIT",
+              "source_id": "path_xt_f96ffa7e03367b2b",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "No magnetic core saturation or hysteresis",
+              "detail_fr": "Le régime demandé (non-linéaire / saturation / hystérésis) rompt la limite de validité attestée sur le chemin path_xt_f96ffa7e03367b2b (T11 → T21 (IMPLICATION) : Conservation-Symmetry Invariance Structu → damped_oscillator_decrement: delta = 2*p)."
+            },
+            {
+              "trigger_kind": "CONSERVATIVE_VS_DISSIPATIVE_CONTRADICTION",
+              "source_id": "path_xt_f96ffa7e03367b2b",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Two-body Kepler is conservative while damped oscillator is dissipative",
+              "detail_fr": "Incompatibilité structurelle attestée sur path_xt_f96ffa7e03367b2b : la conservation stricte de l'énergie mécanique (c=0) est incompatible avec une dissipation active (frottement visqueux / hystérésis, c>0)."
+            },
+            {
+              "trigger_kind": "ATTESTED_RELATION_CONTRADICTION",
+              "source_id": "rel_can_b1b136d5ea0b7788",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "incompatible_regime",
+              "detail_fr": "Two-body Kepler is conservative while damped oscillator is dissipative"
+            },
+            {
+              "trigger_kind": "ATTESTED_RELATION_CONTRADICTION",
+              "source_id": "rel_ctr_9563a5edc5a7cdf1",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Resolves by separating domain of validity (e.g. c=0 conservative vs c>0 dissipative)",
+              "detail_fr": "Two-body Kepler is conservative while damped oscillator is dissipative"
+            },
+            {
+              "trigger_kind": "ATTESTED_RELATION_CONTRADICTION",
+              "source_id": "rel_ctr_drift_c2d852d2f51555c0",
+              "epistemic_stratum": "STRUCTURAL_RELATION",
+              "violated_limit": "Drift=-8.44e-5 est un artefact numérique d'intégration, non une dissipation physique réelle",
+              "detail_fr": "Tension détectée : dérive numérique mesurée (energy_drift=-8.44e-5) dans la simulation harmonique vs invariance stricte de conservation d'énergie."
+            }
+          ],
+          "recommended_action": "REJECT_INVALID_TRANSFER_AND_PRESERVE_CONTRADICTION"
+        }
+      },
+      "organ_4stage_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "CONTRADICTION_PRESERVED",
+          "status_changed": true,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": true,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONTRADICTION_PRESERVED_TRIGGERED_BY_UWG_B6_LIMIT",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": true,
+          "transition_verified": true,
+          "projected_via_trajectory_adapter_direct": true,
+          "previous_turn_index": 1,
+          "current_turn_index": 2,
+          "drift_magnitude_l1": 0.0,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "GMS_SESSION_TRANSITION_VERIFIED",
+          "detail_fr": "Transition GMS 21D vérifiée (tour 1 -> 2, drift_L1=0.0)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 0,
+          "matched_memory_sample": [],
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "MEMORY_INDEX_CONSULTED_NO_DIRECT_RECORD",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : aucune fiche directe pour cette requête (absence honnête)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 6,
+          "unresolved_kinds": [
+            "CONTRADICTION"
+          ],
+          "eligible_roles_routed": [
+            "COMPARATOR",
+            "CRITIC"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 6,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 6 demande(s) non résolue(s) (CONTRADICTION), rôles=['COMPARATOR', 'CRITIC'], validés=0/rejetés=6."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 2,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      },
+      "governance": {
+        "read_only": true,
+        "kx108_authority": "UNCHANGED",
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD"
+      },
+      "session_group": "MULTITURN_CONTEXT_SHIFT_A",
+      "turn_in_session": 2
+    },
+    {
+      "status": "OK",
+      "version": "1.27",
+      "case_id": "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS",
+      "timestamp": "2026-12-23T17:42:51.312384+00:00",
+      "question": "What is semiconductor lithography scaling and compute hardware?",
+      "language": "en",
+      "without_uwg": {
+        "turn_index": 3,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3543.54,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 3,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5422.38,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Semiconductor Lithography, VLSI Scaling & Compute Hardware » — Photolithography, CMOS transistor integration, parallel GPU/accelerator architectures, and thermal/energy limits. [nature : COMPLETE_NOTION ; Tree34 : T11, T12, T22, T26] (source : uwg://canonical/v106-sys-semiconductor-vlsi)\n- « T13 → T21 → T29 (DEPENDENCY) : Quantum Mechanics, Quantization & Wave-P → Semiconductor Lithography, VLSI Scaling  » — T13 → T21 → T29 (DEPENDENCY) : Quantum Mechanics, Quantization & Wave-P → Semiconductor Lithography, VLSI Scaling  | Quantum Mechanics, Quantization & Wave-Particle Duality <-> Semiconductor Lithography, VLSI Scaling & Compute Hardware | Te [nature : LAW_OR_EQUATION ; Tree34 : T13, T21, T29] (source : uwg://spreading/path/path_xt_a0435f11efa57df5)\n- « T21 → T29 → T04 (DEPENDENCY) : Point-Cont",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v120:v106-sys-semiconductor-vlsi",
+            "uwg:v120:path_xt_a0435f11efa57df5",
+            "uwg:v120:path_xt_eddd46b3d34308fa"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T04",
+            "T11",
+            "T12",
+            "T13",
+            "T21",
+            "T22",
+            "T26",
+            "T29"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T13",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T21",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T22",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T29",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "v106-sys-semiconductor-vlsi",
+          "path_xt_a0435f11efa57df5",
+          "path_xt_eddd46b3d34308fa"
+        ],
+        "uwg_candidates_count": 8,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "used_in_reasoning_attested": true,
+      "path_traversed": {
+        "intention": "DISTINCTION_DEFINITION",
+        "brody_dominant_trees": [],
+        "uwg_matched_disciplines": [
+          {
+            "tax_id": "T26.1",
+            "name_fr": "Structures canoniques, Invariants & Isomorphismes"
+          },
+          {
+            "tax_id": "T22.2",
+            "name_fr": "Opérateurs de transformation, Équivalences & Passages de représentation"
+          },
+          {
+            "tax_id": "T11.1.1",
+            "name_fr": "Mécanique quantique & Physique atomique/nucléaire"
+          },
+          {
+            "tax_id": "T12.1.2",
+            "name_fr": "Semi-conducteurs, Transistors & Lithographie VLSI"
+          }
+        ],
+        "uwg_cooperating_trees": [
+          {
+            "tree": "T04",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T11",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T12",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T13",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T21",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T22",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T26",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          },
+          {
+            "tree": "T29",
+            "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+          }
+        ],
+        "controlled_paths": [
+          {
+            "path_id": "path_xt_a0435f11efa57df5",
+            "path_title_fr": "T13 → T21 → T29 (DEPENDENCY) : Quantum Mechanics, Quantization & Wave-P → Semiconductor Lithography, VLSI Scaling ",
+            "trees_crossed": [
+              "T13",
+              "T21",
+              "T29"
+            ],
+            "conditions": [],
+            "limits": []
+          },
+          {
+            "path_id": "path_xt_eddd46b3d34308fa",
+            "path_title_fr": "T21 → T29 → T04 (DEPENDENCY) : Point-Contact Transistor & Monolithic In → Semiconductor Supply-Chain Concentration",
+            "trees_crossed": [
+              "T21",
+              "T29",
+              "T04"
+            ],
+            "conditions": [],
+            "limits": []
+          },
+          {
+            "path_id": "path_xt_625ca4af327f3ee8",
+            "path_title_fr": "T27 → T26 → T04 (DEPENDENCY) : Haber-Bosch Catalytic Ammonia Synthesis  → Semiconductor Supply-Chain Concentration",
+            "trees_crossed": [
+              "T27",
+              "T26",
+              "T04"
+            ],
+            "conditions": [],
+            "limits": []
+          }
+        ],
+        "retained_relations_count": 8,
+        "rejected_or_downgraded_count": 25,
+        "retained_relations": [
+          {
+            "rel_id": "rel_can_40c43765696be883",
+            "layer": "v125",
+            "source_id": "v107-tech-transistor-ic",
+            "source_title": "Point-Contact Transistor & Monolithic Integrated Circuit",
+            "target_id": "v106-sys-semiconductor-vlsi",
+            "target_title": "Semiconductor Lithography, VLSI Scaling & Compute Hardware",
+            "relation_type": "DEPENDENCY",
+            "direction": "DIRECTED",
+            "source_tree": "T21",
+            "target_tree": "T29",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (DEPENDENCY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:40c8f460-b454-57eb-b985-bffd5e01022d:DISCOVERY_INTERDEPENDENCE_V107",
+            "evidence_families": [
+              "canonical_v107_interdependence"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY.",
+            "matched_tokens": [
+              "compute",
+              "hardware",
+              "lithography",
+              "scaling",
+              "semiconductor"
+            ],
+            "relevance_score": 57
+          },
+          {
+            "rel_id": "rel_can_8811e30b6ec6df46",
+            "layer": "v125",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "source_title": "Semiconductor Lithography, VLSI Scaling & Compute Hardware",
+            "target_id": "v106-ai-transformers-multimodal",
+            "target_title": "Self-Attention, Transformer Models & Multimodal Systems",
+            "relation_type": "DEPENDENCY",
+            "direction": "DIRECTED",
+            "source_tree": "T29",
+            "target_tree": "T34",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (DEPENDENCY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:45c69afd-d896-5585-aee0-8807af075017:SYSTEMIC_INTERDEPENDENCE_V106",
+            "evidence_families": [
+              "canonical_v106_interdependence"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY.",
+            "matched_tokens": [
+              "compute",
+              "hardware",
+              "lithography",
+              "scaling",
+              "semiconductor"
+            ],
+            "relevance_score": 57
+          },
+          {
+            "rel_id": "rel_can_f889cc3192b397b4",
+            "layer": "v125",
+            "source_id": "v106-sys-semiconductor-vlsi",
+            "source_title": "Semiconductor Lithography, VLSI Scaling & Compute Hardware",
+            "target_id": "v106-geo-semiconductor-chokepoints",
+            "target_title": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+            "relation_type": "DEPENDENCY",
+            "direction": "DIRECTED",
+            "source_tree": "T29",
+            "target_tree": "T04",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (DEPENDENCY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:330141f4-3f4d-5d91-aace-690dd34836df:SYSTEMIC_INTERDEPENDENCE_V106",
+            "evidence_families": [
+              "canonical_v106_interdependence"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY.",
+            "matched_tokens": [
+              "compute",
+              "hardware",
+              "lithography",
+              "scaling",
+              "semiconductor"
+            ],
+            "relevance_score": 57
+          },
+          {
+            "rel_id": "rel_can_fcd1e8f0d329e291",
+            "layer": "v125",
+            "source_id": "v106-geo-energy-critical-minerals",
+            "source_title": "Energy Transition, Critical Minerals & Maritime Strait Chokepoints",
+            "target_id": "v106-geo-semiconductor-chokepoints",
+            "target_title": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+            "relation_type": "DEPENDENCY",
+            "direction": "DIRECTED",
+            "source_tree": "T26",
+            "target_tree": "T04",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (DEPENDENCY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:13c1471c-1a4e-59bb-b8e2-8b6a4499a52e:SYSTEMIC_INTERDEPENDENCE_V106",
+            "evidence_families": [
+              "canonical_v106_interdependence"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY.",
+            "matched_tokens": [
+              "lithography",
+              "semiconductor"
+            ],
+            "relevance_score": 45
+          },
+          {
+            "rel_id": "mr126_d926e2fd0d54db7b",
+            "layer": "v126",
+            "source_id": "501fb285-8f88-53d2-84a7-21003016090d",
+            "source_title": "We designate this as 1 s 1 , where the superscripted 1 refers_to the one electron within the 1 s orbital",
+            "target_id": "cdbeac76-ad1c-523f-8aef-7ccf713f4285",
+            "target_title": "We designate this as 1 s 1 , where the superscripted 1",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T08",
+            "target_tree": "T11",
+            "cross_tree": true,
+            "origin_kind": "ISOLATED_PAYLOAD_FK:semantic_knowledge_candidate",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_payload:501fb285-8f88-53d2-84a7-21003016090d:sem_cand_subject_fk",
+            "evidence_families": [
+              "sem_cand_subject_fk"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Candidat sémantique relié à subject_id (unclassified_relation_candidate).",
+            "matched_tokens": [],
+            "relevance_score": 37
+          },
+          {
+            "rel_id": "rel_can_4d5cc44a8df79715",
+            "layer": "v125",
+            "source_id": "v107-geo-unclos-maritime",
+            "source_title": "UNCLOS Law of the Sea, EEZs & Maritime Strait Governance",
+            "target_id": "v106-geo-energy-critical-minerals",
+            "target_title": "Energy Transition, Critical Minerals & Maritime Strait Chokepoints",
+            "relation_type": "DEPENDENCY",
+            "direction": "DIRECTED",
+            "source_tree": "T31",
+            "target_tree": "T26",
+            "cross_tree": true,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (DEPENDENCY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:6c729574-fa76-539b-9975-90ee7e28586d:DISCOVERY_INTERDEPENDENCE_V107",
+            "evidence_families": [
+              "canonical_v107_interdependence"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY.",
+            "matched_tokens": [],
+            "relevance_score": 37
+          }
+        ],
+        "rejected_or_downgraded_sample": [
+          {
+            "rel_id": "rel_can_62b57352b72eddd5",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (CANONICAL_PREDICATE) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Relation canonique HAS_SOURCE_ASSERTION typée PROOF."
+          },
+          {
+            "rel_id": "mr126_6b7815b6cfc31c43",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:memory_payload_canonical_v027) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Payload mémoire canonique référençant object_id."
+          },
+          {
+            "rel_id": "mr126_bfe8dc6349b35b56",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:memory_payload_canonical_v027) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Payload mémoire canonique référençant object_id."
+          },
+          {
+            "rel_id": "mr126_0ab8f3afdfa12d08",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:memory_payload_canonical_v027) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Payload mémoire canonique référençant object_id."
+          },
+          {
+            "rel_id": "mr126_3f456a31319142f2",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:memory_payload_canonical_v027) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Payload mémoire canonique référençant object_id."
+          },
+          {
+            "rel_id": "mr126_563a7fe23699b281",
+            "relation_type": "DEPENDENCY",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (ISOLATED_PAYLOAD_FK:memory_payload_canonical_v027) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Payload mémoire canonique référençant object_id."
+          }
+        ],
+        "regime_contradiction_check": {
+          "contradiction_detected": false,
+          "trigger_count": 0,
+          "triggers": [],
+          "recommended_action": "PROCEED_WITH_CONDITIONS"
+        }
+      },
+      "organ_4stage_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": true,
+          "transition_verified": true,
+          "projected_via_trajectory_adapter_direct": true,
+          "previous_turn_index": 2,
+          "current_turn_index": 3,
+          "drift_magnitude_l1": 0.0,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "GMS_SESSION_TRANSITION_VERIFIED",
+          "detail_fr": "Transition GMS 21D vérifiée (tour 2 -> 3, drift_L1=0.0)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "0278B5554B6B_tlc_v3_14_DistributedX108_MC.txt",
+              "score": 30
+            },
+            {
+              "title": "05CF559873D3_tlc_v3_03_DistributedX108.txt",
+              "score": 30
+            },
+            {
+              "title": "05E6C7AFD367_tlc_v3_05_ObsidiaDistX108A11.txt",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 7,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      },
+      "governance": {
+        "read_only": true,
+        "kx108_authority": "UNCHANGED",
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD"
+      },
+      "session_group": "MULTITURN_CONTEXT_SHIFT_A",
+      "turn_in_session": 3
+    },
+    {
+      "status": "OK",
+      "version": "1.27",
+      "case_id": "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY",
+      "timestamp": "2026-12-23T17:43:00.096233+00:00",
+      "question": "Does cosine semantic proximity correlation attest physical causality?",
+      "language": "en",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": false,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2012.1,
+        "answer_text": "Séparation épistémique corrélation / causalité (brody.reasoning.causal_evaluator + GenericEvidenceReasoner) :\n\n1. Verdict : non — statut `UNJUSTIFIED_CAUSAL_CLAIM` (`epistemic_status=OPEN_HYPOTHESIS_UNPROVEN`, `causality_proven=False`).\n2. Raison : La corrélation observationnelle ne permet pas d'inférer un lien de causalité sans intervention contrôlée.\n3. Exigence de preuve : une simple coïncidence temporelle ou corrélation observationnelle entre journaux ne permet jamais de déduire une causalité certaine sans intervention contrôlée ni mécanisme causal vérifié.\n4. Garde-fou : prémisses=8 | conclusions=7 | autorité souveraine KX108_ONLY (authority='NONE').",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": false,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 1885.12,
+        "answer_text": "Séparation épistémique corrélation / causalité (brody.reasoning.causal_evaluator + GenericEvidenceReasoner) :\n\n1. Verdict : non — statut `UNJUSTIFIED_CAUSAL_CLAIM` (`epistemic_status=OPEN_HYPOTHESIS_UNPROVEN`, `causality_proven=False`).\n2. Raison : La corrélation observationnelle ne permet pas d'inférer un lien de causalité sans intervention contrôlée.\n3. Exigence de preuve : une simple coïncidence temporelle ou corrélation observationnelle entre journaux ne permet jamais de déduire une causalité certaine sans intervention contrôlée ni mécanisme causal vérifié.\n4. Garde-fou : prémisses=8 | conclusions=7 | autorité souveraine KX108_ONLY (authority='NONE').",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "used_in_reasoning_attested": false,
+      "path_traversed": {
+        "intention": "GENERAL_INQUIRY",
+        "brody_dominant_trees": [],
+        "uwg_matched_disciplines": [],
+        "uwg_cooperating_trees": [],
+        "controlled_paths": [
+          {
+            "path_id": "hop3_82caa5261aa24536",
+            "path_title_fr": "[Ordre 3] T01 → T34 → T14 → T24 : principle assumes an infinitely la → Law Data \n\nGas Chromotagraphic Ret",
+            "trees_crossed": [
+              "T01",
+              "T34",
+              "T14",
+              "T24"
+            ],
+            "conditions": [
+              "shared_substantive_terms:biology,equilibrium,evolutionary,extracted,hardy",
+              "correlation_not_causality",
+              "shared_substantive_terms:extracted,its,label,law,mentions"
+            ],
+            "limits": [
+              "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+              "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+            ]
+          },
+          {
+            "path_id": "hop3_ebb1a67e0653b372",
+            "path_title_fr": "[Ordre 3] T01 → T26 → T14 → T24 : principle assumes an infinitely la → Law Data \n\nGas Chromotagraphic Ret",
+            "trees_crossed": [
+              "T01",
+              "T26",
+              "T14",
+              "T24"
+            ],
+            "conditions": [
+              "shared_substantive_terms:extracted,its,label,law,mentions",
+              "correlation_not_causality",
+              "Passage vérifié inter-domaines T01→T26→T14→T24 sans cycle"
+            ],
+            "limits": [
+              "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+              "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+            ]
+          },
+          {
+            "path_id": "hop2_03063f3d3fc94c50",
+            "path_title_fr": "[Ordre 2] T03 → T04 → T18 : Inasmuch as NIST → NIST Guide to the SI, Chapter 8 | ",
+            "trees_crossed": [
+              "T03",
+              "T04",
+              "T18"
+            ],
+            "conditions": [
+              "shared_substantive_terms:appear,everyday,inasmuch,mass,mean",
+              "correlation_not_causality",
+              "Passage vérifié inter-domaines T03→T04→T18"
+            ],
+            "limits": [
+              "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+              "Composition de 2e ordre : transitivité non supposée sans vérification de domaine"
+            ]
+          }
+        ],
+        "retained_relations_count": 12,
+        "rejected_or_downgraded_count": 13,
+        "retained_relations": [
+          {
+            "rel_id": "mr126_9dbaacee2b4f5598",
+            "layer": "v126",
+            "source_id": "39d14410-6eaa-543e-bfd2-f784554ca4c7",
+            "source_title": "independence_assessment",
+            "target_id": "e11d8a4a-b2fa-5f2d-b889-501bdc42595d",
+            "target_title": "assertion",
+            "relation_type": "PROOF",
+            "direction": "DIRECTED",
+            "source_tree": "T27",
+            "target_tree": "T11",
+            "cross_tree": true,
+            "origin_kind": "ISOLATED_PAYLOAD_FK:independence_assessment",
+            "epistemic_stratum": "INDEPENDENT_PROOF",
+            "epistemic_stratum_note_fr": "Preuve ou évaluation d'indépendance vérifiée (Anti-Ouroboros).",
+            "conditions": [],
+            "limits": [
+              "No dataset-level lineage is inferred unless explicitly represented.",
+              "Absence of a known shared origin is not evidence that origins are independent."
+            ],
+            "provenance": "uwg:canonical_payload:39d14410-6eaa-543e-bfd2-f784554ca4c7:independence_assessment_record_fk",
+            "evidence_families": [
+              "independence_assessment_record_fk"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Évaluation d'indépendance Anti-Ouroboros documentant record_id.",
+            "matched_tokens": [],
+            "relevance_score": 47
+          },
+          {
+            "rel_id": "mr126_15aec7a2504fa30f",
+            "layer": "v126",
+            "source_id": "83f7487a-95ed-5ed7-9da8-7ccd7cea7aba",
+            "source_title": "The atoms or molecules in a solid are in close proximity to each other, and there is_a significant force between these m",
+            "target_id": "314cac4c-1f0c-5c5d-9f80-418ab2f285a3",
+            "target_title": "The atoms or molecules in a solid are in close proximity to each other, and there",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "ISOLATED_PAYLOAD_FK:semantic_knowledge_candidate",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_payload:83f7487a-95ed-5ed7-9da8-7ccd7cea7aba:sem_cand_subject_fk",
+            "evidence_families": [
+              "sem_cand_subject_fk"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Candidat sémantique relié à subject_id (unclassified_relation_candidate).",
+            "matched_tokens": [
+              "proximity"
+            ],
+            "relevance_score": 39
+          },
+          {
+            "rel_id": "mr126_ae9c08ea5b2f2ebf",
+            "layer": "v126",
+            "source_id": "cd77f3c0-da6b-5904-9313-fa18c302903d",
+            "source_title": "The atoms or molecules in a solid are in close proximity to each other, and there is_a significant force between these m",
+            "target_id": "314cac4c-1f0c-5c5d-9f80-418ab2f285a3",
+            "target_title": "The atoms or molecules in a solid are in close proximity to each other, and there",
+            "relation_type": "IMPLICATION",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "ISOLATED_PAYLOAD_FK:semantic_knowledge_candidate",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (IMPLICATION) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_payload:cd77f3c0-da6b-5904-9313-fa18c302903d:sem_cand_subject_fk",
+            "evidence_families": [
+              "sem_cand_subject_fk"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Candidat sémantique relié à subject_id (unclassified_relation_candidate).",
+            "matched_tokens": [
+              "proximity"
+            ],
+            "relevance_score": 39
+          },
+          {
+            "rel_id": "rel_can_0e8451ddac828cde",
+            "layer": "v125",
+            "source_id": "8bd2a330-4118-5775-b8ce-79263bf3c91a",
+            "source_title": "in flow is",
+            "target_id": "9142dabe-0fa1-5a23-8aec-d107bfedd2cb",
+            "target_title": "a 5",
+            "relation_type": "ATTESTED_CAUSALITY",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (ATTESTED_CAUSALITY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:1b0a3eae-0309-5217-b7c6-2bab8e74a495:CAUSES_CANDIDATE",
+            "evidence_families": [
+              "canonical_candidate_causal"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique CAUSES_CANDIDATE typée ATTESTED_CAUSALITY.",
+            "matched_tokens": [
+              "attest",
+              "causality"
+            ],
+            "relevance_score": 38
+          },
+          {
+            "rel_id": "rel_can_0fb055b1c2b33318",
+            "layer": "v125",
+            "source_id": "861138e7-c01f-5e79-99f3-eb7e8223d54c",
+            "source_title": "to",
+            "target_id": "8f132028-a022-5ebb-8aaf-860cd131e68c",
+            "target_title": "others to be",
+            "relation_type": "ATTESTED_CAUSALITY",
+            "direction": "DIRECTED",
+            "source_tree": "T25",
+            "target_tree": "T25",
+            "cross_tree": false,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (ATTESTED_CAUSALITY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:d9376eb7-c760-5f65-95cd-761b16243008:CAUSES_CANDIDATE",
+            "evidence_families": [
+              "canonical_candidate_causal"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique CAUSES_CANDIDATE typée ATTESTED_CAUSALITY.",
+            "matched_tokens": [
+              "attest",
+              "causality"
+            ],
+            "relevance_score": 38
+          },
+          {
+            "rel_id": "rel_can_15510aacfa78ef13",
+            "layer": "v125",
+            "source_id": "fab4ec92-2177-55b0-aa9d-2a9671032624",
+            "source_title": "What",
+            "target_id": "c56b3077-efdf-5810-a6d7-30e871d1830f",
+            "target_title": "drought",
+            "relation_type": "ATTESTED_CAUSALITY",
+            "direction": "DIRECTED",
+            "source_tree": "T11",
+            "target_tree": "T11",
+            "cross_tree": false,
+            "origin_kind": "CANONICAL_PREDICATE",
+            "epistemic_stratum": "STRUCTURAL_RELATION",
+            "epistemic_stratum_note_fr": "Relation structurelle typée (ATTESTED_CAUSALITY) porteuse de conditions, limites ou transformations vérifiables.",
+            "conditions": [],
+            "limits": [],
+            "provenance": "uwg:canonical_edge:2fef50f1-b391-5c45-9605-833d204db1a9:CAUSES_CANDIDATE",
+            "evidence_families": [
+              "canonical_candidate_causal"
+            ],
+            "anti_ouroboros_status": "VERIFIED",
+            "justification_fr": "Relation canonique CAUSES_CANDIDATE typée ATTESTED_CAUSALITY.",
+            "matched_tokens": [
+              "attest",
+              "causality"
+            ],
+            "relevance_score": 38
+          }
+        ],
+        "rejected_or_downgraded_sample": [
+          {
+            "rel_id": "rel_can_429cc3a0e29f6278",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (CANONICAL_PREDICATE) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Relation canonique HAS_SOURCE_ASSERTION typée PROOF."
+          },
+          {
+            "rel_id": "rel_can_8560e6a9036ae75b",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (CANONICAL_PREDICATE) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Relation canonique HAS_SOURCE_ASSERTION typée PROOF."
+          },
+          {
+            "rel_id": "rel_can_b691c612cd38030a",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (CANONICAL_PREDICATE) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Relation canonique HAS_SOURCE_ASSERTION typée PROOF."
+          },
+          {
+            "rel_id": "rel_can_add2cf478eea3de3",
+            "relation_type": "PROOF",
+            "epistemic_stratum": "DOCUMENTARY_REFERENCE",
+            "decision": "DOWNGRADED_DOCUMENTARY_REFERENCE_NOT_LAW",
+            "reason_fr": "Référence documentaire (CANONICAL_PREDICATE) séparée des relations structurelles et preuves indépendantes.",
+            "justification_fr": "Relation canonique HAS_SOURCE_ASSERTION typée PROOF."
+          },
+          {
+            "rel_id": "rel_gpu_52a96101567d5c78",
+            "relation_type": "SEMANTIC_PROXIMITY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Proximité sémantique (cos=0.923, termes communs : atoms, between, can, cases) entre « Semantic source summary: 14.1 Fluids, Density, and » (T18) et « Candidate "
+          },
+          {
+            "rel_id": "rel_gpu_a10b4fd490e7f47d",
+            "relation_type": "SEMANTIC_PROXIMITY",
+            "epistemic_stratum": "SEMANTIC_PROXIMITY",
+            "decision": "DOWNGRADED_SEMANTIC_PROXIMITY_ADVISORY_ONLY",
+            "reason_fr": "Rapprochement sémantique conservé comme piste consultative, exclu des lois structurelles et preuves causales.",
+            "justification_fr": "Proximité sémantique (cos=0.641, termes communs : atoms, between, close, density) entre « Organized scientific synthesis: 14.1 Fluids, Densi » (T18) et « Candid"
+          }
+        ],
+        "regime_contradiction_check": {
+          "contradiction_detected": true,
+          "trigger_count": 1,
+          "triggers": [
+            {
+              "trigger_kind": "CORRELATION_NOT_CAUSALITY_INVARIANT",
+              "source_id": "uwg:v125:anti_ouroboros_correlation_not_causality",
+              "epistemic_stratum": "INDEPENDENT_PROOF",
+              "violated_limit": "SEMANTIC_PROXIMITY_IS_NOT_ATTESTED_CAUSALITY",
+              "detail_fr": "Invariant épistémique UWG/Anti-Ouroboros : la proximité sémantique (cosinus GPU) appartient à la strate SEMANTIC_PROXIMITY et ne suffit jamais à attester une causalité physique ou logique."
+            }
+          ],
+          "recommended_action": "REJECT_INVALID_TRANSFER_AND_PRESERVE_CONTRADICTION"
+        }
+      },
+      "organ_4stage_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_NATIVE_PREEMPTED_NO_UWG",
+          "live_executed": true,
+          "stage_1_reception": false,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "used_in_reasoning_attested": false,
+          "status_without_uwg": "SUCCESS",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": false,
+          "reciprocal_candidate_count": 0,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": []
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "52D0D88AA14E_metrics_trading.csv",
+              "score": 130
+            },
+            {
+              "title": "7F673887AD80_trading.response.json",
+              "score": 130
+            },
+            {
+              "title": "935B11688ECA_OBSIDIA_KERNEL_LANGUAGE_CANON_V1.md",
+              "score": 130
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 1,
+          "unresolved_kinds": [
+            "CONTRADICTION"
+          ],
+          "eligible_roles_routed": [
+            "COMPARATOR",
+            "CRITIC"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 1,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 1 demande(s) non résolue(s) (CONTRADICTION), rôles=['COMPARATOR', 'CRITIC'], validés=0/rejetés=1."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 7,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      },
+      "governance": {
+        "read_only": true,
+        "kx108_authority": "UNCHANGED",
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD"
+      },
+      "session_group": "SINGLE_TURN_EPISTEMIC",
+      "turn_in_session": 1
+    },
+    {
+      "status": "OK",
+      "version": "1.27",
+      "case_id": "T5_HONEST_GAP_T28_AXIOLOGY",
+      "timestamp": "2026-12-23T17:43:11.110589+00:00",
+      "question": "Quelle théorie axiologique normative fonde la hiérarchisation philosophique des valeurs ?",
+      "language": "fr",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3295.25,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_14__Arbre_de_la_Philosophie",
+          "ARBRE_28__Arbre_de_la_Valeur"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3268.74,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulté (lecture seule) : aucune connaissance attestée ne couvre « theorie, axiologique, normative, fonde, hierarchisation, philosophique, valeur » ; aucune explication n'est inventée.",
+        "dominant_trees": [
+          "ARBRE_14__Arbre_de_la_Philosophie",
+          "ARBRE_28__Arbre_de_la_Valeur"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [
+            "T14",
+            "T28"
+          ],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": [
+            {
+              "tree": "T14",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T28",
+              "provenance": "BRODY_READING_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "used_in_reasoning_attested": false,
+      "path_traversed": {
+        "intention": "GENERAL_INQUIRY",
+        "brody_dominant_trees": [
+          "ARBRE_14__Arbre_de_la_Philosophie",
+          "ARBRE_28__Arbre_de_la_Valeur"
+        ],
+        "uwg_matched_disciplines": [
+          {
+            "tax_id": "T11.2.2",
+            "name_fr": "Théorie des graphes, Topologie & Analyse spectrale"
+          },
+          {
+            "tax_id": "T14",
+            "name_fr": "Arbre de la Philosophie"
+          },
+          {
+            "tax_id": "T14.1",
+            "name_fr": "Épistémologie, Logique & Philosophie des sciences"
+          },
+          {
+            "tax_id": "T28.1",
+            "name_fr": "Éthique, Normes & Hiérarchisation des valeurs"
+          },
+          {
+            "tax_id": "T11.1.1",
+            "name_fr": "Mécanique quantique & Physique atomique/nucléaire"
+          }
+        ],
+        "uwg_cooperating_trees": [
+          {
+            "tree": "T14",
+            "provenance": "BRODY_READING_TREE"
+          },
+          {
+            "tree": "T28",
+            "provenance": "BRODY_READING_TREE"
+          }
+        ],
+        "controlled_paths": [],
+        "retained_relations_count": 0,
+        "rejected_or_downgraded_count": 0,
+        "retained_relations": [],
+        "rejected_or_downgraded_sample": [
+          {
+            "reason_code": "HARD_CANONICAL_GAP_ABSTENTION",
+            "detail_fr": "Lacune canonique attestée : aucune relation d'étendage n'est injectée pour masquer l'absence de connaissance primaire."
+          }
+        ],
+        "regime_contradiction_check": {
+          "contradiction_detected": false,
+          "trigger_count": 0,
+          "triggers": [],
+          "recommended_action": "HONEST_ABSTENTION_GAP"
+        }
+      },
+      "organ_4stage_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_ABSTENTION_AFTER_UWG_CONSULT",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": false,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": false,
+          "reciprocal_candidate_count": 0,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "HONEST_ABSTENTION_PRESERVED_AFTER_UWG_CONSULTATION"
+          ]
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_14__Arbre_de_la_Philosophie",
+            "ARBRE_28__Arbre_de_la_Valeur"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "D7D33E9D6797_THEORIE_VIVANTE.md",
+              "score": 220
+            },
+            {
+              "title": "335E498BAB61_ASSISTANT_THEORIQUE_DOCUMENTAIRE.md",
+              "score": 130
+            },
+            {
+              "title": "THEORIE_VIVANTE.md",
+              "score": 90
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 1,
+          "unresolved_requests_detected": 1,
+          "unresolved_kinds": [
+            "OTHER_EXPLICIT_UNRESOLVED"
+          ],
+          "eligible_roles_routed": [
+            "UNDERSTANDER",
+            "CRITIC"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 1,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 1 StateEntry reçus, 1 demande(s) non résolue(s) (OTHER_EXPLICIT_UNRESOLVED), rôles=['UNDERSTANDER', 'CRITIC'], validés=0/rejetés=1."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 1,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": false,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      },
+      "governance": {
+        "read_only": true,
+        "kx108_authority": "UNCHANGED",
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD"
+      },
+      "session_group": "SINGLE_TURN_HONEST_GAP",
+      "turn_in_session": 1
+    }
+  ],
+  "governance": {
+    "read_only": true,
+    "kx108_authority": "UNCHANGED",
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "sibling_repos_modified": false,
+    "parallel_brody_created": false
+  }
+}

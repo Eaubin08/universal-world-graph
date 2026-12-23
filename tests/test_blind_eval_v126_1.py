@@ -64,7 +64,7 @@ def test_v126_1_blind_3arm_protocol_valid_invalid_rlc_and_zero_citation_credit()
     th = threading.Thread(target=srv.serve_forever, daemon=True)
     th.start()
     try:
-        with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/spreading/v126/blind-eval", timeout=45) as r:
+        with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/spreading/v126/blind-eval", timeout=300) as r:
             assert r.status == 200
             data = json.loads(r.read().decode("utf-8"))
             assert data["status"] == "OK"

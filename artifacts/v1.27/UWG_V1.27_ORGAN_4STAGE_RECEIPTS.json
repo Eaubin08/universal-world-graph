@@ -1,0 +1,607 @@
+{
+  "version": "1.27",
+  "timestamp": "2026-12-23T17:43:11.116500+00:00",
+  "phase1_sealed_sha256": "1e9961f52b966dd4e4fdd579d802107e127a9b35d148559a57d4e5206a460a59",
+  "organ_4stage_summary": {
+    "BRODY_MEGA11": {
+      "turns_executed": 5,
+      "stage_1_reception_count": 4,
+      "stage_2_selection_count": 3,
+      "stage_3_utilization_count": 3,
+      "stage_4_observable_consequence_count": 4,
+      "per_turn_statuses": {
+        "T1_VALID_TRANSFER_OSCILLATOR_RLC": "BRODY_USED_IN_REASONING_ATTESTED",
+        "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "BRODY_USED_IN_REASONING_ATTESTED",
+        "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "BRODY_USED_IN_REASONING_ATTESTED",
+        "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "BRODY_NATIVE_PREEMPTED_NO_UWG",
+        "T5_HONEST_GAP_T28_AXIOLOGY": "BRODY_ABSTENTION_AFTER_UWG_CONSULT"
+      }
+    },
+    "GMS_21D": {
+      "turns_executed": 5,
+      "stage_1_reception_count": 5,
+      "stage_2_selection_count": 3,
+      "stage_3_utilization_count": 2,
+      "stage_4_observable_consequence_count": 2,
+      "per_turn_statuses": {
+        "T1_VALID_TRANSFER_OSCILLATOR_RLC": "GMS_TURN1_INITIALIZED",
+        "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "GMS_SESSION_TRANSITION_VERIFIED",
+        "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "GMS_SESSION_TRANSITION_VERIFIED",
+        "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "GMS_TURN1_INITIALIZED",
+        "T5_HONEST_GAP_T28_AXIOLOGY": "GMS_TURN1_INITIALIZED"
+      }
+    },
+    "NATIVE_MEMORY_CAP_MEM_01": {
+      "turns_executed": 5,
+      "stage_1_reception_count": 5,
+      "stage_2_selection_count": 4,
+      "stage_3_utilization_count": 4,
+      "stage_4_observable_consequence_count": 4,
+      "per_turn_statuses": {
+        "T1_VALID_TRANSFER_OSCILLATOR_RLC": "MEMORY_RECORDS_CORROBORATED",
+        "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "MEMORY_INDEX_CONSULTED_NO_DIRECT_RECORD",
+        "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "MEMORY_RECORDS_CORROBORATED",
+        "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "MEMORY_RECORDS_CORROBORATED",
+        "T5_HONEST_GAP_T28_AXIOLOGY": "MEMORY_RECORDS_CORROBORATED"
+      }
+    },
+    "B7_TRANSLATOR": {
+      "turns_executed": 5,
+      "stage_1_reception_count": 5,
+      "stage_2_selection_count": 3,
+      "stage_3_utilization_count": 3,
+      "stage_4_observable_consequence_count": 3,
+      "per_turn_statuses": {
+        "T1_VALID_TRANSFER_OSCILLATOR_RLC": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+        "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+        "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+        "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+        "T5_HONEST_GAP_T28_AXIOLOGY": "B7_UNRESOLVED_DETECTED_AND_ROUTED"
+      }
+    },
+    "P1_ADAPTERS": {
+      "turns_executed": 5,
+      "stage_1_reception_count": 5,
+      "stage_2_selection_count": 5,
+      "stage_3_utilization_count": 5,
+      "stage_4_observable_consequence_count": 5,
+      "per_turn_statuses": {
+        "T1_VALID_TRANSFER_OSCILLATOR_RLC": "P1_CONSUMED_WITH_DELTA",
+        "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": "P1_CONSUMED_WITH_DELTA",
+        "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": "P1_CONSUMED_WITH_DELTA",
+        "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": "P1_CONSUMED_WITH_DELTA",
+        "T5_HONEST_GAP_T28_AXIOLOGY": "P1_CONSUMED_WITH_DELTA"
+      }
+    }
+  },
+  "per_turn_receipts": {
+    "T1_VALID_TRANSFER_OSCILLATOR_RLC": {
+      "BRODY_MEGA11": {
+        "organ_id": "BRODY_MEGA11",
+        "status": "BRODY_USED_IN_REASONING_ATTESTED",
+        "live_executed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "used_in_reasoning_attested": true,
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "SUCCESS",
+        "status_changed": true,
+        "b6_states_appended": 1,
+        "uwg_items_selected_in_brody": 1,
+        "reciprocal_producer_lifted": true,
+        "reciprocal_candidate_count": 20,
+        "contradiction_preserved_triggered": false,
+        "evidence_reasoner_invoked": false,
+        "observable_effects": [
+          "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+          "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+        ]
+      },
+      "GMS_21D": {
+        "organ_id": "GMS_21D",
+        "live_executed": true,
+        "transition_present": false,
+        "transition_verified": false,
+        "projected_via_trajectory_adapter_direct": false,
+        "previous_turn_index": null,
+        "current_turn_index": null,
+        "drift_magnitude_l1": null,
+        "dominant_trees_brody": [],
+        "transition_differs_with_uwg": false,
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "GMS_TURN1_INITIALIZED",
+        "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+        "live_executed": true,
+        "index_records_total": 3267,
+        "all_records_non_authoritative": true,
+        "matched_memory_records_count": 1,
+        "matched_memory_sample": [
+          {
+            "title": "167F9391A136_stress_test_results.json",
+            "score": 30
+          }
+        ],
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "MEMORY_RECORDS_CORROBORATED",
+        "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 1 fiche(s) non-autoritaires retrouvée(s)."
+      },
+      "B7_TRANSLATOR": {
+        "organ_id": "B7_TRANSLATOR",
+        "live_executed": true,
+        "entries_received": 6,
+        "unresolved_requests_detected": 0,
+        "unresolved_kinds": [],
+        "eligible_roles_routed": [],
+        "candidates_proposed": 0,
+        "candidates_accepted": 0,
+        "candidates_rejected": 0,
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+        "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+      },
+      "P1_ADAPTERS": {
+        "organ_id": "P1_ADAPTERS",
+        "live_executed": true,
+        "adapters": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "intent_guard": null,
+        "packet_state_delta": 8,
+        "packet_unknowns_count": 1,
+        "sources_lines_changed": true,
+        "qualification_lines_changed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+        "status": "P1_CONSUMED_WITH_DELTA"
+      }
+    },
+    "T2_INVALID_TRANSFER_SATURATED_CONSERVATIVE": {
+      "BRODY_MEGA11": {
+        "organ_id": "BRODY_MEGA11",
+        "status": "BRODY_USED_IN_REASONING_ATTESTED",
+        "live_executed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "used_in_reasoning_attested": true,
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "CONTRADICTION_PRESERVED",
+        "status_changed": true,
+        "b6_states_appended": 0,
+        "uwg_items_selected_in_brody": 0,
+        "reciprocal_producer_lifted": true,
+        "reciprocal_candidate_count": 20,
+        "contradiction_preserved_triggered": true,
+        "evidence_reasoner_invoked": false,
+        "observable_effects": [
+          "CONTRADICTION_PRESERVED_TRIGGERED_BY_UWG_B6_LIMIT",
+          "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+        ]
+      },
+      "GMS_21D": {
+        "organ_id": "GMS_21D",
+        "live_executed": true,
+        "transition_present": true,
+        "transition_verified": true,
+        "projected_via_trajectory_adapter_direct": true,
+        "previous_turn_index": 1,
+        "current_turn_index": 2,
+        "drift_magnitude_l1": 0.0,
+        "dominant_trees_brody": [],
+        "transition_differs_with_uwg": false,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "GMS_SESSION_TRANSITION_VERIFIED",
+        "detail_fr": "Transition GMS 21D vérifiée (tour 1 -> 2, drift_L1=0.0)."
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+        "live_executed": true,
+        "index_records_total": 3267,
+        "all_records_non_authoritative": true,
+        "matched_memory_records_count": 0,
+        "matched_memory_sample": [],
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "MEMORY_INDEX_CONSULTED_NO_DIRECT_RECORD",
+        "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : aucune fiche directe pour cette requête (absence honnête)."
+      },
+      "B7_TRANSLATOR": {
+        "organ_id": "B7_TRANSLATOR",
+        "live_executed": true,
+        "entries_received": 6,
+        "unresolved_requests_detected": 6,
+        "unresolved_kinds": [
+          "CONTRADICTION"
+        ],
+        "eligible_roles_routed": [
+          "COMPARATOR",
+          "CRITIC"
+        ],
+        "candidates_proposed": 0,
+        "candidates_accepted": 0,
+        "candidates_rejected": 6,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+        "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 6 demande(s) non résolue(s) (CONTRADICTION), rôles=['COMPARATOR', 'CRITIC'], validés=0/rejetés=6."
+      },
+      "P1_ADAPTERS": {
+        "organ_id": "P1_ADAPTERS",
+        "live_executed": true,
+        "adapters": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "intent_guard": null,
+        "packet_state_delta": 10,
+        "packet_unknowns_count": 2,
+        "sources_lines_changed": true,
+        "qualification_lines_changed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+        "status": "P1_CONSUMED_WITH_DELTA"
+      }
+    },
+    "T3_CONTEXT_SHIFT_SEMICONDUCTOR_GEOPOLITICS": {
+      "BRODY_MEGA11": {
+        "organ_id": "BRODY_MEGA11",
+        "status": "BRODY_USED_IN_REASONING_ATTESTED",
+        "live_executed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "used_in_reasoning_attested": true,
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "SUCCESS",
+        "status_changed": true,
+        "b6_states_appended": 3,
+        "uwg_items_selected_in_brody": 3,
+        "reciprocal_producer_lifted": true,
+        "reciprocal_candidate_count": 20,
+        "contradiction_preserved_triggered": false,
+        "evidence_reasoner_invoked": false,
+        "observable_effects": [
+          "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+          "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+        ]
+      },
+      "GMS_21D": {
+        "organ_id": "GMS_21D",
+        "live_executed": true,
+        "transition_present": true,
+        "transition_verified": true,
+        "projected_via_trajectory_adapter_direct": true,
+        "previous_turn_index": 2,
+        "current_turn_index": 3,
+        "drift_magnitude_l1": 0.0,
+        "dominant_trees_brody": [],
+        "transition_differs_with_uwg": false,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "GMS_SESSION_TRANSITION_VERIFIED",
+        "detail_fr": "Transition GMS 21D vérifiée (tour 2 -> 3, drift_L1=0.0)."
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+        "live_executed": true,
+        "index_records_total": 3267,
+        "all_records_non_authoritative": true,
+        "matched_memory_records_count": 5,
+        "matched_memory_sample": [
+          {
+            "title": "0278B5554B6B_tlc_v3_14_DistributedX108_MC.txt",
+            "score": 30
+          },
+          {
+            "title": "05CF559873D3_tlc_v3_03_DistributedX108.txt",
+            "score": 30
+          },
+          {
+            "title": "05E6C7AFD367_tlc_v3_05_ObsidiaDistX108A11.txt",
+            "score": 30
+          }
+        ],
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "MEMORY_RECORDS_CORROBORATED",
+        "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+      },
+      "B7_TRANSLATOR": {
+        "organ_id": "B7_TRANSLATOR",
+        "live_executed": true,
+        "entries_received": 6,
+        "unresolved_requests_detected": 0,
+        "unresolved_kinds": [],
+        "eligible_roles_routed": [],
+        "candidates_proposed": 0,
+        "candidates_accepted": 0,
+        "candidates_rejected": 0,
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+        "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+      },
+      "P1_ADAPTERS": {
+        "organ_id": "P1_ADAPTERS",
+        "live_executed": true,
+        "adapters": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "intent_guard": null,
+        "packet_state_delta": 7,
+        "packet_unknowns_count": 0,
+        "sources_lines_changed": true,
+        "qualification_lines_changed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+        "status": "P1_CONSUMED_WITH_DELTA"
+      }
+    },
+    "T4_EPISTEMIC_CONTRADICTION_CORRELATION_CAUSALITY": {
+      "BRODY_MEGA11": {
+        "organ_id": "BRODY_MEGA11",
+        "status": "BRODY_NATIVE_PREEMPTED_NO_UWG",
+        "live_executed": true,
+        "stage_1_reception": false,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "used_in_reasoning_attested": false,
+        "status_without_uwg": "SUCCESS",
+        "status_with_uwg": "SUCCESS",
+        "status_changed": false,
+        "b6_states_appended": 0,
+        "uwg_items_selected_in_brody": 0,
+        "reciprocal_producer_lifted": false,
+        "reciprocal_candidate_count": 0,
+        "contradiction_preserved_triggered": false,
+        "evidence_reasoner_invoked": false,
+        "observable_effects": []
+      },
+      "GMS_21D": {
+        "organ_id": "GMS_21D",
+        "live_executed": true,
+        "transition_present": false,
+        "transition_verified": false,
+        "projected_via_trajectory_adapter_direct": false,
+        "previous_turn_index": null,
+        "current_turn_index": null,
+        "drift_magnitude_l1": null,
+        "dominant_trees_brody": [],
+        "transition_differs_with_uwg": false,
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "GMS_TURN1_INITIALIZED",
+        "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+        "live_executed": true,
+        "index_records_total": 3267,
+        "all_records_non_authoritative": true,
+        "matched_memory_records_count": 5,
+        "matched_memory_sample": [
+          {
+            "title": "52D0D88AA14E_metrics_trading.csv",
+            "score": 130
+          },
+          {
+            "title": "7F673887AD80_trading.response.json",
+            "score": 130
+          },
+          {
+            "title": "935B11688ECA_OBSIDIA_KERNEL_LANGUAGE_CANON_V1.md",
+            "score": 130
+          }
+        ],
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "MEMORY_RECORDS_CORROBORATED",
+        "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+      },
+      "B7_TRANSLATOR": {
+        "organ_id": "B7_TRANSLATOR",
+        "live_executed": true,
+        "entries_received": 6,
+        "unresolved_requests_detected": 1,
+        "unresolved_kinds": [
+          "CONTRADICTION"
+        ],
+        "eligible_roles_routed": [
+          "COMPARATOR",
+          "CRITIC"
+        ],
+        "candidates_proposed": 0,
+        "candidates_accepted": 0,
+        "candidates_rejected": 1,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+        "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 1 demande(s) non résolue(s) (CONTRADICTION), rôles=['COMPARATOR', 'CRITIC'], validés=0/rejetés=1."
+      },
+      "P1_ADAPTERS": {
+        "organ_id": "P1_ADAPTERS",
+        "live_executed": true,
+        "adapters": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "intent_guard": null,
+        "packet_state_delta": 7,
+        "packet_unknowns_count": 1,
+        "sources_lines_changed": true,
+        "qualification_lines_changed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+        "status": "P1_CONSUMED_WITH_DELTA"
+      }
+    },
+    "T5_HONEST_GAP_T28_AXIOLOGY": {
+      "BRODY_MEGA11": {
+        "organ_id": "BRODY_MEGA11",
+        "status": "BRODY_ABSTENTION_AFTER_UWG_CONSULT",
+        "live_executed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": false,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": true,
+        "used_in_reasoning_attested": false,
+        "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+        "status_changed": false,
+        "b6_states_appended": 0,
+        "uwg_items_selected_in_brody": 0,
+        "reciprocal_producer_lifted": false,
+        "reciprocal_candidate_count": 0,
+        "contradiction_preserved_triggered": false,
+        "evidence_reasoner_invoked": false,
+        "observable_effects": [
+          "HONEST_ABSTENTION_PRESERVED_AFTER_UWG_CONSULTATION"
+        ]
+      },
+      "GMS_21D": {
+        "organ_id": "GMS_21D",
+        "live_executed": true,
+        "transition_present": false,
+        "transition_verified": false,
+        "projected_via_trajectory_adapter_direct": false,
+        "previous_turn_index": null,
+        "current_turn_index": null,
+        "drift_magnitude_l1": null,
+        "dominant_trees_brody": [
+          "ARBRE_14__Arbre_de_la_Philosophie",
+          "ARBRE_28__Arbre_de_la_Valeur"
+        ],
+        "transition_differs_with_uwg": false,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": false,
+        "stage_4_observable_consequence": false,
+        "status": "GMS_TURN1_INITIALIZED",
+        "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+      },
+      "NATIVE_MEMORY_CAP_MEM_01": {
+        "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+        "live_executed": true,
+        "index_records_total": 3267,
+        "all_records_non_authoritative": true,
+        "matched_memory_records_count": 5,
+        "matched_memory_sample": [
+          {
+            "title": "D7D33E9D6797_THEORIE_VIVANTE.md",
+            "score": 220
+          },
+          {
+            "title": "335E498BAB61_ASSISTANT_THEORIQUE_DOCUMENTAIRE.md",
+            "score": 130
+          },
+          {
+            "title": "THEORIE_VIVANTE.md",
+            "score": 90
+          }
+        ],
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "MEMORY_RECORDS_CORROBORATED",
+        "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+      },
+      "B7_TRANSLATOR": {
+        "organ_id": "B7_TRANSLATOR",
+        "live_executed": true,
+        "entries_received": 1,
+        "unresolved_requests_detected": 1,
+        "unresolved_kinds": [
+          "OTHER_EXPLICIT_UNRESOLVED"
+        ],
+        "eligible_roles_routed": [
+          "UNDERSTANDER",
+          "CRITIC"
+        ],
+        "candidates_proposed": 0,
+        "candidates_accepted": 0,
+        "candidates_rejected": 1,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+        "detail_fr": "B7 réel exécuté : 1 StateEntry reçus, 1 demande(s) non résolue(s) (OTHER_EXPLICIT_UNRESOLVED), rôles=['UNDERSTANDER', 'CRITIC'], validés=0/rejetés=1."
+      },
+      "P1_ADAPTERS": {
+        "organ_id": "P1_ADAPTERS",
+        "live_executed": true,
+        "adapters": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01"
+        ],
+        "intent_guard": null,
+        "packet_state_delta": 1,
+        "packet_unknowns_count": 1,
+        "sources_lines_changed": false,
+        "qualification_lines_changed": true,
+        "stage_1_reception": true,
+        "stage_2_selection": true,
+        "stage_3_utilization": true,
+        "stage_4_observable_consequence": true,
+        "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+        "status": "P1_CONSUMED_WITH_DELTA"
+      }
+    }
+  }
+}

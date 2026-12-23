@@ -207,6 +207,7 @@ def _test_native_stale_server_recovery(shot_dir: Path) -> dict[str, Any]:
                 or self.path.startswith("/v1/obsidia/v124/arbres34-anchor")
                 or self.path.startswith("/v1/spreading/v125/summary")
                 or self.path.startswith("/v1/spreading/v126/summary")
+                or self.path.startswith("/v1/obsidia/v127/bridge-status")
             ):
                 body = json.dumps({"status": "FORBIDDEN", "error": "READ_ONLY_CONSUMER_MODE"}).encode()
                 self.send_response(403)

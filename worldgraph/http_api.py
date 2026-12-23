@@ -293,6 +293,27 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     from .blind_eval_v126_1 import run_blind_3arm_comparison_v126_1
                     with engine.store._lock:
                         result=run_blind_3arm_comparison_v126_1(engine.store.db)
+                elif parsed.path=="/v1/obsidia/v127/bridge-status":
+                    from .brody_mega11_bridge_v127 import get_bridge_status_v127
+                    with engine.store._lock:
+                        result=get_bridge_status_v127(engine.store.db)
+                elif parsed.path=="/v1/obsidia/v127/qualify-links":
+                    from .brody_mega11_bridge_v127 import qualify_relations_on_consumption_v127
+                    with engine.store._lock:
+                        result=qualify_relations_on_consumption_v127(engine.store.db,query.get("q",[""])[0])
+                elif parsed.path=="/v1/obsidia/v127/live-turn":
+                    from .brody_mega11_bridge_v127 import run_brody_mega11_live_ab_turn_v127
+                    srv_port=self.server.server_address[1]
+                    q_txt=query.get("q",[""])[0]
+                    if not q_txt.strip():
+                        raise ValueError("q is required")
+                    lang_txt=query.get("lang",["en"])[0]
+                    result=run_brody_mega11_live_ab_turn_v127(
+                        q_txt,
+                        uwg_base_url=f"http://127.0.0.1:{srv_port}",
+                        language=lang_txt if lang_txt in {"fr","en"} else "en",
+                        case_id="HTTP_LIVE_TURN",
+                    )
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120
