@@ -1409,10 +1409,10 @@
     }
   }
 
-  /* ── Space 2: Autonomous Stack Obsidia Explorer (V1.22.2) ── */
+  /* ── Space 2: Autonomous Stack Obsidia Explorer (V1.22.3) ── */
   const stackState = {
     organ: "ALL",
-    integration: "ALL",
+    integration: "ADAPTER_AVAILABLE", // Default on open: Tous les organes + Disponible via adaptateur P1 (29 items)
     tax_id: "",
     selected_id: null,
     selected_kind: null, // "item" | "tax" | "organ"
@@ -1465,7 +1465,7 @@
 
   function renderStackPathBar() {
     const bar = document.getElementById("stackPathBar");
-    const segs = [{ label: "Stack Obsidia", action: () => navigateStack({ organ: "ALL", integration: "ALL", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null }) }];
+    const segs = [{ label: "Stack Obsidia", action: () => navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" }) }];
     if (stackState.organ && stackState.organ !== "ALL") {
       segs.push({ label: "Organe : " + stackState.organ, action: () => navigateStack({ tax_id: "", focused_item_id: null, selected_id: stackState.organ, selected_kind: "organ" }) });
     }
@@ -1604,6 +1604,18 @@
       '</g>'
     );
 
+    if (displayItems.length === 0) {
+      const emptyMsg = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11"
+        ? "Aucun élément mobilisé dans le raisonnement Brody à ce stade (USED_IN_REASONING = 0)"
+        : "Aucun élément dans ce filtre — utilisez l'arborescence ou changez de niveau d'intégration";
+      parts.push(
+        '<g transform="translate(' + cx + ',' + (cy + 78) + ')">' +
+        '<rect x="-285" y="-18" width="570" height="36" rx="10" fill="rgba(16,23,41,0.95)" stroke="#a78bfa" stroke-width="1.4" />' +
+        '<text text-anchor="middle" y="5" fill="#e9ddff" font-size="11.5" font-weight="700">' + esc(emptyMsg) + '</text>' +
+        '</g>'
+      );
+    }
+
     // Item nodes
     displayItems.forEach(it => {
       const p = pos[it.id];
@@ -1684,11 +1696,19 @@
     // 3. Selected a Stack knowledge item / gap / excluded object
     const selItem = items.find(x => x.id === stackState.selected_id) || items[0];
     if (!selItem) {
+      const isBrodyZero = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11";
       box.innerHTML =
-        '<div class="inspector-card"><h3>Aucun élément dans ce filtre</h3>' +
-        '<p class="muted">' + (stackState.integration === "USED_IN_REASONING"
-          ? "Aucune connaissance n'est encore marquée USED_IN_REASONING (Brody MEGA11 non raccordé = 0). Les connaissances qualifiées disponibles via les adaptateurs P1 sont visibles sous le filtre « Disponible via adaptateur P1 »."
-          : "Élargissez le filtre Organe ou Niveau d'intégration.") + '</p></div>';
+        '<div class="inspector-card">' +
+        '<div class="pill-row"><span class="tag t-mem">Statut honnête · 0 élément</span></div>' +
+        '<h3>' + (isBrodyZero ? "Aucun élément mobilisé dans le raisonnement Brody à ce stade" : "Aucun élément dans ce filtre") + '</h3>' +
+        '<p class="muted">' + (isBrodyZero
+          ? "Le moteur conversationnel Brody MEGA11 n'est pas encore raccordé (USED_IN_REASONING = 0). Aucune promotion artificielle n'est affichée. Les 29 éléments de référence disponibles via les adaptateurs P1 restent consultables en un clic."
+          : "Aucun élément ne correspond à la combinaison Organe / Branche / Intégration actuelle. L'arborescence à gauche reste entièrement navigable.") + '</p>' +
+        '<button class="btn-green" id="btnStackResetToP1" style="width:100%;margin-top:6px;">Afficher les éléments disponibles via adaptateur P1</button>' +
+        '</div>';
+      document.getElementById("btnStackResetToP1").addEventListener("click", () => {
+        navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null });
+      });
       return;
     }
 
@@ -1766,12 +1786,32 @@
     document.getElementById("stackOrganFilter").value = stackState.organ;
     document.getElementById("stackIntegFilter").value = stackState.integration;
 
-    const data = await apiStackScope({
-      organ: stackState.organ,
-      integration: stackState.integration,
-      tax_id: stackState.tax_id,
-      question: stackState.question
-    }, bypassCache);
+    let data;
+    try {
+      data = await apiStackScope({
+        organ: stackState.organ,
+        integration: stackState.integration,
+        tax_id: stackState.tax_id,
+        question: stackState.question
+      }, bypassCache);
+    } catch (err) {
+      const msg = String(err && err.message ? err.message : err);
+      out.innerHTML =
+        '<div class="inspector-card stack-not-acquired-card">' +
+        '<h3>Impossible de joindre /v1/obsidia/v122/stack-scope</h3>' +
+        '<p class="muted">Détail : <code>' + esc(msg) + '</code></p>' +
+        '<p class="muted">Un ancien serveur UWG est peut-être lancé sur le port 8765. Relancez via <code>.\\scripts\\launch_uwg_explorer_v122.ps1</code> ou cliquez sur Réessayer.</p>' +
+        '<button class="btn-green" id="btnStackRetryLoad">Réessayer</button></div>';
+      document.getElementById("stackInspector").innerHTML =
+        '<div class="inspector-card stack-not-acquired-card"><h3>Diagnostic Stack Obsidia</h3><p class="muted">' + esc(msg) + '</p></div>';
+      const rb = document.getElementById("btnStackRetryLoad");
+      if (rb) rb.addEventListener("click", () => renderStackWorkspace(true));
+      return;
+    }
+    if (!data || data.status !== "OK") {
+      out.innerHTML = '<div class="inspector-card stack-not-acquired-card"><h3>Réponse inattendue de la Stack Obsidia</h3><p class="muted">' + esc(JSON.stringify(data || {})) + '</p></div>';
+      return;
+    }
     stackState.scopeData = data;
 
     const c = data.counts || {};
@@ -1853,6 +1893,16 @@
       }).join("") : '<div class="muted" style="padding:14px;">Aucun élément pour ce filtre (ex. USED_IN_REASONING = 0 tant que Brody MEGA11 n\'est pas raccordé).</div>') +
       '</div></div>';
 
+    if (!fItems.length) {
+      const emptyBannerMsg = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11"
+        ? "Aucun élément mobilisé dans le raisonnement Brody à ce stade (USED_IN_REASONING = 0). Les organes et l'arborescence à gauche restent navigables."
+        : "Aucun élément ne correspond à ce filtre. L'arborescence à gauche reste entièrement navigable.";
+      html = html.replace(
+        '<div class="muted" style="padding:14px;">Aucun élément pour ce filtre (ex. USED_IN_REASONING = 0 tant que Brody MEGA11 n\'est pas raccordé).</div>',
+        '<div class="inspector-card" style="grid-column:1/-1;"><h3>' + esc(emptyBannerMsg) + '</h3><p class="muted" style="margin:4px 0 0;">Sélectionnez « Disponible via adaptateur P1 » pour afficher les ' + (c.adapter_available || 29) + ' éléments de référence réellement transmis aux adaptateurs P1.</p></div>'
+      );
+    }
+
     out.innerHTML = html;
 
     // EVERY click inside Stack Obsidia stays inside Stack Obsidia!
@@ -1892,7 +1942,7 @@
     try {
       renderTreeSidebar(document.getElementById("sidebarFilter").value || "");
       if (state.space === "stack") {
-        await renderStack(state.stack_q || document.getElementById("stackInput").value, mySeq);
+        await renderStack(state.stack_q || "", mySeq);
       } else {
         await renderUniverse(bypassCache, mySeq);
       }
@@ -2037,7 +2087,7 @@
 
     // Autonomous Stack Obsidia controls & own history
     document.getElementById("btnStackHome").addEventListener("click", () => {
-      navigateStack({ organ: "ALL", integration: "ALL", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" });
+      navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" });
     });
     document.getElementById("btnStackBack").addEventListener("click", () => {
       if (stackState.histIdx > 0) {
@@ -2070,7 +2120,7 @@
 
     document.getElementById("btnStackRun").addEventListener("click", () => {
       const q = document.getElementById("stackInput").value.trim();
-      if (q) navigateStack({ question: q, focused_item_id: null });
+      if (q) navigateStack({ question: q, tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null });
     });
     document.getElementById("stackInput").addEventListener("keydown", e => {
       if (e.key === "Enter") document.getElementById("btnStackRun").click();
@@ -2079,7 +2129,7 @@
       btn.addEventListener("click", () => {
         const q = btn.getAttribute("data-q");
         document.getElementById("stackInput").value = q;
-        navigateStack({ question: q, focused_item_id: null });
+        navigateStack({ question: q, tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null });
       });
     });
 

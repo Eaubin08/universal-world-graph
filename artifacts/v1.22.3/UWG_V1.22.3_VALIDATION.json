@@ -1,0 +1,112 @@
+{
+  "version": "1.22.3",
+  "timestamp": "2026-12-23T02:02:31.195946+00:00",
+  "canonical_db_bytes_unchanged": 3494367232,
+  "root_cause_fixed": "An already-running older worldgraph.cli server on 127.0.0.1:8765 returned HTTP 403 on /v1/obsidia/v122/stack-scope while lib.rs only checked TCP connect, and app.js had no error guard around apiStackScope(). Fixed in Rust (active HTTP 200 compatibility probe + automatic managed read-only V1.22.3 server on free loopback port if 8765 is stale, without killing existing processes) + JS (default ALL organs + ADAPTER_AVAILABLE 29 items, clear zero-result Brody explanation keeping sidebar navigable, explicit try/catch diagnostics).",
+  "native_stale_server_recovery": {
+    "stale_port_tested": 55105,
+    "window_title": "Universal World Graph — Knowledge Explorer V1.22.3 (Tree34 · Stack Obsidia Autonome)",
+    "managed_compatible_server_spawned": true,
+    "spawned_python_children": 1,
+    "univers_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.22.3/screenshots/01_native_rust_univers_stale_recovery.png",
+      "screenshot_bytes": 207564,
+      "dark_theme_pixel_ratio": 0.8619,
+      "bright_white_pixel_ratio": 0.0545,
+      "green_p1_accent_ratio": 0.0102,
+      "styled_dark_ui_confirmed": true
+    },
+    "stack_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.22.3/screenshots/02_native_rust_stack_obsidia_live.png",
+      "screenshot_bytes": 218184,
+      "dark_theme_pixel_ratio": 0.8769,
+      "bright_white_pixel_ratio": 0.045,
+      "green_p1_accent_ratio": 0.0175,
+      "styled_dark_ui_confirmed": true
+    }
+  },
+  "native_cold_start": {
+    "cold_start_port": 50369,
+    "window_title": "Universal World Graph — Knowledge Explorer V1.22.3 (Tree34 · Stack Obsidia Autonome)",
+    "auto_started_server_200_ok": true,
+    "adapter_available_items": 29,
+    "used_in_reasoning_count": 0
+  },
+  "screenshots": [
+    {
+      "file": "artifacts/v1.22.3/screenshots/01_native_rust_univers_stale_recovery.png",
+      "bytes": 207564,
+      "view": "Fenêtre native Rust/Tauri — Univers global (après reprise sur serveur 403 existant)"
+    },
+    {
+      "file": "artifacts/v1.22.3/screenshots/02_native_rust_stack_obsidia_live.png",
+      "bytes": 218184,
+      "view": "Fenêtre native Rust/Tauri — Stack Obsidia ouverte dans le binaire réel"
+    },
+    {
+      "file": "artifacts/v1.22.3/screenshots/03_stack_default_29_adapter_p1.png",
+      "bytes": 324933,
+      "view": "Stack Obsidia à l'ouverture — Défaut Tous les organes + Disponible via adaptateur P1 (29 éléments)"
+    },
+    {
+      "file": "artifacts/v1.22.3/screenshots/04_stack_zero_brody_reasoning_honest.png",
+      "bytes": 268740,
+      "view": "Filtre Mobilisé dans le raisonnement (0) — Explication claire + organes & arborescence toujours navigables"
+    },
+    {
+      "file": "artifacts/v1.22.3/screenshots/05_stack_live_analyze_and_inspector.png",
+      "bytes": 312948,
+      "view": "Analyser en direct — Graphe & inspecteur autonome alimentés dans Stack Obsidia"
+    }
+  ],
+  "journeys_passed": 4,
+  "journeys": [
+    {
+      "journey": "J1_STACK_DEFAULT_OPEN_ALL_ORGANS_AND_29_P1_ITEMS",
+      "status": "PASS",
+      "observed": {
+        "organ": "ALL",
+        "integration": "ADAPTER_AVAILABLE",
+        "cards": 29,
+        "graph_nodes": 14,
+        "tree_branches": 16
+      }
+    },
+    {
+      "journey": "J2_ZERO_BRODY_FILTER_KEEPS_SIDEBAR_AND_EXPLAINS_CLEARLY",
+      "status": "PASS",
+      "observed": {
+        "brody_zero_msg_in_graph_and_inspector": true,
+        "organs_still_5": true,
+        "tree_still_navigable": true
+      }
+    },
+    {
+      "journey": "J3_ANALYSER_EN_DIRECT_CLICK_ITEM_AND_STACK_BACK_FORWARD",
+      "status": "PASS",
+      "observed": {
+        "stayed_in_stack": true,
+        "live_chain_rendered": true,
+        "stack_back_ok": true
+      }
+    },
+    {
+      "journey": "J4_EXPLICIT_GLOBAL_JUMP_AND_UNIVERS_INTACT",
+      "status": "PASS",
+      "observed": {
+        "univers_active": true,
+        "title": "Harmonic Series"
+      }
+    }
+  ]
+}

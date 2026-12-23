@@ -51,7 +51,7 @@ impl UwgApiClient {
             ));
         }
         let http = reqwest::Client::builder()
-            .timeout(Duration::from_secs(25))
+            .timeout(Duration::from_secs(45))
             .pool_max_idle_per_host(6)
             .build()
             .map_err(|e| format!("Failed to build HTTP client: {e}"))?;

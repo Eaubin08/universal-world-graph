@@ -1516,23 +1516,34 @@ def _build_base_stack_catalog_v122_2(conn: sqlite3.Connection) -> dict[str, Any]
         else:
             entry["not_integrated_count"] += 1
         entry["organs"].update(organ_ids)
-        # Ensure ancestor tree root exists in stack sidebar hierarchy
+        # Propagate counts upward to parent branch so Stack Tree34 folder badges reflect real totals
         pid = info.get("parent_id")
-        if pid and pid not in tree_nodes_touched and pid in tax_by_id:
+        while pid and pid in tax_by_id:
             pinfo = tax_by_id[pid]
-            tree_nodes_touched[pid] = {
-                "tax_id": pid,
-                "parent_id": pinfo.get("parent_id"),
-                "tree_id": pinfo.get("tree_id"),
-                "depth": pinfo.get("depth", 0),
-                "name_fr": pinfo.get("name_fr", pid),
-                "definition_fr": pinfo.get("definition_fr", ""),
-                "category_id": pinfo.get("category_id", "I"),
-                "adapter_available_count": 0,
-                "used_in_reasoning_count": 0,
-                "not_integrated_count": 0,
-                "organs": set(organ_ids),
-            }
+            pentry = tree_nodes_touched.get(pid)
+            if pentry is None:
+                pentry = {
+                    "tax_id": pid,
+                    "parent_id": pinfo.get("parent_id"),
+                    "tree_id": pinfo.get("tree_id"),
+                    "depth": pinfo.get("depth", 0),
+                    "name_fr": pinfo.get("name_fr", pid),
+                    "definition_fr": pinfo.get("definition_fr", ""),
+                    "category_id": pinfo.get("category_id", "I"),
+                    "adapter_available_count": 0,
+                    "used_in_reasoning_count": 0,
+                    "not_integrated_count": 0,
+                    "organs": set(),
+                }
+                tree_nodes_touched[pid] = pentry
+            if integration_lvl == "ADAPTER_AVAILABLE":
+                pentry["adapter_available_count"] += 1
+            elif integration_lvl == "USED_IN_REASONING":
+                pentry["used_in_reasoning_count"] += 1
+            else:
+                pentry["not_integrated_count"] += 1
+            pentry["organs"].update(organ_ids)
+            pid = pinfo.get("parent_id")
 
     for q in STACK_REFERENCE_PROBES_V122_2:
         v119 = search_semantic_relevance_v119(conn, q, limit_qualified=6, limit_rejected=4)
@@ -1699,16 +1710,17 @@ def build_obsidia_stack_scope_v122_2(
         infl = verify_obsidia_consumer_influence_v120(conn, q)
         active_chain = {"question": q, "v119": v119, "context_packet": ctx, "influence": infl}
 
-        # Merge any newly surfaced qualified premises / gaps / rejected objects from the live question into the view
-        known_ids = {it["id"] for it in items}
+        # Prioritize newly surfaced or matched qualified premises from the live question at the top of items
+        live_ids = [u["id"] for u in v119.get("qualified_for_premise", [])]
+        live_set = set(live_ids)
+        by_id = {it["id"]: it for it in items}
         disciplines = v119.get("pipeline", {}).get("3_taxonomy_scope", {}).get("matched_disciplines", [])
         ptax = disciplines[0]["tax_id"] if disciplines else "T11"
         ptax_name = disciplines[0]["name_fr"] if disciplines else "Arbre de la Science"
         p1_ok = bool(infl.get("consumer_influence_verification", {}).get("obsidia_p1_adapters_available"))
         for u in v119.get("qualified_for_premise", []):
-            if u["id"] not in known_ids:
-                known_ids.add(u["id"])
-                items.insert(0, {
+            if u["id"] not in by_id:
+                new_it = {
                     "id": u["id"],
                     "kind": "object",
                     "title": u.get("reconstructed_title") or u["id"],
@@ -1727,7 +1739,12 @@ def build_obsidia_stack_scope_v122_2(
                     "summary": u.get("excerpt") or "",
                     "status_note_fr": "Retrouvé pour la question active via adaptateurs P1 ; USED_IN_REASONING = 0 (Brody non raccordé).",
                     "can_view_in_global_universe": True,
-                })
+                }
+                items.insert(0, new_it)
+                by_id[u["id"]] = new_it
+        # Move all live-question matched items to the front so the Stack graph & inspector immediately focus on them
+        if live_set:
+            items = [it for it in items if it["id"] in live_set] + [it for it in items if it["id"] not in live_set]
 
     # Apply filters cleanly
     org = (organ_filter or "ALL").strip()

@@ -10,7 +10,8 @@ use api_client::{CacheMetrics, UwgApiClient};
 use prefs::{ExplorerBookmark, LocalUiPrefs, PrefsStore};
 use serde::Serialize;
 use serde_json::Value;
-use std::net::TcpStream;
+use std::io::{Read, Write};
+use std::net::{TcpListener, TcpStream};
 use std::path::PathBuf;
 use std::process::{Child, Command, Stdio};
 use std::sync::Mutex;
@@ -56,11 +57,39 @@ fn find_repo_root() -> Option<PathBuf> {
     None
 }
 
-fn ensure_uwg_readonly_server(port: u16) -> Option<Child> {
-    let addr = format!("127.0.0.1:{port}");
-    if TcpStream::connect_timeout(&addr.parse().ok()?, Duration::from_millis(250)).is_ok() {
-        return None; // Already running! Reuse existing single UWG read-only server.
+fn probe_stack_scope_compatible(port: u16) -> bool {
+    let addr = match format!("127.0.0.1:{port}").parse() {
+        Ok(a) => a,
+        Err(_) => return false,
+    };
+    let mut stream = match TcpStream::connect_timeout(&addr, Duration::from_millis(400)) {
+        Ok(s) => s,
+        Err(_) => return false,
+    };
+    let _ = stream.set_read_timeout(Some(Duration::from_secs(12)));
+    let _ = stream.set_write_timeout(Some(Duration::from_secs(3)));
+    let req = format!(
+        "GET /v1/obsidia/v122/stack-scope?integration=ADAPTER_AVAILABLE HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
+    );
+    if stream.write_all(req.as_bytes()).is_err() {
+        return false;
     }
+    let mut head = [0u8; 64];
+    match stream.read(&mut head) {
+        Ok(n) if n > 0 => {
+            let line = String::from_utf8_lossy(&head[..n]);
+            line.starts_with("HTTP/1.0 200") || line.starts_with("HTTP/1.1 200")
+        }
+        _ => false,
+    }
+}
+
+fn pick_free_loopback_port() -> Option<u16> {
+    let listener = TcpListener::bind("127.0.0.1:0").ok()?;
+    Some(listener.local_addr().ok()?.port())
+}
+
+fn spawn_uwg_readonly_server(port: u16) -> Option<Child> {
     let repo = find_repo_root()?;
     let py_venv = repo.join(".venv").join("Scripts").join("python.exe");
     let py_bin = if py_venv.is_file() {
@@ -89,13 +118,44 @@ fn ensure_uwg_readonly_server(port: u16) -> Option<Child> {
         cmd.creation_flags(0x08000000); // CREATE_NO_WINDOW
     }
     let child = cmd.spawn().ok()?;
-    for _ in 0..40 {
+    let addr = format!("127.0.0.1:{port}");
+    for _ in 0..80 {
         if TcpStream::connect_timeout(&addr.parse().ok()?, Duration::from_millis(200)).is_ok() {
             break;
         }
         std::thread::sleep(Duration::from_millis(150));
     }
     Some(child)
+}
+
+/// Verify if `preferred_port` already runs a V1.22.2/V1.22.3-compatible UWG server.
+/// If closed -> start on `preferred_port`.
+/// If occupied by an older incompatible server (e.g. HTTP 403/404 on /v1/obsidia/v122/stack-scope)
+/// -> leave the existing process untouched and bind a clean loopback port for this window.
+fn ensure_compatible_uwg_server(preferred_port: u16) -> (u16, Option<Child>) {
+    let addr = format!("127.0.0.1:{preferred_port}");
+    let listening = addr
+        .parse()
+        .ok()
+        .and_then(|sa| TcpStream::connect_timeout(&sa, Duration::from_millis(300)).ok())
+        .is_some();
+
+    if listening {
+        if probe_stack_scope_compatible(preferred_port) {
+            return (preferred_port, None);
+        }
+        // Existing server is stale/incompatible (missing /v1/obsidia/v122/stack-scope).
+        // Start a compatible managed read-only server on a fresh loopback port without killing any active session.
+        if let Some(fresh_port) = pick_free_loopback_port() {
+            if let Some(child) = spawn_uwg_readonly_server(fresh_port) {
+                return (fresh_port, Some(child));
+            }
+        }
+        return (preferred_port, None);
+    }
+
+    let child = spawn_uwg_readonly_server(preferred_port);
+    (preferred_port, child)
 }
 
 #[tauri::command]
@@ -246,7 +306,7 @@ fn prefs_record_recent(state: State<'_, AppState>, item: ExplorerBookmark) -> Lo
 #[tauri::command]
 async fn app_telemetry(state: State<'_, AppState>) -> Result<RuntimeTelemetry, String> {
     Ok(RuntimeTelemetry {
-        app_version: "1.22.2",
+        app_version: "1.22.3",
         uptime_ms: state.started_at.elapsed().as_millis(),
         cache: state.api.metrics().await,
         governance: "FREEZE=HOLD | WRITE_RELEASE=HOLD | READ_ONLY_CONSUMER | KX108_UNCHANGED",
@@ -255,16 +315,17 @@ async fn app_telemetry(state: State<'_, AppState>) -> Result<RuntimeTelemetry, S
 
 pub fn run() {
     let started_at = Instant::now();
-    let port: u16 = std::env::var("UWG_API_PORT")
+    let preferred_port: u16 = std::env::var("UWG_API_PORT")
         .ok()
         .and_then(|s| s.parse().ok())
         .unwrap_or(8765);
-    let base_url = std::env::var("UWG_API_URL").unwrap_or_else(|_| format!("http://127.0.0.1:{port}"));
+    let explicit_url = std::env::var("UWG_API_URL").ok();
 
-    let child = if base_url.starts_with(&format!("http://127.0.0.1:{port}")) {
-        ensure_uwg_readonly_server(port)
+    let (base_url, child) = if let Some(u) = explicit_url {
+        (u, None)
     } else {
-        None
+        let (effective_port, spawned) = ensure_compatible_uwg_server(preferred_port);
+        (format!("http://127.0.0.1:{effective_port}"), spawned)
     };
 
     let api = UwgApiClient::new(base_url).expect("Invalid UWG loopback URL");
