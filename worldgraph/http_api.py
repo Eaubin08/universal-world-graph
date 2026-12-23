@@ -348,6 +348,32 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     broken_l=[x.strip() for x in broken_raw.split(",") if x.strip()] if broken_raw else []
                     res_c=resolve_and_execute_generic_v129(q_txt,target_variable=tgt_v,broken_invariants=broken_l)
                     result={"status":"OK" if res_c else "NO_GENERIC_CONTRACT_MATCHED","version":"1.29","read_only":True,"question":q_txt,"execution":res_c}
+                elif parsed.path=="/v1/obsidia/v130/acquisition-status":
+                    from .continuous_acquisition_loop_v130 import get_v130_acquisition_summary
+                    result=get_v130_acquisition_summary()
+                elif parsed.path=="/v1/obsidia/v130/auto-laws":
+                    from .continuous_acquisition_loop_v130 import load_auto_compiled_contracts_v130
+                    dom_f=query.get("domain",[""])[0].strip().lower()
+                    laws=[c.to_dict() for c in load_auto_compiled_contracts_v130() if not dom_f or dom_f in c.domain.lower()]
+                    result={"status":"OK","version":"1.30","read_only":True,"zero_manual_catalog_additions":True,"count":len(laws),"auto_laws":laws}
+                elif parsed.path=="/v1/obsidia/v130/locked-candidates":
+                    import sqlite3 as _sq
+                    from .continuous_acquisition_loop_v130 import DEFAULT_V130_DB_PATH
+                    lock_f=query.get("lock_code",[""])[0].strip()
+                    lim=max(1,min(int(query.get("limit",["30"])[0]),100))
+                    rows_out=[]
+                    if DEFAULT_V130_DB_PATH.is_file():
+                        _db=_sq.connect(f"file:{DEFAULT_V130_DB_PATH.resolve().as_posix()}?mode=ro",uri=True)
+                        try:
+                            if lock_f:
+                                cur=_db.execute("SELECT candidate_id,source_family,raw_expression,normalized_equation,qualification_status,lock_code,candidate_interpretations_json,detail_fr FROM reconstructed_candidates_v130 WHERE lock_code=? LIMIT ?",(lock_f,lim))
+                            else:
+                                cur=_db.execute("SELECT candidate_id,source_family,raw_expression,normalized_equation,qualification_status,lock_code,candidate_interpretations_json,detail_fr FROM reconstructed_candidates_v130 WHERE qualification_status!='AUTO_COMPILED_OPERATIONAL' LIMIT ?",(lim,))
+                            for r in cur.fetchall():
+                                rows_out.append({"candidate_id":r[0],"source_family":r[1],"raw_expression":r[2],"normalized_equation":r[3],"qualification_status":r[4],"lock_code":r[5],"candidate_interpretations":json.loads(r[6] or "[]"),"detail_fr":r[7]})
+                        finally:
+                            _db.close()
+                    result={"status":"OK","version":"1.30","read_only":True,"count":len(rows_out),"candidates":rows_out}
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

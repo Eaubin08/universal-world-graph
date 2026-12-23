@@ -64,9 +64,10 @@ DEFAULT_V129_ARTIFACTS_DIR = ROOT / "artifacts" / "v1.29"
 DEFAULT_V129_PROOF_PATH = DEFAULT_V129_ARTIFACTS_DIR / "UWG_V1.29_GENERIC_ENGINE_PROOF.json"
 
 # Recognized physical unit tokens (ordered longest-first so compound units like `mmol/(L*s)` match atomically)
+# Recognize compound/multi-char unit tokens including W/m^2, m/s^2, kg*m/s, etc.
 _KNOWN_UNITS: tuple[str, ...] = (
-    "mmol/(L*s)", "mol/(L*s)", "L/(mol*cm)", "Pa*s/m^3", "m^3/(kg*s^2)", "J/(mol*K)",
-    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m",
+    "mmol/(L*s)", "mol/(L*s)", "L/(mol*cm)", "Pa*s/m^3", "m^3/(kg*s^2)", "J/(mol*K)", "W/(m^2*K^4)", "J/(kg*K)",
+    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m", "m/s^2", "W/m^2", "kg*m/s",
     "mmol/L", "mol/L", "g/mol", "kg/mol", "km/h", "m/s", "N/m", "K/W", "J/K",
     "cm^2", "m^2", "m^3", "cm^3", "1/day", "1/m",
     "kOhm", "Ohm", "degC", "kPa", "kHz", "kW", "mW", "mA", "mV", "kJ", "ms", "mg", "mL", "uF", "mF", "mH",
@@ -235,6 +236,12 @@ def resolve_and_execute_generic_v129(
     NEVER fabricates missing parameters (`ABSTAIN_MISSING_PARAMETERS`).
     """
     contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
+    # V1.30 seamless integration: include all automatically acquired & verified operational V1.30 contracts!
+    try:
+        from .continuous_acquisition_loop_v130 import load_auto_compiled_contracts_v130
+        contracts = list(contracts) + load_auto_compiled_contracts_v130()
+    except Exception:
+        pass
     if not contracts:
         return None
 

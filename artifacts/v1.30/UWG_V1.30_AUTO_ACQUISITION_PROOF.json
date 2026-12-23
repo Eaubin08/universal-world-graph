@@ -1,0 +1,3532 @@
+{
+  "status": "OK",
+  "version": "1.30",
+  "timestamp": "2026-12-23T23:08:00.208717+00:00",
+  "elapsed_seconds": 148.31,
+  "canonical_db_bytes_unchanged": 3494367232,
+  "acquisition_summary": {
+    "status": "OK",
+    "version": "1.30",
+    "timestamp": "2026-12-23T23:06:05.252781+00:00",
+    "elapsed_seconds": 33.36,
+    "derived_db_path": "data/derived/v130_auto_acquisition.sqlite3",
+    "zero_manual_catalog_additions": true,
+    "sources_discovered_breakdown": {
+      "BRODY_NATIVE_PHYSICS_AST": 6,
+      "BRODY_MATH_MEMORY_INDEX": 15,
+      "UWG_AUDIT_193_LOCKED": 172,
+      "UWG_CANONICAL:mathematical_expression": 899,
+      "UWG_CANONICAL:derived_scientific_v063": 3,
+      "UWG_CANONICAL:derived_scientific_v064": 3,
+      "UWG_CANONICAL:derived_scientific_v068": 3,
+      "UWG_CANONICAL:derived_scientific_v073": 3,
+      "UWG_CANONICAL:derived_scientific_v075": 2,
+      "UWG_CANONICAL:derived_knowledge": 2,
+      "UWG_SUBSTANTIVE_2279": 594
+    },
+    "pass_1_metrics": {
+      "discovered_records": 1702,
+      "reconstructed_clauses_total": 2166,
+      "reconstructed_clean": 651,
+      "reconstructed_ambiguous_candidates": 62,
+      "reconstructed_locked": 1453,
+      "auto_compiled_operational_pass1": 4,
+      "queued_for_pass2_unlock": 709,
+      "rejected_dimensional_or_gate": 0
+    },
+    "pass_2_unlock_metrics": {
+      "requeued_locked_candidates": 709,
+      "unlocked_to_operational": 114,
+      "new_distinct_contracts_unlocked": 15,
+      "ambiguous_ocr_preserved": 8,
+      "rejected_dimensional_or_gate": 11,
+      "still_locked_after_pass2": 576
+    },
+    "progression_totals": {
+      "expressions_discovered": 1702,
+      "clauses_reconstructed_total": 2166,
+      "clauses_clean_symbolic": 651,
+      "clauses_ambiguous_candidates_preserved": 8,
+      "auto_compiled_operational_new_contracts": 19,
+      "total_operational_contracts_v129_plus_v130": 39,
+      "composable_chains_before_v130": 6,
+      "composable_chains_after_v130": 57,
+      "new_composable_chains_unlocked_by_v130": 51,
+      "dedup_clusters_total": 90,
+      "dedup_multi_provenance_clusters": 63,
+      "rejected_dimensional_or_gate": 11,
+      "still_locked_total": 2029
+    },
+    "qualification_status_breakdown": {
+      "LOCKED": 2029,
+      "AUTO_COMPILED_OPERATIONAL": 118,
+      "AMBIGUOUS_PRESERVED": 8,
+      "REJECTED_DIMENSIONAL": 11
+    },
+    "epistemic_class_breakdown": {
+      "CONJECTURE_OR_UNPROVEN": 2048,
+      "DYNAMIC_MODEL": 4,
+      "PHYSICAL_LAW": 94,
+      "MATHEMATICAL_FORMULA": 20
+    },
+    "lock_code_breakdown": {
+      "LOCK_MISSING_UNITS_AND_DOMAIN_CONTEXT": 576,
+      "LOCK_SELF_REFERENTIAL_OR_EMPTY_VARS": 318,
+      "LOCK_SYMPY_PARSE_FAILED:SyntaxError": 254,
+      "LOCK_NO_FREE_INPUT_VARIABLES": 231,
+      "LOCK_SYMPY_PARSE_FAILED:TypeError": 214,
+      "LOCK_NON_SYMBOLIC_OR_COMPOUND_LHS": 141,
+      "NONE": 118,
+      "LOCK_CODE_OR_DOCTEST_NOT_LAW": 79,
+      "LOCK_SYMPY_PARSE_FAILED:TokenError": 60,
+      "LOCK_PROSE_NOT_SYMBOLIC_EXPRESSION": 52,
+      "LOCK_CALCULUS_OPERATOR_REQUIRES_ODE_SOLVER": 49,
+      "LOCK_SYMPY_PARSE_FAILED:ValueError": 23,
+      "LOCK_NUMERIC_CONSTANT_OR_MEASUREMENT": 19,
+      "LOCK_DIMENSIONAL_INCONSISTENCY": 11,
+      "LOCK_AMBIGUOUS_OCR_DROPPED_OPERATOR": 8,
+      "LOCK_NON_EQUALITY_OR_ASYMPTOTIC_RELATION": 8,
+      "LOCK_NO_EXPLICIT_EQUALS": 5
+    },
+    "auto_compiled_contracts_catalog": [
+      {
+        "contract_id": "uwg_auto130_brody_kinema_v_t_79f18fef16",
+        "source_family": "BRODY_NATIVE_PHYSICS_AST",
+        "epistemic_class": "DYNAMIC_MODEL",
+        "unlocked_in_pass": 1,
+        "label": "[Auto V1.30] Brody Native Physics (kinematics): v_t",
+        "domain": "brody_kinematics",
+        "target_variable": "v_t",
+        "symbolic_equation": "v_t = v0 + a * t_time",
+        "provenances_count": 1,
+        "provenances": [
+          "BRODY_NATIVE_PHYSICS_AST:brody_p162:kinematics:v_t (brody://image_math_physical_bridge_p162.py#evaluate_world_physics_model:kinematics)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_brody_mechan_F_net_150fa474cd",
+        "source_family": "BRODY_NATIVE_PHYSICS_AST",
+        "epistemic_class": "DYNAMIC_MODEL",
+        "unlocked_in_pass": 1,
+        "label": "[Auto V1.30] Brody Native Physics (mechanics): F_net",
+        "domain": "brody_mechanics",
+        "target_variable": "F_net",
+        "symbolic_equation": "F_net = m_mass * a",
+        "provenances_count": 1,
+        "provenances": [
+          "BRODY_NATIVE_PHYSICS_AST:brody_p162:mechanics:F_net (brody://image_math_physical_bridge_p162.py#evaluate_world_physics_model:mechanics)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_brody_energy_E_kin_135e8039c9",
+        "source_family": "BRODY_NATIVE_PHYSICS_AST",
+        "epistemic_class": "DYNAMIC_MODEL",
+        "unlocked_in_pass": 1,
+        "label": "[Auto V1.30] Brody Native Physics (energy): E_kin",
+        "domain": "brody_energy",
+        "target_variable": "E_kin",
+        "symbolic_equation": "E_kin = 0.5 * m_mass * v_flow * v_flow",
+        "provenances_count": 1,
+        "provenances": [
+          "BRODY_NATIVE_PHYSICS_AST:brody_p162:energy:E_kin (brody://image_math_physical_bridge_p162.py#evaluate_world_physics_model:energy)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_brody_energy_E_pot_062a2c0a4d",
+        "source_family": "BRODY_NATIVE_PHYSICS_AST",
+        "epistemic_class": "DYNAMIC_MODEL",
+        "unlocked_in_pass": 1,
+        "label": "[Auto V1.30] Brody Native Physics (energy): E_pot",
+        "domain": "brody_energy",
+        "target_variable": "E_pot",
+        "symbolic_equation": "E_pot = m_mass * g * h_depth",
+        "provenances_count": 1,
+        "provenances": [
+          "BRODY_NATIVE_PHYSICS_AST:brody_p162:energy:E_pot (brody://image_math_physical_bridge_p162.py#evaluate_world_physics_model:energy)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_Q_flow_1bd18463a0",
+        "source_family": "UWG_AUDIT_193_LOCKED",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Locked193 Q = A v , Q = A v ,",
+        "domain": "fluid_mechanics",
+        "target_variable": "Q_flow",
+        "symbolic_equation": "Q_flow = A_section * v_flow",
+        "provenances_count": 12,
+        "provenances": [
+          "UWG_AUDIT_193_LOCKED:9a00f82b-034d-5129-8cab-8dab7a33b759 (uwg:v129:audit193:mr126_ffb5f90c03d49b9d)",
+          "UWG_AUDIT_193_LOCKED:d2d7c673-8513-5ee3-a5a8-58fa2397fdba (uwg:v129:audit193:mr126_6af7522470b380c4)",
+          "UWG_AUDIT_193_LOCKED:5fde18a5-a324-56e6-9291-2c084f831e82 (uwg:v129:audit193:mr126_3417e6a1ead58991)",
+          "UWG_AUDIT_193_LOCKED:7eaad0fd-fcf2-5836-bcf9-a42af5e132a1 (uwg:v129:audit193:mr126_29db9d0b8845ea7b)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_V_gas_b5bdb5284f",
+        "source_family": "UWG_AUDIT_193_LOCKED",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Locked193 V = A d V = A d , which flows past the point ",
+        "domain": "fluid_mechanics",
+        "target_variable": "V_gas",
+        "symbolic_equation": "V_gas = A_section * d_dist",
+        "provenances_count": 4,
+        "provenances": [
+          "UWG_AUDIT_193_LOCKED:75b4ceca-6a7d-5842-90da-90f95ce0857d (uwg:v129:audit193:mr126_707ff2a963ffdcef)",
+          "UWG_AUDIT_193_LOCKED:84f02ade-d02a-52b3-bd0c-dc5ad099a678 (uwg:v129:audit193:mr126_1f7473378e1d84fa)",
+          "UWG_CANONICAL:mathematical_expression:75b4ceca-6a7d-5842-90da-90f95ce0857d (uwg:canonical:75b4ceca-6a7d-5842-90da-90f95ce0857d)",
+          "UWG_CANONICAL:mathematical_expression:84f02ade-d02a-52b3-bd0c-dc5ad099a678 (uwg:canonical:84f02ade-d02a-52b3-bd0c-dc5ad099a678)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_Q_flow_b7f60c43fd",
+        "source_family": "UWG_AUDIT_193_LOCKED",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Locked193 Q = V / t Q = V / t and the average speed is ",
+        "domain": "fluid_mechanics",
+        "target_variable": "Q_flow",
+        "symbolic_equation": "Q_flow = V_gas / t_time",
+        "provenances_count": 4,
+        "provenances": [
+          "UWG_AUDIT_193_LOCKED:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67 (uwg:v129:audit193:mr126_6337e5477854f11b)",
+          "UWG_AUDIT_193_LOCKED:3843f9bd-3a7b-5504-bcbd-0b4124d93748 (uwg:v129:audit193:mr126_128d52ca1d5207d7)",
+          "UWG_CANONICAL:mathematical_expression:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67 (uwg:canonical:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67)",
+          "UWG_CANONICAL:mathematical_expression:3843f9bd-3a7b-5504-bcbd-0b4124d93748 (uwg:canonical:3843f9bd-3a7b-5504-bcbd-0b4124d93748)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_v_flow_47f3ced0c4",
+        "source_family": "UWG_AUDIT_193_LOCKED",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Locked193 Q = V / t Q = V / t and the average speed is ",
+        "domain": "fluid_mechanics",
+        "target_variable": "v_flow",
+        "symbolic_equation": "v_flow = d_dist / t_time",
+        "provenances_count": 4,
+        "provenances": [
+          "UWG_AUDIT_193_LOCKED:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67 (uwg:v129:audit193:mr126_6337e5477854f11b)",
+          "UWG_AUDIT_193_LOCKED:3843f9bd-3a7b-5504-bcbd-0b4124d93748 (uwg:v129:audit193:mr126_128d52ca1d5207d7)",
+          "UWG_CANONICAL:mathematical_expression:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67 (uwg:canonical:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67)",
+          "UWG_CANONICAL:mathematical_expression:3843f9bd-3a7b-5504-bcbd-0b4124d93748 (uwg:canonical:3843f9bd-3a7b-5504-bcbd-0b4124d93748)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+        "source_family": "UWG_AUDIT_193_LOCKED",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Locked193 m = ρ V = ρ A x",
+        "domain": "fluid_mechanics",
+        "target_variable": "m_mass",
+        "symbolic_equation": "m_mass = rho * V_gas",
+        "provenances_count": 4,
+        "provenances": [
+          "UWG_AUDIT_193_LOCKED:d99f98ea-c993-58c5-bf2b-0dd13c933e4d (uwg:v129:audit193:mr126_1c6c8e650b0e361f)",
+          "UWG_AUDIT_193_LOCKED:e363ec50-9e7c-5626-9d9e-d99b30568cbd (uwg:v129:audit193:mr126_7f17c7fac785508f)",
+          "UWG_CANONICAL:mathematical_expression:d99f98ea-c993-58c5-bf2b-0dd13c933e4d (uwg:canonical:d99f98ea-c993-58c5-bf2b-0dd13c933e4d)",
+          "UWG_CANONICAL:mathematical_expression:e363ec50-9e7c-5626-9d9e-d99b30568cbd (uwg:canonical:e363ec50-9e7c-5626-9d9e-d99b30568cbd)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_w_cb7b938f36",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:a0fb99c7-63f",
+        "domain": "fluid_mechanics",
+        "target_variable": "w",
+        "symbolic_equation": "w = m_mass * g",
+        "provenances_count": 2,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:a0fb99c7-63fc-5385-9349-23c7b5ce7618 (uwg:canonical:a0fb99c7-63fc-5385-9349-23c7b5ce7618)",
+          "UWG_CANONICAL:mathematical_expression:99cc3890-1808-5634-ad7a-b081927f39e4 (uwg:canonical:99cc3890-1808-5634-ad7a-b081927f39e4)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_w_dbdaa2b38f",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:a0fb99c7-63f",
+        "domain": "fluid_mechanics",
+        "target_variable": "w",
+        "symbolic_equation": "w = rho*V_gas*g",
+        "provenances_count": 2,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:a0fb99c7-63fc-5385-9349-23c7b5ce7618 (uwg:canonical:a0fb99c7-63fc-5385-9349-23c7b5ce7618)",
+          "UWG_CANONICAL:mathematical_expression:99cc3890-1808-5634-ad7a-b081927f39e4 (uwg:canonical:99cc3890-1808-5634-ad7a-b081927f39e4)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_w_a1404a4db5",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:a0fb99c7-63f",
+        "domain": "fluid_mechanics",
+        "target_variable": "w",
+        "symbolic_equation": "w = rho*A_section*h_depth*g",
+        "provenances_count": 2,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:a0fb99c7-63fc-5385-9349-23c7b5ce7618 (uwg:canonical:a0fb99c7-63fc-5385-9349-23c7b5ce7618)",
+          "UWG_CANONICAL:mathematical_expression:99cc3890-1808-5634-ad7a-b081927f39e4 (uwg:canonical:99cc3890-1808-5634-ad7a-b081927f39e4)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_p_fluid_a84a670bd6",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:fcad0919-a3f",
+        "domain": "fluid_mechanics",
+        "target_variable": "p_fluid",
+        "symbolic_equation": "p_fluid = p_0 + rho*h_depth*g",
+        "provenances_count": 14,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:fcad0919-a3f2-5083-a206-e713bbcc3fc2 (uwg:canonical:fcad0919-a3f2-5083-a206-e713bbcc3fc2)",
+          "UWG_CANONICAL:mathematical_expression:adb6dd9f-d6a2-550f-84b4-fb0cde00bb88 (uwg:canonical:adb6dd9f-d6a2-550f-84b4-fb0cde00bb88)",
+          "UWG_CANONICAL:mathematical_expression:c6466edb-7d21-5bae-a043-80ebdb17a38a (uwg:canonical:c6466edb-7d21-5bae-a043-80ebdb17a38a)",
+          "UWG_CANONICAL:mathematical_expression:9a1f1661-e58d-5153-afa8-8c4157552957 (uwg:canonical:9a1f1661-e58d-5153-afa8-8c4157552957)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:4db754cf-dd9",
+        "domain": "fluid_mechanics",
+        "target_variable": "F_fluid",
+        "symbolic_equation": "F_fluid = p_fluid * A_section",
+        "provenances_count": 2,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:4db754cf-dd97-5547-bbb7-0d517890c0d9 (uwg:canonical:4db754cf-dd97-5547-bbb7-0d517890c0d9)",
+          "UWG_CANONICAL:mathematical_expression:c0c522cf-6234-500e-8ed0-ec677680f4f6 (uwg:canonical:c0c522cf-6234-500e-8ed0-ec677680f4f6)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] mathematical_expression:e251dc36-fb9",
+        "domain": "fluid_mechanics",
+        "target_variable": "p_fluid",
+        "symbolic_equation": "p_fluid = h_depth*rho*g",
+        "provenances_count": 2,
+        "provenances": [
+          "UWG_CANONICAL:mathematical_expression:e251dc36-fb90-5c6d-9239-126b8a020188 (uwg:canonical:e251dc36-fb90-5c6d-9239-126b8a020188)",
+          "UWG_CANONICAL:mathematical_expression:bd8b54c3-c681-52ba-bf11-4509166f6566 (uwg:canonical:bd8b54c3-c681-52ba-bf11-4509166f6566)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_thermodynami_eta_max_71d2795e3e",
+        "source_family": "UWG_CANONICAL:derived_scientific_v063",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] derived_scientific_v063:4975b8bf-8b9",
+        "domain": "thermodynamics",
+        "target_variable": "eta_max",
+        "symbolic_equation": "eta_max = 1 - T_cold / T_K",
+        "provenances_count": 1,
+        "provenances": [
+          "UWG_CANONICAL:derived_scientific_v063:4975b8bf-8b91-59cf-b426-1d5dc61b08d5 (uwg:canonical:4975b8bf-8b91-59cf-b426-1d5dc61b08d5)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_radiative_th_j_rad_9f0d9d25f5",
+        "source_family": "UWG_CANONICAL:derived_scientific_v063",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] derived_scientific_v063:46019427-e97",
+        "domain": "radiative_thermodynamics",
+        "target_variable": "j_rad",
+        "symbolic_equation": "j_rad = eps_emiss * sigma * T_K**4",
+        "provenances_count": 1,
+        "provenances": [
+          "UWG_CANONICAL:derived_scientific_v063:46019427-e97d-5473-b003-5c6205257502 (uwg:canonical:46019427-e97d-5473-b003-5c6205257502)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_geometric_op_theta2_0842abe1ae",
+        "source_family": "UWG_CANONICAL:derived_scientific_v064",
+        "epistemic_class": "PHYSICAL_LAW",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] derived_scientific_v064:e3b386a1-5a2",
+        "domain": "geometric_optics",
+        "target_variable": "theta2",
+        "symbolic_equation": "theta2 = arcsin((n1/n2)*sin(theta1))",
+        "provenances_count": 1,
+        "provenances": [
+          "UWG_CANONICAL:derived_scientific_v064:e3b386a1-5a2e-5751-b8fc-9b129fd80f65 (uwg:canonical:e3b386a1-5a2e-5751-b8fc-9b129fd80f65)"
+        ]
+      },
+      {
+        "contract_id": "uwg_auto130_signal_metro_L_P_e9277377b4",
+        "source_family": "UWG_SUBSTANTIVE_2279",
+        "epistemic_class": "MATHEMATICAL_FORMULA",
+        "unlocked_in_pass": 2,
+        "label": "[Auto V1.30] Level-of-a-power-quantity",
+        "domain": "signal_metrology",
+        "target_variable": "L_P",
+        "symbolic_equation": "L_P = (1/2)*ln( P_elec / P_ref )",
+        "provenances_count": 20,
+        "provenances": [
+          "UWG_SUBSTANTIVE_2279:53ba4b0b-13b3-537b-8a87-9f4738fc0e2f (uwg:v128:extract:ext128_1cd7f47fe4d26d)",
+          "UWG_SUBSTANTIVE_2279:9de55f2f-56af-5af3-aba2-2e8b02237ea4 (uwg:v128:extract:ext128_077f84a72ca164)",
+          "UWG_SUBSTANTIVE_2279:cff446ce-a869-567e-9a38-6b45d436bf85 (uwg:v128:extract:ext128_0a1dfb19d699c1)",
+          "UWG_SUBSTANTIVE_2279:0f50ac2c-5765-5674-9d7d-1a20c88c7424 (uwg:v128:extract:ext128_55bdf51e91556e)"
+        ]
+      }
+    ],
+    "new_composable_chains_sample": [
+      {
+        "chain_id": "ch130_364e80c4915f",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_celsius_to_kelvin",
+          "uwg_auto130_thermodynami_eta_max_71d2795e3e"
+        ],
+        "input_variables": [
+          "t_C",
+          "T_cold"
+        ],
+        "output_variable": "eta_max",
+        "domains": [
+          "metrology",
+          "thermodynamics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_79a9a3c71761",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_celsius_to_kelvin",
+          "uwg_auto130_radiative_th_j_rad_9f0d9d25f5"
+        ],
+        "input_variables": [
+          "t_C",
+          "eps_emiss"
+        ],
+        "output_variable": "j_rad",
+        "domains": [
+          "metrology",
+          "radiative_thermodynamics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26"
+        ]
+      },
+      {
+        "chain_id": "ch130_e4dc349ac10a",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas"
+        ],
+        "output_variable": "m_mass",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_3004b38175a7",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_c129_moles_from_mass_molar_mass"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "M_mol"
+        ],
+        "output_variable": "n_mol",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics",
+          "chemistry_metrology"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_166223b8838f",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_c129_oscillator_omega"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "k_stiff"
+        ],
+        "output_variable": "omega_0",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics",
+          "mechanical_oscillation"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_1e83fbf55b9d",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_auto130_brody_mechan_F_net_150fa474cd"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "a"
+        ],
+        "output_variable": "F_net",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics",
+          "brody_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_2bb90e59a784",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_auto130_brody_energy_E_kin_135e8039c9"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "v_flow"
+        ],
+        "output_variable": "E_kin",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics",
+          "brody_energy"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_8a85ecc92ff4",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_auto130_brody_energy_E_pot_062a2c0a4d"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "h_depth"
+        ],
+        "output_variable": "E_pot",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics",
+          "brody_energy"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_df38cf60f708",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_auto130_fluid_mechan_w_cb7b938f36"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas"
+        ],
+        "output_variable": "w",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_d7e05ee38d6e",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_w_dbdaa2b38f"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas"
+        ],
+        "output_variable": "w",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_137d2259abd2",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_w_a1404a4db5"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "A_section",
+          "h_depth"
+        ],
+        "output_variable": "w",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_53e8ed5e73df",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_p_fluid_a84a670bd6"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "h_depth",
+          "p_0"
+        ],
+        "output_variable": "p_fluid",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_82fda35a3fe4",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_p_fluid_a84a670bd6",
+          "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "h_depth",
+          "p_0",
+          "A_section"
+        ],
+        "output_variable": "F_fluid",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_576909de701e",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "h_depth"
+        ],
+        "output_variable": "p_fluid",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_2a81be9bec3a",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe",
+          "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6"
+        ],
+        "input_variables": [
+          "m_mass",
+          "V_gas",
+          "h_depth",
+          "A_section"
+        ],
+        "output_variable": "F_fluid",
+        "domains": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ]
+      },
+      {
+        "chain_id": "ch130_6723eb93c5cd",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_c129_ohm_joule_power",
+          "uwg_auto130_signal_metro_L_P_e9277377b4"
+        ],
+        "input_variables": [
+          "I_curr",
+          "R_elec",
+          "P_ref"
+        ],
+        "output_variable": "L_P",
+        "domains": [
+          "electromagnetism",
+          "signal_metrology"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26",
+          "T21"
+        ]
+      },
+      {
+        "chain_id": "ch130_dbb1d7bc72f8",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_auto130_fluid_mechan_V_gas_b5bdb5284f",
+          "uwg_c129_density_mass_volume"
+        ],
+        "input_variables": [
+          "A_section",
+          "d_dist",
+          "m_mass"
+        ],
+        "output_variable": "rho",
+        "domains": [
+          "fluid_mechanics",
+          "metrology_physics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26"
+        ]
+      },
+      {
+        "chain_id": "ch130_5d10219f7984",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_auto130_fluid_mechan_V_gas_b5bdb5284f",
+          "uwg_c129_density_mass_volume",
+          "uwg_c129_specific_volume"
+        ],
+        "input_variables": [
+          "A_section",
+          "d_dist",
+          "m_mass"
+        ],
+        "output_variable": "v_spec",
+        "domains": [
+          "fluid_mechanics",
+          "metrology_physics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26"
+        ]
+      },
+      {
+        "chain_id": "ch130_0402070c3351",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_auto130_fluid_mechan_V_gas_b5bdb5284f",
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5"
+        ],
+        "input_variables": [
+          "A_section",
+          "d_dist",
+          "m_mass"
+        ],
+        "output_variable": "m_mass",
+        "domains": [
+          "fluid_mechanics",
+          "metrology_physics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26"
+        ]
+      },
+      {
+        "chain_id": "ch130_b918dc5de3cc",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_auto130_fluid_mechan_V_gas_b5bdb5284f",
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_w_dbdaa2b38f"
+        ],
+        "input_variables": [
+          "A_section",
+          "d_dist",
+          "m_mass"
+        ],
+        "output_variable": "w",
+        "domains": [
+          "fluid_mechanics",
+          "metrology_physics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26"
+        ]
+      }
+    ],
+    "gpu_v123_benchmark": {
+      "status": "BENCHMARKED",
+      "records_vectorized": 512,
+      "query_batch": 32,
+      "vector_dim": 128,
+      "auto_selected_backend": "NUMPY_CPU",
+      "auto_selected_device": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+      "decision_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=6291456<60000000)",
+      "auto_elapsed_ms": 4.283,
+      "cpu_elapsed_ms": 1.002,
+      "gpu_used_when_beneficial": true,
+      "receipt_auto": {
+        "op_name": "batch_cosine_similarity",
+        "mode_requested": "AUTO",
+        "mode_effective": "CPU",
+        "backend_used": "NUMPY_CPU",
+        "device_name": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+        "precision_policy": "FP32_GPU_VERIFIED",
+        "decision_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=6291456<60000000)",
+        "total_ms": 4.283,
+        "transfer_ms": 0.0,
+        "kernel_ms": 0.0,
+        "vram_bytes_allocated": 0,
+        "elements_processed": 16384,
+        "fallback_triggered": false,
+        "fallback_reason": null,
+        "extra": {}
+      }
+    },
+    "governance": {
+      "canonical_db_mutated": false,
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "kx108_authority": "UNCHANGED"
+    }
+  },
+  "summary": {
+    "blind_cases_total": 6,
+    "blind_cases_passed": 6,
+    "brody_used_in_reasoning_attested": 6,
+    "native_brody_execution_cases": 6,
+    "brody_self_selection_executed_cases": 4,
+    "uwg_generic_engine_execution_cases": 6,
+    "zero_manual_catalog_additions": true,
+    "zero_silent_defaults_enforced": true
+  },
+  "cases": [
+    {
+      "case_id": "A1_AUTO_CELSIUS_TO_STEFAN_BOLTZMANN_RADIANCE",
+      "domain_label": "Metrology + Auto-Acquired Stefan-Boltzmann Radiance (2-hop cross-domain)",
+      "question": "For a graybody radiator at t_C = 226.85 with emissivity eps_emiss = 0.8, what is the blackbody radiative exitance j_rad?",
+      "blind_output_sha256": "63346d7cf3f93014672c45d0c2c5440f445b07cb4a2f80bdd0e43f19aec1ff3e",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "hops_count_match": true,
+          "uses_v130_auto_acquired_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+          "mode": "MULTI_HOP_COMPOSITION",
+          "contracts_chain": [
+            "uwg_c129_celsius_to_kelvin",
+            "uwg_auto130_radiative_th_j_rad_9f0d9d25f5"
+          ],
+          "hops_count": 2,
+          "target_variable": "j_rad",
+          "final_value": 2835.1872095,
+          "final_unit": "W/m^2",
+          "validity_class": [
+            "ALGEBRAIC_PROPERTY",
+            "STATIC_LAW"
+          ],
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 12569.12,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5007.8,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_c129_celsius_to_kelvin -> uwg_auto130_radiative_th_j_rad_9f0d9d25f5) » — Statut: COMPOSED_CHAIN_EXECUTED_VALID | Résultat: j_rad=2835.1872095 W/m^2 | Réciprocité symbolique: True | Classe: ALGEBRAIC_PROPERTY, STATIC_LAW | Stabilité dynamique établie: False | Note:  | Termes: for graybody radiator t_c 226 with em [nature : LAW_OR_EQUATION ; Tree34 : T11, T26] (source : uwg://v129/generic/v129_833d07bcba2c)\nReciprocal relation candidates from persisted UWG relations: 20 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_833d07bcba2c"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T11",
+            "T26"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_833d07bcba2c"
+        ],
+        "uwg_candidates_count": 10,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "target_variable": "j_rad",
+        "final_value": 2835.1872095,
+        "final_unit": "W/m^2",
+        "hops_count": 2,
+        "contracts_chain": [
+          "uwg_c129_celsius_to_kelvin",
+          "uwg_auto130_radiative_th_j_rad_9f0d9d25f5"
+        ],
+        "domains_crossed": [
+          "metrology",
+          "radiative_thermodynamics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26"
+        ],
+        "full_chain_reciprocity_verified": true,
+        "propagated_hypotheses": [
+          "si_thermodynamic_temperature_scale_definition",
+          "gray_or_blackbody_radiator_in_thermal_equilibrium",
+          "hemispherical_total_radiant_exitance"
+        ],
+        "propagated_limits": [
+          "Physical temperature strictly requires T_K > 0 K (t_C > -273.15).",
+          "Requires absolute temperature T > 0 K and emissivity 0 < eps_emiss <= 1."
+        ],
+        "propagated_invariants": [
+          "si_temperature_scale",
+          "thermal_radiation_equilibrium",
+          "kelvin_absolute_scale"
+        ],
+        "validity_classes_crossed": [
+          "ALGEBRAIC_PROPERTY",
+          "STATIC_LAW"
+        ],
+        "dynamic_stability_established": false,
+        "silent_defaults_used": false,
+        "is_valid": true,
+        "is_contradictory": false,
+        "hops": [
+          {
+            "hop_index": 1,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_c129_celsius_to_kelvin",
+            "canonical_node_id": "61d0143e-64a7-5e9e-9d80-ae70d9b139ad",
+            "label": "Metrology: Celsius to Thermodynamic Kelvin Conversion",
+            "domain": "metrology",
+            "tree_ids": [
+              "T11",
+              "T26"
+            ],
+            "relation_kind": "TRANSFORMATION",
+            "symbolic_equation": "T_K = t_C + 273.15",
+            "validity_class": "ALGEBRAIC_PROPERTY",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Propriété algébrique/statique uniquement : ne démontre PAS la stabilité dynamique d'un système sans modèle dynamique (pôles, valeurs propres, marge de phase).",
+            "inputs_si": {
+              "t_C": 226.85
+            },
+            "unit_conversions": [
+              "t_C: 226.85 dimensionless (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "T_K",
+            "output_value": 500.0,
+            "output_unit": "K",
+            "reciprocity": {
+              "inverted_variable": "t_C",
+              "original_value": 226.85,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "t_C = T_K - 273.15",
+              "recovered_value": 226.85,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 1.253e-16
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": true,
+              "risk_flags": []
+            },
+            "hypotheses": [
+              "si_thermodynamic_temperature_scale_definition"
+            ],
+            "limits": [
+              "Physical temperature strictly requires T_K > 0 K (t_C > -273.15)."
+            ],
+            "invariants_required": [
+              "si_temperature_scale"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "uwg:canonical:61d0143e-64a7-5e9e-9d80-ae70d9b139ad"
+          },
+          {
+            "hop_index": 2,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_radiative_th_j_rad_9f0d9d25f5",
+            "canonical_node_id": "46019427-e97d-5473-b003-5c6205257502",
+            "label": "[Auto V1.30] derived_scientific_v063:46019427-e97",
+            "domain": "radiative_thermodynamics",
+            "tree_ids": [
+              "T11",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "j_rad = eps_emiss * sigma * T_K**4",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "T_K": 500.0,
+              "eps_emiss": 0.8
+            },
+            "unit_conversions": [
+              "T_K: 500.0 K (direct)",
+              "eps_emiss: 0.8 dimensionless (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "j_rad",
+            "output_value": 2835.1872095,
+            "output_unit": "W/m^2",
+            "reciprocity": {
+              "inverted_variable": "T_K",
+              "original_value": 500.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "T_K = (j_rad/(eps_emiss*sigma))**(1/4)",
+              "recovered_value": 500.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 1.137e-16
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:w/m^2"
+              ]
+            },
+            "hypotheses": [
+              "gray_or_blackbody_radiator_in_thermal_equilibrium",
+              "hemispherical_total_radiant_exitance"
+            ],
+            "limits": [
+              "Requires absolute temperature T > 0 K and emissivity 0 < eps_emiss <= 1."
+            ],
+            "invariants_required": [
+              "thermal_radiation_equilibrium",
+              "kelvin_absolute_scale"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:UWG_CANONICAL:derived_scientific_v063:46019427-e97d-5473-b003-5c6205257502"
+          }
+        ],
+        "mode": "MULTI_HOP_COMPOSITION",
+        "parameter_provenance": {
+          "t_C": "CURRENT_QUESTION",
+          "eps_emiss": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "90970BD42BB1_09_PREUVE__P107__Stabilite_Lyapunov_delta_epsilon__P107__SPEC_FORMELLE.md",
+              "score": 310
+            },
+            {
+              "title": "09_PREUVE__P107__Stabilite_Lyapunov_delta_epsilon__P107__SPEC_FORMELLE.md",
+              "score": 250
+            },
+            {
+              "title": "1DC238A70A04_formal_review_index.json",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 3,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "A2_AUTO_DENSITY_HYDROSTATIC_FORCE_3HOP_UNITS",
+      "domain_label": "Metrology + Auto-Acquired Fluid Hydrostatics (3-hop with g, L, cm, cm^2)",
+      "question": "For an incompressible fluid sample with m_mass = 2000 g in V_gas = 2 L at depth h_depth = 500 cm over plate area A_section = 200 cm^2, what is the hydrostatic force F_fluid?",
+      "blind_output_sha256": "dbf7c008fc961623540cb75e1b2f6ecd79891aa38d79294495112a33be02b3a9",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "hops_count_match": true,
+          "uses_v130_auto_acquired_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+          "mode": "MULTI_HOP_COMPOSITION",
+          "contracts_chain": [
+            "uwg_c129_density_mass_volume",
+            "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe",
+            "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6"
+          ],
+          "hops_count": 3,
+          "target_variable": "F_fluid",
+          "final_value": 980.665,
+          "final_unit": "N",
+          "validity_class": [
+            "STATIC_LAW"
+          ],
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4471.74,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4347.67,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_c129_density_mass_volume -> uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe -> uwg_auto130_fluid_mechan_ » — Statut: COMPOSED_CHAIN_EXECUTED_VALID | Résultat: F_fluid=980.665 N | Réciprocité symbolique: True | Classe: STATIC_LAW | Stabilité dynamique établie: False | Note:  | Termes: for incompressible fluid sample with m_mass 2000 v_gas depth h_d [nature : LAW_OR_EQUATION ; Tree34 : T11, T12, T26] (source : uwg://v129/generic/v129_fb3173de24bd)\nReciprocal relation candidates from persisted UWG relations: 20 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_fb3173de24bd"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T11",
+            "T12",
+            "T26"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_fb3173de24bd"
+        ],
+        "uwg_candidates_count": 11,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "target_variable": "F_fluid",
+        "final_value": 980.665,
+        "final_unit": "N",
+        "hops_count": 3,
+        "contracts_chain": [
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe",
+          "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6"
+        ],
+        "domains_crossed": [
+          "metrology_physics",
+          "fluid_mechanics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T12"
+        ],
+        "full_chain_reciprocity_verified": true,
+        "propagated_hypotheses": [
+          "homogeneous_bulk_volume",
+          "incompressible_fluid_constant_density",
+          "uniform_gravitational_field_hydrostatic_equilibrium"
+        ],
+        "propagated_limits": [
+          "Undefined at V_gas <= 0.",
+          "Breaks for compressible high-altitude columns or accelerating non-inertial frames."
+        ],
+        "propagated_invariants": [
+          "homogeneous_continuum",
+          "incompressible_continuum",
+          "hydrostatic_equilibrium"
+        ],
+        "validity_classes_crossed": [
+          "STATIC_LAW"
+        ],
+        "dynamic_stability_established": false,
+        "silent_defaults_used": false,
+        "is_valid": true,
+        "is_contradictory": false,
+        "hops": [
+          {
+            "hop_index": 1,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_c129_density_mass_volume",
+            "canonical_node_id": "19264ad1-bb69-5e07-9393-13851659049f",
+            "label": "Metrology: Mass Density rho = m / V",
+            "domain": "metrology_physics",
+            "tree_ids": [
+              "T11",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "rho = m_mass / V_gas",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "m_mass": 2.0,
+              "V_gas": 0.002
+            },
+            "unit_conversions": [
+              "m_mass: 2000.0 g -> 2.0 kg",
+              "V_gas: 2.0 L -> 0.002 m^3"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "rho",
+            "output_value": 1000.0,
+            "output_unit": "kg/m^3",
+            "reciprocity": {
+              "inverted_variable": "m_mass",
+              "original_value": 2.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "m_mass = V_gas*rho",
+              "recovered_value": 2.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:kg/m^3,m^3"
+              ]
+            },
+            "hypotheses": [
+              "homogeneous_bulk_volume"
+            ],
+            "limits": [
+              "Undefined at V_gas <= 0."
+            ],
+            "invariants_required": [
+              "homogeneous_continuum"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "uwg:canonical:19264ad1-bb69-5e07-9393-13851659049f"
+          },
+          {
+            "hop_index": 2,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_fluid_mechan_p_fluid_1ac2f7abbe",
+            "canonical_node_id": "e251dc36-fb90-5c6d-9239-126b8a020188",
+            "label": "[Auto V1.30] mathematical_expression:e251dc36-fb9",
+            "domain": "fluid_mechanics",
+            "tree_ids": [
+              "T11",
+              "T12",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "p_fluid = h_depth*rho*g",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "h_depth": 5.0,
+              "rho": 1000.0
+            },
+            "unit_conversions": [
+              "h_depth: 500.0 cm -> 5.0 m",
+              "rho: 1000.0 kg/m^3 (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "p_fluid",
+            "output_value": 49033.25,
+            "output_unit": "Pa",
+            "reciprocity": {
+              "inverted_variable": "h_depth",
+              "original_value": 5.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "h_depth = p_fluid/(g*rho)",
+              "recovered_value": 5.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:kg/m^3"
+              ]
+            },
+            "hypotheses": [
+              "incompressible_fluid_constant_density",
+              "uniform_gravitational_field_hydrostatic_equilibrium"
+            ],
+            "limits": [
+              "Breaks for compressible high-altitude columns or accelerating non-inertial frames."
+            ],
+            "invariants_required": [
+              "incompressible_continuum",
+              "hydrostatic_equilibrium"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:UWG_CANONICAL:mathematical_expression:e251dc36-fb90-5c6d-9239-126b8a020188"
+          },
+          {
+            "hop_index": 3,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_fluid_mechan_F_fluid_3fe6fd93f6",
+            "canonical_node_id": "4db754cf-dd97-5547-bbb7-0d517890c0d9",
+            "label": "[Auto V1.30] mathematical_expression:4db754cf-dd9",
+            "domain": "fluid_mechanics",
+            "tree_ids": [
+              "T11",
+              "T12",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "F_fluid = p_fluid * A_section",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "A_section": 0.02,
+              "p_fluid": 49033.25
+            },
+            "unit_conversions": [
+              "A_section: 200.0 cm^2 -> 0.02 m^2",
+              "p_fluid: 49033.25 Pa (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "F_fluid",
+            "output_value": 980.665,
+            "output_unit": "N",
+            "reciprocity": {
+              "inverted_variable": "A_section",
+              "original_value": 0.02,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "A_section = F_fluid/p_fluid",
+              "recovered_value": 0.02,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 3.469e-18
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:m^2"
+              ]
+            },
+            "hypotheses": [
+              "incompressible_fluid_constant_density",
+              "uniform_gravitational_field_hydrostatic_equilibrium"
+            ],
+            "limits": [
+              "Breaks for compressible high-altitude columns or accelerating non-inertial frames."
+            ],
+            "invariants_required": [
+              "incompressible_continuum",
+              "hydrostatic_equilibrium"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:UWG_CANONICAL:mathematical_expression:4db754cf-dd97-5547-bbb7-0d517890c0d9"
+          }
+        ],
+        "mode": "MULTI_HOP_COMPOSITION",
+        "parameter_provenance": {
+          "m_mass": "CURRENT_QUESTION",
+          "V_gas": "CURRENT_QUESTION",
+          "h_depth": "CURRENT_QUESTION",
+          "A_section": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "3D1ED100A50F_Plan d_Execution Industriel et Checklist de Forge Holistique P2+.docx",
+              "score": 220
+            },
+            {
+              "title": "5F82D2DE140D_results_v18_7.json",
+              "score": 195
+            },
+            {
+              "title": "941728E4A4F8_decisions_before.csv",
+              "score": 190
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "A3_AUTO_UWG_SPEED_TO_BRODY_KINETIC_ENERGY_2HOP",
+      "domain_label": "Auto-Acquired UWG Kinematics + Brody Native AST Kinetic Energy (2-hop with g -> kg)",
+      "question": "For a rigid body of mass m_mass = 4000 g traveling d_dist = 30 m in t_time = 5 s, what is the kinetic energy E_kin?",
+      "blind_output_sha256": "92c026f42f911af275602a7110024b36fbc86a433e9635c9b15ed0e3c7747680",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "hops_count_match": true,
+          "uses_v130_auto_acquired_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+          "mode": "MULTI_HOP_COMPOSITION",
+          "contracts_chain": [
+            "uwg_auto130_fluid_mechan_v_flow_47f3ced0c4",
+            "uwg_auto130_brody_energy_E_kin_135e8039c9"
+          ],
+          "hops_count": 2,
+          "target_variable": "E_kin",
+          "final_value": 72.0,
+          "final_unit": "J",
+          "validity_class": [
+            "STATIC_LAW",
+            "DYNAMIC_MODEL"
+          ],
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4106.24,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5227.33,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_auto130_fluid_mechan_v_flow_47f3ced0c4 -> uwg_auto130_brody_energy_E_kin_135e8039c9) » — Statut: COMPOSED_CHAIN_EXECUTED_VALID | Résultat: E_kin=72.0 J | Réciprocité symbolique: True | Classe: STATIC_LAW, DYNAMIC_MODEL | Stabilité dynamique établie: False | Note:  | Termes: for rigid body mass m_mass 4000 traveling d_dist t_tim [nature : LAW_OR_EQUATION ; Tree34 : T11, T12, T26] (source : uwg://v129/generic/v129_4c294196fbcf)\nReciprocal relation candidates from persisted UWG relations: 20 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_4c294196fbcf"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T11",
+            "T12",
+            "T26"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_4c294196fbcf"
+        ],
+        "uwg_candidates_count": 11,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "target_variable": "E_kin",
+        "final_value": 72.0,
+        "final_unit": "J",
+        "hops_count": 2,
+        "contracts_chain": [
+          "uwg_auto130_fluid_mechan_v_flow_47f3ced0c4",
+          "uwg_auto130_brody_energy_E_kin_135e8039c9"
+        ],
+        "domains_crossed": [
+          "fluid_mechanics",
+          "brody_energy"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "full_chain_reciprocity_verified": true,
+        "propagated_hypotheses": [
+          "incompressible_fluid_constant_density",
+          "uniform_gravitational_field_hydrostatic_equilibrium",
+          "idealized_inertial_frame_classical_non_relativistic_mechanics"
+        ],
+        "propagated_limits": [
+          "Breaks for compressible high-altitude columns or accelerating non-inertial frames.",
+          "conservative_mechanical_energy_only",
+          "no_thermal_dissipation_modeled",
+          "Neglects air drag, relativistic speeds (v << c), and non-inertial Coriolis/centrifugal forces."
+        ],
+        "propagated_invariants": [
+          "incompressible_continuum",
+          "hydrostatic_equilibrium",
+          "inertial_reference_frame",
+          "non_relativistic_regime"
+        ],
+        "validity_classes_crossed": [
+          "STATIC_LAW",
+          "DYNAMIC_MODEL"
+        ],
+        "dynamic_stability_established": false,
+        "silent_defaults_used": false,
+        "is_valid": true,
+        "is_contradictory": false,
+        "hops": [
+          {
+            "hop_index": 1,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_fluid_mechan_v_flow_47f3ced0c4",
+            "canonical_node_id": "62ccfbdb-cd8b-586b-bf47-c9f5fd198a67",
+            "label": "[Auto V1.30] Locked193 Q = V / t Q = V / t and the average speed is ",
+            "domain": "fluid_mechanics",
+            "tree_ids": [
+              "T11",
+              "T12",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "v_flow = d_dist / t_time",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "d_dist": 30.0,
+              "t_time": 5.0
+            },
+            "unit_conversions": [
+              "d_dist: 30.0 m (direct)",
+              "t_time: 5.0 s (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "v_flow",
+            "output_value": 6.0,
+            "output_unit": "m/s",
+            "reciprocity": {
+              "inverted_variable": "d_dist",
+              "original_value": 30.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "d_dist = t_time*v_flow",
+              "recovered_value": 30.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": true,
+              "risk_flags": []
+            },
+            "hypotheses": [
+              "incompressible_fluid_constant_density",
+              "uniform_gravitational_field_hydrostatic_equilibrium"
+            ],
+            "limits": [
+              "Breaks for compressible high-altitude columns or accelerating non-inertial frames."
+            ],
+            "invariants_required": [
+              "incompressible_continuum",
+              "hydrostatic_equilibrium"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:UWG_AUDIT_193_LOCKED:62ccfbdb-cd8b-586b-bf47-c9f5fd198a67"
+          },
+          {
+            "hop_index": 2,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_brody_energy_E_kin_135e8039c9",
+            "canonical_node_id": "brody_p162:energy:E_kin",
+            "label": "[Auto V1.30] Brody Native Physics (energy): E_kin",
+            "domain": "brody_energy",
+            "tree_ids": [
+              "T11",
+              "T12",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "E_kin = 0.5 * m_mass * v_flow * v_flow",
+            "validity_class": "DYNAMIC_MODEL",
+            "dynamic_stability_established": true,
+            "epistemic_caveat_fr": "Modèle dynamique explicite évalué dans ses bornes déclarées.",
+            "inputs_si": {
+              "m_mass": 4.0,
+              "v_flow": 6.0
+            },
+            "unit_conversions": [
+              "m_mass: 4000.0 g -> 4.0 kg",
+              "v_flow: 6.0 m/s (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "E_kin",
+            "output_value": 72.0,
+            "output_unit": "J",
+            "reciprocity": {
+              "inverted_variable": "m_mass",
+              "original_value": 4.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "m_mass = 2.0*E_kin/v_flow**2",
+              "recovered_value": 4.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": true,
+              "risk_flags": []
+            },
+            "hypotheses": [
+              "idealized_inertial_frame_classical_non_relativistic_mechanics"
+            ],
+            "limits": [
+              "conservative_mechanical_energy_only",
+              "no_thermal_dissipation_modeled",
+              "Neglects air drag, relativistic speeds (v << c), and non-inertial Coriolis/centrifugal forces."
+            ],
+            "invariants_required": [
+              "inertial_reference_frame",
+              "non_relativistic_regime"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:BRODY_NATIVE_PHYSICS_AST:brody_p162:energy:E_kin"
+          }
+        ],
+        "mode": "MULTI_HOP_COMPOSITION",
+        "parameter_provenance": {
+          "m_mass": "CURRENT_QUESTION",
+          "d_dist": "CURRENT_QUESTION",
+          "t_time": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "3D1ED100A50F_Plan d_Execution Industriel et Checklist de Forge Holistique P2+.docx",
+              "score": 220
+            },
+            {
+              "title": "32B0383AB5D8_CO_PILOTE_CODE.md",
+              "score": 130
+            },
+            {
+              "title": "535303F26CE6_bank_blocked.json",
+              "score": 130
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "A4_AUTO_OHM_POWER_TO_NEPER_LEVEL_2HOP",
+      "domain_label": "Electromagnetism + Auto-Acquired Signal Metrology Neper (2-hop, 20 provenances dedup)",
+      "question": "For an ohmic resistor with I_curr = 2 A, R_elec = 10 Ohm and reference power P_ref = 4 W, what is the logarithmic power level L_P?",
+      "blind_output_sha256": "f6a5a0e5b65f7b91a2d56e3e908256ffc3d050d25b62c09a29a45b68f84fc8c2",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "hops_count_match": true,
+          "uses_v130_auto_acquired_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+          "mode": "MULTI_HOP_COMPOSITION",
+          "contracts_chain": [
+            "uwg_c129_ohm_joule_power",
+            "uwg_auto130_signal_metro_L_P_e9277377b4"
+          ],
+          "hops_count": 2,
+          "target_variable": "L_P",
+          "final_value": 1.151292546,
+          "final_unit": "dimensionless",
+          "validity_class": [
+            "STATIC_LAW",
+            "ALGEBRAIC_PROPERTY"
+          ],
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4795.18,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5255.76,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_c129_ohm_joule_power -> uwg_auto130_signal_metro_L_P_e9277377b4) » — Statut: COMPOSED_CHAIN_EXECUTED_VALID | Résultat: L_P=1.151292546 dimensionless | Réciprocité symbolique: True | Classe: STATIC_LAW, ALGEBRAIC_PROPERTY | Stabilité dynamique établie: False | Note:  | Termes: for ohmic resistor with i_curr r [nature : LAW_OR_EQUATION ; Tree34 : T11, T12, T21, T26] (source : uwg://v129/generic/v129_e9341a4bb350)\nReciprocal relation candidates from persisted UWG relations: 20 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_e9341a4bb350"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T11",
+            "T12",
+            "T21",
+            "T26"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T21",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_e9341a4bb350"
+        ],
+        "uwg_candidates_count": 11,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "target_variable": "L_P",
+        "final_value": 1.151292546,
+        "final_unit": "dimensionless",
+        "hops_count": 2,
+        "contracts_chain": [
+          "uwg_c129_ohm_joule_power",
+          "uwg_auto130_signal_metro_L_P_e9277377b4"
+        ],
+        "domains_crossed": [
+          "electromagnetism",
+          "signal_metrology"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T26",
+          "T21"
+        ],
+        "full_chain_reciprocity_verified": true,
+        "propagated_hypotheses": [
+          "ohmic_linear_resistor",
+          "steady_dc_or_rms_current",
+          "positive_power_quantities_same_physical_kind"
+        ],
+        "propagated_limits": [
+          "Breaks for nonlinear diodes/varistors or temperature-dependent runaway resistance.",
+          "Logarithm undefined for P <= 0 or P_0 <= 0."
+        ],
+        "propagated_invariants": [
+          "ohmic_linearity",
+          "positive_power_ratio"
+        ],
+        "validity_classes_crossed": [
+          "STATIC_LAW",
+          "ALGEBRAIC_PROPERTY"
+        ],
+        "dynamic_stability_established": false,
+        "silent_defaults_used": false,
+        "is_valid": true,
+        "is_contradictory": false,
+        "hops": [
+          {
+            "hop_index": 1,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_c129_ohm_joule_power",
+            "canonical_node_id": "cb891277-b294-5323-9315-6970a3f54e9c",
+            "label": "Ohm-Joule Resistive Power Dissipation",
+            "domain": "electromagnetism",
+            "tree_ids": [
+              "T11",
+              "T12",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "P_elec = I_curr**2 * R_elec",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "I_curr": 2.0,
+              "R_elec": 10.0
+            },
+            "unit_conversions": [
+              "I_curr: 2.0 A (direct)",
+              "R_elec: 10.0 Ohm (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "P_elec",
+            "output_value": 40.0,
+            "output_unit": "W",
+            "reciprocity": {
+              "inverted_variable": "I_curr",
+              "original_value": 2.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "I_curr = sqrt(P_elec/R_elec)",
+              "recovered_value": 2.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": true,
+              "risk_flags": []
+            },
+            "hypotheses": [
+              "ohmic_linear_resistor",
+              "steady_dc_or_rms_current"
+            ],
+            "limits": [
+              "Breaks for nonlinear diodes/varistors or temperature-dependent runaway resistance."
+            ],
+            "invariants_required": [
+              "ohmic_linearity"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "uwg:canonical:cb891277-b294-5323-9315-6970a3f54e9c"
+          },
+          {
+            "hop_index": 2,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto130_signal_metro_L_P_e9277377b4",
+            "canonical_node_id": "53ba4b0b-13b3-537b-8a87-9f4738fc0e2f",
+            "label": "[Auto V1.30] Level-of-a-power-quantity",
+            "domain": "signal_metrology",
+            "tree_ids": [
+              "T11",
+              "T21",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "L_P = (1/2)*ln( P_elec / P_ref )",
+            "validity_class": "ALGEBRAIC_PROPERTY",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Propriété algébrique/statique uniquement : ne démontre PAS la stabilité dynamique d'un système sans modèle dynamique (pôles, valeurs propres, marge de phase).",
+            "inputs_si": {
+              "P_elec": 40.0,
+              "P_ref": 4.0
+            },
+            "unit_conversions": [
+              "P_elec: 40.0 W (direct)",
+              "P_ref: 4.0 W (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "L_P",
+            "output_value": 1.151292546,
+            "output_unit": "dimensionless",
+            "reciprocity": {
+              "inverted_variable": "P_elec",
+              "original_value": 40.0,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "P_elec = P_ref*exp(2*L_P)",
+              "recovered_value": 40.0,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 1.776e-16
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": true,
+              "risk_flags": []
+            },
+            "hypotheses": [
+              "positive_power_quantities_same_physical_kind"
+            ],
+            "limits": [
+              "Logarithm undefined for P <= 0 or P_0 <= 0."
+            ],
+            "invariants_required": [
+              "positive_power_ratio"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v130_auto:UWG_SUBSTANTIVE_2279:53ba4b0b-13b3-537b-8a87-9f4738fc0e2f"
+          }
+        ],
+        "mode": "MULTI_HOP_COMPOSITION",
+        "parameter_provenance": {
+          "I_curr": "CURRENT_QUESTION",
+          "R_elec": "CURRENT_QUESTION",
+          "P_ref": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "0F51D670E7A8_CURRENT_AUDIT_BRODY_CANONICAL_SELECTOR_BEFORE_WORLD_INTAKE.txt",
+              "score": 465
+            },
+            {
+              "title": "78ACA0EDA132_CURRENT_REAL_IMPORT_SELECTION_V2_TLA_REPAIR_CLEAN.txt",
+              "score": 375
+            },
+            {
+              "title": "AF993D1598F0_CURRENT_REAL_IMPORT_SELECTION_V2_CANONICAL.txt",
+              "score": 375
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "A5_AUTO_CARNOT_MISSING_PARAM_ABSTENTION",
+      "domain_label": "Auto-Acquired Carnot Efficiency (Missing T_cold -> zero silent defaults abstention)",
+      "question": "For a Carnot heat engine with hot reservoir t_C = 326.85, what is the maximum Carnot efficiency eta_max?",
+      "blind_output_sha256": "e31ab57e6a73a9fe2ed90ca37b0018bc4fc22ee8f1fec206ec0e895abb9506a3",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "missing_params_detected": true,
+          "brody_status_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "ABSTAIN_MISSING_PARAMETERS",
+          "mode": "SINGLE_OR_ABSTAIN",
+          "contracts_chain": [],
+          "hops_count": 0,
+          "target_variable": "eta_max",
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": null,
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3099.81,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4212.32,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulted (read-only): no attested knowledge covers carnot, heat, engine, reservoir, maximum, efficiency; no explanation is invented.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 18,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": []
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "ABSTAIN_MISSING_PARAMETERS",
+        "target_variable": "eta_max",
+        "candidate_contract_id": "uwg_auto130_thermodynami_eta_max_71d2795e3e",
+        "missing_parameters": [
+          "T_K",
+          "T_cold"
+        ],
+        "silent_defaults_used": false,
+        "is_valid": false,
+        "reason_fr": "Aucune chaîne complète vers `eta_max` : paramètre(s) manquant(s) = T_K, T_cold.",
+        "mode": "SINGLE_OR_ABSTAIN",
+        "parameter_provenance": {
+          "t_C": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 18,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES",
+            "HONEST_ABSTENTION_PRESERVED_AFTER_UWG_CONSULTATION"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "MILD_RISK",
+          "is_safe_to_apply": false,
+          "rejection_reasons": [
+            "INSUFFICIENT_CALIBRATION: Experience confidence (0.35) is below safe threshold 0.60"
+          ],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer halted: risk of negative transfer or boundary contradiction detected.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_NEGATIVE_TRANSFER_REJECTED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=MILD_RISK, safe=False, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "050A618134C8_ENGINE_FORMAL_ALIGNMENT_REPORT_V3.md",
+              "score": 310
+            },
+            {
+              "title": "05BF66B7BC73_FORMAL_PUBLIC_STATUS_20260428_010937.txt",
+              "score": 285
+            },
+            {
+              "title": "C24A765969DA_CURRENT_POINTERS_SNAPSHOT.txt",
+              "score": 255
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 1,
+          "unresolved_kinds": [
+            "OTHER_EXPLICIT_UNRESOLVED"
+          ],
+          "eligible_roles_routed": [
+            "UNDERSTANDER",
+            "CRITIC"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 1,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 1 demande(s) non résolue(s) (OTHER_EXPLICIT_UNRESOLVED), rôles=['UNDERSTANDER', 'CRITIC'], validés=0/rejetés=1."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": false,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "A6_AUTO_STEFAN_BOLTZMANN_DIMENSIONAL_COUNTEREXAMPLE",
+      "domain_label": "Auto-Acquired Stefan-Boltzmann Counter-Example (eps_emiss=1.5 > 1 & T_K=500 kg mismatch)",
+      "question": "For a blackbody radiator with emissivity eps_emiss = 1.5 and temperature T_K = 500 kg, what is the radiative exitance j_rad?",
+      "blind_output_sha256": "e32410ad963490b808b80c048d11a71402ea8414c79d4d3d3bcec7fe109760d4",
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "contradiction_flagged": true,
+          "brody_status_match": true,
+          "world_physique_gate_match": true
+        },
+        "used_in_reasoning_attested": true,
+        "native_brody_executed": true,
+        "uwg_generic_engine_executed": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "CONTRADICTION_PRESERVED",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "REJECTED_BOUND_OR_INVARIANT_VIOLATION",
+          "mode": "SINGLE_CONTRACT",
+          "contracts_chain": [
+            "uwg_auto130_radiative_th_j_rad_9f0d9d25f5"
+          ],
+          "hops_count": 1,
+          "target_variable": null,
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": "STATIC_LAW",
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2868.75,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_23__Arbre_du_Temps"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "CONTRADICTION_PRESERVED",
+        "receipt_execution_status": "CONTRADICTION_PRESERVED",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2360.1,
+        "answer_text": "Contradiction détectée dans les prémisses : mise en réserve conservatoire (fail-closed, aucune hallucination).",
+        "dominant_trees": [
+          "ARBRE_23__Arbre_du_Temps"
+        ],
+        "contradictions": [
+          "uwg:v129:v129_a1d1f77977c0",
+          "uwg:v129:v129_a1d1f77977c0:BOUND_VIOLATED:eps_emiss=1.5 must satisfy 0 < eps_emiss <= 1",
+          "uwg:v129:v129_a1d1f77977c0:DIMENSIONAL_INCOMPATIBILITY:kg vs K (DimensionalityError)"
+        ],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "REJECTED_BOUND_OR_INVARIANT_VIOLATION",
+        "contract_id": "uwg_auto130_radiative_th_j_rad_9f0d9d25f5",
+        "canonical_node_id": "46019427-e97d-5473-b003-5c6205257502",
+        "label": "[Auto V1.30] derived_scientific_v063:46019427-e97",
+        "domain": "radiative_thermodynamics",
+        "tree_ids": [
+          "T11",
+          "T26"
+        ],
+        "validity_class": "STATIC_LAW",
+        "inputs_si": {
+          "eps_emiss": 1.5
+        },
+        "unit_conversions": [
+          "eps_emiss: 1.5 dimensionless (direct)"
+        ],
+        "violations": [
+          "DIMENSIONAL_INCOMPATIBILITY:kg vs K (DimensionalityError)",
+          "BOUND_VIOLATED:eps_emiss=1.5 must satisfy 0 < eps_emiss <= 1"
+        ],
+        "is_valid": false,
+        "is_contradictory": true,
+        "silent_defaults_used": false,
+        "reason_fr": "Rejet scientifique : DIMENSIONAL_INCOMPATIBILITY:kg vs K (DimensionalityError); BOUND_VIOLATED:eps_emiss=1.5 must satisfy 0 < eps_emiss <= 1.",
+        "mode": "SINGLE_CONTRACT",
+        "hops_count": 1,
+        "contracts_chain": [
+          "uwg_auto130_radiative_th_j_rad_9f0d9d25f5"
+        ],
+        "domains_crossed": [
+          "radiative_thermodynamics"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26"
+        ],
+        "final_value": null,
+        "final_unit": null,
+        "full_chain_reciprocity_verified": false,
+        "parameter_provenance": {
+          "eps_emiss": "CURRENT_QUESTION",
+          "T_K": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "CONTRADICTION_PRESERVED",
+          "status_changed": true,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": true,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONTRADICTION_PRESERVED_TRIGGERED_BY_UWG_B6_LIMIT",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "MILD_RISK",
+          "is_safe_to_apply": false,
+          "rejection_reasons": [
+            "INSUFFICIENT_CALIBRATION: Experience confidence (0.35) is below safe threshold 0.60"
+          ],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer halted: risk of negative transfer or boundary contradiction detected.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_NEGATIVE_TRANSFER_REJECTED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=MILD_RISK, safe=False, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_23__Arbre_du_Temps"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "90970BD42BB1_09_PREUVE__P107__Stabilite_Lyapunov_delta_epsilon__P107__SPEC_FORMELLE.md",
+              "score": 310
+            },
+            {
+              "title": "09_PREUVE__P107__Stabilite_Lyapunov_delta_epsilon__P107__SPEC_FORMELLE.md",
+              "score": 250
+            },
+            {
+              "title": "1DC238A70A04_formal_review_index.json",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 2,
+          "unresolved_kinds": [
+            "CONTRADICTION"
+          ],
+          "eligible_roles_routed": [
+            "CRITIC",
+            "COMPARATOR"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 2,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 2 demande(s) non résolue(s) (CONTRADICTION), rôles=['CRITIC', 'COMPARATOR'], validés=0/rejetés=2."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 5,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    }
+  ],
+  "governance": {
+    "canonical_db_mutated": false,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED"
+  }
+}

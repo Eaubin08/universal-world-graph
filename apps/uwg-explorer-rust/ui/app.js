@@ -2231,6 +2231,50 @@
         '</div>';
     }
 
+    // V1.30 Continuous Automatic Law Acquisition & Compilation Panel (Zero Manual Catalog, Pass 1->2 Unlock, 6 Novel Blind Compositions)
+    const acq30 = data.auto_acquisition_v130 || {};
+    const pt30 = acq30.progression_totals || {};
+    const cases30 = acq30.blind_qualification_cases || [];
+    const bsum30 = acq30.blind_qualification_summary || {};
+    if (cases30.length || acq30.status === "OK") {
+      const p1m = acq30.pass_1_metrics || {};
+      const p2m = acq30.pass_2_unlock_metrics || {};
+      const gpu30 = acq30.gpu_v123_benchmark || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(250,204,21,0.5);">' +
+          '<div class="chain-kicker">Acquisition automatique V1.30 · Compositions inédites sur lois auto-acquises (' + (bsum30.blind_cases_passed || 0) + '/' + (bsum30.blind_cases_total || cases30.length) + ' PASS · Zéro catalogue manuel)</div>' +
+          cases30.map(c => {
+            const eu = c.uwg_generic_execution || {};
+            const nb = (c.execution_attribution && c.execution_attribution.native_brody_execution) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const valStr = eu.final_value != null ? (String(eu.final_value) + " " + (eu.final_unit || "")).trim() : (eu.status || "—");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(250,204,21,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span>' +
+                '<span class="tag t-proof">' + (eu.hops_count || 1) + ' saut(s)</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">Résultat : <code>' + esc(valStr) + '</code> · Chaîne : <code>' + esc((eu.contracts_chain || []).join(" → ").slice(0, 95)) + '</code></div>' +
+              '<div class="muted" style="font-size:0.69rem;">Auto-sél. Brody : <b>' + ((nb.self_executed_methods || []).length) + '/' + ((nb.self_selected_methods || []).length) + '</b> · WP : <code>' + esc((c.organ_receipts && c.organ_receipts.WORLD_PHYSIQUE && c.organ_receipts.WORLD_PHYSIQUE.status) || "—") + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Boucle continue V1.30 (Passe 1 → Passe 2 déblocage) · Déduplication SymPy &amp; Pint</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Auto-compilées V1.30 : +' + (pt30.auto_compiled_operational_new_contracts || 0) + ' (total ' + (pt30.total_operational_contracts_v129_plus_v130 || 0) + ')</span>' +
+            '<span class="tag t-law">Chaînes Pint : ' + (pt30.composable_chains_before_v130 || 0) + ' → ' + (pt30.composable_chains_after_v130 || 0) + ' (+' + (pt30.new_composable_chains_unlocked_by_v130 || 0) + ')</span>' +
+            '<span class="tag t-proof">Débloquées P2 : ' + (p2m.unlocked_to_operational || 0) + '</span>' +
+            '<span class="tag t-conf">Clusters multi-prov. : ' + (pt30.dedup_multi_provenance_clusters || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Patrimoine parcouru :</b> <b>' + fmtNum(pt30.expressions_discovered || 0) + '</b> expressions → <b>' + fmtNum(pt30.clauses_reconstructed_total || 0) + '</b> clauses · Ambiguïtés OCR préservées <b>' + (pt30.clauses_ambiguous_candidates_preserved || 0) + '</b> · Rejets dim./garde-fou <b>' + (pt30.rejected_dimensional_or_gate || 0) + '</b> · Verrouillées <b>' + fmtNum(pt30.still_locked_total || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>GPU V1.23 &amp; Gouvernance V1.30</b>' +
+            '<div class="muted" style="font-size:0.7rem;">ComputeBackend AUTO : <code>' + esc(gpu30.auto_selected_backend || "CPU") + '</code> (' + esc(String(gpu30.auto_elapsed_ms != null ? gpu30.auto_elapsed_ms : "—")) + ' ms vs CPU ' + esc(String(gpu30.cpu_elapsed_ms != null ? gpu30.cpu_elapsed_ms : "—")) + ' ms) · Passe 1 : <b>' + (p1m.auto_compiled_operational_pass1 || 0) + '</b> → Passe 2 : <b>+' + (p2m.new_distinct_contracts_unlocked || 0) + '</b> lois · FREEZE=HOLD.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.29 Generic Transformation Engine Panel (20 Compiled Contracts, 193/2928 Audit, 6 Cross-Tree Chains, Strict Execution Attribution)
     const gen29 = data.generic_v129 || {};
     const comp29 = gen29.compiler_summary || {};
