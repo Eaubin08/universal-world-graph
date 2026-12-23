@@ -1409,11 +1409,13 @@
     }
   }
 
-  /* ── Space 2: Autonomous Stack Obsidia Explorer (V1.22.3) ── */
+  /* ── Space 2: Autonomous Stack Obsidia Explorer (V1.24 Native 34-Tree Anchor) ── */
   const stackState = {
     organ: "ALL",
     integration: "ADAPTER_AVAILABLE", // Default on open: Tous les organes + Disponible via adaptateur P1 (29 items)
     tax_id: "",
+    tree_filter_q: "",
+    expanded_trees: new Set(["T04", "T10", "T11", "T12", "T14"]),
     selected_id: null,
     selected_kind: null, // "item" | "tax" | "organ"
     focused_item_id: null,
@@ -1422,6 +1424,36 @@
     histIdx: -1,
     scopeData: null
   };
+
+  function getNative34Trees(data) {
+    return (data && data.native_34_anchor && data.native_34_anchor.trees) || [];
+  }
+
+  function getNative34Families(data) {
+    return (data && data.native_34_anchor && data.native_34_anchor.families) || [];
+  }
+
+  function findNativeTreeOrSub(data, taxId) {
+    if (!taxId) return null;
+    const trees = getNative34Trees(data);
+    for (const t of trees) {
+      if (t.tax_id === taxId) return { kind: "root", tree: t, sub: null };
+      for (const s of (t.uwg_subdomains || [])) {
+        if (s.tax_id === taxId) return { kind: "sub", tree: t, sub: s };
+      }
+    }
+    return null;
+  }
+
+  function stackAlignmentTag(status, labelFr) {
+    if (status === "EXACT_ROOT_AND_STACK_CONNECTED") {
+      return '<span class="tag t-est">' + esc(labelFr || "Ancré · Connecté P1") + '</span>';
+    }
+    if (status === "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED") {
+      return '<span class="tag t-cand">' + esc(labelFr || "Partiel · Stack P1 non reliée") + '</span>';
+    }
+    return '<span class="tag t-gap">' + esc(labelFr || "Lacune · Patrimoine minimal") + '</span>';
+  }
 
   function pushStackHistory(snap) {
     const copy = {
@@ -1465,13 +1497,30 @@
 
   function renderStackPathBar() {
     const bar = document.getElementById("stackPathBar");
-    const segs = [{ label: "Stack Obsidia", action: () => navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" }) }];
+    const segs = [{ label: "Stack Obsidia (34 Arbres)", action: () => navigateStack({ organ: "ALL", integration: "ADAPTER_AVAILABLE", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" }) }];
     if (stackState.organ && stackState.organ !== "ALL") {
       segs.push({ label: "Organe : " + stackState.organ, action: () => navigateStack({ tax_id: "", focused_item_id: null, selected_id: stackState.organ, selected_kind: "organ" }) });
     }
     if (stackState.tax_id) {
-      const tNode = (stackState.scopeData && stackState.scopeData.stack_tree || []).find(t => t.tax_id === stackState.tax_id);
-      segs.push({ label: tNode ? tNode.name_fr : stackState.tax_id, action: () => navigateStack({ focused_item_id: null, selected_id: stackState.tax_id, selected_kind: "tax" }) });
+      const hit = findNativeTreeOrSub(stackState.scopeData, stackState.tax_id);
+      if (hit && hit.kind === "sub") {
+        segs.push({
+          label: hit.tree.canon_id + " · " + cleanTreeName(hit.tree.name_fr),
+          action: () => navigateStack({ tax_id: hit.tree.tax_id, focused_item_id: null, selected_id: hit.tree.tax_id, selected_kind: "tax" })
+        });
+        segs.push({
+          label: hit.sub.name_fr,
+          action: () => navigateStack({ tax_id: hit.sub.tax_id, focused_item_id: null, selected_id: hit.sub.tax_id, selected_kind: "tax" })
+        });
+      } else if (hit && hit.kind === "root") {
+        segs.push({
+          label: hit.tree.canon_id + " · " + hit.tree.name_fr,
+          action: () => navigateStack({ tax_id: hit.tree.tax_id, focused_item_id: null, selected_id: hit.tree.tax_id, selected_kind: "tax" })
+        });
+      } else {
+        const tNode = (stackState.scopeData && stackState.scopeData.stack_tree || []).find(t => t.tax_id === stackState.tax_id);
+        segs.push({ label: tNode ? tNode.name_fr : stackState.tax_id, action: () => navigateStack({ focused_item_id: null, selected_id: stackState.tax_id, selected_kind: "tax" }) });
+      }
     }
     if (stackState.focused_item_id) {
       const it = (stackState.scopeData && stackState.scopeData.items || []).find(x => x.id === stackState.focused_item_id);
@@ -1491,13 +1540,18 @@
 
   function renderStackSidebar(data) {
     const orgEl = document.getElementById("stackOrgansList");
+    const bidir = (data.native_34_anchor && data.native_34_anchor.bidirectional_index) || {};
+    const orgToTrees = bidir.organ_to_trees || {};
+
     orgEl.innerHTML = (data.organs || []).map(o => {
       const act = stackState.organ === o.organ_id;
       const dotCol = o.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171";
+      const touchedTrees = (orgToTrees[o.organ_id] || []).length;
+      const badgeTxt = o.active ? (touchedTrees + " arb.") : "0 · att.";
       return '<div class="tree-row ' + (act ? "active" : "") + '" data-stack-organ="' + esc(o.organ_id) + '" title="' + esc(o.role_fr) + '">' +
         '<span class="tree-color-dot" style="background:' + dotCol + '"></span>' +
         '<span class="tree-label">' + esc(o.organ_id) + '</span>' +
-        '<span class="count-pill">' + (o.active ? "P1" : "0") + '</span></div>';
+        '<span class="count-pill">' + esc(badgeTxt) + '</span></div>';
     }).join("");
 
     orgEl.querySelectorAll("[data-stack-organ]").forEach(el => {
@@ -1508,37 +1562,96 @@
       });
     });
 
+    // PERMANENT 34 NATIVE OBSIDIA TREES (arbres_34.canon.json) GROUPED BY 8 CANONICAL FAMILIES
     const treeEl = document.getElementById("stackTreeNav");
-    const treeNodes = data.stack_tree || [];
-    const byParent = {};
-    const roots = [];
-    const idSet = new Set(treeNodes.map(t => t.tax_id));
-    for (const t of treeNodes) {
-      if (t.parent_id && idSet.has(t.parent_id)) {
-        if (!byParent[t.parent_id]) byParent[t.parent_id] = [];
-        byParent[t.parent_id].push(t);
-      } else {
-        roots.push(t);
+    const families = getNative34Families(data);
+    const allTrees = getNative34Trees(data);
+    const treeById = {};
+    for (const t of allTrees) treeById[t.tax_id] = t;
+
+    const filterQ = (stackState.tree_filter_q || "").trim().toLowerCase();
+    const activeOrganTreeIds = new Set(
+      stackState.organ && stackState.organ !== "ALL"
+        ? (orgToTrees[stackState.organ] || []).map(x => x.tax_id)
+        : []
+    );
+
+    if (!families.length || !allTrees.length) {
+      treeEl.innerHTML = '<div class="side-empty">Ancrage 34 arbres indisponible.</div>';
+      return;
+    }
+
+    let html = "";
+    for (const fam of families) {
+      const fTrees = (fam.tree_tax_ids || []).map(tid => treeById[tid]).filter(Boolean);
+      const matchingTrees = fTrees.filter(t => {
+        if (!filterQ) return true;
+        if ((t.canon_id + " " + t.name_fr + " " + t.folder + " " + fam.label_fr).toLowerCase().includes(filterQ)) return true;
+        return (t.uwg_subdomains || []).some(s => (s.tax_id + " " + s.name_fr).toLowerCase().includes(filterQ));
+      });
+      if (!matchingTrees.length) continue;
+
+      html += '<div class="tree-cat-head" style="margin-top:6px;">' +
+        '<span class="tree-color-dot" style="background:' + esc(fam.color) + '"></span>' +
+        '<span>' + esc(fam.label_fr) + '</span>' +
+        '<span class="count-pill" style="margin-left:auto;" title="Arbres reliés P1 / Arbres natifs">' + fam.connected_trees_count + '/' + fam.trees_count + '</span>' +
+      '</div>';
+
+      for (const t of matchingTrees) {
+        const subs = t.uwg_subdomains || [];
+        const isRootActive = stackState.tax_id === t.tax_id;
+        const hasActiveChild = stackState.tax_id && stackState.tax_id.startsWith(t.tax_id + ".");
+        const isExpanded = Boolean(filterQ) || hasActiveChild || stackState.expanded_trees.has(t.tax_id);
+        const isOrgMatch = activeOrganTreeIds.size > 0 && activeOrganTreeIds.has(t.tax_id);
+        const dimStyle = activeOrganTreeIds.size > 0 && !isOrgMatch && !isRootActive && !hasActiveChild ? ' style="opacity:0.55;"' : '';
+        const p1Cnt = t.available_p1_items_count || 0;
+        const badgeStyle = p1Cnt > 0
+          ? 'background:rgba(52,211,153,0.18);color:#6ee7b7;border:1px solid rgba(52,211,153,0.45);'
+          : 'background:rgba(148,163,184,0.12);color:#94a3b8;';
+        const badgeTitle = p1Cnt > 0
+          ? (p1Cnt + ' disponible(s) P1 · ' + subs.length + ' sous-domaines UWG')
+          : ('0 relié P1 (lacune intégration) · ' + subs.length + ' sous-domaines UWG · ' + fmtNum(t.uwg_cumulative_objects) + ' obj. UWG');
+
+        html += '<div class="tree-row ' + (isRootActive ? "active" : "") + '" data-stack-tax="' + esc(t.tax_id) + '"' + dimStyle + ' title="' + esc(t.folder + " — " + t.alignment_label_fr) + '">' +
+          '<span class="tree-caret" data-stack-toggle="' + esc(t.tax_id) + '">' + (subs.length ? (isExpanded ? "▾" : "▸") : "·") + '</span>' +
+          '<span class="tree-color-dot" style="background:' + esc(t.family_color) + '"></span>' +
+          '<span class="tree-label">' + esc(t.canon_id + " · " + cleanTreeName(t.name_fr)) + '</span>' +
+          '<span class="count-pill" style="' + badgeStyle + '" title="' + esc(badgeTitle) + '">' + (p1Cnt > 0 ? ("P1:" + p1Cnt) : ("∅ " + subs.length + "sd")) + '</span></div>';
+
+        if (isExpanded && subs.length) {
+          const visSubs = subs.filter(s => !filterQ || (s.tax_id + " " + s.name_fr + " " + t.name_fr).toLowerCase().includes(filterQ));
+          if (visSubs.length) {
+            html += '<div class="tree-children">' + visSubs.map(s => {
+              const sAct = stackState.tax_id === s.tax_id;
+              const sp1 = s.adapter_available_count || 0;
+              return '<div class="tree-row ' + (sAct ? "active" : "") + '" data-stack-tax="' + esc(s.tax_id) + '" title="' + esc(s.tax_id + " · " + s.origin_status) + '">' +
+                '<span class="tree-caret">·</span>' +
+                '<span class="tree-label">' + esc(s.name_fr) + '</span>' +
+                '<span class="count-pill">' + (sp1 > 0 ? ("P1:" + sp1) : fmtNum(s.uwg_cumulative_objects)) + '</span></div>';
+            }).join("") + '</div>';
+          }
+        }
       }
     }
-    function renderStNode(n) {
-      const kids = byParent[n.tax_id] || [];
-      const act = stackState.tax_id === n.tax_id;
-      const tot = (n.adapter_available_count || 0) + (n.used_in_reasoning_count || 0) + (n.not_integrated_count || 0);
-      let h = '<div class="tree-row ' + (act ? "active" : "") + '" data-stack-tax="' + esc(n.tax_id) + '">' +
-        '<span class="tree-caret">' + (kids.length ? "▾" : "·") + '</span>' +
-        '<span class="tree-label">' + esc(n.depth === 0 ? cleanTreeName(n.name_fr) : n.name_fr) + '</span>' +
-        '<span class="count-pill" title="Adaptateur P1 / Non intégré">' + (n.adapter_available_count || 0) + (n.not_integrated_count ? "/" + n.not_integrated_count : "") + '</span></div>';
-      if (kids.length) {
-        h += '<div class="tree-children">' + kids.map(renderStNode).join("") + '</div>';
-      }
-      return h;
-    }
-    treeEl.innerHTML = roots.map(renderStNode).join("") || '<div class="side-empty">Aucune branche pour ce filtre.</div>';
+
+    treeEl.innerHTML = html || '<div class="side-empty">Aucun arbre ne correspond au filtre.</div>';
+
+    treeEl.querySelectorAll("[data-stack-toggle]").forEach(el => {
+      el.addEventListener("click", ev => {
+        ev.stopPropagation();
+        const tid = el.getAttribute("data-stack-toggle");
+        if (stackState.expanded_trees.has(tid)) stackState.expanded_trees.delete(tid);
+        else stackState.expanded_trees.add(tid);
+        renderStackSidebar(data);
+      });
+    });
+
     treeEl.querySelectorAll("[data-stack-tax]").forEach(el => {
       el.addEventListener("click", () => {
         const tid = el.getAttribute("data-stack-tax");
-        navigateStack({ tax_id: stackState.tax_id === tid ? "" : tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
+        const rootTid = tid.split(".")[0];
+        stackState.expanded_trees.add(rootTid);
+        navigateStack({ tax_id: tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
       });
     });
   }
@@ -1550,64 +1663,109 @@
     const W = 920, H = 380, cx = W / 2, cy = H / 2;
 
     const focusItem = stackState.focused_item_id ? items.find(x => x.id === stackState.focused_item_id) : null;
+    const taxHit = stackState.tax_id ? findNativeTreeOrSub(data, stackState.tax_id) : null;
     const centerLabel = focusItem
       ? shortLabel(focusItem.title, 26)
-      : (stackState.organ !== "ALL" ? stackState.organ : (stackState.tax_id ? stackState.tax_id : "Stack Obsidia"));
+      : (taxHit
+        ? (taxHit.kind === "sub" ? shortLabel(taxHit.sub.name_fr, 24) : (taxHit.tree.canon_id + " · " + cleanTreeName(taxHit.tree.name_fr)))
+        : (stackState.organ !== "ALL" ? stackState.organ : "Stack · 34 Arbres"));
     const centerColor = focusItem
       ? (focusItem.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171")
-      : "#38bdf8";
+      : (taxHit ? (taxHit.tree.family_color || "#38bdf8") : "#38bdf8");
+
+    // Build graph nodes: real Stack items when present; otherwise for an unconnected native tree show its UWG sub-domains & bridges (explicitly marked non-connected P1!)
+    let graphMode = "items";
+    let displayNodes = [];
+    if (focusItem) {
+      displayNodes = items
+        .filter(it => it.id !== focusItem.id && (rels.some(r => (r.source === focusItem.id && r.target === it.id) || (r.target === focusItem.id && r.source === it.id)) || it.tax_id === focusItem.tax_id))
+        .slice(0, 14)
+        .map(it => ({
+          id: it.id, kind: "item", title: it.title,
+          color: it.integration_level === "USED_IN_REASONING" ? "#a78bfa" : (it.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171"),
+          badge: it.integration_level === "ADAPTER_AVAILABLE" ? "P1" : "∅",
+          dashed: it.integration_level === "NOT_INTEGRATED"
+        }));
+    } else if (items.length > 0) {
+      displayNodes = items.slice(0, 14).map(it => ({
+        id: it.id, kind: "item", title: it.title,
+        color: it.integration_level === "USED_IN_REASONING" ? "#a78bfa" : (it.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171"),
+        badge: it.integration_level === "ADAPTER_AVAILABLE" ? "P1" : "∅",
+        dashed: it.integration_level === "NOT_INTEGRATED"
+      }));
+    } else if (taxHit && stackState.integration !== "USED_IN_REASONING" && stackState.organ !== "BRODY_MEGA11") {
+      // Unconnected native tree -> show its UWG sub-domains & verified inter-tree bridges transparently as non-connected UWG structure
+      graphMode = "tree_gap_structure";
+      const t = taxHit.tree;
+      const subNodes = (t.uwg_subdomains || []).slice(0, 8).map(s => ({
+        id: s.tax_id, kind: "tax", title: s.name_fr, color: "#fbbf24", badge: "SD", dashed: true
+      }));
+      const bridgeTreeIds = [];
+      const seenBr = new Set([t.tax_id]);
+      for (const b of (t.uwg_verified_bridges || [])) {
+        if (b.other_tree_tax_id && !seenBr.has(b.other_tree_tax_id)) {
+          seenBr.add(b.other_tree_tax_id);
+          const ot = getNative34Trees(data).find(x => x.tax_id === b.other_tree_tax_id);
+          if (ot) bridgeTreeIds.push({ id: ot.tax_id, kind: "tax", title: ot.canon_id + " · " + cleanTreeName(ot.name_fr), color: "#22d3ee", badge: "⇄", dashed: true });
+        }
+        if (bridgeTreeIds.length >= 6) break;
+      }
+      displayNodes = subNodes.concat(bridgeTreeIds);
+    }
 
     document.getElementById("stackGraphTitle").textContent = focusItem
       ? "Graphe Stack — Relations autour de « " + shortLabel(focusItem.title, 44) + " »"
-      : "Graphe autonome Stack Obsidia — " + items.length + " élément(s) dans le filtre actuel";
-
-    const displayItems = focusItem
-      ? items.filter(it => it.id !== focusItem.id && (rels.some(r => (r.source === focusItem.id && r.target === it.id) || (r.target === focusItem.id && r.source === it.id)) || it.tax_id === focusItem.tax_id)).slice(0, 14)
-      : items.slice(0, 14);
+      : (graphMode === "tree_gap_structure" && taxHit
+        ? "Structure UWG de " + taxHit.tree.canon_id + " · " + taxHit.tree.name_fr + " (0 relié P1 · lacune d'intégration)"
+        : "Graphe autonome Stack Obsidia — " + items.length + " élément(s) dans le filtre actuel");
 
     const pos = { "__center__": { x: cx, y: cy } };
-    displayItems.forEach((it, idx) => {
-      const a = (idx / Math.max(1, displayItems.length)) * Math.PI * 2 - Math.PI / 2;
+    displayNodes.forEach((n, idx) => {
+      const a = (idx / Math.max(1, displayNodes.length)) * Math.PI * 2 - Math.PI / 2;
       const rx = idx % 2 === 0 ? 295 : 210;
       const ry = idx % 2 === 0 ? 132 : 95;
-      pos[it.id] = { x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry };
+      pos[n.id] = { x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry };
     });
 
     const parts = [
       '<defs>' +
       '<marker id="st-arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" /></marker>' +
       '<marker id="st-arr-no" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171" /></marker>' +
+      '<marker id="st-arr-gap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" /></marker>' +
       '<filter id="st-glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
       '</defs>'
     ];
 
     // Spokes from center
-    displayItems.forEach(it => {
-      const p = pos[it.id];
-      const isOk = it.integration_level === "ADAPTER_AVAILABLE";
-      parts.push('<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="' + (isOk ? "rgba(52,211,153,0.45)" : "rgba(248,113,113,0.45)") + '" stroke-width="1.6"' + (isOk ? '' : ' stroke-dasharray="5 4"') + ' marker-end="url(#' + (isOk ? "st-arr-ok" : "st-arr-no") + ')" />');
+    displayNodes.forEach(n => {
+      const p = pos[n.id];
+      const strokeCol = n.kind === "tax" ? "rgba(251,191,36,0.48)" : (!n.dashed ? "rgba(52,211,153,0.45)" : "rgba(248,113,113,0.45)");
+      const marker = n.kind === "tax" ? "st-arr-gap" : (!n.dashed ? "st-arr-ok" : "st-arr-no");
+      parts.push('<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="' + strokeCol + '" stroke-width="1.6"' + (n.dashed ? ' stroke-dasharray="5 4"' : '') + ' marker-end="url(#' + marker + ')" />');
     });
 
     // Inter-item relations inside Stack scope
-    rels.forEach(r => {
-      const a = pos[r.source], b = pos[r.target];
-      if (!a || !b) return;
-      parts.push('<line x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2" />');
-    });
+    if (graphMode === "items") {
+      rels.forEach(r => {
+        const a = pos[r.source], b = pos[r.target];
+        if (!a || !b) return;
+        parts.push('<line x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2" />');
+      });
+    }
 
     // Center hub
     parts.push(
       '<g>' +
       '<circle cx="' + cx + '" cy="' + cy + '" r="42" fill="none" stroke="' + centerColor + '" stroke-opacity="0.45" stroke-width="2" filter="url(#st-glow)" />' +
       '<circle cx="' + cx + '" cy="' + cy + '" r="34" fill="#132245" stroke="' + centerColor + '" stroke-width="2.5" />' +
-      '<text x="' + cx + '" y="' + (cy + 4) + '" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">' + esc(shortLabel(centerLabel, 18)) + '</text>' +
+      '<text x="' + cx + '" y="' + (cy + 4) + '" text-anchor="middle" fill="#fff" font-size="10.2" font-weight="800">' + esc(shortLabel(centerLabel, 18)) + '</text>' +
       '</g>'
     );
 
-    if (displayItems.length === 0) {
+    if (displayNodes.length === 0) {
       const emptyMsg = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11"
         ? "Aucun élément mobilisé dans le raisonnement Brody à ce stade (USED_IN_REASONING = 0)"
-        : "Aucun élément dans ce filtre — utilisez l'arborescence ou changez de niveau d'intégration";
+        : "Aucun élément dans ce filtre — cliquez sur un des 34 arbres natifs à gauche";
       parts.push(
         '<g transform="translate(' + cx + ',' + (cy + 78) + ')">' +
         '<rect x="-285" y="-18" width="570" height="36" rx="10" fill="rgba(16,23,41,0.95)" stroke="#a78bfa" stroke-width="1.4" />' +
@@ -1616,19 +1774,18 @@
       );
     }
 
-    // Item nodes
-    displayItems.forEach(it => {
-      const p = pos[it.id];
-      const isSel = stackState.selected_id === it.id;
-      const col = it.integration_level === "USED_IN_REASONING" ? "#a78bfa" : (it.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171");
-      const lbl = shortLabel(it.title, 22);
+    // Surrounding nodes
+    displayNodes.forEach(n => {
+      const p = pos[n.id];
+      const isSel = stackState.selected_id === n.id;
+      const lbl = shortLabel(n.title, 22);
       const bw = Math.max(76, lbl.length * 6.0 + 14);
       parts.push(
-        '<g class="st-node" data-st-graph-id="' + esc(it.id) + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" style="cursor:pointer;">' +
+        '<g class="st-node" data-st-graph-id="' + esc(n.id) + '" data-st-graph-kind="' + esc(n.kind) + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" style="cursor:pointer;">' +
         (isSel ? '<circle r="23" fill="none" stroke="#fff" stroke-width="2.2" filter="url(#st-glow)" />' : '') +
-        '<circle r="16" fill="' + col + '" stroke="#070b16" stroke-width="2.2"' + (it.integration_level === "NOT_INTEGRATED" ? ' stroke-dasharray="4 3"' : '') + ' />' +
-        '<text text-anchor="middle" y="3.5" fill="#050b16" font-size="8.5" font-weight="800">' + (it.integration_level === "ADAPTER_AVAILABLE" ? "P1" : "∅") + '</text>' +
-        '<rect x="' + (-bw / 2).toFixed(1) + '" y="20" width="' + bw.toFixed(1) + '" height="17" rx="5" fill="rgba(7,11,22,0.92)" stroke="' + col + '" stroke-opacity="0.7" />' +
+        '<circle r="16" fill="' + n.color + '" stroke="#070b16" stroke-width="2.2"' + (n.dashed ? ' stroke-dasharray="4 3"' : '') + ' />' +
+        '<text text-anchor="middle" y="3.5" fill="#050b16" font-size="8.5" font-weight="800">' + esc(n.badge) + '</text>' +
+        '<rect x="' + (-bw / 2).toFixed(1) + '" y="20" width="' + bw.toFixed(1) + '" height="17" rx="5" fill="rgba(7,11,22,0.92)" stroke="' + n.color + '" stroke-opacity="0.7" />' +
         '<text text-anchor="middle" y="31.5" fill="#fff" font-size="9.5" font-weight="700">' + esc(lbl) + '</text>' +
         '</g>'
       );
@@ -1636,16 +1793,29 @@
 
     svg.innerHTML = parts.join("");
     svg.querySelectorAll(".st-node").forEach(el => {
-      const iid = el.getAttribute("data-st-graph-id");
+      const nid = el.getAttribute("data-st-graph-id");
+      const nkind = el.getAttribute("data-st-graph-kind") || "item";
       el.addEventListener("click", () => {
-        stackState.selected_id = iid;
-        stackState.selected_kind = "item";
-        pushStackHistory(stackState);
-        renderStackGraph(data);
-        renderStackInspector(data);
+        if (nkind === "tax") {
+          const rootTid = nid.split(".")[0];
+          stackState.expanded_trees.add(rootTid);
+          navigateStack({ tax_id: nid, focused_item_id: null, selected_id: nid, selected_kind: "tax" });
+        } else {
+          stackState.selected_id = nid;
+          stackState.selected_kind = "item";
+          pushStackHistory(stackState);
+          renderStackGraph(data);
+          renderStackInspector(data);
+        }
       });
       el.addEventListener("dblclick", () => {
-        navigateStack({ focused_item_id: iid, selected_id: iid, selected_kind: "item" });
+        if (nkind === "tax") {
+          const rootTid = nid.split(".")[0];
+          stackState.expanded_trees.add(rootTid);
+          navigateStack({ tax_id: nid, focused_item_id: null, selected_id: nid, selected_kind: "tax" });
+        } else {
+          navigateStack({ focused_item_id: nid, selected_id: nid, selected_kind: "item" });
+        }
       });
     });
   }
@@ -1654,46 +1824,135 @@
     const box = document.getElementById("stackInspector");
     const items = data.items || [];
     const rels = data.relations || [];
+    const bidir = (data.native_34_anchor && data.native_34_anchor.bidirectional_index) || {};
+    const orgToTrees = bidir.organ_to_trees || {};
 
-    // 1. Selected an organ
+    // 1. Selected an organ -> Bidirectional Organe -> Arbre -> Connaissance inside Stack Obsidia
     if (stackState.selected_kind === "organ" && stackState.selected_id) {
       const org = (data.organs || []).find(o => o.organ_id === stackState.selected_id);
       if (org) {
+        const linkedTrees = orgToTrees[org.organ_id] || [];
         box.innerHTML =
           '<div class="inspector-card">' +
           '<div class="pill-row">' + stackIntegrationTag(org.integration_level, org.integration_label_fr) + '</div>' +
           '<h3>⚙ ' + esc(org.label_fr) + '</h3>' +
           '<p class="muted">' + esc(org.role_fr) + '</p>' +
-          '<div class="muted" style="font-size:0.78rem;">Éléments visibles dans ce filtre : <b>' + items.length + '</b></div>' +
-          (org.organ_id === "BRODY_MEGA11" ? '<div class="link-row stack-not-acquired-card" style="margin-top:8px;"><b>Statut honnête Brody</b><div class="muted">USED_IN_REASONING = 0. Contrat V1.20 prêt, aucune simulation cognitive exécutée.</div></div>' : '') +
-          '</div>';
-        return;
-      }
-    }
-
-    // 2. Selected a Stack Tree34 branch
-    if (stackState.selected_kind === "tax" && stackState.selected_id) {
-      const tNode = (data.stack_tree || []).find(t => t.tax_id === stackState.selected_id);
-      if (tNode) {
-        box.innerHTML =
+          '<div class="muted" style="font-size:0.78rem;">Éléments visibles dans ce filtre : <b>' + items.length + '</b> · Arbres natifs touchés : <b>' + linkedTrees.length + '/34</b></div>' +
+          (org.organ_id === "BRODY_MEGA11" ? '<div class="link-row stack-not-acquired-card" style="margin-top:8px;"><b>Statut honnête Brody</b><div class="muted">USED_IN_REASONING = 0. Contrat V1.24 validé en schéma, attestation MEGA11 en attente.</div></div>' : '') +
+          '</div>' +
           '<div class="inspector-card">' +
-          '<div class="pill-row"><span class="dom-pill" style="background:#38bdf8;">Branche Tree34 · Stack</span><span class="meta-pill">' + esc(tNode.tax_id) + '</span></div>' +
-          '<h3>📁 ' + esc(tNode.name_fr) + '</h3>' +
-          '<p class="muted">' + esc(tNode.definition_fr || "Branche mobilisée dans le périmètre Stack Obsidia.") + '</p>' +
-          '<div><span class="tag t-est">Adaptateur P1 : ' + (tNode.adapter_available_count || 0) + '</span>' +
-          '<span class="tag t-mem">Raisonnement : ' + (tNode.used_in_reasoning_count || 0) + '</span>' +
-          '<span class="tag t-gap">Non intégré : ' + (tNode.not_integrated_count || 0) + '</span></div>' +
-          '<button class="btn-global-jump" id="btnStackSeeGlobalTax">🌐 Voir dans l\'univers global</button>' +
-          '</div>';
-        document.getElementById("btnStackSeeGlobalTax").addEventListener("click", () => {
-          expandAncestors(tNode.tax_id);
-          go({ space: "universe", tax_id: tNode.tax_id, opened_obj_id: null, selected_id: tNode.tax_id, selected_kind: "taxonomy", search_q: "", page: 1 });
+          '<h4>Arbres natifs reliés à cet organe (' + linkedTrees.length + '/34)</h4>' +
+          '<p class="muted" style="font-size:0.74rem;margin:0 0 6px;">Navigation bidirectionnelle : Organe → Arbre → Connaissance (dans Stack)</p>' +
+          '<div class="link-list">' +
+          (linkedTrees.length ? linkedTrees.map(lt =>
+            '<div class="link-row" data-st-org-tree="' + esc(lt.tax_id) + '">' +
+            '<div class="link-target"><span>📁 ' + esc(lt.canon_id + " · " + lt.name_fr) + '</span>' +
+            '<span class="tag ' + (lt.adapter_available_count > 0 ? "t-est" : "t-gap") + '">' + (lt.adapter_available_count > 0 ? ("P1:" + lt.adapter_available_count) : ("Lacunes:" + lt.not_integrated_count)) + '</span></div>' +
+            '<div class="muted" style="font-size:0.72rem;">' + esc(lt.family_id) + '</div></div>'
+          ).join("") : '<span class="muted">Aucun arbre encore relié à cet organe.</span>') +
+          '</div></div>';
+
+        box.querySelectorAll("[data-st-org-tree]").forEach(el => {
+          el.addEventListener("click", () => {
+            const tid = el.getAttribute("data-st-org-tree");
+            stackState.expanded_trees.add(tid);
+            navigateStack({ organ: org.organ_id, tax_id: tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
+          });
         });
         return;
       }
     }
 
-    // 3. Selected a Stack knowledge item / gap / excluded object
+    // 2. Selected one of the 34 Native Obsidia Trees (or one of its 98 UWG sub-domains)
+    if (stackState.selected_kind === "tax" && stackState.selected_id) {
+      const hit = findNativeTreeOrSub(data, stackState.selected_id);
+      if (hit) {
+        const t = hit.tree;
+        const sub = hit.sub;
+        const treeItems = items.filter(x => (x.tax_id === stackState.selected_id || String(x.tax_id || "").startsWith(stackState.selected_id + ".")));
+        box.innerHTML =
+          '<div class="inspector-card ' + (t.available_p1_items_count === 0 ? "stack-not-acquired-card" : "") + '">' +
+          '<div class="pill-row">' +
+            '<span class="dom-pill" style="background:' + esc(t.family_color) + ';">' + esc(t.family_label_fr) + '</span>' +
+            '<span class="meta-pill">arbres_34 · ' + esc(t.canon_id) + '</span>' +
+            stackAlignmentTag(t.alignment_status, t.alignment_label_fr) +
+          '</div>' +
+          '<h3>📁 ' + esc(sub ? (sub.tax_id + " · " + sub.name_fr) : (t.canon_id + " · " + t.name_fr)) + '</h3>' +
+          (sub ? '<div class="muted" style="font-size:0.74rem;margin-bottom:4px;">Arbre natif parent : <button class="starter-chip" data-st-tree-sub="' + esc(t.tax_id) + '">' + esc(t.canon_id + " · " + t.name_fr) + '</button> · Statut sous-domaine : <code>' + esc(sub.origin_status) + '</code></div>' : '') +
+          '<p class="muted" style="margin:4px 0 8px;">' + esc((sub && sub.definition_fr) || t.documentary_definition || "Arbre fondateur Obsidia (contexte uniquement, non-décision).") + '</p>' +
+          '<div class="muted" style="font-size:0.73rem;margin-bottom:6px;">Dossier canonique : <code>' + esc(t.folder) + '</code> · Domaine runtime : <code>' + esc(t.runtime_domain || "—") + '</code> · <code>KX108_ONLY</code></div>' +
+          '<div class="pill-wrap">' +
+            '<span class="tag t-est">Disponibles P1 : ' + (t.available_p1_items_count || 0) + '</span>' +
+            '<span class="tag t-mem">Raisonnement Brody : ' + (t.used_in_reasoning_count || 0) + '</span>' +
+            '<span class="tag t-cand">Sous-domaines UWG : ' + (t.uwg_subdomains_count || 0) + '</span>' +
+            '<span class="tag t-know">Objets UWG : ' + fmtNum(t.uwg_cumulative_objects) + '</span>' +
+          '</div>' +
+          '<button class="btn-global-jump" id="btnStackSeeGlobalTax">🌐 Voir dans l\'univers global</button>' +
+          '</div>' +
+
+          // Connected Obsidia Organs (Bidirectional Arbre -> Organe)
+          '<div class="inspector-card"><h4>Organes Obsidia raccordés (' + (t.connected_organs || []).length + ' actifs)</h4>' +
+          '<div class="pill-wrap">' +
+          ((t.connected_organs || []).length
+            ? (t.connected_organs || []).map(o => '<span class="mini-pill" data-st-tree-organ="' + esc(o) + '">⚙ ' + esc(o) + '</span>').join("")
+            : '<span class="muted">Aucun organe P1 actif raccordé à cet arbre (lacune d\'intégration).</span>') +
+          ((t.gap_only_organs || []).map(o => '<span class="mini-pill" style="border-color:rgba(248,113,113,0.45);color:#fca5a5;" data-st-tree-organ="' + esc(o) + '">∅ ' + esc(o) + '</span>').join("")) +
+          '</div></div>' +
+
+          // Associated UWG Sub-domains (DERIVED_TAXONOMY_CANDIDATE)
+          '<div class="inspector-card"><h4>Sous-domaines UWG associés (' + (t.uwg_subdomains || []).length + ')</h4>' +
+          '<div class="preset-row" style="margin-top:0;">' +
+          ((t.uwg_subdomains || []).slice(0, 14).map(s =>
+            '<button class="starter-chip" data-st-tree-sub="' + esc(s.tax_id) + '">' + esc(s.tax_id + " · " + shortLabel(s.name_fr, 28)) + (s.adapter_available_count > 0 ? (" [P1:" + s.adapter_available_count + "]") : "") + '</button>'
+          ).join("") || '<span class="muted">Aucun sous-domaine dérivé.</span>') +
+          '</div></div>' +
+
+          // Available Knowledge inside this tree (Arbre -> Connaissance)
+          '<div class="inspector-card"><h4>Connaissances dans cet arbre (' + treeItems.length + ' dans ce filtre)</h4>' +
+          '<div class="link-list">' +
+          (treeItems.length ? treeItems.slice(0, 8).map(it =>
+            '<div class="link-row" data-st-tree-item="' + esc(it.id) + '"><div class="link-target"><span>' + esc(shortLabel(it.title, 44)) + '</span>' + stackIntegrationTag(it.integration_level, it.integration_level === "ADAPTER_AVAILABLE" ? "P1" : "Non acquis") + '</div></div>'
+          ).join("") : '<span class="muted">Aucune connaissance disponible pour le filtre actuel.</span>') +
+          '</div></div>' +
+
+          // Honest Integration & Patrimony Gaps
+          '<div class="inspector-card"><h4>Lacunes d\'intégration &amp; Ponts vérifiés (' + (t.uwg_verified_bridges || []).length + ')</h4>' +
+          ((t.integration_gaps || []).length ? (t.integration_gaps || []).map(g =>
+            '<div class="link-row stack-not-acquired-card" style="cursor:default;margin-bottom:5px;"><b>' + esc(g.gap_code) + '</b><div class="muted">' + esc(g.label_fr) + '</div></div>'
+          ).join("") : '<div class="muted" style="font-size:0.76rem;margin-bottom:6px;">Ancrage canonique et adaptateurs P1 vérifiés (Brody MEGA11 en attente).</div>') +
+          ((t.uwg_verified_bridges || []).length ? '<div class="preset-row" style="margin-top:6px;">' + (t.uwg_verified_bridges || []).slice(0, 6).map(b =>
+            '<button class="starter-chip" data-st-tree-sub="' + esc(b.other_tree_tax_id) + '">⇄ ' + esc(b.other_tree_tax_id + " (" + b.bridge_type + ")") + '</button>'
+          ).join("") + '</div>' : '') +
+          '</div>';
+
+        document.getElementById("btnStackSeeGlobalTax").addEventListener("click", () => {
+          expandAncestors(stackState.selected_id);
+          go({ space: "universe", tax_id: stackState.selected_id, opened_obj_id: null, selected_id: stackState.selected_id, selected_kind: "taxonomy", search_q: "", page: 1 });
+        });
+        box.querySelectorAll("[data-st-tree-organ]").forEach(el => {
+          el.addEventListener("click", () => {
+            const oid = el.getAttribute("data-st-tree-organ");
+            navigateStack({ organ: oid, tax_id: "", focused_item_id: null, selected_id: oid, selected_kind: "organ" });
+          });
+        });
+        box.querySelectorAll("[data-st-tree-sub]").forEach(el => {
+          el.addEventListener("click", () => {
+            const tid = el.getAttribute("data-st-tree-sub");
+            stackState.expanded_trees.add(tid.split(".")[0]);
+            navigateStack({ tax_id: tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
+          });
+        });
+        box.querySelectorAll("[data-st-tree-item]").forEach(el => {
+          el.addEventListener("click", () => {
+            const iid = el.getAttribute("data-st-tree-item");
+            navigateStack({ focused_item_id: iid, selected_id: iid, selected_kind: "item" });
+          });
+        });
+        return;
+      }
+    }
+
+    // 3. Selected a Stack knowledge item / gap / excluded object (Bidirectional Connaissance -> Arbre -> Organe)
     const selItem = items.find(x => x.id === stackState.selected_id) || items[0];
     if (!selItem) {
       const isBrodyZero = stackState.integration === "USED_IN_REASONING" || stackState.organ === "BRODY_MEGA11";
@@ -1702,8 +1961,8 @@
         '<div class="pill-row"><span class="tag t-mem">Statut honnête · 0 élément</span></div>' +
         '<h3>' + (isBrodyZero ? "Aucun élément mobilisé dans le raisonnement Brody à ce stade" : "Aucun élément dans ce filtre") + '</h3>' +
         '<p class="muted">' + (isBrodyZero
-          ? "Le moteur conversationnel Brody MEGA11 n'est pas encore raccordé (USED_IN_REASONING = 0). Aucune promotion artificielle n'est affichée. Les 29 éléments de référence disponibles via les adaptateurs P1 restent consultables en un clic."
-          : "Aucun élément ne correspond à la combinaison Organe / Branche / Intégration actuelle. L'arborescence à gauche reste entièrement navigable.") + '</p>' +
+          ? "Le moteur conversationnel Brody MEGA11 n'est pas encore raccordé (USED_IN_REASONING = 0). Aucune promotion artificielle n'est affichée. Les 29 éléments de référence disponibles via les adaptateurs P1 et les 34 arbres natifs à gauche restent navigables."
+          : "Aucun élément ne correspond à la combinaison Organe / Arbre / Intégration actuelle. Les 34 arbres natifs à gauche restent entièrement navigables.") + '</p>' +
         '<button class="btn-green" id="btnStackResetToP1" style="width:100%;margin-top:6px;">Afficher les éléments disponibles via adaptateur P1</button>' +
         '</div>';
       document.getElementById("btnStackResetToP1").addEventListener("click", () => {
@@ -1714,6 +1973,8 @@
 
     const isNotInteg = selItem.integration_level === "NOT_INTEGRATED";
     const localRels = rels.filter(r => r.source === selItem.id || r.target === selItem.id);
+    const rootTreeTid = selItem.root_tree_tax_id || String(selItem.tax_id || "").split(".")[0];
+    const rootTreeMeta = getNative34Trees(data).find(t => t.tax_id === rootTreeTid);
 
     // Enrich with full read-only detail from canonical DB without leaving Stack Obsidia
     let fullDet = null;
@@ -1748,9 +2009,14 @@
       (conds.length ? '<div class="inspector-card"><h4>Conditions de validité</h4><ul style="margin:0;padding-left:18px;font-size:0.78rem;color:#d6e3ff;">' +
         conds.map(c => '<li>' + esc(c) + '</li>').join("") + '</ul></div>' : '') +
 
-      '<div class="inspector-card"><h4>Organes Obsidia concernés</h4><div class="pill-wrap">' +
+      '<div class="inspector-card"><h4>Ancrage Natif : Connaissance → Arbre → Organe</h4>' +
+      (rootTreeMeta
+        ? '<div class="muted" style="font-size:0.74rem;margin-bottom:6px;">Arbre natif (<code>arbres_34</code>) : <button class="starter-chip" data-st-insp-tax="' + esc(rootTreeMeta.tax_id) + '">🌳 ' + esc(rootTreeMeta.canon_id + " · " + rootTreeMeta.name_fr) + '</button></div>'
+        : '') +
+      '<div class="muted" style="font-size:0.74rem;margin-bottom:8px;">Sous-domaine UWG : <button class="starter-chip" data-st-insp-tax="' + esc(selItem.tax_id) + '">📁 ' + esc(selItem.tax_id + " · " + selItem.tax_name_fr) + '</button></div>' +
+      '<div class="pill-wrap">' +
         (selItem.organs || []).map(o => '<span class="mini-pill" data-st-insp-organ="' + esc(o) + '">⚙ ' + esc(o) + '</span>').join("") +
-      '</div><div class="muted" style="font-size:0.74rem;margin-top:6px;">Branche Tree34 : <button class="starter-chip" data-st-insp-tax="' + esc(selItem.tax_id) + '">📁 ' + esc(selItem.tax_name_fr) + '</button></div></div>' +
+      '</div></div>' +
 
       '<div class="inspector-card"><h4>Relations dans Stack Obsidia (' + localRels.length + ')</h4><div class="link-list">' +
         (localRels.length ? localRels.map(r => {
@@ -1771,10 +2037,14 @@
       });
     }
     box.querySelectorAll("[data-st-insp-organ]").forEach(el => {
-      el.addEventListener("click", () => navigateStack({ organ: el.getAttribute("data-st-insp-organ"), selected_id: el.getAttribute("data-st-insp-organ"), selected_kind: "organ", focused_item_id: null }));
+      el.addEventListener("click", () => navigateStack({ organ: el.getAttribute("data-st-insp-organ"), tax_id: "", selected_id: el.getAttribute("data-st-insp-organ"), selected_kind: "organ", focused_item_id: null }));
     });
     box.querySelectorAll("[data-st-insp-tax]").forEach(el => {
-      el.addEventListener("click", () => navigateStack({ tax_id: el.getAttribute("data-st-insp-tax"), selected_id: el.getAttribute("data-st-insp-tax"), selected_kind: "tax", focused_item_id: null }));
+      el.addEventListener("click", () => {
+        const tid = el.getAttribute("data-st-insp-tax");
+        stackState.expanded_trees.add(tid.split(".")[0]);
+        navigateStack({ tax_id: tid, selected_id: tid, selected_kind: "tax", focused_item_id: null });
+      });
     });
     box.querySelectorAll("[data-st-insp-item]").forEach(el => {
       el.addEventListener("click", () => navigateStack({ focused_item_id: el.getAttribute("data-st-insp-item"), selected_id: el.getAttribute("data-st-insp-item"), selected_kind: "item" }));
@@ -1816,6 +2086,7 @@
 
     const c = data.counts || {};
     document.getElementById("stackCountsBar").innerHTML =
+      '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json : 6 connectés P1, 28 lacunes d\'intégration">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacunes</span>' +
       '<span class="tag t-est">Adaptateur P1 : ' + (c.adapter_available || 0) + '</span>' +
       '<span class="tag t-mem">Raisonnement Brody : ' + (c.used_in_reasoning || 0) + '</span>' +
       '<span class="tag t-gap">Non intégrés : ' + (c.not_integrated || 0) + '</span>';
@@ -2104,12 +2375,22 @@
     document.getElementById("btnStackParent").addEventListener("click", () => {
       if (stackState.focused_item_id) {
         navigateStack({ focused_item_id: null, selected_id: stackState.tax_id || null, selected_kind: stackState.tax_id ? "tax" : null });
+      } else if (stackState.tax_id && stackState.tax_id.includes(".")) {
+        const rootTid = stackState.tax_id.split(".")[0];
+        navigateStack({ tax_id: rootTid, selected_id: rootTid, selected_kind: "tax" });
       } else if (stackState.tax_id) {
         navigateStack({ tax_id: "", selected_id: null, selected_kind: null });
       } else if (stackState.organ !== "ALL") {
         navigateStack({ organ: "ALL", selected_id: null, selected_kind: null });
       }
     });
+    const stackTreeFilterEl = document.getElementById("stackTreeFilter");
+    if (stackTreeFilterEl) {
+      stackTreeFilterEl.addEventListener("input", e => {
+        stackState.tree_filter_q = e.target.value || "";
+        if (stackState.scopeData) renderStackSidebar(stackState.scopeData);
+      });
+    }
     document.getElementById("stackOrganFilter").addEventListener("change", e => {
       const v = e.target.value;
       navigateStack({ organ: v, focused_item_id: null, selected_id: v === "ALL" ? null : v, selected_kind: v === "ALL" ? null : "organ" });

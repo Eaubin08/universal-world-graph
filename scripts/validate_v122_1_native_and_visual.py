@@ -262,7 +262,8 @@ def run_v122_1_validation() -> dict[str, Any]:
     try:
         # 1. Verify HTTP redirect /v122 -> /v122/ and V1.22 rollback & V1.21 preserved
         with urllib.request.urlopen(f"http://127.0.0.1:{http_port}/v122/", timeout=10) as r:
-            assert r.status == 200 and "V1.22.1" in r.read().decode("utf-8")
+            body = r.read().decode("utf-8")
+            assert r.status == 200 and "Knowledge Explorer" in body
         with urllib.request.urlopen(f"http://127.0.0.1:{http_port}/v122/styles.css", timeout=10) as r:
             assert r.status == 200
         with urllib.request.urlopen(f"http://127.0.0.1:{http_port}/v122-rollback/", timeout=10) as r:

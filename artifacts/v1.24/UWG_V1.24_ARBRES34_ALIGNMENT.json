@@ -1,0 +1,4736 @@
+{
+  "generated_at": "2026-12-23T02:29:37.537358+00:00",
+  "version": "1.24",
+  "canonical_db_bytes_before": 3494367232,
+  "canonical_db_bytes_after": 3494367232,
+  "canonical_db_untouched": true,
+  "anchor": {
+    "status": "OK",
+    "version": "1.24",
+    "generated_at": "2026-12-23T02:29:14.676809+00:00",
+    "read_only": true,
+    "governance": {
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "kx108_authority": "UNCHANGED",
+      "tree34_non_decision": true,
+      "tree34_emits_act": false,
+      "no_competing_trees": true,
+      "no_invented_attachments": true,
+      "brody_used_in_reasoning": 0,
+      "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION"
+    },
+    "canonical_source": {
+      "source_mode": "EXTERNAL_ARBRES34_CANON_VERIFIED",
+      "external_canon_mounted": true,
+      "external_canon_sha256": "0b9af809dd8a4c865b8dbee07ec8f0c8d0b6a95ee364b9dafcb6656bba6d41ff",
+      "external_files_verified_count": 3,
+      "external_matches_v029_bundle": true,
+      "canonical_repository_ref": {
+        "repository": "Eaubin08/obsidia-x108-proofs",
+        "commit": "48f0c2fbcfe097c213b2783bc7b4d0fba78e6621",
+        "registry_path": "periphery/OBSIDIA_MMONDE_REVERSE_OS_34ARBRES_AGENTS_P2PLUS_V1/04_ARBRES_34_TENSOR_MATRIX/arbres_34.canon.json",
+        "registry_blob_sha": "c3aebdf90bfe9d069966cc50de6f0237819b7fa8",
+        "tree_count": 34,
+        "provisional_source_of_truth": true,
+        "needs_human_validation": false
+      },
+      "non_decision_contract": {
+        "spec": "specs/04_AGI_TREE34_FLUX/TREE34_NON_DECISION_CONTRACT_SPEC.md",
+        "space": "R^34",
+        "activation_range": "[0, 1]",
+        "default_theta": 0.15,
+        "can_decide": false,
+        "can_emit_act": false,
+        "decision_authority": "KX108_ONLY",
+        "rule": "Tree34 ↛ ACT; context signal only."
+      }
+    },
+    "alignment_summary": {
+      "native_trees_total": 34,
+      "native_families_total": 8,
+      "uwg_roots_total": 34,
+      "uwg_subdomains_total": 98,
+      "uwg_subdomains_native_in_canon": 0,
+      "uwg_subdomains_derived_candidate": 98,
+      "uwg_subdomains_orphaned": 0,
+      "root_identity_exact": 34,
+      "root_identity_partial": 0,
+      "root_identity_missing": 0,
+      "stack_exact_root_and_connected": 6,
+      "stack_partial_uwg_populated_unconnected": 23,
+      "stack_missing_and_sparse_patrimony": 5,
+      "runtime_registry_compiled_trees": 16,
+      "runtime_registry_uncompiled_trees": 18,
+      "runtime_domain_vs_canon_family_note": "arbres_34.canon.json définit 8 familles documentaires (I..VIII) ; tree_registry.py utilise 9 domaines runtime (VIII_OBSIDIA_AGI scindé en META pour T30 et INFRASTRUCTURE pour T31..T34).",
+      "relations_comparison": {
+        "native_provisional_links_count": 65,
+        "uwg_verified_transversal_bridges_count": 27,
+        "overlap_with_native_provisional_links": [
+          "T04->06",
+          "T11->12"
+        ],
+        "note_fr": "Les 65 liens de links_to_other_trees.json sont des liens séquentiels provisoires (k→k-1,k-2). Les 27 ponts transversaux UWG sont vérifiés par arêtes canoniques et objets multi-rattachés (VERIFIED_BY_CANONICAL_DATA)."
+      }
+    },
+    "families": [
+      {
+        "family_id": "I_FONDAMENTAUX",
+        "roman": "I",
+        "label_fr": "I · Fondamentaux",
+        "color": "#38bdf8",
+        "trees_count": 5,
+        "tree_tax_ids": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05"
+        ],
+        "uwg_subdomains_count": 10,
+        "uwg_cumulative_objects": 23797,
+        "available_p1_items_count": 8,
+        "connected_trees_count": 2,
+        "integration_gap_trees_count": 3
+      },
+      {
+        "family_id": "II_COGNITIFS",
+        "roman": "II",
+        "label_fr": "II · Cognitifs",
+        "color": "#818cf8",
+        "trees_count": 5,
+        "tree_tax_ids": [
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10"
+        ],
+        "uwg_subdomains_count": 16,
+        "uwg_cumulative_objects": 63222,
+        "available_p1_items_count": 6,
+        "connected_trees_count": 1,
+        "integration_gap_trees_count": 4
+      },
+      {
+        "family_id": "III_CONNAISSANCE",
+        "roman": "III",
+        "label_fr": "III · Connaissance",
+        "color": "#34d399",
+        "trees_count": 5,
+        "tree_tax_ids": [
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15"
+        ],
+        "uwg_subdomains_count": 42,
+        "uwg_cumulative_objects": 58465,
+        "available_p1_items_count": 15,
+        "connected_trees_count": 3,
+        "integration_gap_trees_count": 2
+      },
+      {
+        "family_id": "IV_RELATIONNELS_SOCIAUX",
+        "roman": "IV",
+        "label_fr": "IV · Relationnels & Sociaux",
+        "color": "#fbbf24",
+        "trees_count": 4,
+        "tree_tax_ids": [
+          "T16",
+          "T17",
+          "T18",
+          "T19"
+        ],
+        "uwg_subdomains_count": 9,
+        "uwg_cumulative_objects": 1722,
+        "available_p1_items_count": 0,
+        "connected_trees_count": 0,
+        "integration_gap_trees_count": 4
+      },
+      {
+        "family_id": "V_ACTION_TRANSFORMATION",
+        "roman": "V",
+        "label_fr": "V · Action & Transformation",
+        "color": "#f472b6",
+        "trees_count": 3,
+        "tree_tax_ids": [
+          "T20",
+          "T21",
+          "T22"
+        ],
+        "uwg_subdomains_count": 5,
+        "uwg_cumulative_objects": 20423,
+        "available_p1_items_count": 0,
+        "connected_trees_count": 0,
+        "integration_gap_trees_count": 3
+      },
+      {
+        "family_id": "VI_TEMPORELS_MEMORIELS",
+        "roman": "VI",
+        "label_fr": "VI · Temporels & Mémoriels",
+        "color": "#a78bfa",
+        "trees_count": 3,
+        "tree_tax_ids": [
+          "T23",
+          "T24",
+          "T25"
+        ],
+        "uwg_subdomains_count": 5,
+        "uwg_cumulative_objects": 39060,
+        "available_p1_items_count": 0,
+        "connected_trees_count": 0,
+        "integration_gap_trees_count": 3
+      },
+      {
+        "family_id": "VII_META_STRUCTURELS",
+        "roman": "VII",
+        "label_fr": "VII · Méta-Structurels",
+        "color": "#22d3ee",
+        "trees_count": 4,
+        "tree_tax_ids": [
+          "T26",
+          "T27",
+          "T28",
+          "T29"
+        ],
+        "uwg_subdomains_count": 6,
+        "uwg_cumulative_objects": 31787,
+        "available_p1_items_count": 0,
+        "connected_trees_count": 0,
+        "integration_gap_trees_count": 4
+      },
+      {
+        "family_id": "VIII_OBSIDIA_AGI",
+        "roman": "VIII",
+        "label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "color": "#fb923c",
+        "trees_count": 5,
+        "tree_tax_ids": [
+          "T30",
+          "T31",
+          "T32",
+          "T33",
+          "T34"
+        ],
+        "uwg_subdomains_count": 5,
+        "uwg_cumulative_objects": 15038,
+        "available_p1_items_count": 0,
+        "connected_trees_count": 0,
+        "integration_gap_trees_count": 5
+      }
+    ],
+    "trees": [
+      {
+        "canon_id": "01",
+        "tree_id": 1,
+        "tax_id": "T01",
+        "folder": "ARBRE_01__Arbre_de_l_Humain",
+        "name_fr": "Arbre de l’Humain",
+        "family_id": "I_FONDAMENTAUX",
+        "family_roman": "I",
+        "family_label_fr": "I · Fondamentaux",
+        "family_color": "#38bdf8",
+        "runtime_domain": "I_FONDAMENTAUX",
+        "runtime_compiled": false,
+        "activation_dimension": 0,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Définit l’ontologie de base et les paramètres biologiques ou structurels inhérents à l’entité",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 584,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T01.1",
+            "parent_id": "T01",
+            "depth": 1,
+            "name_fr": "Sciences humaines & Démographie",
+            "definition_fr": "Étude des populations humaines, sociétés, comportements et dynamiques démographiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 558,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T01.2",
+            "parent_id": "T01",
+            "depth": 1,
+            "name_fr": "Biologie humaine, Santé & Médecine",
+            "definition_fr": "Paramètres biologiques humains, anatomie, physiologie et médecine clinique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 23,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "02",
+        "tree_id": 2,
+        "tax_id": "T02",
+        "folder": "ARBRE_02__Arbre_de_la_Conscience",
+        "name_fr": "Arbre de la Conscience",
+        "family_id": "I_FONDAMENTAUX",
+        "family_roman": "I",
+        "family_label_fr": "I · Fondamentaux",
+        "family_color": "#38bdf8",
+        "runtime_domain": "I_FONDAMENTAUX",
+        "runtime_compiled": false,
+        "activation_dimension": 1,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Régule les dynamiques de l'espace de travail global et le monitoring récursif des états internes",
+        "root_alignment": "EXACT",
+        "alignment_status": "MISSING_STACK_AND_SPARSE_PATRIMONY",
+        "alignment_label_fr": "Lacune · Patrimoine minimal & Stack non reliée",
+        "uwg_cumulative_objects": 6,
+        "uwg_established_count": 6,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T02.1",
+            "parent_id": "T02",
+            "depth": 1,
+            "name_fr": "Espace de travail global & États internes",
+            "definition_fr": "Dynamiques de l'espace de travail global, vigilance et états internes conscients.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T02.2",
+            "parent_id": "T02",
+            "depth": 1,
+            "name_fr": "Métacognition & Auto-surveillance",
+            "definition_fr": "Monitoring récursif des états cognitifs, introspection et détection d'incertitude.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 0,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (6 objets cumulés, principalement métadonnées fondatrices)."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 3,
+        "native_provisional_links": [
+          "T01"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "03",
+        "tree_id": 3,
+        "tax_id": "T03",
+        "folder": "ARBRE_03__Arbre_de_la_Perception",
+        "name_fr": "Arbre de la Perception",
+        "family_id": "I_FONDAMENTAUX",
+        "family_roman": "I",
+        "family_label_fr": "I · Fondamentaux",
+        "family_color": "#38bdf8",
+        "runtime_domain": "I_FONDAMENTAUX",
+        "runtime_compiled": false,
+        "activation_dimension": 2,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Gère l'encodage des stimuli sensoriels et la transduction des flux externes en données exploitables",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 7241,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T03.1",
+            "parent_id": "T03",
+            "depth": 1,
+            "name_fr": "Métrologie & Science de la mesure",
+            "definition_fr": "Systèmes d'unités, étalons, incertitudes de mesure et transduction quantitative (massivement présent dans UWG).",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 6352,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T03.2",
+            "parent_id": "T03",
+            "depth": 1,
+            "name_fr": "Observation empirique & Instrumentation",
+            "definition_fr": "Capteurs, instrumentation scientifique, imagerie et encodage des signaux externes.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 885,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T01",
+          "T02"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T03.1-T11.1",
+            "source_tax_id": "T03.1",
+            "source_name": "Métrologie & Science de la mesure",
+            "target_tax_id": "T11.1",
+            "target_name": "Physique",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "EMPIRICAL_GROUNDING",
+            "canonical_backing_edges": 14643,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "04",
+        "tree_id": 4,
+        "tax_id": "T04",
+        "folder": "ARBRE_04__Arbre_du_Sens",
+        "name_fr": "Arbre du Sens",
+        "family_id": "I_FONDAMENTAUX",
+        "family_roman": "I",
+        "family_label_fr": "I · Fondamentaux",
+        "family_color": "#38bdf8",
+        "runtime_domain": "I_FONDAMENTAUX",
+        "runtime_compiled": true,
+        "activation_dimension": 3,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Assure le mapping sémantique initial, attribuant une direction et une intentionnalité aux signaux perçus",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 15962,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 3,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T04.1",
+            "parent_id": "T04",
+            "depth": 1,
+            "name_fr": "Sémantique & Propositions de sens",
+            "definition_fr": "Représentation explicite du sens, des propositions et des relations conceptuelles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 15866,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T04.2",
+            "parent_id": "T04",
+            "depth": 1,
+            "name_fr": "Intentionnalité & Interprétation contextuelle",
+            "definition_fr": "Attribution d'une direction sémantique et interprétation dépendante du contexte.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 92,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T04.1.1",
+            "parent_id": "T04.1",
+            "depth": 2,
+            "name_fr": "Rôles sémantiques, Prédicats & Relations de sens",
+            "definition_fr": "Liens entre clauses grammaticales, prédicats relationnels et sens propositionnel pour l'analyse Brody.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 5991,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [],
+        "all_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 6,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 2,
+        "available_item_ids": [
+          "069a4848-ab71-5609-90d8-053024de53ba",
+          "32f90cfe-6d1a-5d96-9617-f24e0e5e3917",
+          "42886a31-f923-5d8c-84e7-fd2000c82164",
+          "46a9308d-ecbe-5764-9ded-f480927a7666",
+          "a4302993-2db3-585a-914c-a34a41533bff",
+          "e8c21c10-99d3-5a7e-ac24-30c229e3dea3"
+        ],
+        "not_integrated_item_ids": [
+          "03a90042-cb9b-5b1e-91b0-2264a8c6e3fe",
+          "04a0d733-4d3d-59a2-9dd4-499e646eec2a"
+        ],
+        "integration_gaps": [],
+        "integration_gaps_count": 0,
+        "native_provisional_links": [
+          "T02",
+          "T03"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T10.1-T04.1",
+            "source_tax_id": "T10.1",
+            "source_name": "Linguistique & Structures du langage",
+            "target_tax_id": "T04.1",
+            "target_name": "Sémantique & Propositions de sens",
+            "other_tree_tax_id": "T10",
+            "bridge_type": "SYNTAX_TO_SEMANTICS",
+            "canonical_backing_edges": 10741,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T04.1-T06.1",
+            "source_tax_id": "T04.1",
+            "source_name": "Sémantique & Propositions de sens",
+            "target_tax_id": "T06.1",
+            "target_name": "Décodage logique & Analyse sémantique",
+            "other_tree_tax_id": "T06",
+            "bridge_type": "MEANING_TO_COMPREHENSION",
+            "canonical_backing_edges": 8,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 2
+      },
+      {
+        "canon_id": "05",
+        "tree_id": 5,
+        "tax_id": "T05",
+        "folder": "ARBRE_05__Arbre_de_l_Identite",
+        "name_fr": "Arbre de l’Identité",
+        "family_id": "I_FONDAMENTAUX",
+        "family_roman": "I",
+        "family_label_fr": "I · Fondamentaux",
+        "family_color": "#38bdf8",
+        "runtime_domain": "I_FONDAMENTAUX",
+        "runtime_compiled": true,
+        "activation_dimension": 4,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Maintient la persistance de l’auto-référence et la continuité du « soi » à travers les cycles de traitement",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 4,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T05.1",
+            "parent_id": "T05",
+            "depth": 1,
+            "name_fr": "Identité canonique & Continuité référentielle",
+            "definition_fr": "Persistance de l'auto-référence, résolutions d'identité et continuité des entités à travers les révisions.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 2,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [],
+        "all_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 2,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 2,
+        "available_item_ids": [
+          "4f24832b-ad0d-53e1-a88d-4efcc9ffb48e",
+          "63ebd19f-9ca9-5086-90fb-8b0179b5b17e"
+        ],
+        "not_integrated_item_ids": [
+          "0827b393-658a-5f0b-a606-ad3bb4fe2376",
+          "08823cf2-0e6d-53bd-af85-0db3e41468e0"
+        ],
+        "integration_gaps": [
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (4 objets cumulés, principalement métadonnées fondatrices)."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T03",
+          "T04"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "06",
+        "tree_id": 6,
+        "tax_id": "T06",
+        "folder": "ARBRE_06__Arbre_de_la_Comprehension",
+        "name_fr": "Arbre de la Compréhension",
+        "family_id": "II_COGNITIFS",
+        "family_roman": "II",
+        "family_label_fr": "II · Cognitifs",
+        "family_color": "#818cf8",
+        "runtime_domain": "COGNITION",
+        "runtime_compiled": true,
+        "activation_dimension": 5,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Décodage des structures logiques internes et parsing sémantique des informations",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 165,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T06.1",
+            "parent_id": "T06",
+            "depth": 1,
+            "name_fr": "Décodage logique & Analyse sémantique",
+            "definition_fr": "Décomposition logique des énoncés, compréhension documentaire et extraction de structure.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 119,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T06.2",
+            "parent_id": "T06",
+            "depth": 1,
+            "name_fr": "Explication & Modèles compréhensifs",
+            "definition_fr": "Passages descriptif → explicatif (G1/G2/G3) et modèles rendant intelligible un phénomène.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 42,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T04",
+          "T05"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T04.1-T06.1",
+            "source_tax_id": "T04.1",
+            "source_name": "Sémantique & Propositions de sens",
+            "target_tax_id": "T06.1",
+            "target_name": "Décodage logique & Analyse sémantique",
+            "other_tree_tax_id": "T04",
+            "bridge_type": "MEANING_TO_COMPREHENSION",
+            "canonical_backing_edges": 8,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "07",
+        "tree_id": 7,
+        "tax_id": "T07",
+        "folder": "ARBRE_07__Arbre_de_l_Organisation",
+        "name_fr": "Arbre de l’Organisation",
+        "family_id": "II_COGNITIFS",
+        "family_roman": "II",
+        "family_label_fr": "II · Cognitifs",
+        "family_color": "#818cf8",
+        "runtime_domain": "COGNITION",
+        "runtime_compiled": true,
+        "activation_dimension": 6,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Taxonomie et hi?rarchisation syst?mique des donn?es pour une optimisation du stockage",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 2166,
+        "uwg_established_count": 6,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T07.1",
+            "parent_id": "T07",
+            "depth": 1,
+            "name_fr": "Taxonomies, Ontologies & Classifications",
+            "definition_fr": "Structuration hiérarchique des savoirs, arbres de référence et registres.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2159,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T07.2",
+            "parent_id": "T07",
+            "depth": 1,
+            "name_fr": "Orchestration & Architecture des systèmes de savoir",
+            "definition_fr": "Organisation systémique des traitements, files persistantes et workflows.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T05",
+          "T06"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "08",
+        "tree_id": 8,
+        "tax_id": "T08",
+        "folder": "ARBRE_08__Arbre_de_la_Pensee",
+        "name_fr": "Arbre de la Pensée",
+        "family_id": "II_COGNITIFS",
+        "family_roman": "II",
+        "family_label_fr": "II · Cognitifs",
+        "family_color": "#818cf8",
+        "runtime_domain": "COGNITION",
+        "runtime_compiled": true,
+        "activation_dimension": 7,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Simulation abstraite, mod?lisation conceptuelle et g?n?ration d?hypoth?ses internes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 3809,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T08.1",
+            "parent_id": "T08",
+            "depth": 1,
+            "name_fr": "Modélisation conceptuelle & Hypothèses",
+            "definition_fr": "Formulation d'hypothèses, expériences de pensée et candidats de connaissance.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3800,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T08.2",
+            "parent_id": "T08",
+            "depth": 1,
+            "name_fr": "Raisonnement inférentiel & Contrefactuel",
+            "definition_fr": "Inférences déductives, inductives, analogiques et simulations abstraites.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 5,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T06",
+          "T07"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T08.1-T27.1",
+            "source_tax_id": "T08.1",
+            "source_name": "Modélisation conceptuelle & Hypothèses",
+            "target_tax_id": "T27.1",
+            "target_name": "Preuves empiriques & Extraits vérifiés",
+            "other_tree_tax_id": "T27",
+            "bridge_type": "HYPOTHESIS_TO_PROOF_DISTINCTION",
+            "canonical_backing_edges": 9,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "09",
+        "tree_id": 9,
+        "tax_id": "T09",
+        "folder": "ARBRE_09__Arbre_de_l_Intelligence",
+        "name_fr": "Arbre de l’Intelligence",
+        "family_id": "II_COGNITIFS",
+        "family_roman": "II",
+        "family_label_fr": "II · Cognitifs",
+        "family_color": "#818cf8",
+        "runtime_domain": "COGNITION",
+        "runtime_compiled": false,
+        "activation_dimension": 8,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Optimisation heuristique, adaptation computationnelle et r?solution algorithmique de probl?mes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 529,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 5,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T09.1",
+            "parent_id": "T09",
+            "depth": 1,
+            "name_fr": "Résolution algorithmique & Heuristiques",
+            "definition_fr": "Algorithmes de recherche, adaptation computationnelle et résolution de problèmes.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 0,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T09.2",
+            "parent_id": "T09",
+            "depth": 1,
+            "name_fr": "Intelligence Artificielle",
+            "definition_fr": "Conception de systèmes intelligents symboliques, statistiques et multimodaux.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 14,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T09.3",
+            "parent_id": "T09",
+            "depth": 1,
+            "name_fr": "Expériences cognitives & Apprentissage méthodologique",
+            "definition_fr": "Capitalisation des expériences de résolution et réutilisation procédurale.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 510,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T09.2.1",
+            "parent_id": "T09.2",
+            "depth": 2,
+            "name_fr": "IA Symbolique & Graphes de connaissances",
+            "definition_fr": "Raisonnement formel, ontologies exécutables et graphes de connaissances.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T09.2.2",
+            "parent_id": "T09.2",
+            "depth": 2,
+            "name_fr": "Apprentissage statistique, Réseaux neuronaux & Transformers",
+            "definition_fr": "Rétropropagation, attention, grands modèles multimodaux et généralisation.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T07",
+          "T08"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T12.1.2-T09.2.2",
+            "source_tax_id": "T12.1.2",
+            "source_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "target_tax_id": "T09.2.2",
+            "target_name": "Apprentissage statistique, Réseaux neuronaux & Transformers",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "COMPUTE_SUBSTRATE",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T09.2-T30.1",
+            "source_tax_id": "T09.2",
+            "source_name": "Intelligence Artificielle",
+            "target_tax_id": "T30.1",
+            "target_name": "Architecture cognitive Obsidia & Gouvernance KX108",
+            "other_tree_tax_id": "T30",
+            "bridge_type": "COGNITIVE_INTEGRATION",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T09.2.2-T27.2",
+            "source_tax_id": "T09.2.2",
+            "source_name": "Apprentissage statistique, Réseaux neuronaux & Transformers",
+            "target_tax_id": "T27.2",
+            "target_name": "Provenance, Indépendance & Alignement épistémique",
+            "other_tree_tax_id": "T27",
+            "bridge_type": "VERIFICATION_REQUIREMENT",
+            "canonical_backing_edges": 0,
+            "verification_status": "CANDIDATE_UNBACKED"
+          }
+        ],
+        "uwg_verified_bridges_count": 3
+      },
+      {
+        "canon_id": "10",
+        "tree_id": 10,
+        "tax_id": "T10",
+        "folder": "ARBRE_10__Arbre_du_Langage",
+        "name_fr": "Arbre du Langage",
+        "family_id": "II_COGNITIFS",
+        "family_roman": "II",
+        "family_label_fr": "II · Cognitifs",
+        "family_color": "#818cf8",
+        "runtime_domain": "COGNITION",
+        "runtime_compiled": false,
+        "activation_dimension": 9,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Encodage symbolique et protocoles de communication inter-modules ou externes",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 56553,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 5,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T10.1",
+            "parent_id": "T10",
+            "depth": 1,
+            "name_fr": "Linguistique & Structures du langage",
+            "definition_fr": "Étude formelle et empirique des langues naturelles, de leur grammaire et de leur évolution.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 54074,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 3
+          },
+          {
+            "tax_id": "T10.2",
+            "parent_id": "T10",
+            "depth": 1,
+            "name_fr": "Encodage symbolique & Langages formels",
+            "definition_fr": "Notations symboliques, expressions mathématiques et protocoles de représentation.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2474,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10.1.1",
+            "parent_id": "T10.1",
+            "depth": 2,
+            "name_fr": "Cadres linguistiques & Syntaxe",
+            "definition_fr": "Analyse syntaxique, clauses et cadres grammaticaux extraits du corpus.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 40105,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10.1.2",
+            "parent_id": "T10.1",
+            "depth": 2,
+            "name_fr": "Structures linguistiques apprises & Étymologie",
+            "definition_fr": "Structures récurrentes apprises, morphologie et origine historique des mots.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 15794,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10.1.1.1",
+            "parent_id": "T10.1.1",
+            "depth": 3,
+            "name_fr": "Alignement Syntaxe → Proposition sémantique → Assertion",
+            "definition_fr": "Chaînes canoniques reliant structures linguistiques apprises, propositions sémantiques sujet-prédicat-objet, assertions et preuves.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 21714,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [
+          "BRODY_MEGA11"
+        ],
+        "all_organs": [
+          "BRODY_MEGA11",
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 6,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 3,
+        "available_item_ids": [
+          "e3b386a1-5a2e-5751-b8fc-9b129fd80f65",
+          "bf7712cb-197f-57f4-8db7-cbe7dcd649de",
+          "56e65794-da4b-538a-8498-ea9a7173065b",
+          "583af28f-2428-5d39-97b8-acc80518862e",
+          "0d1e633a-9faa-53f7-817e-18a51afb22fd",
+          "1c0fc39d-ebd4-5ceb-93dd-4793af4bce36"
+        ],
+        "not_integrated_item_ids": [
+          "gap::atmospheric_optics_sky",
+          "0488669e-45f3-598f-af2a-0e2fbd097934",
+          "0500d163-8ad4-5fa3-a256-1d5115c36296"
+        ],
+        "integration_gaps": [
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          },
+          {
+            "gap_code": "CANONICAL_KNOWLEDGE_GAP",
+            "severity": "KNOWLEDGE_GAP",
+            "label_fr": "Lacune : Mécanisme physique de diffusion optique atmosphérique (loi de Rayleigh en 1/lambda^4)"
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T08",
+          "T09"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T10.1-T04.1",
+            "source_tax_id": "T10.1",
+            "source_name": "Linguistique & Structures du langage",
+            "target_tax_id": "T04.1",
+            "target_name": "Sémantique & Propositions de sens",
+            "other_tree_tax_id": "T04",
+            "bridge_type": "SYNTAX_TO_SEMANTICS",
+            "canonical_backing_edges": 10741,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "11",
+        "tree_id": 11,
+        "tax_id": "T11",
+        "folder": "ARBRE_11__Arbre_de_la_Science",
+        "name_fr": "Arbre de la Science",
+        "family_id": "III_CONNAISSANCE",
+        "family_roman": "III",
+        "family_label_fr": "III · Connaissance",
+        "family_color": "#34d399",
+        "runtime_domain": "EPISTEMICS",
+        "runtime_compiled": false,
+        "activation_dimension": 10,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Systématisation de la connaissance par l'observation empirique, la validation expérimentale et la modélisation mathématique du réel",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 50269,
+        "uwg_established_count": 16,
+        "uwg_subdomains_count": 27,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T11.1",
+            "parent_id": "T11",
+            "depth": 1,
+            "name_fr": "Physique",
+            "definition_fr": "Lois fondamentales de la matière, de l'énergie, de l'espace, du temps et des interactions.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 18284,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.2",
+            "parent_id": "T11",
+            "depth": 1,
+            "name_fr": "Mathématiques",
+            "definition_fr": "Structures formelles, démonstrations, modèles quantitatifs et calcul.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 5638,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.3",
+            "parent_id": "T11",
+            "depth": 1,
+            "name_fr": "Sciences du vivant",
+            "definition_fr": "Organisation, évolution, écologie et fonctionnement des systèmes biologiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 13241,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.4",
+            "parent_id": "T11",
+            "depth": 1,
+            "name_fr": "Chimie & Science de la matière",
+            "definition_fr": "Composition, réactivité, thermodynamique et transformation de la matière.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 7228,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.5",
+            "parent_id": "T11",
+            "depth": 1,
+            "name_fr": "Sciences de la Terre, Eau, Climat & Géographie",
+            "definition_fr": "Systèmes terrestres, hydrosphère, atmosphère, géologie et organisation spatiale.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 11666,
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T11.1.1",
+            "parent_id": "T11.1",
+            "depth": 2,
+            "name_fr": "Mécanique quantique & Physique atomique/nucléaire",
+            "definition_fr": "Quantification, dualité onde-corpuscule, théorie des bandes, fission et physique subatomique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 97,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.2",
+            "parent_id": "T11.1",
+            "depth": 2,
+            "name_fr": "Électromagnétisme, Optique & Lumière",
+            "definition_fr": "Équations de Maxwell, ondes électromagnétiques, spectre lumineux, diffusion, réfraction et photonique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 36,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.3",
+            "parent_id": "T11.1",
+            "depth": 2,
+            "name_fr": "Thermodynamique & Mécanique des fluides",
+            "definition_fr": "Entropie, transferts thermiques, cycles thermodynamiques et dynamique des fluides.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 114,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.4",
+            "parent_id": "T11.1",
+            "depth": 2,
+            "name_fr": "Mécanique, Ondes & Systèmes oscillants",
+            "definition_fr": "Dynamique classique, oscillateurs amortis, résonance et propagation d'ondes.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 29,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.5",
+            "parent_id": "T11.1",
+            "depth": 2,
+            "name_fr": "Astronomie, Relativité & Cosmologie",
+            "definition_fr": "Relativité générale, ondes gravitationnelles, fond diffus cosmologique et astrophysique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1388,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.2.1",
+            "parent_id": "T11.2",
+            "depth": 2,
+            "name_fr": "Algèbre, Groupes & Symétries",
+            "definition_fr": "Structures algébriques, automorphismes, invariants et symétries formelles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 222,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.2.2",
+            "parent_id": "T11.2",
+            "depth": 2,
+            "name_fr": "Théorie des graphes, Topologie & Analyse spectrale",
+            "definition_fr": "Graphes, laplaciens, valeurs propres, connexité et invariants topologiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 56,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.2.3",
+            "parent_id": "T11.2",
+            "depth": 2,
+            "name_fr": "Analyse, Équations différentielles & Systèmes dynamiques",
+            "definition_fr": "Modélisation différentielle, stabilité dynamique, attracteurs et équations d'évolution.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1544,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.2.4",
+            "parent_id": "T11.2",
+            "depth": 2,
+            "name_fr": "Informatique mathématique & Calcul formel",
+            "definition_fr": "Calculabilité, complexité, logique mathématique et calcul scientifique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 657,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.3.1",
+            "parent_id": "T11.3",
+            "depth": 2,
+            "name_fr": "Biologie évolutive & Paléontologie",
+            "definition_fr": "Sélection naturelle, spéciation, phylogénie et archives fossiles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3378,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.3.2",
+            "parent_id": "T11.3",
+            "depth": 2,
+            "name_fr": "Écologie, Biodiversité & Milieux marins",
+            "definition_fr": "Interactions biotiques, réseaux trophiques, biodiversité et chimie océanique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2967,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.3.3",
+            "parent_id": "T11.3",
+            "depth": 2,
+            "name_fr": "Biologie cellulaire, Moléculaire & Génétique",
+            "definition_fr": "ADN, expression génique, protéines et régulation cellulaire.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 63,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.4.1",
+            "parent_id": "T11.4",
+            "depth": 2,
+            "name_fr": "Chimie physique & Thermochimie",
+            "definition_fr": "Enthalpie, équilibres chimiques, électrochimie et états de la matière.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2271,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.4.2",
+            "parent_id": "T11.4",
+            "depth": 2,
+            "name_fr": "Cinétique chimique & Catalyse",
+            "definition_fr": "Vitesses de réaction, mécanismes catalytiques et synthèses industrielles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1518,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.5.1",
+            "parent_id": "T11.5",
+            "depth": 2,
+            "name_fr": "Hydrologie & Cycle de l'eau",
+            "definition_fr": "Bassins versants, précipitations, nappes phréatiques, débits et bilan hydrique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3862,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.5.2",
+            "parent_id": "T11.5",
+            "depth": 2,
+            "name_fr": "Climatologie & Sciences atmosphériques",
+            "definition_fr": "Bilan radiatif, gaz à effet de serre, circulation atmosphérique et changement climatique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1425,
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T11.5.3",
+            "parent_id": "T11.5",
+            "depth": 2,
+            "name_fr": "Géologie, Géochronologie & Tectonique",
+            "definition_fr": "Stratigraphie, datation géologique, tectonique des plaques et minéralogie.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 157,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.5.4",
+            "parent_id": "T11.5",
+            "depth": 2,
+            "name_fr": "Géographie & Systèmes territoriaux",
+            "definition_fr": "Espaces géographiques, cartographie, ressources territoriales et démographie spatiale.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1280,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.2.1",
+            "parent_id": "T11.1.2",
+            "depth": 3,
+            "name_fr": "Optique géométrique, Réfraction & Spectre lumineux",
+            "definition_fr": "Lois de réfraction (Snell-Descartes), dispersion, spectre électromagnétique et lacunes explicites en diffusion atmosphérique.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 33,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.4.1",
+            "parent_id": "T11.1.4",
+            "depth": 3,
+            "name_fr": "Oscillateurs amortis, Facteur de qualité & Décrément logarithmique",
+            "definition_fr": "Modèles différentiels d'oscillateurs harmoniques/amortis, décrément logarithmique, facteur Q et couplage RLC.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.5.2.1",
+            "parent_id": "T11.5.2",
+            "depth": 3,
+            "name_fr": "Physique de l'atmosphère, Pression & Rayonnement",
+            "definition_fr": "Structure verticale de l'atmosphère, pression atmosphérique, thermodynamique atmosphérique et bilan radiatif.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 266,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11.1.3.1",
+            "parent_id": "T11.1.3",
+            "depth": 3,
+            "name_fr": "Thermodynamique atmosphérique & Équilibres gazeux",
+            "definition_fr": "Lois thermodynamiques des gaz atmosphériques, pression barométrique, bilan radiatif et gaz à effet de serre.",
+            "layer": "V1.20",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 142,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [],
+        "all_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 3,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 2,
+        "available_item_ids": [
+          "409323ea-9c43-5068-8c92-8d530d1646fe",
+          "883f8955-766d-5ddd-a35b-dcc5e6e5ff14",
+          "179bbab7-b3e9-551a-b146-99c02325bf6f"
+        ],
+        "not_integrated_item_ids": [
+          "0561ab86-7351-56ac-a35b-0866f48e3a61",
+          "08be1c06-925d-5a18-8418-c7d6f9685ad8"
+        ],
+        "integration_gaps": [
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T09",
+          "T10"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T03.1-T11.1",
+            "source_tax_id": "T03.1",
+            "source_name": "Métrologie & Science de la mesure",
+            "target_tax_id": "T11.1",
+            "target_name": "Physique",
+            "other_tree_tax_id": "T03",
+            "bridge_type": "EMPIRICAL_GROUNDING",
+            "canonical_backing_edges": 14643,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T25.2-T11.1",
+            "source_tax_id": "T25.2",
+            "source_name": "Histoire des sciences, des techniques & de l'informatique",
+            "target_tax_id": "T11.1",
+            "target_name": "Physique",
+            "other_tree_tax_id": "T25",
+            "bridge_type": "HISTORICAL_TRAJECTORY",
+            "canonical_backing_edges": 3941,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.4.2-T11.5.1",
+            "source_tax_id": "T11.4.2",
+            "source_name": "Cinétique chimique & Catalyse",
+            "target_tax_id": "T11.5.1",
+            "target_name": "Hydrologie & Cycle de l'eau",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "BIOGEOCHEMICAL_IMPACT",
+            "canonical_backing_edges": 1211,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.2.2-T32.1",
+            "source_tax_id": "T11.2.2",
+            "source_name": "Théorie des graphes, Topologie & Analyse spectrale",
+            "target_tax_id": "T32.1",
+            "target_name": "Ponts inter-domaines & Topologie des connexions",
+            "other_tree_tax_id": "T32",
+            "bridge_type": "MATHEMATICAL_TOPOLOGY",
+            "canonical_backing_edges": 991,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T27.1-T11",
+            "source_tax_id": "T27.1",
+            "source_name": "Preuves empiriques & Extraits vérifiés",
+            "target_tax_id": "T11",
+            "target_name": "Arbre de la Science",
+            "other_tree_tax_id": "T27",
+            "bridge_type": "PROOF_SUPPORTS_SCIENCE",
+            "canonical_backing_edges": 566,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.2.4-T12.1.3",
+            "source_tax_id": "T11.2.4",
+            "source_name": "Informatique mathématique & Calcul formel",
+            "target_tax_id": "T12.1.3",
+            "target_name": "Architectures informatiques, Systèmes & Réseaux",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "FORMAL_TO_SYSTEMS",
+            "canonical_backing_edges": 506,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.5-T23.1",
+            "source_tax_id": "T11.1.5",
+            "source_name": "Astronomie, Relativité & Cosmologie",
+            "target_tax_id": "T23.1",
+            "target_name": "Chronologie universelle & Temps profonds",
+            "other_tree_tax_id": "T23",
+            "bridge_type": "DEEP_TIME_SCALE",
+            "canonical_backing_edges": 146,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.3-T23.1",
+            "source_tax_id": "T11.5.3",
+            "source_name": "Géologie, Géochronologie & Tectonique",
+            "target_tax_id": "T23.1",
+            "target_name": "Chronologie universelle & Temps profonds",
+            "other_tree_tax_id": "T23",
+            "bridge_type": "DEEP_TIME_SCALE",
+            "canonical_backing_edges": 125,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.3.3-T12.2.3",
+            "source_tax_id": "T11.3.3",
+            "source_name": "Biologie cellulaire, Moléculaire & Génétique",
+            "target_tax_id": "T12.2.3",
+            "target_name": "Biotechnologie & Ingénierie génomique",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "SCIENCE_TO_BIOTECH",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.1-T12.1.2",
+            "source_tax_id": "T11.1.1",
+            "source_name": "Mécanique quantique & Physique atomique/nucléaire",
+            "target_tax_id": "T12.1.2",
+            "target_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "ENABLES_TECHNOLOGY",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T22.2-T11.2",
+            "source_tax_id": "T22.2",
+            "source_name": "Opérateurs de transformation, Équivalences & Passages de représentation",
+            "target_tax_id": "T11.2",
+            "target_name": "Mathématiques",
+            "other_tree_tax_id": "T22",
+            "bridge_type": "TRANSFORMATION_TO_MATHEMATICS",
+            "canonical_backing_edges": 3,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.2-T12.2.2",
+            "source_tax_id": "T11.1.2",
+            "source_name": "Électromagnétisme, Optique & Lumière",
+            "target_tax_id": "T12.2.2",
+            "target_name": "Photonique, Lasers & Télécommunications fibre",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "ENABLES_TECHNOLOGY",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.4-T12.1.1",
+            "source_tax_id": "T11.1.4",
+            "source_name": "Mécanique, Ondes & Systèmes oscillants",
+            "target_tax_id": "T12.1.1",
+            "target_name": "Circuits électriques, RLC & Électrotechnique",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "STRUCTURAL_ISOMORPHISM",
+            "canonical_backing_edges": 0,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.2-T17.2.3",
+            "source_tax_id": "T11.5.2",
+            "source_name": "Climatologie & Sciences atmosphériques",
+            "target_tax_id": "T17.2.3",
+            "target_name": "Gouvernance des biens communs (Eau, Climat, Énergie)",
+            "other_tree_tax_id": "T17",
+            "bridge_type": "COMMONS_GOVERNANCE",
+            "canonical_backing_edges": 0,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.1-T17.2.3",
+            "source_tax_id": "T11.5.1",
+            "source_name": "Hydrologie & Cycle de l'eau",
+            "target_tax_id": "T17.2.3",
+            "target_name": "Gouvernance des biens communs (Eau, Climat, Énergie)",
+            "other_tree_tax_id": "T17",
+            "bridge_type": "COMMONS_GOVERNANCE",
+            "canonical_backing_edges": 0,
+            "verification_status": "CANDIDATE_UNBACKED"
+          }
+        ],
+        "uwg_verified_bridges_count": 15
+      },
+      {
+        "canon_id": "12",
+        "tree_id": 12,
+        "tax_id": "T12",
+        "folder": "ARBRE_12__Arbre_de_la_Technique",
+        "name_fr": "Arbre de la Technique",
+        "family_id": "III_CONNAISSANCE",
+        "family_roman": "III",
+        "family_label_fr": "III · Connaissance",
+        "family_color": "#34d399",
+        "runtime_domain": "EPISTEMICS",
+        "runtime_compiled": true,
+        "activation_dimension": 11,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Opérationnalisation du savoir par la maîtrise des outils, des procédés et des protocoles d'intervention sur la matière",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 2099,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 9,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T12.1",
+            "parent_id": "T12",
+            "depth": 1,
+            "name_fr": "Électronique, Informatique & Matériel",
+            "definition_fr": "Dispositifs électroniques, circuits, puces et systèmes informatiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 681,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 3
+          },
+          {
+            "tax_id": "T12.2",
+            "parent_id": "T12",
+            "depth": 1,
+            "name_fr": "Énergie, Procédés & Ingénierie appliquée",
+            "definition_fr": "Conversion d'énergie, photonique, génie industriel et biotechnologies.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 367,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.3",
+            "parent_id": "T12",
+            "depth": 1,
+            "name_fr": "Méthodes, Procédures & Savoir-faire opératoire",
+            "definition_fr": "Méthodes scientifiques, compositions de méthodes et protocoles reproductibles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1075,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.1.1",
+            "parent_id": "T12.1",
+            "depth": 2,
+            "name_fr": "Circuits électriques, RLC & Électrotechnique",
+            "definition_fr": "Réseaux électriques, impédance, circuits RLC et couplages électromécaniques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 3
+          },
+          {
+            "tax_id": "T12.1.2",
+            "parent_id": "T12.1",
+            "depth": 2,
+            "name_fr": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "definition_fr": "Jonctions semi-conductrices, transistors, circuits intégrés et gravure nanométrique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.1.3",
+            "parent_id": "T12.1",
+            "depth": 2,
+            "name_fr": "Architectures informatiques, Systèmes & Réseaux",
+            "definition_fr": "Architecture Von Neumann, systèmes d'exploitation, consensus distribué et TCP/IP.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 632,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.2.1",
+            "parent_id": "T12.2",
+            "depth": 2,
+            "name_fr": "Machines thermiques, Énergie & Procédés industriels",
+            "definition_fr": "Machine à vapeur, réseaux électriques, matériaux critiques et transition énergétique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 9,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.2.2",
+            "parent_id": "T12.2",
+            "depth": 2,
+            "name_fr": "Photonique, Lasers & Télécommunications fibre",
+            "definition_fr": "Lasers cohérents, fibres optiques faible perte et câbles sous-marins.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 18,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12.2.3",
+            "parent_id": "T12.2",
+            "depth": 2,
+            "name_fr": "Biotechnologie & Ingénierie génomique",
+            "definition_fr": "Édition génomique CRISPR-Cas9, bio-ingénierie et procédés biomédicaux.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 3,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [
+          "BRODY_MEGA11"
+        ],
+        "all_organs": [
+          "BRODY_MEGA11",
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 6,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 3,
+        "available_item_ids": [
+          "v095-derived-oscillator-rlc-isomorphism",
+          "eaa7b984-3eae-575b-a391-09817acff60d",
+          "766b32d6-5930-5604-86c2-3499e37fdea0",
+          "v096-struct-conservation-invariance",
+          "2699bfdd-327b-58a4-b10e-9d9a15ad80d4",
+          "24ca8f82-8cd6-535a-b4df-2faeee3147a3"
+        ],
+        "not_integrated_item_ids": [
+          "gap::oscillator_rlc_explicit_symbolic_ode",
+          "1a8c8870-db6a-5951-8a3c-2713dc1e6815",
+          "22b1ff46-2480-5b4c-8d82-5a74b09872db"
+        ],
+        "integration_gaps": [
+          {
+            "gap_code": "CANONICAL_KNOWLEDGE_GAP",
+            "severity": "KNOWLEDGE_GAP",
+            "label_fr": "Lacune : Équations différentielles symboliques explicites m*x''+c*x'+k*x=0 <-> L*q''+R*q'+q/C=0 non stockées verbatim (paramètres canoniques omega/zeta, décrément logarithmique delta=2*pi*zeta/sqrt(1-zeta^2) et différences irréductibles présents)."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T10",
+          "T11"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T11.2.4-T12.1.3",
+            "source_tax_id": "T11.2.4",
+            "source_name": "Informatique mathématique & Calcul formel",
+            "target_tax_id": "T12.1.3",
+            "target_name": "Architectures informatiques, Systèmes & Réseaux",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "FORMAL_TO_SYSTEMS",
+            "canonical_backing_edges": 506,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T25.2-T12.1",
+            "source_tax_id": "T25.2",
+            "source_name": "Histoire des sciences, des techniques & de l'informatique",
+            "target_tax_id": "T12.1",
+            "target_name": "Électronique, Informatique & Matériel",
+            "other_tree_tax_id": "T25",
+            "bridge_type": "HISTORICAL_TRAJECTORY",
+            "canonical_backing_edges": 84,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.3.3-T12.2.3",
+            "source_tax_id": "T11.3.3",
+            "source_name": "Biologie cellulaire, Moléculaire & Génétique",
+            "target_tax_id": "T12.2.3",
+            "target_name": "Biotechnologie & Ingénierie génomique",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "SCIENCE_TO_BIOTECH",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.1-T12.1.2",
+            "source_tax_id": "T11.1.1",
+            "source_name": "Mécanique quantique & Physique atomique/nucléaire",
+            "target_tax_id": "T12.1.2",
+            "target_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "ENABLES_TECHNOLOGY",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.2-T12.2.2",
+            "source_tax_id": "T11.1.2",
+            "source_name": "Électromagnétisme, Optique & Lumière",
+            "target_tax_id": "T12.2.2",
+            "target_name": "Photonique, Lasers & Télécommunications fibre",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "ENABLES_TECHNOLOGY",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T12.1.2-T17.2.2",
+            "source_tax_id": "T12.1.2",
+            "source_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "target_tax_id": "T17.2.2",
+            "target_name": "Cybersouveraineté & Chaînes critiques technologiques",
+            "other_tree_tax_id": "T17",
+            "bridge_type": "SUPPLY_CHAIN_DEPENDENCY",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T12.2.2-T17.2.2",
+            "source_tax_id": "T12.2.2",
+            "source_name": "Photonique, Lasers & Télécommunications fibre",
+            "target_tax_id": "T17.2.2",
+            "target_name": "Cybersouveraineté & Chaînes critiques technologiques",
+            "other_tree_tax_id": "T17",
+            "bridge_type": "INFRASTRUCTURE_GEOPOLITICS",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T12.1.2-T09.2.2",
+            "source_tax_id": "T12.1.2",
+            "source_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "target_tax_id": "T09.2.2",
+            "target_name": "Apprentissage statistique, Réseaux neuronaux & Transformers",
+            "other_tree_tax_id": "T09",
+            "bridge_type": "COMPUTE_SUBSTRATE",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.1.4-T12.1.1",
+            "source_tax_id": "T11.1.4",
+            "source_name": "Mécanique, Ondes & Systèmes oscillants",
+            "target_tax_id": "T12.1.1",
+            "target_name": "Circuits électriques, RLC & Électrotechnique",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "STRUCTURAL_ISOMORPHISM",
+            "canonical_backing_edges": 0,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 9
+      },
+      {
+        "canon_id": "13",
+        "tree_id": 13,
+        "tax_id": "T13",
+        "folder": "ARBRE_13__Arbre_de_l_Art",
+        "name_fr": "Arbre de l’Art",
+        "family_id": "III_CONNAISSANCE",
+        "family_roman": "III",
+        "family_label_fr": "III · Connaissance",
+        "family_color": "#34d399",
+        "runtime_domain": "EPISTEMICS",
+        "runtime_compiled": true,
+        "activation_dimension": 12,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Exploration des vecteurs esthétiques et des capacités de génération symbolique non-linéaires",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 5226,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T13.1",
+            "parent_id": "T13",
+            "depth": 1,
+            "name_fr": "Esthétique, Arts & Expressions culturelles",
+            "definition_fr": "Formes esthétiques, arts visuels, musique, littérature et création symbolique.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 5221,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T11",
+          "T12"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "14",
+        "tree_id": 14,
+        "tax_id": "T14",
+        "folder": "ARBRE_14__Arbre_de_la_Philosophie",
+        "name_fr": "Arbre de la Philosophie",
+        "family_id": "III_CONNAISSANCE",
+        "family_roman": "III",
+        "family_label_fr": "III · Connaissance",
+        "family_color": "#34d399",
+        "runtime_domain": "EPISTEMICS",
+        "runtime_compiled": true,
+        "activation_dimension": 13,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Examen critique des structures de pensée, des fondements de la logique et des architectures de valeurs",
+        "root_alignment": "EXACT",
+        "alignment_status": "EXACT_ROOT_AND_STACK_CONNECTED",
+        "alignment_label_fr": "Ancré · Connecté P1",
+        "uwg_cumulative_objects": 865,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 4,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T14.1",
+            "parent_id": "T14",
+            "depth": 1,
+            "name_fr": "Épistémologie, Logique & Philosophie des sciences",
+            "definition_fr": "Fondements de la connaissance, méthode scientifique, falsifiabilité et logique formelle.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 862,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T14.1.1",
+            "parent_id": "T14.1",
+            "depth": 2,
+            "name_fr": "Logique formelle, Inférence & Non-contradiction",
+            "definition_fr": "Règles déductives, implication, syllogismes, contradictions et validité formelle des raisonnements.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 156,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T14.1.2",
+            "parent_id": "T14.1",
+            "depth": 2,
+            "name_fr": "Épistémologie, Hypothèse & Critères de preuve",
+            "definition_fr": "Distinction rigoureuse entre hypothèse candidate, corroboration indépendante, réfutabilité et preuve établie.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 703,
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T14.1.2.1",
+            "parent_id": "T14.1.2",
+            "depth": 3,
+            "name_fr": "Critères d'indépendance des sources & Contrôle Anti-Ouroboros",
+            "definition_fr": "Évaluations d'indépendance documentaire/citation/données et protocoles Anti-Ouroboros distinguant preuve et écho circulaire.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 4,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "gap_only_organs": [],
+        "all_organs": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ],
+        "available_p1_items_count": 6,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 2,
+        "available_item_ids": [
+          "43d5cac1-bf9e-5b29-a3b5-d3b5b1d548ef",
+          "6afe3fd2-8a0e-5307-a7f7-3ffcfd4a2d4d",
+          "7dbb0782-7a7b-55ed-a05a-90d8a8865093",
+          "afa865ad-baf5-57c4-8752-e19ace2c4622",
+          "ee0c7ef2-2103-5ce4-a2f5-642d1775e3bf",
+          "93b34f1e-e352-4330-a596-ec0d4f981f29"
+        ],
+        "not_integrated_item_ids": [
+          "06ac755d-eb57-561b-a078-174cff18ef2f",
+          "08e69a18-2bf8-5be1-a4ed-a9c1ea6d7f11"
+        ],
+        "integration_gaps": [],
+        "integration_gaps_count": 0,
+        "native_provisional_links": [
+          "T12",
+          "T13"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T14.1.1-T27.2",
+            "source_tax_id": "T14.1.1",
+            "source_name": "Logique formelle, Inférence & Non-contradiction",
+            "target_tax_id": "T27.2",
+            "target_name": "Provenance, Indépendance & Alignement épistémique",
+            "other_tree_tax_id": "T27",
+            "bridge_type": "LOGIC_TO_EPISTEMIC_PROOF",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "15",
+        "tree_id": 15,
+        "tax_id": "T15",
+        "folder": "ARBRE_15__Arbre_de_la_Spiritualite",
+        "name_fr": "Arbre de la Spiritualité",
+        "family_id": "III_CONNAISSANCE",
+        "family_roman": "III",
+        "family_label_fr": "III · Connaissance",
+        "family_color": "#34d399",
+        "runtime_domain": "EPISTEMICS",
+        "runtime_compiled": true,
+        "activation_dimension": 14,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Modélisation des dimensions métaphysiques et des quêtes de sens dépassant les limites du cadre matériel",
+        "root_alignment": "EXACT",
+        "alignment_status": "MISSING_STACK_AND_SPARSE_PATRIMONY",
+        "alignment_label_fr": "Lacune · Patrimoine minimal & Stack non reliée",
+        "uwg_cumulative_objects": 6,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T15.1",
+            "parent_id": "T15",
+            "depth": 1,
+            "name_fr": "Métaphysique & Traditions spirituelles",
+            "definition_fr": "Dimensions métaphysiques, théologie comparée et quêtes de sens.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (6 objets cumulés, principalement métadonnées fondatrices)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T13",
+          "T14"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "16",
+        "tree_id": 16,
+        "tax_id": "T16",
+        "folder": "ARBRE_16__Arbre_de_la_Relation",
+        "name_fr": "Arbre de la Relation",
+        "family_id": "IV_RELATIONNELS_SOCIAUX",
+        "family_roman": "IV",
+        "family_label_fr": "IV · Relationnels & Sociaux",
+        "family_color": "#fbbf24",
+        "runtime_domain": "SOCIAL",
+        "runtime_compiled": true,
+        "activation_dimension": 15,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Interface gérant les interactions duales et les protocoles de connexion entre deux unités",
+        "root_alignment": "EXACT",
+        "alignment_status": "MISSING_STACK_AND_SPARSE_PATRIMONY",
+        "alignment_label_fr": "Lacune · Patrimoine minimal & Stack non reliée",
+        "uwg_cumulative_objects": 4,
+        "uwg_established_count": 3,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T16.1",
+            "parent_id": "T16",
+            "depth": 1,
+            "name_fr": "Interactions duales & Protocoles relationnels",
+            "definition_fr": "Relations bilatérales, réciprocité, interfaces et protocoles de confiance.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (4 objets cumulés, principalement métadonnées fondatrices)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T14",
+          "T15"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "17",
+        "tree_id": 17,
+        "tax_id": "T17",
+        "folder": "ARBRE_17__Arbre_du_Collectif",
+        "name_fr": "Arbre du Collectif",
+        "family_id": "IV_RELATIONNELS_SOCIAUX",
+        "family_roman": "IV",
+        "family_label_fr": "IV · Relationnels & Sociaux",
+        "family_color": "#fbbf24",
+        "runtime_domain": "SOCIAL",
+        "runtime_compiled": true,
+        "activation_dimension": 16,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Modélise les dynamiques de réseau, les structures sociales et les comportements émergents des groupes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 50,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 5,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T17.1",
+            "parent_id": "T17",
+            "depth": 1,
+            "name_fr": "Dynamiques sociales & Signaux collectifs",
+            "definition_fr": "Comportements émergents de groupes, institutions sociales et signaux collectifs.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 8,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T17.2",
+            "parent_id": "T17",
+            "depth": 1,
+            "name_fr": "Géopolitique & Gouvernance mondiale",
+            "definition_fr": "Relations internationales, souveraineté, traités et interdépendances stratégiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 39,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T17.2.1",
+            "parent_id": "T17.2",
+            "depth": 2,
+            "name_fr": "Souveraineté, Traités & Dissuasion stratégique",
+            "definition_fr": "Westphalie, ONU, Bretton Woods, TNP, droit de la mer et dissuasion multipolaire.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 10,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T17.2.2",
+            "parent_id": "T17.2",
+            "depth": 2,
+            "name_fr": "Cybersouveraineté & Chaînes critiques technologiques",
+            "definition_fr": "Concentration de la lithographie semi-conducteurs, câbles sous-marins et gouvernance IA.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T17.2.3",
+            "parent_id": "T17.2",
+            "depth": 2,
+            "name_fr": "Gouvernance des biens communs (Eau, Climat, Énergie)",
+            "definition_fr": "Bassins hydriques transfrontaliers, accord de Paris et minéraux critiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T15",
+          "T16"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T12.1.2-T17.2.2",
+            "source_tax_id": "T12.1.2",
+            "source_name": "Semi-conducteurs, Transistors & Lithographie VLSI",
+            "target_tax_id": "T17.2.2",
+            "target_name": "Cybersouveraineté & Chaînes critiques technologiques",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "SUPPLY_CHAIN_DEPENDENCY",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T12.2.2-T17.2.2",
+            "source_tax_id": "T12.2.2",
+            "source_name": "Photonique, Lasers & Télécommunications fibre",
+            "target_tax_id": "T17.2.2",
+            "target_name": "Cybersouveraineté & Chaînes critiques technologiques",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "INFRASTRUCTURE_GEOPOLITICS",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.2-T17.2.3",
+            "source_tax_id": "T11.5.2",
+            "source_name": "Climatologie & Sciences atmosphériques",
+            "target_tax_id": "T17.2.3",
+            "target_name": "Gouvernance des biens communs (Eau, Climat, Énergie)",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "COMMONS_GOVERNANCE",
+            "canonical_backing_edges": 0,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.1-T17.2.3",
+            "source_tax_id": "T11.5.1",
+            "source_name": "Hydrologie & Cycle de l'eau",
+            "target_tax_id": "T17.2.3",
+            "target_name": "Gouvernance des biens communs (Eau, Climat, Énergie)",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "COMMONS_GOVERNANCE",
+            "canonical_backing_edges": 0,
+            "verification_status": "CANDIDATE_UNBACKED"
+          }
+        ],
+        "uwg_verified_bridges_count": 4
+      },
+      {
+        "canon_id": "18",
+        "tree_id": 18,
+        "tax_id": "T18",
+        "folder": "ARBRE_18__Arbre_de_la_Transmission",
+        "name_fr": "Arbre de la Transmission",
+        "family_id": "IV_RELATIONNELS_SOCIAUX",
+        "family_roman": "IV",
+        "family_label_fr": "IV · Relationnels & Sociaux",
+        "family_color": "#fbbf24",
+        "runtime_domain": "SOCIAL",
+        "runtime_compiled": true,
+        "activation_dimension": 17,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Le conduit critique assurant le transfert asynchrone des savoirs entre les générations ou les systèmes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 1448,
+        "uwg_established_count": 7,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T18.1",
+            "parent_id": "T18",
+            "depth": 1,
+            "name_fr": "Sources documentaires & Métadonnées savantes",
+            "definition_fr": "Corpus bibliographiques, citations, éditeurs scientifiques et traçabilité des sources (couche support).",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1401,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T18.2",
+            "parent_id": "T18",
+            "depth": 1,
+            "name_fr": "Diffusion, Éducation & Transfert intergénérationnel",
+            "definition_fr": "Imprimerie, pédagogie, transmission des savoirs entre époques et systèmes.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 43,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T16",
+          "T17"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T24.1-T18.1",
+            "source_tax_id": "T24.1",
+            "source_name": "Mémoire canonique & Payloads natifs",
+            "target_tax_id": "T18.1",
+            "target_name": "Sources documentaires & Métadonnées savantes",
+            "other_tree_tax_id": "T24",
+            "bridge_type": "MEMORY_TRANSMISSION",
+            "canonical_backing_edges": 159,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "19",
+        "tree_id": 19,
+        "tax_id": "T19",
+        "folder": "ARBRE_19__Arbre_de_la_Culture",
+        "name_fr": "Arbre de la Culture",
+        "family_id": "IV_RELATIONNELS_SOCIAUX",
+        "family_roman": "IV",
+        "family_label_fr": "IV · Relationnels & Sociaux",
+        "family_color": "#fbbf24",
+        "runtime_domain": "SOCIAL",
+        "runtime_compiled": false,
+        "activation_dimension": 18,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Réceptacle des acquis collectifs, des normes et des héritages symboliques stabilisant le groupe",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 220,
+        "uwg_established_count": 28,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T19.1",
+            "parent_id": "T19",
+            "depth": 1,
+            "name_fr": "Civilisations & Patrimoines culturels",
+            "definition_fr": "Acquis collectifs, normes culturelles et civilisations historiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 209,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T17",
+          "T18"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "20",
+        "tree_id": 20,
+        "tax_id": "T20",
+        "folder": "ARBRE_20__Arbre_de_l_Action",
+        "name_fr": "Arbre de l’Action",
+        "family_id": "V_ACTION_TRANSFORMATION",
+        "family_roman": "V",
+        "family_label_fr": "V · Action & Transformation",
+        "family_color": "#f472b6",
+        "runtime_domain": "PLANNING",
+        "runtime_compiled": false,
+        "activation_dimension": 19,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "L’implémentation exécutive des commandes et la gestion de la sortie motrice ou logicielle",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 11807,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T20.1",
+            "parent_id": "T20",
+            "depth": 1,
+            "name_fr": "Exécution opératoire & Traces d'action",
+            "definition_fr": "Exécution d'étapes de méthodes, actions runtime et traces opératoires (couche support).",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 11802,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T18",
+          "T19"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "21",
+        "tree_id": 21,
+        "tax_id": "T21",
+        "folder": "ARBRE_21__Arbre_de_la_Creation",
+        "name_fr": "Arbre de la Création",
+        "family_id": "V_ACTION_TRANSFORMATION",
+        "family_roman": "V",
+        "family_label_fr": "V · Action & Transformation",
+        "family_color": "#f472b6",
+        "runtime_domain": "PLANNING",
+        "runtime_compiled": false,
+        "activation_dimension": 20,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Capacité de synthèse originale générant de nouvelles configurations informationnelles à partir de ressources préexistantes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 108,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T21.1",
+            "parent_id": "T21",
+            "depth": 1,
+            "name_fr": "Synthèses originales & Compositions de connaissances",
+            "definition_fr": "Génération de nouvelles synthèses, compositions et inventions conceptuelles.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 103,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T19",
+          "T20"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "22",
+        "tree_id": 22,
+        "tax_id": "T22",
+        "folder": "ARBRE_22__Arbre_de_la_Transformation",
+        "name_fr": "Arbre de la Transformation",
+        "family_id": "V_ACTION_TRANSFORMATION",
+        "family_roman": "V",
+        "family_label_fr": "V · Action & Transformation",
+        "family_color": "#f472b6",
+        "runtime_domain": "PLANNING",
+        "runtime_compiled": true,
+        "activation_dimension": 21,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Processus de mutation profonde visant à altérer la structure du système ou de son environnement pour répondre à de nouveaux besoins",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 8508,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 3,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T22.1",
+            "parent_id": "T22",
+            "depth": 1,
+            "name_fr": "Transformations structurelles & Approfondissements",
+            "definition_fr": "Mutations entre représentations, approfondissements récursifs et dynamiques de changement.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 8501,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T22.2",
+            "parent_id": "T22",
+            "depth": 1,
+            "name_fr": "Opérateurs de transformation, Équivalences & Passages de représentation",
+            "definition_fr": "Transformations algébriques, spectrales, dimensionnelles, inverses et isomorphismes sous conditions de validité.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T22.2.1",
+            "parent_id": "T22.2",
+            "depth": 2,
+            "name_fr": "Isomorphismes différentiels & Correspondances de variables",
+            "definition_fr": "Équivalences structurelles entre domaines physiques/mathématiques, correspondances de variables et différences irréductibles.",
+            "layer": "V1.19",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 2,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T20",
+          "T21"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T22.2-T11.2",
+            "source_tax_id": "T22.2",
+            "source_name": "Opérateurs de transformation, Équivalences & Passages de représentation",
+            "target_tax_id": "T11.2",
+            "target_name": "Mathématiques",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "TRANSFORMATION_TO_MATHEMATICS",
+            "canonical_backing_edges": 3,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "23",
+        "tree_id": 23,
+        "tax_id": "T23",
+        "folder": "ARBRE_23__Arbre_du_Temps",
+        "name_fr": "Arbre du Temps",
+        "family_id": "VI_TEMPORELS_MEMORIELS",
+        "family_roman": "VI",
+        "family_label_fr": "VI · Temporels & Mémoriels",
+        "family_color": "#a78bfa",
+        "runtime_domain": "TEMPORAL",
+        "runtime_compiled": false,
+        "activation_dimension": 22,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Gestion du cadre chronologique, de la séquentialité et de l'allocation des ressources temporelles",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 257,
+        "uwg_established_count": 6,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T23.1",
+            "parent_id": "T23",
+            "depth": 1,
+            "name_fr": "Chronologie universelle & Temps profonds",
+            "definition_fr": "Échelles cosmologiques, géologiques et grandes temporalités historiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 251,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T21",
+          "T22"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T11.1.5-T23.1",
+            "source_tax_id": "T11.1.5",
+            "source_name": "Astronomie, Relativité & Cosmologie",
+            "target_tax_id": "T23.1",
+            "target_name": "Chronologie universelle & Temps profonds",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "DEEP_TIME_SCALE",
+            "canonical_backing_edges": 146,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T11.5.3-T23.1",
+            "source_tax_id": "T11.5.3",
+            "source_name": "Géologie, Géochronologie & Tectonique",
+            "target_tax_id": "T23.1",
+            "target_name": "Chronologie universelle & Temps profonds",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "DEEP_TIME_SCALE",
+            "canonical_backing_edges": 125,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 2
+      },
+      {
+        "canon_id": "24",
+        "tree_id": 24,
+        "tax_id": "T24",
+        "folder": "ARBRE_24__Arbre_de_la_Memoire",
+        "name_fr": "Arbre de la Mémoire",
+        "family_id": "VI_TEMPORELS_MEMORIELS",
+        "family_roman": "VI",
+        "family_label_fr": "VI · Temporels & Mémoriels",
+        "family_color": "#a78bfa",
+        "runtime_domain": "TEMPORAL",
+        "runtime_compiled": false,
+        "activation_dimension": 23,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Indexation, stockage et récupération sélective des données passées pour alimenter les cycles de décision",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 32460,
+        "uwg_established_count": 6,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T24.1",
+            "parent_id": "T24",
+            "depth": 1,
+            "name_fr": "Mémoire canonique & Payloads natifs",
+            "definition_fr": "Stockage persistant vérifié par SHA-256 et références vers les fiches sources (couche support).",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 32115,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T24.2",
+            "parent_id": "T24",
+            "depth": 1,
+            "name_fr": "Représentations mémoire avancées (ARS/ARD/Fractal/Continuum)",
+            "definition_fr": "Structures mémorielles fractales, états ARD, représentations ARS, MemZum et transitions Continuum.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 339,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T22",
+          "T23"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T24.1-T18.1",
+            "source_tax_id": "T24.1",
+            "source_name": "Mémoire canonique & Payloads natifs",
+            "target_tax_id": "T18.1",
+            "target_name": "Sources documentaires & Métadonnées savantes",
+            "other_tree_tax_id": "T18",
+            "bridge_type": "MEMORY_TRANSMISSION",
+            "canonical_backing_edges": 159,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "25",
+        "tree_id": 25,
+        "tax_id": "T25",
+        "folder": "ARBRE_25__Arbre_de_l_Histoire",
+        "name_fr": "Arbre de l’Histoire",
+        "family_id": "VI_TEMPORELS_MEMORIELS",
+        "family_roman": "VI",
+        "family_label_fr": "VI · Temporels & Mémoriels",
+        "family_color": "#a78bfa",
+        "runtime_domain": "TEMPORAL",
+        "runtime_compiled": false,
+        "activation_dimension": 24,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Synthèse narrative et structurelle des événements, permettant de comprendre les trajectoires d'évolution à long terme",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 6343,
+        "uwg_established_count": 43,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T25.1",
+            "parent_id": "T25",
+            "depth": 1,
+            "name_fr": "Histoire mondiale & Trajectoires des sociétés",
+            "definition_fr": "Grandes périodes historiques, civilisations, événements et bascules politiques.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 6341,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T25.2",
+            "parent_id": "T25",
+            "depth": 1,
+            "name_fr": "Histoire des sciences, des techniques & de l'informatique",
+            "definition_fr": "Genèse historique des découvertes scientifiques, outils techniques et ordinateurs.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 879,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T23",
+          "T24"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T25.2-T11.1",
+            "source_tax_id": "T25.2",
+            "source_name": "Histoire des sciences, des techniques & de l'informatique",
+            "target_tax_id": "T11.1",
+            "target_name": "Physique",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "HISTORICAL_TRAJECTORY",
+            "canonical_backing_edges": 3941,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T25.2-T12.1",
+            "source_tax_id": "T25.2",
+            "source_name": "Histoire des sciences, des techniques & de l'informatique",
+            "target_tax_id": "T12.1",
+            "target_name": "Électronique, Informatique & Matériel",
+            "other_tree_tax_id": "T12",
+            "bridge_type": "HISTORICAL_TRAJECTORY",
+            "canonical_backing_edges": 84,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 2
+      },
+      {
+        "canon_id": "26",
+        "tree_id": 26,
+        "tax_id": "T26",
+        "folder": "ARBRE_26__Arbre_de_la_Coherence",
+        "name_fr": "Arbre de la Cohérence",
+        "family_id": "VII_META_STRUCTURELS",
+        "family_roman": "VII",
+        "family_label_fr": "VII · Méta-Structurels",
+        "family_color": "#22d3ee",
+        "runtime_domain": "GOVERNANCE",
+        "runtime_compiled": false,
+        "activation_dimension": 25,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Vérifie l'absence de dissonance logique et la compatibilité des informations entre les différents arbres",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 110,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T26.1",
+            "parent_id": "T26",
+            "depth": 1,
+            "name_fr": "Structures canoniques, Invariants & Isomorphismes",
+            "definition_fr": "Invariants transversaux, lois de conservation et correspondances structurelles sans contradiction.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 106,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T26.1.1",
+            "parent_id": "T26.1",
+            "depth": 2,
+            "name_fr": "Réciprocité, Relations inverses & Contraintes d'équivalence",
+            "definition_fr": "Opérateurs de réciprocité, transformations inverses et équivalences algébriques sous conditions de domaine explicites.",
+            "layer": "V1.20",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 17,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T24",
+          "T25"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T26.1-T34.1",
+            "source_tax_id": "T26.1",
+            "source_name": "Structures canoniques, Invariants & Isomorphismes",
+            "target_tax_id": "T34.1",
+            "target_name": "Homéostasie, Rétroaction & Régulation",
+            "other_tree_tax_id": "T34",
+            "bridge_type": "INVARIANCE_TO_STABILITY",
+            "canonical_backing_edges": 53,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "27",
+        "tree_id": 27,
+        "tax_id": "T27",
+        "folder": "ARBRE_27__Arbre_de_la_Verite",
+        "name_fr": "Arbre de la Vérité",
+        "family_id": "VII_META_STRUCTURELS",
+        "family_roman": "VII",
+        "family_label_fr": "VII · Méta-Structurels",
+        "family_color": "#22d3ee",
+        "runtime_domain": "GOVERNANCE",
+        "runtime_compiled": false,
+        "activation_dimension": 26,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Algorithme de validation confrontant les représentations internes avec la réalité factuelle et les preuves empiriques",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 31071,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 2,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T27.1",
+            "parent_id": "T27",
+            "depth": 1,
+            "name_fr": "Preuves empiriques & Extraits vérifiés",
+            "definition_fr": "Extraits documentaires et preuves rattachées aux assertions qu'elles documentent (couche support).",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 29542,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T27.2",
+            "parent_id": "T27",
+            "depth": 1,
+            "name_fr": "Provenance, Indépendance & Alignement épistémique",
+            "definition_fr": "Audits d'indépendance des sources, Anti-Ouroboros, alignement et abstention justifiée.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1524,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T25",
+          "T26"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T27.1-T11",
+            "source_tax_id": "T27.1",
+            "source_name": "Preuves empiriques & Extraits vérifiés",
+            "target_tax_id": "T11",
+            "target_name": "Arbre de la Science",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "PROOF_SUPPORTS_SCIENCE",
+            "canonical_backing_edges": 566,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T08.1-T27.1",
+            "source_tax_id": "T08.1",
+            "source_name": "Modélisation conceptuelle & Hypothèses",
+            "target_tax_id": "T27.1",
+            "target_name": "Preuves empiriques & Extraits vérifiés",
+            "other_tree_tax_id": "T08",
+            "bridge_type": "HYPOTHESIS_TO_PROOF_DISTINCTION",
+            "canonical_backing_edges": 9,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T14.1.1-T27.2",
+            "source_tax_id": "T14.1.1",
+            "source_name": "Logique formelle, Inférence & Non-contradiction",
+            "target_tax_id": "T27.2",
+            "target_name": "Provenance, Indépendance & Alignement épistémique",
+            "other_tree_tax_id": "T14",
+            "bridge_type": "LOGIC_TO_EPISTEMIC_PROOF",
+            "canonical_backing_edges": 4,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          },
+          {
+            "bridge_id": "BR-T09.2.2-T27.2",
+            "source_tax_id": "T09.2.2",
+            "source_name": "Apprentissage statistique, Réseaux neuronaux & Transformers",
+            "target_tax_id": "T27.2",
+            "target_name": "Provenance, Indépendance & Alignement épistémique",
+            "other_tree_tax_id": "T09",
+            "bridge_type": "VERIFICATION_REQUIREMENT",
+            "canonical_backing_edges": 0,
+            "verification_status": "CANDIDATE_UNBACKED"
+          }
+        ],
+        "uwg_verified_bridges_count": 4
+      },
+      {
+        "canon_id": "28",
+        "tree_id": 28,
+        "tax_id": "T28",
+        "folder": "ARBRE_28__Arbre_de_la_Valeur",
+        "name_fr": "Arbre de la Valeur",
+        "family_id": "VII_META_STRUCTURELS",
+        "family_roman": "VII",
+        "family_label_fr": "VII · Méta-Structurels",
+        "family_color": "#22d3ee",
+        "runtime_domain": "GOVERNANCE",
+        "runtime_compiled": false,
+        "activation_dimension": 27,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Hiérarchise l’importance relative des informations et définit les priorités de traitement selon des critères d'utilité",
+        "root_alignment": "EXACT",
+        "alignment_status": "MISSING_STACK_AND_SPARSE_PATRIMONY",
+        "alignment_label_fr": "Lacune · Patrimoine minimal & Stack non reliée",
+        "uwg_cumulative_objects": 4,
+        "uwg_established_count": 3,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T28.1",
+            "parent_id": "T28",
+            "depth": 1,
+            "name_fr": "Éthique, Normes & Hiérarchisation des valeurs",
+            "definition_fr": "Critères normatifs, éthique et pondération d'importance.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (4 objets cumulés, principalement métadonnées fondatrices)."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 3,
+        "native_provisional_links": [
+          "T26",
+          "T27"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "29",
+        "tree_id": 29,
+        "tax_id": "T29",
+        "folder": "ARBRE_29__Arbre_de_la_Finalite",
+        "name_fr": "Arbre de la Finalité",
+        "family_id": "VII_META_STRUCTURELS",
+        "family_roman": "VII",
+        "family_label_fr": "VII · Méta-Structurels",
+        "family_color": "#22d3ee",
+        "runtime_domain": "GOVERNANCE",
+        "runtime_compiled": true,
+        "activation_dimension": 28,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Définit le vecteur d'intention global et les objectifs de terminaison des processus du système",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 602,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T29.1",
+            "parent_id": "T29",
+            "depth": 1,
+            "name_fr": "Objectifs cognitifs & Lacunes de connaissance",
+            "definition_fr": "Vecteurs d'intention, objectifs d'exploration et lacunes à combler.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 597,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T27",
+          "T28"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "30",
+        "tree_id": 30,
+        "tax_id": "T30",
+        "folder": "ARBRE_30__Arbre_Cognitif_Global",
+        "name_fr": "Arbre Cognitif Global",
+        "family_id": "VIII_OBSIDIA_AGI",
+        "family_roman": "VIII",
+        "family_label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "family_color": "#fb923c",
+        "runtime_domain": "META",
+        "runtime_compiled": false,
+        "activation_dimension": 29,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Architecture de synthèse intégrant l'ensemble des capacités de traitement en une interface unifiée",
+        "root_alignment": "EXACT",
+        "alignment_status": "MISSING_STACK_AND_SPARSE_PATRIMONY",
+        "alignment_label_fr": "Lacune · Patrimoine minimal & Stack non reliée",
+        "uwg_cumulative_objects": 10,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T30.1",
+            "parent_id": "T30",
+            "depth": 1,
+            "name_fr": "Architecture cognitive Obsidia & Gouvernance KX108",
+            "definition_fr": "Synthèse unifiée des 34 arbres, contrat consommateur et invariants KX108.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 6,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "UWG_PATRIMONY_SPARSE",
+            "severity": "PATRIMONY_GAP",
+            "label_fr": "Couverture patrimoniale UWG très faible (10 objets cumulés, principalement métadonnées fondatrices)."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 3,
+        "native_provisional_links": [
+          "T28",
+          "T29"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T09.2-T30.1",
+            "source_tax_id": "T09.2",
+            "source_name": "Intelligence Artificielle",
+            "target_tax_id": "T30.1",
+            "target_name": "Architecture cognitive Obsidia & Gouvernance KX108",
+            "other_tree_tax_id": "T09",
+            "bridge_type": "COGNITIVE_INTEGRATION",
+            "canonical_backing_edges": 1,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "31",
+        "tree_id": 31,
+        "tax_id": "T31",
+        "folder": "ARBRE_31__Arbre_des_Flux",
+        "name_fr": "Arbre des Flux",
+        "family_id": "VIII_OBSIDIA_AGI",
+        "family_roman": "VIII",
+        "family_label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "family_color": "#fb923c",
+        "runtime_domain": "INFRASTRUCTURE",
+        "runtime_compiled": false,
+        "activation_dimension": 30,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Gestionnaire de la circulation dynamique de l'information entre les modules, prévenant les goulots d'étranglement",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 13773,
+        "uwg_established_count": 5,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T31.1",
+            "parent_id": "T31",
+            "depth": 1,
+            "name_fr": "Chemins d'exploration Ouroboros & Trajectoires",
+            "definition_fr": "Parcours persistés, bifurcations et circulation dynamique de l'information.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 13768,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T29",
+          "T30"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "32",
+        "tree_id": 32,
+        "tax_id": "T32",
+        "folder": "ARBRE_32__Arbre_des_Connexions",
+        "name_fr": "Arbre des Connexions",
+        "family_id": "VIII_OBSIDIA_AGI",
+        "family_roman": "VIII",
+        "family_label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "family_color": "#fb923c",
+        "runtime_domain": "INFRASTRUCTURE",
+        "runtime_compiled": true,
+        "activation_dimension": 31,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Cartographie des interfaces et des liens synaptiques ou logiques unissant les 34 arbres",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 1188,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T32.1",
+            "parent_id": "T32",
+            "depth": 1,
+            "name_fr": "Ponts inter-domaines & Topologie des connexions",
+            "definition_fr": "Cartographie des couplages transversaux et ponts synaptiques entre arbres.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 1184,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T30",
+          "T31"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T11.2.2-T32.1",
+            "source_tax_id": "T11.2.2",
+            "source_name": "Théorie des graphes, Topologie & Analyse spectrale",
+            "target_tax_id": "T32.1",
+            "target_name": "Ponts inter-domaines & Topologie des connexions",
+            "other_tree_tax_id": "T11",
+            "bridge_type": "MATHEMATICAL_TOPOLOGY",
+            "canonical_backing_edges": 991,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      },
+      {
+        "canon_id": "33",
+        "tree_id": 33,
+        "tax_id": "T33",
+        "folder": "ARBRE_33__Arbre_de_l_Optimisation",
+        "name_fr": "Arbre de l’Optimisation",
+        "family_id": "VIII_OBSIDIA_AGI",
+        "family_roman": "VIII",
+        "family_label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "family_color": "#fb923c",
+        "runtime_domain": "INFRASTRUCTURE",
+        "runtime_compiled": false,
+        "activation_dimension": 32,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Heuristique de recherche d'efficience maximale, visant la réduction des coûts computationnels et l'amélioration des performances",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 20,
+        "uwg_established_count": 3,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T33.1",
+            "parent_id": "T33",
+            "depth": 1,
+            "name_fr": "Efficience algorithmique & Optimisation",
+            "definition_fr": "Réduction des coûts computationnels, indexation FTS5 et optimisation multi-critères.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 18,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          },
+          {
+            "gap_code": "RUNTIME_REGISTRY_NOT_COMPILED",
+            "severity": "OBSIDIA_REGISTRY_GAP",
+            "label_fr": "Non encore compilé dans tree_registry.py d'Obsidia (provenance de compilation absente)."
+          }
+        ],
+        "integration_gaps_count": 2,
+        "native_provisional_links": [
+          "T31",
+          "T32"
+        ],
+        "uwg_verified_bridges": [],
+        "uwg_verified_bridges_count": 0
+      },
+      {
+        "canon_id": "34",
+        "tree_id": 34,
+        "tax_id": "T34",
+        "folder": "ARBRE_34__Arbre_de_la_Stabilite",
+        "name_fr": "Arbre de la Stabilité",
+        "family_id": "VIII_OBSIDIA_AGI",
+        "family_roman": "VIII",
+        "family_label_fr": "VIII · Obsidia / AGI (contexte uniquement)",
+        "family_color": "#fb923c",
+        "runtime_domain": "INFRASTRUCTURE",
+        "runtime_compiled": true,
+        "activation_dimension": 33,
+        "non_decision": true,
+        "decision_authority": "KX108_ONLY",
+        "documentary_definition": "Mécanisme d'homéostasie garantissant l'équilibre du système face aux perturbations externes et internes",
+        "root_alignment": "EXACT",
+        "alignment_status": "PARTIAL_UWG_POPULATED_STACK_UNCONNECTED",
+        "alignment_label_fr": "Partiel · UWG peuplé, Stack P1 non reliée",
+        "uwg_cumulative_objects": 47,
+        "uwg_established_count": 4,
+        "uwg_subdomains_count": 1,
+        "uwg_subdomains": [
+          {
+            "tax_id": "T34.1",
+            "parent_id": "T34",
+            "depth": 1,
+            "name_fr": "Homéostasie, Rétroaction & Régulation",
+            "definition_fr": "Équilibres dynamiques, boucles de rétroaction, résilience et atténuation des perturbations.",
+            "layer": "V1.18",
+            "origin_status": "DERIVED_TAXONOMY_CANDIDATE",
+            "uwg_cumulative_objects": 43,
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "connected_organs": [],
+        "gap_only_organs": [],
+        "all_organs": [],
+        "available_p1_items_count": 0,
+        "used_in_reasoning_count": 0,
+        "not_integrated_items_count": 0,
+        "available_item_ids": [],
+        "not_integrated_item_ids": [],
+        "integration_gaps": [
+          {
+            "gap_code": "STACK_P1_NOT_YET_CONNECTED",
+            "severity": "INTEGRATION_GAP",
+            "label_fr": "Aucun objet de cet arbre n'est encore mobilisé par les adaptateurs P1 dans le périmètre actif Stack Obsidia."
+          }
+        ],
+        "integration_gaps_count": 1,
+        "native_provisional_links": [
+          "T32",
+          "T33"
+        ],
+        "uwg_verified_bridges": [
+          {
+            "bridge_id": "BR-T26.1-T34.1",
+            "source_tax_id": "T26.1",
+            "source_name": "Structures canoniques, Invariants & Isomorphismes",
+            "target_tax_id": "T34.1",
+            "target_name": "Homéostasie, Rétroaction & Régulation",
+            "other_tree_tax_id": "T26",
+            "bridge_type": "INVARIANCE_TO_STABILITY",
+            "canonical_backing_edges": 53,
+            "verification_status": "VERIFIED_BY_CANONICAL_DATA"
+          }
+        ],
+        "uwg_verified_bridges_count": 1
+      }
+    ],
+    "bidirectional_index": {
+      "organ_to_trees": {
+        "CAP-ORCH-01": [
+          {
+            "tax_id": "T04",
+            "canon_id": "04",
+            "name_fr": "Arbre du Sens",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T05",
+            "canon_id": "05",
+            "name_fr": "Arbre de l’Identité",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 2,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10",
+            "canon_id": "10",
+            "name_fr": "Arbre du Langage",
+            "family_id": "II_COGNITIFS",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11",
+            "canon_id": "11",
+            "name_fr": "Arbre de la Science",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12",
+            "canon_id": "12",
+            "name_fr": "Arbre de la Technique",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T14",
+            "canon_id": "14",
+            "name_fr": "Arbre de la Philosophie",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "CAP-CTX-01": [
+          {
+            "tax_id": "T04",
+            "canon_id": "04",
+            "name_fr": "Arbre du Sens",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T05",
+            "canon_id": "05",
+            "name_fr": "Arbre de l’Identité",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 2,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10",
+            "canon_id": "10",
+            "name_fr": "Arbre du Langage",
+            "family_id": "II_COGNITIFS",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 1
+          },
+          {
+            "tax_id": "T11",
+            "canon_id": "11",
+            "name_fr": "Arbre de la Science",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12",
+            "canon_id": "12",
+            "name_fr": "Arbre de la Technique",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 1
+          },
+          {
+            "tax_id": "T14",
+            "canon_id": "14",
+            "name_fr": "Arbre de la Philosophie",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "CAP-COMP-01": [
+          {
+            "tax_id": "T04",
+            "canon_id": "04",
+            "name_fr": "Arbre du Sens",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T05",
+            "canon_id": "05",
+            "name_fr": "Arbre de l’Identité",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 2,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T10",
+            "canon_id": "10",
+            "name_fr": "Arbre du Langage",
+            "family_id": "II_COGNITIFS",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T11",
+            "canon_id": "11",
+            "name_fr": "Arbre de la Science",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T12",
+            "canon_id": "12",
+            "name_fr": "Arbre de la Technique",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          },
+          {
+            "tax_id": "T14",
+            "canon_id": "14",
+            "name_fr": "Arbre de la Philosophie",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 0
+          }
+        ],
+        "UWG_V119_QUALIFIER": [
+          {
+            "tax_id": "T04",
+            "canon_id": "04",
+            "name_fr": "Arbre du Sens",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T05",
+            "canon_id": "05",
+            "name_fr": "Arbre de l’Identité",
+            "family_id": "I_FONDAMENTAUX",
+            "adapter_available_count": 2,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T10",
+            "canon_id": "10",
+            "name_fr": "Arbre du Langage",
+            "family_id": "II_COGNITIFS",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 3
+          },
+          {
+            "tax_id": "T11",
+            "canon_id": "11",
+            "name_fr": "Arbre de la Science",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 3,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          },
+          {
+            "tax_id": "T12",
+            "canon_id": "12",
+            "name_fr": "Arbre de la Technique",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 3
+          },
+          {
+            "tax_id": "T14",
+            "canon_id": "14",
+            "name_fr": "Arbre de la Philosophie",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 6,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 2
+          }
+        ],
+        "BRODY_MEGA11": [
+          {
+            "tax_id": "T10",
+            "canon_id": "10",
+            "name_fr": "Arbre du Langage",
+            "family_id": "II_COGNITIFS",
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 1
+          },
+          {
+            "tax_id": "T12",
+            "canon_id": "12",
+            "name_fr": "Arbre de la Technique",
+            "family_id": "III_CONNAISSANCE",
+            "adapter_available_count": 0,
+            "used_in_reasoning_count": 0,
+            "not_integrated_count": 1
+          }
+        ]
+      },
+      "tree_to_organs": {
+        "T01": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T02": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T03": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T04": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": []
+        },
+        "T05": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": []
+        },
+        "T06": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T07": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T08": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T09": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T10": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": [
+            "BRODY_MEGA11"
+          ]
+        },
+        "T11": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": []
+        },
+        "T12": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": [
+            "BRODY_MEGA11"
+          ]
+        },
+        "T13": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T14": {
+          "active_p1_organs": [
+            "CAP-COMP-01",
+            "CAP-CTX-01",
+            "CAP-ORCH-01",
+            "UWG_V119_QUALIFIER"
+          ],
+          "gap_only_organs": []
+        },
+        "T15": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T16": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T17": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T18": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T19": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T20": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T21": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T22": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T23": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T24": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T25": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T26": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T27": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T28": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T29": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T30": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T31": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T32": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T33": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        },
+        "T34": {
+          "active_p1_organs": [],
+          "gap_only_organs": []
+        }
+      }
+    },
+    "contracts_consumability": {
+      "tree_signal_packet_sample": {
+        "version": "TREE_SIGNAL_PACKET_V1",
+        "mode": "READONLY_TREE_SIGNAL",
+        "source": "UWG_V124_NATIVE_ARBRES34_ANCHOR",
+        "space": "R^34",
+        "theta": 0.15,
+        "dominant_ids": [
+          3,
+          4,
+          9,
+          10,
+          11,
+          13
+        ],
+        "dominant_tree_ids": [
+          4,
+          5,
+          10,
+          11,
+          12,
+          14
+        ],
+        "dominant_trees": [
+          "ARBRE_04__Arbre_du_Sens",
+          "ARBRE_05__Arbre_de_l_Identite",
+          "ARBRE_10__Arbre_du_Langage",
+          "ARBRE_11__Arbre_de_la_Science",
+          "ARBRE_12__Arbre_de_la_Technique",
+          "ARBRE_14__Arbre_de_la_Philosophie"
+        ],
+        "dominant_count": 6,
+        "active_families": [
+          "III_CONNAISSANCE",
+          "II_COGNITIFS",
+          "I_FONDAMENTAUX"
+        ],
+        "active_runtime_domains": [
+          "COGNITION",
+          "EPISTEMICS",
+          "I_FONDAMENTAUX"
+        ],
+        "readonly": true,
+        "advisory_only": true,
+        "context_signal_only": true,
+        "can_decide": false,
+        "can_emit_act": false,
+        "emits_act": false,
+        "emits_verdict": false,
+        "memory_write": false,
+        "kernel_mutation": false,
+        "decision_authority": "KX108_ONLY"
+      },
+      "brody_tree34_relations_sample": [
+        {
+          "edge_id": "tree34_bridge::BR-T03.1-T11.1",
+          "source_id": "T03.1",
+          "predicate": "EMPIRICAL_GROUNDING",
+          "target_id": "T11.1",
+          "source_tree_canon_id": "03",
+          "source_tree_folder": "ARBRE_03__Arbre_de_la_Perception",
+          "source_family": "I_FONDAMENTAUX",
+          "target_tree_canon_id": "11",
+          "target_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 14643,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T10.1-T04.1",
+          "source_id": "T10.1",
+          "predicate": "SYNTAX_TO_SEMANTICS",
+          "target_id": "T04.1",
+          "source_tree_canon_id": "10",
+          "source_tree_folder": "ARBRE_10__Arbre_du_Langage",
+          "source_family": "II_COGNITIFS",
+          "target_tree_canon_id": "04",
+          "target_tree_folder": "ARBRE_04__Arbre_du_Sens",
+          "target_family": "I_FONDAMENTAUX",
+          "canonical_backing_edges": 10741,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T25.2-T11.1",
+          "source_id": "T25.2",
+          "predicate": "HISTORICAL_TRAJECTORY",
+          "target_id": "T11.1",
+          "source_tree_canon_id": "25",
+          "source_tree_folder": "ARBRE_25__Arbre_de_l_Histoire",
+          "source_family": "VI_TEMPORELS_MEMORIELS",
+          "target_tree_canon_id": "11",
+          "target_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 3941,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T11.4.2-T11.5.1",
+          "source_id": "T11.4.2",
+          "predicate": "BIOGEOCHEMICAL_IMPACT",
+          "target_id": "T11.5.1",
+          "source_tree_canon_id": "11",
+          "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "source_family": "III_CONNAISSANCE",
+          "target_tree_canon_id": "11",
+          "target_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 1211,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T11.2.2-T32.1",
+          "source_id": "T11.2.2",
+          "predicate": "MATHEMATICAL_TOPOLOGY",
+          "target_id": "T32.1",
+          "source_tree_canon_id": "11",
+          "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "source_family": "III_CONNAISSANCE",
+          "target_tree_canon_id": "32",
+          "target_tree_folder": "ARBRE_32__Arbre_des_Connexions",
+          "target_family": "VIII_OBSIDIA_AGI",
+          "canonical_backing_edges": 991,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T27.1-T11",
+          "source_id": "T27.1",
+          "predicate": "PROOF_SUPPORTS_SCIENCE",
+          "target_id": "T11",
+          "source_tree_canon_id": "27",
+          "source_tree_folder": "ARBRE_27__Arbre_de_la_Verite",
+          "source_family": "VII_META_STRUCTURELS",
+          "target_tree_canon_id": "11",
+          "target_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 566,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T11.2.4-T12.1.3",
+          "source_id": "T11.2.4",
+          "predicate": "FORMAL_TO_SYSTEMS",
+          "target_id": "T12.1.3",
+          "source_tree_canon_id": "11",
+          "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "source_family": "III_CONNAISSANCE",
+          "target_tree_canon_id": "12",
+          "target_tree_folder": "ARBRE_12__Arbre_de_la_Technique",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 506,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T24.1-T18.1",
+          "source_id": "T24.1",
+          "predicate": "MEMORY_TRANSMISSION",
+          "target_id": "T18.1",
+          "source_tree_canon_id": "24",
+          "source_tree_folder": "ARBRE_24__Arbre_de_la_Memoire",
+          "source_family": "VI_TEMPORELS_MEMORIELS",
+          "target_tree_canon_id": "18",
+          "target_tree_folder": "ARBRE_18__Arbre_de_la_Transmission",
+          "target_family": "IV_RELATIONNELS_SOCIAUX",
+          "canonical_backing_edges": 159,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T11.1.5-T23.1",
+          "source_id": "T11.1.5",
+          "predicate": "DEEP_TIME_SCALE",
+          "target_id": "T23.1",
+          "source_tree_canon_id": "11",
+          "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "source_family": "III_CONNAISSANCE",
+          "target_tree_canon_id": "23",
+          "target_tree_folder": "ARBRE_23__Arbre_du_Temps",
+          "target_family": "VI_TEMPORELS_MEMORIELS",
+          "canonical_backing_edges": 146,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T11.5.3-T23.1",
+          "source_id": "T11.5.3",
+          "predicate": "DEEP_TIME_SCALE",
+          "target_id": "T23.1",
+          "source_tree_canon_id": "11",
+          "source_tree_folder": "ARBRE_11__Arbre_de_la_Science",
+          "source_family": "III_CONNAISSANCE",
+          "target_tree_canon_id": "23",
+          "target_tree_folder": "ARBRE_23__Arbre_du_Temps",
+          "target_family": "VI_TEMPORELS_MEMORIELS",
+          "canonical_backing_edges": 125,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T25.2-T12.1",
+          "source_id": "T25.2",
+          "predicate": "HISTORICAL_TRAJECTORY",
+          "target_id": "T12.1",
+          "source_tree_canon_id": "25",
+          "source_tree_folder": "ARBRE_25__Arbre_de_l_Histoire",
+          "source_family": "VI_TEMPORELS_MEMORIELS",
+          "target_tree_canon_id": "12",
+          "target_tree_folder": "ARBRE_12__Arbre_de_la_Technique",
+          "target_family": "III_CONNAISSANCE",
+          "canonical_backing_edges": 84,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "tree34_bridge::BR-T26.1-T34.1",
+          "source_id": "T26.1",
+          "predicate": "INVARIANCE_TO_STABILITY",
+          "target_id": "T34.1",
+          "source_tree_canon_id": "26",
+          "source_tree_folder": "ARBRE_26__Arbre_de_la_Coherence",
+          "source_family": "VII_META_STRUCTURELS",
+          "target_tree_canon_id": "34",
+          "target_tree_folder": "ARBRE_34__Arbre_de_la_Stabilite",
+          "target_family": "VIII_OBSIDIA_AGI",
+          "canonical_backing_edges": 53,
+          "verification_status": "VERIFIED_BY_CANONICAL_DATA",
+          "advisory_only": true,
+          "readonly": true,
+          "can_decide": false,
+          "can_emit_act": false,
+          "decision_authority": "KX108_ONLY"
+        }
+      ],
+      "brody_contract_schema_valid": true,
+      "brody_tree34_relations_count": 12,
+      "p1_live_verification": {
+        "p1_adapters_mounted": true,
+        "cap_orch_01_ok": true,
+        "cap_ctx_01_ok": true,
+        "cap_ctx_01_states_accepted": 2,
+        "cap_ctx_01_arbres34_preserved": true,
+        "cap_comp_01_ok": true,
+        "cap_comp_01_consumed_with_arbres34": true,
+        "governance_invariants_preserved": true
+      },
+      "honest_reasoning_attestation": {
+        "brody_used_in_reasoning": 0,
+        "brody_reasoning_influence_claimed": false,
+        "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION",
+        "note_fr": "Les relations ancrées sur arbres_34.canon.json sont structurellement valides pour le contrat Brody et consommées en direct par les adaptateurs P1 (CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01). Aucune influence sur le raisonnement conversationnel Brody n'est revendiquée tant que MEGA11 ne l'atteste pas."
+      }
+    }
+  },
+  "http_verification": {
+    "arbres34_anchor_status": "OK",
+    "arbres34_anchor_trees": 34,
+    "stack_scope_version": "1.24",
+    "stack_scope_p1_items": 29,
+    "stack_scope_native_34_trees": 34
+  },
+  "cdp_bidirectional_verification": {
+    "status": "PASS",
+    "default_state": {
+      "rootTrees": 34,
+      "families": 8,
+      "organs": 5,
+      "cards": 29,
+      "spaceStackActive": true,
+      "countsText": "34 Arbres : 6 P1 / 28 lacunes\nAdaptateur P1 : 29\nRaisonnement Brody : 0\nNon intégrés : 14"
+    },
+    "journey_organ_to_tree_to_knowledge": {
+      "after_organ": {
+        "spaceStackActive": true,
+        "inspHeading": "⚙ CAP-CTX-01 · Assembleur de contexte B6",
+        "orgTrees": [
+          "T04",
+          "T05",
+          "T10",
+          "T11",
+          "T12",
+          "T14"
+        ]
+      },
+      "after_organ_tree": {
+        "spaceStackActive": true,
+        "inspHeading": "📁 12 · Arbre de la Technique",
+        "treeItems": 6,
+        "treeSubs": 15,
+        "pathText": "Stack Obsidia (34 Arbres)\n›\nOrgane : CAP-CTX-01\n›\n12 · Arbre de la Technique"
+      },
+      "after_organ_tree_item": {
+        "spaceStackActive": true,
+        "inspHeading": "Damped Oscillator <-> RLC Structural Isomorphism",
+        "hasNativeTreeBtn": true,
+        "organPills": [
+          "CAP-COMP-01",
+          "CAP-CTX-01",
+          "CAP-ORCH-01",
+          "UWG_V119_QUALIFIER"
+        ]
+      }
+    },
+    "journey_knowledge_to_tree_to_organ": {
+      "spaceStackActive": true,
+      "inspHeading": "⚙ CAP-COMP-01 · Synthétiseur comparatif P1",
+      "pathText": "Stack Obsidia (34 Arbres)\n›\nOrgane : CAP-COMP-01"
+    },
+    "journey_unconnected_gap_tree_T24": {
+      "spaceStackActive": true,
+      "hasGapCode": true,
+      "hasSubdomains": true,
+      "graphTitle": "Structure UWG de 24 · Arbre de la Mémoire (0 relié P1 · lacune d'intégration)",
+      "graphNodes": 3
+    },
+    "universe_intact": {
+      "active": true,
+      "macroNodes": 8,
+      "sideTrees": 0
+    }
+  },
+  "native_tauri_window_verification": {
+    "status": "PASS",
+    "window_title": "Universal World Graph — Knowledge Explorer V1.24 (Ancrage Natif 34 Arbres · Stack Obsidia)",
+    "universe_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.24/native_v124_universe.png",
+      "screenshot_bytes": 207301,
+      "dark_theme_pixel_ratio": 0.8622,
+      "bright_white_pixel_ratio": 0.0545,
+      "green_p1_accent_ratio": 0.01,
+      "styled_dark_ui_confirmed": true
+    },
+    "stack_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.24/native_v124_stack_34trees.png",
+      "screenshot_bytes": 224688,
+      "dark_theme_pixel_ratio": 0.8667,
+      "bright_white_pixel_ratio": 0.0522,
+      "green_p1_accent_ratio": 0.0171,
+      "styled_dark_ui_confirmed": true
+    }
+  }
+}

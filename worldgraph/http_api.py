@@ -222,6 +222,13 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                             tax_filter=query.get("tax_id",[""])[0],
                             question=query.get("q",[""])[0],
                         )
+                elif parsed.path=="/v1/obsidia/v124/arbres34-anchor":
+                    from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
+                    with engine.store._lock:
+                        result=build_arbres34_native_anchor_v124(
+                            engine.store.db,
+                            force_refresh=query.get("refresh",["0"])[0].lower() in {"1","true","yes"},
+                        )
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

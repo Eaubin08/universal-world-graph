@@ -202,7 +202,7 @@ def _test_native_stale_server_recovery(shot_dir: Path) -> dict[str, Any]:
 
     class StaleHandler(BaseHTTPRequestHandler):
         def do_GET(self):
-            if self.path.startswith("/v1/obsidia/v122/stack-scope"):
+            if self.path.startswith("/v1/obsidia/v122/stack-scope") or self.path.startswith("/v1/obsidia/v124/arbres34-anchor"):
                 body = json.dumps({"status": "FORBIDDEN", "error": "READ_ONLY_CONSUMER_MODE"}).encode()
                 self.send_response(403)
                 self.send_header("Content-Type", "application/json")

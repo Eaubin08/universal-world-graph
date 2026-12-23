@@ -1751,6 +1751,22 @@ def build_obsidia_stack_scope_v122_2(
     integ = (integration_filter or "ALL").strip()
     tf = (tax_filter or "").strip()
 
+    from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
+
+    anchor_v124 = build_arbres34_native_anchor_v124(conn)
+    tree_meta_by_tid = {t["tax_id"]: t for t in anchor_v124.get("trees", [])}
+
+    # Enrich each Stack item with canonical arbres_34 root tree & family metadata (zero invention)
+    for it in items:
+        root_tid = str(it.get("tax_id") or "").split(".")[0]
+        tmeta = tree_meta_by_tid.get(root_tid)
+        if tmeta:
+            it["root_tree_tax_id"] = tmeta["tax_id"]
+            it["canon_id"] = tmeta["canon_id"]
+            it["root_tree_name_fr"] = tmeta["name_fr"]
+            it["family_id"] = tmeta["family_id"]
+            it["family_label_fr"] = tmeta["family_label_fr"]
+
     filtered_items = []
     for it in items:
         if org != "ALL" and org not in it.get("organs", []):
@@ -1770,11 +1786,17 @@ def build_obsidia_stack_scope_v122_2(
         "used_in_reasoning": sum(1 for it in items if it["integration_level"] == "USED_IN_REASONING"),
         "not_integrated": sum(1 for it in items if it["integration_level"] == "NOT_INTEGRATED"),
         "filtered_count": len(filtered_items),
+        "native_34_trees_total": anchor_v124["alignment_summary"]["native_trees_total"],
+        "native_34_trees_connected_p1": anchor_v124["alignment_summary"]["stack_exact_root_and_connected"],
+        "native_34_trees_with_integration_gap": (
+            anchor_v124["alignment_summary"]["stack_partial_uwg_populated_unconnected"]
+            + anchor_v124["alignment_summary"]["stack_missing_and_sparse_patrimony"]
+        ),
     }
 
     return {
         "status": "OK",
-        "version": "1.22.2",
+        "version": "1.24",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
@@ -1782,12 +1804,27 @@ def build_obsidia_stack_scope_v122_2(
             "write_release": "HOLD",
             "kx108_authority": "UNCHANGED",
             "brody_used_in_reasoning": 0,
+            "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION",
             "non_integrated_never_marked_acquired": True,
+            "tree34_non_decision": True,
         },
         "filters_applied": {"organ": org, "integration_level": integ, "tax_id": tf, "question": question or ""},
         "counts": counts_all,
         "organs": base["organs"],
         "stack_tree": stack_tree,
+        "native_34_anchor": {
+            "canonical_source": anchor_v124["canonical_source"],
+            "alignment_summary": anchor_v124["alignment_summary"],
+            "families": anchor_v124["families"],
+            "trees": anchor_v124["trees"],
+            "bidirectional_index": anchor_v124["bidirectional_index"],
+            "contracts_consumability": {
+                "brody_contract_schema_valid": anchor_v124["contracts_consumability"]["brody_contract_schema_valid"],
+                "brody_tree34_relations_count": anchor_v124["contracts_consumability"]["brody_tree34_relations_count"],
+                "p1_live_verification": anchor_v124["contracts_consumability"]["p1_live_verification"],
+                "honest_reasoning_attestation": anchor_v124["contracts_consumability"]["honest_reasoning_attestation"],
+            },
+        },
         "items": filtered_items,
         "relations": filtered_rels,
         "active_chain": active_chain,
