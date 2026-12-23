@@ -1,7 +1,7 @@
 [package]
 name = "uwg-knowledge-explorer"
-version = "1.22.0"
-description = "Universal World Graph V1.22 Knowledge Explorer (Strict Read-Only Consumer over UWG V1.20/V1.21)"
+version = "1.22.1"
+description = "Universal World Graph V1.22.1 Knowledge Explorer (V1.12/V1.13 Visual Restoration over Tree34 V1.20/V1.21)"
 authors = ["Universal World Graph"]
 edition = "2021"
 
@@ -21,7 +21,7 @@ reqwest = { version = "0.12", default-features = false, features = ["json", "rus
 urlencoding = "2"
 
 [profile.release]
-opt-level = 3
-lto = "thin"
-codegen-units = 1
+opt-level = 2
+lto = false
+codegen-units = 16
 strip = true

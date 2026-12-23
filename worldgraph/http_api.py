@@ -45,10 +45,14 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 if parsed.path in {"/","/ui"}:
                     from .readonly_ui_v111 import render_readonly_explorer_html
                     self._html(200,render_readonly_explorer_html()); return
-                if parsed.path in {"/v122","/v122/","/v122/styles.css","/v122/app.js","/v122/cytoscape.min.js"}:
+                if parsed.path=="/v122":
+                    self.send_response(302)
+                    self.send_header("Location","/v122/"+("?"+parsed.query if parsed.query else ""))
+                    self.end_headers(); return
+                if parsed.path in {"/v122/","/v122/styles.css","/v122/app.js","/v122/cytoscape.min.js"}:
                     from pathlib import Path as _P
                     ui_dir=_P(__file__).resolve().parents[1]/"apps"/"uwg-explorer-rust"/"ui"
-                    if parsed.path in {"/v122","/v122/"}:
+                    if parsed.path=="/v122/":
                         self._html(200,(ui_dir/"index.html").read_text(encoding="utf-8")); return
                     elif parsed.path=="/v122/styles.css":
                         self._static_bytes(200,(ui_dir/"styles.css").read_bytes(),"text/css; charset=utf-8"); return
@@ -56,6 +60,15 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         self._static_bytes(200,(ui_dir/"app.js").read_bytes(),"application/javascript; charset=utf-8"); return
                     elif parsed.path=="/v122/cytoscape.min.js":
                         self._static_bytes(200,(ui_dir/"cytoscape.min.js").read_bytes(),"application/javascript; charset=utf-8"); return
+                if parsed.path in {"/v122-rollback","/v122-rollback/","/v122-rollback/styles.css","/v122-rollback/app.js"}:
+                    from pathlib import Path as _P
+                    rb_dir=_P(__file__).resolve().parents[1]/"apps"/"uwg-explorer-rust"/"ui_v122_rollback"
+                    if parsed.path in {"/v122-rollback","/v122-rollback/"}:
+                        self._html(200,(rb_dir/"index.html").read_text(encoding="utf-8")); return
+                    elif parsed.path=="/v122-rollback/styles.css":
+                        self._static_bytes(200,(rb_dir/"styles.css").read_bytes(),"text/css; charset=utf-8"); return
+                    elif parsed.path=="/v122-rollback/app.js":
+                        self._static_bytes(200,(rb_dir/"app.js").read_bytes(),"application/javascript; charset=utf-8"); return
                 if parsed.path=="/static/cytoscape.min.js":
                     from pathlib import Path as _P
                     js_file=_P(__file__).resolve().parent/"static"/"cytoscape.min.js"

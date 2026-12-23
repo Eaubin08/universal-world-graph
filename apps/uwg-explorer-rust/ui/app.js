@@ -1,61 +1,101 @@
-/* UWG Knowledge Explorer V1.22 — Native Tauri/Rust + HTTP Dual-Transport Client
- * - Zero parallel backend logic: consumes UWG V1.19–V1.21 read-only endpoints directly.
- * - Real browser/app history (Alt+Left, Alt+Right, Alt+Up, mouse side buttons, pushState/popstate)
- *   restoring space, folder, selection, view mode (Liste/Cartes/Graphe), filters, page, zoom & pan.
- * - Non-blocking async loading with request cancellation (seq guard + AbortController) & local cache.
+/* UWG Knowledge Explorer V1.22.1 — Authentic V1.12/V1.13 Visual Restoration + Tree34 Explorer
+ * Zero onerror hacks, direct relative asset loading, synchronized Tree34 folders <-> Visual Constellation/Mind-Map SVG <-> Inspector.
  */
 (function () {
   "use strict";
 
   const HAS_TAURI = Boolean(window.__TAURI__ && window.__TAURI__.core && typeof window.__TAURI__.core.invoke === "function");
+  const PREFS_KEY = "uwg_explorer_v122_prefs";
+  const CACHE_TTL_MS = 120000;
+  const memCache = new Map();
 
   const CAT_COLORS = {
-    I: "#38bdf8", II: "#818cf8", III: "#34d399", IV: "#f59e0b",
-    V: "#ec4899", VI: "#a78bfa", VII: "#22d3ee", VIII: "#10b981"
+    I: "#38bdf8",
+    II: "#818cf8",
+    III: "#34d399",
+    IV: "#fbbf24",
+    V: "#f472b6",
+    VI: "#a78bfa",
+    VII: "#22d3ee",
+    VIII: "#fb923c",
+    CAT_1: "#38bdf8",
+    CAT_2: "#818cf8",
+    CAT_3: "#34d399",
+    CAT_4: "#fbbf24",
+    CAT_5: "#f472b6",
+    CAT_6: "#a78bfa",
+    CAT_7: "#22d3ee",
+    CAT_8: "#fb923c"
   };
 
+  function getRootCategories() {
+    if (!rootData) return [];
+    const seen = new Map();
+    for (const r of (rootData.roots || [])) {
+      const cid = String(r.category_id || "I");
+      if (!seen.has(cid)) {
+        seen.set(cid, {
+          id: cid,
+          label_fr: cid + " · " + (r.category_name || "Arbres"),
+          name_only: r.category_name || "Arbres",
+          trees: []
+        });
+      }
+      seen.get(cid).trees.push(r);
+    }
+    return Array.from(seen.values());
+  }
+
   const NATURE_META = {
-    COMPLETE_NOTION: { icon: "📘", color: "#60a5fa", tag: "t-know", label: "Notion" },
-    LAW_OR_EQUATION: { icon: "📐", color: "#34d399", tag: "t-law", label: "Loi / Équation" },
-    PROPOSITION: { icon: "💬", color: "#38bdf8", tag: "t-know", label: "Proposition" },
-    METHOD_OR_OPERATOR: { icon: "⚙", color: "#818cf8", tag: "t-know", label: "Méthode" },
-    PROOF_OR_EVIDENCE: { icon: "✓", color: "#fbbf24", tag: "t-proof", label: "Preuve" },
-    MEMORY_OR_SOURCE: { icon: "📚", color: "#a78bfa", tag: "t-mem", label: "Mémoire / Source" },
-    LINGUISTIC_FRAGMENT: { icon: "✂", color: "#64748b", tag: "t-trace", label: "Fragment" },
-    EXECUTION_TRACE: { icon: "⋯", color: "#475569", tag: "t-trace", label: "Trace" },
-    TAXONOMY_META: { icon: "🗂", color: "#64748b", tag: "t-trace", label: "Méta" }
+    COMPLETE_NOTION: { icon: "📘", tag: "t-know", color: "#38bdf8", label: "Notion" },
+    PROPOSITION: { icon: "💬", tag: "t-know", color: "#60a5fa", label: "Proposition" },
+    LAW_OR_EQUATION: { icon: "📐", tag: "t-law", color: "#34d399", label: "Loi / Équation" },
+    METHOD_OR_OPERATOR: { icon: "⚙", tag: "t-know", color: "#818cf8", label: "Méthode" },
+    PROOF_OR_EVIDENCE: { icon: "✓", tag: "t-proof", color: "#fbbf24", label: "Preuve" },
+    MEMORY_OR_LANDMARK: { icon: "◷", tag: "t-mem", color: "#a78bfa", label: "Mémoire" },
+    LINGUISTIC_FRAGMENT: { icon: "¶", tag: "t-trace", color: "#94a3b8", label: "Fragment" },
+    TECHNICAL_TRACE: { icon: "▣", tag: "t-trace", color: "#64748b", label: "Trace technique" }
   };
 
   const TIER_META = {
     ESTABLISHED_CANONICAL: { label: "Établi", cls: "t-est" },
     CONFIRMED_MULTI_EVIDENCE: { label: "Corroboré", cls: "t-conf" },
     CANDIDATE_SINGLE_SIGNAL: { label: "Candidat", cls: "t-cand" },
-    UNCLASSIFIED_UNCERTAIN: { label: "Non classé", cls: "t-gap" }
+    UNCLASSIFIED_HONEST: { label: "Inconnu", cls: "t-gap" }
   };
-
-  // In-memory client cache (in Tauri mode, Rust also holds a bounded TTL LRU cache)
-  const memCache = new Map();
-  let activeAbort = null;
-  let loadSeq = 0;
 
   let rootData = null;
   let taxById = {};
   let kidsByParent = {};
-  let expandedSide = new Set();
+  let expandedSide = new Set(["T11", "T11.1"]);
   let prefs = { favorites: [], recents: [] };
   let currentFolderData = null;
   let currentPreviewObj = null;
-  let cy = null;
+  let loadSeq = 0;
   let isPopping = false;
-  let vpTimer = null;
+
+  // V1.12 / V1.13 Live SVG Mind-Map interactive state
+  let mapState = {
+    nodes: [],
+    edges: [],
+    centerId: null,
+    positions: {},
+    pan: { x: 0, y: 0 },
+    zoom: 1,
+    showLabels: true,
+    draggingNode: null,
+    panning: false,
+    panStart: { x: 0, y: 0 }
+  };
 
   let state = {
-    space: "universe",      // "universe" | "stack"
-    mode: "list",           // "list" | "cards" | "graph"
-    tax_id: null,           // open folder (null = 34 roots)
-    selected_id: null,      // selected object or folder in right contextual preview
-    selected_kind: null,    // "taxonomy" | "object" | null
-    opened_obj_id: null,    // if double-clicked into an object's neighborhood
+    space: "universe",
+    mode: "visual",          // Default = rich V1.12/V1.13 visual view! ("visual" | "cards" | "list")
+    macro_group: "families", // "families" (8 categories) | "trees" (34 trees)
+    tax_id: null,
+    opened_obj_id: null,
+    selected_id: null,
+    selected_kind: null,
     search_q: "",
     nature: "ALL",
     tier: "ALL",
@@ -63,155 +103,211 @@
     tech: false,
     cross_only: false,
     page: 1,
-    stack_q: "",
-    zoom: null,
-    pan: null
+    stack_q: ""
   };
 
   function esc(s) {
     return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmtNum(n) {
+    return typeof n === "number" ? n.toLocaleString("fr-FR") : "—";
+  }
+
+  function shortLabel(text, maxLen) {
+    const s = String(text || "");
+    const lim = maxLen || 26;
+    return s.length > lim ? s.slice(0, lim - 1) + "…" : s;
   }
 
   function cleanTreeName(name) {
-    return String(name || "").replace(/^Arbre (de l’|de la |du |des |d’)?/i, "").trim();
+    return String(name || "").replace(/^Arbre (du |de la |de l'|des |d')/i, "").trim() || String(name || "");
   }
 
   function setLoading(on) {
-    document.getElementById("loadingBar").classList.toggle("active", Boolean(on));
+    const el = document.getElementById("loadingBar");
+    if (el) el.classList.toggle("active", Boolean(on));
   }
 
-  /* ── Dual Transport Layer (Tauri Rust invoke OR Read-Only Loopback HTTP) ── */
+  /* ── Dual Transport: Tauri Native Rust IPC OR Read-Only Loopback HTTP ── */
   async function invokeTauri(cmd, args) {
-    return await window.__TAURI__.core.invoke(cmd, args || {});
+    return window.__TAURI__.core.invoke(cmd, args || {});
   }
 
-  async function fetchJson(url, bypassCache) {
-    if (!bypassCache && memCache.has(url)) {
-      return memCache.get(url);
+  async function cachedFetch(key, fetcher, bypassCache) {
+    if (!bypassCache && memCache.has(key)) {
+      const hit = memCache.get(key);
+      if (Date.now() - hit.ts < CACHE_TTL_MS) return hit.data;
     }
-    if (activeAbort) {
-      try { activeAbort.abort(); } catch (_) {}
-    }
-    activeAbort = new AbortController();
-    const res = await fetch(url, { signal: activeAbort.signal });
-    if (!res.ok) throw new Error("HTTP " + res.status + " sur " + url);
-    const data = await res.json();
+    const data = await fetcher();
+    memCache.set(key, { ts: Date.now(), data });
     if (memCache.size > 160) memCache.delete(memCache.keys().next().value);
-    memCache.set(url, data);
     return data;
   }
 
-  async function apiTree34(opts, bypassCache) {
-    const o = opts || {};
-    if (HAS_TAURI) {
-      return await invokeTauri("uwg_tree34", {
-        taxId: o.tax_id || null,
-        page: o.page || 1,
-        limit: o.limit || 24,
-        nature: o.nature || "ALL",
-        tier: o.tier || "ALL",
-        includeTechnical: Boolean(o.tech),
-        q: o.q || null,
-        bypassCache: Boolean(bypassCache)
-      });
-    }
-    const p = new URLSearchParams();
-    if (o.tax_id) p.set("tax_id", o.tax_id);
-    if (o.page) p.set("page", String(o.page));
-    if (o.limit) p.set("limit", String(o.limit));
-    if (o.nature && o.nature !== "ALL") p.set("nature", o.nature);
-    if (o.tier && o.tier !== "ALL") p.set("tier", o.tier);
-    if (o.tech) p.set("include_technical", "1");
-    if (o.q) p.set("q", o.q);
-    const qs = p.toString();
-    return await fetchJson("/v1/obsidia/v120/tree34" + (qs ? "?" + qs : ""), bypassCache);
+  async function apiTree34(opts, bypass) {
+    const p = opts || {};
+    const key = "tree34:" + JSON.stringify(p);
+    return cachedFetch(key, async () => {
+      if (HAS_TAURI) {
+        return invokeTauri("uwg_tree34", {
+          taxId: p.tax_id || null,
+          page: p.page || 1,
+          limit: p.limit || 24,
+          nature: p.nature || "ALL",
+          tier: p.tier || "ALL",
+          includeTechnical: Boolean(p.tech),
+          bypassCache: Boolean(bypass)
+        });
+      }
+      const qs = new URLSearchParams();
+      if (p.tax_id) qs.set("tax_id", p.tax_id);
+      qs.set("page", String(p.page || 1));
+      qs.set("limit", String(p.limit || 24));
+      if (p.nature && p.nature !== "ALL") qs.set("nature", p.nature);
+      if (p.tier && p.tier !== "ALL") qs.set("tier", p.tier);
+      if (p.tech) qs.set("include_technical", "1");
+      const r = await fetch("/v1/obsidia/v120/tree34?" + qs.toString());
+      return r.json();
+    }, bypass);
   }
 
-  async function apiObject(nodeId, bypassCache) {
-    if (HAS_TAURI) {
-      return await invokeTauri("uwg_object", { nodeId: nodeId, bypassCache: Boolean(bypassCache) });
-    }
-    return await fetchJson("/v1/obsidia/v120/object?node_id=" + encodeURIComponent(nodeId), bypassCache);
+  async function apiObject(nodeId, bypass) {
+    return cachedFetch("obj:" + nodeId, async () => {
+      if (HAS_TAURI) {
+        return invokeTauri("uwg_object", { nodeId: nodeId, bypassCache: Boolean(bypass) });
+      }
+      const r = await fetch("/v1/obsidia/v120/object?node_id=" + encodeURIComponent(nodeId));
+      return r.json();
+    }, bypass);
   }
 
   async function apiSearchObjects(q, page, nature, tech) {
-    if (HAS_TAURI) {
-      return await invokeTauri("uwg_search_objects", {
-        q: q, page: page || 1, pageSize: 24, nature: nature || "ALL", includeTechnical: Boolean(tech)
+    const key = "search:" + q + ":" + page + ":" + nature + ":" + tech;
+    return cachedFetch(key, async () => {
+      if (HAS_TAURI) {
+        return invokeTauri("uwg_search_objects", {
+          query: q,
+          page: page || 1,
+          pageSize: 24,
+          nature: nature || "ALL",
+          includeTechnical: Boolean(tech)
+        });
+      }
+      const qs = new URLSearchParams({
+        q: q,
+        page: String(page || 1),
+        page_size: "24",
+        nature: nature || "ALL",
+        include_technical: tech ? "1" : "0"
       });
-    }
-    const p = new URLSearchParams({ q: q, page: String(page || 1), page_size: "24", nature: nature || "ALL", include_technical: tech ? "1" : "0" });
-    return await fetchJson("/v1/obsidia/v120/search-objects?" + p.toString(), false);
+      const r = await fetch("/v1/obsidia/v120/search-objects?" + qs.toString());
+      return r.json();
+    }, false);
   }
 
   async function apiStackBundle(question) {
-    if (HAS_TAURI) {
-      return await invokeTauri("uwg_stack_bundle", { question: question });
-    }
-    const enc = encodeURIComponent(question);
-    const v119 = await fetchJson("/v1/semantic/v119/search?q=" + enc + "&limit_qualified=6&limit_rejected=8", false);
-    const context_packet = await fetchJson("/v1/obsidia/v120/context-packet?q=" + enc, false);
-    const influence = await fetchJson("/v1/obsidia/v120/verify-influence?q=" + enc, false);
-    return { v119, context_packet, influence };
+    return cachedFetch("stack:" + question, async () => {
+      if (HAS_TAURI) {
+        return invokeTauri("uwg_stack_bundle", { question: question });
+      }
+      const enc = encodeURIComponent(question);
+      const [v119, ctx, infl] = await Promise.all([
+        fetch("/v1/semantic/v119/search?q=" + enc).then(r => r.json()),
+        fetch("/v1/obsidia/v120/context-packet?q=" + enc).then(r => r.json()),
+        fetch("/v1/obsidia/v120/verify-influence?q=" + enc).then(r => r.json())
+      ]);
+      return { v119: v119, context_packet: ctx, influence: infl };
+    }, false);
   }
 
+  /* ── Local UI-Only Preferences (Favorites & Recents) ── */
   async function loadPrefs() {
     if (HAS_TAURI) {
-      prefs = await invokeTauri("prefs_get");
+      try { prefs = await invokeTauri("prefs_get"); } catch (_) {}
     } else {
       try {
-        prefs = JSON.parse(localStorage.getItem("uwg_v122_prefs") || '{"favorites":[],"recents":[]}');
-      } catch (_) {
-        prefs = { favorites: [], recents: [] };
-      }
+        const raw = localStorage.getItem(PREFS_KEY);
+        if (raw) prefs = JSON.parse(raw);
+      } catch (_) {}
     }
+    if (!prefs || !Array.isArray(prefs.favorites)) prefs = { favorites: [], recents: [] };
     renderFavoritesAndRecents();
   }
 
-  async function toggleFavorite(bm) {
-    if (HAS_TAURI) {
-      prefs = await invokeTauri("prefs_toggle_favorite", { item: bm });
-    } else {
-      const idx = prefs.favorites.findIndex(x => x.kind === bm.kind && x.id === bm.id);
-      if (idx >= 0) prefs.favorites.splice(idx, 1);
-      else { prefs.favorites.unshift(bm); prefs.favorites = prefs.favorites.slice(0, 32); }
-      try { localStorage.setItem("uwg_v122_prefs", JSON.stringify(prefs)); } catch (_) {}
-    }
-    renderFavoritesAndRecents();
-  }
-
-  async function recordRecent(bm) {
-    if (HAS_TAURI) {
-      prefs = await invokeTauri("prefs_record_recent", { item: bm });
-    } else {
-      prefs.recents = prefs.recents.filter(x => !(x.kind === bm.kind && x.id === bm.id));
-      prefs.recents.unshift(bm);
-      prefs.recents = prefs.recents.slice(0, 16);
-      try { localStorage.setItem("uwg_v122_prefs", JSON.stringify(prefs)); } catch (_) {}
-    }
-    renderFavoritesAndRecents();
+  function saveBrowserPrefs() {
+    try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (_) {}
   }
 
   function isFavorite(kind, id) {
-    return (prefs.favorites || []).some(x => x.kind === kind && x.id === id);
+    return (prefs.favorites || []).some(f => f.kind === kind && f.id === id);
   }
 
-  /* ── Real History Management (restores path, selection, mode, filters, zoom & pan) ── */
-  function snapshot() {
-    const s = Object.assign({}, state);
-    if (cy && state.space === "universe" && state.mode === "graph") {
-      s.zoom = cy.zoom();
-      s.pan = Object.assign({}, cy.pan());
+  async function toggleFavorite(entry) {
+    if (HAS_TAURI) {
+      prefs = await invokeTauri("prefs_toggle_favorite", { entry: entry });
+    } else {
+      const idx = prefs.favorites.findIndex(f => f.kind === entry.kind && f.id === entry.id);
+      if (idx >= 0) prefs.favorites.splice(idx, 1);
+      else prefs.favorites.unshift(entry);
+      saveBrowserPrefs();
     }
-    return s;
+    renderFavoritesAndRecents();
   }
 
+  async function recordRecent(entry) {
+    if (HAS_TAURI) {
+      try { prefs = await invokeTauri("prefs_record_recent", { entry: entry }); } catch (_) {}
+    } else {
+      prefs.recents = (prefs.recents || []).filter(r => !(r.kind === entry.kind && r.id === entry.id));
+      prefs.recents.unshift(entry);
+      prefs.recents = prefs.recents.slice(0, 14);
+      saveBrowserPrefs();
+    }
+    renderFavoritesAndRecents();
+  }
+
+  function renderFavoritesAndRecents() {
+    const favs = prefs.favorites || [];
+    const recs = prefs.recents || [];
+    document.getElementById("favCount").textContent = String(favs.length);
+    document.getElementById("recCount").textContent = String(recs.length);
+
+    const favEl = document.getElementById("favoritesList");
+    favEl.innerHTML = favs.length
+      ? favs.map(f => '<div class="tree-row" data-jump-kind="' + esc(f.kind) + '" data-jump-id="' + esc(f.id) + '" data-jump-tax="' + esc(f.tax_id || "") + '"><span>★</span><span class="tree-label">' + esc(f.label) + '</span></div>').join("")
+      : '<div class="side-empty">Épinglez une fiche depuis l\'aperçu.</div>';
+
+    const recEl = document.getElementById("recentsList");
+    recEl.innerHTML = recs.length
+      ? recs.map(r => '<div class="tree-row" data-jump-kind="' + esc(r.kind) + '" data-jump-id="' + esc(r.id) + '" data-jump-tax="' + esc(r.tax_id || "") + '"><span>◷</span><span class="tree-label">' + esc(r.label) + '</span></div>').join("")
+      : '<div class="side-empty">Aucune navigation récente.</div>';
+
+    document.querySelectorAll("#favoritesList [data-jump-id], #recentsList [data-jump-id]").forEach(el => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-jump-kind");
+        const id = el.getAttribute("data-jump-id");
+        const tid = el.getAttribute("data-jump-tax") || null;
+        if (k === "taxonomy") {
+          expandAncestors(id);
+          go({ space: "universe", tax_id: id, opened_obj_id: null, selected_id: id, selected_kind: "taxonomy", search_q: "", page: 1 });
+        } else {
+          if (tid) expandAncestors(tid);
+          go({ space: "universe", tax_id: tid, opened_obj_id: id, selected_id: id, selected_kind: "object", search_q: "", page: 1 });
+        }
+      });
+    });
+  }
+
+  /* ── Real Browser History + State Sync ── */
   function stateUrl(s) {
-    const base = window.location.pathname.startsWith("/v122") ? "/v122" : "/";
     const p = new URLSearchParams();
-    p.set("space", s.space);
-    p.set("mode", s.mode);
+    if (s.space !== "universe") p.set("space", s.space);
+    if (s.mode !== "visual") p.set("mode", s.mode);
     if (s.tax_id) p.set("tax", s.tax_id);
     if (s.opened_obj_id) p.set("open", s.opened_obj_id);
     if (s.selected_id) p.set("sel", s.selected_id);
@@ -222,116 +318,107 @@
     if (s.cross_only) p.set("cross", "1");
     if (s.page > 1) p.set("page", String(s.page));
     if (s.stack_q) p.set("sq", s.stack_q);
-    return base + "?" + p.toString();
+    const str = p.toString();
+    return str ? ("?" + str) : window.location.pathname;
+  }
+
+  function snapshot() {
+    return Object.assign({}, state);
   }
 
   function commitHistory(patch, replace) {
-    if (!replace) {
-      try { window.history.replaceState(snapshot(), "", stateUrl(state)); } catch (_) {}
+    state = Object.assign({}, state, patch || {});
+    if (!isPopping) {
+      try {
+        if (replace) window.history.replaceState(snapshot(), "", stateUrl(state));
+        else window.history.pushState(snapshot(), "", stateUrl(state));
+      } catch (_) {}
     }
-    state = Object.assign({}, state, patch);
-    if (!("zoom" in patch)) { state.zoom = null; state.pan = null; }
-    try {
-      if (replace) window.history.replaceState(snapshot(), "", stateUrl(state));
-      else window.history.pushState(snapshot(), "", stateUrl(state));
-    } catch (_) {}
   }
 
   async function go(patch, opts) {
     const o = opts || {};
-    isPopping = false;
     commitHistory(patch, Boolean(o.replace));
-    await renderApp(null, null, Boolean(o.bypassCache));
+    await renderApp(Boolean(o.bypassCache));
   }
 
-  /* ── Sidebar Rendering (Favorites, Recents, 8 Categories, 34 Trees, 98 Subdomains) ── */
-  function renderFavoritesAndRecents() {
-    const favEl = document.getElementById("favoritesList");
-    const recEl = document.getElementById("recentsList");
-    document.getElementById("favCount").textContent = String((prefs.favorites || []).length);
-    document.getElementById("recCount").textContent = String((prefs.recents || []).length);
-
-    favEl.innerHTML = (prefs.favorites || []).length
-      ? prefs.favorites.map(b =>
-          '<div class="tree-item" data-bm-kind="' + esc(b.kind) + '" data-bm-id="' + esc(b.id) + '">' +
-          '<span class="tree-name-wrap"><span>★</span><span class="tree-name">' + esc(b.label) + '</span></span></div>'
-        ).join("")
-      : '<div class="empty-mini">Cliquez sur ★ dans l\'aperçu pour épingler.</div>';
-
-    recEl.innerHTML = (prefs.recents || []).length
-      ? prefs.recents.map(b =>
-          '<div class="tree-item" data-bm-kind="' + esc(b.kind) + '" data-bm-id="' + esc(b.id) + '">' +
-          '<span class="tree-name-wrap"><span>' + (b.kind === "taxonomy" ? "📁" : "📄") + '</span><span class="tree-name">' + esc(b.label) + '</span></span></div>'
-        ).join("")
-      : '<div class="empty-mini">Aucun parcours récent.</div>';
-
-    [favEl, recEl].forEach(box => {
-      box.querySelectorAll("[data-bm-id]").forEach(el => {
-        el.addEventListener("click", () => {
-          const k = el.getAttribute("data-bm-kind");
-          const id = el.getAttribute("data-bm-id");
-          if (k === "taxonomy") {
-            expandedSide.add(id);
-            go({ space: "universe", tax_id: id, opened_obj_id: null, selected_id: id, selected_kind: "taxonomy", search_q: "", page: 1 });
-          } else {
-            go({ space: "universe", opened_obj_id: id, selected_id: id, selected_kind: "object", search_q: "" });
-          }
-        });
-      });
-    });
+  /* ── Left Sidebar: Synchronized 34 Trees & 98 Sub-Domains ── */
+  function expandAncestors(taxId) {
+    let cur = taxById[taxId];
+    while (cur) {
+      expandedSide.add(cur.tax_id);
+      cur = cur.parent_id ? taxById[cur.parent_id] : null;
+    }
   }
 
-  function renderTreeSidebar(filterTxt) {
+  function syncSidebarToTax(taxId) {
+    if (!taxId || !taxById[taxId]) return;
+    expandAncestors(taxId);
+    renderTreeSidebar(document.getElementById("sidebarFilter").value || "");
+    const row = document.querySelector('#treeNav [data-side-tax="' + taxId + '"]');
+    if (row && typeof row.scrollIntoView === "function") {
+      try { row.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (_) {}
+    }
+  }
+
+  function renderTreeSidebar(filterText) {
     if (!rootData) return;
-    const f = (filterTxt || "").trim().toLowerCase();
-    const cats = {};
-    for (const r of (rootData.roots || [])) {
-      const ck = (r.category_id || "I") + " · " + (r.category_name || "Arbres");
-      if (!cats[ck]) cats[ck] = [];
-      cats[ck].push(r);
+    const f = (filterText || "").trim().toLowerCase();
+    const container = document.getElementById("treeNav");
+    const activeTax = state.selected_kind === "taxonomy" ? state.selected_id : state.tax_id;
+    let html = "";
+
+    function matchesSubtree(node) {
+      if (!f) return true;
+      if ((node.name_fr || "").toLowerCase().includes(f) || (node.tax_id || "").toLowerCase().includes(f)) return true;
+      return (kidsByParent[node.tax_id] || []).some(matchesSubtree);
     }
 
-    function branchHtml(node) {
-      const kids = kidsByParent[node.tax_id] || [];
-      const readable = node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr;
-      const hitSelf = !f || (readable + " " + node.tax_id).toLowerCase().includes(f);
-      const kidsRendered = kids.map(branchHtml).filter(Boolean);
-      if (!hitSelf && kidsRendered.length === 0) return "";
-      const open = expandedSide.has(node.tax_id) || Boolean(f) || (state.tax_id && state.tax_id.startsWith(node.tax_id + "."));
-      const active = state.tax_id === node.tax_id && !state.opened_obj_id;
-      let h = '<div><div class="tree-item ' + (active ? "active" : "") + '" data-side-tax="' + esc(node.tax_id) + '">';
-      h += '<span class="tree-name-wrap">';
-      h += '<span class="tree-chev" data-chev="' + esc(node.tax_id) + '">' + (kids.length ? (open ? "▾" : "▸") : "·") + '</span>';
-      h += '<span class="tree-name" title="' + esc(node.tax_id + " — " + node.name_fr) + '">' + esc(readable) + '</span></span>';
-      h += '<span class="count-pill">' + (node.cumulative_objects || 0).toLocaleString("fr-FR") + '</span></div>';
-      if (kids.length) {
-        h += '<div class="tree-children ' + (open ? "open" : "") + '">' + kidsRendered.join("") + '</div>';
+    function renderNode(node, depth) {
+      if (!matchesSubtree(node)) return "";
+      const kids = (kidsByParent[node.tax_id] || []).filter(matchesSubtree);
+      const isExp = f ? true : expandedSide.has(node.tax_id);
+      const isAct = activeTax === node.tax_id || state.tax_id === node.tax_id;
+      const lbl = depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr;
+      const col = CAT_COLORS[node.category_id] || "#38bdf8";
+      let out = '<div class="tree-row ' + (isAct ? "active" : "") + '" data-side-tax="' + esc(node.tax_id) + '" title="' + esc(node.definition_fr || lbl) + '">';
+      out += '<span class="tree-caret" data-toggle-tax="' + esc(node.tax_id) + '">' + (kids.length ? (isExp ? "▾" : "▸") : "·") + '</span>';
+      if (depth === 0) out += '<span class="tree-color-dot" style="background:' + col + '"></span>';
+      out += '<span class="tree-label">' + esc(lbl) + '</span>';
+      out += '<span class="count-pill">' + (node.cumulative_objects || 0) + '</span>';
+      out += '</div>';
+      if (kids.length && isExp) {
+        out += '<div class="tree-children">' + kids.map(k => renderNode(k, depth + 1)).join("") + '</div>';
       }
-      h += '</div>';
-      return h;
+      return out;
     }
 
-    let out = "";
-    for (const [ck, roots] of Object.entries(cats)) {
-      const inner = roots.map(branchHtml).filter(Boolean).join("");
-      if (!inner) continue;
-      out += '<details class="cat-group" open><summary><span>' + esc(ck) + '</span><span class="count-pill">' + roots.length + '</span></summary><div class="cat-body">' + inner + '</div></details>';
+    const cats = getRootCategories();
+    for (const cat of cats) {
+      const trees = cat.trees.filter(matchesSubtree);
+      if (!trees.length) continue;
+      const col = CAT_COLORS[cat.id] || "#38bdf8";
+      html += '<div class="cat-group">';
+      html += '<div class="cat-head"><span style="color:' + col + '">' + esc(cat.label_fr) + '</span><span class="count-pill">' + trees.length + '</span></div>';
+      html += trees.map(t => renderNode(t, 0)).join("");
+      html += '</div>';
     }
-    const nav = document.getElementById("treeNav");
-    nav.innerHTML = out || '<div class="empty-mini">Aucun domaine trouvé.</div>';
+    container.innerHTML = html || '<div class="side-empty">Aucun arbre ne correspond au filtre.</div>';
 
-    nav.querySelectorAll("[data-chev]").forEach(el => {
+    container.querySelectorAll("[data-toggle-tax]").forEach(el => {
       el.addEventListener("click", ev => {
         ev.stopPropagation();
-        const tid = el.getAttribute("data-chev");
-        if (expandedSide.has(tid)) expandedSide.delete(tid); else expandedSide.add(tid);
+        const tid = el.getAttribute("data-toggle-tax");
+        if (expandedSide.has(tid)) expandedSide.delete(tid);
+        else expandedSide.add(tid);
         renderTreeSidebar(document.getElementById("sidebarFilter").value);
       });
     });
-    nav.querySelectorAll("[data-side-tax]").forEach(el => {
+
+    container.querySelectorAll("[data-side-tax]").forEach(el => {
       el.addEventListener("click", () => {
         const tid = el.getAttribute("data-side-tax");
-        expandedSide.add(tid);
+        expandAncestors(tid);
         const info = taxById[tid];
         if (info) recordRecent({ kind: "taxonomy", id: tid, label: info.depth === 0 ? cleanTreeName(info.name_fr) : info.name_fr, tax_id: tid });
         go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
@@ -339,59 +426,112 @@
     });
   }
 
-  /* ── Explorer Path Bar ── */
+  /* ── Clickable Address Path Bar ── */
   function renderPathBar(lineage, currentNode, openedObj) {
     const bar = document.getElementById("pathBar");
-    const segs = ['<span class="path-seg ' + (!currentNode && !openedObj && !state.search_q ? "current" : "") + '" data-path-root="1">Univers</span>'];
-    if (state.search_q) {
-      segs.push('<span class="path-sep">›</span><span class="path-seg current">Recherche : ' + esc(state.search_q) + '</span>');
-    } else if (currentNode) {
-      for (const a of (lineage || [])) {
-        segs.push('<span class="path-sep">›</span><span class="path-seg" data-path-tax="' + esc(a.tax_id) + '">' + esc(a.depth === 0 ? cleanTreeName(a.name_fr) : a.name_fr) + '</span>');
-      }
-      segs.push('<span class="path-sep">›</span><span class="path-seg ' + (!openedObj ? "current" : "") + '" data-path-tax="' + esc(currentNode.tax_id) + '">' + esc(currentNode.depth === 0 ? cleanTreeName(currentNode.name_fr) : currentNode.name_fr) + '</span>');
+    const segs = [{ label: "Univers (34 arbres)", action: () => go({ space: "universe", tax_id: null, opened_obj_id: null, selected_id: null, selected_kind: null, search_q: "", page: 1 }) }];
+    for (const a of (lineage || [])) {
+      segs.push({
+        label: a.depth === 0 ? cleanTreeName(a.name_fr) : a.name_fr,
+        action: () => go({ space: "universe", tax_id: a.tax_id, opened_obj_id: null, selected_id: a.tax_id, selected_kind: "taxonomy", search_q: "", page: 1 })
+      });
+    }
+    if (currentNode) {
+      segs.push({
+        label: currentNode.depth === 0 ? cleanTreeName(currentNode.name_fr) : currentNode.name_fr,
+        action: () => go({ space: "universe", tax_id: currentNode.tax_id, opened_obj_id: null, selected_id: currentNode.tax_id, selected_kind: "taxonomy", search_q: "", page: 1 })
+      });
     }
     if (openedObj) {
-      segs.push('<span class="path-sep">›</span><span class="path-seg current">' + esc(openedObj.display_title.slice(0, 48)) + '</span>');
+      segs.push({ label: shortLabel(openedObj.display_title, 36), action: null });
+    } else if (state.search_q) {
+      segs.push({ label: "Recherche : « " + state.search_q + " »", action: null });
     }
-    bar.innerHTML = segs.join("");
-    bar.querySelectorAll("[data-path-root]").forEach(el => {
-      el.addEventListener("click", () => go({ space: "universe", tax_id: null, opened_obj_id: null, selected_id: null, selected_kind: null, search_q: "", page: 1 }));
-    });
-    bar.querySelectorAll("[data-path-tax]").forEach(el => {
-      el.addEventListener("click", () => {
-        const tid = el.getAttribute("data-path-tax");
-        go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
-      });
-    });
 
-    // Enable/disable Parent button cleanly
-    const parentBtn = document.getElementById("btnParent");
-    parentBtn.disabled = !(state.opened_obj_id || state.tax_id || state.search_q);
+    bar.innerHTML = segs.map((s, idx) => {
+      const isLast = idx === segs.length - 1;
+      return (idx > 0 ? '<span class="crumb-sep">›</span>' : '') +
+        '<span class="crumb ' + (isLast ? "current" : "") + '" data-seg="' + idx + '">' + esc(s.label) + '</span>';
+    }).join("");
+
+    bar.querySelectorAll("[data-seg]").forEach(el => {
+      const s = segs[Number(el.getAttribute("data-seg"))];
+      if (s && s.action) el.addEventListener("click", s.action);
+    });
   }
 
-  /* ── Build Unified Explorer Items for List & Cards ── */
+  /* ── Sorting & Shared Explorer Cards/List Renderer ── */
   function sortItems(items) {
     const arr = items.slice();
-    const s = state.sort || "relevance";
-    if (s === "name") {
-      arr.sort((a, b) => (a.isFolder === b.isFolder ? a.title.localeCompare(b.title, "fr") : (a.isFolder ? -1 : 1)));
-    } else if (s === "connections") {
-      arr.sort((a, b) => (b.connections || 0) - (a.connections || 0));
-    } else if (s === "nature") {
-      arr.sort((a, b) => (a.natureLabel || "").localeCompare(b.natureLabel || "", "fr"));
-    }
+    if (state.sort === "alpha") arr.sort((a, b) => (a.title || "").localeCompare(b.title || "", "fr"));
+    else if (state.sort === "connections") arr.sort((a, b) => (b.connections || 0) - (a.connections || 0));
     return arr;
+  }
+
+  function bindCardAndRowEvents(container) {
+    container.querySelectorAll("[data-item-id]").forEach(el => {
+      el.addEventListener("click", async () => {
+        const k = el.getAttribute("data-item-kind");
+        const id = el.getAttribute("data-item-id");
+        state.selected_kind = k;
+        state.selected_id = id;
+        container.querySelectorAll(".selected").forEach(x => x.classList.remove("selected"));
+        el.classList.add("selected");
+        commitHistory({ selected_kind: k, selected_id: id }, true);
+        if (k === "taxonomy") {
+          syncSidebarToTax(id);
+          renderTaxonomyPreview(taxById[id]);
+        } else {
+          await loadAndRenderObjectPreview(id);
+        }
+      });
+      el.addEventListener("dblclick", () => {
+        const k = el.getAttribute("data-item-kind");
+        const id = el.getAttribute("data-item-id");
+        if (k === "taxonomy") {
+          expandAncestors(id);
+          const info = taxById[id];
+          if (info) recordRecent({ kind: "taxonomy", id: id, label: info.depth === 0 ? cleanTreeName(info.name_fr) : info.name_fr, tax_id: id });
+          go({ space: "universe", tax_id: id, opened_obj_id: null, selected_id: id, selected_kind: "taxonomy", search_q: "", page: 1 });
+        } else {
+          go({ space: "universe", opened_obj_id: id, selected_id: id, selected_kind: "object", search_q: "" });
+        }
+      });
+    });
+  }
+
+  function buildCardsHtml(sorted) {
+    const maxConn = Math.max(1, ...sorted.map(it => it.connections || 1));
+    return sorted.map(it => {
+      const sel = state.selected_id === it.id;
+      const tier = TIER_META[it.tier] || { label: it.tier || "—", cls: "t-conf" };
+      const pct = Math.max(6, Math.min(100, Math.round(Math.sqrt((it.connections || 1) / maxConn) * 100)));
+      return '<div class="gcard ' + (sel ? "selected" : "") + '" data-item-kind="' + esc(it.kind) + '" data-item-id="' + esc(it.id) + '">' +
+        '<div class="gcard-head">' +
+          '<span class="gcard-title">' + it.icon + ' ' + esc(it.title) + '</span>' +
+          '<span class="gcard-count" style="background:' + it.accent + ';">' + esc(it.countBadge || (it.connections != null ? fmtNum(it.connections) : it.natureLabel)) + '</span>' +
+        '</div>' +
+        '<div class="gcard-desc">' + esc(it.description || it.subNote || "Double-cliquez pour ouvrir.") + '</div>' +
+        (it.formula ? '<div class="math-panel" style="font-size:0.73rem;padding:5px 7px;">' + esc(it.formula) + '</div>' : '') +
+        '<div class="gcard-bar"><div class="gcard-fill" style="width:' + pct + '%;background:' + it.accent + ';"></div></div>' +
+        '<div class="gcard-foot">' +
+          '<span class="tag ' + it.natureTag + '">' + esc(it.natureLabel) + '</span>' +
+          '<span class="tag ' + tier.cls + '">' + esc(tier.label) + '</span>' +
+        '</div>' +
+      '</div>';
+    }).join("");
   }
 
   function renderExplorerItems(items) {
     const sorted = sortItems(items);
     const listBody = document.getElementById("listBody");
     const cardsGrid = document.getElementById("cardsGrid");
+    const subCards = document.getElementById("visualSubCards");
 
     if (sorted.length === 0) {
       listBody.innerHTML = "";
       cardsGrid.innerHTML = "";
+      if (subCards) subCards.innerHTML = "";
       document.getElementById("emptyTitle").textContent = state.search_q ? "Aucun résultat trouvé" : "Dossier vide pour ce filtre";
       document.getElementById("emptyMessage").textContent = state.search_q
         ? "La recherche « " + state.search_q + " » ne correspond à aucun objet qualifié. Aucune notion par défaut n'a été ouverte."
@@ -401,7 +541,6 @@
     }
     document.getElementById("emptyState").classList.remove("visible");
 
-    // 1. LIST VIEW (File-Explorer table)
     listBody.innerHTML = sorted.map(it => {
       const sel = state.selected_id === it.id;
       const tier = TIER_META[it.tier] || { label: it.tier || "—", cls: "t-conf" };
@@ -414,180 +553,391 @@
         '<td><span class="tag ' + it.natureTag + '">' + esc(it.natureLabel) + '</span></td>' +
         '<td class="muted">' + esc(it.domainLabel || "—") + '</td>' +
         '<td><span class="tag ' + tier.cls + '">' + esc(tier.label) + '</span></td>' +
-        '<td style="text-align:right;font-weight:700;color:#cfe0ff;">' + (it.connections != null ? it.connections.toLocaleString("fr-FR") : "—") + '</td>' +
+        '<td style="text-align:right;font-weight:700;color:#cfe0ff;">' + (it.connections != null ? fmtNum(it.connections) : "—") + '</td>' +
       '</tr>';
     }).join("");
 
-    // 2. CARDS VIEW (V1.12 / V1.13 .gcard aesthetic)
-    cardsGrid.innerHTML = sorted.map(it => {
+    const cardsMarkup = buildCardsHtml(sorted);
+    cardsGrid.innerHTML = cardsMarkup;
+    if (subCards) subCards.innerHTML = cardsMarkup;
+
+    bindCardAndRowEvents(listBody);
+    bindCardAndRowEvents(cardsGrid);
+    if (subCards) bindCardAndRowEvents(subCards);
+  }
+
+  /* ── AUTHENTIC V1.13 MACRO CONSTELLATION SVG (Root Welcome Screen) ── */
+  function renderMacroConstellation() {
+    if (!rootData) return;
+    const isFamilies = state.macro_group !== "trees";
+    document.getElementById("btnMacroFamilies").classList.toggle("active", isFamilies);
+    document.getElementById("btnMacroTrees").classList.toggle("active", !isFamilies);
+
+    const cats = getRootCategories();
+    const roots = rootData.roots || [];
+    const bridges = rootData.transversal_bridges || [];
+    const cov = rootData.honest_coverage || {};
+    const tiers = cov.by_best_verification_tier || {};
+    const totalObjs = (tiers.ESTABLISHED_CANONICAL || 0) + (tiers.CONFIRMED_MULTI_EVIDENCE || 0) + (tiers.CANDIDATE_SINGLE_SIGNAL || 0) + (cov.unclassified_uncertain_honest || 0) || 208346;
+
+    let items = [];
+    if (isFamilies) {
+      items = cats.map(cat => {
+        const trees = cat.trees;
+        const sumObjs = trees.reduce((acc, r) => acc + (r.cumulative_objects || 0), 0);
+        const leadTree = trees.slice().sort((a, b) => (b.cumulative_objects || 0) - (a.cumulative_objects || 0))[0];
+        return {
+          id: leadTree ? leadTree.tax_id : "T01",
+          catId: cat.id,
+          label: cat.name_only,
+          fullLabel: cat.label_fr,
+          count: sumObjs,
+          color: CAT_COLORS[cat.id] || "#38bdf8",
+          desc: trees.map(t => cleanTreeName(t.name_fr)).join(" · "),
+          treeCount: trees.length
+        };
+      });
+      document.getElementById("macroCanvasTitle").textContent =
+        "Constellation globale Tree34 — 8 Familles fondatrices · 34 arbres · " + (rootData.total_taxonomy_nodes - 34) + " sous-domaines";
+    } else {
+      items = roots.map(r => ({
+        id: r.tax_id,
+        catId: r.category_id,
+        label: cleanTreeName(r.name_fr),
+        fullLabel: r.name_fr,
+        count: r.cumulative_objects || 0,
+        color: CAT_COLORS[r.category_id] || "#38bdf8",
+        desc: r.definition_fr || "Arbre fondateur Tree34",
+        treeCount: (kidsByParent[r.tax_id] || []).length
+      }));
+      document.getElementById("macroCanvasTitle").textContent =
+        "Constellation des 34 Arbres fondateurs — Double-clic sur un arbre pour l'ouvrir";
+    }
+
+    const maxVal = Math.max(1, ...items.map(i => i.count || 1));
+
+    // V1.13 Right Group Cards with colored badges & proportional fill bars
+    const cardsEl = document.getElementById("macroCards");
+    cardsEl.innerHTML = items.map(it => {
+      const pct = Math.max(5, Math.min(100, Math.round(Math.sqrt((it.count || 1) / maxVal) * 100)));
       const sel = state.selected_id === it.id;
-      const tier = TIER_META[it.tier] || { label: it.tier || "—", cls: "t-conf" };
-      return '<div class="gcard ' + (sel ? "selected" : "") + '" style="--card-accent:' + it.accent + '" data-item-kind="' + esc(it.kind) + '" data-item-id="' + esc(it.id) + '">' +
+      return '<div class="gcard ' + (sel ? "selected" : "") + '" data-macro-id="' + esc(it.id) + '">' +
         '<div class="gcard-head">' +
-          '<div class="gcard-title">' + it.icon + ' ' + esc(it.title) + '</div>' +
-          '<span class="gcard-count">' + (it.countBadge || (it.connections != null ? it.connections + " liens" : "")) + '</span>' +
+          '<span class="gcard-title">' + esc(it.label) + '</span>' +
+          '<span class="gcard-count" style="background:' + it.color + ';">' + fmtNum(it.count) + '</span>' +
         '</div>' +
-        '<div class="gcard-desc">' + esc(it.description || it.subNote || "Double-cliquez pour explorer.") + '</div>' +
-        (it.formula ? '<div class="math-panel" style="font-size:0.73rem;padding:5px 7px;">' + esc(it.formula) + '</div>' : '') +
-        '<div class="gcard-foot">' +
-          '<span class="tag ' + it.natureTag + '">' + esc(it.natureLabel) + '</span>' +
-          '<span class="tag ' + tier.cls + '">' + esc(tier.label) + '</span>' +
-        '</div>' +
+        '<div class="gcard-desc">' + esc(it.desc) + '</div>' +
+        '<div class="gcard-bar"><div class="gcard-fill" style="width:' + pct + '%;background:' + it.color + ';"></div></div>' +
       '</div>';
     }).join("");
 
-    // Bind single click = contextual preview, double-click = open!
-    [listBody, cardsGrid].forEach(container => {
-      container.querySelectorAll("[data-item-id]").forEach(el => {
-        el.addEventListener("click", async () => {
-          const k = el.getAttribute("data-item-kind");
-          const id = el.getAttribute("data-item-id");
-          state.selected_kind = k;
-          state.selected_id = id;
-          container.querySelectorAll(".selected").forEach(x => x.classList.remove("selected"));
-          el.classList.add("selected");
-          commitHistory({ selected_kind: k, selected_id: id }, true);
-          if (k === "taxonomy") renderTaxonomyPreview(taxById[id]);
-          else await loadAndRenderObjectPreview(id);
-        });
-        el.addEventListener("dblclick", () => {
-          const k = el.getAttribute("data-item-kind");
-          const id = el.getAttribute("data-item-id");
-          if (k === "taxonomy") {
-            expandedSide.add(id);
-            const info = taxById[id];
-            if (info) recordRecent({ kind: "taxonomy", id: id, label: info.depth === 0 ? cleanTreeName(info.name_fr) : info.name_fr, tax_id: id });
-            go({ space: "universe", tax_id: id, opened_obj_id: null, selected_id: id, selected_kind: "taxonomy", search_q: "", page: 1 });
-          } else {
-            go({ space: "universe", opened_obj_id: id, selected_id: id, selected_kind: "object", search_q: "" });
-          }
-        });
+    cardsEl.querySelectorAll("[data-macro-id]").forEach(el => {
+      el.addEventListener("click", () => {
+        const tid = el.getAttribute("data-macro-id");
+        state.selected_kind = "taxonomy"; state.selected_id = tid;
+        syncSidebarToTax(tid);
+        renderTaxonomyPreview(taxById[tid]);
+        cardsEl.querySelectorAll(".selected").forEach(x => x.classList.remove("selected"));
+        el.classList.add("selected");
+      });
+      el.addEventListener("dblclick", () => {
+        const tid = el.getAttribute("data-macro-id");
+        expandAncestors(tid);
+        go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
+      });
+    });
+
+    // V1.13 Radial Luminous SVG Constellation
+    const svg = document.getElementById("macro-svg");
+    const W = 840, H = 460, cx = W / 2, cy = H / 2;
+    const coords = items.map((it, idx) => {
+      if (isFamilies) {
+        const angle = (idx / items.length) * Math.PI * 2 - Math.PI / 2;
+        const rx = 285, ry = 165;
+        const r = Math.max(24, Math.min(44, 22 + Math.sqrt((it.count || 1) / maxVal) * 24));
+        return { it: it, x: cx + Math.cos(angle) * rx, y: cy + Math.sin(angle) * ry, r: r };
+      }
+      // Two concentric rings for 34 trees
+      const inner = idx < 14;
+      const ringN = inner ? 14 : (items.length - 14);
+      const ringIdx = inner ? idx : (idx - 14);
+      const angle = (ringIdx / ringN) * Math.PI * 2 - Math.PI / 2 + (inner ? 0 : 0.16);
+      const rx = inner ? 175 : 340;
+      const ry = inner ? 115 : 192;
+      const r = Math.max(12, Math.min(24, 11 + Math.sqrt((it.count || 1) / maxVal) * 14));
+      return { it: it, x: cx + Math.cos(angle) * rx, y: cy + Math.sin(angle) * ry, r: r };
+    });
+
+    const parts = [
+      '<defs><filter id="macro-glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
+    ];
+
+    coords.forEach((c, i) => {
+      parts.push('<line x1="' + cx + '" y1="' + cy + '" x2="' + c.x + '" y2="' + c.y + '" stroke="' + c.it.color + '" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="5 4" />');
+      const next = coords[(i + 1) % coords.length];
+      parts.push('<line x1="' + c.x + '" y1="' + c.y + '" x2="' + next.x + '" y2="' + next.y + '" stroke="rgba(148,163,184,0.18)" stroke-width="1.1" />');
+    });
+
+    // Central Glowing Hub
+    parts.push(
+      '<g>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="64" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" filter="url(#macro-glow)" />' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="55" fill="#132245" stroke="#38bdf8" stroke-width="2.6" />' +
+      '<text x="' + cx + '" y="' + (cy - 10) + '" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="800">Cœur UWG</text>' +
+      '<text x="' + cx + '" y="' + (cy + 8) + '" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">' + fmtNum(totalObjs) + ' fiches</text>' +
+      '<text x="' + cx + '" y="' + (cy + 24) + '" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700">34 Arbres · Tree34</text>' +
+      '</g>'
+    );
+
+    coords.forEach(c => {
+      const lbl = shortLabel(c.it.label, isFamilies ? 22 : 16);
+      const bw = Math.max(66, lbl.length * 6.2 + 14);
+      parts.push(
+        '<g class="macro-node" data-macro-node="' + esc(c.it.id) + '" transform="translate(' + c.x.toFixed(1) + ',' + c.y.toFixed(1) + ')" style="cursor:pointer;">' +
+        '<circle r="' + (c.r + 5) + '" fill="none" stroke="' + c.it.color + '" stroke-opacity="0.45" stroke-width="1.6" />' +
+        '<circle r="' + c.r + '" fill="' + c.it.color + '" stroke="#070b16" stroke-width="2.4" />' +
+        '<text text-anchor="middle" y="4" fill="#050b16" font-size="' + (isFamilies ? "10.5" : "8.5") + '" font-weight="800">' + fmtNum(c.it.count) + '</text>' +
+        '<rect x="' + (-bw / 2).toFixed(1) + '" y="' + (c.r + 5) + '" width="' + bw.toFixed(1) + '" height="18" rx="6" fill="rgba(7,11,22,0.92)" stroke="' + c.it.color + '" stroke-opacity="0.65" />' +
+        '<text text-anchor="middle" y="' + (c.r + 17) + '" fill="#fff" font-size="' + (isFamilies ? "10.5" : "9.2") + '" font-weight="700">' + esc(lbl) + '</text>' +
+        '</g>'
+      );
+    });
+
+    svg.innerHTML = parts.join("");
+    svg.querySelectorAll(".macro-node").forEach(el => {
+      el.addEventListener("click", () => {
+        const tid = el.getAttribute("data-macro-node");
+        state.selected_kind = "taxonomy"; state.selected_id = tid;
+        syncSidebarToTax(tid);
+        renderTaxonomyPreview(taxById[tid]);
+      });
+      el.addEventListener("dblclick", () => {
+        const tid = el.getAttribute("data-macro-node");
+        expandAncestors(tid);
+        go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
+      });
+    });
+
+    // Legend & Core Strip (V1.13 info panels)
+    document.getElementById("macroLegend").innerHTML =
+      '<span class="muted">Familles Tree34 :</span>' +
+      cats.map(cat => '<span class="legend-item"><span class="legend-dot" style="background:' + (CAT_COLORS[cat.id] || "#38bdf8") + '"></span>' + esc(cat.label_fr.replace(/^[IVX]+\s*·\s*/, "")) + '</span>').join("");
+
+    const verifiedBridges = bridges.filter(b => b.verification_status === "VERIFIED_BY_CANONICAL_DATA");
+    document.getElementById("coreStrip").innerHTML =
+      '<div class="info-panel"><h3>Couverture honnête Anti-Ouroboros</h3>' +
+        '<div class="pill-wrap">' +
+          '<span class="tag t-est">Établis : ' + fmtNum(tiers.ESTABLISHED_CANONICAL || 0) + '</span>' +
+          '<span class="tag t-conf">Corroborés : ' + fmtNum(tiers.CONFIRMED_MULTI_EVIDENCE || 0) + '</span>' +
+          '<span class="tag t-cand">Candidats : ' + fmtNum(tiers.CANDIDATE_SINGLE_SIGNAL || 0) + '</span>' +
+          '<span class="tag t-gap">Inconnus : ' + fmtNum(cov.unclassified_uncertain_honest || 0) + '</span>' +
+        '</div></div>' +
+      '<div class="info-panel"><h3>Ponts inter-arbres vérifiés (' + verifiedBridges.length + ')</h3>' +
+        '<div class="pill-wrap">' + verifiedBridges.slice(0, 6).map(b =>
+          '<span class="mini-pill" data-strip-tax="' + esc(b.source_tax_id) + '">' + esc(shortLabel(b.source_name, 20)) + ' ⇄ ' + esc(shortLabel(b.target_name, 20)) + '</span>'
+        ).join("") + '</div></div>' +
+      '<div class="info-panel"><h3>Accès rapides recommandés</h3>' +
+        '<div class="pill-wrap">' +
+          '<span class="mini-pill" data-strip-tax="T11.1.4">Physique · Mécanique &amp; Ondes</span>' +
+          '<span class="mini-pill" data-strip-tax="T10.1">Langage · Grammaire &amp; Syntaxe</span>' +
+          '<span class="mini-pill" data-strip-tax="T11.2">Science · Mathématiques</span>' +
+          '<span class="mini-pill" data-strip-tax="T27.1">Preuves · Critères épistémiques</span>' +
+        '</div></div>';
+
+    document.querySelectorAll("#coreStrip [data-strip-tax]").forEach(el => {
+      el.addEventListener("click", () => {
+        const tid = el.getAttribute("data-strip-tax");
+        expandAncestors(tid);
+        go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
       });
     });
   }
 
-  /* ── Integrated Dynamic Graph (Cytoscape.js local, non-imposed) ── */
-  function ensureCy() {
-    if (cy) return cy;
-    cy = cytoscape({
-      container: document.getElementById("cy"),
-      elements: [],
-      wheelSensitivity: 0.25,
-      style: [
-        {
-          selector: "node",
-          style: {
-            "label": "data(label)",
-            "color": "#eef3ff",
-            "font-size": "10.5px",
-            "font-weight": "700",
-            "text-valign": "bottom",
-            "text-halign": "center",
-            "text-margin-y": "6px",
-            "text-wrap": "wrap",
-            "text-max-width": "125px",
-            "text-background-color": "#070b16",
-            "text-background-opacity": 0.8,
-            "text-background-padding": "2px",
-            "background-color": "data(color)",
-            "border-width": 2,
-            "border-color": "#1e293b",
-            "width": "data(size)",
-            "height": "data(size)",
-            "shape": "data(shape)"
-          }
-        },
-        {
-          selector: "node[selected = 1]",
-          style: { "border-color": "#ffffff", "border-width": 3.5 }
-        },
-        {
-          selector: "edge",
-          style: {
-            "curve-style": "bezier",
-            "line-color": "data(color)",
-            "target-arrow-color": "data(color)",
-            "target-arrow-shape": "triangle",
-            "arrow-scale": 0.8,
-            "width": "data(width)",
-            "line-style": "data(lineStyle)",
-            "opacity": 0.82,
-            "label": "data(label)",
-            "font-size": "8.5px",
-            "color": "#93c5fd",
-            "text-rotation": "autorotate",
-            "text-background-color": "#070b16",
-            "text-background-opacity": 0.72
+  /* ── AUTHENTIC V1.12 / V1.13 LIVE MIND-MAP SVG (Folder & Notion Relations) ── */
+  function computeRadialLayout(nodes, centerId) {
+    const W = 960, H = 490, cx = W / 2, cy = H / 2;
+    const pos = {};
+    pos[centerId] = { x: cx, y: cy };
+    const ring1 = nodes.filter(n => n.id !== centerId && n.ring === 1);
+    const ring2 = nodes.filter(n => n.id !== centerId && n.ring !== 1);
+
+    ring1.forEach((n, i) => {
+      const a = (i / Math.max(1, ring1.length)) * Math.PI * 2 - Math.PI / 2;
+      pos[n.id] = { x: cx + Math.cos(a) * 215, y: cy + Math.sin(a) * 145 };
+    });
+    ring2.forEach((n, i) => {
+      const a = (i / Math.max(1, ring2.length)) * Math.PI * 2 - Math.PI / 3;
+      pos[n.id] = { x: cx + Math.cos(a) * 355, y: cy + Math.sin(a) * 205 };
+    });
+
+    const ids = Object.keys(pos);
+    for (let iter = 0; iter < 30; iter++) {
+      for (let i = 0; i < ids.length; i++) {
+        for (let j = i + 1; j < ids.length; j++) {
+          const a = pos[ids[i]], b = pos[ids[j]];
+          const dx = b.x - a.x, dy = b.y - a.y;
+          const d = Math.hypot(dx, dy) || 1;
+          if (d < 92) {
+            const push = (92 - d) * 0.35;
+            const ux = dx / d, uy = dy / d;
+            if (ids[i] !== centerId) { a.x -= ux * push; a.y -= uy * push; }
+            if (ids[j] !== centerId) { b.x += ux * push; b.y += uy * push; }
           }
         }
-      ]
-    });
-
-    cy.on("tap", "node", async evt => {
-      const d = evt.target.data();
-      if (d.itemKind === "taxonomy") {
-        state.selected_kind = "taxonomy"; state.selected_id = d.itemId;
-        renderTaxonomyPreview(taxById[d.itemId]);
-      } else if (d.itemKind === "object") {
-        state.selected_kind = "object"; state.selected_id = d.itemId;
-        await loadAndRenderObjectPreview(d.itemId);
       }
-    });
-
-    cy.on("dbltap", "node", evt => {
-      const d = evt.target.data();
-      if (d.itemKind === "taxonomy") {
-        expandedSide.add(d.itemId);
-        go({ space: "universe", tax_id: d.itemId, opened_obj_id: null, selected_id: d.itemId, selected_kind: "taxonomy", search_q: "", page: 1 });
-      } else if (d.itemKind === "object") {
-        go({ space: "universe", opened_obj_id: d.itemId, selected_id: d.itemId, selected_kind: "object", search_q: "" });
-      }
-    });
-
-    cy.on("pan zoom", () => {
-      if (isPopping || state.mode !== "graph") return;
-      clearTimeout(vpTimer);
-      vpTimer = setTimeout(() => {
-        try { window.history.replaceState(snapshot(), "", stateUrl(state)); } catch (_) {}
-      }, 220);
-    });
-    return cy;
+    }
+    return pos;
   }
 
-  function renderGraphElements(elements, layoutName, savedZoom, savedPan) {
-    const g = ensureCy();
-    g.resize();
-    g.elements().remove();
-    g.add(elements);
-    const chosen = layoutName || "cose";
-    const opts = chosen === "circle"
-      ? { name: "circle", padding: 36, animate: false }
-      : { name: "cose", padding: 40, animate: false, randomize: true, idealEdgeLength: 95, nodeRepulsion: 8000 };
-    const lay = g.layout(opts);
-    lay.one("layoutstop", () => {
-      g.resize();
-      if (savedZoom != null && savedPan && typeof savedPan.x === "number") {
-        g.zoom(savedZoom);
-        g.pan(savedPan);
-      } else {
-        g.fit(undefined, 38);
-      }
-      window.__uwgCyNodes = g.nodes().length;
+  function setLiveMindMap(title, nodes, edges, centerId) {
+    document.getElementById("mapCanvasTitle").textContent = title;
+    mapState.nodes = nodes;
+    mapState.edges = edges;
+    mapState.centerId = centerId;
+    mapState.positions = computeRadialLayout(nodes, centerId);
+    mapState.pan = { x: 0, y: 0 };
+    mapState.zoom = 1;
+    renderLiveMindMap();
+  }
+
+  function renderLiveMindMap() {
+    const svg = document.getElementById("graph-svg");
+    if (!svg || !mapState.nodes.length) return;
+    const selected = state.selected_id || mapState.centerId;
+    const connected = new Set([selected, mapState.centerId]);
+    mapState.edges.forEach(e => {
+      if (e.source === selected) connected.add(e.target);
+      if (e.target === selected) connected.add(e.source);
     });
-    lay.run();
-    requestAnimationFrame(() => {
-      g.resize();
-      if (!(savedZoom != null && savedPan && typeof savedPan.x === "number")) {
-        g.fit(undefined, 38);
+
+    const tx = mapState.pan.x, ty = mapState.pan.y, z = mapState.zoom;
+    const parts = [
+      '<defs>' +
+      '<marker id="arrow-cross" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee" /></marker>' +
+      '<marker id="arrow-same" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8" /></marker>' +
+      '<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
+      '</defs>' +
+      '<g transform="translate(' + tx + ',' + ty + ') scale(' + z + ')">'
+    ];
+
+    mapState.edges.forEach((e, idx) => {
+      const a = mapState.positions[e.source], b = mapState.positions[e.target];
+      if (!a || !b) return;
+      const isHi = e.source === selected || e.target === selected || e.source === mapState.centerId;
+      const dx = b.x - a.x, dy = b.y - a.y, dist = Math.hypot(dx, dy) || 1;
+      const rEnd = e.target === mapState.centerId ? 30 : 21;
+      const ex = b.x - (dx / dist) * rEnd, ey = b.y - (dy / dist) * rEnd;
+      const mx = (a.x + ex) / 2 - (dy / dist) * 16, my = (a.y + ey) / 2 + (dx / dist) * 16;
+      const stroke = isHi ? (e.cross ? "#22d3ee" : "#94a3b8") : (e.cross ? "rgba(34,211,238,0.35)" : "rgba(100,116,139,0.28)");
+      parts.push(
+        '<path class="edge-path" data-edge-idx="' + idx + '" d="M ' + a.x.toFixed(1) + ' ' + a.y.toFixed(1) + ' Q ' + mx.toFixed(1) + ' ' + my.toFixed(1) + ' ' + ex.toFixed(1) + ' ' + ey.toFixed(1) + '" fill="none" stroke="' + stroke + '" stroke-width="' + (isHi ? 2.3 : 1.3) + '"' + (e.cross ? ' stroke-dasharray="6 4"' : '') + ' marker-end="url(#' + (e.cross ? 'arrow-cross' : 'arrow-same') + ')" style="cursor:pointer;" />'
+      );
+      if (mapState.showLabels && isHi && e.label) {
+        const elbl = shortLabel(e.label, 24);
+        const ew = Math.max(76, elbl.length * 5.6 + 14);
+        parts.push(
+          '<g transform="translate(' + mx.toFixed(1) + ',' + my.toFixed(1) + ')" style="pointer-events:none;">' +
+          '<rect x="' + (-ew / 2).toFixed(1) + '" y="-9" width="' + ew.toFixed(1) + '" height="17" rx="6" fill="rgba(7,11,22,0.92)" stroke="' + (e.cross ? 'rgba(34,211,238,0.6)' : 'rgba(56,189,248,0.45)') + '" />' +
+          '<text text-anchor="middle" y="3" fill="#e2edff" font-size="9" font-weight="600">' + esc(elbl) + '</text></g>'
+        );
       }
-      window.__uwgCyNodes = g.nodes().length;
+    });
+
+    mapState.nodes.forEach(n => {
+      const p = mapState.positions[n.id];
+      if (!p) return;
+      const isCenter = n.id === mapState.centerId;
+      const isSel = n.id === selected;
+      const r = isCenter ? 26 : (n.ring === 1 ? 18 : 14);
+      const opacity = selected && !connected.has(n.id) && mapState.edges.length > 0 ? 0.42 : 1.0;
+      const lbl = shortLabel(n.label, isCenter ? 28 : 22);
+      const bw = Math.max(76, lbl.length * 6.2 + 14);
+      parts.push('<g class="node-group" data-map-id="' + esc(n.id) + '" data-map-kind="' + esc(n.kind) + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" opacity="' + opacity + '" style="cursor:pointer;">');
+      if (isCenter || isSel) {
+        parts.push('<circle r="' + (r + 7) + '" fill="none" stroke="' + n.color + '" stroke-width="2.2" stroke-opacity="0.72" filter="url(#glow)" />');
+      }
+      parts.push('<circle r="' + r + '" fill="' + n.color + '" stroke="#070b16" stroke-width="2.5" />');
+      if (n.badge) {
+        parts.push('<text text-anchor="middle" y="3.5" fill="#050b16" font-size="9" font-weight="800" style="pointer-events:none;">' + esc(n.badge) + '</text>');
+      }
+      parts.push('<rect x="' + (-bw / 2).toFixed(1) + '" y="' + (r + 4) + '" width="' + bw.toFixed(1) + '" height="18" rx="6" fill="rgba(7,11,22,0.92)" stroke="' + (isSel ? '#38bdf8' : 'rgba(37,52,87,0.9)') + '" />');
+      parts.push('<text text-anchor="middle" y="' + (r + 16) + '" fill="#fff" font-size="10.2" font-weight="' + (isCenter || isSel ? 700 : 600) + '" style="pointer-events:none;">' + esc(lbl) + '</text>');
+      parts.push('</g>');
+    });
+
+    parts.push('</g>');
+    svg.innerHTML = parts.join("");
+
+    // Legend bar
+    const legendGroups = new Map();
+    mapState.nodes.forEach(n => {
+      const k = n.groupLabel || n.kind;
+      if (!legendGroups.has(k)) legendGroups.set(k, { color: n.color, count: 0 });
+      legendGroups.get(k).count += 1;
+    });
+    document.getElementById("mapLegend").innerHTML =
+      '<span class="muted">Éléments visibles :</span>' +
+      Array.from(legendGroups.entries()).map(([k, v]) =>
+        '<span class="legend-item"><span class="legend-dot" style="background:' + v.color + '"></span>' + esc(k) + ' (' + v.count + ')</span>'
+      ).join("") +
+      '<span class="legend-item"><span class="legend-dot" style="background:#22d3ee"></span>Pointillé = Pont inter-arbres</span>';
+
+    svg.querySelectorAll(".node-group").forEach(g => {
+      const nid = g.getAttribute("data-map-id");
+      const nkind = g.getAttribute("data-map-kind");
+      g.addEventListener("mousedown", ev => {
+        ev.stopPropagation();
+        mapState.draggingNode = { id: nid, moved: false, startX: ev.clientX, startY: ev.clientY };
+      });
+      g.addEventListener("click", async ev => {
+        ev.stopPropagation();
+        if (mapState.draggingNode && mapState.draggingNode.moved) return;
+        state.selected_id = nid;
+        state.selected_kind = nkind;
+        commitHistory({ selected_id: nid, selected_kind: nkind }, true);
+        renderLiveMindMap();
+        if (nkind === "taxonomy") {
+          syncSidebarToTax(nid);
+          renderTaxonomyPreview(taxById[nid]);
+        } else {
+          await loadAndRenderObjectPreview(nid);
+        }
+      });
+      g.addEventListener("dblclick", ev => {
+        ev.stopPropagation();
+        if (nkind === "taxonomy") {
+          expandAncestors(nid);
+          go({ space: "universe", tax_id: nid, opened_obj_id: null, selected_id: nid, selected_kind: "taxonomy", search_q: "", page: 1 });
+        } else {
+          go({ space: "universe", opened_obj_id: nid, selected_id: nid, selected_kind: "object", search_q: "" });
+        }
+      });
+    });
+
+    const tip = document.getElementById("edge-tooltip");
+    const wrap = document.getElementById("svg-wrap");
+    svg.querySelectorAll(".edge-path").forEach(path => {
+      const e = mapState.edges[Number(path.getAttribute("data-edge-idx"))];
+      path.addEventListener("mouseenter", () => {
+        const sN = mapState.nodes.find(n => n.id === e.source);
+        const tN = mapState.nodes.find(n => n.id === e.target);
+        tip.innerHTML = '<strong>' + esc(sN ? sN.label : e.source) + '</strong><br/>↓ <em>' + esc(e.label || "Relation") + '</em><br/><strong>' + esc(tN ? tN.label : e.target) + '</strong>';
+        tip.style.display = "block";
+      });
+      path.addEventListener("mousemove", ev => {
+        const r = wrap.getBoundingClientRect();
+        tip.style.left = (ev.clientX - r.left + 12) + "px";
+        tip.style.top = (ev.clientY - r.top + 12) + "px";
+      });
+      path.addEventListener("mouseleave", () => { tip.style.display = "none"; });
     });
   }
 
-  /* ── Right Contextual Preview (Taxonomy Folder OR Knowledge Object) ── */
+  /* ── Right Inspector (V1.12 / V1.13 .inspector + .dom-pill + .link-row) ── */
   function renderTaxonomyPreview(node) {
     if (!node) return;
     const favOn = isFavorite("taxonomy", node.tax_id);
+    const col = CAT_COLORS[node.category_id] || "#38bdf8";
     const kids = kidsByParent[node.tax_id] || [];
     const bridges = ((currentFolderData && currentFolderData.transversal_bridges) || (rootData && rootData.transversal_bridges) || [])
       .filter(b => b.source_tax_id === node.tax_id || b.target_tax_id === node.tax_id || b.source_tree === node.tree_id || b.target_tree === node.tree_id)
@@ -596,142 +946,140 @@
       ? (currentFolderData.mathematical_representations || []) : [];
 
     document.getElementById("previewBody").innerHTML =
-      '<div class="preview-card">' +
+      '<div class="inspector-card">' +
+      '<div class="pill-row">' +
+        '<span class="dom-pill" style="background:' + col + ';">' + esc(node.depth === 0 ? "Arbre fondateur" : "Sous-domaine Tree34") + '</span>' +
+        '<span class="meta-pill">' + fmtNum(node.cumulative_objects || 0) + ' objets</span>' +
+      '</div>' +
       '<h3>📁 ' + esc(node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr) + '</h3>' +
-      '<div><span class="tag t-know">' + (node.cumulative_objects || 0).toLocaleString("fr-FR") + ' objets</span>' +
-      '<span class="tag ' + (node.origin_status === "HISTORICAL_CANONICAL" ? "t-est" : "t-conf") + '">' + (node.origin_status === "HISTORICAL_CANONICAL" ? "Arbre fondateur" : "Sous-domaine Tree34") + '</span></div>' +
-      '<p class="muted" style="margin:8px 0 4px;">' + esc(node.definition_fr || "Domaine de l'ossature Tree34.") + '</p>' +
+      '<p class="muted" style="margin:4px 0 8px;">' + esc(node.definition_fr || "Domaine de l'ossature Tree34.") + '</p>' +
       '<div class="action-row">' +
-        '<button class="btn-accent" id="actOpenTax">Ouvrir</button>' +
-        '<button class="mini-btn" id="actGraphTax">Graphe</button>' +
-        '<button class="mini-btn" id="actFavTax">' + (favOn ? "★ Retirer favori" : "☆ Favori") + '</button>' +
-        '<button class="mini-btn" id="actStackTax">→ Stack Obsidia</button>' +
+        '<button class="btn-green" id="actOpenTax">Explorer cet arbre →</button>' +
+        '<button class="tool-btn" id="actFavTax">' + (favOn ? "★ Favori" : "☆ Favori") + '</button>' +
+        '<button class="tool-btn" id="actStackTax">Tester dans Stack ⚡</button>' +
       '</div></div>' +
 
-      (kids.length ? '<div class="preview-card"><h4>Sous-domaines (' + kids.length + ')</h4>' +
-        kids.slice(0, 10).map(k => '<div class="link-row" data-prev-tax="' + esc(k.tax_id) + '"><b>📁 ' + esc(k.name_fr) + '</b> <span class="muted">(' + (k.cumulative_objects || 0).toLocaleString("fr-FR") + ')</span></div>').join("") + '</div>' : '') +
+      (kids.length ? '<div class="inspector-card"><h4>Sous-domaines (' + kids.length + ')</h4><div class="link-list">' +
+        kids.slice(0, 10).map(k =>
+          '<div class="link-row" data-prev-tax="' + esc(k.tax_id) + '">' +
+          '<div class="link-target"><span>📁 ' + esc(k.name_fr) + '</span><span class="link-dom" style="background:' + col + ';">' + fmtNum(k.cumulative_objects || 0) + '</span></div></div>'
+        ).join("") + '</div></div>' : '') +
 
-      (maths.length ? '<div class="preview-card"><h4>Représentations mathématiques</h4>' +
+      (maths.length ? '<div class="inspector-card"><h4>Représentations mathématiques</h4>' +
         maths.slice(0, 4).map(m => '<div class="link-row" data-prev-obj="' + esc(m.node_id) + '"><b>' + esc(m.title) + '</b><div class="math-panel" style="margin-top:4px;">' + esc(m.formula) + '</div></div>').join("") + '</div>' : '') +
 
-      (bridges.length ? '<div class="preview-card"><h4>Ponts vers d\'autres arbres</h4>' +
+      (bridges.length ? '<div class="inspector-card"><h4>Ponts vers d\'autres arbres (' + bridges.length + ')</h4><div class="link-list">' +
         bridges.map(b => {
           const targetId = (b.source_tax_id === node.tax_id || b.source_tree === node.tree_id) ? b.target_tax_id : b.source_tax_id;
           const targetName = targetId === b.target_tax_id ? b.target_name : b.source_name;
-          return '<div class="link-row" data-prev-tax="' + esc(targetId) + '"><b>⇄ ' + esc(targetName) + '</b> <span class="tag t-conf">' + esc(b.bridge_type) + '</span><div class="muted">' + esc(b.justification) + '</div></div>';
-        }).join("") + '</div>' : '') +
+          return '<div class="link-row" data-prev-tax="' + esc(targetId) + '">' +
+            '<div class="link-why">Pont inter-arbres · ' + esc(b.bridge_type) + '</div>' +
+            '<div class="link-target"><span>⇄ ' + esc(targetName) + '</span><span class="link-dom" style="background:#22d3ee;">' + esc(targetId) + '</span></div>' +
+            '<div class="muted" style="font-size:0.74rem;">' + esc(b.justification) + '</div></div>';
+        }).join("") + '</div></div>' : '') +
 
-      '<details class="fold-box"><summary>Détails techniques (identifiant &amp; statut)</summary><div class="fold-content muted">ID : <code>' + esc(node.tax_id) + '</code> · Profondeur : ' + node.depth + ' · Couche : ' + esc(node.layer || "V1.18") + ' · Origine : ' + esc(node.origin_status) + '</div></details>';
+      '<details class="fold-box"><summary>Détails techniques (identifiant &amp; statut)</summary><div class="fold-content muted">ID : <code>' + esc(node.tax_id) + '</code> · Profondeur : ' + node.depth + ' · Origine : ' + esc(node.origin_status) + '</div></details>';
 
     document.getElementById("actOpenTax").addEventListener("click", () => {
-      expandedSide.add(node.tax_id);
+      expandAncestors(node.tax_id);
       go({ space: "universe", tax_id: node.tax_id, opened_obj_id: null, selected_id: node.tax_id, selected_kind: "taxonomy", search_q: "", page: 1 });
-    });
-    document.getElementById("actGraphTax").addEventListener("click", () => {
-      go({ space: "universe", tax_id: node.tax_id, opened_obj_id: null, mode: "graph", selected_id: node.tax_id, selected_kind: "taxonomy" });
     });
     document.getElementById("actFavTax").addEventListener("click", async () => {
       await toggleFavorite({ kind: "taxonomy", id: node.tax_id, label: node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr, tax_id: node.tax_id });
       renderTaxonomyPreview(node);
     });
     document.getElementById("actStackTax").addEventListener("click", () => {
-      go({ space: "stack", stack_q: node.name_fr });
+      const q = node.name_fr;
+      document.getElementById("stackInput").value = q;
+      go({ space: "stack", stack_q: q });
     });
     bindPreviewLinks();
   }
 
   async function loadAndRenderObjectPreview(nodeId) {
-    try {
-      const det = await apiObject(nodeId, false);
-      if (det.status !== "OK") return;
+    const det = await apiObject(nodeId, false);
+    if (det && det.status === "OK") {
       currentPreviewObj = det;
+      const primaryTax = (det.taxonomy_attachments || [])[0];
+      if (primaryTax && primaryTax.tax_id) syncSidebarToTax(primaryTax.tax_id);
       renderObjectPreview(det);
-    } catch (err) {
-      if (err && err.name === "AbortError") return;
-      document.getElementById("previewBody").innerHTML = '<div class="preview-card"><h3>Erreur de chargement</h3><p class="muted">' + esc(err) + '</p></div>';
     }
   }
 
   function renderObjectPreview(det) {
     const nm = NATURE_META[det.semantic_nature] || NATURE_META.COMPLETE_NOTION;
     const favOn = isFavorite("object", det.id);
+    const primaryTax = (det.taxonomy_attachments || [])[0];
     const rels = det.relations || [];
     const crossRels = rels.filter(r => r.is_cross_tree);
-    const sup = det.documenting_support || { proofs: [], sources: [], memories: [], traces: [] };
+    const sameRels = rels.filter(r => !r.is_cross_tree);
+    const supp = det.supporting_layers || { proofs: [], memories: [], technical_traces: [] };
 
-    function foldSupport(label, arr) {
-      if (!arr || arr.length === 0) return "";
-      return '<details class="fold-box"><summary>' + label + ' (' + arr.length + ')</summary><div class="fold-content">' +
-        arr.map(s => '<div class="link-row" data-prev-obj="' + esc(s.id) + '"><b>' + esc(s.title) + '</b><div class="muted">' + esc(s.kind) + '</div></div>').join("") +
-        '</div></details>';
-    }
-
-    const taxChips = (det.taxonomy_attachments || []).length
-      ? det.taxonomy_attachments.map(t => {
-          const tm = TIER_META[t.verification_tier] || { label: t.verification_tier, cls: "t-cand" };
-          return '<button class="preset-chip" data-prev-tax="' + esc(t.tax_id) + '">' + esc(t.name_fr) + ' · ' + esc(tm.label) + '</button>';
-        }).join("")
-      : '<span class="tag t-gap">Non classé / Incertain (aucun rattachement forcé)</span>';
+    const mrep = det.mathematical_representation || det.math_representation || null;
+    const conds = (det.conditions && det.conditions.length ? det.conditions : (mrep && mrep.conditions_and_limits) || []);
 
     document.getElementById("previewBody").innerHTML =
-      '<div class="preview-card">' +
+      '<div class="inspector-card">' +
+      '<div class="pill-row">' +
+        '<span class="dom-pill" style="background:' + nm.color + ';">' + esc(det.nature_fr) + '</span>' +
+        (det.semantic_domain ? '<span class="meta-pill">' + esc(det.semantic_domain) + '</span>' : '') +
+        (det.title_reconstructed ? '<span class="meta-pill">Titre reconstruit V1.19</span>' : '') +
+      '</div>' +
       '<h3>' + nm.icon + ' ' + esc(det.display_title) + '</h3>' +
-      (det.is_title_gap ? '<div class="tag t-gap" style="margin-bottom:6px;">Intitulé incomplet dans la source — aucun sens inventé</div>' : '') +
-      '<div><span class="tag ' + nm.tag + '">' + esc(det.nature_fr) + '</span>' +
-      (det.domain ? '<span class="tag t-conf">' + esc(det.domain) + '</span>' : '') + '</div>' +
-      '<p class="muted" style="margin:8px 0 4px;">' + esc(det.definition_or_excerpt || "Aucune description textuelle déclarée.") + '</p>' +
+      '<p class="muted" style="margin:4px 0 8px;">' + esc(det.definition_or_summary || "Définition non disponible dans le corpus canonique.") + '</p>' +
       '<div class="action-row">' +
-        '<button class="btn-accent" id="actOpenObj">Ouvrir</button>' +
-        '<button class="mini-btn" id="actRelObj">Relations (' + rels.length + ')</button>' +
-        '<button class="mini-btn" id="actGraphObj">Graphe</button>' +
-        '<button class="mini-btn" id="actFavObj">' + (favOn ? "★ Favori" : "☆ Favori") + '</button>' +
-        '<button class="mini-btn" id="actStackObj">→ Stack Obsidia</button>' +
+        '<button class="btn-green" id="actOpenObj">Explorer autour →</button>' +
+        '<button class="tool-btn" id="actFavObj">' + (favOn ? "★ Favori" : "☆ Favori") + '</button>' +
+        '<button class="tool-btn" id="actStackObj">Tester avec Stack ⚡</button>' +
       '</div></div>' +
 
-      (det.mathematical_representation
-        ? '<div class="preview-card"><h4>Représentation mathématique</h4><div class="math-panel">' + esc(det.mathematical_representation.formula) + '</div>' +
-          (det.mathematical_representation.params ? '<div class="muted" style="margin-top:5px;">Paramètres : <code>' + esc(JSON.stringify(det.mathematical_representation.params)) + '</code></div>' : '') + '</div>'
-        : '') +
+      (mrep && mrep.formula ? '<div class="inspector-card"><h4>Représentation mathématique</h4>' +
+        '<div class="math-panel">' + esc(mrep.formula) + '</div>' +
+        ((mrep.params || mrep.parameters) ? '<div class="muted" style="font-size:0.74rem;margin-top:6px;">Paramètres : ' + esc(JSON.stringify(mrep.params || mrep.parameters)) + '</div>' : '') + '</div>' : '') +
 
-      '<div class="preview-card"><h4>Conditions de validité</h4>' +
-      (det.conditions && det.conditions.declared_in_canonical
-        ? '<ul style="margin:4px 0 0 16px;padding:0;font-size:0.79rem;">' + det.conditions.items.map(c => '<li>' + esc(c) + '</li>').join("") + '</ul>'
-        : '<span class="muted">Aucune condition explicitement déclarée.</span>') + '</div>' +
+      (conds.length ? '<div class="inspector-card"><h4>Conditions de validité</h4><ul style="margin:0;padding-left:18px;font-size:0.79rem;color:#d6e3ff;">' +
+        conds.map(c => '<li>' + esc(c) + '</li>').join("") + '</ul></div>' : '') +
 
-      '<div class="preview-card"><h4>Arbres &amp; Sous-domaines</h4><div class="preset-row">' + taxChips + '</div></div>' +
+      '<div class="inspector-card"><h4>Rattachements Tree34 (' + (det.taxonomy_attachments || []).length + ')</h4><div class="link-list">' +
+      ((det.taxonomy_attachments || []).map(a => {
+        const tier = TIER_META[a.verification_tier] || { label: a.verification_tier, cls: "t-conf" };
+        return '<div class="link-row" data-prev-tax="' + esc(a.tax_id) + '">' +
+          '<div class="link-target"><span>📁 ' + esc(a.name_fr) + '</span><span class="tag ' + tier.cls + '">' + esc(tier.label) + '</span></div></div>';
+      }).join("") || '<span class="muted">Non rattaché (statut honnête).</span>') + '</div></div>' +
 
-      '<div class="preview-card" id="previewRelationsCard"><h4>Connexions (' + rels.length + (crossRels.length ? ' · ' + crossRels.length + ' inter-arbres' : '') + ')</h4>' +
-      (rels.length
-        ? rels.slice(0, 10).map(r =>
-            '<div class="link-row" data-prev-obj="' + esc(r.neighbor_id) + '">' +
-            '<div><b>' + esc(r.neighbor_title) + '</b> ' + (r.is_cross_tree ? '<span class="tag t-est">⇄ ' + esc(r.neighbor_trees.join(", ")) + '</span>' : '') + '</div>' +
-            '<div class="muted">' + (r.direction === "OUTGOING" ? "→" : "←") + ' ' + esc(r.predicate) + ' · ' + esc(r.neighbor_nature_fr) + '</div></div>'
-          ).join("")
-        : '<span class="muted">Aucune relation canonique directe.</span>') + '</div>' +
+      (crossRels.length ? '<div class="inspector-card"><h4>Ponts vers d\'autres arbres (' + crossRels.length + ')</h4><div class="link-list">' +
+        crossRels.slice(0, 8).map(r =>
+          '<div class="link-row" data-prev-obj="' + esc(r.neighbor_id) + '">' +
+          '<div class="link-why">Pont inter-arbres · ' + esc(r.predicate) + '</div>' +
+          '<div class="link-target"><span>' + (r.direction === "OUTGOING" ? "→ " : "← ") + esc(r.neighbor_title) + '</span><span class="link-dom" style="background:#22d3ee;">' + esc(r.neighbor_trees.join(", ")) + '</span></div></div>'
+        ).join("") + '</div></div>' : '') +
 
-      '<div class="preview-card"><h4>Documentation associée (séparée)</h4>' +
-      (foldSupport("Preuves", sup.proofs) + foldSupport("Sources", sup.sources) + foldSupport("Mémoires", sup.memories) + foldSupport("Traces", sup.traces) || '<span class="muted">Aucun lien support direct.</span>') +
-      '<details class="fold-box"><summary>Détails techniques &amp; Provenance</summary><div class="fold-content"><div class="code-pre">' + esc(JSON.stringify({ id: det.id, kind: det.kind, title_status: det.title_status, provenance: det.provenance }, null, 2)) + '</div></div></details></div>';
+      (sameRels.length ? '<div class="inspector-card"><h4>Relations directes (' + sameRels.length + ')</h4><div class="link-list">' +
+        sameRels.slice(0, 6).map(r =>
+          '<div class="link-row" data-prev-obj="' + esc(r.neighbor_id) + '">' +
+          '<div class="link-why">' + esc(r.predicate) + '</div>' +
+          '<div class="link-target"><span>' + (r.direction === "OUTGOING" ? "→ " : "← ") + esc(r.neighbor_title) + '</span><span class="meta-pill">' + esc(r.neighbor_nature_fr) + '</span></div></div>'
+        ).join("") + '</div></div>' : '') +
+
+      '<details class="fold-box"><summary>Preuves &amp; Sources (' + supp.proofs.length + ')</summary><div class="fold-content">' +
+      (supp.proofs.length ? supp.proofs.map(x => '<div class="link-row" data-prev-obj="' + esc(x.neighbor_id) + '"><b>' + esc(x.neighbor_title) + '</b><div class="muted">' + esc(x.predicate) + '</div></div>').join("") : '<span class="muted">Aucune preuve directe reliée.</span>') +
+      '<div class="muted" style="margin-top:6px;">Provenance : ' + esc((det.sources || []).join(" · ") || "Base canonique UWG") + '</div></div></details>' +
+
+      '<details class="fold-box"><summary>Mémoires (' + supp.memories.length + ') &amp; Traces techniques (' + supp.technical_traces.length + ')</summary><div class="fold-content">' +
+      (supp.memories.concat(supp.technical_traces).map(x => '<div class="link-row" data-prev-obj="' + esc(x.neighbor_id) + '"><b>' + esc(x.neighbor_title) + '</b><div class="muted">' + esc(x.predicate) + '</div></div>').join("") || '<span class="muted">Aucune mémoire ou trace directe.</span>') +
+      '<div class="muted" style="margin-top:6px;">ID interne : <code>' + esc(det.id) + '</code></div></div></details>';
 
     document.getElementById("actOpenObj").addEventListener("click", () => {
-      recordRecent({ kind: "object", id: det.id, label: det.display_title, tax_id: (det.taxonomy_attachments[0] || {}).tax_id || null });
-      go({ space: "universe", opened_obj_id: det.id, selected_id: det.id, selected_kind: "object", search_q: "" });
-    });
-    document.getElementById("actRelObj").addEventListener("click", () => {
-      const card = document.getElementById("previewRelationsCard");
-      if (card) card.scrollIntoView({ behavior: "smooth" });
-    });
-    document.getElementById("actGraphObj").addEventListener("click", () => {
-      recordRecent({ kind: "object", id: det.id, label: det.display_title, tax_id: (det.taxonomy_attachments[0] || {}).tax_id || null });
-      go({ space: "universe", opened_obj_id: det.id, selected_id: det.id, selected_kind: "object", mode: "graph" });
+      recordRecent({ kind: "object", id: det.id, label: det.display_title, tax_id: primaryTax ? primaryTax.tax_id : null });
+      go({ space: "universe", tax_id: primaryTax ? primaryTax.tax_id : state.tax_id, opened_obj_id: det.id, selected_id: det.id, selected_kind: "object", search_q: "" });
     });
     document.getElementById("actFavObj").addEventListener("click", async () => {
-      await toggleFavorite({ kind: "object", id: det.id, label: det.display_title, tax_id: (det.taxonomy_attachments[0] || {}).tax_id || null });
+      await toggleFavorite({ kind: "object", id: det.id, label: det.display_title, tax_id: primaryTax ? primaryTax.tax_id : null });
       renderObjectPreview(det);
     });
     document.getElementById("actStackObj").addEventListener("click", () => {
-      const q = det.is_title_gap ? (det.domain || det.kind) : det.display_title;
-      go({ space: "stack", stack_q: q });
+      document.getElementById("stackInput").value = det.display_title;
+      go({ space: "stack", stack_q: det.display_title });
     });
     bindPreviewLinks();
   }
@@ -741,9 +1089,7 @@
     body.querySelectorAll("[data-prev-tax]").forEach(el => {
       el.addEventListener("click", () => {
         const tid = el.getAttribute("data-prev-tax");
-        expandedSide.add(tid);
-        const info = taxById[tid];
-        if (info) recordRecent({ kind: "taxonomy", id: tid, label: info.depth === 0 ? cleanTreeName(info.name_fr) : info.name_fr, tax_id: tid });
+        expandAncestors(tid);
         go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
       });
     });
@@ -765,13 +1111,13 @@
     const inUni = state.space === "universe";
     document.getElementById("explorerAddressRow").style.display = inUni ? "flex" : "none";
 
-    document.getElementById("modeList").classList.toggle("active", state.mode === "list");
+    document.getElementById("modeVisual").classList.toggle("active", state.mode === "visual");
     document.getElementById("modeCards").classList.toggle("active", state.mode === "cards");
-    document.getElementById("modeGraph").classList.toggle("active", state.mode === "graph");
+    document.getElementById("modeList").classList.toggle("active", state.mode === "list");
 
-    document.getElementById("viewList").classList.toggle("active", state.mode === "list");
+    document.getElementById("viewVisual").classList.toggle("active", state.mode === "visual");
     document.getElementById("viewCards").classList.toggle("active", state.mode === "cards");
-    document.getElementById("viewGraph").classList.toggle("active", state.mode === "graph");
+    document.getElementById("viewList").classList.toggle("active", state.mode === "list");
 
     document.getElementById("searchInput").value = state.search_q || "";
     document.getElementById("filterNature").value = state.nature || "ALL";
@@ -781,7 +1127,7 @@
     document.getElementById("btnCrossFilter").classList.toggle("active", Boolean(state.cross_only));
     if (state.stack_q) document.getElementById("stackInput").value = state.stack_q;
     document.getElementById("stackTransportPill").textContent = HAS_TAURI
-      ? "Runtime : Rust/Tauri natif (cache LRU) · Lecture seule"
+      ? "Runtime : Rust/Tauri natif · Lecture seule · Zéro simulation Brody"
       : "Mode : Lecture seule HTTP · Zéro simulation Brody";
   }
 
@@ -799,122 +1145,143 @@
     lbl.textContent = "Page " + pag.page + "/" + Math.max(1, pag.total_pages);
   }
 
-  async function renderUniverse(savedZoom, savedPan, bypassCache, mySeq) {
-    // Case A: Opened a specific object -> show its neighborhood as Explorer rows + Graph + Preview
+  async function renderUniverse(bypassCache, mySeq) {
+    const rootWrap = document.getElementById("visualRootWrap");
+    const mapWrap = document.getElementById("visualMapWrap");
+
+    // Case A: Opened a specific knowledge object -> V1.12/V1.13 Live Mind-Map of its relations + cards/list
     if (state.opened_obj_id) {
+      rootWrap.style.display = "none";
+      mapWrap.style.display = "flex";
       const det = await apiObject(state.opened_obj_id, bypassCache);
       if (mySeq !== loadSeq) return;
-      if (det.status !== "OK") {
+      if (!det || det.status !== "OK") {
         renderExplorerItems([]);
         return;
       }
       currentPreviewObj = det;
       const primaryTax = (det.taxonomy_attachments || [])[0];
       const taxNode = primaryTax ? taxById[primaryTax.tax_id] : (state.tax_id ? taxById[state.tax_id] : null);
+      if (taxNode) syncSidebarToTax(taxNode.tax_id);
       renderPathBar([], taxNode, det);
       document.getElementById("centerTitle").textContent = det.display_title;
       document.getElementById("centerSubtitle").textContent = det.nature_fr + " · " + (det.relations || []).length + " connexions canoniques";
+      document.getElementById("subCardsTitle").textContent = "Connexions directes & ponts inter-arbres (" + (det.relations || []).length + ")";
 
       const rels = (det.relations || []).filter(r => !state.cross_only || r.is_cross_tree);
       const items = rels.map(r => {
         const nm = NATURE_META[r.neighbor_nature] || NATURE_META.COMPLETE_NOTION;
         return {
-          isFolder: false,
-          kind: "object",
-          id: r.neighbor_id,
-          title: r.neighbor_title,
+          kind: "object", id: r.neighbor_id, title: r.neighbor_title,
           subNote: (r.direction === "OUTGOING" ? "→ " : "← ") + r.predicate,
-          natureLabel: r.neighbor_nature_fr,
-          natureTag: nm.tag,
-          icon: nm.icon,
+          description: (r.is_cross_tree ? "Pont inter-arbres (" + r.neighbor_trees.join(", ") + ") · " : "") + r.predicate,
+          natureLabel: r.neighbor_nature_fr, natureTag: nm.tag, icon: nm.icon,
           accent: r.is_cross_tree ? "#22d3ee" : nm.color,
           domainLabel: r.is_cross_tree ? "⇄ " + r.neighbor_trees.join(", ") : (r.semantic_domain || "—"),
           tier: r.is_cross_tree ? "ESTABLISHED_CANONICAL" : "CONFIRMED_MULTI_EVIDENCE",
-          connections: null,
+          connections: r.is_cross_tree ? 10 : 4,
           countBadge: r.is_cross_tree ? "Inter-arbres" : r.predicate
         };
       });
       renderExplorerItems(items);
       renderObjectPreview(det);
-      setPager(null, items.length + " voisin(s) directs pour « " + det.display_title.slice(0, 42) + " »");
+      setPager(null, items.length + " voisin(s) directs pour « " + shortLabel(det.display_title, 44) + " »");
 
-      if (state.mode === "graph") {
-        const nm = NATURE_META[det.semantic_nature] || NATURE_META.COMPLETE_NOTION;
-        const els = [{ data: { id: "obj-" + det.id, itemKind: "object", itemId: det.id, label: det.display_title.slice(0, 48), color: nm.color, size: 42, shape: "ellipse", selected: 1 } }];
-        const seen = new Set(["obj-" + det.id]);
-        for (const r of rels.slice(0, 20)) {
-          const nid = "obj-" + r.neighbor_id;
-          const rnm = NATURE_META[r.neighbor_nature] || NATURE_META.COMPLETE_NOTION;
-          if (!seen.has(nid)) {
-            seen.add(nid);
-            els.push({ data: { id: nid, itemKind: "object", itemId: r.neighbor_id, label: (r.is_cross_tree ? "⇄ " : "") + r.neighbor_title.slice(0, 40), color: r.is_cross_tree ? "#22d3ee" : rnm.color, size: r.is_cross_tree ? 30 : 24, shape: "ellipse", selected: 0 } });
-          }
-          els.push({ data: { id: "e-" + r.edge_id, source: r.direction === "OUTGOING" ? "obj-" + det.id : nid, target: r.direction === "OUTGOING" ? nid : "obj-" + det.id, label: r.predicate, color: r.is_cross_tree ? "#22d3ee" : "#64748b", width: r.is_cross_tree ? 2.5 : 1.3, lineStyle: "solid" } });
+      // Build Live Mind-Map SVG nodes & curved edges
+      const nm = NATURE_META[det.semantic_nature] || NATURE_META.COMPLETE_NOTION;
+      const gNodes = [{ id: det.id, kind: "object", label: det.display_title, color: nm.color, ring: 0, groupLabel: det.nature_fr }];
+      const gEdges = [];
+      const seen = new Set([det.id]);
+      rels.slice(0, 18).forEach((r, idx) => {
+        const rnm = NATURE_META[r.neighbor_nature] || NATURE_META.COMPLETE_NOTION;
+        if (!seen.has(r.neighbor_id)) {
+          seen.add(r.neighbor_id);
+          gNodes.push({
+            id: r.neighbor_id, kind: "object",
+            label: (r.is_cross_tree ? "⇄ " : "") + r.neighbor_title,
+            color: r.is_cross_tree ? "#22d3ee" : rnm.color,
+            ring: idx < 10 ? 1 : 2,
+            groupLabel: r.is_cross_tree ? "Pont inter-arbres" : r.neighbor_nature_fr
+          });
         }
-        renderGraphElements(els, "cose", savedZoom, savedPan);
-      }
+        gEdges.push({
+          source: r.direction === "OUTGOING" ? det.id : r.neighbor_id,
+          target: r.direction === "OUTGOING" ? r.neighbor_id : det.id,
+          label: r.predicate,
+          cross: Boolean(r.is_cross_tree)
+        });
+      });
+      setLiveMindMap("Carte vivante — " + shortLabel(det.display_title, 48), gNodes, gEdges, det.id);
       return;
     }
 
-    // Case B: Exhaustive Search across all 208,346 qualified objects
+    // Case B: Exhaustive Search
     if (state.search_q) {
+      rootWrap.style.display = "none";
+      mapWrap.style.display = "flex";
       const res = await apiSearchObjects(state.search_q, state.page, state.nature, state.tech);
       if (mySeq !== loadSeq) return;
       renderPathBar([], null, null);
-      document.getElementById("centerTitle").textContent = "Résultats pour « " + state.search_q + " »";
       const pag = res.pagination || { page: 1, total_pages: 1, total_matching: 0 };
-      document.getElementById("centerSubtitle").textContent = pag.total_matching + " objet(s) trouvé(s) dans le patrimoine qualifié";
+      document.getElementById("centerTitle").textContent = "Résultats pour « " + state.search_q + " »";
+      document.getElementById("centerSubtitle").textContent = fmtNum(pag.total_matching) + " objet(s) trouvé(s) dans le patrimoine qualifié";
+      document.getElementById("subCardsTitle").textContent = "Objets trouvés (" + fmtNum(pag.total_matching) + ")";
 
       const items = (res.items || []).map(o => {
         const nm = NATURE_META[o.semantic_nature] || NATURE_META.COMPLETE_NOTION;
         return {
-          isFolder: false, kind: "object", id: o.id, title: o.title,
-          subNote: o.excerpt || "", description: o.excerpt || "",
-          formula: o.formula || "",
+          kind: "object", id: o.id, title: o.title,
+          subNote: o.excerpt || "", description: o.excerpt || "", formula: o.formula || "",
           natureLabel: o.nature_fr, natureTag: nm.tag, icon: nm.icon, accent: nm.color,
           domainLabel: o.primary_tax_id ? ((taxById[o.primary_tax_id] || {}).name_fr || o.primary_tax_id) : (o.domain || "—"),
-          tier: o.verification_tier, connections: null, countBadge: o.primary_tax_id || o.nature_fr
+          tier: o.verification_tier, connections: 5, countBadge: o.primary_tax_id || o.nature_fr
         };
       });
       renderExplorerItems(items);
-      setPager(pag, pag.total_matching + " résultat(s) · Page " + pag.page + "/" + Math.max(1, pag.total_pages));
+      setPager(pag, fmtNum(pag.total_matching) + " résultat(s) · Page " + pag.page + "/" + Math.max(1, pag.total_pages));
 
-      if (state.mode === "graph" && items.length > 0) {
-        const els = [{ data: { id: "qroot", itemKind: "none", label: "Recherche : " + state.search_q, color: "#38bdf8", size: 38, shape: "round-rectangle", selected: 1 } }];
-        for (const it of items) {
-          els.push({ data: { id: "obj-" + it.id, itemKind: "object", itemId: it.id, label: it.title.slice(0, 42), color: it.accent, size: 24, shape: "ellipse", selected: state.selected_id === it.id ? 1 : 0 } });
-          els.push({ data: { id: "qe-" + it.id, source: "qroot", target: "obj-" + it.id, label: it.natureLabel, color: it.accent, width: 1.4, lineStyle: "solid" } });
-        }
-        renderGraphElements(els, "cose", savedZoom, savedPan);
+      if (items.length > 0) {
+        const rootId = "q-root";
+        const gNodes = [{ id: rootId, kind: "taxonomy", label: "« " + state.search_q + " »", color: "#38bdf8", ring: 0, groupLabel: "Requête" }];
+        const gEdges = [];
+        items.slice(0, 14).forEach((it, idx) => {
+          gNodes.push({ id: it.id, kind: "object", label: it.title, color: it.accent, ring: idx < 8 ? 1 : 2, groupLabel: it.natureLabel });
+          gEdges.push({ source: rootId, target: it.id, label: it.natureLabel, cross: false });
+        });
+        setLiveMindMap("Constellation de recherche — « " + state.search_q + " »", gNodes, gEdges, rootId);
       }
       return;
     }
 
-    // Case C: Inside a Tree34 folder or sub-domain
+    // Case C: Inside a Tree34 Folder or Sub-domain -> Live Mind-Map of Children, Notions & Inter-Tree Bridges!
     if (state.tax_id) {
+      rootWrap.style.display = "none";
+      mapWrap.style.display = "flex";
       const data = await apiTree34({ tax_id: state.tax_id, page: state.page, limit: 24, nature: state.nature, tier: state.tier, tech: state.tech }, bypassCache);
       if (mySeq !== loadSeq) return;
       currentFolderData = data;
       const node = data.node;
+      syncSidebarToTax(node.tax_id);
       renderPathBar(data.lineage, node, null);
-      document.getElementById("centerTitle").textContent = node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr;
-      document.getElementById("centerSubtitle").textContent = (node.definition_fr || "Sous-domaine Tree34").slice(0, 140);
+      const cleanName = node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr;
+      document.getElementById("centerTitle").textContent = cleanName;
+      document.getElementById("centerSubtitle").textContent = (node.definition_fr || "Sous-domaine Tree34").slice(0, 150);
 
       const folderItems = (data.children || []).map(ch => ({
-        isFolder: true, kind: "taxonomy", id: ch.tax_id, title: ch.name_fr,
+        kind: "taxonomy", id: ch.tax_id, title: ch.name_fr,
         subNote: ch.definition_fr ? ch.definition_fr.slice(0, 90) : "Sous-domaine Tree34",
         description: ch.definition_fr || "",
         natureLabel: "Sous-domaine", natureTag: "t-know", icon: "📁",
         accent: CAT_COLORS[ch.category_id] || "#38bdf8",
         domainLabel: ch.tax_id, tier: "CONFIRMED_MULTI_EVIDENCE",
         connections: ch.cumulative_objects || 0,
-        countBadge: (ch.cumulative_objects || 0).toLocaleString("fr-FR") + " objets"
+        countBadge: fmtNum(ch.cumulative_objects || 0) + " objets"
       }));
 
       const objItems = (data.sample_qualified_objects || []).map(o => {
         const nm = NATURE_META[o.semantic_nature] || NATURE_META.COMPLETE_NOTION;
         return {
-          isFolder: false, kind: "object", id: o.id, title: o.title,
+          kind: "object", id: o.id, title: o.title,
           subNote: o.formula ? "Formule : " + o.formula : (o.excerpt || "").slice(0, 90),
           description: o.excerpt || "", formula: o.formula || "",
           natureLabel: o.nature_fr, natureTag: nm.tag, icon: nm.icon, accent: nm.color,
@@ -925,8 +1292,10 @@
       });
 
       const combined = state.page === 1 ? folderItems.concat(objItems) : objItems;
+      document.getElementById("subCardsTitle").textContent =
+        folderItems.length + " sous-domaine(s) · " + fmtNum(data.pagination.total_matching || 0) + " connaissance(s) qualifiée(s)";
       renderExplorerItems(combined);
-      setPager(data.pagination, (data.pagination.total_matching || 0).toLocaleString("fr-FR") + " objet(s) qualifiés · " + folderItems.length + " sous-domaine(s)");
+      setPager(data.pagination, fmtNum(data.pagination.total_matching || 0) + " objet(s) qualifiés · " + folderItems.length + " sous-domaine(s)");
 
       if (state.selected_kind === "object" && state.selected_id) {
         await loadAndRenderObjectPreview(state.selected_id);
@@ -934,102 +1303,94 @@
         renderTaxonomyPreview(node);
       }
 
-      if (state.mode === "graph") {
-        const els = [{ data: { id: node.tax_id, itemKind: "taxonomy", itemId: node.tax_id, label: node.depth === 0 ? cleanTreeName(node.name_fr) : node.name_fr, color: "#38bdf8", size: 44, shape: "round-rectangle", selected: 1 } }];
-        const added = new Set([node.tax_id]);
-        if (!state.cross_only) {
-          for (const ch of (data.children || [])) {
-            added.add(ch.tax_id);
-            els.push({ data: { id: ch.tax_id, itemKind: "taxonomy", itemId: ch.tax_id, label: ch.name_fr, color: "#0ea5e9", size: 34, shape: "round-rectangle", selected: 0 } });
-            els.push({ data: { id: "ch-" + ch.tax_id, source: node.tax_id, target: ch.tax_id, label: "sous-domaine", color: "#38bdf8", width: 2, lineStyle: "solid" } });
-          }
-          for (const o of (data.sample_qualified_objects || []).slice(0, 18)) {
-            const nm = NATURE_META[o.semantic_nature] || NATURE_META.COMPLETE_NOTION;
-            els.push({ data: { id: "obj-" + o.id, itemKind: "object", itemId: o.id, label: o.title.slice(0, 42), color: nm.color, size: o.formula ? 28 : 22, shape: o.ui_layer === "PROOF" ? "diamond" : "ellipse", selected: state.selected_id === o.id ? 1 : 0 } });
-            els.push({ data: { id: "oe-" + o.id, source: node.tax_id, target: "obj-" + o.id, label: o.nature_fr, color: nm.color, width: 1.3, lineStyle: "solid" } });
-          }
-        }
-        for (const b of (data.transversal_bridges || []).slice(0, 8)) {
-          const otherTid = (b.source_tax_id === node.tax_id || b.source_tree === node.tree_id) ? b.target_tax_id : b.source_tax_id;
-          const otherName = otherTid === b.target_tax_id ? b.target_name : b.source_name;
-          if (!added.has(otherTid)) {
-            added.add(otherTid);
-            els.push({ data: { id: otherTid, itemKind: "taxonomy", itemId: otherTid, label: "⇄ " + otherName, color: "#22d3ee", size: 34, shape: "round-rectangle", selected: 0 } });
-          }
-          els.push({ data: { id: "br-" + b.bridge_id, source: node.tax_id, target: otherTid, label: b.bridge_type, color: "#22d3ee", width: 2.3, lineStyle: b.verification_status === "VERIFIED_BY_CANONICAL_DATA" ? "solid" : "dashed" } });
-        }
-        renderGraphElements(els, "cose", savedZoom, savedPan);
+      // Build Live Mind-Map SVG for this Tree / Sub-domain
+      const col = CAT_COLORS[node.category_id] || "#38bdf8";
+      const gNodes = [{ id: node.tax_id, kind: "taxonomy", label: cleanName, color: col, ring: 0, badge: fmtNum(node.cumulative_objects || 0), groupLabel: "Arbre / Sous-domaine" }];
+      const gEdges = [];
+      const seen = new Set([node.tax_id]);
+
+      if (!state.cross_only) {
+        (data.children || []).slice(0, 9).forEach(ch => {
+          if (seen.has(ch.tax_id)) return;
+          seen.add(ch.tax_id);
+          gNodes.push({ id: ch.tax_id, kind: "taxonomy", label: ch.name_fr, color: col, ring: 1, badge: fmtNum(ch.cumulative_objects || 0), groupLabel: "Sous-domaine" });
+          gEdges.push({ source: node.tax_id, target: ch.tax_id, label: "sous-domaine", cross: false });
+        });
+        (data.sample_qualified_objects || []).slice(0, 9).forEach(o => {
+          if (seen.has(o.id)) return;
+          seen.add(o.id);
+          const nm = NATURE_META[o.semantic_nature] || NATURE_META.COMPLETE_NOTION;
+          gNodes.push({ id: o.id, kind: "object", label: o.title, color: nm.color, ring: 2, groupLabel: o.nature_fr });
+          gEdges.push({ source: node.tax_id, target: o.id, label: o.nature_fr, cross: false });
+        });
       }
+      (data.transversal_bridges || []).slice(0, 7).forEach(b => {
+        const otherId = (b.source_tax_id === node.tax_id || b.source_tree === node.tree_id) ? b.target_tax_id : b.source_tax_id;
+        const otherName = otherId === b.target_tax_id ? b.target_name : b.source_name;
+        if (!seen.has(otherId)) {
+          seen.add(otherId);
+          gNodes.push({ id: otherId, kind: "taxonomy", label: "⇄ " + otherName, color: "#22d3ee", ring: 1, groupLabel: "Pont inter-arbres" });
+        }
+        gEdges.push({ source: node.tax_id, target: otherId, label: b.bridge_type, cross: true });
+      });
+
+      setLiveMindMap("Carte vivante — " + cleanName + " (sous-domaines, notions & ponts)", gNodes, gEdges, node.tax_id);
       return;
     }
 
-    // Case D: Root — 34 Founding Trees
+    // Case D: Root — Rich V1.13 Macro Constellation + Group Cards Welcome Screen!
     currentFolderData = null;
+    rootWrap.style.display = "flex";
+    mapWrap.style.display = "none";
     renderPathBar([], null, null);
-    document.getElementById("centerTitle").textContent = "Univers de la connaissance — 34 Arbres fondateurs";
-    document.getElementById("centerSubtitle").textContent = "Explorez les 34 arbres et leurs 98 sous-domaines comme des dossiers · un clic = aperçu, double-clic = ouvrir";
+    document.getElementById("centerTitle").textContent = "Univers de la connaissance — 34 Arbres fondateurs & 98 sous-domaines";
+    document.getElementById("centerSubtitle").textContent = "Constellation interactive V1.12/V1.13 · cliquez pour inspecter, double-cliquez pour plonger dans un arbre";
 
-    const rootItems = (rootData.roots || []).map(r => {
-      const accent = CAT_COLORS[r.category_id] || "#38bdf8";
-      return {
-        isFolder: true, kind: "taxonomy", id: r.tax_id,
-        title: cleanTreeName(r.name_fr),
-        subNote: (r.definition_fr || "").slice(0, 95),
-        description: r.definition_fr || "",
-        natureLabel: "Arbre fondateur", natureTag: "t-est", icon: "📁",
-        accent: accent, domainLabel: r.category_name || r.category_id,
-        tier: "ESTABLISHED_CANONICAL", connections: r.cumulative_objects || 0,
-        countBadge: (r.cumulative_objects || 0).toLocaleString("fr-FR") + " objets"
-      };
-    });
+    const rootItems = (rootData.roots || []).map(r => ({
+      kind: "taxonomy", id: r.tax_id, title: cleanTreeName(r.name_fr),
+      subNote: (r.definition_fr || "").slice(0, 95),
+      description: r.definition_fr || "",
+      natureLabel: "Arbre fondateur", natureTag: "t-est", icon: "📁",
+      accent: CAT_COLORS[r.category_id] || "#38bdf8",
+      domainLabel: r.category_name || r.category_id,
+      tier: "ESTABLISHED_CANONICAL", connections: r.cumulative_objects || 0,
+      countBadge: fmtNum(r.cumulative_objects || 0) + " objets"
+    }));
     renderExplorerItems(rootItems);
+    renderMacroConstellation();
     setPager(null, "34 arbres fondateurs · " + (rootData.total_taxonomy_nodes - 34) + " sous-domaines · " + (rootData.transversal_bridges || []).filter(b => b.verification_status === "VERIFIED_BY_CANONICAL_DATA").length + " ponts transversaux vérifiés");
 
     if (state.selected_kind === "taxonomy" && state.selected_id && taxById[state.selected_id]) {
       renderTaxonomyPreview(taxById[state.selected_id]);
-    } else {
+    } else if (taxById["T11"]) {
+      // Show rich Science preview or World Graph welcome on right inspector
       const cov = rootData.honest_coverage || {};
       const tiers = cov.by_best_verification_tier || {};
       document.getElementById("previewBody").innerHTML =
-        '<div class="preview-card"><h3>Bienvenue dans le World Graph</h3>' +
-        '<p class="muted">Chaque dossier correspond à l\'un des 34 arbres fondateurs et se déplie en sous-domaines, disciplines et notions vérifiées.</p>' +
-        '<div><span class="tag t-est">Établis &amp; Corroborés : ' + ((tiers.ESTABLISHED_CANONICAL || 0) + (tiers.CONFIRMED_MULTI_EVIDENCE || 0)).toLocaleString("fr-FR") + '</span>' +
-        '<span class="tag t-cand">Candidats : ' + (tiers.CANDIDATE_SINGLE_SIGNAL || 0).toLocaleString("fr-FR") + '</span>' +
-        '<span class="tag t-gap">Inconnus : ' + (cov.unclassified_uncertain_honest || 0).toLocaleString("fr-FR") + '</span></div></div>' +
-        '<div class="preview-card"><h4>Ponts inter-arbres de référence</h4>' +
+        '<div class="inspector-card">' +
+        '<div class="pill-row"><span class="dom-pill" style="background:#38bdf8;">Ossature Tree34</span><span class="meta-pill">Anti-Ouroboros actif</span></div>' +
+        '<h3>Bienvenue dans le World Graph</h3>' +
+        '<p class="muted">Chaque bulle de la constellation et chaque dossier à gauche correspond à l\'un des 34 arbres fondateurs, dépliable jusqu\'aux notions qualifiées, équations et ponts inter-domaines.</p>' +
+        '<div><span class="tag t-est">Établis &amp; Corroborés : ' + fmtNum((tiers.ESTABLISHED_CANONICAL || 0) + (tiers.CONFIRMED_MULTI_EVIDENCE || 0)) + '</span>' +
+        '<span class="tag t-cand">Candidats : ' + fmtNum(tiers.CANDIDATE_SINGLE_SIGNAL || 0) + '</span>' +
+        '<span class="tag t-gap">Inconnus : ' + fmtNum(cov.unclassified_uncertain_honest || 0) + '</span></div></div>' +
+        '<div class="inspector-card"><h4>Ponts inter-arbres de référence</h4><div class="link-list">' +
         (rootData.transversal_bridges || []).slice(0, 6).map(b =>
-          '<div class="link-row" data-prev-tax="' + esc(b.source_tax_id) + '"><b>' + esc(b.source_name) + ' ⇄ ' + esc(b.target_name) + '</b><div class="muted">' + esc(b.justification) + '</div></div>'
-        ).join("") + '</div>';
+          '<div class="link-row" data-prev-tax="' + esc(b.source_tax_id) + '">' +
+          '<div class="link-why">' + esc(b.bridge_type) + '</div>' +
+          '<div class="link-target"><span>' + esc(b.source_name) + ' ⇄ ' + esc(b.target_name) + '</span></div>' +
+          '<div class="muted" style="font-size:0.74rem;">' + esc(b.justification) + '</div></div>'
+        ).join("") + '</div></div>';
       bindPreviewLinks();
-    }
-
-    if (state.mode === "graph") {
-      const els = (rootData.roots || []).map(r => ({
-        data: {
-          id: r.tax_id, itemKind: "taxonomy", itemId: r.tax_id,
-          label: cleanTreeName(r.name_fr), color: CAT_COLORS[r.category_id] || "#38bdf8",
-          size: Math.max(26, Math.min(48, 22 + Math.log10((r.cumulative_objects || 1) + 1) * 7)),
-          shape: "ellipse", selected: state.selected_id === r.tax_id ? 1 : 0
-        }
-      }));
-      const seenE = new Set();
-      for (const b of (rootData.transversal_bridges || [])) {
-        const s = "T" + String(b.source_tree).padStart(2, "0");
-        const t = "T" + String(b.target_tree).padStart(2, "0");
-        if (s === t || seenE.has(s + ">" + t)) continue;
-        seenE.add(s + ">" + t);
-        els.push({ data: { id: "rb-" + b.bridge_id, source: s, target: t, label: b.bridge_type, color: "#38bdf8", width: 2, lineStyle: b.verification_status === "VERIFIED_BY_CANONICAL_DATA" ? "solid" : "dashed" } });
-      }
-      renderGraphElements(els, "circle", savedZoom, savedPan);
     }
   }
 
-  /* ── Space 2: Stack Obsidia ── */
+  /* ── Space 2: Stack Obsidia (V1.13 .sim-flow 4-stage horizontal cards + Real V1.19/V1.20) ── */
   async function renderStack(question, mySeq) {
     const q = (question || "").trim();
     const out = document.getElementById("stackResults");
     if (!q) return;
-    out.innerHTML = '<div class="preview-card"><h3>Analyse en cours sur UWG V1.19 × Obsidia V1.20...</h3><p class="muted">Interrogation en lecture seule (aucune simulation Brody).</p></div>';
+    out.innerHTML = '<div class="inspector-card"><h3>Interrogation réelle UWG V1.19 × Obsidia V1.20 en cours…</h3><p class="muted">Lecture seule stricte · aucune simulation Brody.</p></div>';
     const bundle = await apiStackBundle(q);
     if (mySeq !== loadSeq) return;
 
@@ -1050,24 +1411,22 @@
       '<span class="tag ' + (ab.real_consumer_utilization_proven ? "t-est" : "t-cand") + '">' + (ab.real_consumer_utilization_proven ? "Influence causale PROUVÉE en direct" : "P1 non monté") + '</span> · ' +
       'Moteur conversationnel Brody (<code>MEGA11</code>) : <span class="tag t-mem">Non raccordé (USED_IN_REASONING = 0 · aucune simulation)</span></div>' +
 
-      '<div class="chain-grid">' +
-      '<div class="chain-step"><div class="chain-kicker">1 · Intention &amp; 2 · Tree34</div>' +
-      '<div><span class="tag t-conf">' + esc(intent.intention || "GENERAL_INQUIRY") + '</span>' +
-      (ab.cap_orch_01 ? '<span class="tag t-est">CAP-ORCH-01 : ' + esc(ab.cap_orch_01.intent_category) + '</span>' : '') + '</div>' +
-      '<p class="muted" style="margin:2px 0;">' + esc(intent.description_fr || "") + '</p>' +
-      '<div class="preset-row">' + ((taxScope.matched_disciplines || []).map(d =>
-        '<button class="preset-chip" data-st-tax="' + esc(d.tax_id) + '">📁 ' + esc(d.name_fr) + '</button>'
-      ).join("") || '<span class="muted">Aucune discipline spécifique.</span>') + '</div></div>' +
-
-      '<div class="chain-step"><div class="chain-kicker">3 · Sélection sémantique</div>' +
-      '<div class="metric-trio">' +
-        '<div class="metric-cell"><span class="muted">Consultés</span><b>' + (sep["1_CONSULTATION_retrieved_count"] || 0) + '</b></div>' +
-        '<div class="metric-cell"><span class="muted">Qualifiés</span><b style="color:var(--green)">' + (sep["2_SELECTION_qualified_for_premise_count"] || 0) + '</b></div>' +
-        '<div class="metric-cell"><span class="muted">Rejetés</span><b style="color:var(--amber)">' + (sep["2_SELECTION_rejected_as_irrelevant_count"] || 0) + '</b></div>' +
+      // V1.13 Signature 4-Stage Horizontal Flow Bar
+      '<div class="sim-flow">' +
+        '<div class="sim-stage done"><div class="sim-num">Étape 1 · Intention</div><div class="sim-head">' + esc(intent.intention || "GENERAL_INQUIRY") + '</div><div class="sim-body">' + esc(intent.description_fr || "Intention détectée sur la question.") + '</div></div>' +
+        '<div class="sim-stage done"><div class="sim-num">Étape 2 · Tree34</div><div class="sim-head">' + (taxScope.matched_disciplines || []).length + ' discipline(s) ciblée(s)</div><div class="sim-body">' + ((taxScope.matched_disciplines || []).slice(0, 3).map(d => d.name_fr).join(" · ") || "Périmètre général") + '</div></div>' +
+        '<div class="sim-stage done"><div class="sim-num">Étape 3 · Sélection V1.19</div><div class="sim-head">' + (sep["2_SELECTION_qualified_for_premise_count"] || 0) + ' qualifiées / ' + (sep["1_CONSULTATION_retrieved_count"] || 0) + ' consultées</div><div class="sim-body">' + (sep["2_SELECTION_rejected_as_irrelevant_count"] || 0) + ' rejetées comme hors sujet (faux positifs filtrés).</div></div>' +
+        '<div class="sim-stage done"><div class="sim-num">Étape 4 · Adaptateurs P1</div><div class="sim-head">' + (ab.real_consumer_utilization_proven ? "Influence causale prouvée" : "Diagnostic verrou") + '</div><div class="sim-body">Verrou primaire : <code>' + esc(infl.lock_diagnosis ? infl.lock_diagnosis.primary_lock_owner : "NONE") + '</code> · Δ blocs B6 : +' + (diff.context_blocks_delta != null ? diff.context_blocks_delta : 0) + '</div></div>' +
       '</div>' +
+
+      '<div class="chain-grid">' +
+      '<div class="chain-step"><div class="chain-kicker">Arbres &amp; Sous-domaines mobilisés</div>' +
+      '<div class="preset-row" style="margin-top:0;">' + ((taxScope.matched_disciplines || []).map(d =>
+        '<button class="starter-chip" data-st-tax="' + esc(d.tax_id) + '">📁 ' + esc(d.name_fr) + '</button>'
+      ).join("") || '<span class="muted">Aucune discipline spécifique.</span>') + '</div>' +
+      '<div class="chain-kicker" style="margin-top:6px;">Prémisses qualifiées</div>' +
       ((v19.qualified_for_premise || []).map(u =>
-        '<div class="link-row" data-st-obj="' + esc(u.id) + '"><b>' + esc(u.reconstructed_title) + '</b>' +
-        '<div><span class="tag ' + (u.semantic_nature === "LAW_OR_EQUATION" ? "t-law" : "t-know") + '">' + esc(u.semantic_nature) + '</span><span class="tag t-conf">QUALIFIED_FOR_PREMISE</span></div>' +
+        '<div class="link-row" data-st-obj="' + esc(u.id) + '"><div class="link-target"><span>' + esc(u.reconstructed_title) + '</span><span class="tag ' + (u.semantic_nature === "LAW_OR_EQUATION" ? "t-law" : "t-know") + '">' + esc(u.semantic_nature) + '</span></div>' +
         (u.formula ? '<div class="math-panel" style="margin-top:4px;padding:4px 7px;font-size:0.74rem;">' + esc(u.formula) + '</div>' : '') + '</div>'
       ).join("") || '<p class="muted">Aucune prémisse qualifiée (abstention honnête).</p>') +
       '<details class="fold-box"><summary>Afficher les objets rejetés (' + (v19.rejected_as_irrelevant || []).length + ')</summary><div class="fold-content">' +
@@ -1075,31 +1434,37 @@
         '<div class="link-row" data-st-obj="' + esc(r.id) + '"><b>' + esc(r.reconstructed_title) + '</b> <span class="tag t-gap">' + esc(r.rejection_code) + '</span><div class="muted">' + esc(r.rejection_reason_fr) + '</div></div>'
       ).join("") || '<span class="muted">Aucun rejet listé.</span>') + '</div></details></div>' +
 
-      '<div class="chain-step"><div class="chain-kicker">4 · Relations, Formules &amp; Lacunes</div>' +
+      '<div class="chain-step"><div class="chain-kicker">Relations, Formules &amp; Lacunes</div>' +
       ((v19.pertinent_relations_and_chains || []).map(p => {
         if (p.steps) {
-          return '<div class="link-row">' + p.steps.map(s => '<button class="preset-chip" data-st-obj="' + esc(s.id) + '">' + esc(s.title.slice(0, 36)) + '</button>').join(" → ") + '</div>';
+          return '<div class="link-row">' + p.steps.map(s => '<button class="starter-chip" data-st-obj="' + esc(s.id) + '">' + esc(shortLabel(s.title, 34)) + '</button>').join(" → ") + '</div>';
         }
-        return '<div class="link-row"><button class="preset-chip" data-st-obj="' + esc(p.source_id) + '">' + esc(p.source_title) + '</button> → <button class="preset-chip" data-st-obj="' + esc(p.target_id) + '">' + esc(p.target_title) + '</button></div>';
+        return '<div class="link-row"><button class="starter-chip" data-st-obj="' + esc(p.source_id) + '">' + esc(p.source_title) + '</button> → <button class="starter-chip" data-st-obj="' + esc(p.target_id) + '">' + esc(p.target_title) + '</button></div>';
       }).join("") || '<span class="muted">Pas de chaîne multi-étapes directe.</span>') +
       (mathReps.length ? mathReps.map(m => '<div class="math-panel">' + esc(m.title + " → " + m.formula) + '</div>').join("") : '') +
       '<details class="fold-box" open><summary>Lacunes &amp; Diagnostic de verrou (' + esc(infl.lock_diagnosis ? infl.lock_diagnosis.primary_lock_owner : "") + ')</summary><div class="fold-content">' +
       ((v19.missing_gaps || []).map(g => '<div class="link-row" style="border-color:var(--red);"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">' + esc(g.gap_status) + '</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '<span class="tag t-est">Aucune lacune canonique bloquante</span>') +
       locks.map(l => '<div class="muted" style="margin-top:4px;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div></details></div>' +
 
-      '<div class="chain-step"><div class="chain-kicker">5 · Transmission P1 &amp; 6 · Résultat observé</div>' +
+      '<div class="chain-step"><div class="chain-kicker">Preuve causale P1 (ablation)</div>' +
       '<div class="metric-trio">' +
-        '<div class="metric-cell"><span class="muted">États B6 Δ</span><b style="color:var(--accent)">+' + (diff.packet_state_delta || 0) + '</b></div>' +
-        '<div class="metric-cell"><span class="muted">Inconnues B6 Δ</span><b style="color:var(--amber)">+' + (diff.packet_unknowns_delta || 0) + '</b></div>' +
-        '<div class="metric-cell"><span class="muted">Unités influentes</span><b style="color:var(--green)">' + (diff.influenced_unit_ids_count || 0) + '</b></div>' +
+        '<div class="metric-cell"><span>Consultés</span><b>' + (sep["1_CONSULTATION_retrieved_count"] || 0) + '</b></div>' +
+        '<div class="metric-cell"><span>Transmis P1</span><b style="color:var(--green)">' + (sep["3_REAL_UTILIZATION_verified_by_p1_count"] || 0) + '</b></div>' +
+        '<div class="metric-cell"><span>Brody</span><b style="color:var(--purple)">0</b></div>' +
       '</div>' +
-      '<div class="code-pre">' + esc(((ab.consumer_rendered_sources_preview || []).concat(ab.consumer_rendered_qualification_preview || [])).join("\n") || "Abstention ou adaptateurs P1 non montés.") + '</div></div>' +
+      '<div class="link-row"><b>Preuve causale par ablation (CAP-CTX-01 / CAP-COMP-01)</b>' +
+        '<div class="muted">Δ blocs B6 : +' + (diff.context_blocks_delta != null ? diff.context_blocks_delta : 0) +
+        ' · Δ résultats : +' + (diff.results_count_delta != null ? diff.results_count_delta : 0) +
+        ' · Résumé modifié : ' + (diff.summary_changed ? "OUI" : "NON") + '</div>' +
+        (ab.cap_comp_01 && ab.cap_comp_01.with_uwg_summary ? '<div style="margin-top:4px;font-size:0.77rem;color:#d6e4ff;">« ' + esc(ab.cap_comp_01.with_uwg_summary) + ' »</div>' : '') +
+      '</div>' +
+      '<div class="muted" style="font-size:0.75rem;">Cliquez sur n\'importe quelle discipline ou prémisse pour revenir sur sa carte dans Univers de la connaissance.</div></div>' +
       '</div>';
 
     out.querySelectorAll("[data-st-tax]").forEach(el => {
       el.addEventListener("click", () => {
         const tid = el.getAttribute("data-st-tax");
-        expandedSide.add(tid);
+        expandAncestors(tid);
         go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
       });
     });
@@ -1111,23 +1476,17 @@
     });
   }
 
-  async function renderApp(savedZoom, savedPan, bypassCache) {
-    loadSeq += 1;
-    const mySeq = loadSeq;
+  async function renderApp(bypassCache) {
+    const mySeq = ++loadSeq;
     syncUIControls();
-    renderTreeSidebar(document.getElementById("sidebarFilter").value);
     setLoading(true);
     try {
+      renderTreeSidebar(document.getElementById("sidebarFilter").value || "");
       if (state.space === "stack") {
-        await renderStack(state.stack_q, mySeq);
+        await renderStack(state.stack_q || document.getElementById("stackInput").value, mySeq);
       } else {
-        await renderUniverse(savedZoom, savedPan, bypassCache, mySeq);
+        await renderUniverse(bypassCache, mySeq);
       }
-    } catch (err) {
-      if (err && err.name === "AbortError") return;
-      window.__uwgV122LastError = String(err && err.stack ? err.stack : err);
-      console.error("UWG V1.22 error:", err);
-      document.getElementById("statusFooter").textContent = "Erreur : " + String(err);
     } finally {
       if (mySeq === loadSeq) setLoading(false);
     }
@@ -1137,7 +1496,8 @@
     const p = new URLSearchParams(window.location.search);
     return {
       space: p.get("space") === "stack" ? "stack" : "universe",
-      mode: ["list", "cards", "graph"].includes(p.get("mode")) ? p.get("mode") : "list",
+      mode: ["visual", "cards", "list"].includes(p.get("mode")) ? p.get("mode") : "visual",
+      macro_group: "families",
       tax_id: p.get("tax") || null,
       opened_obj_id: p.get("open") || null,
       selected_id: p.get("sel") || p.get("open") || p.get("tax") || null,
@@ -1149,15 +1509,13 @@
       tech: p.get("tech") === "1",
       cross_only: p.get("cross") === "1",
       page: Math.max(1, parseInt(p.get("page") || "1", 10) || 1),
-      stack_q: p.get("sq") || "",
-      zoom: null,
-      pan: null
+      stack_q: p.get("sq") || ""
     };
   }
 
   async function boot() {
     if (HAS_TAURI) {
-      document.getElementById("govBadge").textContent = "Rust/Tauri · Lecture seule · KX108";
+      document.getElementById("govBadge").textContent = "Rust/Tauri Natif · Lecture seule · Tree34 · KX108 intact";
     }
     rootData = await apiTree34({}, false);
     taxById = {};
@@ -1171,7 +1529,6 @@
     }
     await loadPrefs();
 
-    // Navigation & view controls
     const goHome = () => go({ space: "universe", tax_id: null, opened_obj_id: null, selected_id: null, selected_kind: null, search_q: "", page: 1 });
     document.getElementById("btnHomeBrand").addEventListener("click", goHome);
     document.getElementById("btnHome").addEventListener("click", goHome);
@@ -1195,7 +1552,7 @@
     document.getElementById("btnRefresh").addEventListener("click", async () => {
       memCache.clear();
       if (HAS_TAURI) await invokeTauri("uwg_clear_cache");
-      await renderApp(null, null, true);
+      await renderApp(true);
     });
 
     document.getElementById("tabUniverse").addEventListener("click", () => go({ space: "universe" }));
@@ -1204,7 +1561,54 @@
     document.querySelectorAll(".mode-pill").forEach(btn => {
       btn.addEventListener("click", () => go({ space: "universe", mode: btn.getAttribute("data-mode") }));
     });
-    document.getElementById("btnBackToList").addEventListener("click", () => go({ space: "universe", mode: "list" }));
+    document.getElementById("btnSwitchList").addEventListener("click", () => go({ space: "universe", mode: "list" }));
+
+    document.getElementById("btnMacroFamilies").addEventListener("click", () => {
+      state.macro_group = "families";
+      renderMacroConstellation();
+    });
+    document.getElementById("btnMacroTrees").addEventListener("click", () => {
+      state.macro_group = "trees";
+      renderMacroConstellation();
+    });
+
+    // Live Mind-Map pan/zoom/drag controls (V1.12 / V1.13)
+    document.getElementById("btnToggleLabels").addEventListener("click", e => {
+      mapState.showLabels = !mapState.showLabels;
+      e.target.classList.toggle("active", mapState.showLabels);
+      renderLiveMindMap();
+    });
+    document.getElementById("btnZoomIn").addEventListener("click", () => { mapState.zoom = Math.min(2.2, mapState.zoom * 1.18); renderLiveMindMap(); });
+    document.getElementById("btnZoomOut").addEventListener("click", () => { mapState.zoom = Math.max(0.55, mapState.zoom / 1.18); renderLiveMindMap(); });
+    document.getElementById("btnResetView").addEventListener("click", () => { mapState.pan = { x: 0, y: 0 }; mapState.zoom = 1; renderLiveMindMap(); });
+
+    const svgWrap = document.getElementById("svg-wrap");
+    svgWrap.addEventListener("mousedown", ev => {
+      if (ev.target.closest && ev.target.closest(".node-group")) return;
+      mapState.panning = true;
+      mapState.panStart = { x: ev.clientX - mapState.pan.x, y: ev.clientY - mapState.pan.y };
+    });
+    window.addEventListener("mousemove", ev => {
+      if (mapState.draggingNode) {
+        const d = mapState.draggingNode;
+        const dx = (ev.clientX - d.startX) / mapState.zoom;
+        const dy = (ev.clientY - d.startY) / mapState.zoom;
+        if (Math.hypot(dx, dy) > 3) d.moved = true;
+        const pos = mapState.positions[d.id];
+        if (pos) {
+          pos.x += dx; pos.y += dy;
+          d.startX = ev.clientX; d.startY = ev.clientY;
+          renderLiveMindMap();
+        }
+      } else if (mapState.panning) {
+        mapState.pan = { x: ev.clientX - mapState.panStart.x, y: ev.clientY - mapState.panStart.y };
+        renderLiveMindMap();
+      }
+    });
+    window.addEventListener("mouseup", () => {
+      mapState.panning = false;
+      setTimeout(() => { mapState.draggingNode = null; }, 0);
+    });
 
     document.getElementById("btnSearch").addEventListener("click", () => {
       const q = document.getElementById("searchInput").value.trim();
@@ -1222,19 +1626,6 @@
     document.getElementById("btnPagePrev").addEventListener("click", () => go({ page: Math.max(1, state.page - 1) }));
     document.getElementById("btnPageNext").addEventListener("click", () => go({ page: state.page + 1 }));
 
-    // Graph toolbar
-    document.getElementById("btnGraphZoomIn").addEventListener("click", () => { if (cy) cy.zoom({ level: cy.zoom() * 1.25, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); });
-    document.getElementById("btnGraphZoomOut").addEventListener("click", () => { if (cy) cy.zoom({ level: cy.zoom() * 0.8, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); });
-    document.getElementById("btnGraphFit").addEventListener("click", () => { if (cy) cy.fit(undefined, 36); });
-    document.getElementById("btnGraphExpand").addEventListener("click", () => {
-      if (state.selected_kind === "object" && state.selected_id) {
-        go({ space: "universe", opened_obj_id: state.selected_id, mode: "graph" });
-      } else if (state.selected_kind === "taxonomy" && state.selected_id) {
-        go({ space: "universe", tax_id: state.selected_id, opened_obj_id: null, mode: "graph" });
-      }
-    });
-
-    // Stack Obsidia controls
     document.getElementById("btnStackRun").addEventListener("click", () => {
       const q = document.getElementById("stackInput").value.trim();
       if (q) go({ space: "stack", stack_q: q });
@@ -1242,7 +1633,7 @@
     document.getElementById("stackInput").addEventListener("keydown", e => {
       if (e.key === "Enter") document.getElementById("btnStackRun").click();
     });
-    document.querySelectorAll("#stackPresets .preset-chip").forEach(btn => {
+    document.querySelectorAll("#stackPresets .starter-chip").forEach(btn => {
       btn.addEventListener("click", () => {
         const q = btn.getAttribute("data-q");
         document.getElementById("stackInput").value = q;
@@ -1250,7 +1641,6 @@
       });
     });
 
-    // Keyboard shortcuts (File Explorer ergonomics: Alt+Left, Alt+Right, Alt+Up)
     window.addEventListener("keydown", e => {
       if (e.altKey && e.key === "ArrowLeft") { e.preventDefault(); window.history.back(); }
       else if (e.altKey && e.key === "ArrowRight") { e.preventDefault(); window.history.forward(); }
@@ -1262,7 +1652,7 @@
       try {
         const st = ev.state || parseInitialState();
         state = Object.assign({}, state, st);
-        await renderApp(st.zoom, st.pan, false);
+        await renderApp(false);
       } finally {
         isPopping = false;
       }
@@ -1270,7 +1660,7 @@
 
     state = parseInitialState();
     commitHistory({}, true);
-    await renderApp(null, null, false);
+    await renderApp(false);
   }
 
   window.addEventListener("DOMContentLoaded", boot);

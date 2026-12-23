@@ -3,34 +3,34 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universal World Graph — Knowledge Explorer V1.22</title>
-  <link rel="stylesheet" href="/v122/styles.css" onerror="this.href='styles.css'" />
-  <script src="/v122/cytoscape.min.js" onerror="var s=document.createElement('script');s.src='cytoscape.min.js';document.head.appendChild(s);"></script>
+  <title>Universal World Graph — Knowledge Explorer V1.22.1</title>
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
 <div class="app-shell">
-  <!-- PERMANENT EXPLORER TOP BAR -->
+  <!-- PERMANENT EXPLORER TOP BAR (V1.12/V1.13 Aesthetics + File Explorer Navigation) -->
   <header class="topbar">
     <div class="top-row top-row-primary">
-      <div class="brand" id="btnHomeBrand" title="Accueil — 34 arbres fondateurs">
+      <div class="brand" id="btnHomeBrand" title="Accueil — Constellation &amp; 34 arbres fondateurs">
         <span class="brand-dot"></span>
-        <span>UWG Knowledge Explorer</span>
+        <h1>Universal World Graph</h1>
+        <span class="brand-sub">Explorateur Tree34 · V1.22.1</span>
       </div>
 
       <!-- ONLY 2 MAIN SPACES -->
       <nav class="space-tabs" role="tablist">
         <button class="space-btn active" id="tabUniverse" data-space="universe" role="tab">Univers de la connaissance</button>
-        <button class="space-btn" id="tabStack" data-space="stack" role="tab">Stack Obsidia</button>
+        <button class="space-btn stack-tab" id="tabStack" data-space="stack" role="tab">Stack Obsidia</button>
       </nav>
 
       <div class="top-spacer"></div>
-      <span class="gov-badge" id="govBadge" title="Consommateur en lecture seule sans autorité d'écriture">Lecture seule · KX108</span>
+      <span class="status-pill" id="govBadge" title="Consommateur en lecture seule sans autorité d'écriture">Lecture seule · Tree34 · KX108 intact</span>
     </div>
 
     <div class="top-row top-row-address" id="explorerAddressRow">
       <!-- EXPLORER NAVIGATION CONTROLS -->
       <div class="nav-actions" id="explorerNavActions">
-        <button class="icon-btn" id="btnHome" title="Accueil (34 arbres)">⌂</button>
+        <button class="icon-btn" id="btnHome" title="Accueil (Constellation des 34 arbres)">⌂</button>
         <button class="icon-btn" id="btnBack" title="Précédent (Alt+←)">◀</button>
         <button class="icon-btn" id="btnFwd" title="Suivant (Alt+→)">▶</button>
         <button class="icon-btn" id="btnParent" title="Remonter au parent (Alt+↑)">↑</button>
@@ -42,15 +42,15 @@
 
       <!-- PERMANENT SEARCH -->
       <div class="search-box" id="explorerSearchBox">
-        <input type="search" id="searchInput" placeholder="Rechercher une notion, une loi, un domaine..." />
-        <button class="btn-accent" id="btnSearch">Chercher</button>
+        <input type="search" id="searchInput" class="search-input" placeholder="Rechercher une notion, une loi, un domaine..." />
+        <button class="btn-primary" id="btnSearch">Explorer</button>
       </div>
 
-      <!-- LIST / CARDS / GRAPH SWITCHER -->
+      <!-- VISUAL (V1.12/V1.13 DEFAULT) / CARDS / LIST SWITCHER -->
       <div class="view-switcher" id="viewSwitcher" role="group" aria-label="Mode d'affichage">
-        <button class="mode-pill active" data-mode="list" id="modeList" title="Vue Liste organisée">☰ Liste</button>
-        <button class="mode-pill" data-mode="cards" id="modeCards" title="Vue Cartes (V1.12/V1.13)">⊞ Cartes</button>
-        <button class="mode-pill" data-mode="graph" id="modeGraph" title="Vue Graphe dynamique intégré">◎ Graphe</button>
+        <button class="mode-pill active" data-mode="visual" id="modeVisual" title="Vue Visuelle V1.12/V1.13 (Constellation + Cartes)">◎ Visuel</button>
+        <button class="mode-pill" data-mode="cards" id="modeCards" title="Vue Cartes V1.13 (Groupes &amp; Notions)">⊞ Cartes</button>
+        <button class="mode-pill" data-mode="list" id="modeList" title="Vue Liste de l'explorateur">☰ Liste</button>
       </div>
     </div>
   </header>
@@ -58,179 +58,205 @@
   <!-- SPACE 1: UNIVERS DE LA CONNAISSANCE -->
   <section class="space-panel active" id="spaceUniverse">
     <div class="explorer-grid">
-      <!-- LEFT COLUMN: TREE34 + FAVORITES + RECENTS -->
+      <!-- LEFT COLUMN: 34 TREES + 98 SUB-DOMAINS + FAVORITES + RECENTS -->
       <aside class="sidebar">
         <div class="sidebar-search-wrap">
-          <input type="search" id="sidebarFilter" placeholder="Filtrer l'arborescence..." />
+          <input type="search" id="sidebarFilter" placeholder="Filtrer les 34 arbres et 98 sous-domaines..." />
         </div>
         <div class="sidebar-scroll">
           <details class="side-section" id="secFavorites" open>
             <summary><span>★ Favoris</span><span class="count-pill" id="favCount">0</span></summary>
-            <div class="side-list" id="favoritesList"><div class="empty-mini">Aucun favori enregistré.</div></div>
+            <div class="side-list" id="favoritesList"><div class="side-empty">Épinglez une fiche depuis l'aperçu.</div></div>
           </details>
           <details class="side-section" id="secRecents">
-            <summary><span>🕒 Récents</span><span class="count-pill" id="recCount">0</span></summary>
-            <div class="side-list" id="recentsList"><div class="empty-mini">Aucun parcours récent.</div></div>
+            <summary><span>◷ Récents</span><span class="count-pill" id="recCount">0</span></summary>
+            <div class="side-list" id="recentsList"><div class="side-empty">Aucune navigation récente.</div></div>
           </details>
-          <div class="side-divider">34 Arbres &amp; 98 Sous-domaines</div>
+          <div class="side-divider">34 ARBRES &amp; 98 SOUS-DOMAINES</div>
           <div id="treeNav"></div>
         </div>
       </aside>
 
-      <!-- CENTER COLUMN: KNOWLEDGE EXPLORER (LIST / CARDS / INTEGRATED GRAPH) -->
+      <!-- CENTER COLUMN: V1.12/V1.13 VISUAL CONSTELLATION & MIND-MAP + CARDS + LIST ALTERNATIVE -->
       <main class="center-pane">
         <div class="center-toolbar">
-          <div class="folder-heading">
-            <h1 id="centerTitle">Univers de la connaissance</h1>
-            <span class="sub-caption" id="centerSubtitle">34 arbres fondateurs · double-cliquez pour ouvrir, un clic pour l'aperçu</span>
+          <div class="center-heading">
+            <h2 id="centerTitle">Tout l'univers UWG — 34 Arbres fondateurs &amp; 98 sous-domaines</h2>
+            <span id="centerSubtitle" class="muted">Constellation visuelle V1.12/V1.13 synchronisée avec l'explorateur Tree34</span>
           </div>
-          <div class="filter-strip">
-            <select id="filterNature" class="sel-ctrl" title="Filtrer par nature">
-              <option value="ALL">Tout (hors technique)</option>
-              <option value="KNOWLEDGE">Connaissances</option>
+          <div class="filter-bar">
+            <select id="filterNature" title="Filtrer par nature">
+              <option value="ALL">Toutes natures (hors technique)</option>
+              <option value="KNOWLEDGE">Connaissances &amp; Notions</option>
               <option value="LAW_OR_EQUATION">Lois &amp; Équations</option>
-              <option value="COMPLETE_NOTION">Notions</option>
-              <option value="PROPOSITION">Propositions</option>
-              <option value="METHOD_OR_OPERATOR">Méthodes</option>
-              <option value="PROOF_OR_EVIDENCE">Preuves</option>
-              <option value="MEMORY_OR_SOURCE">Mémoires &amp; Sources</option>
-              <option value="LINGUISTIC_FRAGMENT">Fragments</option>
-              <option value="EXECUTION_TRACE">Traces</option>
+              <option value="METHOD_OR_OPERATOR">Méthodes &amp; Opérateurs</option>
+              <option value="PROOF">Preuves &amp; Sources</option>
+              <option value="MEMORY">Mémoires &amp; Repères</option>
             </select>
-            <select id="filterTier" class="sel-ctrl" title="Filtrer par statut">
+            <select id="filterTier" title="Filtrer par statut de vérification">
               <option value="ALL">Tous statuts</option>
-              <option value="ESTABLISHED_CANONICAL">Établi</option>
-              <option value="CONFIRMED_MULTI_EVIDENCE">Corroboré</option>
-              <option value="CANDIDATE_SINGLE_SIGNAL">Candidat</option>
+              <option value="ESTABLISHED_CANONICAL">Établi (canonique)</option>
+              <option value="CONFIRMED_MULTI_EVIDENCE">Corroboré (Anti-Ouroboros)</option>
+              <option value="CANDIDATE_SINGLE_SIGNAL">Candidat (signal unique)</option>
             </select>
-            <select id="sortSelect" class="sel-ctrl" title="Trier l'affichage">
+            <select id="sortSelect" title="Trier les éléments">
               <option value="relevance">Tri : Pertinence</option>
-              <option value="name">Tri : Nom (A→Z)</option>
+              <option value="alpha">Tri : Alphabétique</option>
               <option value="connections">Tri : Connexions</option>
-              <option value="nature">Tri : Nature</option>
             </select>
-            <label class="chk-ctrl" title="Afficher les traces techniques et fragments non identifiés">
+            <label class="toggle-chip" title="Afficher les traces techniques (masquées par défaut)">
               <input type="checkbox" id="chkTech" /> Technique
             </label>
-            <button class="mini-btn" id="btnCrossFilter" title="Mettre en avant les ponts inter-arbres">Ponts inter-arbres</button>
+            <button class="tool-btn" id="btnCrossFilter" title="Mettre en évidence uniquement les ponts inter-arbres">⇄ Ponts inter-arbres</button>
           </div>
         </div>
 
-        <!-- CONTENT VIEWPORT (SWITCHES CLEANLY BETWEEN LIST / CARDS / GRAPH) -->
-        <div class="center-viewport">
+        <div class="center-body">
           <div class="loading-bar" id="loadingBar"></div>
 
-          <!-- MODE 1: FILE-EXPLORER LIST (DEFAULT) -->
-          <div class="view-layer active" id="viewList">
-            <table class="explorer-table">
+          <!-- MODE 1 (DEFAULT): RICH V1.12 / V1.13 VISUAL CANVAS + CARDS -->
+          <div class="view-layer active" id="viewVisual">
+            <!-- Root Macro Constellation + Group Cards (V1.13 signature component) -->
+            <div id="visualRootWrap" class="visual-root-wrap">
+              <div class="macro-grid">
+                <div class="macro-canvas-card">
+                  <div class="macro-canvas-head">
+                    <span id="macroCanvasTitle">Constellation globale des 8 familles &amp; 34 arbres fondateurs Tree34</span>
+                    <div class="tool-group">
+                      <button class="tool-btn active" id="btnMacroFamilies">8 Familles</button>
+                      <button class="tool-btn" id="btnMacroTrees">34 Arbres</button>
+                    </div>
+                  </div>
+                  <div class="svg-stage">
+                    <svg id="macro-svg" viewBox="0 0 840 460" preserveAspectRatio="xMidYMid meet"></svg>
+                    <div class="hint-float">Clic = aperçu &amp; synchro arborescence · Double-clic = plonger dans l'arbre</div>
+                  </div>
+                  <div class="legend-bar" id="macroLegend"></div>
+                </div>
+                <div class="group-cards" id="macroCards"></div>
+              </div>
+
+              <div class="core-strip" id="coreStrip"></div>
+            </div>
+
+            <!-- Folder / Notion Live Mind-Map (V1.12 / V1.13 signature SVG component) + Integrated Cards -->
+            <div id="visualMapWrap" class="visual-map-wrap" style="display:none;">
+              <div class="canvas-card">
+                <div class="canvas-toolbar">
+                  <div class="tool-group">
+                    <span class="canvas-title-badge" id="mapCanvasTitle">Carte vivante</span>
+                    <button class="tool-btn active" id="btnToggleLabels">Texte des liens</button>
+                  </div>
+                  <div class="tool-group">
+                    <button class="tool-btn" id="btnZoomIn" title="Zoomer">+</button>
+                    <button class="tool-btn" id="btnZoomOut" title="Dézoomer">−</button>
+                    <button class="tool-btn" id="btnResetView" title="Recentrer la carte">Recentrer</button>
+                    <button class="tool-btn" id="btnSwitchList">☰ Vue Liste</button>
+                  </div>
+                </div>
+                <div class="svg-wrap" id="svg-wrap">
+                  <svg id="graph-svg" viewBox="0 0 960 490" preserveAspectRatio="xMidYMid meet"></svg>
+                  <div class="edge-tooltip" id="edge-tooltip"></div>
+                  <div class="hint-float">Clic = aperçu &amp; synchro dossier · Double-clic = naviguer · Glisser = déplacer</div>
+                </div>
+                <div class="legend-bar" id="mapLegend"></div>
+              </div>
+
+              <div class="sub-cards-section">
+                <div class="sub-cards-head">
+                  <span id="subCardsTitle">Sous-domaines &amp; connaissances de ce dossier</span>
+                  <span class="muted" id="subCardsHint">Clic = aperçu · Double-clic = ouvrir</span>
+                </div>
+                <div class="cards-grid" id="visualSubCards"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODE 2: FULL CARDS GRID (V1.13 .gcard) -->
+          <div class="view-layer" id="viewCards">
+            <div class="cards-grid" id="cardsGrid"></div>
+          </div>
+
+          <!-- MODE 3: FILE EXPLORER LIST ALTERNATIVE -->
+          <div class="view-layer" id="viewList">
+            <table class="explorer-table" aria-label="Explorateur de connaissances">
               <thead>
                 <tr>
-                  <th style="width:44%">Nom</th>
+                  <th style="width:43%">Nom</th>
                   <th style="width:16%">Nature</th>
-                  <th style="width:16%">Domaine</th>
-                  <th style="width:14%">Statut</th>
-                  <th style="width:10%;text-align:right;">Connexions</th>
+                  <th style="width:18%">Domaine / Arbre</th>
+                  <th style="width:13%">Statut</th>
+                  <th style="width:10%;text-align:right">Connexions</th>
                 </tr>
               </thead>
               <tbody id="listBody"></tbody>
             </table>
           </div>
 
-          <!-- MODE 2: V1.12/V1.13 INSPIRED CARDS -->
-          <div class="view-layer" id="viewCards">
-            <div class="cards-grid" id="cardsGrid"></div>
-          </div>
-
-          <!-- MODE 3: INTEGRATED DYNAMIC GRAPH (NON-IMPOSED) -->
-          <div class="view-layer graph-layer" id="viewGraph">
-            <div class="graph-hud">
-              <div class="graph-legend">
-                <span><i class="dot" style="background:#38bdf8"></i>Arbre / Sous-domaine</span>
-                <span><i class="dot" style="background:#60a5fa"></i>Notion</span>
-                <span><i class="dot" style="background:#34d399"></i>Loi / Équation</span>
-                <span><i class="dot" style="background:#fbbf24"></i>Preuve</span>
-                <span><i class="dot" style="background:#a78bfa"></i>Mémoire / Source</span>
-              </div>
-              <div class="graph-btns">
-                <button class="mini-btn" id="btnGraphExpand" title="Développer les voisins de la sélection">+ Étendre</button>
-                <button class="mini-btn" id="btnGraphZoomIn">+</button>
-                <button class="mini-btn" id="btnGraphZoomOut">−</button>
-                <button class="mini-btn" id="btnGraphFit">Recadrer</button>
-                <button class="mini-btn" id="btnBackToList">← Retour Liste</button>
-              </div>
-            </div>
-            <div id="cy"></div>
-          </div>
-
-          <!-- HONEST ZERO-RESULT OVERLAY -->
+          <!-- HONEST EMPTY / ZERO-HIT OVERLAY -->
           <div class="empty-state" id="emptyState">
             <div class="empty-box">
-              <h3 id="emptyTitle">Aucun résultat</h3>
-              <p id="emptyMessage"></p>
-              <button class="btn-accent" id="btnEmptyHome">Revenir à l'accueil (34 arbres)</button>
+              <h3 id="emptyTitle">Aucun résultat trouvé</h3>
+              <p id="emptyMessage">Aucune connaissance qualifiée ne correspond à cette requête. Aucune notion par défaut n'a été ouverte.</p>
+              <button class="btn-primary" id="btnEmptyHome">Revenir à la constellation des 34 arbres</button>
             </div>
           </div>
         </div>
 
-        <!-- PAGINATION & TELEMETRY FOOTER -->
         <footer class="center-footer">
-          <span id="statusFooter" class="muted">Prêt</span>
+          <span id="statusFooter" class="muted">Chargement du patrimoine Tree34...</span>
           <div class="pager-controls">
-            <button class="mini-btn" id="btnPagePrev" disabled>◀ Précédente</button>
+            <button class="tool-btn" id="btnPagePrev" disabled>◀ Précédente</button>
             <span id="pageLabel" class="muted">Page 1/1</span>
-            <button class="mini-btn" id="btnPageNext" disabled>Suivante ▶</button>
+            <button class="tool-btn" id="btnPageNext" disabled>Suivante ▶</button>
           </div>
         </footer>
       </main>
 
-      <!-- RIGHT COLUMN: CONTEXTUAL PREVIEW -->
-      <aside class="preview-pane">
-        <div class="preview-scroll" id="previewBody">
-          <div class="preview-card">
-            <h3>Aperçu contextuel</h3>
-            <p class="muted">Sélectionnez un arbre, un sous-domaine ou une notion pour consulter sa définition, ses formules, ses relations et ses sources.</p>
+      <!-- RIGHT COLUMN: V1.12/V1.13 HUMAN-READABLE CONTEXTUAL INSPECTOR -->
+      <aside class="inspector-pane">
+        <div class="inspector-scroll" id="previewBody">
+          <div class="inspector-card">
+            <h3>Explorateur Tree34</h3>
+            <p class="muted">Cliquez sur un arbre, une bulle ou une carte pour inspecter sa définition, ses formules, ses preuves et ses ponts vers les autres arbres.</p>
           </div>
         </div>
       </aside>
     </div>
   </section>
 
-  <!-- SPACE 2: STACK OBSIDIA -->
+  <!-- SPACE 2: STACK OBSIDIA (V1.13 Horizontal Stage Cards + Real V1.19/V1.20 Chain) -->
   <section class="space-panel" id="spaceStack">
-    <div class="stack-container">
-      <div class="stack-header-card">
-        <div class="stack-title-row">
+    <div class="stack-shell">
+      <div class="sim-box">
+        <div class="stack-head-row">
           <div>
             <h2>Stack Obsidia — Chaîne réelle V1.19 × V1.20</h2>
-            <p class="muted">Intention → Tree34 → Sélection sémantique → Relations &amp; Conditions → Transmission P1 → Résultat observé</p>
+            <p class="muted" style="margin:3px 0 0;">Question → Intention → Tree34 → Sélection sémantique → Relations &amp; Conditions → Adaptateurs P1 existants → Résultat observé</p>
           </div>
-          <span class="pill-soft" id="stackTransportPill">Mode : Lecture seule · Zéro simulation Brody</span>
+          <span class="status-pill" id="stackTransportPill">Lecture seule · Zéro simulation Brody</span>
         </div>
+
         <div class="stack-input-row">
-          <input type="search" id="stackInput" placeholder="Posez une question ouverte (FR/EN) ou envoyez un objet depuis l'explorateur..." />
-          <button class="btn-accent" id="btnStackRun">Analyser</button>
+          <input type="text" id="stackInput" class="search-input" value="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?" placeholder="Posez une question à la stack Obsidia..." />
+          <button class="btn-green" id="btnStackRun">Analyser en direct ⚡</button>
         </div>
+
         <div class="preset-row" id="stackPresets">
-          <span class="muted">Exemples :</span>
-          <button class="preset-chip" data-q="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?">Oscillateur / RLC</button>
-          <button class="preset-chip" data-q="Comment passer d'une structure grammaticale à une proposition logique vérifiable ?">Grammaire / Sens</button>
-          <button class="preset-chip" data-q="Quelle est la distinction entre une hypothèse et une preuve ?">Hypothèse / Preuve</button>
-          <button class="preset-chip" data-q="Pourquoi le ciel est-il bleu ?">Ciel bleu (lacune)</button>
-          <button class="preset-chip" data-q="Comment l'atmosphère et les gaz à effet de serre influencent-ils le climat terrestre ?">Climat / Effet de serre</button>
-          <button class="preset-chip" data-q="Sous quelles conditions peut-on appliquer la réciprocité ou une transformation inverse ?">Réciprocité / Inverse</button>
+          <span class="muted">Questions de référence :</span>
+          <button class="starter-chip" data-q="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?">Oscillateur / RLC</button>
+          <button class="starter-chip" data-q="Comment analyser la structure grammaticale et le sens d'une proposition en français ?">Grammaire / Sens</button>
+          <button class="starter-chip" data-q="Quelle est la différence entre une hypothèse et une preuve vérifiée ?">Hypothèse / Preuve</button>
+          <button class="starter-chip" data-q="Pourquoi le ciel est-il bleu ?">Ciel bleu (lacune honnête)</button>
+          <button class="starter-chip" data-q="Comment la diffusion thermique et l'effet de serre gouvernent-ils l'équilibre climatique planétaire ?">Climat / Effet de serre</button>
+          <button class="starter-chip" data-q="Quels sont les invariants de symétrie et de réciprocité dans les transformations mathématiques ?">Réciprocité / Inverse</button>
         </div>
       </div>
 
-      <div id="stackResults">
-        <div class="preview-card">
-          <h3>Prêt pour l'analyse en lecture seule</h3>
-          <p class="muted">Chaque étape et chaque connaissance affichée reste cliquable pour rouvrir l'objet correspondant directement dans l'explorateur <b>Univers de la connaissance</b>.</p>
-        </div>
-      </div>
+      <div id="stackResults" class="stack-results"></div>
     </div>
   </section>
 </div>
-
-<script src="/v122/app.js" onerror="var s=document.createElement('script');s.src='app.js';document.body.appendChild(s);"></script>
+<script src="./app.js"></script>
 </body>
 </html>

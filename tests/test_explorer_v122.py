@@ -1,16 +1,15 @@
-"""E2E tests for UWG V1.22 Knowledge Explorer x Rust (V1.21 rollback preserved, V1.22 interactive validation & Rust binary)."""
+"""E2E tests for UWG V1.22 / V1.22.1 Knowledge Explorer x Rust (V1.12/V1.13 visual restoration, native Tauri window proof & rollback)."""
 from __future__ import annotations
 
 import json
 import threading
 import urllib.error
 import urllib.request
-from pathlib import Path
 
 import pytest
 
-from scripts.validate_and_benchmark_v122 import RUST_RELEASE_EXE, run_v122_validation_and_benchmark
 from scripts.validate_ui_v121_browser import find_chrome_binary
+from scripts.validate_v122_1_native_and_visual import RUST_RELEASE_EXE, run_v122_1_validation
 from worldgraph.canonical_storage import CANONICAL_DB_PATH
 from worldgraph.http_api import create_server
 from worldgraph.runtime import RuntimeEngine
@@ -36,23 +35,30 @@ def test_v122_preserves_v121_and_exposes_explorer_routes_and_connections():
         assert "UWG V1.21" in v121_html
         assert 'data-tab="global"' in v121_html
 
-        # 2. V1.22 Knowledge Explorer served cleanly at /v122 with 2 spaces + List/Cards/Graph
+        # 2. V1.22.1 Knowledge Explorer served cleanly at /v122/ (with /v122 redirect, zero onerror hacks)
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v122", timeout=10) as r:
             v122_html = r.read().decode("utf-8")
         assert "Univers de la connaissance" in v122_html
         assert "Stack Obsidia" in v122_html
-        assert 'data-mode="list"' in v122_html
+        assert "onerror=" not in v122_html.lower()
+        assert 'href="./styles.css"' in v122_html
+        assert 'src="./app.js"' in v122_html
+        assert 'data-mode="visual"' in v122_html
         assert 'data-mode="cards"' in v122_html
-        assert 'data-mode="graph"' in v122_html
+        assert 'data-mode="list"' in v122_html
 
-        # 3. Tree34 endpoint exposes connections_count for Explorer columns
+        # 3. V1.22 rollback preserved at /v122-rollback/
+        with urllib.request.urlopen(f"http://127.0.0.1:{port}/v122-rollback/", timeout=10) as r:
+            assert r.status == 200
+
+        # 4. Tree34 endpoint exposes connections_count for Explorer columns
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/obsidia/v120/tree34?tax_id=T11.1.4.1&limit=10", timeout=15) as r:
             d = json.loads(r.read().decode("utf-8"))
         assert d["status"] == "OK"
         assert len(d["sample_qualified_objects"]) >= 1
         assert "connections_count" in d["sample_qualified_objects"][0]
 
-        # 4. Mutations strictly forbidden (HTTP 403)
+        # 5. Mutations strictly forbidden (HTTP 403)
         req = urllib.request.Request(
             f"http://127.0.0.1:{port}/v1/assertions",
             data=json.dumps({"text": "blocked"}).encode("utf-8"),
@@ -75,11 +81,11 @@ def test_v122_preserves_v121_and_exposes_explorer_routes_and_connections():
     reason="Chrome or real V1.18/V1.19 derived layers unavailable",
 )
 def test_v122_interactive_validation_screenshots_and_benchmark():
-    res = run_v122_validation_and_benchmark()
-    assert res["journeys_passed"] == 5
-    assert len(res["screenshots"]) == 4
+    res = run_v122_1_validation()
+    assert res["journeys_passed"] == 4
+    assert len(res["screenshots"]) == 5
     assert res["v121_preserved_at_root"] is True
-    assert res["governance"]["kx108_authority"] == "UNCHANGED"
-    assert res["governance"]["brody_modified"] is False
+    assert res["v122_rollback_preserved"] is True
+    assert res["zero_onerror_handlers"] is True
     if RUST_RELEASE_EXE.is_file():
-        assert res["comparative_measurements"]["v122_native_rust_tauri"]["launched_cleanly"] is True
+        assert res["native_rust_tauri_window_proof"]["styled_dark_ui_confirmed"] is True

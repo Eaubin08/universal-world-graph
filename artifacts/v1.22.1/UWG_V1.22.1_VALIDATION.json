@@ -1,0 +1,93 @@
+{
+  "version": "1.22.1",
+  "timestamp": "2026-12-23T01:04:35.907337+00:00",
+  "canonical_db_bytes_unchanged": 3494367232,
+  "v122_rollback_preserved": true,
+  "v121_preserved_at_root": true,
+  "zero_onerror_handlers": true,
+  "native_rust_tauri_window_proof": {
+    "exe_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\apps\\uwg-explorer-rust\\src-tauri\\target\\release\\uwg-knowledge-explorer.exe",
+    "exe_size_mb": 11.55,
+    "window_title": "Universal World Graph — Knowledge Explorer V1.22.1 (Tree34 · Lecture seule)",
+    "window_size": [
+      1456,
+      959
+    ],
+    "print_window_ok": true,
+    "screenshot_file": "artifacts/v1.22.1/screenshots/01_native_rust_tauri_window.png",
+    "screenshot_bytes": 104666,
+    "dark_theme_pixel_ratio": 0.9477,
+    "bright_white_pixel_ratio": 0.0331,
+    "accent_color_pixel_ratio": 0.0046,
+    "styled_dark_ui_confirmed": true,
+    "capture_elapsed_ms": 8889.9
+  },
+  "screenshots": [
+    {
+      "file": "artifacts/v1.22.1/screenshots/01_native_rust_tauri_window.png",
+      "bytes": 104666,
+      "view": "Véritable fenêtre native Rust/Tauri (uwg-knowledge-explorer.exe)"
+    },
+    {
+      "file": "artifacts/v1.22.1/screenshots/02_accueil_constellation_v113.png",
+      "bytes": 319688,
+      "view": "Accueil — Constellation globale V1.13 + Cartes .gcard + 34 arbres"
+    },
+    {
+      "file": "artifacts/v1.22.1/screenshots/03_exploration_arbre_science_mindmap.png",
+      "bytes": 370287,
+      "view": "Exploration d'un arbre (Science > Physique > Mécanique) — Carte vivante SVG V1.12/V1.13 + Cartes"
+    },
+    {
+      "file": "artifacts/v1.22.1/screenshots/04_relations_interdomaines_oscillator_rlc.png",
+      "bytes": 336463,
+      "view": "Relations entre domaines — Oscillateur <-> RLC (Carte vivante + Inspecteur V1.12/V1.13)"
+    },
+    {
+      "file": "artifacts/v1.22.1/screenshots/05_stack_obsidia_v113_v120.png",
+      "bytes": 146574,
+      "view": "Stack Obsidia — Étapes V1.13 + Chaîne réelle V1.19/V1.20 + Ablation P1"
+    }
+  ],
+  "journeys_passed": 4,
+  "journeys": [
+    {
+      "journey": "J1_ACCUEIL_CONSTELLATION_AND_TREE34_SIDEBAR",
+      "status": "PASS",
+      "observed": {
+        "macro_nodes": 8,
+        "macro_cards": 8,
+        "sidebar_nodes": 44,
+        "visual_default": true
+      }
+    },
+    {
+      "journey": "J2_TREE_EXPLORATION_MINDMAP_AND_SIDEBAR_SYNC",
+      "status": "PASS",
+      "observed": {
+        "path": "Univers (34 arbres)›Science›Physique›Mécanique, Ondes & Systèmes oscillants",
+        "map_nodes": 18,
+        "map_edges": 17,
+        "sub_cards": 15
+      }
+    },
+    {
+      "journey": "J3_INTER_DOMAIN_RELATIONS_AND_MODE_SWITCH_NO_CONTEXT_LOSS",
+      "status": "PASS",
+      "observed": {
+        "oscillator_mindmap_ok": true,
+        "list_alternative_preserved_context": true,
+        "browser_back_restored_visual": true
+      }
+    },
+    {
+      "journey": "J4_STACK_OBSIDIA_V113_STAGES_AND_REAL_V120_PROOF",
+      "status": "PASS",
+      "observed": {
+        "sim_stages_done": 4,
+        "p1_proven": true,
+        "brody_honest_zero": true
+      }
+    }
+  ]
+}
