@@ -2231,6 +2231,49 @@
         '</div>';
     }
 
+    // V1.31 Semantic & Dimensional Lexicon Acquisition Panel (7-Cause Inventory, Multi-Sense Disambiguation, L1->L4, Signed Vars, Recused Analogies)
+    const sem31 = data.semantic_acquisition_v131 || {};
+    const pt31 = sem31.progression_totals || {};
+    const cases31 = sem31.blind_qualification_cases || [];
+    const bsum31 = sem31.blind_qualification_summary || {};
+    if (cases31.length || sem31.status === "OK") {
+      const lex31 = sem31.lexicon_v131_summary || {};
+      const lvls31 = sem31.maturity_4_levels_totals || {};
+      const inv31 = (sem31.v130_locked_inventory_7_causes && sem31.v130_locked_inventory_7_causes.by_root_cause) || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(244,114,182,0.5);">' +
+          '<div class="chain-kicker">Acquisition sémantique V1.31 · Variables signées, désambiguïsation &amp; récusation (' + (bsum31.blind_cases_passed || 0) + '/' + (bsum31.blind_cases_total || cases31.length) + ' PASS)</div>' +
+          cases31.map(c => {
+            const eu = c.uwg_generic_execution || {};
+            const nb = (c.execution_attribution && c.execution_attribution.native_brody_execution) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const valStr = eu.final_value != null ? (String(eu.final_value) + " " + (eu.final_unit || "")).trim() : (eu.status || "—");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(244,114,182,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">UWG V1.31 : <code>' + esc(valStr) + '</code> · Statut : <code>' + esc(eu.status || "—") + '</code></div>' +
+              '<div class="muted" style="font-size:0.69rem;">Brody auto-sél. : <b>' + ((nb.self_executed_methods || []).length) + '/' + ((nb.self_selected_methods || []).length) + '</b> · WP : <code>' + esc((c.organ_receipts && c.organ_receipts.WORLD_PHYSIQUE && c.organ_receipts.WORLD_PHYSIQUE.status) || "—") + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Lexique multi-sens V1.31 · Maturité L1→L4 &amp; Inventaire 7 causes</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Sens extraits : ' + (lex31.total_senses_after_pass_b || 0) + ' (' + (lex31.multi_sense_symbols_preserved_count || 0) + ' multi-sens)</span>' +
+            '<span class="tag t-law">L4 opérationnels : +' + (pt31.l4_new_or_upgraded_operational_contracts_v131 || 0) + ' (total ' + (pt31.total_operational_contracts_combined || 0) + ')</span>' +
+            '<span class="tag t-proof">L2 dim. seuls (non promus) : ' + (pt31.l2_dimensional_only_not_promoted || 0) + '</span>' +
+            '<span class="tag t-conf">Chaînes : ' + (pt31.valid_composable_chains_total || 0) + ' · Récusées : ' + (pt31.recused_abusive_analogies_count || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Inventaire 2 029 verrouillées (7 causes) :</b> Expr <b>' + ((inv31.EXPRESSION && inv31.EXPRESSION.count) || 0) + '</b> · Cible <b>' + ((inv31.VARIABLE_CIBLE && inv31.VARIABLE_CIBLE.count) || 0) + '</b> · Unité <b>' + ((inv31.UNITE && inv31.UNITE.count) || 0) + '</b> · Ambigu <b>' + ((inv31.SYMBOLE_AMBIGU && inv31.SYMBOLE_AMBIGU.count) || 0) + '</b> · Incomp <b>' + ((inv31.INCOMPATIBILITE && inv31.INCOMPATIBILITE.count) || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>Garanties sémantiques V1.31 (zéro fusion globale, zéro &gt;0 artificiel)</b>' +
+            '<div class="muted" style="font-size:0.7rem;">Symboles désambiguïsés : <code>' + esc((pt31.disambiguated_multi_sense_symbols || []).join(", ")) + '</code> · Contrats signés (<code>SIGNED_REAL</code>) : <b>' + (pt31.l4_contracts_with_signed_real_variables || 0) + '</b> · L1 restants : <b>' + fmtNum(lvls31.L1_RECONSTRUCTED_ONLY || 0) + '</b>.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.30 Continuous Automatic Law Acquisition & Compilation Panel (Zero Manual Catalog, Pass 1->2 Unlock, 6 Novel Blind Compositions)
     const acq30 = data.auto_acquisition_v130 || {};
     const pt30 = acq30.progression_totals || {};

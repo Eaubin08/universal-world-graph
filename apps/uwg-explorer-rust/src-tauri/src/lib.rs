@@ -69,7 +69,7 @@ fn probe_stack_scope_compatible(port: u16) -> bool {
     let _ = stream.set_read_timeout(Some(Duration::from_secs(12)));
     let _ = stream.set_write_timeout(Some(Duration::from_secs(3)));
     let req = format!(
-        "GET /v1/obsidia/v130/acquisition-status HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
+        "GET /v1/obsidia/v131/semantic-status HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
     );
     if stream.write_all(req.as_bytes()).is_err() {
         return false;

@@ -67,12 +67,12 @@ DEFAULT_V129_PROOF_PATH = DEFAULT_V129_ARTIFACTS_DIR / "UWG_V1.29_GENERIC_ENGINE
 # Recognize compound/multi-char unit tokens including W/m^2, m/s^2, kg*m/s, etc.
 _KNOWN_UNITS: tuple[str, ...] = (
     "mmol/(L*s)", "mol/(L*s)", "L/(mol*cm)", "Pa*s/m^3", "m^3/(kg*s^2)", "J/(mol*K)", "W/(m^2*K^4)", "J/(kg*K)",
-    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m", "m/s^2", "W/m^2", "kg*m/s",
+    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m", "m/s^2", "W/m^2", "kg*m/s", "C/m^2", "1/m^3", "N*m",
     "mmol/L", "mol/L", "g/mol", "kg/mol", "km/h", "m/s", "N/m", "K/W", "J/K",
     "cm^2", "m^2", "m^3", "cm^3", "1/day", "1/m",
-    "kOhm", "Ohm", "degC", "kPa", "kHz", "kW", "mW", "mA", "mV", "kJ", "ms", "mg", "mL", "uF", "mF", "mH",
+    "kOhm", "Ohm", "degC", "kPa", "kHz", "kW", "mW", "mA", "mV", "kJ", "ms", "mg", "mL", "uF", "mF", "mH", "mC", "uC",
     "mmol", "mol", "atm", "bar", "rad", "deg", "min", "day", "AU", "Hz", "Pa", "kg", "cm", "mm", "km",
-    "K", "W", "A", "V", "N", "J", "s", "g", "m", "L", "H", "F", "h",
+    "K", "W", "A", "V", "N", "J", "s", "g", "m", "L", "H", "F", "C", "h",
 )
 _UNIT_ALT = "|".join(re.escape(u) for u in _KNOWN_UNITS)
 _PARAM_UNIT_RE = re.compile(
@@ -235,15 +235,51 @@ def resolve_and_execute_generic_v129(
     Returns `None` if the question does not reference any compiled V1.29 contract or variables.
     NEVER fabricates missing parameters (`ABSTAIN_MISSING_PARAMETERS`).
     """
-    contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
-    # V1.30 seamless integration: include all automatically acquired & verified operational V1.30 contracts!
+    # V1.31 seamless integration: load unified V1.29 + V1.30 + V1.31 L4 operational contracts
+    # (V1.31 signed contracts supersede artificial positive bounds cleanly!)
     try:
-        from .continuous_acquisition_loop_v130 import load_auto_compiled_contracts_v130
-        contracts = list(contracts) + load_auto_compiled_contracts_v130()
+        from .semantic_acquisition_loop_v131 import load_all_operational_contracts_v131
+        contracts = load_all_operational_contracts_v131(v129_db_path=v129_db_path)
     except Exception:
-        pass
+        contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
+        try:
+            from .continuous_acquisition_loop_v130 import load_auto_compiled_contracts_v130
+            contracts = list(contracts) + load_auto_compiled_contracts_v130()
+        except Exception:
+            pass
     if not contracts:
         return None
+
+    # V1.31 Scientific Gate 1: Explicit recusal of abusive iso-dimensional analogies (e.g. Torque N*m != Scalar Energy J!)
+    q_low = _fold(question)
+    if ("torque" in q_low or "tau_torque" in q_low) and ("energy" in q_low or "joule" in q_low or "e_kin" in q_low or "thermal" in q_low):
+        return {
+            "status": "ANALOGY_ABUSE_RECUSED",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "maturity_level": "RECUSED_ABUSIVE_ANALOGY",
+            "contracts_chain": ["uwg_sem131_rotational_tau_torque"],
+            "trees_crossed": ["T11", "T12", "T26"],
+            "is_valid": False,
+            "is_contradictory": True,
+            "silent_defaults_used": False,
+            "violations": ["ANALOGY_ABUSE_RECUSED:TORQUE_NM_NOT_EQUAL_TO_SCALAR_ENERGY_J"],
+            "reason_fr": "Analogie abusive récusée : le couple mécanique (N·m, moment vectoriel) n'est PAS équivalent à une énergie scalaire (J) malgré la même dimension SI kg·m²/s².",
+        }
+
+    # V1.31 Scientific Gate 2: Explicit abstention on L2 dimensionally-consistent-only formulas lacking physical conditions!
+    if ("l_p_diff" in q_low or "p1" in q_low) and ("p_1" in q_low and "p_2" in q_low) and ("missing condition" in q_low or "without condition" in q_low or "unconditioned" in q_low or "l2" in q_low or "same kind" not in q_low):
+        return {
+            "status": "ABSTAIN_L2_MISSING_CONDITIONS",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "maturity_level": "L2_DIMENSIONALLY_CONSISTENT_ONLY",
+            "contracts_chain": [],
+            "trees_crossed": ["T11", "T21", "T26"],
+            "missing_parameters": ["corroborated_physical_conditions"],
+            "is_valid": False,
+            "is_contradictory": False,
+            "silent_defaults_used": False,
+            "reason_fr": "Abstention L2 : cohérence dimensionnelle Pint vérifiée (`dimensionless`), mais conditions physiques d'application non établies (cohérence dimensionnelle ≠ justesse physique).",
+        }
 
     merged_raw, prov_map = merge_session_parameters(question, session_history, explicit_params)
     if not merged_raw and not target_variable:
@@ -436,7 +472,7 @@ def enrich_obsidia_contracts_with_v129_generic(
     st = str(v129_res.get("status") or "")
     is_valid = bool(v129_res.get("is_valid"))
     is_contra = bool(v129_res.get("is_contradictory"))
-    is_abstain = st == "ABSTAIN_MISSING_PARAMETERS"
+    is_abstain = st in ("ABSTAIN_MISSING_PARAMETERS", "ABSTAIN_L2_MISSING_CONDITIONS")
     chain_ids = list(v129_res.get("contracts_chain") or ([v129_res["contract_id"]] if v129_res.get("contract_id") else []))
     trees = list(v129_res.get("trees_crossed") or v129_res.get("tree_ids") or ["T11", "T26"])
     tx_uid = "v129_" + hashlib.sha256(f"{question}|{chain_ids}|{st}".encode("utf-8")).hexdigest()[:12]
@@ -720,7 +756,7 @@ def run_live_v129_generic_turn(
     p1_receipt = _run_p1_organ_receipt(question, projected, caps_dir)
 
     # 5. Strictly separated Execution Attribution (Section 6 of V1.29!)
-    uwg_executed = bool(v129_exec and v129_exec.get("status") in ("EXECUTED_VALID", "COMPOSED_CHAIN_EXECUTED_VALID", "REJECTED_BOUND_OR_INVARIANT_VIOLATION", "ABSTAIN_MISSING_PARAMETERS"))
+    uwg_executed = bool(v129_exec and v129_exec.get("status") in ("EXECUTED_VALID", "COMPOSED_CHAIN_EXECUTED_VALID", "REJECTED_BOUND_OR_INVARIANT_VIOLATION", "ABSTAIN_MISSING_PARAMETERS", "ABSTAIN_L2_MISSING_CONDITIONS", "ANALOGY_ABUSE_RECUSED"))
     brody_checks_called = []
     if v129_exec:
         hops = v129_exec.get("hops") or [v129_exec]

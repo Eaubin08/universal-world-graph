@@ -374,6 +374,21 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         finally:
                             _db.close()
                     result={"status":"OK","version":"1.30","read_only":True,"count":len(rows_out),"candidates":rows_out}
+                elif parsed.path=="/v1/obsidia/v131/semantic-status":
+                    from .semantic_acquisition_loop_v131 import get_v131_semantic_acquisition_summary
+                    result=get_v131_semantic_acquisition_summary()
+                elif parsed.path=="/v1/obsidia/v131/lexicon":
+                    from .semantic_lexicon_v131 import load_lexicon_by_symbol_v131
+                    sym_f=query.get("symbol",[""])[0].strip()
+                    lex_all=load_lexicon_by_symbol_v131()
+                    if sym_f:
+                        s_out=[s.to_dict() for s in lex_all.get(sym_f,[])]
+                    else:
+                        s_out=[s.to_dict() for lst in lex_all.values() for s in lst][:80]
+                    result={"status":"OK","version":"1.31","read_only":True,"global_symbol_merging_forbidden":True,"count":len(s_out),"senses":s_out}
+                elif parsed.path=="/v1/obsidia/v131/locked-inventory":
+                    from .semantic_lexicon_v131 import inventory_v130_locked_clauses_v131
+                    result=inventory_v130_locked_clauses_v131()
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

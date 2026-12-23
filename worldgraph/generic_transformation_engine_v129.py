@@ -178,6 +178,10 @@ def convert_unit_pint(value: float, from_unit: str | None, to_unit: str) -> tupl
         "K/W": "kelvin/watt", "J/K": "joule/kelvin", "m^2/s": "meter**2/second",
         "Pa*s/m^3": "pascal*second/meter**3", "m^3/s": "meter**3/second",
         "1/day": "1/day", "dimensionless": "dimensionless",
+        "C": "coulomb", "mC": "millicoulomb", "uC": "microcoulomb",
+        "C/m^2": "coulomb/meter**2", "N*m": "newton*meter", "m/s^2": "meter/second**2",
+        "kg*m/s": "kilogram*meter/second", "J/(kg*K)": "joule/(kilogram*kelvin)",
+        "1/m^3": "1/meter**3", "W/m^2": "watt/meter**2", "m^3/kg": "meter**3/kilogram",
     }
     fu_p = alias.get(fu, fu)
     tu_p = alias.get(tu, tu)
