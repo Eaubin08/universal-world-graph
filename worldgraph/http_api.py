@@ -289,6 +289,10 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     from .massive_spreading_contracts_v126 import run_v126_quality_ablation
                     with engine.store._lock:
                         result=run_v126_quality_ablation(engine.store.db)
+                elif parsed.path=="/v1/spreading/v126/blind-eval":
+                    from .blind_eval_v126_1 import run_blind_3arm_comparison_v126_1
+                    with engine.store._lock:
+                        result=run_blind_3arm_comparison_v126_1(engine.store.db)
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

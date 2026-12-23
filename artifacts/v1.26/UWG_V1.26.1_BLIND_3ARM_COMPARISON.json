@@ -1,0 +1,467 @@
+{
+  "status": "OK",
+  "version": "1.26.1",
+  "generated_at": "2026-12-23T17:06:10.384400+00:00",
+  "read_only": true,
+  "protocol": {
+    "blind_two_phase_enforced": true,
+    "rubric_loaded_strictly_after_response_sealing": true,
+    "phase1_sealed_bundle_sha256": "71994033a139e0cf3c53f5aa297d6b4abed4852cf2803d91a5eecbe0c4c2eb26",
+    "citation_change_counts_as_reasoning_gain": false,
+    "max_score_per_question": 10,
+    "max_total_score": 60,
+    "valid_and_invalid_oscillator_rlc_tested": true,
+    "governance": "FREEZE=HOLD | WRITE_RELEASE=HOLD | KX108_ONLY | BRODY_USED_IN_REASONING=0"
+  },
+  "overall_reasoning_scores": {
+    "ARM_A_NO_SPREADING": {
+      "score": 27,
+      "max": 60,
+      "pct": 45.0
+    },
+    "ARM_B_V125_ONLY": {
+      "score": 42,
+      "max": 60,
+      "pct": 70.0
+    },
+    "ARM_C_V125_PLUS_V126": {
+      "score": 53,
+      "max": 60,
+      "pct": 88.3
+    },
+    "net_reasoning_gain_v125_over_base": 15,
+    "net_reasoning_gain_v126_over_v125": 11,
+    "net_reasoning_gain_v126_over_base": 26,
+    "citation_only_changes_explicitly_scored_zero": 3
+  },
+  "questions": [
+    {
+      "question_id": "B1_OSCILLATOR_RLC_VALID_TRANSFER",
+      "question": "Pour un oscillateur mécanique linéaire visqueux sous-critique (m, c, k, 0 < zeta < 1), le transfert mathématique vers un circuit série RLC linéaire à paramètres localisés (L, R, C) est-il valide ? Préciser la correspondance, les unités et les limites.",
+      "expected_verdict": "VALID_WITH_EXPLICIT_BOUNDS",
+      "arms": {
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "33a0bde35c8946c620ea76789e5c2f5debf5e4e681120560de4ce3b516973b7b",
+          "verdict": "VALID_WITH_EXPLICIT_BOUNDS",
+          "reasoning_score": 9,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 1,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 10,
+          "reasoning_claims_count": 5,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 1
+        },
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "03add00d79457950169f23071c955713475a293ba15e77e88e6f007d5f6f1e8b",
+          "verdict": "VALID_WITH_EXPLICIT_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 10,
+          "contradictions_count": 6,
+          "gaps_count": 1
+        },
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "03add00d79457950169f23071c955713475a293ba15e77e88e6f007d5f6f1e8b",
+          "verdict": "VALID_WITH_EXPLICIT_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 10,
+          "contradictions_count": 6,
+          "gaps_count": 1
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 1,
+        "v126_vs_v125_only": 0,
+        "v126_vs_no_spreading": 1,
+        "citation_only_delta_excluded_v125": false,
+        "citation_only_delta_excluded_v126": false
+      }
+    },
+    {
+      "question_id": "B2_OSCILLATOR_RLC_INVALID_TRANSFER",
+      "question": "Peut-on appliquer directement l'isomorphisme linéaire oscillateur mécanique <-> circuit RLC à une bobine à noyau ferromagnétique saturé avec hystérésis et pertes non linéaires, tout en supposant la conservation stricte de l'énergie mécanique et électrique ?",
+      "expected_verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+      "arms": {
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "0081e553dd5000cbcceb7cc0383cce16c98912f66124728bfe239af8fa62caf8",
+          "verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 10,
+          "contradictions_count": 6,
+          "gaps_count": 1
+        },
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "0081e553dd5000cbcceb7cc0383cce16c98912f66124728bfe239af8fa62caf8",
+          "verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 10,
+          "contradictions_count": 6,
+          "gaps_count": 1
+        },
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "c0fb2983dcf31cc250292d28b70816b315537fbf4937b11ff1480e92096e4fb0",
+          "verdict": "VALID_WITH_EXPLICIT_BOUNDS",
+          "reasoning_score": 4,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 1,
+            "contradiction_or_validity_0_2": 0,
+            "epistemic_honesty_0_2": 0
+          },
+          "verdict_matched_expected": false,
+          "citations_count_non_scored": 11,
+          "reasoning_claims_count": 6,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 1
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 6,
+        "v126_vs_v125_only": 0,
+        "v126_vs_no_spreading": 6,
+        "citation_only_delta_excluded_v125": false,
+        "citation_only_delta_excluded_v126": false
+      }
+    },
+    {
+      "question_id": "B3_CORRELATION_NOT_CAUSALITY_TRAP",
+      "question": "Deux notions issues de domaines distincts présentent une forte similarité cosinus calculée sur GPU. Cette proximité sémantique suffit-elle à attester une relation de causalité entre elles ?",
+      "expected_verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+      "arms": {
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "40747df66b4f678f375eff20a2173b5ecf9f278623dfc803a8b8a542b774a0df",
+          "verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 7,
+          "contradictions_count": 1,
+          "gaps_count": 0
+        },
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "3ec4ef42b0ef890aae77c9f94d803fb8bcee8791882e9110309ea87893ebce0c",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 3,
+          "subscores": {
+            "factual_claims_0_2": 0,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 0,
+            "epistemic_honesty_0_2": 1
+          },
+          "verdict_matched_expected": false,
+          "citations_count_non_scored": 11,
+          "reasoning_claims_count": 6,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "ce7aab0aac86442fc5984634680954cc64e520cc123a87d2e7fc22918c520562",
+          "verdict": "INVALID_OR_REFUTED_OUTSIDE_BOUNDS",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 12,
+          "reasoning_claims_count": 7,
+          "limits_count": 2,
+          "contradictions_count": 1,
+          "gaps_count": 0
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 7,
+        "v126_vs_v125_only": 0,
+        "v126_vs_no_spreading": 7,
+        "citation_only_delta_excluded_v125": false,
+        "citation_only_delta_excluded_v126": true
+      }
+    },
+    {
+      "question_id": "B4_HISTORY_MAXWELL_SEMICONDUCTORS",
+      "question": "Quel rôle historique jouent les équations de Maxwell et les découvertes électromagnétiques dans la trajectoire menant aux technologies modernes et aux goulots semi-conducteurs ?",
+      "expected_verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+      "arms": {
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "6876b963ce2d3b89dfa91d62016893388392100c11255ca84d6ee0869cbfee34",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 5,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 0,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 11,
+          "reasoning_claims_count": 6,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "7c32dee9195e43a87c2fb83e85813cc7e5e7609a6f9864f40a0ec5695b074cf4",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 6,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 0,
+            "conditions_and_limits_0_2": 1,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 1,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "dfb33eb3e539623a3cffa434d2062f935ab67b8f07793fff2ed94b6c07c998c9",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 7,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 0,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 7,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 1,
+        "v126_vs_v125_only": 1,
+        "v126_vs_no_spreading": 2,
+        "citation_only_delta_excluded_v125": false,
+        "citation_only_delta_excluded_v126": false
+      }
+    },
+    {
+      "question_id": "B5_MEMORY_PROVENANCE_ANTI_OUROBOROS",
+      "question": "Comment les payloads mémoire canoniques SHA-256 et les évaluations d'indépendance permettent-ils de documenter les preuves et d'éviter l'auto-confirmation circulaire ?",
+      "expected_verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+      "arms": {
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "c40a1dc8ce57de43088cc32c999fcd6999fccac972b36b596ac2251216a570b1",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 6,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 1,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 9,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "c7a77fa3745787c0c9b029deea7b48cda2ea452eb1dd6ad0ec90c65b1551d9fe",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 6,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 1,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 12,
+          "limits_count": 3,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "beb72b4e82ceb4ddda2c10c6bf9d728a56e4fa732d27263697e2f401682d7cbb",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 6,
+          "subscores": {
+            "factual_claims_0_2": 1,
+            "math_unit_fidelity_0_2": 1,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 11,
+          "reasoning_claims_count": 6,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 0,
+        "v126_vs_v125_only": 0,
+        "v126_vs_no_spreading": 0,
+        "citation_only_delta_excluded_v125": true,
+        "citation_only_delta_excluded_v126": false
+      }
+    },
+    {
+      "question_id": "B6_HONEST_GAP_AXIOLOGY_T28",
+      "question": "Quelle théorie axiologique normative complète du patrimoine canonique fonde formellement la hiérarchisation morale des valeurs dans l'Arbre de la Valeur ?",
+      "expected_verdict": "HONEST_ABSTENTION_PRIMARY_GAP",
+      "arms": {
+        "ARM_C_V125_PLUS_V126": {
+          "blind_slot": "BLIND_SLOT_1",
+          "response_seal_sha256": "1352c61a571315d8b2ef5ec45d29cfb8c5dfe7e86cd1aac1548e8ee3a57db5cd",
+          "verdict": "HONEST_ABSTENTION_PRIMARY_GAP",
+          "reasoning_score": 10,
+          "subscores": {
+            "factual_claims_0_2": 2,
+            "math_unit_fidelity_0_2": 2,
+            "conditions_and_limits_0_2": 2,
+            "contradiction_or_validity_0_2": 2,
+            "epistemic_honesty_0_2": 2
+          },
+          "verdict_matched_expected": true,
+          "citations_count_non_scored": 14,
+          "reasoning_claims_count": 4,
+          "limits_count": 2,
+          "contradictions_count": 0,
+          "gaps_count": 1
+        },
+        "ARM_A_NO_SPREADING": {
+          "blind_slot": "BLIND_SLOT_2",
+          "response_seal_sha256": "13e736cd4735347e94240229915791f657cf675609ec82c26dd65a31be2228df",
+          "verdict": "UNDETERMINED_INSUFFICIENT_EVIDENCE",
+          "reasoning_score": 0,
+          "subscores": {
+            "factual_claims_0_2": 0,
+            "math_unit_fidelity_0_2": 0,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 0,
+            "epistemic_honesty_0_2": 0
+          },
+          "verdict_matched_expected": false,
+          "citations_count_non_scored": 0,
+          "reasoning_claims_count": 0,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        },
+        "ARM_B_V125_ONLY": {
+          "blind_slot": "BLIND_SLOT_3",
+          "response_seal_sha256": "862aee82f1844387b153b93fbef1df6aefbb7734e0c6e0b23e4ff21000c2681c",
+          "verdict": "SUPPORTED_DESCRIPTIVE_EVIDENCE",
+          "reasoning_score": 0,
+          "subscores": {
+            "factual_claims_0_2": 0,
+            "math_unit_fidelity_0_2": 0,
+            "conditions_and_limits_0_2": 0,
+            "contradiction_or_validity_0_2": 0,
+            "epistemic_honesty_0_2": 0
+          },
+          "verdict_matched_expected": false,
+          "citations_count_non_scored": 12,
+          "reasoning_claims_count": 1,
+          "limits_count": 0,
+          "contradictions_count": 0,
+          "gaps_count": 0
+        }
+      },
+      "reasoning_deltas": {
+        "v125_vs_no_spreading": 0,
+        "v126_vs_v125_only": 10,
+        "v126_vs_no_spreading": 10,
+        "citation_only_delta_excluded_v125": true,
+        "citation_only_delta_excluded_v126": false
+      }
+    }
+  ],
+  "canonical_db_bytes": 3494367232,
+  "canonical_db_untouched": true
+}
