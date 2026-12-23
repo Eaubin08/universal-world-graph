@@ -326,6 +326,28 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     with engine.store._lock:
                         tx=detect_and_compute_parametric_transformation_v128(engine.store.db,q_txt)
                     result={"status":"OK" if tx else "NO_PARAMETRIC_MODEL_MATCHED","version":"1.28","read_only":True,"question":q_txt,"transformation":tx}
+                elif parsed.path=="/v1/obsidia/v129/engine-status":
+                    from .v129_brody_generic_coordinator import get_v129_engine_status
+                    result=get_v129_engine_status()
+                elif parsed.path=="/v1/obsidia/v129/contracts":
+                    from .v129_patrimony_compiler import load_compiled_contracts_v129
+                    dom_f=query.get("domain",[""])[0].strip().lower()
+                    vc_f=query.get("validity_class",[""])[0].strip().upper()
+                    all_c=load_compiled_contracts_v129()
+                    filtered_c=[
+                        c.to_dict() for c in all_c
+                        if (not dom_f or dom_f in c.domain.lower())
+                        and (not vc_f or c.validity_class.upper()==vc_f)
+                    ]
+                    result={"status":"OK","version":"1.29","read_only":True,"count":len(filtered_c),"contracts":filtered_c}
+                elif parsed.path=="/v1/obsidia/v129/compose":
+                    from .v129_brody_generic_coordinator import resolve_and_execute_generic_v129
+                    q_txt=query.get("q",[""])[0]
+                    tgt_v=query.get("target",[""])[0].strip() or None
+                    broken_raw=query.get("broken_invariants",[""])[0]
+                    broken_l=[x.strip() for x in broken_raw.split(",") if x.strip()] if broken_raw else []
+                    res_c=resolve_and_execute_generic_v129(q_txt,target_variable=tgt_v,broken_invariants=broken_l)
+                    result={"status":"OK" if res_c else "NO_GENERIC_CONTRACT_MATCHED","version":"1.29","read_only":True,"question":q_txt,"execution":res_c}
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

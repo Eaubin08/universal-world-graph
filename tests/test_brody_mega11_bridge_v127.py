@@ -151,7 +151,7 @@ def test_v127_live_brody_mega11_proof_and_honest_used_in_reasoning_gating(tmp_pa
         st_empty = get_bridge_status_v127(cc, proof_path=tmp_path / "missing.json")
         assert st_empty["brody_used_in_reasoning_attested_turns"] == 0
         scope = build_obsidia_stack_scope_v122_2(cc)
-        assert scope["version"] in ("1.27", "1.28")
+        assert scope["version"] in ("1.27", "1.28", "1.29")
         assert scope["governance"]["brody_used_in_reasoning"] >= 3
         assert scope["counts"]["used_in_reasoning"] >= 3
     finally:

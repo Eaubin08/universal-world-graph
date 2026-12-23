@@ -2231,6 +2231,49 @@
         '</div>';
     }
 
+    // V1.29 Generic Transformation Engine Panel (20 Compiled Contracts, 193/2928 Audit, 6 Cross-Tree Chains, Strict Execution Attribution)
+    const gen29 = data.generic_v129 || {};
+    const comp29 = gen29.compiler_summary || {};
+    const cases29 = gen29.generalization_cases || [];
+    const gsum29 = gen29.generalization_proof_summary || {};
+    if (cases29.length || comp29.status === "OK") {
+      const a193 = (comp29.audit_193_ready_relations && comp29.audit_193_ready_relations.breakdown) || {};
+      const d2928 = comp29.deepened_2928_conditioned_relations || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(56,189,248,0.5);">' +
+          '<div class="chain-kicker">Moteur générique V1.29 · Généralisation hors V1.28 (' + (gsum29.blind_cases_passed || 0) + '/' + (gsum29.blind_cases_total || cases29.length) + ' PASS · Séparation stricte Brody natif vs UWG)</div>' +
+          cases29.map(c => {
+            const eu = c.uwg_generic_execution || {};
+            const nb = (c.execution_attribution && c.execution_attribution.native_brody_execution) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const valStr = eu.final_value != null ? (String(eu.final_value) + " " + (eu.final_unit || "")).trim() : (eu.status || "—");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(56,189,248,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span>' +
+                '<span class="tag t-law">' + esc(eu.validity_class || (eu.validity_classes_crossed || []).join("/") || "—") + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">UWG générique : <code>' + esc(valStr) + '</code> (sauts=' + (eu.hops_count || 1) + ', récip.=' + Boolean(eu.full_chain_reciprocity_verified) + ', dyn_stab=' + String(eu.dynamic_stability_established) + ')</div>' +
+              '<div class="muted" style="font-size:0.69rem;">Brody natif : auto-sél. <b>' + ((nb.self_executed_methods || []).length) + '/' + ((nb.self_selected_methods || []).length) + '</b> · WP : <code>' + esc((c.organ_receipts && c.organ_receipts.WORLD_PHYSIQUE && c.organ_receipts.WORLD_PHYSIQUE.status) || "—") + '</code> · GMS : <code>' + esc((c.organ_receipts && c.organ_receipts.GMS_21D && c.organ_receipts.GMS_21D.status) || "—") + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Compilateur V1.29 (SymPy + Pint) · Audit 193 prêtes &amp; 2 928 conditionnées</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Contrats compilés : ' + (comp29.compiled_executable_contracts_count || 0) + ' (' + (comp29.compiled_domains_count || 0) + ' dom.)</span>' +
+            '<span class="tag t-law">Chaînes Pint inter-arbres : ' + (comp29.composable_cross_tree_chains_count || 0) + '</span>' +
+            '<span class="tag t-proof">193 prêtes → compilées : ' + (a193.COMPILED_EXECUTABLE || 0) + '</span>' +
+            '<span class="tag t-conf">2 928 garde-fous actifs : ' + (d2928["STATUS::ACTIVE_GUARDRAIL_CONDITION"] || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Verrous honnêtes (193 prêtes) :</b> Unités/cible manquantes <b>' + (a193.LOCKED_NEEDS_UNITS_AND_TARGET_BINDING || 0) + '</b> · OCR/LaTeX non parseables <b>' + (a193.LOCKED_UNPARSEABLE_EXPRESSION || 0) + '</b> · Modèles composites <b>' + (a193.LOCKED_COMPOSITE_OR_QUALITATIVE_MODEL || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>Attribution d\'exécution séparée &amp; validité scientifique</b>' +
+            '<div class="muted" style="font-size:0.7rem;"><code>NATIVE_BRODY_EXECUTION</code> : <b>' + (gsum29.native_brody_execution_cases || 0) + '/' + (gsum29.blind_cases_total || 0) + '</b> (auto-sél. exéc. <b>' + (gsum29.brody_self_selection_executed_cases || 0) + '</b>) · <code>UWG_GENERIC_ENGINE_EXECUTION</code> : <b>' + (gsum29.uwg_generic_engine_execution_cases || 0) + '/' + (gsum29.blind_cases_total || 0) + '</b> · Zéro défaut silencieux : <b>' + (gsum29.zero_silent_defaults_enforced ? "OUI" : "NON") + '</b>.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.28 Active Cognitive Exploitation Panel (Parametric Cross-Domain Transformations, Deepening & T28 Separated Audit)
     const exp28 = data.exploitation_v128 || {};
     const expTurns28 = exp28.live_turns || [];
