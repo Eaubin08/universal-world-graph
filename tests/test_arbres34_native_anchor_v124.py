@@ -100,7 +100,7 @@ def test_v124_stack_scope_and_readonly_http_endpoint() -> None:
     finally:
         conn.close()
 
-    assert scope["version"] in {"1.24", "1.25"}
+    assert scope["version"] in {"1.24", "1.25", "1.26"}
     assert len(scope["native_34_anchor"]["trees"]) == 34
     assert len(scope["native_34_anchor"]["families"]) == 8
     assert scope["counts"]["adapter_available"] > 0

@@ -69,7 +69,7 @@ fn probe_stack_scope_compatible(port: u16) -> bool {
     let _ = stream.set_read_timeout(Some(Duration::from_secs(12)));
     let _ = stream.set_write_timeout(Some(Duration::from_secs(3)));
     let req = format!(
-        "GET /v1/spreading/v125/summary HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
+        "GET /v1/spreading/v126/summary HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
     );
     if stream.write_all(req.as_bytes()).is_err() {
         return false;
@@ -317,7 +317,7 @@ fn prefs_record_recent(state: State<'_, AppState>, item: ExplorerBookmark) -> Lo
 #[tauri::command]
 async fn app_telemetry(state: State<'_, AppState>) -> Result<RuntimeTelemetry, String> {
     Ok(RuntimeTelemetry {
-        app_version: "1.25.0",
+        app_version: "1.26.0",
         uptime_ms: state.started_at.elapsed().as_millis(),
         cache: state.api.metrics().await,
         governance: "FREEZE=HOLD | WRITE_RELEASE=HOLD | READ_ONLY_CONSUMER | KX108_UNCHANGED",

@@ -259,6 +259,36 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     from .spreading_contracts_v125 import run_unseen_questions_ablation_v125
                     with engine.store._lock:
                         result=run_unseen_questions_ablation_v125(engine.store.db)
+                elif parsed.path=="/v1/spreading/v126/summary":
+                    from .massive_spreading_contracts_v126 import get_spreading_v126_summary
+                    result=get_spreading_v126_summary()
+                elif parsed.path=="/v1/spreading/v126/relations":
+                    from .massive_spreading_contracts_v126 import query_v126_relations
+                    tid_raw=query.get("tree_id",[None])[0]
+                    result=query_v126_relations(
+                        relation_type=query.get("type",["ALL"])[0],
+                        angle=query.get("angle",["ALL"])[0],
+                        tree_id=int(tid_raw) if (tid_raw and str(tid_raw).isdigit()) else None,
+                        node_id=query.get("node_id",[""])[0],
+                        cross_tree_only=query.get("cross_tree",["0"])[0].lower() in {"1","true","yes"},
+                        limit=int(query.get("limit",[40])[0]),
+                    )
+                elif parsed.path=="/v1/spreading/v126/paths":
+                    from .massive_spreading_contracts_v126 import query_v126_higher_order_paths
+                    tid_raw=query.get("tree_id",[None])[0]
+                    ord_raw=query.get("order",[None])[0]
+                    result=query_v126_higher_order_paths(
+                        path_order=int(ord_raw) if (ord_raw and str(ord_raw).isdigit()) else None,
+                        tree_id=int(tid_raw) if (tid_raw and str(tid_raw).isdigit()) else None,
+                        limit=int(query.get("limit",[25])[0]),
+                    )
+                elif parsed.path=="/v1/spreading/v126/organ-circulation":
+                    from .massive_spreading_contracts_v126 import export_v126_organ_circulation
+                    result=export_v126_organ_circulation()
+                elif parsed.path=="/v1/spreading/v126/ablation":
+                    from .massive_spreading_contracts_v126 import run_v126_quality_ablation
+                    with engine.store._lock:
+                        result=run_v126_quality_ablation(engine.store.db)
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

@@ -2086,11 +2086,17 @@
 
     const c = data.counts || {};
     const sp = (data.spreading_v125 && data.spreading_v125.before_after) || {};
+    const sp26 = data.spreading_v126 || {};
+    const rp26 = sp26.relations_and_paths_evolution || {};
+    const iso26 = sp26.isolated_nodes_evolution || {};
+    const totRels = rp26.combined_typed_relations_total || sp.typed_relations_total || 0;
+    const totPaths = rp26.combined_exploitable_paths || sp.controlled_multihop_paths || 0;
     document.getElementById("stackCountsBar").innerHTML =
-      '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json connectés aux adaptateurs P1">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacunes</span>' +
+      '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json connectés aux adaptateurs P1">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacune</span>' +
       '<span class="tag t-est">Adaptateur P1 : ' + (c.adapter_available || 0) + '</span>' +
-      (sp.typed_relations_total ? '<span class="tag t-law" title="Relations typées V1.25 (12 familles qualifiées + Anti-Ouroboros)">Relations V1.25 : ' + fmtNum(sp.typed_relations_total) + '</span>' : '') +
-      (sp.controlled_multihop_paths ? '<span class="tag t-proof" title="Chemins de propagation contrôlée multi-arbres">Chemins : ' + sp.controlled_multihop_paths + '</span>' : '') +
+      (totRels ? '<span class="tag t-law" title="Relations typées cumulées V1.25+V1.26 (12 familles + 7 angles)">Relations : ' + fmtNum(totRels) + '</span>' : '') +
+      (totPaths ? '<span class="tag t-proof" title="Chemins contrôlés ordres 1, 2 et 3 (Anti-Ouroboros)">Chemins : ' + totPaths + '</span>' : '') +
+      (iso26.cumulative_reduction_pct ? '<span class="tag t-conf" title="Réduction cumulée des objets isolés (' + fmtNum(iso26.isolated_remaining_after_v126) + ' restants)">Isolés : -' + iso26.cumulative_reduction_pct + '%</span>' : '') +
       '<span class="tag t-mem">Raisonnement Brody : ' + (c.used_in_reasoning || 0) + '</span>' +
       '<span class="tag t-gap">Non intégrés : ' + (c.not_integrated || 0) + '</span>';
 
@@ -2154,26 +2160,29 @@
     // Autonomous filtered Stack Cards Grid
     const fItems = data.items || [];
     const spData = data.spreading_v125 || {};
-    const spPaths = spData.controlled_paths || [];
-    const spRels = spData.typed_relations_sample || [];
+    const sp26Data = data.spreading_v126 || {};
+    const spPaths = (spData.controlled_paths || []).slice(0, 2).concat((sp26Data.higher_order_paths || []).slice(0, 3));
+    const spRels = (sp26Data.relations_sample || []).slice(0, 3).concat((spData.typed_relations_sample || []).slice(0, 3));
+    const totMatchRels = (sp26Data.relations_total_matching || 0) + (spData.typed_relations_total_matching || 0);
     if (spPaths.length || spRels.length) {
       html += '<div class="chain-grid" style="margin-bottom:14px;">' +
-        '<div class="chain-step"><div class="chain-kicker">Chemins de propagation contrôlée V1.25 (' + spPaths.length + ' · Anti-Ouroboros)</div>' +
-        (spPaths.slice(0, 4).map(p =>
+        '<div class="chain-step"><div class="chain-kicker">Chemins contrôlés ordres 1–3 V1.25/V1.26 (' + ((sp26Data.relations_and_paths_evolution && sp26Data.relations_and_paths_evolution.combined_exploitable_paths) || spPaths.length) + ' · Anti-Ouroboros)</div>' +
+        (spPaths.map(p =>
           '<div class="link-row" style="cursor:default;margin-bottom:6px;">' +
-            '<div class="link-target"><span>' + (p.is_flagship ? '★ ' : '⇄ ') + esc(shortLabel(p.path_title_fr, 66)) + '</span><span class="tag t-est">' + esc((p.trees_crossed || []).join(" → ")) + '</span></div>' +
-            (p.conditions && p.conditions.length ? '<div class="muted" style="font-size:0.72rem;">Conditions : ' + esc(p.conditions.slice(0, 2).join(" ; ")) + '</div>' : '') +
-            (p.limits && p.limits.length ? '<div class="muted" style="font-size:0.72rem;color:#fbbf24;">Limites : ' + esc(p.limits[0]) + '</div>' : '') +
-            (p.contradictions && p.contradictions.length ? '<div class="muted" style="font-size:0.72rem;color:#fca5a5;">Tension : ' + esc(p.contradictions[0]) + '</div>' : '') +
+            '<div class="link-target"><span>' + (p.is_flagship ? '★ ' : (p.path_order ? ('O' + p.path_order + ' · ') : '⇄ ')) + esc(shortLabel(p.path_title_fr, 66)) + '</span><span class="tag t-est">' + esc((p.trees_crossed || []).join(" → ")) + '</span></div>' +
+            (p.reciprocity_view_fr ? '<div class="muted" style="font-size:0.71rem;color:#38bdf8;">' + esc(shortLabel(p.reciprocity_view_fr, 110)) + '</div>' : '') +
+            ((p.conditions || p.passage_conditions || []).length ? '<div class="muted" style="font-size:0.71rem;">Conditions : ' + esc((p.conditions || p.passage_conditions).slice(0, 2).join(" ; ")) + '</div>' : '') +
+            (p.limits && p.limits.length ? '<div class="muted" style="font-size:0.71rem;color:#fbbf24;">Limites : ' + esc(p.limits[0]) + '</div>' : '') +
+            (p.contradictions && p.contradictions.length ? '<div class="muted" style="font-size:0.71rem;color:#fca5a5;">Tension : ' + esc(p.contradictions[0]) + '</div>' : '') +
           '</div>'
         ).join("") || '<span class="muted">Aucun chemin pour ce filtre.</span>') +
         '</div>' +
-        '<div class="chain-step"><div class="chain-kicker">Relations typées réelles V1.25 (' + fmtNum(spData.typed_relations_total_matching || spRels.length) + ' · preuves &amp; statuts)</div>' +
-        (spRels.slice(0, 5).map(r =>
+        '<div class="chain-step"><div class="chain-kicker">Relations typées &amp; multi-angles V1.26 (' + fmtNum(totMatchRels || spRels.length) + ' · preuves &amp; statuts)</div>' +
+        (spRels.map(r =>
           '<div class="link-row" style="cursor:default;margin-bottom:5px;">' +
-            '<div class="link-target"><span><b>' + esc(r.relation_type) + '</b> · ' + esc((r.source_tree || "?") + " → " + (r.target_tree || "?")) + '</span>' +
+            '<div class="link-target"><span><b>' + esc(r.relation_type) + '</b>' + (r.angle ? (' · ' + esc(r.angle)) : '') + ' · ' + esc((r.source_tree || "?") + " → " + (r.target_tree || "?")) + '</span>' +
             '<span class="tag ' + (r.qualification_tier === "VALIDATED_INDEPENDENT_SOURCE" ? "t-est" : (r.qualification_tier === "CORROBORATED" ? "t-conf" : "t-cand")) + '">' + esc(r.qualification_tier) + '</span></div>' +
-            '<div class="muted" style="font-size:0.72rem;">' + esc(shortLabel(r.justification_fr, 110)) + '</div>' +
+            '<div class="muted" style="font-size:0.71rem;">' + esc(shortLabel(r.justification_fr, 110)) + '</div>' +
             '<div class="muted" style="font-size:0.68rem;">Preuve : <code>' + esc(shortLabel(r.provenance, 68)) + '</code></div>' +
           '</div>'
         ).join("") || '<span class="muted">Aucune relation typée dans ce filtre.</span>') +

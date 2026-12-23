@@ -1705,6 +1705,38 @@ def _build_base_stack_catalog_v122_2(conn: sqlite3.Connection) -> dict[str, Any]
         }
         _register_tax(etax, elvl, eorgs)
 
+    # Merge V1.26 real T25 historical events verified live on P1 (33/34 P1 trees; T28 stays honestly unconnected!)
+    from .massive_spreading_contracts_v126 import get_expanded_p1_items_v126
+    for exp26 in get_expanded_p1_items_v126():
+        eid = exp26["item_id"]
+        if eid in items_by_id:
+            continue
+        etax = exp26["tax_id"]
+        etax_name = (tax_by_id.get(etax) or {}).get("name_fr") or f"T{exp26['root_tree_id']:02d}"
+        elvl = exp26["integration_level"]
+        eorgs = exp26["organs"] or ["UWG_V119_QUALIFIER"]
+        items_by_id[eid] = {
+            "id": eid,
+            "kind": "object",
+            "title": exp26["title"],
+            "semantic_nature": exp26["semantic_nature"],
+            "nature_fr": _NATURE_FR.get(exp26["semantic_nature"], exp26["semantic_nature"]),
+            "tax_id": etax,
+            "tax_name_fr": etax_name,
+            "integration_level": elvl,
+            "integration_label_fr": "Disponible via adaptateur P1 (V1.26)" if elvl == "ADAPTER_AVAILABLE" else "Non intégré (V1.26)",
+            "acquired_by_stack": False,
+            "used_in_reasoning": False,
+            "organs": sorted(set(eorgs)),
+            "intentions": ["V126_MASSIVE_SPREADING"],
+            "formula": exp26["formula"],
+            "conditions": exp26["conditions"],
+            "summary": exp26["excerpt"],
+            "status_note_fr": "Étendage V1.26 : réception, sélection B6 et influence effective vérifiées en direct sur adaptateurs P1 ; USED_IN_REASONING Brody = 0.",
+            "can_view_in_global_universe": True,
+        }
+        _register_tax(etax, elvl, eorgs)
+
     stack_tree_list = []
     for entry in tree_nodes_touched.values():
         e2 = dict(entry)
@@ -1789,6 +1821,11 @@ def build_obsidia_stack_scope_v122_2(
     tf = (tax_filter or "").strip()
 
     from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
+    from .massive_spreading_contracts_v126 import (
+        get_spreading_v126_summary,
+        query_v126_higher_order_paths,
+        query_v126_relations,
+    )
     from .spreading_contracts_v125 import (
         get_spreading_summary_v125,
         query_controlled_paths_v125,
@@ -1798,9 +1835,12 @@ def build_obsidia_stack_scope_v122_2(
     anchor_v124 = build_arbres34_native_anchor_v124(conn)
     tree_meta_by_tid = {t["tax_id"]: t for t in anchor_v124.get("trees", [])}
     spread_sum = get_spreading_summary_v125()
+    spread_v126 = get_spreading_v126_summary()
     selected_tree_num = int(tf.split(".")[0][1:]) if (tf.startswith("T") and tf.split(".")[0][1:].isdigit()) else None
     spread_rels = query_typed_relations_v125(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=16)
     spread_paths = query_controlled_paths_v125(tree_id=selected_tree_num, limit=6)
+    ho_paths_v126 = query_v126_higher_order_paths(tree_id=selected_tree_num, limit=6)
+    v126_rels_sample = query_v126_relations(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=8)
 
     # Enrich each Stack item with canonical arbres_34 root tree & family metadata (zero invention)
     for it in items:
@@ -1842,7 +1882,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.25",
+        "version": "1.26",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
@@ -1878,6 +1918,15 @@ def build_obsidia_stack_scope_v122_2(
             "typed_relations_sample": spread_rels.get("relations", []),
             "typed_relations_total_matching": spread_rels.get("total_matching", 0),
             "controlled_paths": spread_paths.get("paths", []),
+        },
+        "spreading_v126": {
+            "available": spread_v126.get("status") == "OK",
+            "isolated_nodes_evolution": spread_v126.get("isolated_nodes_evolution", {}),
+            "coverage_evolution": spread_v126.get("coverage_evolution", {}),
+            "relations_and_paths_evolution": spread_v126.get("relations_and_paths_evolution", {}),
+            "higher_order_paths": ho_paths_v126.get("paths", []),
+            "relations_sample": v126_rels_sample.get("relations", []),
+            "relations_total_matching": v126_rels_sample.get("total_matching", 0),
         },
         "items": filtered_items,
         "relations": filtered_rels,

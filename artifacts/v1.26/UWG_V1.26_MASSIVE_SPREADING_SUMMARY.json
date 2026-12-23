@@ -1,0 +1,236 @@
+{
+  "status": "OK",
+  "version": "1.26",
+  "generated_at": "2026-12-23T16:37:40.459311+00:00",
+  "elapsed_s": 11.21,
+  "derived_db_path": "data/derived/v126_massive_spreading.sqlite3",
+  "derived_db_size_mb": 159.27,
+  "governance": {
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "canonical_db_read_only": true,
+    "no_patrimony_copy": true,
+    "no_concurrent_runtime": true,
+    "no_forced_100_percent_coverage": true,
+    "brody_used_in_reasoning": 0,
+    "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION"
+  },
+  "isolated_nodes_evolution": {
+    "canonical_isolated_v124": 89824,
+    "isolated_after_v125": 89483,
+    "newly_connected_in_v126": 87762,
+    "isolated_remaining_after_v126": 1721,
+    "cumulative_reduction_pct": 98.08,
+    "remaining_isolated_top_kinds": {
+      "provenance": 432,
+      "contextual_reference_resolution": 162,
+      "cognitive_method_experience": 154,
+      "semantic_repetition_audit": 112,
+      "knowledge_connection_candidate_v042": 102,
+      "phenomenon_structure_candidate": 68,
+      "concept_characterization_candidate": 50,
+      "g1_g2_g3_synthesis_v067": 50,
+      "multi_era_composition_v072": 50,
+      "doctrine_source_reference": 36
+    }
+  },
+  "coverage_evolution": {
+    "p1_connected_trees_v124": 6,
+    "p1_connected_trees_v125": 32,
+    "p1_connected_trees_v126": 33,
+    "p1_unconnected_trees_remaining": [
+      "T28"
+    ],
+    "t25_history_fix_status": "CONNECTED_P1_VIA_REAL_HISTORICAL_EVENTS",
+    "t28_value_honest_status": "AXIO_NORMATIVE_PRIMARY_GAP_WITH_SECONDARY_GOVERNANCE_CONTEXT",
+    "subdomains_98_v125": {
+      "VALIDATED_INDEPENDENT_SOURCE": 22,
+      "CORROBORATED": 51,
+      "CANDIDATE": 25,
+      "total": 98
+    },
+    "subdomains_98_v126": {
+      "VALIDATED_INDEPENDENT_SOURCE": 48,
+      "CORROBORATED": 42,
+      "CANDIDATE": 8,
+      "total": 98,
+      "upgraded_from_v125": 42
+    }
+  },
+  "relations_and_paths_evolution": {
+    "v125_typed_relations": 39131,
+    "v126_new_typed_relations": 186281,
+    "combined_typed_relations_total": 225412,
+    "v125_cross_tree_relations": 16481,
+    "v126_new_cross_tree_relations": 134004,
+    "combined_cross_tree_relations": 150485,
+    "v126_relations_by_type": {
+      "ANALOGY": 69,
+      "APPLICATION_CONDITION": 2029,
+      "ATTESTED_CAUSALITY": 148,
+      "DEPENDENCY": 73700,
+      "IMPLICATION": 6006,
+      "ISOMORPHISM": 166,
+      "OPPOSITION": 182,
+      "PROOF": 61410,
+      "RECIPROCITY": 11936,
+      "SEMANTIC_PROXIMITY": 3,
+      "TRANSFORMATION": 30632
+    },
+    "combined_relations_by_type": {
+      "SEMANTIC_PROXIMITY": 13073,
+      "DEPENDENCY": 75371,
+      "RECIPROCITY": 11951,
+      "OPPOSITION": 187,
+      "ANALOGY": 352,
+      "ISOMORPHISM": 1245,
+      "TRANSFORMATION": 37498,
+      "IMPLICATION": 6435,
+      "ATTESTED_CAUSALITY": 372,
+      "APPLICATION_CONDITION": 3790,
+      "CONTRADICTION": 14,
+      "PROOF": 75124
+    },
+    "v126_relations_by_angle": {
+      "CONTEXTE": 73797,
+      "MATHEMATIQUES": 244,
+      "RECIPROCITE": 11936,
+      "SENS": 40110,
+      "STRUCTURE": 39850,
+      "TRANSFORMATIONS": 20344
+    },
+    "v126_multitree_secondary_attachments": 108804,
+    "v125_controlled_paths": 37,
+    "v126_order2_paths": 45,
+    "v126_order3_paths": 35,
+    "combined_exploitable_paths": 117,
+    "v126_anti_ouroboros_rejections": 5,
+    "combined_anti_ouroboros_rejections": 572
+  },
+  "gpu_cpu_benchmarks_v126": [
+    {
+      "op_id": "v126_batch_cosine_unlinked",
+      "op_name": "batch_cosine_similarity_isolated_to_anchors",
+      "backend_selected": "NUMPY_CPU",
+      "device_name": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+      "cpu_ms": 21.75,
+      "gpu_ms": 23.9,
+      "speedup": 0.91,
+      "workload_size": "23x1600x256",
+      "candidates_generated": 8,
+      "independently_qualified": 3,
+      "independently_rejected": 5
+    },
+    {
+      "op_id": "v126_massive_csr_propagation",
+      "op_name": "spmv_csr_massive_v125_v126_graph",
+      "backend_selected": "OPENCL_3_0",
+      "device_name": "Intel(R) UHD Graphics",
+      "cpu_ms": 44.53,
+      "gpu_ms": 15.44,
+      "speedup": 2.88,
+      "workload_size": "89708_nodes_129131_edges",
+      "candidates_generated": 89708,
+      "independently_qualified": 129131,
+      "independently_rejected": 0
+    }
+  ],
+  "organ_circulation_3stage": {
+    "B7_TRANSLATOR": {
+      "RETAINED_CLOSED_SCHEMA": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "BRODY_MEGA11": {
+      "RETAINED_CONTRACT_ONLY": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "CAP-COMP-01": {
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "CAP-CTX-01": {
+      "CANDIDATE_SECONDARY_ONLY": {
+        "count": 2,
+        "reception_verified": 2,
+        "effective_influence_verified": 0
+      },
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "CAP-MEM-01": {
+      "RETAINED_READONLY_SCHEMA": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "CAP-ORCH-01": {
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "GMS_SIGMA_21D": {
+      "RETAINED_NON_SOVEREIGN": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "P1_CAP_ORCH_CTX_COMP": {
+      "SELECTED": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 32
+      }
+    }
+  },
+  "batch_cursors": [
+    {
+      "stage": "stage1_massive_isolated_spreading",
+      "last_rowid": 208346,
+      "processed": 89483,
+      "total": 89483,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:36:27.435040+00:00"
+    },
+    {
+      "stage": "stage2_gpu_cpu_accelerated_spreading",
+      "last_rowid": 129131,
+      "processed": 129131,
+      "total": 129131,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:36:32.407940+00:00"
+    },
+    {
+      "stage": "stage3_higher_order_bridges",
+      "last_rowid": 80,
+      "processed": 80,
+      "total": 80,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:37:33.856364+00:00"
+    },
+    {
+      "stage": "stage4_gaps_subdomains_and_organs",
+      "last_rowid": 98,
+      "processed": 98,
+      "total": 98,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:36:33.524800+00:00"
+    }
+  ]
+}

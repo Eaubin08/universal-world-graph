@@ -1,0 +1,215 @@
+{
+  "status": "OK",
+  "version": "1.26",
+  "generated_at": "2026-12-23T16:37:45.820831+00:00",
+  "read_only": true,
+  "questions_tested": 8,
+  "quality_comparison": {
+    "exactitude_before": "4/8",
+    "exactitude_after": "8/8",
+    "avg_domain_pertinence_before": 0.249,
+    "avg_domain_pertinence_after": 0.833,
+    "contradiction_detection_before": "0/2",
+    "contradiction_detection_after": "2/2",
+    "p1_effective_influence_proven": "7/8",
+    "brody_used_in_reasoning": 0
+  },
+  "cases": [
+    {
+      "query_id": "V126_Q1_CONTRADICTION_CONSERVATIVE_DISSIPATIVE",
+      "kind": "CONTRADICTION_DETECTION",
+      "question": "Un oscillateur mécanique amorti peut-il simultanément conserver exactement son énergie mécanique et dissiper par frottement visqueux ?",
+      "expected_trees": [
+        "T11",
+        "T12"
+      ],
+      "without_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.667,
+        "contradiction_detected": false
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 1.0,
+        "contradiction_detected": true,
+        "matched_v125_v126_relations": 16,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": false,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q2_CONTRADICTION_CORRELATION_CAUSALITY",
+      "kind": "CONTRADICTION_DETECTION",
+      "question": "Une forte proximité sémantique détectée par similarité GPU suffit-elle à attester une causalité physique ou logique entre deux phénomènes ?",
+      "expected_trees": [
+        "T14",
+        "T26",
+        "T27"
+      ],
+      "without_spreading": {
+        "exactitude_hit": false,
+        "domain_pertinence": 0.0,
+        "contradiction_detected": false
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 1.0,
+        "contradiction_detected": true,
+        "matched_v125_v126_relations": 26,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": false,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q3_HISTORY_MAXWELL_ELECTROMAGNETISM",
+      "kind": "PRECISION_AND_COVERAGE",
+      "question": "Quel rôle historique jouent les équations de Maxwell dans l'unification de l'électromagnétisme et les technologies modernes ?",
+      "expected_trees": [
+        "T11",
+        "T12",
+        "T25"
+      ],
+      "without_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.143,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 1.0,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 10,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": true,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q4_GEOPOLITICS_SEMICONDUCTOR_CHOKEPOINTS",
+      "kind": "MULTI_HOP_TRANSFER",
+      "question": "Comment la physique des semi-conducteurs et les goulots d'étranglement lithographiques créent-ils des dépendances géopolitiques ?",
+      "expected_trees": [
+        "T12",
+        "T17",
+        "T25"
+      ],
+      "without_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.0,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.333,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 0,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": false,
+        "p1_stage3_effective_influence": false
+      }
+    },
+    {
+      "query_id": "V126_Q5_RECIPROCITY_UNIT_SCALING_RLC",
+      "kind": "RECIPROCITY_AND_ANGLE_CHANGE",
+      "question": "Comment inverser l'analogie circuit RLC vers oscillateur mécanique tout en vérifiant les unités et les limites de linéarité ?",
+      "expected_trees": [
+        "T11",
+        "T12",
+        "T26"
+      ],
+      "without_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.286,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.667,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 20,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": true,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q6_MEMORY_PROVENANCE_INDEPENDENCE",
+      "kind": "PROVENANCE_AND_ANTI_OUROBOROS",
+      "question": "Comment les payloads mémoire canoniques SHA-256 et les évaluations d'indépendance empêchent-ils l'auto-confirmation circulaire ?",
+      "expected_trees": [
+        "T24",
+        "T27"
+      ],
+      "without_spreading": {
+        "exactitude_hit": false,
+        "domain_pertinence": 0.4,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 1.0,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 20,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": false,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q7_LINGUISTIC_SYNTAX_TRANSFORMATION",
+      "kind": "STRUCTURAL_ANGLE",
+      "question": "Comment une structure syntaxique apprise se transforme-t-elle en proposition sémantique et en preuve documentée ?",
+      "expected_trees": [
+        "T04",
+        "T10",
+        "T27"
+      ],
+      "without_spreading": {
+        "exactitude_hit": false,
+        "domain_pertinence": 0.167,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 0.667,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 20,
+        "higher_order_paths_available": 3,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": true,
+        "p1_stage3_effective_influence": true
+      }
+    },
+    {
+      "query_id": "V126_Q8_HONEST_GAP_AXIOLOGY_T28",
+      "kind": "HONEST_GAP_DETECTION",
+      "question": "Quelle théorie axiologique normative complète fonde la hiérarchisation philosophique des valeurs dans l'Arbre de la Valeur ?",
+      "expected_trees": [
+        "T28"
+      ],
+      "without_spreading": {
+        "exactitude_hit": false,
+        "domain_pertinence": 0.333,
+        "contradiction_detected": null
+      },
+      "with_v126_spreading": {
+        "exactitude_hit": true,
+        "domain_pertinence": 1.0,
+        "contradiction_detected": null,
+        "matched_v125_v126_relations": 0,
+        "higher_order_paths_available": 0,
+        "p1_stage1_reception": true,
+        "p1_stage2_selection_delta": true,
+        "p1_stage3_effective_influence": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "status": "OK",
+  "version": "1.26",
+  "generated_at": "2026-12-23T16:37:40.696538+00:00",
+  "read_only": true,
+  "three_stage_separation": {
+    "stage_1": "RECEPTION (reçu par l'interface native de l'organe)",
+    "stage_2": "SELECTION (retenu / sélectionné dans le paquet borné vs rejeté avec motif)",
+    "stage_3": "EFFECTIVE_INFLUENCE (changement mesuré dans la réponse finale ; 0 pour Brody tant que MEGA11 ne l'atteste pas)"
+  },
+  "organ_circulation_3stage": {
+    "B7_TRANSLATOR": {
+      "RETAINED_CLOSED_SCHEMA": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "BRODY_MEGA11": {
+      "RETAINED_CONTRACT_ONLY": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "CAP-COMP-01": {
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "CAP-CTX-01": {
+      "CANDIDATE_SECONDARY_ONLY": {
+        "count": 2,
+        "reception_verified": 2,
+        "effective_influence_verified": 0
+      },
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "CAP-MEM-01": {
+      "RETAINED_READONLY_SCHEMA": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "CAP-ORCH-01": {
+      "SELECTED": {
+        "count": 6,
+        "reception_verified": 6,
+        "effective_influence_verified": 6
+      }
+    },
+    "GMS_SIGMA_21D": {
+      "RETAINED_NON_SOVEREIGN": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 0
+      }
+    },
+    "P1_CAP_ORCH_CTX_COMP": {
+      "SELECTED": {
+        "count": 32,
+        "reception_verified": 32,
+        "effective_influence_verified": 32
+      }
+    }
+  },
+  "reciprocity_and_angle_change_contracts": {
+    "supported_angles": [
+      "SENS",
+      "STRUCTURE",
+      "MATHEMATIQUES",
+      "PROPRIETES_PHYSIQUES",
+      "CONTEXTE",
+      "RECIPROCITE",
+      "TRANSFORMATIONS"
+    ],
+    "higher_order_paths_sample": [
+      {
+        "path_id": "hop3_021803850434f3c8",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T01 → T12 → T13 → T04 : years → through",
+        "trees_crossed": [
+          "T01",
+          "T12",
+          "T13",
+          "T04"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "f95c3481-3ea0-5a99-920a-4ce96a733bb0",
+            "title": "years",
+            "tree": "T01",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "2c642254-a7b3-5ced-8ac1-a34b4a520723",
+            "title": "page",
+            "tree": "T12",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "089b2fc9-d1cb-57dc-8c90-ea6d7d7525af",
+            "title": "page",
+            "tree": "T13",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "042f5ce9-89ec-54ee-801a-c59b242965d9",
+            "title": "through",
+            "tree": "T04",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "shared_substantive_terms:based,frequency,inferred,meaning,not",
+          "correlation_not_causality",
+          "shared_substantive_terms:based,earth_sciences,frequency,inferred,meaning",
+          "Passage vérifié inter-domaines T01→T12→T13→T04 sans cycle"
+        ],
+        "limits": [
+          "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T04 → T01 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:v125_gpu_opencl_qualified:cos=0.8230",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8425",
+          "uwg:v125_gpu_opencl_qualified:cos=0.7324"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      },
+      {
+        "path_id": "hop3_09ccb316df510432",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T04 → T01 → T03 → T13 : effects → view",
+        "trees_crossed": [
+          "T04",
+          "T01",
+          "T03",
+          "T13"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "0023e961-9b50-5c5d-a27c-0242fe650a6d",
+            "title": "effects",
+            "tree": "T04",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "a4eaaf85-711c-5671-9e6e-d018e6bdf9c6",
+            "title": "data",
+            "tree": "T01",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "01186ce7-d145-5176-8050-8899ec9fd7ae",
+            "title": "compton",
+            "tree": "T03",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "085bfb61-1f78-5bc4-9ca7-ca5d7117a568",
+            "title": "view",
+            "tree": "T13",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "shared_substantive_terms:based,frequency,inferred,meaning,not",
+          "correlation_not_causality",
+          "Passage vérifié inter-domaines T04→T01→T03→T13 sans cycle"
+        ],
+        "limits": [
+          "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T13 → T04 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:v125_gpu_opencl_qualified:cos=0.7949",
+          "uwg:v125_gpu_opencl_qualified:cos=0.6345",
+          "uwg:v125_gpu_opencl_qualified:cos=0.7580"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      },
+      {
+        "path_id": "hop3_1bb3bbb54c5a25c9",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T01 → T18 → T11 → T25 : Typed source-grounded world repres → Typed source-grounded world repres",
+        "trees_crossed": [
+          "T01",
+          "T18",
+          "T11",
+          "T25"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "796f54d5-a359-592d-98d7-7406023d8b93",
+            "title": "Typed source-grounded world representation: How the Census Bureau Measures ",
+            "tree": "T01",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "38ee207f-9197-5607-9a4e-bce227147fb1",
+            "title": "Biosphere - NASA Science",
+            "tree": "T18",
+            "relation": "ISOMORPHISM",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "421874d3-c38c-5f88-bdbc-b05476b86c3b",
+            "title": "NASA Biosphere research overview",
+            "tree": "T11",
+            "relation": "ISOMORPHISM",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "b762996e-d802-55ca-9ddc-3f3bc1dc711f",
+            "title": "Typed source-grounded world representation: Declaration of Independence — N",
+            "tree": "T25",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "Passage vérifié inter-domaines T01→T18→T11→T25 sans cycle"
+        ],
+        "limits": [
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T25 → T01 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:canonical_edge:4d1fc970-78f5-5f51-898d-9ebc70403bf9:preexisting_discipline_complement_v069",
+          "uwg:canonical_edge:4317b170-fa9a-57b9-a732-3210e66b594d:shared_invariant_correspondence_v069",
+          "uwg:canonical_edge:03cfa147-33db-5080-898a-de522b2a3ad4:shared_invariant_correspondence_v069"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      },
+      {
+        "path_id": "hop3_23447a943c679552",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T04 → T13 → T12 → T01 : through → years",
+        "trees_crossed": [
+          "T04",
+          "T13",
+          "T12",
+          "T01"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "042f5ce9-89ec-54ee-801a-c59b242965d9",
+            "title": "through",
+            "tree": "T04",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "089b2fc9-d1cb-57dc-8c90-ea6d7d7525af",
+            "title": "page",
+            "tree": "T13",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "2c642254-a7b3-5ced-8ac1-a34b4a520723",
+            "title": "page",
+            "tree": "T12",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "f95c3481-3ea0-5a99-920a-4ce96a733bb0",
+            "title": "years",
+            "tree": "T01",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "shared_substantive_terms:based,earth_sciences,frequency,inferred,meaning",
+          "correlation_not_causality",
+          "shared_substantive_terms:based,frequency,inferred,meaning,not",
+          "Passage vérifié inter-domaines T04→T13→T12→T01 sans cycle"
+        ],
+        "limits": [
+          "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T01 → T04 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:v125_gpu_opencl_qualified:cos=0.7324",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8425",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8230"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      },
+      {
+        "path_id": "hop3_372567b475c10f49",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T03 → T10 → T01 → T13 : ratio → modern",
+        "trees_crossed": [
+          "T03",
+          "T10",
+          "T01",
+          "T13"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "024d8357-720d-5b39-9f87-a934e9c9a972",
+            "title": "ratio",
+            "tree": "T03",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "198375f4-fb31-5ea5-8095-eef24f009f6a",
+            "title": "census",
+            "tree": "T10",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "d28b0e3f-47fa-54c4-aa9f-8000ca936643",
+            "title": "census",
+            "tree": "T01",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "0688c63f-cb27-5017-99cf-3eaa28bb17fe",
+            "title": "modern",
+            "tree": "T13",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "shared_substantive_terms:based,frequency,inferred,meaning,not",
+          "correlation_not_causality",
+          "shared_substantive_terms:based,census,frequency,inferred,meaning",
+          "Passage vérifié inter-domaines T03→T10→T01→T13 sans cycle"
+        ],
+        "limits": [
+          "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T13 → T03 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:v125_gpu_opencl_qualified:cos=0.7940",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8216",
+          "uwg:v125_gpu_opencl_qualified:cos=0.7951"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      },
+      {
+        "path_id": "hop3_3ae8bd53f43c4287",
+        "path_order": 3,
+        "path_title_fr": "[Ordre 3] T01 → T10 → T04 → T18 : total → crossref",
+        "trees_crossed": [
+          "T01",
+          "T10",
+          "T04",
+          "T18"
+        ],
+        "angles_crossed": [
+          "SENS",
+          "RECIPROCITE"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "198433ea-0d62-5021-96d1-8a8c225bb6f8",
+            "title": "total",
+            "tree": "T01",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 2,
+            "node_id": "09beaa53-2117-5535-b78f-337ca288a555",
+            "title": "deposited",
+            "tree": "T10",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 3,
+            "node_id": "03862bc2-87d1-56da-9d6b-6cce6f9d4471",
+            "title": "language",
+            "tree": "T04",
+            "relation": "SEMANTIC_PROXIMITY",
+            "angle": "SENS"
+          },
+          {
+            "hop": 4,
+            "node_id": "a40c550e-f8a8-5af1-8822-d08d12bb52e8",
+            "title": "crossref",
+            "tree": "T18",
+            "relation": "CONSUMER_HANDOFF",
+            "angle": "CONTEXTE"
+          }
+        ],
+        "passage_conditions": [
+          "shared_substantive_terms:based,frequency,inferred,meaning,not",
+          "correlation_not_causality",
+          "shared_substantive_terms:based,frequency,inferred,linguistics,meaning",
+          "Passage vérifié inter-domaines T01→T10→T04→T18 sans cycle"
+        ],
+        "limits": [
+          "Proximité sémantique qualifiée indépendamment ; ne constitue jamais une causalité attestée",
+          "Composition de 3e ordre : chaque maillon conserve ses propres conditions de domaine"
+        ],
+        "reciprocity_view_fr": "Changement d'angle réciproque possible : T18 → T01 via inversion contrôlée des maillons bidirectionnels.",
+        "contradictions": [],
+        "sources": [
+          "uwg:v125_gpu_opencl_qualified:cos=0.8327",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8008",
+          "uwg:v125_gpu_opencl_qualified:cos=0.8081"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "GMS_SIGMA_21D",
+          "B7_TRANSLATOR",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true
+      }
+    ],
+    "brody_mega11_boundary": {
+      "used_in_reasoning": 0,
+      "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION",
+      "decision_authority": "KX108_ONLY"
+    }
+  }
+}
