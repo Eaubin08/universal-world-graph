@@ -1,0 +1,281 @@
+{
+  "version": "1.23",
+  "title": "OBSIDIA GPU COMPUTE — Shared ComputeBackend, Real OpenCL 3.0 GPU Execution & Ollama Vulkan iGPU Proof",
+  "timestamp": "2026-12-23T00:22:25.954726+00:00",
+  "canonical_db_bytes_unchanged": 3490471936,
+  "governance": {
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "exact_proofs_cpu_only": true,
+    "drivers_installed": false,
+    "windows_modified": false,
+    "active_sessions_interrupted": false,
+    "sibling_repos_modified": false
+  },
+  "process_ram_mb": {
+    "start": 33.8,
+    "end": 257.58
+  },
+  "hardware_inventory": {
+    "contract_version": "obsidia-compute-backend/v1.23",
+    "default_mode": "AUTO",
+    "gpu_compute_ready": true,
+    "gpu_error": null,
+    "system_ram_gib": 15.73,
+    "system_ram_available_gib": 1.71,
+    "detected_runtime_dlls": {
+      "opencl": true,
+      "vulkan": true,
+      "directml": true,
+      "d3d12": true,
+      "cuda": false,
+      "rocm_hip": false
+    },
+    "ollama_gpu_readiness": {
+      "ollama_installed": true,
+      "ggml_vulkan_dll_present": true,
+      "ggml_vulkan_dll_bytes": 41568136,
+      "env_OLLAMA_VULKAN": "",
+      "env_OLLAMA_IGPU_ENABLE": "",
+      "igpu_vulkan_active_in_current_env": false,
+      "recommended_env_for_intel_igpu": {
+        "OLLAMA_VULKAN": "1",
+        "OLLAMA_IGPU_ENABLE": "1"
+      }
+    },
+    "devices": [
+      {
+        "device_id": "cpu:0",
+        "name": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+        "vendor": "Host CPU",
+        "backend": "NUMPY_CPU",
+        "device_type": "CPU",
+        "compute_units": 6,
+        "max_clock_mhz": 0,
+        "global_mem_bytes": 16890322944,
+        "max_alloc_bytes": 1834315776,
+        "max_work_group_size": 1,
+        "driver_or_version": "Python 3.13.3 / NumPy 2.5.5",
+        "supports_fp16": true,
+        "supports_fp64": true,
+        "available": true,
+        "global_mem_gib": 15.73,
+        "max_alloc_gib": 1.71
+      },
+      {
+        "device_id": "opencl:0:0",
+        "name": "Intel(R) UHD Graphics",
+        "vendor": "Intel(R) Corporation",
+        "backend": "OPENCL_3_0",
+        "device_type": "INTEGRATED_GPU",
+        "compute_units": 48,
+        "max_clock_mhz": 1100,
+        "global_mem_bytes": 7466590208,
+        "max_alloc_bytes": 3733295104,
+        "max_work_group_size": 512,
+        "driver_or_version": "OpenCL 3.0 NEO",
+        "supports_fp16": true,
+        "supports_fp64": false,
+        "available": true,
+        "global_mem_gib": 6.95,
+        "max_alloc_gib": 3.48
+      }
+    ],
+    "precision_guard": {
+      "kx108_exact_arithmetic_policy": "EXACT_CERTIFIED_CPU",
+      "gpu_fp64_supported": false,
+      "exact_proofs_forced_on_cpu": true
+    }
+  },
+  "compute_benchmarks": [
+    {
+      "id": "WG_CANONICAL_PAGERANK_208K",
+      "chantier": "World Graph",
+      "workload": "208,346 nœuds canoniques × 207,568 arêtes × 30 itérations",
+      "cpu_ms": 105.506,
+      "gpu_ms": 27.637,
+      "gpu_kernel_ms": 14.327,
+      "gpu_transfer_ms": 3.76,
+      "speedup_gpu_vs_cpu": 3.82,
+      "vram_allocated_mb": 3.97,
+      "auto_effective_mode": "GPU",
+      "auto_reason": "AUTO_GPU_SELECTED(flops=12454080>=300000)",
+      "device_used": "Intel(R) UHD Graphics",
+      "equivalence": {
+        "max_abs_error": 3.232e-07,
+        "mean_abs_error": 1.498e-11,
+        "tolerance": 1e-05,
+        "equivalent": true
+      },
+      "top_3_canonical_nodes": [
+        {
+          "node_id": "v078-derived-network-of-networks",
+          "score": 0.01162831
+        },
+        {
+          "node_id": "v078-derived-bio-obsidia-transfer",
+          "score": 0.00988772
+        },
+        {
+          "node_id": "v079-derived-law-model-convergence",
+          "score": 0.00840495
+        }
+      ]
+    },
+    {
+      "id": "WG_BATCH_SEMANTIC_SIMILARITY_256x8192",
+      "chantier": "World Graph",
+      "workload": "256 requêtes × 8 192 nœuds canoniques × 128D (similarité cosinus)",
+      "cpu_ms": 18.887,
+      "gpu_ms": 22.982,
+      "gpu_kernel_ms": 11.214,
+      "gpu_transfer_ms": 6.771,
+      "hybrid_ms": 59.124,
+      "speedup_gpu_vs_cpu": 0.82,
+      "vram_allocated_mb": 16.25,
+      "auto_large_mode": "GPU",
+      "auto_small_mode": "CPU",
+      "auto_small_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=196608<60000000)",
+      "device_used": "Intel(R) UHD Graphics",
+      "equivalence": {
+        "max_abs_error": 2.503e-06,
+        "mean_abs_error": 2.858e-07,
+        "tolerance": 0.0001,
+        "equivalent": true
+      },
+      "hybrid_equivalence": {
+        "max_abs_error": 2.503e-06,
+        "mean_abs_error": 1.906e-07,
+        "tolerance": 0.0001,
+        "equivalent": true
+      }
+    },
+    {
+      "id": "MEMORY_BATCH_VECTOR_SEARCH",
+      "chantier": "Mémoire",
+      "workload": "Normalisation L2 + Recherche cosinus (128 × 8192 vecteurs mémoire 128D)",
+      "cpu_ms": 92.102,
+      "gpu_ms": 66.654,
+      "gpu_kernel_ms": 8.25,
+      "gpu_transfer_ms": 32.134,
+      "speedup_gpu_vs_cpu": 1.38,
+      "vram_allocated_mb": 20.12,
+      "native_memory_meaning_modified": false,
+      "device_used": "Intel(R) UHD Graphics",
+      "equivalence": {
+        "max_abs_error": 9.537e-07,
+        "mean_abs_error": 2.66e-07,
+        "tolerance": 0.0001,
+        "equivalent": true
+      }
+    },
+    {
+      "id": "WORLD_PHYSIQUE_OSCILLATOR_RLC_RK4_16K",
+      "chantier": "World Physique (modèles UWG)",
+      "workload": "16 384 trajectoires oscillateur amorti / RLC × 400 pas RK4 + preuve isomorphisme exacte CPU",
+      "cpu_ms": 766.878,
+      "gpu_ms": 19.08,
+      "gpu_kernel_ms": 1.914,
+      "gpu_transfer_ms": 1.682,
+      "hybrid_ms": 173.313,
+      "speedup_gpu_vs_cpu": 40.19,
+      "vram_allocated_mb": 0.62,
+      "auto_effective_mode": "GPU",
+      "exact_proof_forced_cpu": true,
+      "exact_isomorphism_residual_fp64": 0.0,
+      "device_used": "Intel(R) UHD Graphics",
+      "equivalence": {
+        "max_abs_error": 7.629e-06,
+        "mean_abs_error": 6.773e-08,
+        "tolerance": 0.0001,
+        "equivalent": true
+      },
+      "hybrid_equivalence": {
+        "max_abs_error": 5.722e-06,
+        "mean_abs_error": 5.437e-08,
+        "tolerance": 0.0001,
+        "equivalent": true
+      }
+    },
+    {
+      "id": "WG_RELATION_DENSE_MATMUL_512",
+      "chantier": "World Graph / Brody (matrices denses)",
+      "workload": "Produit matriciel dense 512×512 (démonstration honnête du seuil AUTO)",
+      "cpu_ms": 23.573,
+      "gpu_ms": 16.909,
+      "gpu_kernel_ms": 5.777,
+      "gpu_transfer_ms": 2.236,
+      "speedup_gpu_vs_cpu": 1.39,
+      "vram_allocated_mb": 3.0,
+      "auto_effective_mode": "CPU",
+      "auto_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=268435456<1500000000)",
+      "device_used": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+      "equivalence": {
+        "max_abs_error": 9.155e-05,
+        "mean_abs_error": 6.133e-06,
+        "tolerance": 0.001,
+        "equivalent": true
+      }
+    }
+  ],
+  "ollama_local_ai_audit": {
+    "installed_models": [
+      "qwen2.5:7b-instruct (4.7 GB)",
+      "qwen2.5-3b-instruct:latest (2.1 GB)",
+      "qwen2.5-coder:3b (1.9 GB)"
+    ],
+    "mistral_present_locally": false,
+    "root_cause_cpu_fallback": "Ollama 0.40.21 ships ggml-vulkan.dll (41.57 MB) and detects Vulkan0 (Intel UHD Graphics, 7.9 GiB VRAM), but runner.go:405 explicitly drops integrated GPUs unless BOTH OLLAMA_VULKAN=1 AND OLLAMA_IGPU_ENABLE=1 are set. Without these two flags, all models (Qwen and Mistral alike) fall back to 100% CPU, and 7B models can fail CPU_REPACK allocation (~3.1 GB) when free RAM is tight.",
+    "before_cpu_default": {
+      "label": "DEFAULT_CPU_11434",
+      "host": "127.0.0.1:11434",
+      "model": "qwen2.5-3b-instruct:latest",
+      "status": "OK",
+      "wall_ms": 48468.9,
+      "load_ms": 27498.6,
+      "prompt_tokens": 61,
+      "prompt_tok_per_s": 17.37,
+      "eval_tokens": 80,
+      "eval_tok_per_s": 4.99,
+      "ollama_ps_during": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    13 seconds from now",
+      "ollama_ps_after": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    14 seconds from now"
+    },
+    "after_vulkan_igpu_qwen3b_warm": {
+      "model": "qwen2.5-3b-instruct:latest",
+      "status": "OK",
+      "wall_ms": 41178.3,
+      "load_ms": 21658.3,
+      "prompt_tokens": 61,
+      "prompt_tok_per_s": 14.19,
+      "eval_tokens": 80,
+      "eval_tok_per_s": 5.48,
+      "ollama_ps_during": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.3 GB    100% GPU     6144       llamacpp    14 seconds from now",
+      "ollama_ps_after": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.3 GB    100% GPU     6144       llamacpp    14 seconds from now"
+    },
+    "after_vulkan_igpu_qwen3b_steady": {
+      "model": "qwen2.5-3b-instruct:latest",
+      "status": "OK",
+      "wall_ms": 13820.9,
+      "load_ms": 364.2,
+      "prompt_tokens": 61,
+      "prompt_tok_per_s": 345.9,
+      "eval_tokens": 80,
+      "eval_tok_per_s": 6.07,
+      "ollama_ps_during": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.3 GB    100% GPU     6144       llamacpp    11 seconds from now",
+      "ollama_ps_after": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.3 GB    100% GPU     6144       llamacpp    14 seconds from now"
+    },
+    "after_vulkan_igpu_coder3b": {
+      "model": "qwen2.5-coder:3b",
+      "status": "OK",
+      "wall_ms": 29194.2,
+      "load_ms": 15377.4,
+      "prompt_tokens": 61,
+      "prompt_tok_per_s": 81.04,
+      "eval_tokens": 80,
+      "eval_tok_per_s": 6.16,
+      "ollama_ps_during": "NAME                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-coder:3b    f72c60cabf62    2.2 GB    100% GPU     4096       llamacpp    14 seconds from now",
+      "ollama_ps_after": "NAME                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-coder:3b    f72c60cabf62    2.2 GB    100% GPU     4096       llamacpp    14 seconds from now"
+    }
+  }
+}

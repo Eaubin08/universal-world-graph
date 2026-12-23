@@ -100,6 +100,7 @@ READ_ONLY_GET_PATHS = frozenset({
     "/v1/explore/graph",
     "/v1/explore/node",
     "/v1/consumer/contract",
+    "/v1/compute/gpu-status",
     "/v1/patrimony/metrics",
     "/v1/frieze/timeline",
 })

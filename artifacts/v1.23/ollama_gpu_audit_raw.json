@@ -1,0 +1,54 @@
+{
+  "models_tested": [],
+  "cpu_default": {
+    "label": "DEFAULT_CPU_11434",
+    "host": "127.0.0.1:11434",
+    "model": "qwen2.5-3b-instruct:latest",
+    "status": "OK",
+    "wall_ms": 48468.9,
+    "load_ms": 27498.6,
+    "prompt_tokens": 61,
+    "prompt_tok_per_s": 17.37,
+    "eval_tokens": 80,
+    "eval_tok_per_s": 4.99,
+    "ollama_ps_during": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    13 seconds from now",
+    "ollama_ps_after": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    14 seconds from now"
+  },
+  "vulkan_gpu": {
+    "label": "ISOLATED_VULKAN_GPU_11435",
+    "host": "127.0.0.1:11435",
+    "model": "qwen2.5-3b-instruct:latest",
+    "status": "OK",
+    "wall_ms": 27933.6,
+    "load_ms": 7305.9,
+    "prompt_tokens": 61,
+    "prompt_tok_per_s": 17.03,
+    "eval_tokens": 80,
+    "eval_tok_per_s": 4.81,
+    "ollama_ps_during": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    14 seconds from now",
+    "ollama_ps_after": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-3b-instruct:latest    2b47837ee8b6    2.5 GB    100% CPU     6144       llamacpp    14 seconds from now"
+  },
+  "vulkan_gpu_coder": {
+    "label": "ISOLATED_VULKAN_GPU_11435",
+    "host": "127.0.0.1:11435",
+    "model": "qwen2.5-coder:3b",
+    "status": "OK",
+    "wall_ms": 35367.3,
+    "load_ms": 14954.0,
+    "prompt_tokens": 61,
+    "prompt_tok_per_s": 16.96,
+    "eval_tokens": 80,
+    "eval_tok_per_s": 4.92,
+    "ollama_ps_during": "NAME                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-coder:3b    f72c60cabf62    2.2 GB    100% CPU     4096       llamacpp    14 seconds from now",
+    "ollama_ps_after": "NAME                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               \nqwen2.5-coder:3b    f72c60cabf62    2.2 GB    100% CPU     4096       llamacpp    14 seconds from now"
+  },
+  "vulkan_discovery_log": [
+    "time=2026-12-23T01:08:47.117+01:00 level=INFO source=routes.go:2514 msg=\"server config\" env=\"map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11435 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:C:\\\\Users\\\\User\\\\.ollama\\\\models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES:]\"",
+    "time=2026-12-23T01:08:48.359+01:00 level=INFO source=runner.go:60 msg=\"discovering available GPUs...\"",
+    "time=2026-12-23T01:09:05.418+01:00 level=INFO source=runner.go:405 msg=\"dropping integrated GPU; to enable, set OLLAMA_IGPU_ENABLE=1\" id=0 library=Vulkan compute=0.0 name=Vulkan0 description=\"Intel(R) UHD Graphics\" pci_id=\"\"",
+    "time=2026-12-23T01:09:05.479+01:00 level=INFO source=types.go:50 msg=\"inference compute\" id=cpu library=cpu compute=\"\" name=cpu description=cpu libdirs=ollama driver=\"\" pci_id=\"\" type=\"\" total=\"15.7 GiB\" available=\"2.5 GiB\"",
+    "time=2026-12-23T01:09:05.479+01:00 level=INFO source=routes.go:2624 msg=\"vram-based default context\" total_vram=\"0 B\" default_num_ctx=4096",
+    "cmn  common_param:   - CPU     : Intel(R) Processor U300 (16107 MiB, 3499 MiB free)",
+    "cmn  common_param:   - CPU     : Intel(R) Processor U300 (16107 MiB, 398 MiB free)"
+  ]
+}

@@ -299,6 +299,9 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 elif parsed.path=="/v1/consumer/contract":
                     from .consumer_release_v109 import build_consumer_contract_v109
                     result=build_consumer_contract_v109(conn=engine.store.db,total_contracts=len(engine.registry.descriptors()),read_only_consumer_enforced=read_only_consumer)
+                elif parsed.path=="/v1/compute/gpu-status":
+                    from .compute_backend import get_compute_backend
+                    result=get_compute_backend().hardware_inventory()
                 else:
                     self.send_error(404); return
                 self._json(200,result)
