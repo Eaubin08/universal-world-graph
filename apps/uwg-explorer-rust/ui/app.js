@@ -1543,7 +1543,7 @@
     const bidir = (data.native_34_anchor && data.native_34_anchor.bidirectional_index) || {};
     const orgToTrees = bidir.organ_to_trees || {};
 
-    const br27Turns = (data.bridge_v127 && data.bridge_v127.brody_used_in_reasoning_attested_turns) || 0;
+    const br27Turns = ((data.counts && data.counts.used_in_reasoning) || (data.bridge_v127 && data.bridge_v127.brody_used_in_reasoning_attested_turns) || 0);
     orgEl.innerHTML = (data.organs || []).map(o => {
       const act = stackState.organ === o.organ_id;
       const isBrodyAtt = o.organ_id === "BRODY_MEGA11" && br27Turns > 0;
@@ -1967,7 +1967,8 @@
     let selItem = items.find(x => x.id === stackState.selected_id);
     if (!selItem && stackState.selected_id && String(stackState.selected_id).startsWith("brody_mega11_turn::")) {
       const cid = String(stackState.selected_id).slice("brody_mega11_turn::".length);
-      const foundTurn = ((data.bridge_v127 && data.bridge_v127.live_turns) || []).find(t => t.case_id === cid);
+      const allLiveTurns = ((data.exploitation_v128 && data.exploitation_v128.live_turns) || []).concat((data.bridge_v127 && data.bridge_v127.live_turns) || []);
+      const foundTurn = allLiveTurns.find(t => t.case_id === cid);
       if (foundTurn) {
         selItem = { id: stackState.selected_id, title: foundTurn.question, integration_level: "USED_IN_REASONING", v127_turn_evidence: foundTurn };
       }
@@ -2018,6 +2019,17 @@
           '<div class="muted" style="font-size:0.75rem;margin-top:6px;"><b>Effet observable dans Brody :</b> ' + esc((orgs.BRODY_MEGA11 && orgs.BRODY_MEGA11.observable_effects || []).join(" · ")) + '</div>' +
           '<div class="math-panel" style="margin-top:6px;font-size:0.74rem;">' + esc((onS.answer_text || "").slice(0, 320)) + '</div>' +
         '</div>' +
+        (tv.active_transformation ? (
+          '<div class="inspector-card" style="border-color:rgba(52,211,153,0.45);"><h4>Transformation paramétrique active V1.28 · ' + esc(tv.active_transformation.family) + '</h4>' +
+            '<div class="pill-wrap" style="margin-bottom:6px;"><span class="tag ' + (tv.active_transformation.is_valid ? "t-est" : "t-gap") + '">' + esc(tv.active_transformation.validity_status) + '</span>' +
+            '<span class="meta-pill">' + esc(tv.active_transformation.source_domain + " → " + tv.active_transformation.target_domain) + '</span></div>' +
+            '<div class="muted" style="font-size:0.72rem;"><b>Entrées substituées :</b> <code>' + esc(JSON.stringify(tv.active_transformation.substituted_source_params || {})) + '</code></div>' +
+            '<div class="muted" style="font-size:0.72rem;margin-top:3px;"><b>Cible transformée :</b> <code>' + esc(JSON.stringify(tv.active_transformation.transformed_target_params || {})) + '</code></div>' +
+            '<div class="math-panel" style="margin-top:5px;font-size:0.72rem;"><b>Calcul :</b> ' + esc(JSON.stringify(tv.active_transformation.computed_results || {})) + '</div>' +
+            ((tv.active_transformation.validity_violations || []).length ? '<div class="muted" style="font-size:0.71rem;color:#fca5a5;margin-top:4px;"><b>Limites / violations :</b> ' + esc(tv.active_transformation.validity_violations.join(" ; ")) + '</div>' : '') +
+            (tv.experience_feedback_candidate ? '<div class="muted" style="font-size:0.69rem;color:#38bdf8;margin-top:4px;">Retour d\'expérience dérivé : <code>' + esc(tv.experience_feedback_candidate.candidate_id) + '</code> (' + esc(tv.experience_feedback_candidate.qualification_status) + ', 0 mutation canonique)</div>' : '') +
+          '</div>'
+        ) : '') +
         '<div class="inspector-card"><h4>Chemin réellement emprunté &amp; qualification</h4>' +
           '<div class="muted" style="font-size:0.74rem;">Intention : <code>' + esc(pt.intention || "—") + '</code> · Arbres Brody : <code>' + esc((pt.brody_dominant_trees || []).join(", ") || "—") + '</code></div>' +
           '<div class="muted" style="font-size:0.74rem;margin-top:4px;">Relations retenues (Preuves + Structurelles) : <b>' + (pt.retained_relations_count || 0) + '</b> · Rejetées/déclassées (Doc. + Prox.) : <b>' + (pt.rejected_or_downgraded_count || 0) + '</b></div>' +
@@ -2217,6 +2229,48 @@
         ((v19.missing_gaps || []).map(g => '<div class="link-row stack-not-acquired-card" data-st-local-item="gap::' + esc(g.concept_id) + '"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">NON INTÉGRÉ · LACUNE</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '') +
         locks.map(l => '<div class="muted" style="font-size:0.77rem;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div>' +
         '</div>';
+    }
+
+    // V1.28 Active Cognitive Exploitation Panel (Parametric Cross-Domain Transformations, Deepening & T28 Separated Audit)
+    const exp28 = data.exploitation_v128 || {};
+    const expTurns28 = exp28.live_turns || [];
+    const deep28 = exp28.semantic_deepening || {};
+    if (expTurns28.length || deep28.status === "OK") {
+      const sd28 = deep28.structural_relations_deepening || {};
+      const sp28 = deep28.semantic_proximities_qualification || {};
+      const dr28 = deep28.documentary_references_inspection || {};
+      const t28 = deep28.t28_native_audit || {};
+      const sum28 = exp28.live_summary || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(52,211,153,0.45);">' +
+          '<div class="chain-kicker">Exploitation cognitive active V1.28 · Transformations paramétriques (' + (sum28.passed_cases || 0) + '/' + (sum28.total_cases || expTurns28.length) + ' PASS · 8 organes réels)</div>' +
+          expTurns28.map(t => {
+            const tx = t.active_transformation || {};
+            const org = t.organ_4stage_receipts || {};
+            const offSt = (t.without_uwg && t.without_uwg.status) || "?";
+            const onSt = (t.with_uwg && t.with_uwg.status) || "?";
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(52,211,153,0.35);" data-st-local-item="brody_mega11_turn::' + esc(t.case_id) + '">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(tx.family || t.case_id) + '</b></span>' +
+                '<span class="tag ' + (tx.is_valid ? "t-est" : "t-mem") + '">' + esc(offSt + " → " + onSt) + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">Params : <code>' + esc(JSON.stringify(tx.substituted_source_params || {})) + '</code> → <code>' + esc(JSON.stringify(tx.computed_results || {}).slice(0, 110)) + '</code></div>' +
+              '<div class="muted" style="font-size:0.69rem;">World Physique : <code>' + esc((org.WORLD_PHYSIQUE && org.WORLD_PHYSIQUE.status) || "—") + '</code> · Traducteur : <code>' + esc((org.NATIVE_TRANSLATOR && org.NATIVE_TRANSLATOR.status) || "—") + '</code> · GMS : <code>' + esc((org.GMS_21D && org.GMS_21D.status) || "—") + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Approfondissement V1.28 &amp; Audit natif T28 (gouvernance ≠ morale)</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Prêtes transf. : ' + fmtNum(sd28.EXECUTABLE_TRANSFORMATION_READY || 0) + '</span>' +
+            '<span class="tag t-law">Extraites réf.doc : ' + fmtNum(dr28.SUBSTANTIVE_KNOWLEDGE_EXTRACTED || 0) + '</span>' +
+            '<span class="tag t-proof">Analogies cand. : ' + fmtNum(sp28.CANDIDATE_ANALOGY || 0) + '</span>' +
+            '<span class="tag t-conf">Retours exp. : ' + fmtNum(deep28.experience_feedback_candidates_count || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Séparation 3 voies :</b> Preuves indép. <b>' + fmtNum(dr28.INDEPENDENT_PROOF_SEPARATED || 0) + '</b> · Réf. de preuve seules <b>' + fmtNum(dr28.PROOF_REFERENCE_ONLY || 0) + '</b> · Proximités consult. <b>' + fmtNum(sp28.PROXIMITY_ADVISORY_ONLY || 0) + '</b></div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>T28 (Arbre de la Valeur) — Séparation stricte</b>' +
+            '<div class="muted" style="font-size:0.7rem;">Gouvernance/contraintes/invariants : <b>' + (t28.T28_GOVERNANCE_CONSTRAINTS_INVARIANTS || 0) + '</b> (non morale) · Réf. éthiques : <b>' + (t28.T28_ETHICS_DOCUMENTARY_REFS || 0) + '</b> · Axiologie normative primaire : <b>' + (t28.T28_NORMATIVE_AXIOLOGY_PRIMARY_THEORY || 0) + '</b> (<code>' + esc(t28.axiology_normative_status || "GAP") + '</code>)</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
     }
 
     // V1.27 Real Brody MEGA11 Cognitive Bridge Panel (Path traversed, organs solicited, retained vs rejected, real A/B effect)

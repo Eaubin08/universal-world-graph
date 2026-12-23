@@ -314,6 +314,18 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         language=lang_txt if lang_txt in {"fr","en"} else "en",
                         case_id="HTTP_LIVE_TURN",
                     )
+                elif parsed.path=="/v1/obsidia/v128/exploitation-status":
+                    from .cognitive_exploitation_v128 import get_v128_exploitation_status
+                    result=get_v128_exploitation_status()
+                elif parsed.path=="/v1/obsidia/v128/deepening":
+                    from .semantic_deepening_v128 import get_v128_deepening_summary
+                    result=get_v128_deepening_summary()
+                elif parsed.path=="/v1/obsidia/v128/transform":
+                    from .cognitive_exploitation_v128 import detect_and_compute_parametric_transformation_v128
+                    q_txt=query.get("q",[""])[0]
+                    with engine.store._lock:
+                        tx=detect_and_compute_parametric_transformation_v128(engine.store.db,q_txt)
+                    result={"status":"OK" if tx else "NO_PARAMETRIC_MODEL_MATCHED","version":"1.28","read_only":True,"question":q_txt,"transformation":tx}
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

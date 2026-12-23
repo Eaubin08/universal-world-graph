@@ -989,8 +989,10 @@ def project_uwg_to_obsidia_contracts_v120(
         },
     }
     from .brody_mega11_bridge_v127 import enrich_obsidia_contracts_with_v127_spreading
+    from .cognitive_exploitation_v128 import enrich_obsidia_contracts_with_v128_exploitation
 
-    return enrich_obsidia_contracts_with_v127_spreading(projected, v119_result, canonical_conn)
+    enriched = enrich_obsidia_contracts_with_v127_spreading(projected, v119_result, canonical_conn)
+    return enrich_obsidia_contracts_with_v128_exploitation(enriched, v119_result, canonical_conn)
 
 
 def diagnose_lock_v120(
@@ -1825,6 +1827,7 @@ def build_obsidia_stack_scope_v122_2(
 
     from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
     from .brody_mega11_bridge_v127 import get_bridge_status_v127
+    from .cognitive_exploitation_v128 import get_v128_exploitation_status
     from .massive_spreading_contracts_v126 import (
         get_spreading_v126_summary,
         query_v126_higher_order_paths,
@@ -1841,15 +1844,18 @@ def build_obsidia_stack_scope_v122_2(
     spread_sum = get_spreading_summary_v125()
     spread_v126 = get_spreading_v126_summary()
     bridge_v127 = get_bridge_status_v127(conn)
+    exploitation_v128 = get_v128_exploitation_status()
     selected_tree_num = int(tf.split(".")[0][1:]) if (tf.startswith("T") and tf.split(".")[0][1:].isdigit()) else None
     spread_rels = query_typed_relations_v125(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=16)
     spread_paths = query_controlled_paths_v125(tree_id=selected_tree_num, limit=6)
     ho_paths_v126 = query_v126_higher_order_paths(tree_id=selected_tree_num, limit=6)
     v126_rels_sample = query_v126_relations(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=8)
 
-    # V1.27 STRICT USED_IN_REASONING PROMOTION:
-    # Only promote items/turns attested on a REAL native Brody MEGA11 A/B turn (NEVER on P1-only or simulated runs).
-    attested_brody_turns = [t for t in (bridge_v127.get("live_turns") or []) if t.get("used_in_reasoning_attested") is True]
+    # V1.27 + V1.28 STRICT USED_IN_REASONING PROMOTION:
+    # Only promote turns attested on a REAL native Brody MEGA11 A/B run (NEVER on P1-only or simulated runs).
+    attested_v127_turns = [t for t in (bridge_v127.get("live_turns") or []) if t.get("used_in_reasoning_attested") is True]
+    attested_v128_turns = [t for t in (exploitation_v128.get("live_turns") or []) if t.get("used_in_reasoning_attested") is True]
+    attested_brody_turns = attested_v128_turns + attested_v127_turns
     attested_brody_count = len(attested_brody_turns)
     organs_out = [dict(o) for o in base["organs"]]
     if attested_brody_count > 0:
@@ -1948,7 +1954,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.27",
+        "version": "1.28",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
@@ -1975,13 +1981,14 @@ def build_obsidia_stack_scope_v122_2(
                 "brody_tree34_relations_count": anchor_v124["contracts_consumability"]["brody_tree34_relations_count"],
                 "p1_live_verification": anchor_v124["contracts_consumability"]["p1_live_verification"],
                 "honest_reasoning_attestation": (
-                    f"{attested_brody_count} tour(s) natif(s) attesté(s) sur BRODY_X138 (V1.27)"
+                    f"{attested_brody_count} tour(s) natif(s) attesté(s) sur BRODY_X138 (V1.27+V1.28)"
                     if attested_brody_count > 0
                     else anchor_v124["contracts_consumability"]["honest_reasoning_attestation"]
                 ),
             },
         },
         "bridge_v127": bridge_v127,
+        "exploitation_v128": exploitation_v128,
         "spreading_v125": {
             "available": spread_sum.get("status") == "OK",
             "before_after": spread_sum.get("before_after_enrichment", {}),
