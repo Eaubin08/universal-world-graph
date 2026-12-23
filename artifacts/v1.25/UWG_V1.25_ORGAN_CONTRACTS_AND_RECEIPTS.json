@@ -1,0 +1,620 @@
+{
+  "status": "OK",
+  "version": "1.25",
+  "generated_at": "2026-12-23T16:00:28.948565+00:00",
+  "read_only": true,
+  "consumption_feedback_receipts_by_organ": {
+    "B7_TRANSLATOR": {
+      "RETAINED": 40
+    },
+    "BRODY_MEGA11": {
+      "RETAINED": 97
+    },
+    "CAP-COMP-01": {
+      "REJECTED": 5,
+      "USED_IN_CONSUMER": 92
+    },
+    "CAP-CTX-01": {
+      "REJECTED": 6,
+      "USED_IN_CONSUMER": 92
+    },
+    "CAP-MEM-01": {
+      "RETAINED": 97
+    },
+    "CAP-ORCH-01": {
+      "REJECTED": 5,
+      "USED_IN_CONSUMER": 92
+    },
+    "GMS_SIGMA_21D": {
+      "RETAINED": 40
+    }
+  },
+  "packets": {
+    "brody_mega11": {
+      "contract": "BRODY_MEGA11_TYPED_SPREADING_RELATIONS_V125",
+      "readonly": true,
+      "advisory_only": true,
+      "can_decide": false,
+      "can_emit_act": false,
+      "decision_authority": "KX108_ONLY",
+      "used_in_reasoning": 0,
+      "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION",
+      "persisted_relations": [
+        {
+          "edge_id": "rel_can_639ac803a58980cd",
+          "source_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "predicate": "DEPENDENCY",
+          "target_id": "97b7a8f3-3789-594c-8a18-04f947b91493",
+          "source_tree": "T03",
+          "target_tree": "T11",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_e28f1f2066f3afbd",
+          "source_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "predicate": "DEPENDENCY",
+          "target_id": "527f203f-0b06-4253-b979-d3b40c87346a",
+          "source_tree": "T03",
+          "target_tree": "T20",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_ce2088dc054e8307",
+          "source_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "predicate": "DEPENDENCY",
+          "target_id": "f480f2ed-46bc-5667-9c9b-7f3343d02217",
+          "source_tree": "T03",
+          "target_tree": "T31",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_ec2142be9d9826e1",
+          "source_id": "v106-ai-alignment-verification",
+          "predicate": "DEPENDENCY",
+          "target_id": "v106-geo-multipolar-deterrence",
+          "source_tree": "T05",
+          "target_tree": "T15",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_4dfd0c7b845f8536",
+          "source_id": "v107-tech-laser-optical-fiber",
+          "predicate": "DEPENDENCY",
+          "target_id": "v106-geo-cyber-sovereignty",
+          "source_tree": "T09",
+          "target_tree": "T08",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_iso_e26d3cc72e8c8a15",
+          "source_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+          "predicate": "TRANSFORMATION",
+          "target_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "source_tree": "T11",
+          "target_tree": "T12",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [
+            "undamped_limit_zeta_to_0_vs_underdamped_zeta_0.1",
+            "small_timestep_numerical_integration"
+          ],
+          "limits": [
+            "Numerical integration introduces finite energy_drift (-8.44e-5)",
+            "Damping breaks time-reversal symmetry"
+          ],
+          "unit_mapping": {
+            "undamped_limit": "zeta -> 0",
+            "damped_decrement": "delta = 2*pi*zeta/sqrt(1-zeta^2)"
+          },
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_e67786113dfe5ec1",
+          "source_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+          "predicate": "DEPENDENCY",
+          "target_id": "7e94ec8d-f0b0-413f-881e-4d8f4f369d26",
+          "source_tree": "T11",
+          "target_tree": "T17",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_64959451a67a9d67",
+          "source_id": "gbif_species_match",
+          "predicate": "DEPENDENCY",
+          "target_id": "crossref_works",
+          "source_tree": "T11",
+          "target_tree": "T18",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_4eec0f43f56e0b1b",
+          "source_id": "0ab567d0-b17a-5902-b198-a0dd86eea6ee",
+          "predicate": "DEPENDENCY",
+          "target_id": "255f94a2-decd-4bb4-9527-a24e8fe02f13",
+          "source_tree": "T11",
+          "target_tree": "T20",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_aa6555401daf5db1",
+          "source_id": "nasa_eonet_events",
+          "predicate": "DEPENDENCY",
+          "target_id": "527f203f-0b06-4253-b979-d3b40c87346a",
+          "source_tree": "T11",
+          "target_tree": "T20",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_563f80281ce78184",
+          "source_id": "ncbi_taxonomy_search",
+          "predicate": "DEPENDENCY",
+          "target_id": "ebc76e35-460f-4ab4-b800-dbcd21401d29",
+          "source_tree": "T11",
+          "target_tree": "T20",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_20a7038aa05bb17c",
+          "source_id": "osm_nominatim_search",
+          "predicate": "DEPENDENCY",
+          "target_id": "5cbdf5ac-aa34-42c0-93c5-388243e00fcf",
+          "source_tree": "T11",
+          "target_tree": "T20",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_1613b81af933cf78",
+          "source_id": "v096-struct-conservation-invariance",
+          "predicate": "IMPLICATION",
+          "target_id": "v095-derived-oscillator-rlc-isomorphism",
+          "source_tree": "T11",
+          "target_tree": "T21",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_a95a7d37519ce00b",
+          "source_id": "v096-struct-conservation-invariance",
+          "predicate": "IMPLICATION",
+          "target_id": "v095-derived-diffusion-laplacian-generalization",
+          "source_tree": "T11",
+          "target_tree": "T21",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_iso_b1a05b8e71b3609a",
+          "source_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "predicate": "ISOMORPHISM",
+          "target_id": "v095-derived-oscillator-rlc-isomorphism",
+          "source_tree": "T11",
+          "target_tree": "T21",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [
+            "linear_viscous_underdamped_single_dof_oscillator",
+            "lumped_elements_constant_R_L_C",
+            "0 < zeta < 1"
+          ],
+          "limits": [
+            "No magnetic core saturation or hysteresis",
+            "No nonlinear spring stiffness",
+            "No relativistic or quantum regime",
+            "Thermal Johnson-Nyquist noise neglected"
+          ],
+          "unit_mapping": {
+            "mass_m_kg": "inductance_L_H",
+            "damping_c_N_s_per_m": "resistance_R_ohm",
+            "stiffness_k_N_per_m": "inverse_capacitance_1_over_C_F_inv",
+            "displacement_x_m": "charge_q_C",
+            "velocity_v_m_per_s": "current_I_A",
+            "invariants": "omega_0=sqrt(k/m)=1/sqrt(L*C)=3.0, zeta=c/(2*sqrt(k*m))=(R/2)*sqrt(C/L)=0.1, residual=0.0"
+          },
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_82f291f6d81a7243",
+          "source_id": "da0b79a0-ee52-51f1-8859-548f14093f89",
+          "predicate": "DEPENDENCY",
+          "target_id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_975ac0f686f73c63",
+          "source_id": "gbif_species_match",
+          "predicate": "DEPENDENCY",
+          "target_id": "1a868966-84a8-57b7-a1b4-2ad6721c29b4",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_2b77aa8771f35a92",
+          "source_id": "291ad6d3-8615-5c0a-81cd-d9df967d2b53",
+          "predicate": "DEPENDENCY",
+          "target_id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_e5536157f8a6c528",
+          "source_id": "1dab95d6-87ec-442e-9095-84bc8a12527d",
+          "predicate": "DEPENDENCY",
+          "target_id": "8cd3bf79-d21c-554a-afe5-bdf3a5b9f1ea",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_7133c7f802302d1d",
+          "source_id": "5222eb7d-1710-485c-8492-558e3e5f5ef1",
+          "predicate": "DEPENDENCY",
+          "target_id": "9ad3e1ae-2479-5673-bb82-235d88216cc4",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_3fd7b2172c2398c2",
+          "source_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+          "predicate": "DEPENDENCY",
+          "target_id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_5701b807fd7bb06e",
+          "source_id": "osm_nominatim_search",
+          "predicate": "DEPENDENCY",
+          "target_id": "87dd7128-71ad-543a-be27-9a6d4e6e2440",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_ae59a8b16d3cb6e9",
+          "source_id": "ce38da20-f647-4d94-ba6f-ad5a41e632bd",
+          "predicate": "DEPENDENCY",
+          "target_id": "fdbfe42e-794b-50a9-8e38-2bd9814d05bb",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_c888bf721430d748",
+          "source_id": "europe_pmc_search",
+          "predicate": "DEPENDENCY",
+          "target_id": "9ad3e1ae-2479-5673-bb82-235d88216cc4",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        {
+          "edge_id": "rel_can_28aad71e918c503a",
+          "source_id": "a55dcd8b-c6c7-5a53-bd52-57c522fee276",
+          "predicate": "DEPENDENCY",
+          "target_id": "635aa2e1-3642-51e1-aab8-e5cb7f619b86",
+          "source_tree": "T11",
+          "target_tree": "T27",
+          "qualification_tier": "VALIDATED_INDEPENDENT_SOURCE",
+          "conditions": [],
+          "limits": [],
+          "unit_mapping": {},
+          "advisory_only": true,
+          "readonly": true,
+          "decision_authority": "KX108_ONLY"
+        }
+      ],
+      "controlled_paths_count": 10
+    },
+    "gms_sigma_21d": {
+      "contract": "GMS_PERIPHERAL_SIGNAL_PACKET_ENVELOPE_V125",
+      "non_sovereign": true,
+      "readonly": true,
+      "decision_authority": "KX108_ONLY",
+      "evidence_refs": [
+        "uwg:canonical_edge:77c2b9a5-c156-5edd-b4b7-4b1f55b7c681:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:430fc71d-afd0-5f07-a5e5-b68497f8c6c9:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:8b019297-2894-51b2-9904-4afdf651491d:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:5169fdb2-90a2-5443-be64-c5a54bd57ed0:SYSTEMIC_INTERDEPENDENCE_V106",
+        "uwg:canonical_edge:0ac87f23-de5a-5766-b741-aa52eb781e8b:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_verified_isomorphism:v095_v068_v044",
+        "uwg:canonical_edge:8ec1ef56-eed2-52d7-8077-3a91a8e739b8:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:3db608b7-d776-53e1-82c0-851f7a5d5527:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:90a339d1-ad90-57bd-928a-707f687a7b64:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:b4bc9c1a-a9be-5f7c-aad3-0801c2b2a02d:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:884c835b-5cb6-5292-972e-9efa26672975:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:37bf9e7f-79cb-54ff-ac07-ae0b54f1f62b:INVARIANT_DEPENDENCY"
+      ],
+      "contradictions": [
+        "Régimes ou propositions mutuellement incompatibles sous hypothèses identiques.",
+        "Régimes ou propositions mutuellement incompatibles sous hypothèses identiques.",
+        "Régimes ou propositions mutuellement incompatibles sous hypothèses identiques.",
+        "Régimes ou propositions mutuellement incompatibles sous hypothèses identiques.",
+        "Two-body Kepler is conservative while damped oscillator is dissipative",
+        "Tension détectée : dérive numérique mesurée (energy_drift=-8.44e-5) dans la simulation harmonique vs invariance stricte de conservation d'énergie.",
+        "Tension/contradiction candidate détectée sur thème partagé (representation|segment) entre « Source segment representation (segment:0001) » et « Source segment representation (segment:0002) ».",
+        "Tension/contradiction candidate détectée sur thème partagé (expansion|expression|mathematical|series) entre « Mathematical expression in Series Expansion ¶ » et « Mathematical expression in Series Expansion ¶ »."
+      ],
+      "unknowns": [
+        "T28_ARBRE_VALEUR_ZERO_SUBSTANTIVE_OBJECTS",
+        "18_TREES_UNCOMPILED_IN_TREE_REGISTRY"
+      ],
+      "risk_flags": [
+        "CORRELATION_NEVER_CAUSALITY_ENFORCED",
+        "ANTI_OUROBOROS_ACTIVE"
+      ]
+    },
+    "b7_translator": {
+      "contract": "B7_CLOSED_SCHEMA_CANDIDATE_TEMPLATE_V125",
+      "closed_schema_no_authority_fields": true,
+      "allowed_fields_verified": [
+        "request_id",
+        "origin_state_id",
+        "original_state_digest",
+        "provider_ref",
+        "resolves",
+        "evidence_refs",
+        "context_refs",
+        "provenance_refs",
+        "remaining_unknowns",
+        "contradictions",
+        "assumptions",
+        "candidate_kind",
+        "proposer_role",
+        "confidence_class",
+        "proposed_resolution"
+      ],
+      "sample_context_refs": [
+        "uwg://v125/rel/rel_can_639ac803a58980cd",
+        "uwg://v125/rel/rel_can_e28f1f2066f3afbd",
+        "uwg://v125/rel/rel_can_ce2088dc054e8307",
+        "uwg://v125/rel/rel_can_ec2142be9d9826e1",
+        "uwg://v125/rel/rel_can_4dfd0c7b845f8536",
+        "uwg://v125/rel/rel_iso_e26d3cc72e8c8a15"
+      ],
+      "sample_provenance_refs": [
+        "uwg:canonical_edge:77c2b9a5-c156-5edd-b4b7-4b1f55b7c681:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:430fc71d-afd0-5f07-a5e5-b68497f8c6c9:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:8b019297-2894-51b2-9904-4afdf651491d:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:5169fdb2-90a2-5443-be64-c5a54bd57ed0:SYSTEMIC_INTERDEPENDENCE_V106",
+        "uwg:canonical_edge:0ac87f23-de5a-5766-b741-aa52eb781e8b:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_verified_isomorphism:v095_v068_v044"
+      ]
+    },
+    "world_physique": {
+      "contract": "WORLD_PHYSIQUE_ISOMORPHISM_BRIDGE_V125",
+      "candidate_world_only": true,
+      "no_kx_action": true,
+      "no_memory_write": true,
+      "flagship_path": {
+        "path_id": "path_flagship_oscillator_ode_rlc_dissipation",
+        "path_title_fr": "Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation",
+        "source_node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+        "target_node_id": "v096-struct-conservation-invariance",
+        "trees_crossed": [
+          "T11",
+          "T12",
+          "T11"
+        ],
+        "hops": [
+          {
+            "hop": 1,
+            "node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+            "title": "Simulation oscillateur harmonique (v044)",
+            "subdomain": "T11.1.4 · Mécanique, Ondes & Systèmes dynamiques",
+            "tree": "T11 · Arbre de la Science",
+            "relation_to_next": "TRANSFORMATION",
+            "direction": "DIRECTED",
+            "justification": "Passage du régime harmonique non amorti (energy_drift=-8.44e-5) vers le régime amorti visqueux."
+          },
+          {
+            "hop": 2,
+            "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+            "title": "Décrément logarithmique d'oscillateur amorti (δ = 2πζ/√(1−ζ²))",
+            "subdomain": "T11.1.4.1 · Oscillateurs amortis & Résonance",
+            "tree": "T11 · Arbre de la Science",
+            "relation_to_next": "ISOMORPHISM",
+            "direction": "BIDIRECTIONAL",
+            "justification": "Équation différentielle linéaire du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0)."
+          },
+          {
+            "hop": 3,
+            "node_id": "v095-derived-oscillator-rlc-isomorphism",
+            "title": "Isomorphisme structurel Oscillateur amorti ↔ Circuit électrique RLC",
+            "subdomain": "T12.1.1 · Circuits électriques, RLC & Électrotechnique",
+            "tree": "T12 · Arbre de la Technique",
+            "relation_to_next": "IMPLICATION",
+            "direction": "DIRECTED",
+            "justification": "Correspondance d'énergie (½mv²+½kx² ↔ ½LI²+q²/2C) et de puissance dissipée (c·v² ↔ R·I²)."
+          },
+          {
+            "hop": 4,
+            "node_id": "v096-struct-conservation-invariance",
+            "title": "Structure Conservation-Symétrie & Bilan Énergie / Dissipation",
+            "subdomain": "T11.1.3 · Thermodynamique & Physique statistique",
+            "tree": "T11 · Arbre de la Science",
+            "relation_to_next": "CONSUMER_HANDOFF",
+            "direction": "DIRECTED",
+            "justification": "Exposé en lecture seule aux organes P1 (CAP-ORCH-01, CAP-CTX-01, CAP-COMP-01, CAP-MEM-01), World Physique & contrat Brody MEGA11."
+          }
+        ],
+        "conditions": [
+          "Régime linéaire sous-critique (0 < ζ < 1)",
+          "Paramètres localisés constants (m, c, k ; L, R, C)",
+          "Frottement visqueux linéaire et loi d'Ohm linéaire"
+        ],
+        "limits": [
+          "Rupture de l'analogie en cas de saturation magnétique, hystérésis ou non-linéarité mécanique",
+          "Ne couvre ni les effets quantiques, ni les lignes de transmission distribuées (λ comparable à la taille du circuit)",
+          "Bruit thermique Johnson-Nyquist et rayonnement électromagnétique négligés"
+        ],
+        "unit_mappings": {
+          "inertie_vs_inductance": "m [kg] ↔ L [H]",
+          "amortissement_vs_resistance": "c [N·s/m] ↔ R [Ω]",
+          "raideur_vs_inverse_capacite": "k [N/m] ↔ 1/C [F⁻¹]",
+          "deplacement_vs_charge": "x [m] ↔ q [C]",
+          "vitesse_vs_courant": "v [m/s] ↔ I [A]",
+          "puissance_dissipee": "P_meca = c·v² [W] ↔ P_joule = R·I² [W]",
+          "invariants_verifies": "ω₀ = 3.0 rad/s, ζ = 0.1, δ = 0.631484, résidu = 0.0"
+        },
+        "contradictions": [
+          "Tension conservatif vs dissipatif (conservative_vs_dissipative_opposition) : la conservation stricte d'énergie est brisée dès que c>0 ou R>0.",
+          "Tension simulation numérique (energy_drift=-8.44e-5) vs conservation analytique exacte."
+        ],
+        "sources": [
+          "uwg:canonical:9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+          "uwg:canonical:eaa7b984-3eae-575b-a391-09817acff60d",
+          "uwg:canonical:v095-derived-oscillator-rlc-isomorphism",
+          "uwg:canonical:v096-struct-conservation-invariance"
+        ],
+        "consumer_organs": [
+          "CAP-ORCH-01",
+          "CAP-CTX-01",
+          "CAP-COMP-01",
+          "CAP-MEM-01",
+          "WORLD_PHYSIQUE",
+          "BRODY_MEGA11(PENDING)"
+        ],
+        "anti_ouroboros_verified": true,
+        "is_flagship": true
+      }
+    }
+  }
+}

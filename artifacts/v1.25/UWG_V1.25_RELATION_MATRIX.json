@@ -1,0 +1,2727 @@
+{
+  "version": "1.25",
+  "typed_relations_by_type": {
+    "ANALOGY": 283,
+    "APPLICATION_CONDITION": 1761,
+    "ATTESTED_CAUSALITY": 224,
+    "CONTRADICTION": 14,
+    "DEPENDENCY": 1671,
+    "IMPLICATION": 429,
+    "ISOMORPHISM": 1079,
+    "OPPOSITION": 5,
+    "PROOF": 13714,
+    "RECIPROCITY": 15,
+    "SEMANTIC_PROXIMITY": 13070,
+    "TRANSFORMATION": 6866
+  },
+  "typed_relations_by_tier": {
+    "CANDIDATE": 3267,
+    "CORROBORATED": 33918,
+    "VALIDATED_INDEPENDENT_SOURCE": 1946
+  },
+  "inter_tree_relation_matrix_top": [
+    {
+      "source_tree": "T11",
+      "target_tree": "T11",
+      "relations_count": 12000
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T04",
+      "relations_count": 4171
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T22",
+      "relations_count": 3392
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T04",
+      "relations_count": 2696
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T11",
+      "relations_count": 2485
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T27",
+      "relations_count": 1643
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T22",
+      "relations_count": 1568
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T22",
+      "relations_count": 1118
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T25",
+      "relations_count": 934
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T32",
+      "relations_count": 797
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T03",
+      "relations_count": 743
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T32",
+      "relations_count": 569
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T04",
+      "relations_count": 542
+    },
+    {
+      "source_tree": "T09",
+      "target_tree": "T09",
+      "relations_count": 464
+    },
+    {
+      "source_tree": "T29",
+      "target_tree": "T29",
+      "relations_count": 453
+    },
+    {
+      "source_tree": "T31",
+      "target_tree": "T31",
+      "relations_count": 426
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T06",
+      "relations_count": 402
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T07",
+      "relations_count": 317
+    },
+    {
+      "source_tree": "T32",
+      "target_tree": "T32",
+      "relations_count": 314
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T10",
+      "relations_count": 290
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T18",
+      "relations_count": 289
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T12",
+      "relations_count": 284
+    },
+    {
+      "source_tree": "T19",
+      "target_tree": "T19",
+      "relations_count": 265
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T01",
+      "relations_count": 204
+    },
+    {
+      "source_tree": "T23",
+      "target_tree": "T23",
+      "relations_count": 179
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T13",
+      "relations_count": 169
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T25",
+      "relations_count": 157
+    },
+    {
+      "source_tree": "T14",
+      "target_tree": "T14",
+      "relations_count": 154
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T31",
+      "relations_count": 149
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T10",
+      "relations_count": 129
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T08",
+      "relations_count": 113
+    },
+    {
+      "source_tree": "T19",
+      "target_tree": "T25",
+      "relations_count": 104
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T04",
+      "relations_count": 95
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T03",
+      "relations_count": 91
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T22",
+      "relations_count": 69
+    },
+    {
+      "source_tree": "T21",
+      "target_tree": "T21",
+      "relations_count": 61
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T32",
+      "relations_count": 53
+    },
+    {
+      "source_tree": "T20",
+      "target_tree": "T20",
+      "relations_count": 49
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T32",
+      "relations_count": 47
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T27",
+      "relations_count": 46
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T13",
+      "relations_count": 39
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T03",
+      "relations_count": 33
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T07",
+      "relations_count": 30
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T11",
+      "relations_count": 28
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T10",
+      "relations_count": 23
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T20",
+      "relations_count": 23
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T01",
+      "relations_count": 22
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T32",
+      "relations_count": 21
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T04",
+      "relations_count": 21
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T11",
+      "relations_count": 20
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T12",
+      "relations_count": 19
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T18",
+      "relations_count": 19
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T13",
+      "relations_count": 18
+    },
+    {
+      "source_tree": "T17",
+      "target_tree": "T17",
+      "relations_count": 18
+    },
+    {
+      "source_tree": "T26",
+      "target_tree": "T26",
+      "relations_count": 17
+    },
+    {
+      "source_tree": "T33",
+      "target_tree": "T33",
+      "relations_count": 17
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T11",
+      "relations_count": 16
+    },
+    {
+      "source_tree": "T32",
+      "target_tree": "T03",
+      "relations_count": 15
+    },
+    {
+      "source_tree": "T34",
+      "target_tree": "T34",
+      "relations_count": 15
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T01",
+      "relations_count": 14
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T11",
+      "relations_count": 14
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T22",
+      "relations_count": 13
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T01",
+      "relations_count": 12
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T21",
+      "relations_count": 11
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T21",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T11",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T04",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T12",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T04",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T22",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T21",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T33",
+      "target_tree": "T11",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T18",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T04",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T11",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T08",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T19",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T12",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T21",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T07",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T34",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T11",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T21",
+      "target_tree": "T11",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T03",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T12",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T09",
+      "target_tree": "T31",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T18",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T07",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T21",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T01",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T11",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T13",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T21",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T12",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T18",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T22",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T27",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T31",
+      "target_tree": "T20",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T25",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T12",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T08",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T07",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T21",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T10",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T14",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T04",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T09",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T25",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T20",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T23",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T24",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T29",
+      "target_tree": "T31",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T34",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T34",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T01",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T08",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T25",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T34",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T01",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T06",
+      "relations_count": 3
+    }
+  ],
+  "controlled_paths": [
+    {
+      "path_id": "path_flagship_oscillator_ode_rlc_dissipation",
+      "path_title_fr": "Oscillateur mécanique ↔ Équation différentielle ↔ Circuit RLC ↔ Énergie & Dissipation",
+      "source_node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+      "target_node_id": "v096-struct-conservation-invariance",
+      "trees_crossed": [
+        "T11",
+        "T12",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+          "title": "Simulation oscillateur harmonique (v044)",
+          "subdomain": "T11.1.4 · Mécanique, Ondes & Systèmes dynamiques",
+          "tree": "T11 · Arbre de la Science",
+          "relation_to_next": "TRANSFORMATION",
+          "direction": "DIRECTED",
+          "justification": "Passage du régime harmonique non amorti (energy_drift=-8.44e-5) vers le régime amorti visqueux."
+        },
+        {
+          "hop": 2,
+          "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "title": "Décrément logarithmique d'oscillateur amorti (δ = 2πζ/√(1−ζ²))",
+          "subdomain": "T11.1.4.1 · Oscillateurs amortis & Résonance",
+          "tree": "T11 · Arbre de la Science",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Équation différentielle linéaire du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0)."
+        },
+        {
+          "hop": 3,
+          "node_id": "v095-derived-oscillator-rlc-isomorphism",
+          "title": "Isomorphisme structurel Oscillateur amorti ↔ Circuit électrique RLC",
+          "subdomain": "T12.1.1 · Circuits électriques, RLC & Électrotechnique",
+          "tree": "T12 · Arbre de la Technique",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Correspondance d'énergie (½mv²+½kx² ↔ ½LI²+q²/2C) et de puissance dissipée (c·v² ↔ R·I²)."
+        },
+        {
+          "hop": 4,
+          "node_id": "v096-struct-conservation-invariance",
+          "title": "Structure Conservation-Symétrie & Bilan Énergie / Dissipation",
+          "subdomain": "T11.1.3 · Thermodynamique & Physique statistique",
+          "tree": "T11 · Arbre de la Science",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé en lecture seule aux organes P1 (CAP-ORCH-01, CAP-CTX-01, CAP-COMP-01, CAP-MEM-01), World Physique & contrat Brody MEGA11."
+        }
+      ],
+      "conditions": [
+        "Régime linéaire sous-critique (0 < ζ < 1)",
+        "Paramètres localisés constants (m, c, k ; L, R, C)",
+        "Frottement visqueux linéaire et loi d'Ohm linéaire"
+      ],
+      "limits": [
+        "Rupture de l'analogie en cas de saturation magnétique, hystérésis ou non-linéarité mécanique",
+        "Ne couvre ni les effets quantiques, ni les lignes de transmission distribuées (λ comparable à la taille du circuit)",
+        "Bruit thermique Johnson-Nyquist et rayonnement électromagnétique négligés"
+      ],
+      "unit_mappings": {
+        "inertie_vs_inductance": "m [kg] ↔ L [H]",
+        "amortissement_vs_resistance": "c [N·s/m] ↔ R [Ω]",
+        "raideur_vs_inverse_capacite": "k [N/m] ↔ 1/C [F⁻¹]",
+        "deplacement_vs_charge": "x [m] ↔ q [C]",
+        "vitesse_vs_courant": "v [m/s] ↔ I [A]",
+        "puissance_dissipee": "P_meca = c·v² [W] ↔ P_joule = R·I² [W]",
+        "invariants_verifies": "ω₀ = 3.0 rad/s, ζ = 0.1, δ = 0.631484, résidu = 0.0"
+      },
+      "contradictions": [
+        "Tension conservatif vs dissipatif (conservative_vs_dissipative_opposition) : la conservation stricte d'énergie est brisée dès que c>0 ou R>0.",
+        "Tension simulation numérique (energy_drift=-8.44e-5) vs conservation analytique exacte."
+      ],
+      "sources": [
+        "uwg:canonical:9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+        "uwg:canonical:eaa7b984-3eae-575b-a391-09817acff60d",
+        "uwg:canonical:v095-derived-oscillator-rlc-isomorphism",
+        "uwg:canonical:v096-struct-conservation-invariance"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "CAP-MEM-01",
+        "WORLD_PHYSIQUE",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": true
+    },
+    {
+      "path_id": "path_xt_028713f6dda1574e",
+      "path_title_fr": "T12 → T15 (DEPENDENCY) : Nuclear Non-Proliferation Treaty (NPT) & → Multipolar Strategic Competition, Deterr",
+      "source_node_id": "v107-geo-npt-arms-control",
+      "target_node_id": "v106-geo-multipolar-deterrence",
+      "trees_crossed": [
+        "T12",
+        "T15"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-geo-npt-arms-control",
+          "title": "Nuclear Non-Proliferation Treaty (NPT) & Strategic Arms Control",
+          "subdomain": "T12",
+          "tree": "T12",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-geo-multipolar-deterrence",
+          "title": "Multipolar Strategic Competition, Deterrence & AI Governance Treaties",
+          "subdomain": "T15",
+          "tree": "T15",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:5015e980-7975-5cd8-9b73-0fc75d5504b9:DISCOVERY_INTERDEPENDENCE_V107"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_03df193c16199f87",
+      "path_title_fr": "T03 → T31 → T27 (DEPENDENCY) : Recovered observation (dda47653-15e8-5de → cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+      "source_node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+      "target_node_id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+      "trees_crossed": [
+        "T03",
+        "T31",
+        "T27"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "title": "Recovered observation (dda47653-15e8-5de6)",
+          "subdomain": "T03.2",
+          "tree": "T03",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "f480f2ed-46bc-5667-9c9b-7f3343d02217",
+          "title": "Lois et structures",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+          "title": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+          "subdomain": "T27.2",
+          "tree": "T27",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:8b019297-2894-51b2-9904-4afdf651491d:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:f6f176f9-b0e0-55f3-9dce-09d8c559d72f:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_0f7e68300adaceb0",
+      "path_title_fr": "T24 → T32 → T11 (ISOMORPHISM) : Native representation for 19.1 Populatio → Cooperative Enzyme & Biological Signalin",
+      "source_node_id": "e4e4eb71-428e-5d10-9d54-3b8db5607abb",
+      "target_node_id": "v089-derived-michaelis-hill-kinetics",
+      "trees_crossed": [
+        "T24",
+        "T32",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "e4e4eb71-428e-5d10-9d54-3b8db5607abb",
+          "title": "Native representation for 19.1 Population Evolution - Biology 2e | OpenStax",
+          "subdomain": "T24.1",
+          "tree": "T24",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 2,
+          "node_id": "v078-derived-network-of-networks",
+          "title": "Multi-Premise Specialized Network-of-Networks Synthesis V0.78",
+          "subdomain": "T32.1",
+          "tree": "T32",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 3,
+          "node_id": "v089-derived-michaelis-hill-kinetics",
+          "title": "Cooperative Enzyme & Biological Signaling Kinetics V0.89",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:3a882bff-cdca-5450-b15f-0da179d3f308:HIGHER_ORDER_INVARIANT_V090",
+        "uwg:canonical_edge:fedcad85-ec4f-52e7-8578-bb9f12bab8da:HIGHER_ORDER_INVARIANT_V090"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_18360b012b3b0d1f",
+      "path_title_fr": "T27 → T12 → T11 (DEPENDENCY) : Preuve pour [lasius] → Crossref",
+      "source_node_id": "c7ddd69d-afee-5dc0-ad2f-fb23b34953d7",
+      "target_node_id": "97b7a8f3-3789-594c-8a18-04f947b91493",
+      "trees_crossed": [
+        "T27",
+        "T12",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "c7ddd69d-afee-5dc0-ad2f-fb23b34953d7",
+          "title": "Preuve pour [lasius]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "6bcb5457-7dc3-5bfa-b871-3366e64cb248",
+          "title": "DECLARATION_INTENTION_RETROACTIVE_PROTOCOLE_AVDR_2025.docx",
+          "subdomain": "T12.3",
+          "tree": "T12",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "97b7a8f3-3789-594c-8a18-04f947b91493",
+          "title": "Crossref",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:27f6d288-ae3b-5c83-85a1-6cd7d2f26dc4:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:52633d3e-c3cf-52f9-875b-f29d49f0bb9c:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_1ecec145fad1132d",
+      "path_title_fr": "T11 → T27 (DEPENDENCY) : Objectif → cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+      "source_node_id": "da0b79a0-ee52-51f1-8859-548f14093f89",
+      "target_node_id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+      "trees_crossed": [
+        "T11",
+        "T27"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "da0b79a0-ee52-51f1-8859-548f14093f89",
+          "title": "Objectif",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+          "title": "cb1322bc-a527-4761-8bf6-f52ccacd6da1",
+          "subdomain": "T27.2",
+          "tree": "T27",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:e996c4cf-85d6-5a1d-8dc0-4c085a748669:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_2c15bba181323454",
+      "path_title_fr": "T11 → T29 (DEPENDENCY) : ARS — Arborescence réflexive symbolique → Relevant graph candidates have no direct",
+      "source_node_id": "8aaa197e-0a58-52da-9ec8-11d8662fe04f",
+      "target_node_id": "a88233e3-7dcd-455d-bcdb-53eb89f06b12",
+      "trees_crossed": [
+        "T11",
+        "T29"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "8aaa197e-0a58-52da-9ec8-11d8662fe04f",
+          "title": "ARS — Arborescence réflexive symbolique",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "a88233e3-7dcd-455d-bcdb-53eb89f06b12",
+          "title": "Relevant graph candidates have no directly referenced provenance IDs.",
+          "subdomain": "T29.1",
+          "tree": "T29",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:261ec1dd-c66a-523a-8eb8-cc1630c5635d:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_2e33d2439b1d307b",
+      "path_title_fr": "T12 → T11 → T31 (DEPENDENCY) : DECLARATION_INTENTION_RETROACTIVE_PROTOC → Temporalité",
+      "source_node_id": "6bcb5457-7dc3-5bfa-b871-3366e64cb248",
+      "target_node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+      "trees_crossed": [
+        "T12",
+        "T11",
+        "T31"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "6bcb5457-7dc3-5bfa-b871-3366e64cb248",
+          "title": "DECLARATION_INTENTION_RETROACTIVE_PROTOCOLE_AVDR_2025.docx",
+          "subdomain": "T12.3",
+          "tree": "T12",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "97b7a8f3-3789-594c-8a18-04f947b91493",
+          "title": "Crossref",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+          "title": "Temporalité",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:52633d3e-c3cf-52f9-875b-f29d49f0bb9c:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:98c11a57-d61d-51df-903b-12aca5b7cf32:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_2f5a40375299c7d0",
+      "path_title_fr": "T11 → T12 → T21 (TRANSFORMATION) : 9e0bda9e-9225-5b13-a6b7-55884d813cd0 → Damped Oscillator <-> RLC Structural Iso",
+      "source_node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+      "target_node_id": "v095-derived-oscillator-rlc-isomorphism",
+      "trees_crossed": [
+        "T11",
+        "T12",
+        "T21"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+          "title": "9e0bda9e-9225-5b13-a6b7-55884d813cd0",
+          "subdomain": "T11.2.4",
+          "tree": "T11",
+          "relation_to_next": "TRANSFORMATION",
+          "direction": "DIRECTED",
+          "justification": "Passage du régime harmonique conservatif simulé vers le régime amorti dissipatif à décrément logarithmique explicite."
+        },
+        {
+          "hop": 2,
+          "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "title": "damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)",
+          "subdomain": "T12",
+          "tree": "T12",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Correspondance mathématique exacte d'équation différentielle du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0, δ=2πζ/√(1−ζ²)=0.631484)."
+        },
+        {
+          "hop": 3,
+          "node_id": "v095-derived-oscillator-rlc-isomorphism",
+          "title": "Damped Oscillator <-> RLC Structural Isomorphism",
+          "subdomain": "T21.1",
+          "tree": "T21",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [
+        "undamped_limit_zeta_to_0_vs_underdamped_zeta_0.1",
+        "small_timestep_numerical_integration",
+        "linear_viscous_underdamped_single_dof_oscillator",
+        "lumped_elements_constant_R_L_C",
+        "0 < zeta < 1"
+      ],
+      "limits": [
+        "Numerical integration introduces finite energy_drift (-8.44e-5)",
+        "Damping breaks time-reversal symmetry",
+        "No magnetic core saturation or hysteresis",
+        "No nonlinear spring stiffness",
+        "No relativistic or quantum regime",
+        "Thermal Johnson-Nyquist noise neglected"
+      ],
+      "unit_mappings": {},
+      "contradictions": [
+        "Two-body Kepler is conservative while damped oscillator is dissipative",
+        "Tension détectée : dérive numérique mesurée (energy_drift=-8.44e-5) dans la simulation harmonique vs invariance stricte de conservation d'énergie."
+      ],
+      "sources": [
+        "uwg:canonical_verified_isomorphism:v095_v068_v044",
+        "uwg:canonical_verified_isomorphism:v095_v068_v044"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_44c31005da12beb2",
+      "path_title_fr": "T20 → T27 → T11 (DEPENDENCY) : e20b7678-8929-4cd1-8617-7a1f9af12e47 → ARS — Arborescence réflexive symbolique",
+      "source_node_id": "e20b7678-8929-4cd1-8617-7a1f9af12e47",
+      "target_node_id": "8aaa197e-0a58-52da-9ec8-11d8662fe04f",
+      "trees_crossed": [
+        "T20",
+        "T27",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "e20b7678-8929-4cd1-8617-7a1f9af12e47",
+          "title": "e20b7678-8929-4cd1-8617-7a1f9af12e47",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "95f02dbc-3928-5d06-a7d5-6cc5e7475439",
+          "title": "Preuve pour [taxonomy]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "8aaa197e-0a58-52da-9ec8-11d8662fe04f",
+          "title": "ARS — Arborescence réflexive symbolique",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:13a3cee8-e6ba-5099-b00e-4659539f6142:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:b35515bd-a5f6-5656-8ecf-834dec292961:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_49174c16d48875f1",
+      "path_title_fr": "T11 → T17 (DEPENDENCY) : alternate_representation exploration of  → Observed source-path utility",
+      "source_node_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+      "target_node_id": "7e94ec8d-f0b0-413f-881e-4d8f4f369d26",
+      "trees_crossed": [
+        "T11",
+        "T17"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "84b9e2eb-1287-4e85-b6f0-952f0806492a",
+          "title": "alternate_representation exploration of Lasius niger ant taxonomy",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "7e94ec8d-f0b0-413f-881e-4d8f4f369d26",
+          "title": "Observed source-path utility",
+          "subdomain": "T17.1",
+          "tree": "T17",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:8ec1ef56-eed2-52d7-8077-3a91a8e739b8:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_5460a1a7da47c685",
+      "path_title_fr": "T03 → T11 → T31 (DEPENDENCY) : Recovered observation (dda47653-15e8-5de → Temporalité",
+      "source_node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+      "target_node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+      "trees_crossed": [
+        "T03",
+        "T11",
+        "T31"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "title": "Recovered observation (dda47653-15e8-5de6)",
+          "subdomain": "T03.2",
+          "tree": "T03",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "97b7a8f3-3789-594c-8a18-04f947b91493",
+          "title": "Crossref",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+          "title": "Temporalité",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:77c2b9a5-c156-5edd-b4b7-4b1f55b7c681:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:98c11a57-d61d-51df-903b-12aca5b7cf32:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_608ea27a1c165ea6",
+      "path_title_fr": "T09 → T08 (DEPENDENCY) : Laser Coherence & Low-Loss Optical Fiber → Cyber-Sovereignty, Submarine Cables & In",
+      "source_node_id": "v107-tech-laser-optical-fiber",
+      "target_node_id": "v106-geo-cyber-sovereignty",
+      "trees_crossed": [
+        "T09",
+        "T08"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-tech-laser-optical-fiber",
+          "title": "Laser Coherence & Low-Loss Optical Fiber Communications",
+          "subdomain": "T09",
+          "tree": "T09",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-geo-cyber-sovereignty",
+          "title": "Cyber-Sovereignty, Submarine Cables & Information Infrastructure",
+          "subdomain": "T08",
+          "tree": "T08",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:0ac87f23-de5a-5766-b741-aa52eb781e8b:DISCOVERY_INTERDEPENDENCE_V107"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_625ca4af327f3ee8",
+      "path_title_fr": "T27 → T26 → T04 (DEPENDENCY) : Haber-Bosch Catalytic Ammonia Synthesis  → Semiconductor Supply-Chain Concentration",
+      "source_node_id": "v107-tech-haber-bosch",
+      "target_node_id": "v106-geo-semiconductor-chokepoints",
+      "trees_crossed": [
+        "T27",
+        "T26",
+        "T04"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-tech-haber-bosch",
+          "title": "Haber-Bosch Catalytic Ammonia Synthesis & Global Nitrogen Cycle",
+          "subdomain": "T27",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-geo-energy-critical-minerals",
+          "title": "Energy Transition, Critical Minerals & Maritime Strait Chokepoints",
+          "subdomain": "T26",
+          "tree": "T26",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-geo-semiconductor-chokepoints",
+          "title": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+          "subdomain": "T04",
+          "tree": "T04",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:53ed65b2-30a7-5c9e-aac9-e35396a04200:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_edge:13c1471c-1a4e-59bb-b8e2-8b6a4499a52e:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_6417d1712aadfe86",
+      "path_title_fr": "T27 → T11 (DEPENDENCY) : Preuve pour [Acquired source representat → Preuve pour [Acquired source representat",
+      "source_node_id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+      "target_node_id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+      "trees_crossed": [
+        "T27",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+          "title": "Preuve pour [Acquired source representation]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "291ad6d3-8615-5c0a-81cd-d9df967d2b53",
+          "title": "Échelle",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "90652802-f8cc-5ac0-8c8f-716a0bf25523",
+          "title": "Preuve pour [Acquired source representation]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:32474df5-39b5-54a5-9c98-9a37634a52cd:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:05b5e90c-037c-53f6-becb-e66361be9b6e:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_64c88dc94e930081",
+      "path_title_fr": "T14 → T05 → T15 (DEPENDENCY) : Symbolic AI, Formal Reasoning & Knowledg → Multipolar Strategic Competition, Deterr",
+      "source_node_id": "v106-ai-symbolic-kg",
+      "target_node_id": "v106-geo-multipolar-deterrence",
+      "trees_crossed": [
+        "T14",
+        "T05",
+        "T15"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v106-ai-symbolic-kg",
+          "title": "Symbolic AI, Formal Reasoning & Knowledge Graphs",
+          "subdomain": "T14",
+          "tree": "T14",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-ai-alignment-verification",
+          "title": "AI Safety, Alignment, Interpretability & Epistemic Verification",
+          "subdomain": "T05",
+          "tree": "T05",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-geo-multipolar-deterrence",
+          "title": "Multipolar Strategic Competition, Deterrence & AI Governance Treaties",
+          "subdomain": "T15",
+          "tree": "T15",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:ef10b4aa-fc25-5f97-835e-5f3b520a53b1:SYSTEMIC_INTERDEPENDENCE_V106",
+        "uwg:canonical_edge:5169fdb2-90a2-5443-be64-c5a54bd57ed0:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_849c2d771d05acfc",
+      "path_title_fr": "T20 → T05 → T15 (DEPENDENCY) : Cybernetics, Feedback Control & System S → Multipolar Strategic Competition, Deterr",
+      "source_node_id": "v106-sys-cybernetics-control",
+      "target_node_id": "v106-geo-multipolar-deterrence",
+      "trees_crossed": [
+        "T20",
+        "T05",
+        "T15"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v106-sys-cybernetics-control",
+          "title": "Cybernetics, Feedback Control & System Stability",
+          "subdomain": "T20",
+          "tree": "T20",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-ai-alignment-verification",
+          "title": "AI Safety, Alignment, Interpretability & Epistemic Verification",
+          "subdomain": "T05",
+          "tree": "T05",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-geo-multipolar-deterrence",
+          "title": "Multipolar Strategic Competition, Deterrence & AI Governance Treaties",
+          "subdomain": "T15",
+          "tree": "T15",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:57b10352-b7a5-5b6c-ae5d-3435fc4e954d:SYSTEMIC_INTERDEPENDENCE_V106",
+        "uwg:canonical_edge:5169fdb2-90a2-5443-be64-c5a54bd57ed0:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_8adca61ddb126e74",
+      "path_title_fr": "T11 → T32 → T12 (ISOMORPHISM) : Cooperative Enzyme & Biological Signalin → Recovered Exploration Path & Method Synt",
+      "source_node_id": "v089-derived-michaelis-hill-kinetics",
+      "target_node_id": "v089-derived-historical-path-synthesis",
+      "trees_crossed": [
+        "T11",
+        "T32",
+        "T12"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v089-derived-michaelis-hill-kinetics",
+          "title": "Cooperative Enzyme & Biological Signaling Kinetics V0.89",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 2,
+          "node_id": "v078-derived-network-of-networks",
+          "title": "Multi-Premise Specialized Network-of-Networks Synthesis V0.78",
+          "subdomain": "T32.1",
+          "tree": "T32",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 3,
+          "node_id": "v089-derived-historical-path-synthesis",
+          "title": "Recovered Exploration Path & Method Synthesis V0.89",
+          "subdomain": "T12.3",
+          "tree": "T12",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:fedcad85-ec4f-52e7-8578-bb9f12bab8da:HIGHER_ORDER_INVARIANT_V090",
+        "uwg:canonical_edge:5f5a020f-4514-5173-80b3-9199faaf84b5:HIGHER_ORDER_INVARIANT_V090"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_9612422de83ebe71",
+      "path_title_fr": "T11 → T20 (DEPENDENCY) : Étage → 255f94a2-decd-4bb4-9527-a24e8fe02f13",
+      "source_node_id": "0ab567d0-b17a-5902-b198-a0dd86eea6ee",
+      "target_node_id": "255f94a2-decd-4bb4-9527-a24e8fe02f13",
+      "trees_crossed": [
+        "T11",
+        "T20"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "0ab567d0-b17a-5902-b198-a0dd86eea6ee",
+          "title": "Étage",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "255f94a2-decd-4bb4-9527-a24e8fe02f13",
+          "title": "255f94a2-decd-4bb4-9527-a24e8fe02f13",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:90a339d1-ad90-57bd-928a-707f687a7b64:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_99ffad6bbfecb2de",
+      "path_title_fr": "T17 → T31 → T20 (DEPENDENCY) : Observed failed source path → 2ca39b0c-5926-409d-abd7-8dccbea40ca2",
+      "source_node_id": "ee5c9dad-557e-4def-88f7-c3057e28acad",
+      "target_node_id": "2ca39b0c-5926-409d-abd7-8dccbea40ca2",
+      "trees_crossed": [
+        "T17",
+        "T31",
+        "T20"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "ee5c9dad-557e-4def-88f7-c3057e28acad",
+          "title": "Observed failed source path",
+          "subdomain": "T17.1",
+          "tree": "T17",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "797d45f6-bf18-5820-a10a-3580122b8282",
+          "title": "Questionnement",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "2ca39b0c-5926-409d-abd7-8dccbea40ca2",
+          "title": "2ca39b0c-5926-409d-abd7-8dccbea40ca2",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:1166cf56-a4bb-5afa-8657-8214aecadcda:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:8d6f3757-95a2-5e94-a5d1-86ed4fe6f992:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_9b378f878e731eb6",
+      "path_title_fr": "T26 → T04 (DEPENDENCY) : Energy Transition, Critical Minerals & M → Semiconductor Supply-Chain Concentration",
+      "source_node_id": "v106-geo-energy-critical-minerals",
+      "target_node_id": "v106-geo-semiconductor-chokepoints",
+      "trees_crossed": [
+        "T26",
+        "T04"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v106-geo-energy-critical-minerals",
+          "title": "Energy Transition, Critical Minerals & Maritime Strait Chokepoints",
+          "subdomain": "T26",
+          "tree": "T26",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-geo-semiconductor-chokepoints",
+          "title": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+          "subdomain": "T04",
+          "tree": "T04",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:13c1471c-1a4e-59bb-b8e2-8b6a4499a52e:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_a0435f11efa57df5",
+      "path_title_fr": "T13 → T21 → T29 (DEPENDENCY) : Quantum Mechanics, Quantization & Wave-P → Semiconductor Lithography, VLSI Scaling ",
+      "source_node_id": "v107-phys-quantum-mechanics",
+      "target_node_id": "v106-sys-semiconductor-vlsi",
+      "trees_crossed": [
+        "T13",
+        "T21",
+        "T29"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-phys-quantum-mechanics",
+          "title": "Quantum Mechanics, Quantization & Wave-Particle Duality",
+          "subdomain": "T13",
+          "tree": "T13",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v107-tech-transistor-ic",
+          "title": "Point-Contact Transistor & Monolithic Integrated Circuit",
+          "subdomain": "T21",
+          "tree": "T21",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-sys-semiconductor-vlsi",
+          "title": "Semiconductor Lithography, VLSI Scaling & Compute Hardware",
+          "subdomain": "T29",
+          "tree": "T29",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:a78eac31-a6e2-5348-bca2-02a97c81b470:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_edge:40c8f460-b454-57eb-b985-bffd5e01022d:DISCOVERY_INTERDEPENDENCE_V107"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_a0eab3c8560d976e",
+      "path_title_fr": "T12 → T32 → T11 (ISOMORPHISM) : Recovered Exploration Path & Method Synt → Cooperative Enzyme & Biological Signalin",
+      "source_node_id": "v089-derived-historical-path-synthesis",
+      "target_node_id": "v089-derived-michaelis-hill-kinetics",
+      "trees_crossed": [
+        "T12",
+        "T32",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v089-derived-historical-path-synthesis",
+          "title": "Recovered Exploration Path & Method Synthesis V0.89",
+          "subdomain": "T12.3",
+          "tree": "T12",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 2,
+          "node_id": "v078-derived-network-of-networks",
+          "title": "Multi-Premise Specialized Network-of-Networks Synthesis V0.78",
+          "subdomain": "T32.1",
+          "tree": "T32",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 3,
+          "node_id": "v089-derived-michaelis-hill-kinetics",
+          "title": "Cooperative Enzyme & Biological Signaling Kinetics V0.89",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:5f5a020f-4514-5173-80b3-9199faaf84b5:HIGHER_ORDER_INVARIANT_V090",
+        "uwg:canonical_edge:fedcad85-ec4f-52e7-8578-bb9f12bab8da:HIGHER_ORDER_INVARIANT_V090"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_b203195106580dc6",
+      "path_title_fr": "T22 → T09 → T08 (DEPENDENCY) : Maxwell Equations & Unification of Elect → Cyber-Sovereignty, Submarine Cables & In",
+      "source_node_id": "v107-phys-maxwell-electromagnetism",
+      "target_node_id": "v106-geo-cyber-sovereignty",
+      "trees_crossed": [
+        "T22",
+        "T09",
+        "T08"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-phys-maxwell-electromagnetism",
+          "title": "Maxwell Equations & Unification of Electromagnetism and Light",
+          "subdomain": "T22",
+          "tree": "T22",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v107-tech-laser-optical-fiber",
+          "title": "Laser Coherence & Low-Loss Optical Fiber Communications",
+          "subdomain": "T09",
+          "tree": "T09",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-geo-cyber-sovereignty",
+          "title": "Cyber-Sovereignty, Submarine Cables & Information Infrastructure",
+          "subdomain": "T08",
+          "tree": "T08",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:94c0c853-9c0d-5e7a-99d8-eb4d0c128f23:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_edge:0ac87f23-de5a-5766-b741-aa52eb781e8b:DISCOVERY_INTERDEPENDENCE_V107"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_b55d12e313f43215",
+      "path_title_fr": "T05 → T15 (DEPENDENCY) : AI Safety, Alignment, Interpretability & → Multipolar Strategic Competition, Deterr",
+      "source_node_id": "v106-ai-alignment-verification",
+      "target_node_id": "v106-geo-multipolar-deterrence",
+      "trees_crossed": [
+        "T05",
+        "T15"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v106-ai-alignment-verification",
+          "title": "AI Safety, Alignment, Interpretability & Epistemic Verification",
+          "subdomain": "T05",
+          "tree": "T05",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-geo-multipolar-deterrence",
+          "title": "Multipolar Strategic Competition, Deterrence & AI Governance Treaties",
+          "subdomain": "T15",
+          "tree": "T15",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:5169fdb2-90a2-5443-be64-c5a54bd57ed0:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_c142536ae7cf39bd",
+      "path_title_fr": "T14 → T32 → T11 (ISOMORPHISM) : Epistemic Synthetic Dependency Isolation → Cooperative Enzyme & Biological Signalin",
+      "source_node_id": "v089-derived-synthetic-isolation-rule",
+      "target_node_id": "v089-derived-michaelis-hill-kinetics",
+      "trees_crossed": [
+        "T14",
+        "T32",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v089-derived-synthetic-isolation-rule",
+          "title": "Epistemic Synthetic Dependency Isolation Principle V0.89",
+          "subdomain": "T14.1.2",
+          "tree": "T14",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 2,
+          "node_id": "v078-derived-network-of-networks",
+          "title": "Multi-Premise Specialized Network-of-Networks Synthesis V0.78",
+          "subdomain": "T32.1",
+          "tree": "T32",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique HIGHER_ORDER_INVARIANT_V090 typée ISOMORPHISM."
+        },
+        {
+          "hop": 3,
+          "node_id": "v089-derived-michaelis-hill-kinetics",
+          "title": "Cooperative Enzyme & Biological Signaling Kinetics V0.89",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:6142f14e-af8e-56e1-a390-a4ff90e1078d:HIGHER_ORDER_INVARIANT_V090",
+        "uwg:canonical_edge:fedcad85-ec4f-52e7-8578-bb9f12bab8da:HIGHER_ORDER_INVARIANT_V090"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_c1f06270af39b78d",
+      "path_title_fr": "T11 → T18 (DEPENDENCY) : GBIF → Crossref",
+      "source_node_id": "gbif_species_match",
+      "target_node_id": "crossref_works",
+      "trees_crossed": [
+        "T11",
+        "T18"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "gbif_species_match",
+          "title": "GBIF",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "crossref_works",
+          "title": "Crossref",
+          "subdomain": "T18.1",
+          "tree": "T18",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:3db608b7-d776-53e1-82c0-851f7a5d5527:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_c464b8e1fb66c74d",
+      "path_title_fr": "T20 → T11 → T27 (DEPENDENCY) : bd2695ec-5ed4-4820-ab43-b07d311070da → Preuve pour [esearchresult]",
+      "source_node_id": "bd2695ec-5ed4-4820-ab43-b07d311070da",
+      "target_node_id": "9ad3e1ae-2479-5673-bb82-235d88216cc4",
+      "trees_crossed": [
+        "T20",
+        "T11",
+        "T27"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "bd2695ec-5ed4-4820-ab43-b07d311070da",
+          "title": "bd2695ec-5ed4-4820-ab43-b07d311070da",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "europe_pmc_search",
+          "title": "Europe PMC",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "9ad3e1ae-2479-5673-bb82-235d88216cc4",
+          "title": "Preuve pour [esearchresult]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:f80593ff-4eb6-5db0-8c62-40e9eaa8476d:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:d05f8ed1-27dd-519d-aaeb-b3f356a5dd39:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_da5f5dfb423a9e1b",
+      "path_title_fr": "T20 → T31 (DEPENDENCY) : eda238e7-b44c-4ba6-a9e3-8bfda2e85a2e → Temporalité",
+      "source_node_id": "eda238e7-b44c-4ba6-a9e3-8bfda2e85a2e",
+      "target_node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+      "trees_crossed": [
+        "T20",
+        "T31"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "eda238e7-b44c-4ba6-a9e3-8bfda2e85a2e",
+          "title": "eda238e7-b44c-4ba6-a9e3-8bfda2e85a2e",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "a70cc6a0-9dea-5757-8da7-fc657c399094",
+          "title": "Temporalité",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:caa03385-5452-5094-ab6d-039cf4f8eb57:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_ebfb08acf08413be",
+      "path_title_fr": "T27 → T20 (DEPENDENCY) : Preuve pour [Acquired source representat → 3cee031b-d067-4b44-9f8d-e82fefa5b9ce",
+      "source_node_id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+      "target_node_id": "3cee031b-d067-4b44-9f8d-e82fefa5b9ce",
+      "trees_crossed": [
+        "T27",
+        "T20"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "16f0324f-0122-5699-9e86-bceb1a5789e0",
+          "title": "Preuve pour [Acquired source representation]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "3cee031b-d067-4b44-9f8d-e82fefa5b9ce",
+          "title": "3cee031b-d067-4b44-9f8d-e82fefa5b9ce",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:da46e375-de01-59d4-a078-4608cae4fccf:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_eddd46b3d34308fa",
+      "path_title_fr": "T21 → T29 → T04 (DEPENDENCY) : Point-Contact Transistor & Monolithic In → Semiconductor Supply-Chain Concentration",
+      "source_node_id": "v107-tech-transistor-ic",
+      "target_node_id": "v106-geo-semiconductor-chokepoints",
+      "trees_crossed": [
+        "T21",
+        "T29",
+        "T04"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v107-tech-transistor-ic",
+          "title": "Point-Contact Transistor & Monolithic Integrated Circuit",
+          "subdomain": "T21",
+          "tree": "T21",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DISCOVERY_INTERDEPENDENCE_V107 typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "v106-sys-semiconductor-vlsi",
+          "title": "Semiconductor Lithography, VLSI Scaling & Compute Hardware",
+          "subdomain": "T29",
+          "tree": "T29",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique SYSTEMIC_INTERDEPENDENCE_V106 typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "v106-geo-semiconductor-chokepoints",
+          "title": "Semiconductor Supply-Chain Concentration & Lithography Chokepoints",
+          "subdomain": "T04",
+          "tree": "T04",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:40c8f460-b454-57eb-b985-bffd5e01022d:DISCOVERY_INTERDEPENDENCE_V107",
+        "uwg:canonical_edge:330141f4-3f4d-5d91-aace-690dd34836df:SYSTEMIC_INTERDEPENDENCE_V106"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_ee931227c272f920",
+      "path_title_fr": "T18 → T11 (IMPLICATION) : https://api.crossref.org/works?query.bib → cross_domain exploration of symmetry tra",
+      "source_node_id": "7604b610-7ac8-5c41-b517-13c253d09bd5",
+      "target_node_id": "0b31b2c1-afd7-4068-a412-590e37ac8727",
+      "trees_crossed": [
+        "T18",
+        "T11"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "7604b610-7ac8-5c41-b517-13c253d09bd5",
+          "title": "https://api.crossref.org/works?query.bibliographic=symmetry+transformation+invariance+auto",
+          "subdomain": "T18.1",
+          "tree": "T18",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Shared mathematical invariant or structural operator (domain=mathematics, roles=representation->path)"
+        },
+        {
+          "hop": 2,
+          "node_id": "376af177-e082-49c5-b444-ab4b1a05c3b3",
+          "title": "upscale exploration of symmetry transformation invariance automorphism mathematics",
+          "subdomain": "T11.2",
+          "tree": "T11",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Shared mathematical invariant or structural operator (domain=mathematics, roles=path->path)"
+        },
+        {
+          "hop": 3,
+          "node_id": "0b31b2c1-afd7-4068-a412-590e37ac8727",
+          "title": "cross_domain exploration of symmetry transformation invariance automorphism mathematics",
+          "subdomain": "T11.2",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [
+        "domain_validity::mathematics",
+        "epistemic_provenance_preserved"
+      ],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:cdebebf9-e07d-5e71-848f-25cd06d58c3e:MATHEMATICALLY_MODELS",
+        "uwg:canonical_edge:a0e10dd8-3419-5e62-9a73-05a54a0f83c0:MATHEMATICALLY_MODELS"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_f676a0cac492e801",
+      "path_title_fr": "T27 → T18 (DEPENDENCY) : Preuve pour [PeerJ] → https://api.crossref.org/works?query.bib",
+      "source_node_id": "635aa2e1-3642-51e1-aab8-e5cb7f619b86",
+      "target_node_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+      "trees_crossed": [
+        "T27",
+        "T18"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "635aa2e1-3642-51e1-aab8-e5cb7f619b86",
+          "title": "Preuve pour [PeerJ]",
+          "subdomain": "T27.1",
+          "tree": "T27",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "b8170d1d-e69c-577f-975c-6478bc3f30e3",
+          "title": "https://api.crossref.org/works?query.bibliographic=water+phase+diagram+temperature+pressur",
+          "subdomain": "T18.1",
+          "tree": "T18",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Exposé aux adaptateurs P1 en lecture seule."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:93df1e55-c9cb-5d47-9df5-9c163cc62840:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_f823f2585c20e067",
+      "path_title_fr": "T21 → T11 → T32 (TRANSFORMATION) : Local Exponential Relaxation & Stability → G1-G2-G3 Explanatory Synthesis of Couple",
+      "source_node_id": "v094-derived-dynamical-stability-invariant",
+      "target_node_id": "v092-derived-explanatory-synthesis",
+      "trees_crossed": [
+        "T21",
+        "T11",
+        "T32"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v094-derived-dynamical-stability-invariant",
+          "title": "Local Exponential Relaxation & Stability Invariant",
+          "subdomain": "T21.1",
+          "tree": "T21",
+          "relation_to_next": "TRANSFORMATION",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique DYNAMICAL_MODEL_COMPOSITION_V094 typée TRANSFORMATION."
+        },
+        {
+          "hop": 2,
+          "node_id": "v093-derived-operational-thermal-model",
+          "title": "Operational Lumped Thermal G1-G2-G3 Model",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique OPERATIONAL_MODEL_PREMISE_V093 typée IMPLICATION."
+        },
+        {
+          "hop": 3,
+          "node_id": "v092-derived-explanatory-synthesis",
+          "title": "G1-G2-G3 Explanatory Synthesis of Coupled Systems",
+          "subdomain": "T32.1",
+          "tree": "T32",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:14545a03-bc5b-59e4-8ed1-7480c5a932e1:DYNAMICAL_MODEL_COMPOSITION_V094",
+        "uwg:canonical_edge:8ea32f3c-4207-5aea-8a3d-0aed61a2bd10:OPERATIONAL_MODEL_PREMISE_V093"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_f96ffa7e03367b2b",
+      "path_title_fr": "T11 → T21 (IMPLICATION) : Conservation-Symmetry Invariance Structu → damped_oscillator_decrement: delta = 2*p",
+      "source_node_id": "v096-struct-conservation-invariance",
+      "target_node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+      "trees_crossed": [
+        "T11",
+        "T21"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "v096-struct-conservation-invariance",
+          "title": "Conservation-Symmetry Invariance Structure",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique STRUCTURE_PREMISE_BRIDGE_V096 typée IMPLICATION."
+        },
+        {
+          "hop": 2,
+          "node_id": "v095-derived-oscillator-rlc-isomorphism",
+          "title": "Damped Oscillator <-> RLC Structural Isomorphism",
+          "subdomain": "T21.1",
+          "tree": "T21",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Correspondance mathématique exacte d'équation différentielle du 2e ordre : m·x'' + c·x' + k·x = 0 ↔ L·q'' + R·q' + q/C = 0 (ω₀=3.0, ζ=0.1, résidu=0.0, δ=2πζ/√(1−ζ²)=0.631484)."
+        },
+        {
+          "hop": 3,
+          "node_id": "eaa7b984-3eae-575b-a391-09817acff60d",
+          "title": "damped_oscillator_decrement: delta = 2*pi*zeta/sqrt(1-zeta^2)",
+          "subdomain": "T11",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [
+        "linear_viscous_underdamped_single_dof_oscillator",
+        "lumped_elements_constant_R_L_C",
+        "0 < zeta < 1"
+      ],
+      "limits": [
+        "No magnetic core saturation or hysteresis",
+        "No nonlinear spring stiffness",
+        "No relativistic or quantum regime",
+        "Thermal Johnson-Nyquist noise neglected"
+      ],
+      "unit_mappings": {},
+      "contradictions": [
+        "Two-body Kepler is conservative while damped oscillator is dissipative",
+        "Tension détectée : dérive numérique mesurée (energy_drift=-8.44e-5) dans la simulation harmonique vs invariance stricte de conservation d'énergie."
+      ],
+      "sources": [
+        "uwg:canonical_edge:aa2d5c0e-6312-56d7-b5cc-8d9cb1678190:STRUCTURE_PREMISE_BRIDGE_V096",
+        "uwg:canonical_verified_isomorphism:v095_v068_v044"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_fb51a8c071e22707",
+      "path_title_fr": "T11 → T31 (IMPLICATION) : Fil cognitif multibranche / carte mental → Barrio",
+      "source_node_id": "ddb13211-82e5-5526-ab13-b69cc99c4d1b",
+      "target_node_id": "a2c07892-e81c-5a33-96e9-c8ae1a9ef2d5",
+      "trees_crossed": [
+        "T11",
+        "T31"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "ddb13211-82e5-5526-ab13-b69cc99c4d1b",
+          "title": "Fil cognitif multibranche / carte mentale holographique",
+          "subdomain": "T11.3",
+          "tree": "T11",
+          "relation_to_next": "IMPLICATION",
+          "direction": "DIRECTED",
+          "justification": "Shared mathematical invariant or structural operator (domain=biology, roles=representation->path)"
+        },
+        {
+          "hop": 2,
+          "node_id": "72696919-6215-45d1-9a7c-93403330e0b4",
+          "title": "forward exploration of Lasius niger ant taxonomy",
+          "subdomain": "T31.1",
+          "tree": "T31",
+          "relation_to_next": "ISOMORPHISM",
+          "direction": "BIDIRECTIONAL",
+          "justification": "Relation canonique LAW_MODEL_ALIGNMENT typée ISOMORPHISM."
+        },
+        {
+          "hop": 3,
+          "node_id": "a2c07892-e81c-5a33-96e9-c8ae1a9ef2d5",
+          "title": "Barrio",
+          "subdomain": "T11.1",
+          "tree": "T11",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [
+        "domain_validity::biology",
+        "epistemic_provenance_preserved"
+      ],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:297a900f-0efc-594a-9729-7fec89c1896a:MATHEMATICALLY_MODELS",
+        "uwg:canonical_edge:180f39bd-14ef-55bc-863d-298501f48178:LAW_MODEL_ALIGNMENT"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    },
+    {
+      "path_id": "path_xt_fcc74088e29fbd17",
+      "path_title_fr": "T03 → T20 (DEPENDENCY) : Recovered observation (dda47653-15e8-5de → dfe4c802-a525-4a46-bad6-94868ebc03cd",
+      "source_node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+      "target_node_id": "dfe4c802-a525-4a46-bad6-94868ebc03cd",
+      "trees_crossed": [
+        "T03",
+        "T20"
+      ],
+      "hops": [
+        {
+          "hop": 1,
+          "node_id": "dda47653-15e8-5de6-8f6a-f926be3ca1f2",
+          "title": "Recovered observation (dda47653-15e8-5de6)",
+          "subdomain": "T03.2",
+          "tree": "T03",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 2,
+          "node_id": "527f203f-0b06-4253-b979-d3b40c87346a",
+          "title": "527f203f-0b06-4253-b979-d3b40c87346a",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "DEPENDENCY",
+          "direction": "DIRECTED",
+          "justification": "Relation canonique INVARIANT_DEPENDENCY typée DEPENDENCY."
+        },
+        {
+          "hop": 3,
+          "node_id": "dfe4c802-a525-4a46-bad6-94868ebc03cd",
+          "title": "dfe4c802-a525-4a46-bad6-94868ebc03cd",
+          "subdomain": "T20.1",
+          "tree": "T20",
+          "relation_to_next": "CONSUMER_HANDOFF",
+          "direction": "DIRECTED",
+          "justification": "Transmis aux adaptateurs P1 (CAP-CTX-01 / CAP-COMP-01) et contrat Brody."
+        }
+      ],
+      "conditions": [],
+      "limits": [],
+      "unit_mappings": {},
+      "contradictions": [],
+      "sources": [
+        "uwg:canonical_edge:430fc71d-afd0-5f07-a5e5-b68497f8c6c9:INVARIANT_DEPENDENCY",
+        "uwg:canonical_edge:82e1aff3-0826-5d48-9903-20715f80ace8:INVARIANT_DEPENDENCY"
+      ],
+      "consumer_organs": [
+        "CAP-ORCH-01",
+        "CAP-CTX-01",
+        "CAP-COMP-01",
+        "BRODY_MEGA11(PENDING)"
+      ],
+      "anti_ouroboros_verified": true,
+      "is_flagship": false
+    }
+  ]
+}

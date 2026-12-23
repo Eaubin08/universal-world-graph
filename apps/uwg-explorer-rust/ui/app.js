@@ -2085,9 +2085,12 @@
     stackState.scopeData = data;
 
     const c = data.counts || {};
+    const sp = (data.spreading_v125 && data.spreading_v125.before_after) || {};
     document.getElementById("stackCountsBar").innerHTML =
-      '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json : 6 connectés P1, 28 lacunes d\'intégration">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacunes</span>' +
+      '<span class="tag t-know" title="34 arbres natifs arbres_34.canon.json connectés aux adaptateurs P1">34 Arbres : ' + (c.native_34_trees_connected_p1 || 0) + ' P1 / ' + (c.native_34_trees_with_integration_gap || 0) + ' lacunes</span>' +
       '<span class="tag t-est">Adaptateur P1 : ' + (c.adapter_available || 0) + '</span>' +
+      (sp.typed_relations_total ? '<span class="tag t-law" title="Relations typées V1.25 (12 familles qualifiées + Anti-Ouroboros)">Relations V1.25 : ' + fmtNum(sp.typed_relations_total) + '</span>' : '') +
+      (sp.controlled_multihop_paths ? '<span class="tag t-proof" title="Chemins de propagation contrôlée multi-arbres">Chemins : ' + sp.controlled_multihop_paths + '</span>' : '') +
       '<span class="tag t-mem">Raisonnement Brody : ' + (c.used_in_reasoning || 0) + '</span>' +
       '<span class="tag t-gap">Non intégrés : ' + (c.not_integrated || 0) + '</span>';
 
@@ -2150,6 +2153,33 @@
 
     // Autonomous filtered Stack Cards Grid
     const fItems = data.items || [];
+    const spData = data.spreading_v125 || {};
+    const spPaths = spData.controlled_paths || [];
+    const spRels = spData.typed_relations_sample || [];
+    if (spPaths.length || spRels.length) {
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step"><div class="chain-kicker">Chemins de propagation contrôlée V1.25 (' + spPaths.length + ' · Anti-Ouroboros)</div>' +
+        (spPaths.slice(0, 4).map(p =>
+          '<div class="link-row" style="cursor:default;margin-bottom:6px;">' +
+            '<div class="link-target"><span>' + (p.is_flagship ? '★ ' : '⇄ ') + esc(shortLabel(p.path_title_fr, 66)) + '</span><span class="tag t-est">' + esc((p.trees_crossed || []).join(" → ")) + '</span></div>' +
+            (p.conditions && p.conditions.length ? '<div class="muted" style="font-size:0.72rem;">Conditions : ' + esc(p.conditions.slice(0, 2).join(" ; ")) + '</div>' : '') +
+            (p.limits && p.limits.length ? '<div class="muted" style="font-size:0.72rem;color:#fbbf24;">Limites : ' + esc(p.limits[0]) + '</div>' : '') +
+            (p.contradictions && p.contradictions.length ? '<div class="muted" style="font-size:0.72rem;color:#fca5a5;">Tension : ' + esc(p.contradictions[0]) + '</div>' : '') +
+          '</div>'
+        ).join("") || '<span class="muted">Aucun chemin pour ce filtre.</span>') +
+        '</div>' +
+        '<div class="chain-step"><div class="chain-kicker">Relations typées réelles V1.25 (' + fmtNum(spData.typed_relations_total_matching || spRels.length) + ' · preuves &amp; statuts)</div>' +
+        (spRels.slice(0, 5).map(r =>
+          '<div class="link-row" style="cursor:default;margin-bottom:5px;">' +
+            '<div class="link-target"><span><b>' + esc(r.relation_type) + '</b> · ' + esc((r.source_tree || "?") + " → " + (r.target_tree || "?")) + '</span>' +
+            '<span class="tag ' + (r.qualification_tier === "VALIDATED_INDEPENDENT_SOURCE" ? "t-est" : (r.qualification_tier === "CORROBORATED" ? "t-conf" : "t-cand")) + '">' + esc(r.qualification_tier) + '</span></div>' +
+            '<div class="muted" style="font-size:0.72rem;">' + esc(shortLabel(r.justification_fr, 110)) + '</div>' +
+            '<div class="muted" style="font-size:0.68rem;">Preuve : <code>' + esc(shortLabel(r.provenance, 68)) + '</code></div>' +
+          '</div>'
+        ).join("") || '<span class="muted">Aucune relation typée dans ce filtre.</span>') +
+        '</div></div>';
+    }
+
     html += '<div class="sub-cards-section"><div class="sub-cards-head"><span>Connaissances dans le périmètre Stack Obsidia (' + fItems.length + ')</span><span class="muted">Clic = ouvrir ici · Double-clic = centrer le graphe Stack</span></div>' +
       '<div class="cards-grid">' +
       (fItems.length ? fItems.map(it => {

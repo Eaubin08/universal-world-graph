@@ -1,0 +1,327 @@
+{
+  "status": "OK",
+  "version": "1.25",
+  "generated_at": "2026-12-23T16:00:30.325856+00:00",
+  "read_only": true,
+  "questions_tested": 6,
+  "questions_with_measurable_enrichment": 6,
+  "totals": {
+    "relations_before": 90,
+    "relations_after": 183,
+    "paths_before": 13,
+    "paths_after": 33,
+    "p1_b6_states_total_delta": 12
+  },
+  "cases": [
+    {
+      "query_id": "V125_Q1_OSCILLATOR_RLC_DISSIPATION",
+      "question": "Quelles sont la correspondance mathématique, les unités et les limites entre un oscillateur mécanique amorti, un circuit électrique RLC et la dissipation d'énergie ?",
+      "target_trees": [
+        "T11",
+        "T12"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 6,
+        "relations_count": 16,
+        "paths_count": 4,
+        "trees_touched": [
+          "T03",
+          "T11",
+          "T15",
+          "T16",
+          "T26",
+          "T31"
+        ],
+        "p1_b6_states": 7
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 16,
+        "relation_types_surfaced": [
+          "IMPLICATION",
+          "ISOMORPHISM",
+          "TRANSFORMATION"
+        ],
+        "added_controlled_paths": 3,
+        "trees_touched": [
+          "T03",
+          "T11",
+          "T12",
+          "T15",
+          "T16",
+          "T21",
+          "T26",
+          "T31",
+          "T32"
+        ],
+        "contradictions_surfaced": 6,
+        "p1_b6_states": 11
+      },
+      "deltas": {
+        "relations_delta": "+16",
+        "paths_delta": "+3",
+        "trees_delta": "+3",
+        "p1_b6_states_delta": "+4",
+        "measurable_enrichment": true
+      }
+    },
+    {
+      "query_id": "V125_Q2_BIOLOGY_EVOLUTION_THERMODYNAMICS",
+      "question": "Comment la dynamique des populations biologiques et la sélection s'articulent-elles avec la thermodynamique et la transformation des systèmes ?",
+      "target_trees": [
+        "T01",
+        "T11",
+        "T22"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 6,
+        "relations_count": 16,
+        "paths_count": 3,
+        "trees_touched": [
+          "T02",
+          "T10",
+          "T11",
+          "T31"
+        ],
+        "p1_b6_states": 6
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 16,
+        "relation_types_surfaced": [
+          "IMPLICATION",
+          "SEMANTIC_PROXIMITY"
+        ],
+        "added_controlled_paths": 3,
+        "trees_touched": [
+          "T02",
+          "T10",
+          "T11",
+          "T21",
+          "T24",
+          "T31",
+          "T32"
+        ],
+        "contradictions_surfaced": 0,
+        "p1_b6_states": 6
+      },
+      "deltas": {
+        "relations_delta": "+16",
+        "paths_delta": "+3",
+        "trees_delta": "+3",
+        "p1_b6_states_delta": "+0",
+        "measurable_enrichment": true
+      }
+    },
+    {
+      "query_id": "V125_Q3_MEMORY_HISTORY_TRANSMISSION",
+      "question": "Comment la mémoire et les archives documentaires soutiennent-elles la transmission historique et la continuité temporelle des savoirs ?",
+      "target_trees": [
+        "T18",
+        "T24",
+        "T25"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 6,
+        "relations_count": 16,
+        "paths_count": 0,
+        "trees_touched": [
+          "T18",
+          "T23",
+          "T24",
+          "T29",
+          "T31"
+        ],
+        "p1_b6_states": 6
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 16,
+        "relation_types_surfaced": [
+          "IMPLICATION",
+          "SEMANTIC_PROXIMITY"
+        ],
+        "added_controlled_paths": 3,
+        "trees_touched": [
+          "T01",
+          "T04",
+          "T11",
+          "T18",
+          "T19",
+          "T21",
+          "T23",
+          "T24",
+          "T25",
+          "T27",
+          "T29",
+          "T31"
+        ],
+        "contradictions_surfaced": 0,
+        "p1_b6_states": 10
+      },
+      "deltas": {
+        "relations_delta": "+16",
+        "paths_delta": "+3",
+        "trees_delta": "+7",
+        "p1_b6_states_delta": "+4",
+        "measurable_enrichment": true
+      }
+    },
+    {
+      "query_id": "V125_Q4_CONTRADICTION_PROOF_EPISTEMOLOGY",
+      "question": "Comment détecter une contradiction entre régimes physiques ou propositions logiques sans confondre corrélation et causalité attestée ?",
+      "target_trees": [
+        "T14",
+        "T26",
+        "T27"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 6,
+        "relations_count": 16,
+        "paths_count": 0,
+        "trees_touched": [
+          "T04",
+          "T14",
+          "T26",
+          "T32"
+        ],
+        "p1_b6_states": 6
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 16,
+        "relation_types_surfaced": [
+          "SEMANTIC_PROXIMITY"
+        ],
+        "added_controlled_paths": 2,
+        "trees_touched": [
+          "T01",
+          "T04",
+          "T05",
+          "T07",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T24",
+          "T25",
+          "T26",
+          "T32",
+          "T34"
+        ],
+        "contradictions_surfaced": 0,
+        "p1_b6_states": 6
+      },
+      "deltas": {
+        "relations_delta": "+16",
+        "paths_delta": "+2",
+        "trees_delta": "+11",
+        "p1_b6_states_delta": "+0",
+        "measurable_enrichment": true
+      }
+    },
+    {
+      "query_id": "V125_Q5_COMPUTING_FLUX_NETWORK_TOPOLOGY",
+      "question": "Comment les semi-conducteurs, les flux d'information et la topologie des graphes contraignent-ils les systèmes de calcul ?",
+      "target_trees": [
+        "T12",
+        "T31",
+        "T32"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 4,
+        "relations_count": 16,
+        "paths_count": 4,
+        "trees_touched": [
+          "T11",
+          "T18",
+          "T24",
+          "T26",
+          "T28",
+          "T31"
+        ],
+        "p1_b6_states": 4
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 13,
+        "relation_types_surfaced": [
+          "RECIPROCITY",
+          "SEMANTIC_PROXIMITY"
+        ],
+        "added_controlled_paths": 6,
+        "trees_touched": [
+          "T04",
+          "T05",
+          "T10",
+          "T11",
+          "T12",
+          "T14",
+          "T15",
+          "T18",
+          "T24",
+          "T26",
+          "T27",
+          "T28",
+          "T29",
+          "T31",
+          "T32"
+        ],
+        "contradictions_surfaced": 0,
+        "p1_b6_states": 8
+      },
+      "deltas": {
+        "relations_delta": "+13",
+        "paths_delta": "+6",
+        "trees_delta": "+9",
+        "p1_b6_states_delta": "+4",
+        "measurable_enrichment": true
+      }
+    },
+    {
+      "query_id": "V125_Q6_PERCEPTION_LANGUAGE_SENSE",
+      "question": "Comment la perception, la syntaxe grammaticale et le sens sémantique se relient-ils dans l'interprétation d'un énoncé ?",
+      "target_trees": [
+        "T03",
+        "T04",
+        "T10"
+      ],
+      "without_v125_spreading": {
+        "qualified_premises": 6,
+        "relations_count": 10,
+        "paths_count": 2,
+        "trees_touched": [
+          "T03",
+          "T04",
+          "T10",
+          "T15"
+        ],
+        "p1_b6_states": 6
+      },
+      "with_v125_spreading": {
+        "added_typed_relations": 16,
+        "relation_types_surfaced": [
+          "PROOF"
+        ],
+        "added_controlled_paths": 3,
+        "trees_touched": [
+          "T03",
+          "T04",
+          "T10",
+          "T11",
+          "T15",
+          "T18",
+          "T20",
+          "T27",
+          "T31"
+        ],
+        "contradictions_surfaced": 0,
+        "p1_b6_states": 6
+      },
+      "deltas": {
+        "relations_delta": "+16",
+        "paths_delta": "+3",
+        "trees_delta": "+5",
+        "p1_b6_states_delta": "+0",
+        "measurable_enrichment": true
+      }
+    }
+  ]
+}

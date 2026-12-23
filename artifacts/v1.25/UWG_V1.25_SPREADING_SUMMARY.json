@@ -1,0 +1,1229 @@
+{
+  "status": "OK",
+  "version": "1.25",
+  "generated_at": "2026-12-23T16:00:25.486130+00:00",
+  "elapsed_s": 61.45,
+  "derived_db_path": "data/derived/v125_multidimensional_spreading.sqlite3",
+  "governance": {
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "canonical_db_read_only": true,
+    "no_patrimony_copy": true,
+    "no_concurrent_runtime": true,
+    "correlation_never_promoted_to_causality": true,
+    "brody_used_in_reasoning": 0,
+    "mega11_attestation_status": "PENDING_MEGA11_ATTESTATION"
+  },
+  "native_obsidia_sources_audit": {
+    "audited_sources_count": 4,
+    "mounted_sources_count": 4,
+    "total_native_contract_files_verified": 19,
+    "sources": [
+      {
+        "source_id": "OBSIDIA_P1_CAPABILITIES",
+        "organ_family": "P1_ADAPTERS",
+        "mounted_readonly": true,
+        "verified_files_count": 4,
+        "verified_files": [
+          {
+            "artifact": "CAP-ORCH-01_intent-guard/adapter_p1.py",
+            "sha256_prefix": "5777767a6242a0f5",
+            "bytes": 1272
+          },
+          {
+            "artifact": "CAP-CTX-01_context-packet/adapter_p1.py",
+            "sha256_prefix": "f23bfaff3a8f9d3e",
+            "bytes": 2290
+          },
+          {
+            "artifact": "CAP-COMP-01_epistemic-voice/adapter_p1.py",
+            "sha256_prefix": "9f25f391add53152",
+            "bytes": 1469
+          },
+          {
+            "artifact": "CAP-MEM-01_memory-read/adapter_p1.py",
+            "sha256_prefix": "efe9da5105d7f17c",
+            "bytes": 2608
+          }
+        ],
+        "relation_semantics": [
+          "intent_routing",
+          "b6_bounded_state_context",
+          "epistemic_ablation_synthesis",
+          "readonly_native_memory_recall"
+        ],
+        "authority_boundary": "KX108_ONLY / READ_ONLY"
+      },
+      {
+        "source_id": "BRODY_X138_PERIPHERY_GMS_SIGMA",
+        "organ_family": "BRODY_GMS_SIGMA",
+        "mounted_readonly": true,
+        "verified_files_count": 6,
+        "verified_files": [
+          {
+            "artifact": "cognitive_trees/tree_registry.py",
+            "sha256_prefix": "26aab27459e05548",
+            "bytes": 8271
+          },
+          {
+            "artifact": "cognitive_trees/tree_signal_packet.py",
+            "sha256_prefix": "19e13feaeb58661a",
+            "bytes": 4122
+          },
+          {
+            "artifact": "cognitive_trees/memory_world_mapper.py",
+            "sha256_prefix": "35682556cbbfa987",
+            "bytes": 3102
+          },
+          {
+            "artifact": "sigma_bridge.py",
+            "sha256_prefix": "65a09ba40cd68623",
+            "bytes": 5363
+          },
+          {
+            "artifact": "relation_graph.py",
+            "sha256_prefix": "9deb1977313bfe49",
+            "bytes": 84
+          },
+          {
+            "artifact": "feedback_memory_bridge_brody_readonly.py",
+            "sha256_prefix": "59e46b8c6dd1194e",
+            "bytes": 2543
+          }
+        ],
+        "relation_semantics": [
+          "tree34_r34_context_signal",
+          "peripheral_sigma_contradictions_unknowns",
+          "memory_world_mapping"
+        ],
+        "authority_boundary": "NON_SOVEREIGN / KX108_ONLY (note: periphery/relation_graph.py is still a 6-line placeholder)"
+      },
+      {
+        "source_id": "BRODY_WORLD_PHYSIQUE",
+        "organ_family": "WORLD_PHYSIQUE",
+        "mounted_readonly": true,
+        "verified_files_count": 4,
+        "verified_files": [
+          {
+            "artifact": "contracts_v0.py",
+            "sha256_prefix": "229a5e074a220ebe",
+            "bytes": 15037
+          },
+          {
+            "artifact": "world_experience_bridge_v4.py",
+            "sha256_prefix": "7702ed388ee4f3b7",
+            "bytes": 18232
+          },
+          {
+            "artifact": "world_relations_school_v4_1.py",
+            "sha256_prefix": "13d3d573324ca999",
+            "bytes": 28387
+          },
+          {
+            "artifact": "multirepresentation_ball_bridge_v5.py",
+            "sha256_prefix": "d65dc113beb678cc",
+            "bytes": 17226
+          }
+        ],
+        "relation_semantics": [
+          "spatial_NEAR_FAR",
+          "WorldTransformationV0",
+          "WorldStateDeltaV0",
+          "multirepresentation_invariants"
+        ],
+        "authority_boundary": "CANDIDATE_WORLD / NO_KX_ACTION / NO_MEMORY_WRITE"
+      },
+      {
+        "source_id": "OBSIDIA_CLAUDE_LINGUISTIQUE_B7_SENS",
+        "organ_family": "SENS_TRANSLATOR_B7",
+        "mounted_readonly": true,
+        "verified_files_count": 5,
+        "verified_files": [
+          {
+            "artifact": "cognition/b7/translator.py",
+            "sha256_prefix": "5f2419c7a5ade7d2",
+            "bytes": 4008
+          },
+          {
+            "artifact": "cognition/b7/contracts.py",
+            "sha256_prefix": "b356f84a49fb47e2",
+            "bytes": 10736
+          },
+          {
+            "artifact": "semantic/lattice/french_grammar.py",
+            "sha256_prefix": "faa7f8113c679c16",
+            "bytes": 255365
+          },
+          {
+            "artifact": "semantic/lattice/meta_event_relations.py",
+            "sha256_prefix": "564542f8217189f7",
+            "bytes": 17774
+          },
+          {
+            "artifact": "harness/state_explicit/sens_adapter.py",
+            "sha256_prefix": "fdf1f1f5f0618c55",
+            "bytes": 4783
+          }
+        ],
+        "relation_semantics": [
+          "closed_schema_b7_candidate",
+          "immediate_structural_complement_EventReferenceRelation",
+          "french_grammar_roles"
+        ],
+        "authority_boundary": "CLOSED_SCHEMA_NO_AUTHORITY_FIELDS / NO_INVENTED_EVENT_REF"
+      }
+    ]
+  },
+  "before_after_enrichment": {
+    "canonical_nodes_audited": 208346,
+    "canonical_edges_audited": 208797,
+    "native_trees_total": 34,
+    "p1_connected_trees_before_v124": 6,
+    "p1_connected_trees_after_v125": 32,
+    "p1_trees_added_count": 26,
+    "p1_unconnected_trees_remaining": [
+      "T25",
+      "T28"
+    ],
+    "sparse_trees_audited": [
+      {
+        "tax_id": "T02",
+        "p1_connected_real_items": 1,
+        "honest_status": "SPARSE_PATRIMONY_PARTIAL_REAL_COVERAGE"
+      },
+      {
+        "tax_id": "T15",
+        "p1_connected_real_items": 3,
+        "honest_status": "SPARSE_PATRIMONY_PARTIAL_REAL_COVERAGE"
+      },
+      {
+        "tax_id": "T16",
+        "p1_connected_real_items": 1,
+        "honest_status": "SPARSE_PATRIMONY_PARTIAL_REAL_COVERAGE"
+      },
+      {
+        "tax_id": "T28",
+        "p1_connected_real_items": 0,
+        "honest_status": "PATRIMONY_GAP_ZERO_SUBSTANTIVE"
+      },
+      {
+        "tax_id": "T30",
+        "p1_connected_real_items": 4,
+        "honest_status": "SPARSE_PATRIMONY_PARTIAL_REAL_COVERAGE"
+      }
+    ],
+    "subdomains_98_qualification": {
+      "VALIDATED_INDEPENDENT_SOURCE": 22,
+      "CORROBORATED": 51,
+      "CANDIDATE": 25,
+      "total": 98
+    },
+    "typed_relations_total": 39131,
+    "typed_relations_cross_tree": 16481,
+    "typed_relations_by_type": {
+      "ANALOGY": 283,
+      "APPLICATION_CONDITION": 1761,
+      "ATTESTED_CAUSALITY": 224,
+      "CONTRADICTION": 14,
+      "DEPENDENCY": 1671,
+      "IMPLICATION": 429,
+      "ISOMORPHISM": 1079,
+      "OPPOSITION": 5,
+      "PROOF": 13714,
+      "RECIPROCITY": 15,
+      "SEMANTIC_PROXIMITY": 13070,
+      "TRANSFORMATION": 6866
+    },
+    "typed_relations_by_tier": {
+      "CANDIDATE": 3267,
+      "CORROBORATED": 33918,
+      "VALIDATED_INDEPENDENT_SOURCE": 1946
+    },
+    "contradictions_detected": 14,
+    "anti_ouroboros_rejections": 567,
+    "controlled_multihop_paths": 37,
+    "isolated_canonical_nodes_before": 89824,
+    "isolated_nodes_newly_connected_in_v125_derived": 341,
+    "isolated_nodes_remaining_after_v125_derived": 89483,
+    "multitree_attachments_v125": 77569,
+    "expanded_stack_items_v125": 97
+  },
+  "gpu_compute_receipts": [
+    {
+      "op_id": "gpu_op_v125_cosine_spreading",
+      "op_name": "batch_cosine_similarity_multitree_spreading",
+      "mode": "GPU",
+      "backend_used": "OPENCL_3_0",
+      "device_name": "Intel(R) UHD Graphics",
+      "cpu_ms": 38.51,
+      "gpu_ms": 112.93,
+      "speedup": 0.34,
+      "candidates_generated": 6057,
+      "independently_qualified": 5271,
+      "independently_rejected": 786,
+      "details": {
+        "matrix_shape": [
+          2419,
+          2419
+        ],
+        "embedding_dim": 256,
+        "max_abs_diff_cpu_vs_gpu": 0.0,
+        "gpu_receipt": {
+          "op_name": "batch_cosine_similarity",
+          "mode_requested": "GPU",
+          "mode_effective": "GPU",
+          "backend_used": "OPENCL_3_0",
+          "device_name": "Intel(R) UHD Graphics",
+          "precision_policy": "FP32_GPU_VERIFIED",
+          "decision_reason": "EXPLICIT_GPU_REQUEST",
+          "total_ms": 112.841,
+          "transfer_ms": 17.197,
+          "kernel_ms": 81.913,
+          "vram_bytes_allocated": 33314468,
+          "elements_processed": 5851561,
+          "fallback_triggered": false,
+          "fallback_reason": null,
+          "extra": {}
+        },
+        "cpu_receipt": {
+          "op_name": "batch_cosine_similarity",
+          "mode_requested": "CPU",
+          "mode_effective": "CPU",
+          "backend_used": "NUMPY_CPU",
+          "device_name": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+          "precision_policy": "FP32_GPU_VERIFIED",
+          "decision_reason": "EXPLICIT_CPU_REQUEST",
+          "total_ms": 38.438,
+          "transfer_ms": 0.0,
+          "kernel_ms": 0.0,
+          "vram_bytes_allocated": 0,
+          "elements_processed": 5851561,
+          "fallback_triggered": false,
+          "fallback_reason": null,
+          "extra": {}
+        }
+      }
+    },
+    {
+      "op_id": "gpu_op_v125_csr_propagation",
+      "op_name": "spmv_csr_spreading_centrality",
+      "mode": "GPU",
+      "backend_used": "OPENCL_3_0",
+      "device_name": "Intel(R) UHD Graphics",
+      "cpu_ms": 6.08,
+      "gpu_ms": 3.61,
+      "speedup": 1.68,
+      "candidates_generated": 32963,
+      "independently_qualified": 39131,
+      "independently_rejected": 0,
+      "details": {
+        "nodes": 32963,
+        "edges": 39131,
+        "gpu_receipt": {
+          "op_name": "spmv_csr_iter",
+          "mode_requested": "GPU",
+          "mode_effective": "GPU",
+          "backend_used": "OPENCL_3_0",
+          "device_name": "Intel(R) UHD Graphics",
+          "precision_policy": "FP32_GPU_VERIFIED",
+          "decision_reason": "EXPLICIT_GPU_REQUEST",
+          "total_ms": 3.56,
+          "transfer_ms": 0.687,
+          "kernel_ms": 0.669,
+          "vram_bytes_allocated": 708632,
+          "elements_processed": 469572,
+          "fallback_triggered": false,
+          "fallback_reason": null,
+          "extra": {}
+        }
+      }
+    }
+  ],
+  "organ_consumption_receipts_summary": {
+    "B7_TRANSLATOR": {
+      "RETAINED": 40
+    },
+    "BRODY_MEGA11": {
+      "RETAINED": 97
+    },
+    "CAP-COMP-01": {
+      "REJECTED": 5,
+      "USED_IN_CONSUMER": 92
+    },
+    "CAP-CTX-01": {
+      "REJECTED": 6,
+      "USED_IN_CONSUMER": 92
+    },
+    "CAP-MEM-01": {
+      "RETAINED": 97
+    },
+    "CAP-ORCH-01": {
+      "REJECTED": 5,
+      "USED_IN_CONSUMER": 92
+    },
+    "GMS_SIGMA_21D": {
+      "RETAINED": 40
+    }
+  },
+  "uncompiled_18_trees_handoff": [
+    {
+      "canon_id": "01",
+      "tree_id": 1,
+      "tax_id": "T01",
+      "folder": "ARBRE_01__Arbre_de_l_Humain",
+      "name_fr": "Arbre de l’Humain",
+      "family_id": "I_FONDAMENTAUX",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "02",
+      "tree_id": 2,
+      "tax_id": "T02",
+      "folder": "ARBRE_02__Arbre_de_la_Conscience",
+      "name_fr": "Arbre de la Conscience",
+      "family_id": "I_FONDAMENTAUX",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "03",
+      "tree_id": 3,
+      "tax_id": "T03",
+      "folder": "ARBRE_03__Arbre_de_la_Perception",
+      "name_fr": "Arbre de la Perception",
+      "family_id": "I_FONDAMENTAUX",
+      "runtime_domain": "I_FONDAMENTAUX",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "09",
+      "tree_id": 9,
+      "tax_id": "T09",
+      "folder": "ARBRE_09__Arbre_de_l_Intelligence",
+      "name_fr": "Arbre de l’Intelligence",
+      "family_id": "II_COGNITIFS",
+      "runtime_domain": "COGNITION",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "10",
+      "tree_id": 10,
+      "tax_id": "T10",
+      "folder": "ARBRE_10__Arbre_du_Langage",
+      "name_fr": "Arbre du Langage",
+      "family_id": "II_COGNITIFS",
+      "runtime_domain": "COGNITION",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "11",
+      "tree_id": 11,
+      "tax_id": "T11",
+      "folder": "ARBRE_11__Arbre_de_la_Science",
+      "name_fr": "Arbre de la Science",
+      "family_id": "III_CONNAISSANCE",
+      "runtime_domain": "EPISTEMICS",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "19",
+      "tree_id": 19,
+      "tax_id": "T19",
+      "folder": "ARBRE_19__Arbre_de_la_Culture",
+      "name_fr": "Arbre de la Culture",
+      "family_id": "IV_RELATIONNELS_SOCIAUX",
+      "runtime_domain": "SOCIAL",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "20",
+      "tree_id": 20,
+      "tax_id": "T20",
+      "folder": "ARBRE_20__Arbre_de_l_Action",
+      "name_fr": "Arbre de l’Action",
+      "family_id": "V_ACTION_TRANSFORMATION",
+      "runtime_domain": "PLANNING",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "21",
+      "tree_id": 21,
+      "tax_id": "T21",
+      "folder": "ARBRE_21__Arbre_de_la_Creation",
+      "name_fr": "Arbre de la Création",
+      "family_id": "V_ACTION_TRANSFORMATION",
+      "runtime_domain": "PLANNING",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "23",
+      "tree_id": 23,
+      "tax_id": "T23",
+      "folder": "ARBRE_23__Arbre_du_Temps",
+      "name_fr": "Arbre du Temps",
+      "family_id": "VI_TEMPORELS_MEMORIELS",
+      "runtime_domain": "TEMPORAL",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "24",
+      "tree_id": 24,
+      "tax_id": "T24",
+      "folder": "ARBRE_24__Arbre_de_la_Memoire",
+      "name_fr": "Arbre de la Mémoire",
+      "family_id": "VI_TEMPORELS_MEMORIELS",
+      "runtime_domain": "TEMPORAL",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "25",
+      "tree_id": 25,
+      "tax_id": "T25",
+      "folder": "ARBRE_25__Arbre_de_l_Histoire",
+      "name_fr": "Arbre de l’Histoire",
+      "family_id": "VI_TEMPORELS_MEMORIELS",
+      "runtime_domain": "TEMPORAL",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": false
+    },
+    {
+      "canon_id": "26",
+      "tree_id": 26,
+      "tax_id": "T26",
+      "folder": "ARBRE_26__Arbre_de_la_Coherence",
+      "name_fr": "Arbre de la Cohérence",
+      "family_id": "VII_META_STRUCTURELS",
+      "runtime_domain": "GOVERNANCE",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "27",
+      "tree_id": 27,
+      "tax_id": "T27",
+      "folder": "ARBRE_27__Arbre_de_la_Verite",
+      "name_fr": "Arbre de la Vérité",
+      "family_id": "VII_META_STRUCTURELS",
+      "runtime_domain": "GOVERNANCE",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "28",
+      "tree_id": 28,
+      "tax_id": "T28",
+      "folder": "ARBRE_28__Arbre_de_la_Valeur",
+      "name_fr": "Arbre de la Valeur",
+      "family_id": "VII_META_STRUCTURELS",
+      "runtime_domain": "GOVERNANCE",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": false
+    },
+    {
+      "canon_id": "30",
+      "tree_id": 30,
+      "tax_id": "T30",
+      "folder": "ARBRE_30__Arbre_Cognitif_Global",
+      "name_fr": "Arbre Cognitif Global",
+      "family_id": "VIII_OBSIDIA_AGI",
+      "runtime_domain": "META",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "31",
+      "tree_id": 31,
+      "tax_id": "T31",
+      "folder": "ARBRE_31__Arbre_des_Flux",
+      "name_fr": "Arbre des Flux",
+      "family_id": "VIII_OBSIDIA_AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    },
+    {
+      "canon_id": "33",
+      "tree_id": 33,
+      "tax_id": "T33",
+      "folder": "ARBRE_33__Arbre_de_l_Optimisation",
+      "name_fr": "Arbre de l’Optimisation",
+      "family_id": "VIII_OBSIDIA_AGI",
+      "runtime_domain": "INFRASTRUCTURE",
+      "responsible_chantier": "BRODY_X138 / periphery/cognitive_trees/tree_registry.py (batch 3+ compilation)",
+      "uwg_substantive_ready": true
+    }
+  ],
+  "inter_tree_relation_matrix_top": [
+    {
+      "source_tree": "T11",
+      "target_tree": "T11",
+      "relations_count": 12000
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T04",
+      "relations_count": 4171
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T22",
+      "relations_count": 3392
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T04",
+      "relations_count": 2696
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T11",
+      "relations_count": 2485
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T27",
+      "relations_count": 1643
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T22",
+      "relations_count": 1568
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T22",
+      "relations_count": 1118
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T25",
+      "relations_count": 934
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T32",
+      "relations_count": 797
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T03",
+      "relations_count": 743
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T32",
+      "relations_count": 569
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T04",
+      "relations_count": 542
+    },
+    {
+      "source_tree": "T09",
+      "target_tree": "T09",
+      "relations_count": 464
+    },
+    {
+      "source_tree": "T29",
+      "target_tree": "T29",
+      "relations_count": 453
+    },
+    {
+      "source_tree": "T31",
+      "target_tree": "T31",
+      "relations_count": 426
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T06",
+      "relations_count": 402
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T07",
+      "relations_count": 317
+    },
+    {
+      "source_tree": "T32",
+      "target_tree": "T32",
+      "relations_count": 314
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T10",
+      "relations_count": 290
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T18",
+      "relations_count": 289
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T12",
+      "relations_count": 284
+    },
+    {
+      "source_tree": "T19",
+      "target_tree": "T19",
+      "relations_count": 265
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T01",
+      "relations_count": 204
+    },
+    {
+      "source_tree": "T23",
+      "target_tree": "T23",
+      "relations_count": 179
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T13",
+      "relations_count": 169
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T25",
+      "relations_count": 157
+    },
+    {
+      "source_tree": "T14",
+      "target_tree": "T14",
+      "relations_count": 154
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T31",
+      "relations_count": 149
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T10",
+      "relations_count": 129
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T08",
+      "relations_count": 113
+    },
+    {
+      "source_tree": "T19",
+      "target_tree": "T25",
+      "relations_count": 104
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T04",
+      "relations_count": 95
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T03",
+      "relations_count": 91
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T22",
+      "relations_count": 69
+    },
+    {
+      "source_tree": "T21",
+      "target_tree": "T21",
+      "relations_count": 61
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T32",
+      "relations_count": 53
+    },
+    {
+      "source_tree": "T20",
+      "target_tree": "T20",
+      "relations_count": 49
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T32",
+      "relations_count": 47
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T27",
+      "relations_count": 46
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T13",
+      "relations_count": 39
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T03",
+      "relations_count": 33
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T07",
+      "relations_count": 30
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T11",
+      "relations_count": 28
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T10",
+      "relations_count": 23
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T20",
+      "relations_count": 23
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T01",
+      "relations_count": 22
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T32",
+      "relations_count": 21
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T04",
+      "relations_count": 21
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T11",
+      "relations_count": 20
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T12",
+      "relations_count": 19
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T18",
+      "relations_count": 19
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T13",
+      "relations_count": 18
+    },
+    {
+      "source_tree": "T17",
+      "target_tree": "T17",
+      "relations_count": 18
+    },
+    {
+      "source_tree": "T26",
+      "target_tree": "T26",
+      "relations_count": 17
+    },
+    {
+      "source_tree": "T33",
+      "target_tree": "T33",
+      "relations_count": 17
+    },
+    {
+      "source_tree": "T27",
+      "target_tree": "T11",
+      "relations_count": 16
+    },
+    {
+      "source_tree": "T32",
+      "target_tree": "T03",
+      "relations_count": 15
+    },
+    {
+      "source_tree": "T34",
+      "target_tree": "T34",
+      "relations_count": 15
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T01",
+      "relations_count": 14
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T11",
+      "relations_count": 14
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T22",
+      "relations_count": 13
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T01",
+      "relations_count": 12
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T21",
+      "relations_count": 11
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T21",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T11",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T04",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T12",
+      "relations_count": 10
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T04",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T22",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T21",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T33",
+      "target_tree": "T11",
+      "relations_count": 9
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T18",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T04",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T11",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T08",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T19",
+      "relations_count": 8
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T12",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T21",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T07",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T34",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T11",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T21",
+      "target_tree": "T11",
+      "relations_count": 7
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T03",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T12",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T09",
+      "target_tree": "T31",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T18",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T07",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T21",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T25",
+      "target_tree": "T01",
+      "relations_count": 6
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T11",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T13",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T21",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T12",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T18",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T22",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T18",
+      "target_tree": "T27",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T31",
+      "target_tree": "T20",
+      "relations_count": 5
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T25",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T06",
+      "target_tree": "T12",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T08",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T08",
+      "target_tree": "T07",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T10",
+      "target_tree": "T21",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T10",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T14",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T04",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T12",
+      "target_tree": "T09",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T13",
+      "target_tree": "T25",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T20",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T23",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T24",
+      "target_tree": "T24",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T29",
+      "target_tree": "T31",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T34",
+      "target_tree": "T11",
+      "relations_count": 4
+    },
+    {
+      "source_tree": "T01",
+      "target_tree": "T34",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T03",
+      "target_tree": "T01",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T08",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T25",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T04",
+      "target_tree": "T34",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T07",
+      "target_tree": "T01",
+      "relations_count": 3
+    },
+    {
+      "source_tree": "T11",
+      "target_tree": "T06",
+      "relations_count": 3
+    }
+  ],
+  "batch_cursors": [
+    {
+      "stage": "stage1_multitree_patrimony",
+      "last_rowid": 208346,
+      "processed": 208346,
+      "total": 208346,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T15:59:44.239544+00:00"
+    },
+    {
+      "stage": "stage2_canonical_typed_edges",
+      "last_rowid": 227074,
+      "processed": 208797,
+      "total": 208797,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T15:59:53.454632+00:00"
+    },
+    {
+      "stage": "stage3_contradictions_and_isomorphisms",
+      "last_rowid": 1,
+      "processed": 17,
+      "total": 17,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T15:59:53.581293+00:00"
+    },
+    {
+      "stage": "stage4_gpu_spreading_and_propagation",
+      "last_rowid": 2419,
+      "processed": 2419,
+      "total": 2419,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:00:04.495252+00:00"
+    },
+    {
+      "stage": "stage5_expand_p1_34_trees",
+      "last_rowid": 34,
+      "processed": 34,
+      "total": 34,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:00:21.408251+00:00"
+    },
+    {
+      "stage": "stage6_controlled_paths_and_subdomains",
+      "last_rowid": 98,
+      "processed": 98,
+      "total": 98,
+      "status": "COMPLETED",
+      "updated_at": "2026-12-23T16:00:24.722606+00:00"
+    }
+  ],
+  "resume_idempotency_verified": {
+    "second_pass_elapsed_s": 3.21,
+    "typed_relations_identical": true
+  },
+  "canonical_db_bytes_before": 3494367232,
+  "canonical_db_bytes_after": 3494367232,
+  "canonical_db_untouched": true,
+  "derived_db_size_mb": 46.97
+}

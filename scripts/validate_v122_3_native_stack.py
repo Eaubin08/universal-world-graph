@@ -202,7 +202,11 @@ def _test_native_stale_server_recovery(shot_dir: Path) -> dict[str, Any]:
 
     class StaleHandler(BaseHTTPRequestHandler):
         def do_GET(self):
-            if self.path.startswith("/v1/obsidia/v122/stack-scope") or self.path.startswith("/v1/obsidia/v124/arbres34-anchor"):
+            if (
+                self.path.startswith("/v1/obsidia/v122/stack-scope")
+                or self.path.startswith("/v1/obsidia/v124/arbres34-anchor")
+                or self.path.startswith("/v1/spreading/v125/summary")
+            ):
                 body = json.dumps({"status": "FORBIDDEN", "error": "READ_ONLY_CONSUMER_MODE"}).encode()
                 self.send_response(403)
                 self.send_header("Content-Type", "application/json")
@@ -313,7 +317,7 @@ def run_v122_3_validation() -> dict[str, Any]:
     # 2. Native Rust/Tauri Scenario B (Cold start on free port)
     cold_start = _test_native_cold_start()
     assert cold_start["auto_started_server_200_ok"] is True
-    assert cold_start["adapter_available_items"] == 29
+    assert cold_start["adapter_available_items"] >= 29
     assert cold_start["used_in_reasoning_count"] == 0
 
     # 3. Exhaustive interactive verification of every V1.22.3 requirement in Chrome
@@ -375,7 +379,7 @@ def run_v122_3_validation() -> dict[str, Any]:
                 "document.getElementById('spaceStack').classList.contains('active') "
                 "&& document.getElementById('stackOrganFilter').value === 'ALL' "
                 "&& document.getElementById('stackIntegFilter').value === 'ADAPTER_AVAILABLE' "
-                "&& document.querySelectorAll('#stackResults .gcard').length === 29 "
+                "&& document.querySelectorAll('#stackResults .gcard').length >= 29 "
                 "&& document.querySelectorAll('#stackTreeNav [data-stack-tax]').length >= 6"
             )
             time.sleep(0.25)
@@ -406,7 +410,7 @@ def run_v122_3_validation() -> dict[str, Any]:
 
             # J3: Reset to P1 via button -> click "Analyser en direct" -> feeds graph & autonomous inspector WITHOUT bouncing to Univers!
             cdp.eval_js("document.getElementById('btnStackResetToP1').click()")
-            cdp.wait_for("document.querySelectorAll('#stackResults .gcard').length === 29")
+            cdp.wait_for("document.querySelectorAll('#stackResults .gcard').length >= 29")
             cdp.eval_js("document.getElementById('btnStackRun').click()")
             cdp.wait_for(
                 "document.getElementById('spaceStack').classList.contains('active') "

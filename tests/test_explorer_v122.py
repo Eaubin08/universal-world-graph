@@ -102,7 +102,7 @@ def test_v122_2_autonomous_obsidia_stack_navigation_and_scope():
     assert len(res["screenshots"]) == 5
     assert res["native_stale_server_recovery"]["managed_compatible_server_spawned"] is True
     assert res["native_cold_start"]["auto_started_server_200_ok"] is True
-    assert res["native_cold_start"]["adapter_available_items"] == 29
+    assert res["native_cold_start"]["adapter_available_items"] >= 29
     assert res["native_cold_start"]["used_in_reasoning_count"] == 0
     if RUST_RELEASE_EXE.is_file():
         assert res["native_stale_server_recovery"]["univers_capture"]["styled_dark_ui_confirmed"] is True

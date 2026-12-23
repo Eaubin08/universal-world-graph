@@ -1668,6 +1668,43 @@ def _build_base_stack_catalog_v122_2(conn: sqlite3.Connection) -> dict[str, Any]
                         "cross_tree": items_by_id[s_id]["tax_id"] != items_by_id[t_id]["tax_id"],
                     })
 
+    # Merge V1.25 live-verified expanded Stack items across the 32 P1-connected native trees (zero fake data!)
+    from .spreading_contracts_v125 import get_expanded_stack_items_v125
+    for exp in get_expanded_stack_items_v125():
+        eid = exp["item_id"]
+        if eid in items_by_id:
+            continue
+        etax = exp["tax_id"]
+        etax_name = (tax_by_id.get(etax) or {}).get("name_fr") or f"T{exp['root_tree_id']:02d}"
+        elvl = exp["integration_level"]
+        eorgs = exp["organs"] or ["UWG_V119_QUALIFIER"]
+        items_by_id[eid] = {
+            "id": eid,
+            "kind": "object",
+            "title": exp["title"],
+            "semantic_nature": exp["semantic_nature"],
+            "nature_fr": _NATURE_FR.get(exp["semantic_nature"], exp["semantic_nature"]),
+            "tax_id": etax,
+            "tax_name_fr": etax_name,
+            "integration_level": elvl,
+            "integration_label_fr": "Disponible via adaptateur P1 (V1.25)" if elvl == "ADAPTER_AVAILABLE" else "Non intégré (V1.25)",
+            "acquired_by_stack": False,
+            "used_in_reasoning": False,
+            "organs": sorted(set(eorgs)),
+            "intentions": ["V125_MULTIDIMENSIONAL_SPREADING"],
+            "formula": exp["formula"],
+            "conditions": exp["conditions"],
+            "summary": exp["excerpt"],
+            "status_note_fr": (
+                "Étendage V1.25 : consommé en direct en lecture seule par les adaptateurs P1 (CAP-ORCH-01 / CAP-CTX-01 / CAP-COMP-01). "
+                "USED_IN_REASONING = 0 tant que Brody MEGA11 ne l'atteste pas."
+                if elvl == "ADAPTER_AVAILABLE"
+                else "Non intégré dans les adaptateurs P1 pour cet arbre (statut honnête)."
+            ),
+            "can_view_in_global_universe": True,
+        }
+        _register_tax(etax, elvl, eorgs)
+
     stack_tree_list = []
     for entry in tree_nodes_touched.values():
         e2 = dict(entry)
@@ -1752,9 +1789,18 @@ def build_obsidia_stack_scope_v122_2(
     tf = (tax_filter or "").strip()
 
     from .arbres34_native_anchor_v124 import build_arbres34_native_anchor_v124
+    from .spreading_contracts_v125 import (
+        get_spreading_summary_v125,
+        query_controlled_paths_v125,
+        query_typed_relations_v125,
+    )
 
     anchor_v124 = build_arbres34_native_anchor_v124(conn)
     tree_meta_by_tid = {t["tax_id"]: t for t in anchor_v124.get("trees", [])}
+    spread_sum = get_spreading_summary_v125()
+    selected_tree_num = int(tf.split(".")[0][1:]) if (tf.startswith("T") and tf.split(".")[0][1:].isdigit()) else None
+    spread_rels = query_typed_relations_v125(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=16)
+    spread_paths = query_controlled_paths_v125(tree_id=selected_tree_num, limit=6)
 
     # Enrich each Stack item with canonical arbres_34 root tree & family metadata (zero invention)
     for it in items:
@@ -1796,7 +1842,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.24",
+        "version": "1.25",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
@@ -1824,6 +1870,14 @@ def build_obsidia_stack_scope_v122_2(
                 "p1_live_verification": anchor_v124["contracts_consumability"]["p1_live_verification"],
                 "honest_reasoning_attestation": anchor_v124["contracts_consumability"]["honest_reasoning_attestation"],
             },
+        },
+        "spreading_v125": {
+            "available": spread_sum.get("status") == "OK",
+            "before_after": spread_sum.get("before_after_enrichment", {}),
+            "gpu_receipts": spread_sum.get("gpu_compute_receipts", []),
+            "typed_relations_sample": spread_rels.get("relations", []),
+            "typed_relations_total_matching": spread_rels.get("total_matching", 0),
+            "controlled_paths": spread_paths.get("paths", []),
         },
         "items": filtered_items,
         "relations": filtered_rels,
