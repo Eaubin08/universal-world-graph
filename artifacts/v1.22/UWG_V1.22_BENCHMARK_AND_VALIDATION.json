@@ -1,0 +1,101 @@
+{
+  "version": "1.22",
+  "timestamp": "2026-12-23T00:05:02.434730+00:00",
+  "canonical_db_bytes_unchanged": 3490471936,
+  "v121_preserved_at_root": true,
+  "governance": {
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "readonly_consumer_release": "GO_READONLY_CONSUMER",
+    "kx108_authority": "UNCHANGED",
+    "brody_modified": false,
+    "p1_modified": false,
+    "parallel_runtime_created": false
+  },
+  "comparative_measurements": {
+    "v121_chrome_boot_ms": 1541.4,
+    "v121_chrome_t11_drilldown_ms": 1147.8,
+    "v121_chrome_process_tree_ram_mb": 528.09,
+    "v122_explorer_boot_ms": 870.3,
+    "v122_t11_drilldown_cold_ms": 884.9,
+    "v122_t11_drilldown_cached_ms": 56.9,
+    "v122_native_rust_tauri": {
+      "compiled": true,
+      "exe_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\apps\\uwg-explorer-rust\\src-tauri\\target\\release\\uwg-knowledge-explorer.exe",
+      "exe_size_mb": 10.74,
+      "launched_cleanly": true,
+      "process_tree_working_set_mb": 141.77,
+      "observation_window_ms": 6166.7
+    }
+  },
+  "screenshots": [
+    {
+      "file": "artifacts/v1.22/screenshots/01_v122_explorer_list_root.png",
+      "bytes": 183672,
+      "view": "Univers — Liste des 34 arbres fondateurs"
+    },
+    {
+      "file": "artifacts/v1.22/screenshots/02_v122_oscillator_cards_preview.png",
+      "bytes": 168486,
+      "view": "Oscillateur/RLC — Vue Cartes V1.12/V1.13 + Aperçu contextuel + Favori"
+    },
+    {
+      "file": "artifacts/v1.22/screenshots/03_v122_integrated_graph_bridge.png",
+      "bytes": 368133,
+      "view": "Graphe dynamique intégré (sans perdre le contexte)"
+    },
+    {
+      "file": "artifacts/v1.22/screenshots/04_v122_stack_obsidia_chain.png",
+      "bytes": 125437,
+      "view": "Stack Obsidia — Chaîne V1.19/V1.20 + Ablation P1 + Statut Brody honnête"
+    }
+  ],
+  "journeys_passed": 5,
+  "journeys": [
+    {
+      "journey": "J1_V122_EXPLORER_ROOT_LIST_AND_SIDEBAR",
+      "status": "PASS",
+      "observed": {
+        "rows": 34,
+        "sidebar_nodes": 132,
+        "mode_list_active": true,
+        "tech_default": false
+      }
+    },
+    {
+      "journey": "J2_DRILLDOWN_LIST_TO_CARDS_PREVIEW_AND_FAVORITE",
+      "status": "PASS",
+      "observed": {
+        "path": "Univers›Science›Physique›Mécanique, Ondes & Systèmes oscillants",
+        "cards_count": 15,
+        "fav_count": "1",
+        "has_formula": true
+      }
+    },
+    {
+      "journey": "J3_INTEGRATED_GRAPH_LIST_SWITCH_BACK_AND_PARENT",
+      "status": "PASS",
+      "observed": {
+        "graph_to_list_ok": true,
+        "back_restored_graph": true,
+        "parent_up_path": "Univers›Science›Physique›Mécanique, Ondes & Systèmes oscillants"
+      }
+    },
+    {
+      "journey": "J4_STACK_OBSIDIA_RLC_BLUE_SKY_AND_JUMP_TO_EXPLORER",
+      "status": "PASS",
+      "observed": {
+        "rlc_p1_proven": true,
+        "blue_sky_rayleigh_gap": true,
+        "jump_to_universe_path": "Univers›Science›Physique›Mécanique, Ondes & Systèmes oscillants"
+      }
+    },
+    {
+      "journey": "J5_HONEST_ZERO_HIT_SEARCH",
+      "status": "PASS",
+      "observed": {
+        "empty_state_visible": true
+      }
+    }
+  ]
+}

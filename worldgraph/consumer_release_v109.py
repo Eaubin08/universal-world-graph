@@ -10,7 +10,8 @@ from .canonical_storage import resolve_canonical_db_path
 from .contracts import utc_now
 
 READ_ONLY_HTTP_ENDPOINTS = [
-    {"method": "GET", "path": "/", "purpose": "Unified 2-tab Knowledge Maps UI (Vision globale + Stack Obsidia) powered by local Cytoscape.js"},
+    {"method": "GET", "path": "/", "purpose": "V1.21 Unified 2-tab Knowledge Maps UI (preserved functional reference & rollback)"},
+    {"method": "GET", "path": "/v122", "purpose": "V1.22 UWG Knowledge Explorer UI (modern file-explorer List/Cards/Graph + Stack Obsidia)"},
     {"method": "GET", "path": "/static/cytoscape.min.js", "purpose": "Local MIT Cytoscape.js graph rendering library (zero external CDN)"},
     {"method": "GET", "path": "/v1/taxonomy/v118/tree", "purpose": "V1.18 variable-depth Tree34 semantic taxonomy (34 canonical roots, sub-domains, disciplines, Anti-Ouroboros stats)"},
     {"method": "GET", "path": "/v1/taxonomy/v118/node", "purpose": "V1.18 discipline detail with ancestor lineage, children, verified transversal bridges & supporting proofs/memories"},
@@ -61,6 +62,10 @@ READ_ONLY_CLI_COMMANDS = [
 READ_ONLY_GET_PATHS = frozenset({
     "/",
     "/ui",
+    "/v122",
+    "/v122/styles.css",
+    "/v122/app.js",
+    "/v122/cytoscape.min.js",
     "/favicon.ico",
     "/static/cytoscape.min.js",
     "/v1/taxonomy/v118/tree",

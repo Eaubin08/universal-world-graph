@@ -425,6 +425,12 @@ def navigate_tree34_v120(
                 (nid,),
             ).fetchall()
             sup_map = {r[0]: r[1] for r in sup_rows}
+            conn_cnt = int(
+                canonical_conn.execute(
+                    "SELECT COUNT(*) FROM edges WHERE source=? OR target=?",
+                    (nid, nid),
+                ).fetchone()[0]
+            )
             sample_objects.append(
                 {
                     "id": nid,
@@ -440,6 +446,7 @@ def navigate_tree34_v120(
                     "formula": formula,
                     "conditions": conds[:4],
                     "excerpt": (scont or "")[:180],
+                    "connections_count": conn_cnt,
                     "support_counts": {
                         "proofs": sup_map.get("DOCUMENTS_PROOF", 0),
                         "sources": sup_map.get("DOCUMENTS_SOURCE", 0),
