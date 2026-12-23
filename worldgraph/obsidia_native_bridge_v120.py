@@ -1402,3 +1402,376 @@ def run_v120_obsidia_bridge_verification(
         (rdir / "UWG_V1.20_BRODY_HANDOFF_CONTRACT.md").write_text("\n".join(hmd), encoding="utf-8")
 
     return bundle
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# UWG V1.22.2 — Autonomous Obsidia Stack Scope (Filtered by Organ & Integration)
+# ─────────────────────────────────────────────────────────────────────────────
+
+STACK_REFERENCE_PROBES_V122_2 = [
+    "Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?",
+    "Comment analyser la structure grammaticale et le sens d'une proposition en français ?",
+    "Quelle est la différence entre une hypothèse et une preuve vérifiée ?",
+    "Pourquoi le ciel est-il bleu ?",
+    "Comment la diffusion thermique et l'effet de serre gouvernent-ils l'équilibre climatique planétaire ?",
+    "Quels sont les invariants de symétrie et de réciprocité dans les transformations mathématiques ?",
+]
+
+_STACK_SCOPE_CACHE_V122_2: dict[str, Any] | None = None
+
+
+def _build_base_stack_catalog_v122_2(conn: sqlite3.Connection) -> dict[str, Any]:
+    """
+    Build the deterministic read-only catalog of knowledge actually accessible via P1 adapters,
+    actually used in final reasoning (honestly 0 while Brody MEGA11 is unmounted), or not yet integrated.
+    Reuses existing V1.18/V1.19/V1.20 contracts with zero data duplication and zero second runtime.
+    """
+    global _STACK_SCOPE_CACHE_V122_2
+    if _STACK_SCOPE_CACHE_V122_2 is not None:
+        return _STACK_SCOPE_CACHE_V122_2
+
+    cap_dir = _default_obsidia_capabilities_dir()
+    p1_mounted = bool(
+        cap_dir
+        and _load_obsidia_p1_adapter(cap_dir, "CAP-ORCH-01_intent-guard", "uwg_v122_cap_orch")
+        and _load_obsidia_p1_adapter(cap_dir, "CAP-CTX-01_context-packet", "uwg_v122_cap_ctx")
+        and _load_obsidia_p1_adapter(cap_dir, "CAP-COMP-01_epistemic-voice", "uwg_v122_cap_comp")
+    )
+
+    organs = [
+        {
+            "organ_id": "CAP-ORCH-01",
+            "label_fr": "CAP-ORCH-01 · Routeur d'intention P1",
+            "role_fr": "Classe l'intention en lecture seule sous autorité KX108_ONLY.",
+            "integration_level": "ADAPTER_AVAILABLE" if p1_mounted else "NOT_INTEGRATED",
+            "integration_label_fr": "Disponible via adaptateur P1" if p1_mounted else "Adaptateur P1 non monté",
+            "active": bool(p1_mounted),
+        },
+        {
+            "organ_id": "CAP-CTX-01",
+            "label_fr": "CAP-CTX-01 · Assembleur de contexte B6",
+            "role_fr": "Reçoit les prémisses qualifiées V1.19 et les lacunes explicites dans le paquet B6.",
+            "integration_level": "ADAPTER_AVAILABLE" if p1_mounted else "NOT_INTEGRATED",
+            "integration_label_fr": "Disponible via adaptateur P1" if p1_mounted else "Adaptateur P1 non monté",
+            "active": bool(p1_mounted),
+        },
+        {
+            "organ_id": "CAP-COMP-01",
+            "label_fr": "CAP-COMP-01 · Synthétiseur comparatif P1",
+            "role_fr": "Consomme les faits UWG qualifiés avec ablation causale vérifiable.",
+            "integration_level": "ADAPTER_AVAILABLE" if p1_mounted else "NOT_INTEGRATED",
+            "integration_label_fr": "Disponible via adaptateur P1" if p1_mounted else "Adaptateur P1 non monté",
+            "active": bool(p1_mounted),
+        },
+        {
+            "organ_id": "UWG_V119_QUALIFIER",
+            "label_fr": "Qualification V1.19 · Anti-Ouroboros",
+            "role_fr": "Qualifie les prémisses sur contenu natif, filtre les faux positifs et isole les lacunes.",
+            "integration_level": "ADAPTER_AVAILABLE",
+            "integration_label_fr": "Disponible via adaptateur UWG",
+            "active": True,
+        },
+        {
+            "organ_id": "BRODY_MEGA11",
+            "label_fr": "Brody MEGA11 · Moteur de raisonnement",
+            "role_fr": "Consommation cognitive finale (contrat de handoff livré en V1.20 ; non raccordé ici).",
+            "integration_level": "NOT_INTEGRATED",
+            "integration_label_fr": "Non intégré (USED_IN_REASONING = 0)",
+            "active": False,
+        },
+    ]
+
+    nav_root = navigate_tree34_v120(conn)
+    tax_by_id = {n["tax_id"]: n for n in nav_root.get("all_nodes", [])}
+
+    items_by_id: dict[str, dict[str, Any]] = {}
+    relations_seen: set[tuple[str, str, str]] = set()
+    relations: list[dict[str, Any]] = []
+    tree_nodes_touched: dict[str, dict[str, Any]] = {}
+
+    def _register_tax(tid: str, integration_lvl: str, organ_ids: list[str]) -> None:
+        info = tax_by_id.get(tid)
+        if not info:
+            return
+        entry = tree_nodes_touched.get(tid)
+        if entry is None:
+            entry = {
+                "tax_id": tid,
+                "parent_id": info.get("parent_id"),
+                "tree_id": info.get("tree_id"),
+                "depth": info.get("depth", 0),
+                "name_fr": info.get("name_fr", tid),
+                "definition_fr": info.get("definition_fr", ""),
+                "category_id": info.get("category_id", "I"),
+                "adapter_available_count": 0,
+                "used_in_reasoning_count": 0,
+                "not_integrated_count": 0,
+                "organs": set(),
+            }
+            tree_nodes_touched[tid] = entry
+        if integration_lvl == "ADAPTER_AVAILABLE":
+            entry["adapter_available_count"] += 1
+        elif integration_lvl == "USED_IN_REASONING":
+            entry["used_in_reasoning_count"] += 1
+        else:
+            entry["not_integrated_count"] += 1
+        entry["organs"].update(organ_ids)
+        # Ensure ancestor tree root exists in stack sidebar hierarchy
+        pid = info.get("parent_id")
+        if pid and pid not in tree_nodes_touched and pid in tax_by_id:
+            pinfo = tax_by_id[pid]
+            tree_nodes_touched[pid] = {
+                "tax_id": pid,
+                "parent_id": pinfo.get("parent_id"),
+                "tree_id": pinfo.get("tree_id"),
+                "depth": pinfo.get("depth", 0),
+                "name_fr": pinfo.get("name_fr", pid),
+                "definition_fr": pinfo.get("definition_fr", ""),
+                "category_id": pinfo.get("category_id", "I"),
+                "adapter_available_count": 0,
+                "used_in_reasoning_count": 0,
+                "not_integrated_count": 0,
+                "organs": set(organ_ids),
+            }
+
+    for q in STACK_REFERENCE_PROBES_V122_2:
+        v119 = search_semantic_relevance_v119(conn, q, limit_qualified=6, limit_rejected=4)
+        disciplines = v119.get("pipeline", {}).get("3_taxonomy_scope", {}).get("matched_disciplines", [])
+        primary_tax = disciplines[0]["tax_id"] if disciplines else "T11"
+        primary_tax_name = disciplines[0]["name_fr"] if disciplines else "Arbre de la Science"
+        intent = v119.get("pipeline", {}).get("1_intention", {}).get("intention", "GENERAL_INQUIRY")
+
+        for u in v119.get("qualified_for_premise", []):
+            uid = u["id"]
+            unit_organs = ["UWG_V119_QUALIFIER"] + (["CAP-ORCH-01", "CAP-CTX-01", "CAP-COMP-01"] if p1_mounted else [])
+            unit_lvl = "ADAPTER_AVAILABLE" if p1_mounted else "NOT_INTEGRATED"
+            unit_tax = (u.get("taxonomy_links") or [{}])[0].get("tax_id") or primary_tax
+            unit_tax_name = (tax_by_id.get(unit_tax) or {}).get("name_fr") or primary_tax_name
+            if uid not in items_by_id:
+                items_by_id[uid] = {
+                    "id": uid,
+                    "kind": "object",
+                    "title": u.get("reconstructed_title") or uid,
+                    "semantic_nature": u.get("semantic_nature", "COMPLETE_NOTION"),
+                    "nature_fr": u.get("nature_fr") or u.get("semantic_nature", "Notion"),
+                    "tax_id": unit_tax,
+                    "tax_name_fr": unit_tax_name,
+                    "integration_level": unit_lvl,
+                    "integration_label_fr": "Disponible via adaptateur P1" if unit_lvl == "ADAPTER_AVAILABLE" else "Non intégré",
+                    "acquired_by_stack": False,
+                    "used_in_reasoning": False,
+                    "organs": sorted(set(unit_organs)),
+                    "intentions": [intent],
+                    "formula": u.get("formula") or "",
+                    "conditions": u.get("conditions") or [],
+                    "summary": u.get("excerpt") or u.get("definition_or_summary") or "",
+                    "status_note_fr": (
+                        "Qualifié V1.19 et transmis aux adaptateurs P1 existants (CAP-CTX-01 / CAP-COMP-01). "
+                        "Non encore mobilisé dans Brody MEGA11 (USED_IN_REASONING = 0)."
+                    ),
+                    "can_view_in_global_universe": True,
+                }
+                _register_tax(unit_tax, unit_lvl, unit_organs)
+            else:
+                if intent not in items_by_id[uid]["intentions"]:
+                    items_by_id[uid]["intentions"].append(intent)
+
+        # Missing gaps -> strictly NOT_INTEGRATED (NEVER acquired!)
+        for g in v119.get("missing_gaps", []):
+            gid = f"gap::{g['concept_id']}"
+            gap_organs = ["UWG_V119_QUALIFIER", "CAP-CTX-01", "BRODY_MEGA11"]
+            if gid not in items_by_id:
+                items_by_id[gid] = {
+                    "id": gid,
+                    "kind": "gap",
+                    "title": f"Lacune : {g.get('gap_label_fr') or g['concept_id']}",
+                    "semantic_nature": "KNOWLEDGE_GAP",
+                    "nature_fr": "Lacune canonique",
+                    "tax_id": primary_tax,
+                    "tax_name_fr": primary_tax_name,
+                    "integration_level": "NOT_INTEGRATED",
+                    "integration_label_fr": "Non intégré (lacune canonique)",
+                    "acquired_by_stack": False,
+                    "used_in_reasoning": False,
+                    "organs": gap_organs,
+                    "intentions": [intent],
+                    "formula": "",
+                    "conditions": [],
+                    "summary": g.get("gap_label_fr") or "Connaissance absente du patrimoine canonique vérifié.",
+                    "status_note_fr": "Connaissance absente / non intégrée — signalée honnêtement comme inconnue en B6, jamais considérée comme acquise.",
+                    "can_view_in_global_universe": False,
+                }
+                _register_tax(primary_tax, "NOT_INTEGRATED", gap_organs)
+
+        # Rejected / excluded objects -> strictly NOT_INTEGRATED (NEVER acquired!)
+        for rej in v119.get("rejected_as_irrelevant", [])[:2]:
+            rid = rej["id"]
+            if rid not in items_by_id:
+                rej_organs = ["UWG_V119_QUALIFIER"]
+                items_by_id[rid] = {
+                    "id": rid,
+                    "kind": "excluded",
+                    "title": rej.get("reconstructed_title") or rid,
+                    "semantic_nature": rej.get("semantic_nature", "TECHNICAL_TRACE"),
+                    "nature_fr": "Exclu par qualification V1.19",
+                    "tax_id": primary_tax,
+                    "tax_name_fr": primary_tax_name,
+                    "integration_level": "NOT_INTEGRATED",
+                    "integration_label_fr": f"Non intégré ({rej.get('rejection_code', 'EXCLU')})",
+                    "acquired_by_stack": False,
+                    "used_in_reasoning": False,
+                    "organs": rej_organs,
+                    "intentions": [intent],
+                    "formula": "",
+                    "conditions": [],
+                    "summary": rej.get("rejection_reason_fr") or "Objet écarté par la qualification sémantique V1.19.",
+                    "status_note_fr": "Exclu des prémisses de la stack Obsidia ; consultable dans l'univers global uniquement sur action explicite.",
+                    "can_view_in_global_universe": True,
+                }
+                _register_tax(primary_tax, "NOT_INTEGRATED", rej_organs)
+
+        # Pertinent relations strictly inside the Stack Obsidia scope
+        for rel in v119.get("pertinent_relations_and_chains", []):
+            if rel.get("steps"):
+                steps = rel["steps"]
+                for i in range(len(steps) - 1):
+                    s_id, t_id = steps[i]["id"], steps[i + 1]["id"]
+                    pred = rel.get("relation_type") or "CHAIN_STEP"
+                    if s_id in items_by_id and t_id in items_by_id and (s_id, t_id, pred) not in relations_seen:
+                        relations_seen.add((s_id, t_id, pred))
+                        relations.append({
+                            "source": s_id,
+                            "target": t_id,
+                            "predicate": pred,
+                            "cross_tree": items_by_id[s_id]["tax_id"] != items_by_id[t_id]["tax_id"],
+                        })
+            elif rel.get("source_id") and rel.get("target_id"):
+                s_id, t_id = rel["source_id"], rel["target_id"]
+                pred = rel.get("predicate") or "RELATED"
+                if s_id in items_by_id and t_id in items_by_id and (s_id, t_id, pred) not in relations_seen:
+                    relations_seen.add((s_id, t_id, pred))
+                    relations.append({
+                        "source": s_id,
+                        "target": t_id,
+                        "predicate": pred,
+                        "cross_tree": items_by_id[s_id]["tax_id"] != items_by_id[t_id]["tax_id"],
+                    })
+
+    stack_tree_list = []
+    for entry in tree_nodes_touched.values():
+        e2 = dict(entry)
+        e2["organs"] = sorted(entry["organs"])
+        stack_tree_list.append(e2)
+    stack_tree_list.sort(key=lambda x: (x["depth"], x["tax_id"]))
+
+    _STACK_SCOPE_CACHE_V122_2 = {
+        "organs": organs,
+        "stack_tree": stack_tree_list,
+        "items": list(items_by_id.values()),
+        "relations": relations,
+        "p1_mounted": p1_mounted,
+    }
+    return _STACK_SCOPE_CACHE_V122_2
+
+
+def build_obsidia_stack_scope_v122_2(
+    conn: sqlite3.Connection,
+    *,
+    organ_filter: str = "ALL",
+    integration_filter: str = "ALL",
+    tax_filter: str = "",
+    question: str = "",
+) -> dict[str, Any]:
+    """
+    Return the autonomous Obsidia Stack scope filtered by organ, integration level, and Stack Tree34 branch.
+    Reuses canonical DB read-only and native V1.19/V1.20 contracts; never marks non-integrated items as acquired.
+    """
+    base = _build_base_stack_catalog_v122_2(conn)
+    items = [dict(it) for it in base["items"]]
+    relations = list(base["relations"])
+    stack_tree = [dict(t) for t in base["stack_tree"]]
+
+    active_chain = None
+    if question and question.strip():
+        q = question.strip()
+        v119 = search_semantic_relevance_v119(conn, q, limit_qualified=8, limit_rejected=10)
+        ctx = {"status": "OK", "version": "1.20", "read_only": True, "question": q, "uwg_v119": v119, "obsidia_contracts": project_uwg_to_obsidia_contracts_v120(v119, conn)}
+        infl = verify_obsidia_consumer_influence_v120(conn, q)
+        active_chain = {"question": q, "v119": v119, "context_packet": ctx, "influence": infl}
+
+        # Merge any newly surfaced qualified premises / gaps / rejected objects from the live question into the view
+        known_ids = {it["id"] for it in items}
+        disciplines = v119.get("pipeline", {}).get("3_taxonomy_scope", {}).get("matched_disciplines", [])
+        ptax = disciplines[0]["tax_id"] if disciplines else "T11"
+        ptax_name = disciplines[0]["name_fr"] if disciplines else "Arbre de la Science"
+        p1_ok = bool(infl.get("consumer_influence_verification", {}).get("obsidia_p1_adapters_available"))
+        for u in v119.get("qualified_for_premise", []):
+            if u["id"] not in known_ids:
+                known_ids.add(u["id"])
+                items.insert(0, {
+                    "id": u["id"],
+                    "kind": "object",
+                    "title": u.get("reconstructed_title") or u["id"],
+                    "semantic_nature": u.get("semantic_nature", "COMPLETE_NOTION"),
+                    "nature_fr": u.get("nature_fr") or u.get("semantic_nature", "Notion"),
+                    "tax_id": ptax,
+                    "tax_name_fr": ptax_name,
+                    "integration_level": "ADAPTER_AVAILABLE" if p1_ok else "NOT_INTEGRATED",
+                    "integration_label_fr": "Disponible via adaptateur P1" if p1_ok else "Non intégré",
+                    "acquired_by_stack": False,
+                    "used_in_reasoning": False,
+                    "organs": ["UWG_V119_QUALIFIER"] + (["CAP-ORCH-01", "CAP-CTX-01", "CAP-COMP-01"] if p1_ok else []),
+                    "intentions": [v119.get("pipeline", {}).get("1_intention", {}).get("intention", "GENERAL_INQUIRY")],
+                    "formula": u.get("formula") or "",
+                    "conditions": u.get("conditions") or [],
+                    "summary": u.get("excerpt") or "",
+                    "status_note_fr": "Retrouvé pour la question active via adaptateurs P1 ; USED_IN_REASONING = 0 (Brody non raccordé).",
+                    "can_view_in_global_universe": True,
+                })
+
+    # Apply filters cleanly
+    org = (organ_filter or "ALL").strip()
+    integ = (integration_filter or "ALL").strip()
+    tf = (tax_filter or "").strip()
+
+    filtered_items = []
+    for it in items:
+        if org != "ALL" and org not in it.get("organs", []):
+            continue
+        if integ != "ALL" and it.get("integration_level") != integ:
+            continue
+        if tf and not (it.get("tax_id") == tf or str(it.get("tax_id", "")).startswith(tf + ".")):
+            continue
+        filtered_items.append(it)
+
+    kept_ids = {it["id"] for it in filtered_items}
+    filtered_rels = [r for r in relations if r["source"] in kept_ids and r["target"] in kept_ids]
+
+    counts_all = {
+        "total_in_stack_scope": len(items),
+        "adapter_available": sum(1 for it in items if it["integration_level"] == "ADAPTER_AVAILABLE"),
+        "used_in_reasoning": sum(1 for it in items if it["integration_level"] == "USED_IN_REASONING"),
+        "not_integrated": sum(1 for it in items if it["integration_level"] == "NOT_INTEGRATED"),
+        "filtered_count": len(filtered_items),
+    }
+
+    return {
+        "status": "OK",
+        "version": "1.22.2",
+        "read_only": True,
+        "autonomous_stack_space": True,
+        "governance": {
+            "freeze_mutations": "HOLD",
+            "write_release": "HOLD",
+            "kx108_authority": "UNCHANGED",
+            "brody_used_in_reasoning": 0,
+            "non_integrated_never_marked_acquired": True,
+        },
+        "filters_applied": {"organ": org, "integration_level": integ, "tax_id": tf, "question": question or ""},
+        "counts": counts_all,
+        "organs": base["organs"],
+        "stack_tree": stack_tree,
+        "items": filtered_items,
+        "relations": filtered_rels,
+        "active_chain": active_chain,
+    }

@@ -212,6 +212,16 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                             page=int(query.get("page",[1])[0]),
                             page_size=int(query.get("page_size",[20])[0]),
                         )
+                elif parsed.path=="/v1/obsidia/v122/stack-scope":
+                    from .obsidia_native_bridge_v120 import build_obsidia_stack_scope_v122_2
+                    with engine.store._lock:
+                        result=build_obsidia_stack_scope_v122_2(
+                            engine.store.db,
+                            organ_filter=query.get("organ",["ALL"])[0],
+                            integration_filter=query.get("integration",["ALL"])[0],
+                            tax_filter=query.get("tax_id",[""])[0],
+                            question=query.get("q",[""])[0],
+                        )
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

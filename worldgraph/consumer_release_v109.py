@@ -90,6 +90,7 @@ READ_ONLY_GET_PATHS = frozenset({
     "/v1/obsidia/v120/handoff",
     "/v1/obsidia/v120/object",
     "/v1/obsidia/v120/search-objects",
+    "/v1/obsidia/v122/stack-scope",
     "/v1/backbone/v117/bilan",
     "/v1/backbone/v117/paths",
     "/v1/backbone/v117/replay",

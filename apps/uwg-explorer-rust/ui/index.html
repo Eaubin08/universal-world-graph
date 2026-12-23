@@ -14,7 +14,7 @@
       <div class="brand" id="btnHomeBrand" title="Accueil — Constellation &amp; 34 arbres fondateurs">
         <span class="brand-dot"></span>
         <h1>Universal World Graph</h1>
-        <span class="brand-sub">Explorateur Tree34 · V1.22.1</span>
+        <span class="brand-sub">Explorateur Tree34 · V1.22.2</span>
       </div>
 
       <!-- ONLY 2 MAIN SPACES -->
@@ -225,35 +225,108 @@
     </div>
   </section>
 
-  <!-- SPACE 2: STACK OBSIDIA (V1.13 Horizontal Stage Cards + Real V1.19/V1.20 Chain) -->
+  <!-- SPACE 2: STACK OBSIDIA (V1.22.2 Autonomous Navigation, Own Tree34 Scope, Own History & Graph) -->
   <section class="space-panel" id="spaceStack">
-    <div class="stack-shell">
-      <div class="sim-box">
-        <div class="stack-head-row">
-          <div>
-            <h2>Stack Obsidia — Chaîne réelle V1.19 × V1.20</h2>
-            <p class="muted" style="margin:3px 0 0;">Question → Intention → Tree34 → Sélection sémantique → Relations &amp; Conditions → Adaptateurs P1 existants → Résultat observé</p>
-          </div>
-          <span class="status-pill" id="stackTransportPill">Lecture seule · Zéro simulation Brody</span>
+    <div class="stack-workspace">
+      <!-- STACK OWN NAVIGATION & FILTER BAR -->
+      <div class="stack-topbar">
+        <div class="nav-actions">
+          <button class="icon-btn" id="btnStackHome" title="Accueil Stack Obsidia">⌂</button>
+          <button class="icon-btn" id="btnStackBack" title="Précédent dans Stack Obsidia" disabled>◀</button>
+          <button class="icon-btn" id="btnStackFwd" title="Suivant dans Stack Obsidia" disabled>▶</button>
+          <button class="icon-btn" id="btnStackParent" title="Remonter dans Stack Obsidia">↑</button>
         </div>
-
-        <div class="stack-input-row">
-          <input type="text" id="stackInput" class="search-input" value="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?" placeholder="Posez une question à la stack Obsidia..." />
-          <button class="btn-green" id="btnStackRun">Analyser en direct ⚡</button>
+        <div class="path-bar" id="stackPathBar" title="Chemin autonome dans Stack Obsidia"></div>
+        <div class="filter-bar">
+          <select id="stackOrganFilter" title="Filtrer par organe Obsidia">
+            <option value="ALL">Tous les organes Obsidia</option>
+            <option value="CAP-ORCH-01">CAP-ORCH-01 · Routeur P1</option>
+            <option value="CAP-CTX-01">CAP-CTX-01 · Contexte B6</option>
+            <option value="CAP-COMP-01">CAP-COMP-01 · Comparateur P1</option>
+            <option value="UWG_V119_QUALIFIER">Qualification V1.19 · Anti-Ouroboros</option>
+            <option value="BRODY_MEGA11">Brody MEGA11 · Non raccordé</option>
+          </select>
+          <select id="stackIntegFilter" title="Filtrer par niveau réel d'intégration">
+            <option value="ALL">Tous niveaux d'intégration</option>
+            <option value="ADAPTER_AVAILABLE">Disponible via adaptateur P1</option>
+            <option value="USED_IN_REASONING">Mobilisé dans le raisonnement (0)</option>
+            <option value="NOT_INTEGRATED">Non intégré (lacunes &amp; exclus)</option>
+          </select>
         </div>
-
-        <div class="preset-row" id="stackPresets">
-          <span class="muted">Questions de référence :</span>
-          <button class="starter-chip" data-q="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?">Oscillateur / RLC</button>
-          <button class="starter-chip" data-q="Comment analyser la structure grammaticale et le sens d'une proposition en français ?">Grammaire / Sens</button>
-          <button class="starter-chip" data-q="Quelle est la différence entre une hypothèse et une preuve vérifiée ?">Hypothèse / Preuve</button>
-          <button class="starter-chip" data-q="Pourquoi le ciel est-il bleu ?">Ciel bleu (lacune honnête)</button>
-          <button class="starter-chip" data-q="Comment la diffusion thermique et l'effet de serre gouvernent-ils l'équilibre climatique planétaire ?">Climat / Effet de serre</button>
-          <button class="starter-chip" data-q="Quels sont les invariants de symétrie et de réciprocité dans les transformations mathématiques ?">Réciprocité / Inverse</button>
-        </div>
+        <span class="status-pill" id="stackTransportPill">Périmètre Stack autonome · Lecture seule</span>
       </div>
 
-      <div id="stackResults" class="stack-results"></div>
+      <!-- STACK 3-COLUMN AUTONOMOUS EXPLORER -->
+      <div class="explorer-grid stack-grid">
+        <!-- LEFT: STACK OWN SIDEBAR (ORGANS + FILTERED TREE34) -->
+        <aside class="sidebar">
+          <div class="sidebar-scroll" id="stackSidebar">
+            <div class="side-divider">ORGANES OBSIDIA (STATUT RÉEL)</div>
+            <div id="stackOrgansList"></div>
+            <div class="side-divider">ARBORESCENCE STACK (TREE34 FILTRÉ)</div>
+            <div id="stackTreeNav"></div>
+          </div>
+        </aside>
+
+        <!-- CENTER: QUESTION BAR + STACK LIVE GRAPH + FILTERED ITEMS + CHAIN -->
+        <main class="center-pane">
+          <div class="stack-center-scroll">
+            <div class="sim-box">
+              <div class="stack-head-row">
+                <div>
+                  <h2 id="stackCenterTitle">Stack Obsidia — Périmètre réel des organes &amp; adaptateurs</h2>
+                  <p class="muted" id="stackCenterSub" style="margin:3px 0 0;">Navigation autonome dans les connaissances accessibles par les organes P1, distinctes des éléments non intégrés.</p>
+                </div>
+                <div class="pill-row" id="stackCountsBar" style="margin:0;"></div>
+              </div>
+
+              <div class="stack-input-row">
+                <input type="text" id="stackInput" class="search-input" value="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?" placeholder="Interroger la stack Obsidia sur une question..." />
+                <button class="btn-green" id="btnStackRun">Analyser en direct ⚡</button>
+              </div>
+
+              <div class="preset-row" id="stackPresets">
+                <span class="muted">Questions :</span>
+                <button class="starter-chip" data-q="Comment transférer le modèle mathématique d'un oscillateur mécanique vers un circuit électrique RLC ?">Oscillateur / RLC</button>
+                <button class="starter-chip" data-q="Comment analyser la structure grammaticale et le sens d'une proposition en français ?">Grammaire / Sens</button>
+                <button class="starter-chip" data-q="Quelle est la différence entre une hypothèse et une preuve vérifiée ?">Hypothèse / Preuve</button>
+                <button class="starter-chip" data-q="Pourquoi le ciel est-il bleu ?">Ciel bleu (lacune)</button>
+                <button class="starter-chip" data-q="Comment la diffusion thermique et l'effet de serre gouvernent-ils l'équilibre climatique planétaire ?">Climat / Effet de serre</button>
+                <button class="starter-chip" data-q="Quels sont les invariants de symétrie et de réciprocité dans les transformations mathématiques ?">Réciprocité / Inverse</button>
+              </div>
+            </div>
+
+            <!-- AUTONOMOUS STACK LIVE SVG GRAPH -->
+            <div class="canvas-card" style="margin-top:12px;">
+              <div class="canvas-toolbar">
+                <span class="canvas-title-badge" id="stackGraphTitle">Graphe autonome Stack Obsidia (filtré par organe &amp; intégration)</span>
+                <span class="muted" style="font-size:0.75rem;">Clic = inspecter ici · Double-clic = centrer le graphe dans Stack (aucun retour auto vers Univers)</span>
+              </div>
+              <div class="svg-stage">
+                <svg id="stack-graph-svg" viewBox="0 0 920 380" preserveAspectRatio="xMidYMid meet"></svg>
+              </div>
+              <div class="legend-bar">
+                <span class="legend-item"><span class="legend-dot" style="background:#34d399"></span>Disponible via adaptateur P1</span>
+                <span class="legend-item"><span class="legend-dot" style="background:#a78bfa"></span>Mobilisé dans le raisonnement (Brody = 0)</span>
+                <span class="legend-item"><span class="legend-dot" style="background:#f87171"></span>Non intégré / Lacune / Exclu (NON ACQUIS)</span>
+              </div>
+            </div>
+
+            <!-- LIVE V1.19/V1.20 CHAIN & FILTERED STACK CARDS -->
+            <div id="stackResults" class="stack-results" style="margin-top:12px;"></div>
+          </div>
+        </main>
+
+        <!-- RIGHT: AUTONOMOUS STACK INSPECTOR WITH EXPLICIT "VOIR DANS L'UNIVERS GLOBAL" -->
+        <aside class="inspector-pane">
+          <div class="inspector-scroll" id="stackInspector">
+            <div class="inspector-card">
+              <h3>Inspecteur Stack Obsidia</h3>
+              <p class="muted">Cliquez sur un organe, un arbre filtré, une bulle du graphe ou une fiche pour l'ouvrir ici sans quitter la Stack Obsidia.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
     </div>
   </section>
 </div>

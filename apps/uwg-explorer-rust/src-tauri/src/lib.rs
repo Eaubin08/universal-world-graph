@@ -196,6 +196,33 @@ async fn uwg_stack_bundle(state: State<'_, AppState>, question: String) -> Resul
 }
 
 #[tauri::command]
+async fn uwg_stack_scope(
+    state: State<'_, AppState>,
+    organ: Option<String>,
+    integration: Option<String>,
+    tax_id: Option<String>,
+    question: Option<String>,
+    bypass_cache: Option<bool>,
+) -> Result<Value, String> {
+    let mut parts = vec![
+        format!("organ={}", urlencoding::encode(organ.as_deref().unwrap_or("ALL"))),
+        format!("integration={}", urlencoding::encode(integration.as_deref().unwrap_or("ALL"))),
+    ];
+    if let Some(tid) = tax_id {
+        if !tid.trim().is_empty() {
+            parts.push(format!("tax_id={}", urlencoding::encode(tid.trim())));
+        }
+    }
+    if let Some(q) = question {
+        if !q.trim().is_empty() {
+            parts.push(format!("q={}", urlencoding::encode(q.trim())));
+        }
+    }
+    let path = format!("/v1/obsidia/v122/stack-scope?{}", parts.join("&"));
+    state.api.get_json(&path, bypass_cache.unwrap_or(false)).await
+}
+
+#[tauri::command]
 async fn uwg_clear_cache(state: State<'_, AppState>) -> Result<bool, String> {
     state.api.clear_cache().await;
     Ok(true)
@@ -219,7 +246,7 @@ fn prefs_record_recent(state: State<'_, AppState>, item: ExplorerBookmark) -> Lo
 #[tauri::command]
 async fn app_telemetry(state: State<'_, AppState>) -> Result<RuntimeTelemetry, String> {
     Ok(RuntimeTelemetry {
-        app_version: "1.22.0",
+        app_version: "1.22.2",
         uptime_ms: state.started_at.elapsed().as_millis(),
         cache: state.api.metrics().await,
         governance: "FREEZE=HOLD | WRITE_RELEASE=HOLD | READ_ONLY_CONSUMER | KX108_UNCHANGED",
@@ -255,6 +282,7 @@ pub fn run() {
             uwg_object,
             uwg_search_objects,
             uwg_stack_bundle,
+            uwg_stack_scope,
             uwg_clear_cache,
             prefs_get,
             prefs_toggle_favorite,

@@ -225,6 +225,30 @@
     }, false);
   }
 
+  async function apiStackScope(opts, bypass) {
+    const p = opts || {};
+    const key = "stackscope:" + JSON.stringify(p);
+    return cachedFetch(key, async () => {
+      if (HAS_TAURI) {
+        return invokeTauri("uwg_stack_scope", {
+          organ: p.organ || "ALL",
+          integration: p.integration || "ALL",
+          taxId: p.tax_id || null,
+          question: p.question || null,
+          bypassCache: Boolean(bypass)
+        });
+      }
+      const qs = new URLSearchParams({
+        organ: p.organ || "ALL",
+        integration: p.integration || "ALL"
+      });
+      if (p.tax_id) qs.set("tax_id", p.tax_id);
+      if (p.question) qs.set("q", p.question);
+      const r = await fetch("/v1/obsidia/v122/stack-scope?" + qs.toString());
+      return r.json();
+    }, bypass);
+  }
+
   /* ── Local UI-Only Preferences (Favorites & Recents) ── */
   async function loadPrefs() {
     if (HAS_TAURI) {
@@ -1385,95 +1409,480 @@
     }
   }
 
-  /* ── Space 2: Stack Obsidia (V1.13 .sim-flow 4-stage horizontal cards + Real V1.19/V1.20) ── */
-  async function renderStack(question, mySeq) {
-    const q = (question || "").trim();
+  /* ── Space 2: Autonomous Stack Obsidia Explorer (V1.22.2) ── */
+  const stackState = {
+    organ: "ALL",
+    integration: "ALL",
+    tax_id: "",
+    selected_id: null,
+    selected_kind: null, // "item" | "tax" | "organ"
+    focused_item_id: null,
+    question: "",
+    history: [],
+    histIdx: -1,
+    scopeData: null
+  };
+
+  function pushStackHistory(snap) {
+    const copy = {
+      organ: snap.organ,
+      integration: snap.integration,
+      tax_id: snap.tax_id,
+      selected_id: snap.selected_id,
+      selected_kind: snap.selected_kind,
+      focused_item_id: snap.focused_item_id,
+      question: snap.question
+    };
+    const cur = stackState.history[stackState.histIdx];
+    if (cur && JSON.stringify(cur) === JSON.stringify(copy)) return;
+    stackState.history = stackState.history.slice(0, stackState.histIdx + 1);
+    stackState.history.push(copy);
+    if (stackState.history.length > 40) stackState.history.shift();
+    stackState.histIdx = stackState.history.length - 1;
+    updateStackNavButtons();
+  }
+
+  function updateStackNavButtons() {
+    const bBack = document.getElementById("btnStackBack");
+    const bFwd = document.getElementById("btnStackFwd");
+    if (bBack) bBack.disabled = stackState.histIdx <= 0;
+    if (bFwd) bFwd.disabled = stackState.histIdx < 0 || stackState.histIdx >= stackState.history.length - 1;
+  }
+
+  async function navigateStack(patch, opts) {
+    const o = opts || {};
+    Object.assign(stackState, patch || {});
+    if (!o.skipHistory) pushStackHistory(stackState);
+    else updateStackNavButtons();
+    await renderStackWorkspace(Boolean(o.bypassCache));
+  }
+
+  function stackIntegrationTag(level, labelFr) {
+    if (level === "USED_IN_REASONING") return '<span class="tag t-mem">' + esc(labelFr || "Mobilisé dans le raisonnement") + '</span>';
+    if (level === "ADAPTER_AVAILABLE") return '<span class="tag t-est">' + esc(labelFr || "Disponible via adaptateur P1") + '</span>';
+    return '<span class="tag t-gap">' + esc(labelFr || "Non intégré (NON ACQUIS)") + '</span>';
+  }
+
+  function renderStackPathBar() {
+    const bar = document.getElementById("stackPathBar");
+    const segs = [{ label: "Stack Obsidia", action: () => navigateStack({ organ: "ALL", integration: "ALL", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null }) }];
+    if (stackState.organ && stackState.organ !== "ALL") {
+      segs.push({ label: "Organe : " + stackState.organ, action: () => navigateStack({ tax_id: "", focused_item_id: null, selected_id: stackState.organ, selected_kind: "organ" }) });
+    }
+    if (stackState.tax_id) {
+      const tNode = (stackState.scopeData && stackState.scopeData.stack_tree || []).find(t => t.tax_id === stackState.tax_id);
+      segs.push({ label: tNode ? tNode.name_fr : stackState.tax_id, action: () => navigateStack({ focused_item_id: null, selected_id: stackState.tax_id, selected_kind: "tax" }) });
+    }
+    if (stackState.focused_item_id) {
+      const it = (stackState.scopeData && stackState.scopeData.items || []).find(x => x.id === stackState.focused_item_id);
+      segs.push({ label: shortLabel(it ? it.title : stackState.focused_item_id, 34), action: null });
+    } else if (stackState.question) {
+      segs.push({ label: "Question active", action: null });
+    }
+    bar.innerHTML = segs.map((s, idx) =>
+      (idx > 0 ? '<span class="crumb-sep">›</span>' : '') +
+      '<span class="crumb ' + (idx === segs.length - 1 ? "current" : "") + '" data-st-seg="' + idx + '">' + esc(s.label) + '</span>'
+    ).join("");
+    bar.querySelectorAll("[data-st-seg]").forEach(el => {
+      const seg = segs[Number(el.getAttribute("data-st-seg"))];
+      if (seg && seg.action) el.addEventListener("click", seg.action);
+    });
+  }
+
+  function renderStackSidebar(data) {
+    const orgEl = document.getElementById("stackOrgansList");
+    orgEl.innerHTML = (data.organs || []).map(o => {
+      const act = stackState.organ === o.organ_id;
+      const dotCol = o.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171";
+      return '<div class="tree-row ' + (act ? "active" : "") + '" data-stack-organ="' + esc(o.organ_id) + '" title="' + esc(o.role_fr) + '">' +
+        '<span class="tree-color-dot" style="background:' + dotCol + '"></span>' +
+        '<span class="tree-label">' + esc(o.organ_id) + '</span>' +
+        '<span class="count-pill">' + (o.active ? "P1" : "0") + '</span></div>';
+    }).join("");
+
+    orgEl.querySelectorAll("[data-stack-organ]").forEach(el => {
+      el.addEventListener("click", () => {
+        const oid = el.getAttribute("data-stack-organ");
+        const nextOrg = stackState.organ === oid ? "ALL" : oid;
+        navigateStack({ organ: nextOrg, focused_item_id: null, selected_id: nextOrg === "ALL" ? null : oid, selected_kind: nextOrg === "ALL" ? null : "organ" });
+      });
+    });
+
+    const treeEl = document.getElementById("stackTreeNav");
+    const treeNodes = data.stack_tree || [];
+    const byParent = {};
+    const roots = [];
+    const idSet = new Set(treeNodes.map(t => t.tax_id));
+    for (const t of treeNodes) {
+      if (t.parent_id && idSet.has(t.parent_id)) {
+        if (!byParent[t.parent_id]) byParent[t.parent_id] = [];
+        byParent[t.parent_id].push(t);
+      } else {
+        roots.push(t);
+      }
+    }
+    function renderStNode(n) {
+      const kids = byParent[n.tax_id] || [];
+      const act = stackState.tax_id === n.tax_id;
+      const tot = (n.adapter_available_count || 0) + (n.used_in_reasoning_count || 0) + (n.not_integrated_count || 0);
+      let h = '<div class="tree-row ' + (act ? "active" : "") + '" data-stack-tax="' + esc(n.tax_id) + '">' +
+        '<span class="tree-caret">' + (kids.length ? "▾" : "·") + '</span>' +
+        '<span class="tree-label">' + esc(n.depth === 0 ? cleanTreeName(n.name_fr) : n.name_fr) + '</span>' +
+        '<span class="count-pill" title="Adaptateur P1 / Non intégré">' + (n.adapter_available_count || 0) + (n.not_integrated_count ? "/" + n.not_integrated_count : "") + '</span></div>';
+      if (kids.length) {
+        h += '<div class="tree-children">' + kids.map(renderStNode).join("") + '</div>';
+      }
+      return h;
+    }
+    treeEl.innerHTML = roots.map(renderStNode).join("") || '<div class="side-empty">Aucune branche pour ce filtre.</div>';
+    treeEl.querySelectorAll("[data-stack-tax]").forEach(el => {
+      el.addEventListener("click", () => {
+        const tid = el.getAttribute("data-stack-tax");
+        navigateStack({ tax_id: stackState.tax_id === tid ? "" : tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
+      });
+    });
+  }
+
+  function renderStackGraph(data) {
+    const svg = document.getElementById("stack-graph-svg");
+    const items = data.items || [];
+    const rels = data.relations || [];
+    const W = 920, H = 380, cx = W / 2, cy = H / 2;
+
+    const focusItem = stackState.focused_item_id ? items.find(x => x.id === stackState.focused_item_id) : null;
+    const centerLabel = focusItem
+      ? shortLabel(focusItem.title, 26)
+      : (stackState.organ !== "ALL" ? stackState.organ : (stackState.tax_id ? stackState.tax_id : "Stack Obsidia"));
+    const centerColor = focusItem
+      ? (focusItem.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171")
+      : "#38bdf8";
+
+    document.getElementById("stackGraphTitle").textContent = focusItem
+      ? "Graphe Stack — Relations autour de « " + shortLabel(focusItem.title, 44) + " »"
+      : "Graphe autonome Stack Obsidia — " + items.length + " élément(s) dans le filtre actuel";
+
+    const displayItems = focusItem
+      ? items.filter(it => it.id !== focusItem.id && (rels.some(r => (r.source === focusItem.id && r.target === it.id) || (r.target === focusItem.id && r.source === it.id)) || it.tax_id === focusItem.tax_id)).slice(0, 14)
+      : items.slice(0, 14);
+
+    const pos = { "__center__": { x: cx, y: cy } };
+    displayItems.forEach((it, idx) => {
+      const a = (idx / Math.max(1, displayItems.length)) * Math.PI * 2 - Math.PI / 2;
+      const rx = idx % 2 === 0 ? 295 : 210;
+      const ry = idx % 2 === 0 ? 132 : 95;
+      pos[it.id] = { x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry };
+    });
+
+    const parts = [
+      '<defs>' +
+      '<marker id="st-arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" /></marker>' +
+      '<marker id="st-arr-no" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171" /></marker>' +
+      '<filter id="st-glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
+      '</defs>'
+    ];
+
+    // Spokes from center
+    displayItems.forEach(it => {
+      const p = pos[it.id];
+      const isOk = it.integration_level === "ADAPTER_AVAILABLE";
+      parts.push('<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="' + (isOk ? "rgba(52,211,153,0.45)" : "rgba(248,113,113,0.45)") + '" stroke-width="1.6"' + (isOk ? '' : ' stroke-dasharray="5 4"') + ' marker-end="url(#' + (isOk ? "st-arr-ok" : "st-arr-no") + ')" />');
+    });
+
+    // Inter-item relations inside Stack scope
+    rels.forEach(r => {
+      const a = pos[r.source], b = pos[r.target];
+      if (!a || !b) return;
+      parts.push('<line x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2" />');
+    });
+
+    // Center hub
+    parts.push(
+      '<g>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="42" fill="none" stroke="' + centerColor + '" stroke-opacity="0.45" stroke-width="2" filter="url(#st-glow)" />' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="34" fill="#132245" stroke="' + centerColor + '" stroke-width="2.5" />' +
+      '<text x="' + cx + '" y="' + (cy + 4) + '" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">' + esc(shortLabel(centerLabel, 18)) + '</text>' +
+      '</g>'
+    );
+
+    // Item nodes
+    displayItems.forEach(it => {
+      const p = pos[it.id];
+      const isSel = stackState.selected_id === it.id;
+      const col = it.integration_level === "USED_IN_REASONING" ? "#a78bfa" : (it.integration_level === "ADAPTER_AVAILABLE" ? "#34d399" : "#f87171");
+      const lbl = shortLabel(it.title, 22);
+      const bw = Math.max(76, lbl.length * 6.0 + 14);
+      parts.push(
+        '<g class="st-node" data-st-graph-id="' + esc(it.id) + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" style="cursor:pointer;">' +
+        (isSel ? '<circle r="23" fill="none" stroke="#fff" stroke-width="2.2" filter="url(#st-glow)" />' : '') +
+        '<circle r="16" fill="' + col + '" stroke="#070b16" stroke-width="2.2"' + (it.integration_level === "NOT_INTEGRATED" ? ' stroke-dasharray="4 3"' : '') + ' />' +
+        '<text text-anchor="middle" y="3.5" fill="#050b16" font-size="8.5" font-weight="800">' + (it.integration_level === "ADAPTER_AVAILABLE" ? "P1" : "∅") + '</text>' +
+        '<rect x="' + (-bw / 2).toFixed(1) + '" y="20" width="' + bw.toFixed(1) + '" height="17" rx="5" fill="rgba(7,11,22,0.92)" stroke="' + col + '" stroke-opacity="0.7" />' +
+        '<text text-anchor="middle" y="31.5" fill="#fff" font-size="9.5" font-weight="700">' + esc(lbl) + '</text>' +
+        '</g>'
+      );
+    });
+
+    svg.innerHTML = parts.join("");
+    svg.querySelectorAll(".st-node").forEach(el => {
+      const iid = el.getAttribute("data-st-graph-id");
+      el.addEventListener("click", () => {
+        stackState.selected_id = iid;
+        stackState.selected_kind = "item";
+        pushStackHistory(stackState);
+        renderStackGraph(data);
+        renderStackInspector(data);
+      });
+      el.addEventListener("dblclick", () => {
+        navigateStack({ focused_item_id: iid, selected_id: iid, selected_kind: "item" });
+      });
+    });
+  }
+
+  async function renderStackInspector(data) {
+    const box = document.getElementById("stackInspector");
+    const items = data.items || [];
+    const rels = data.relations || [];
+
+    // 1. Selected an organ
+    if (stackState.selected_kind === "organ" && stackState.selected_id) {
+      const org = (data.organs || []).find(o => o.organ_id === stackState.selected_id);
+      if (org) {
+        box.innerHTML =
+          '<div class="inspector-card">' +
+          '<div class="pill-row">' + stackIntegrationTag(org.integration_level, org.integration_label_fr) + '</div>' +
+          '<h3>⚙ ' + esc(org.label_fr) + '</h3>' +
+          '<p class="muted">' + esc(org.role_fr) + '</p>' +
+          '<div class="muted" style="font-size:0.78rem;">Éléments visibles dans ce filtre : <b>' + items.length + '</b></div>' +
+          (org.organ_id === "BRODY_MEGA11" ? '<div class="link-row stack-not-acquired-card" style="margin-top:8px;"><b>Statut honnête Brody</b><div class="muted">USED_IN_REASONING = 0. Contrat V1.20 prêt, aucune simulation cognitive exécutée.</div></div>' : '') +
+          '</div>';
+        return;
+      }
+    }
+
+    // 2. Selected a Stack Tree34 branch
+    if (stackState.selected_kind === "tax" && stackState.selected_id) {
+      const tNode = (data.stack_tree || []).find(t => t.tax_id === stackState.selected_id);
+      if (tNode) {
+        box.innerHTML =
+          '<div class="inspector-card">' +
+          '<div class="pill-row"><span class="dom-pill" style="background:#38bdf8;">Branche Tree34 · Stack</span><span class="meta-pill">' + esc(tNode.tax_id) + '</span></div>' +
+          '<h3>📁 ' + esc(tNode.name_fr) + '</h3>' +
+          '<p class="muted">' + esc(tNode.definition_fr || "Branche mobilisée dans le périmètre Stack Obsidia.") + '</p>' +
+          '<div><span class="tag t-est">Adaptateur P1 : ' + (tNode.adapter_available_count || 0) + '</span>' +
+          '<span class="tag t-mem">Raisonnement : ' + (tNode.used_in_reasoning_count || 0) + '</span>' +
+          '<span class="tag t-gap">Non intégré : ' + (tNode.not_integrated_count || 0) + '</span></div>' +
+          '<button class="btn-global-jump" id="btnStackSeeGlobalTax">🌐 Voir dans l\'univers global</button>' +
+          '</div>';
+        document.getElementById("btnStackSeeGlobalTax").addEventListener("click", () => {
+          expandAncestors(tNode.tax_id);
+          go({ space: "universe", tax_id: tNode.tax_id, opened_obj_id: null, selected_id: tNode.tax_id, selected_kind: "taxonomy", search_q: "", page: 1 });
+        });
+        return;
+      }
+    }
+
+    // 3. Selected a Stack knowledge item / gap / excluded object
+    const selItem = items.find(x => x.id === stackState.selected_id) || items[0];
+    if (!selItem) {
+      box.innerHTML =
+        '<div class="inspector-card"><h3>Aucun élément dans ce filtre</h3>' +
+        '<p class="muted">' + (stackState.integration === "USED_IN_REASONING"
+          ? "Aucune connaissance n'est encore marquée USED_IN_REASONING (Brody MEGA11 non raccordé = 0). Les connaissances qualifiées disponibles via les adaptateurs P1 sont visibles sous le filtre « Disponible via adaptateur P1 »."
+          : "Élargissez le filtre Organe ou Niveau d'intégration.") + '</p></div>';
+      return;
+    }
+
+    const isNotInteg = selItem.integration_level === "NOT_INTEGRATED";
+    const localRels = rels.filter(r => r.source === selItem.id || r.target === selItem.id);
+
+    // Enrich with full read-only detail from canonical DB without leaving Stack Obsidia
+    let fullDet = null;
+    if (selItem.can_view_in_global_universe) {
+      try {
+        const d = await apiObject(selItem.id, false);
+        if (d && d.status === "OK") fullDet = d;
+      } catch (_) {}
+    }
+
+    const mrep = fullDet && (fullDet.mathematical_representation || fullDet.math_representation);
+    const formulaTxt = selItem.formula || (mrep && mrep.formula) || "";
+    const conds = (selItem.conditions && selItem.conditions.length ? selItem.conditions : (mrep && mrep.conditions_and_limits) || []);
+
+    box.innerHTML =
+      '<div class="inspector-card ' + (isNotInteg ? "stack-not-acquired-card" : "") + '">' +
+      '<div class="pill-row">' + stackIntegrationTag(selItem.integration_level, selItem.integration_label_fr) +
+        '<span class="meta-pill">' + esc(selItem.nature_fr) + '</span></div>' +
+      '<h3>' + esc(selItem.title) + '</h3>' +
+      '<p class="muted" style="margin:4px 0 8px;">' + esc((fullDet && fullDet.definition_or_summary) || selItem.summary || "Fiche du périmètre Stack Obsidia.") + '</p>' +
+      '<div class="link-row" style="cursor:default;margin-bottom:8px;"><b>Statut réel dans la Stack Obsidia</b><div class="muted">' + esc(selItem.status_note_fr) + '</div></div>' +
+      '<div class="action-row">' +
+        '<button class="btn-green" id="btnStackFocusItem">Centrer le graphe ici ◎</button>' +
+      '</div>' +
+      (selItem.can_view_in_global_universe
+        ? '<button class="btn-global-jump" id="btnStackSeeGlobalObj">🌐 Voir dans l\'univers global</button>'
+        : '<div class="muted" style="font-size:0.74rem;margin-top:8px;">Lacune absente de l\'univers canonique (non acquise).</div>') +
+      '</div>' +
+
+      (formulaTxt ? '<div class="inspector-card"><h4>Représentation mathématique</h4><div class="math-panel">' + esc(formulaTxt) + '</div></div>' : '') +
+
+      (conds.length ? '<div class="inspector-card"><h4>Conditions de validité</h4><ul style="margin:0;padding-left:18px;font-size:0.78rem;color:#d6e3ff;">' +
+        conds.map(c => '<li>' + esc(c) + '</li>').join("") + '</ul></div>' : '') +
+
+      '<div class="inspector-card"><h4>Organes Obsidia concernés</h4><div class="pill-wrap">' +
+        (selItem.organs || []).map(o => '<span class="mini-pill" data-st-insp-organ="' + esc(o) + '">⚙ ' + esc(o) + '</span>').join("") +
+      '</div><div class="muted" style="font-size:0.74rem;margin-top:6px;">Branche Tree34 : <button class="starter-chip" data-st-insp-tax="' + esc(selItem.tax_id) + '">📁 ' + esc(selItem.tax_name_fr) + '</button></div></div>' +
+
+      '<div class="inspector-card"><h4>Relations dans Stack Obsidia (' + localRels.length + ')</h4><div class="link-list">' +
+        (localRels.length ? localRels.map(r => {
+          const otherId = r.source === selItem.id ? r.target : r.source;
+          const other = items.find(x => x.id === otherId);
+          return '<div class="link-row" data-st-insp-item="' + esc(otherId) + '"><div class="link-why">' + esc(r.predicate) + '</div><div class="link-target"><span>' + (r.source === selItem.id ? "→ " : "← ") + esc(other ? other.title : otherId) + '</span></div></div>';
+        }).join("") : '<span class="muted">Aucune autre relation dans le filtre Stack actuel.</span>') +
+      '</div></div>';
+
+    document.getElementById("btnStackFocusItem").addEventListener("click", () => {
+      navigateStack({ focused_item_id: selItem.id, selected_id: selItem.id, selected_kind: "item" });
+    });
+    const globalBtn = document.getElementById("btnStackSeeGlobalObj");
+    if (globalBtn) {
+      globalBtn.addEventListener("click", () => {
+        if (selItem.tax_id) expandAncestors(selItem.tax_id);
+        go({ space: "universe", tax_id: selItem.tax_id || null, opened_obj_id: selItem.id, selected_id: selItem.id, selected_kind: "object", search_q: "" });
+      });
+    }
+    box.querySelectorAll("[data-st-insp-organ]").forEach(el => {
+      el.addEventListener("click", () => navigateStack({ organ: el.getAttribute("data-st-insp-organ"), selected_id: el.getAttribute("data-st-insp-organ"), selected_kind: "organ", focused_item_id: null }));
+    });
+    box.querySelectorAll("[data-st-insp-tax]").forEach(el => {
+      el.addEventListener("click", () => navigateStack({ tax_id: el.getAttribute("data-st-insp-tax"), selected_id: el.getAttribute("data-st-insp-tax"), selected_kind: "tax", focused_item_id: null }));
+    });
+    box.querySelectorAll("[data-st-insp-item]").forEach(el => {
+      el.addEventListener("click", () => navigateStack({ focused_item_id: el.getAttribute("data-st-insp-item"), selected_id: el.getAttribute("data-st-insp-item"), selected_kind: "item" }));
+    });
+  }
+
+  async function renderStackWorkspace(bypassCache) {
     const out = document.getElementById("stackResults");
-    if (!q) return;
-    out.innerHTML = '<div class="inspector-card"><h3>Interrogation réelle UWG V1.19 × Obsidia V1.20 en cours…</h3><p class="muted">Lecture seule stricte · aucune simulation Brody.</p></div>';
-    const bundle = await apiStackBundle(q);
-    if (mySeq !== loadSeq) return;
+    document.getElementById("stackOrganFilter").value = stackState.organ;
+    document.getElementById("stackIntegFilter").value = stackState.integration;
 
-    const v19 = bundle.v119 || {};
-    const ctx = bundle.context_packet || {};
-    const infl = bundle.influence || {};
-    const intent = (v19.pipeline && v19.pipeline["1_intention"]) || {};
-    const taxScope = (v19.pipeline && v19.pipeline["3_taxonomy_scope"]) || {};
-    const sep = infl.three_stage_separation || {};
-    const ab = infl.consumer_influence_verification || {};
-    const diff = ab.causal_ablation_diff || {};
-    const locks = (infl.lock_diagnosis && infl.lock_diagnosis.locks) || [];
-    const mathReps = (ctx.obsidia_contracts && ctx.obsidia_contracts.mathematical_representations) || [];
+    const data = await apiStackScope({
+      organ: stackState.organ,
+      integration: stackState.integration,
+      tax_id: stackState.tax_id,
+      question: stackState.question
+    }, bypassCache);
+    stackState.scopeData = data;
 
-    out.innerHTML =
-      '<div class="honest-bar"><b>Distinction P1 vs Brody :</b> ' +
-      'Adaptateurs P1 existants (<code>CAP-ORCH-01</code>, <code>CAP-CTX-01</code>/B6, <code>CAP-COMP-01</code>) : ' +
-      '<span class="tag ' + (ab.real_consumer_utilization_proven ? "t-est" : "t-cand") + '">' + (ab.real_consumer_utilization_proven ? "Influence causale PROUVÉE en direct" : "P1 non monté") + '</span> · ' +
-      'Moteur conversationnel Brody (<code>MEGA11</code>) : <span class="tag t-mem">Non raccordé (USED_IN_REASONING = 0 · aucune simulation)</span></div>' +
+    const c = data.counts || {};
+    document.getElementById("stackCountsBar").innerHTML =
+      '<span class="tag t-est">Adaptateur P1 : ' + (c.adapter_available || 0) + '</span>' +
+      '<span class="tag t-mem">Raisonnement Brody : ' + (c.used_in_reasoning || 0) + '</span>' +
+      '<span class="tag t-gap">Non intégrés : ' + (c.not_integrated || 0) + '</span>';
 
-      // V1.13 Signature 4-Stage Horizontal Flow Bar
-      '<div class="sim-flow">' +
-        '<div class="sim-stage done"><div class="sim-num">Étape 1 · Intention</div><div class="sim-head">' + esc(intent.intention || "GENERAL_INQUIRY") + '</div><div class="sim-body">' + esc(intent.description_fr || "Intention détectée sur la question.") + '</div></div>' +
-        '<div class="sim-stage done"><div class="sim-num">Étape 2 · Tree34</div><div class="sim-head">' + (taxScope.matched_disciplines || []).length + ' discipline(s) ciblée(s)</div><div class="sim-body">' + ((taxScope.matched_disciplines || []).slice(0, 3).map(d => d.name_fr).join(" · ") || "Périmètre général") + '</div></div>' +
-        '<div class="sim-stage done"><div class="sim-num">Étape 3 · Sélection V1.19</div><div class="sim-head">' + (sep["2_SELECTION_qualified_for_premise_count"] || 0) + ' qualifiées / ' + (sep["1_CONSULTATION_retrieved_count"] || 0) + ' consultées</div><div class="sim-body">' + (sep["2_SELECTION_rejected_as_irrelevant_count"] || 0) + ' rejetées comme hors sujet (faux positifs filtrés).</div></div>' +
-        '<div class="sim-stage done"><div class="sim-num">Étape 4 · Adaptateurs P1</div><div class="sim-head">' + (ab.real_consumer_utilization_proven ? "Influence causale prouvée" : "Diagnostic verrou") + '</div><div class="sim-body">Verrou primaire : <code>' + esc(infl.lock_diagnosis ? infl.lock_diagnosis.primary_lock_owner : "NONE") + '</code> · Δ blocs B6 : +' + (diff.context_blocks_delta != null ? diff.context_blocks_delta : 0) + '</div></div>' +
-      '</div>' +
+    renderStackPathBar();
+    renderStackSidebar(data);
+    renderStackGraph(data);
+    await renderStackInspector(data);
 
-      '<div class="chain-grid">' +
-      '<div class="chain-step"><div class="chain-kicker">Arbres &amp; Sous-domaines mobilisés</div>' +
-      '<div class="preset-row" style="margin-top:0;">' + ((taxScope.matched_disciplines || []).map(d =>
-        '<button class="starter-chip" data-st-tax="' + esc(d.tax_id) + '">📁 ' + esc(d.name_fr) + '</button>'
-      ).join("") || '<span class="muted">Aucune discipline spécifique.</span>') + '</div>' +
-      '<div class="chain-kicker" style="margin-top:6px;">Prémisses qualifiées</div>' +
-      ((v19.qualified_for_premise || []).map(u =>
-        '<div class="link-row" data-st-obj="' + esc(u.id) + '"><div class="link-target"><span>' + esc(u.reconstructed_title) + '</span><span class="tag ' + (u.semantic_nature === "LAW_OR_EQUATION" ? "t-law" : "t-know") + '">' + esc(u.semantic_nature) + '</span></div>' +
-        (u.formula ? '<div class="math-panel" style="margin-top:4px;padding:4px 7px;font-size:0.74rem;">' + esc(u.formula) + '</div>' : '') + '</div>'
-      ).join("") || '<p class="muted">Aucune prémisse qualifiée (abstention honnête).</p>') +
-      '<details class="fold-box"><summary>Afficher les objets rejetés (' + (v19.rejected_as_irrelevant || []).length + ')</summary><div class="fold-content">' +
-      ((v19.rejected_as_irrelevant || []).map(r =>
-        '<div class="link-row" data-st-obj="' + esc(r.id) + '"><b>' + esc(r.reconstructed_title) + '</b> <span class="tag t-gap">' + esc(r.rejection_code) + '</span><div class="muted">' + esc(r.rejection_reason_fr) + '</div></div>'
-      ).join("") || '<span class="muted">Aucun rejet listé.</span>') + '</div></details></div>' +
+    // Build center results: live chain (if active question) + filtered Stack items cards (ALL clicks stay INSIDE Stack Obsidia!)
+    let html = "";
+    const chain = data.active_chain;
+    if (chain) {
+      const v19 = chain.v119 || {};
+      const ctx = chain.context_packet || {};
+      const infl = chain.influence || {};
+      const intent = (v19.pipeline && v19.pipeline["1_intention"]) || {};
+      const taxScope = (v19.pipeline && v19.pipeline["3_taxonomy_scope"]) || {};
+      const sep = infl.three_stage_separation || {};
+      const ab = infl.consumer_influence_verification || {};
+      const diff = ab.causal_ablation_diff || {};
+      const locks = (infl.lock_diagnosis && infl.lock_diagnosis.locks) || [];
+      const mathReps = (ctx.obsidia_contracts && ctx.obsidia_contracts.mathematical_representations) || [];
 
-      '<div class="chain-step"><div class="chain-kicker">Relations, Formules &amp; Lacunes</div>' +
-      ((v19.pertinent_relations_and_chains || []).map(p => {
-        if (p.steps) {
-          return '<div class="link-row">' + p.steps.map(s => '<button class="starter-chip" data-st-obj="' + esc(s.id) + '">' + esc(shortLabel(s.title, 34)) + '</button>').join(" → ") + '</div>';
-        }
-        return '<div class="link-row"><button class="starter-chip" data-st-obj="' + esc(p.source_id) + '">' + esc(p.source_title) + '</button> → <button class="starter-chip" data-st-obj="' + esc(p.target_id) + '">' + esc(p.target_title) + '</button></div>';
-      }).join("") || '<span class="muted">Pas de chaîne multi-étapes directe.</span>') +
-      (mathReps.length ? mathReps.map(m => '<div class="math-panel">' + esc(m.title + " → " + m.formula) + '</div>').join("") : '') +
-      '<details class="fold-box" open><summary>Lacunes &amp; Diagnostic de verrou (' + esc(infl.lock_diagnosis ? infl.lock_diagnosis.primary_lock_owner : "") + ')</summary><div class="fold-content">' +
-      ((v19.missing_gaps || []).map(g => '<div class="link-row" style="border-color:var(--red);"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">' + esc(g.gap_status) + '</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '<span class="tag t-est">Aucune lacune canonique bloquante</span>') +
-      locks.map(l => '<div class="muted" style="margin-top:4px;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div></details></div>' +
+      html +=
+        '<div class="honest-bar"><b>Distinction réelle :</b> ' +
+        'Adaptateurs P1 (<code>CAP-ORCH-01</code>, <code>CAP-CTX-01</code>/B6, <code>CAP-COMP-01</code>) : ' +
+        '<span class="tag ' + (ab.real_consumer_utilization_proven ? "t-est" : "t-cand") + '">' + (ab.real_consumer_utilization_proven ? "Influence causale PROUVÉE en direct" : "P1 non monté") + '</span> · ' +
+        'Raisonnement Brody (<code>MEGA11</code>) : <span class="tag t-mem">Non raccordé (USED_IN_REASONING = 0)</span></div>' +
 
-      '<div class="chain-step"><div class="chain-kicker">Preuve causale P1 (ablation)</div>' +
-      '<div class="metric-trio">' +
-        '<div class="metric-cell"><span>Consultés</span><b>' + (sep["1_CONSULTATION_retrieved_count"] || 0) + '</b></div>' +
-        '<div class="metric-cell"><span>Transmis P1</span><b style="color:var(--green)">' + (sep["3_REAL_UTILIZATION_verified_by_p1_count"] || 0) + '</b></div>' +
-        '<div class="metric-cell"><span>Brody</span><b style="color:var(--purple)">0</b></div>' +
-      '</div>' +
-      '<div class="link-row"><b>Preuve causale par ablation (CAP-CTX-01 / CAP-COMP-01)</b>' +
-        '<div class="muted">Δ blocs B6 : +' + (diff.context_blocks_delta != null ? diff.context_blocks_delta : 0) +
-        ' · Δ résultats : +' + (diff.results_count_delta != null ? diff.results_count_delta : 0) +
-        ' · Résumé modifié : ' + (diff.summary_changed ? "OUI" : "NON") + '</div>' +
-        (ab.cap_comp_01 && ab.cap_comp_01.with_uwg_summary ? '<div style="margin-top:4px;font-size:0.77rem;color:#d6e4ff;">« ' + esc(ab.cap_comp_01.with_uwg_summary) + ' »</div>' : '') +
-      '</div>' +
-      '<div class="muted" style="font-size:0.75rem;">Cliquez sur n\'importe quelle discipline ou prémisse pour revenir sur sa carte dans Univers de la connaissance.</div></div>' +
-      '</div>';
+        '<div class="sim-flow">' +
+          '<div class="sim-stage done"><div class="sim-num">Étape 1 · Intention</div><div class="sim-head">' + esc(intent.intention || "GENERAL_INQUIRY") + '</div><div class="sim-body">' + esc(intent.description_fr || "") + '</div></div>' +
+          '<div class="sim-stage done"><div class="sim-num">Étape 2 · Tree34 Stack</div><div class="sim-head">' + (taxScope.matched_disciplines || []).length + ' discipline(s)</div><div class="sim-body">' + ((taxScope.matched_disciplines || []).slice(0, 3).map(d => d.name_fr).join(" · ") || "Périmètre général") + '</div></div>' +
+          '<div class="sim-stage done"><div class="sim-num">Étape 3 · Sélection V1.19</div><div class="sim-head">' + (sep["2_SELECTION_qualified_for_premise_count"] || 0) + ' adaptateur P1 / ' + (sep["1_CONSULTATION_retrieved_count"] || 0) + ' consultées</div><div class="sim-body">' + (sep["2_SELECTION_rejected_as_irrelevant_count"] || 0) + ' exclues (non acquises).</div></div>' +
+          '<div class="sim-stage done"><div class="sim-num">Étape 4 · Ablation P1</div><div class="sim-head">Δ B6 : +' + (diff.packet_state_delta != null ? diff.packet_state_delta : 0) + ' états</div><div class="sim-body">Unités influentes P1 : <b>' + (sep["3_REAL_UTILIZATION_obsidia_influenced_units_count"] || 0) + '</b> · Verrou : <code>' + esc(infl.lock_diagnosis ? infl.lock_diagnosis.primary_lock_owner : "NONE") + '</code></div></div>' +
+        '</div>' +
 
-    out.querySelectorAll("[data-st-tax]").forEach(el => {
+        '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step"><div class="chain-kicker">Branches Tree34 mobilisées (cliquer filtre ici)</div>' +
+        '<div class="preset-row" style="margin-top:0;">' + ((taxScope.matched_disciplines || []).map(d =>
+          '<button class="starter-chip" data-st-local-tax="' + esc(d.tax_id) + '">📁 ' + esc(d.name_fr) + '</button>'
+        ).join("") || '<span class="muted">Aucune discipline spécifique.</span>') + '</div>' +
+        '<div class="chain-kicker" style="margin-top:6px;">Prémisses disponibles via adaptateur P1</div>' +
+        ((v19.qualified_for_premise || []).map(u =>
+          '<div class="link-row" data-st-local-item="' + esc(u.id) + '"><div class="link-target"><span>' + esc(u.reconstructed_title) + '</span><span class="tag t-est">Adaptateur P1</span></div>' +
+          (u.formula ? '<div class="math-panel" style="margin-top:4px;padding:4px 7px;font-size:0.74rem;">' + esc(u.formula) + '</div>' : '') + '</div>'
+        ).join("") || '<p class="muted">Aucune prémisse qualifiée (abstention honnête).</p>') + '</div>' +
+
+        '<div class="chain-step"><div class="chain-kicker">Relations, Lacunes &amp; Éléments non intégrés</div>' +
+        ((v19.pertinent_relations_and_chains || []).map(p => {
+          if (p.steps) {
+            return '<div class="link-row">' + p.steps.map(s => '<button class="starter-chip" data-st-local-item="' + esc(s.id) + '">' + esc(shortLabel(s.title, 30)) + '</button>').join(" → ") + '</div>';
+          }
+          return '<div class="link-row"><button class="starter-chip" data-st-local-item="' + esc(p.source_id) + '">' + esc(p.source_title) + '</button> → <button class="starter-chip" data-st-local-item="' + esc(p.target_id) + '">' + esc(p.target_title) + '</button></div>';
+        }).join("") || '<span class="muted">Pas de chaîne directe.</span>') +
+        (mathReps.length ? mathReps.map(m => '<div class="math-panel">' + esc(m.title + " → " + m.formula) + '</div>').join("") : '') +
+        ((v19.missing_gaps || []).map(g => '<div class="link-row stack-not-acquired-card" data-st-local-item="gap::' + esc(g.concept_id) + '"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">NON INTÉGRÉ · LACUNE</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '') +
+        locks.map(l => '<div class="muted" style="font-size:0.77rem;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div>' +
+        '</div>';
+    }
+
+    // Autonomous filtered Stack Cards Grid
+    const fItems = data.items || [];
+    html += '<div class="sub-cards-section"><div class="sub-cards-head"><span>Connaissances dans le périmètre Stack Obsidia (' + fItems.length + ')</span><span class="muted">Clic = ouvrir ici · Double-clic = centrer le graphe Stack</span></div>' +
+      '<div class="cards-grid">' +
+      (fItems.length ? fItems.map(it => {
+        const isNo = it.integration_level === "NOT_INTEGRATED";
+        const isSel = stackState.selected_id === it.id;
+        return '<div class="gcard ' + (isSel ? "selected " : "") + (isNo ? "stack-not-acquired-card" : "") + '" data-st-local-item="' + esc(it.id) + '">' +
+          '<div class="gcard-head"><span class="gcard-title">' + esc(it.title) + '</span>' +
+          '<span class="gcard-count" style="background:' + (isNo ? "#f87171" : "#34d399") + ';">' + (isNo ? "Non acquis" : "P1") + '</span></div>' +
+          '<div class="gcard-desc">' + esc(it.summary || it.status_note_fr) + '</div>' +
+          '<div class="gcard-foot">' + stackIntegrationTag(it.integration_level, it.integration_label_fr) + '<span class="meta-pill">' + esc(it.tax_id) + '</span></div>' +
+          '</div>';
+      }).join("") : '<div class="muted" style="padding:14px;">Aucun élément pour ce filtre (ex. USED_IN_REASONING = 0 tant que Brody MEGA11 n\'est pas raccordé).</div>') +
+      '</div></div>';
+
+    out.innerHTML = html;
+
+    // EVERY click inside Stack Obsidia stays inside Stack Obsidia!
+    out.querySelectorAll("[data-st-local-tax]").forEach(el => {
       el.addEventListener("click", () => {
-        const tid = el.getAttribute("data-st-tax");
-        expandAncestors(tid);
-        go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
+        const tid = el.getAttribute("data-st-local-tax");
+        navigateStack({ tax_id: tid, focused_item_id: null, selected_id: tid, selected_kind: "tax" });
       });
     });
-    out.querySelectorAll("[data-st-obj]").forEach(el => {
+    out.querySelectorAll("[data-st-local-item]").forEach(el => {
+      const iid = el.getAttribute("data-st-local-item");
       el.addEventListener("click", () => {
-        const oid = el.getAttribute("data-st-obj");
-        go({ space: "universe", opened_obj_id: oid, selected_id: oid, selected_kind: "object", search_q: "" });
+        stackState.selected_id = iid;
+        stackState.selected_kind = "item";
+        pushStackHistory(stackState);
+        renderStackGraph(data);
+        renderStackInspector(data);
+        out.querySelectorAll(".gcard.selected").forEach(x => x.classList.remove("selected"));
+        if (el.classList.contains("gcard")) el.classList.add("selected");
+      });
+      el.addEventListener("dblclick", () => {
+        navigateStack({ focused_item_id: iid, selected_id: iid, selected_kind: "item" });
       });
     });
+  }
+
+  async function renderStack(question, mySeq) {
+    if (question && question.trim()) stackState.question = question.trim();
+    if (stackState.histIdx === -1) pushStackHistory(stackState);
+    await renderStackWorkspace(false);
   }
 
   async function renderApp(bypassCache) {
@@ -1626,9 +2035,42 @@
     document.getElementById("btnPagePrev").addEventListener("click", () => go({ page: Math.max(1, state.page - 1) }));
     document.getElementById("btnPageNext").addEventListener("click", () => go({ page: state.page + 1 }));
 
+    // Autonomous Stack Obsidia controls & own history
+    document.getElementById("btnStackHome").addEventListener("click", () => {
+      navigateStack({ organ: "ALL", integration: "ALL", tax_id: "", focused_item_id: null, selected_id: null, selected_kind: null, question: "" });
+    });
+    document.getElementById("btnStackBack").addEventListener("click", () => {
+      if (stackState.histIdx > 0) {
+        stackState.histIdx -= 1;
+        navigateStack(stackState.history[stackState.histIdx], { skipHistory: true });
+      }
+    });
+    document.getElementById("btnStackFwd").addEventListener("click", () => {
+      if (stackState.histIdx < stackState.history.length - 1) {
+        stackState.histIdx += 1;
+        navigateStack(stackState.history[stackState.histIdx], { skipHistory: true });
+      }
+    });
+    document.getElementById("btnStackParent").addEventListener("click", () => {
+      if (stackState.focused_item_id) {
+        navigateStack({ focused_item_id: null, selected_id: stackState.tax_id || null, selected_kind: stackState.tax_id ? "tax" : null });
+      } else if (stackState.tax_id) {
+        navigateStack({ tax_id: "", selected_id: null, selected_kind: null });
+      } else if (stackState.organ !== "ALL") {
+        navigateStack({ organ: "ALL", selected_id: null, selected_kind: null });
+      }
+    });
+    document.getElementById("stackOrganFilter").addEventListener("change", e => {
+      const v = e.target.value;
+      navigateStack({ organ: v, focused_item_id: null, selected_id: v === "ALL" ? null : v, selected_kind: v === "ALL" ? null : "organ" });
+    });
+    document.getElementById("stackIntegFilter").addEventListener("change", e => {
+      navigateStack({ integration: e.target.value, focused_item_id: null });
+    });
+
     document.getElementById("btnStackRun").addEventListener("click", () => {
       const q = document.getElementById("stackInput").value.trim();
-      if (q) go({ space: "stack", stack_q: q });
+      if (q) navigateStack({ question: q, focused_item_id: null });
     });
     document.getElementById("stackInput").addEventListener("keydown", e => {
       if (e.key === "Enter") document.getElementById("btnStackRun").click();
@@ -1637,7 +2079,7 @@
       btn.addEventListener("click", () => {
         const q = btn.getAttribute("data-q");
         document.getElementById("stackInput").value = q;
-        go({ space: "stack", stack_q: q });
+        navigateStack({ question: q, focused_item_id: null });
       });
     });
 

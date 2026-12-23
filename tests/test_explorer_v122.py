@@ -10,6 +10,7 @@ import pytest
 
 from scripts.validate_ui_v121_browser import find_chrome_binary
 from scripts.validate_v122_1_native_and_visual import RUST_RELEASE_EXE, run_v122_1_validation
+from scripts.validate_v122_2_stack_autonomy import run_v122_2_validation
 from worldgraph.canonical_storage import CANONICAL_DB_PATH
 from worldgraph.http_api import create_server
 from worldgraph.runtime import RuntimeEngine
@@ -87,5 +88,20 @@ def test_v122_interactive_validation_screenshots_and_benchmark():
     assert res["v121_preserved_at_root"] is True
     assert res["v122_rollback_preserved"] is True
     assert res["zero_onerror_handlers"] is True
+    if RUST_RELEASE_EXE.is_file():
+        assert res["native_rust_tauri_window_proof"]["styled_dark_ui_confirmed"] is True
+
+
+@pytest.mark.skipif(
+    find_chrome_binary() is None or not (DEFAULT_V118_DB_PATH.exists() and DEFAULT_V119_DB_PATH.exists()),
+    reason="Chrome or real V1.18/V1.19 derived layers unavailable",
+)
+def test_v122_2_autonomous_obsidia_stack_navigation_and_scope():
+    res = run_v122_2_validation()
+    assert res["journeys_passed"] == 4
+    assert len(res["screenshots"]) == 4
+    assert res["stack_scope_counts"]["used_in_reasoning"] == 0
+    assert res["stack_scope_counts"]["adapter_available"] >= 1
+    assert res["stack_scope_counts"]["not_integrated"] >= 1
     if RUST_RELEASE_EXE.is_file():
         assert res["native_rust_tauri_window_proof"]["styled_dark_ui_confirmed"] is True

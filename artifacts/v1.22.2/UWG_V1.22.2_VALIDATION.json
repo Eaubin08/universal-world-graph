@@ -1,0 +1,89 @@
+{
+  "version": "1.22.2",
+  "timestamp": "2026-12-23T01:28:46.589678+00:00",
+  "canonical_db_bytes_unchanged": 3494367232,
+  "stack_scope_counts": {
+    "total_in_stack_scope": 43,
+    "adapter_available": 29,
+    "used_in_reasoning": 0,
+    "not_integrated": 14,
+    "filtered_count": 43
+  },
+  "native_rust_tauri_window_proof": {
+    "exe_path": "C:\\Users\\User\\Desktop\\universal-world-graph\\apps\\uwg-explorer-rust\\src-tauri\\target\\release\\uwg-knowledge-explorer.exe",
+    "exe_size_mb": 11.6,
+    "window_title": "Universal World Graph — Knowledge Explorer V1.22.2 (Tree34 · Stack Obsidia Autonome)",
+    "window_size": [
+      1456,
+      959
+    ],
+    "print_window_ok": true,
+    "screenshot_file": "artifacts/v1.22.2/screenshots/01_native_rust_v122_2.png",
+    "screenshot_bytes": 206175,
+    "dark_theme_pixel_ratio": 0.8888,
+    "bright_white_pixel_ratio": 0.0406,
+    "accent_color_pixel_ratio": 0.0225,
+    "styled_dark_ui_confirmed": true,
+    "capture_elapsed_ms": 6908.6
+  },
+  "screenshots": [
+    {
+      "file": "artifacts/v1.22.2/screenshots/01_native_rust_v122_2.png",
+      "bytes": 206175,
+      "view": "Véritable fenêtre native Rust/Tauri V1.22.2"
+    },
+    {
+      "file": "artifacts/v1.22.2/screenshots/02_stack_autonomous_overview.png",
+      "bytes": 305065,
+      "view": "Stack Obsidia autonome — Arborescence filtrée, organes, graphe SVG & inspecteur"
+    },
+    {
+      "file": "artifacts/v1.22.2/screenshots/03_stack_item_graph_and_inspector.png",
+      "bytes": 286358,
+      "view": "Stack Obsidia — Fiche & graphe centré dans Stack (bouton explicite Voir dans l'univers global)"
+    },
+    {
+      "file": "artifacts/v1.22.2/screenshots/04_stack_non_integrated_honest_filter.png",
+      "bytes": 290559,
+      "view": "Stack Obsidia — Filtre Non intégrés (marqués NON ACQUIS, distincts de l'adaptateur P1)"
+    }
+  ],
+  "journeys_passed": 4,
+  "journeys": [
+    {
+      "journey": "J1_STACK_OWN_SIDEBAR_ORGANS_TREE_AND_GRAPH",
+      "status": "PASS",
+      "observed": {
+        "organs": 5,
+        "tree_branches": 12,
+        "graph_nodes": 14,
+        "counts_bar": "Adaptateur P1 : 30Raisonnement Brody : 0Non intégrés : 14"
+      }
+    },
+    {
+      "journey": "J2_STACK_CLICKS_STAY_IN_STACK_AND_OWN_HISTORY_WORKS",
+      "status": "PASS",
+      "observed": {
+        "stayed_in_stack": true,
+        "stack_path_with_focus": "Stack Obsidia›Arbre de l’Identité›v095-derived-oscillator-rlc-isomo…",
+        "own_back_forward_ok": true
+      }
+    },
+    {
+      "journey": "J3_FILTER_NOT_INTEGRATED_AND_HONEST_ZERO_REASONING",
+      "status": "PASS",
+      "observed": {
+        "not_integrated_marked_non_acquired": true,
+        "used_in_reasoning_honest_zero": true
+      }
+    },
+    {
+      "journey": "J4_EXPLICIT_SEE_IN_GLOBAL_UNIVERSE_BUTTON",
+      "status": "PASS",
+      "observed": {
+        "explicit_global_jump_worked": true,
+        "universe_title": "Changement de référentiel"
+      }
+    }
+  ]
+}
