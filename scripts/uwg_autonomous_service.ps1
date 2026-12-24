@@ -20,13 +20,17 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search")]
+    [ValidateSet("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search", "pilot-cycle", "progress")]
     [string]$Action,
 
     [Parameter(Position = 1)]
     [string]$Target = "",
 
     [string]$StateDir = "",
+
+    [string]$BudgetConfig = "",
+
+    [int]$MaxItems = 0,
 
     [double]$MinFreeDiskGb = 10.0,
 
@@ -44,8 +48,9 @@ $RepoRoot = Split-Path -Parent $PSScriptRoot
 $PyVenv = Join-Path $RepoRoot ".venv\Scripts\python.exe"
 $PythonExe = if (Test-Path $PyVenv) { $PyVenv } else { "python" }
 
-# Isolation stricte : aucune connectivite IA externe ne doit etre utilisee par le service autonome
+# Isolation stricte : aucune connectivite IA externe ni reseau externe dans le service autonome
 $env:UWG_EXTERNAL_AI_DISABLED = "1"
+$env:UWG_BLOCK_EXTERNAL_NETWORK = "1"
 $env:OMP_NUM_THREADS = "$MaxCpuThreads"
 $env:OPENBLAS_NUM_THREADS = "$MaxCpuThreads"
 $env:MKL_NUM_THREADS = "$MaxCpuThreads"
@@ -74,6 +79,10 @@ if ($Action -eq "start" -or $Action -eq "run") {
 }
 if ($Action -eq "journal" -or $Action -eq "search") {
     $ArgsList += @("--limit", "$Limit")
+}
+if ($Action -eq "pilot-cycle") {
+    if ($BudgetConfig) { $ArgsList += @("--budget-config", $BudgetConfig) }
+    if ($MaxItems -gt 0) { $ArgsList += @("--max-items", "$MaxItems") }
 }
 
 Push-Location $RepoRoot

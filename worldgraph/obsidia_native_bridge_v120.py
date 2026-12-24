@@ -1846,7 +1846,7 @@ def build_obsidia_stack_scope_v122_2(
     from .cumulative_acquisition_loop_v132 import get_v132_autonomous_summary
     from .continuous_cognitive_loop_v133 import get_v133_cognitive_summary
     from .massive_autonomous_crawler_v134 import get_v134_autonomous_growth_summary
-    from .autonomous_daemon_v135 import get_service_status_v135
+    from .autonomous_daemon_v135 import get_service_status_v135, get_v136_progress_report
 
     anchor_v124 = build_arbres34_native_anchor_v124(conn)
     tree_meta_by_tid = {t["tax_id"]: t for t in anchor_v124.get("trees", [])}
@@ -1861,6 +1861,7 @@ def build_obsidia_stack_scope_v122_2(
     cognitive_spreading_v133 = get_v133_cognitive_summary()
     autonomous_growth_v134 = get_v134_autonomous_growth_summary()
     autonomous_service_v135 = get_service_status_v135()
+    patrimony_pilot_v136 = get_v136_progress_report()
     selected_tree_num = int(tf.split(".")[0][1:]) if (tf.startswith("T") and tf.split(".")[0][1:].isdigit()) else None
     spread_rels = query_typed_relations_v125(tree_id=selected_tree_num, cross_tree_only=(selected_tree_num is None), limit=16)
     spread_paths = query_controlled_paths_v125(tree_id=selected_tree_num, limit=6)
@@ -1878,7 +1879,8 @@ def build_obsidia_stack_scope_v122_2(
     attested_v133_turns = [t for t in (cognitive_spreading_v133.get("blind_qualification_cases") or []) if t.get("used_in_reasoning_attested") is True]
     attested_v134_turns = [t for t in (autonomous_growth_v134.get("blind_qualification_cases") or []) if t.get("used_in_reasoning_attested") is True]
     attested_v135_turns = [t for t in (autonomous_service_v135.get("blind_cases") or []) if t.get("used_in_reasoning_attested") is True]
-    attested_brody_turns = attested_v135_turns + attested_v134_turns + attested_v133_turns + attested_v132_turns + attested_v131_turns + attested_v130_turns + attested_v129_turns + attested_v128_turns + attested_v127_turns
+    attested_v136_turns = [t for t in (patrimony_pilot_v136.get("blind_cases") or []) if t.get("used_in_reasoning_attested") is True]
+    attested_brody_turns = attested_v136_turns + attested_v135_turns + attested_v134_turns + attested_v133_turns + attested_v132_turns + attested_v131_turns + attested_v130_turns + attested_v129_turns + attested_v128_turns + attested_v127_turns
     attested_brody_count = len(attested_brody_turns)
     organs_out = [dict(o) for o in base["organs"]]
     if attested_brody_count > 0:
@@ -1977,7 +1979,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.35",
+        "version": "1.36",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {
@@ -2019,6 +2021,7 @@ def build_obsidia_stack_scope_v122_2(
         "cognitive_spreading_v133": cognitive_spreading_v133,
         "autonomous_growth_v134": autonomous_growth_v134,
         "autonomous_service_v135": autonomous_service_v135,
+        "patrimony_pilot_v136": patrimony_pilot_v136,
         "spreading_v125": {
             "available": spread_sum.get("status") == "OK",
             "before_after": spread_sum.get("before_after_enrichment", {}),

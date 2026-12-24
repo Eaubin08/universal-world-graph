@@ -69,7 +69,7 @@ fn probe_stack_scope_compatible(port: u16) -> bool {
     let _ = stream.set_read_timeout(Some(Duration::from_secs(12)));
     let _ = stream.set_write_timeout(Some(Duration::from_secs(3)));
     let req = format!(
-        "GET /v1/obsidia/v135/status HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
+        "GET /v1/obsidia/v136/progress HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nConnection: close\r\n\r\n"
     );
     if stream.write_all(req.as_bytes()).is_err() {
         return false;
@@ -294,6 +294,16 @@ async fn uwg_arbres34_anchor(
 }
 
 #[tauri::command]
+async fn uwg_service_live_monitor(state: State<'_, AppState>) -> Result<Value, String> {
+    state.api.get_json("/v1/obsidia/v136/live-monitor", true).await
+}
+
+#[tauri::command]
+async fn uwg_service_control(state: State<'_, AppState>, action: String) -> Result<Value, String> {
+    state.api.post_service_control(&action).await
+}
+
+#[tauri::command]
 async fn uwg_clear_cache(state: State<'_, AppState>) -> Result<bool, String> {
     state.api.clear_cache().await;
     Ok(true)
@@ -317,7 +327,7 @@ fn prefs_record_recent(state: State<'_, AppState>, item: ExplorerBookmark) -> Lo
 #[tauri::command]
 async fn app_telemetry(state: State<'_, AppState>) -> Result<RuntimeTelemetry, String> {
     Ok(RuntimeTelemetry {
-        app_version: "1.26.0",
+        app_version: "1.36.0",
         uptime_ms: state.started_at.elapsed().as_millis(),
         cache: state.api.metrics().await,
         governance: "FREEZE=HOLD | WRITE_RELEASE=HOLD | READ_ONLY_CONSUMER | KX108_UNCHANGED",
@@ -356,6 +366,8 @@ pub fn run() {
             uwg_stack_bundle,
             uwg_stack_scope,
             uwg_arbres34_anchor,
+            uwg_service_live_monitor,
+            uwg_service_control,
             uwg_clear_cache,
             prefs_get,
             prefs_toggle_favorite,

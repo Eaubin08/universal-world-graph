@@ -249,6 +249,183 @@
     }, bypass);
   }
 
+  /* ── V1.36 Real-Time Autonomous Service Live Monitor & Governed Control (Inside Stack Obsidia Only!) ── */
+  let liveMonitorTimer = null;
+  let liveAutoRefreshEnabled = true;
+
+  async function apiServiceLiveMonitor() {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_service_live_monitor", {});
+    }
+    const r = await fetch("/v1/obsidia/v136/live-monitor", { cache: "no-store" });
+    return r.json();
+  }
+
+  async function apiServiceControl(action) {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_service_control", { action: action });
+    }
+    const r = await fetch("/v1/obsidia/v136/service-control", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: action })
+    });
+    return r.json();
+  }
+
+  function stopLiveMonitorPolling() {
+    if (liveMonitorTimer) {
+      clearInterval(liveMonitorTimer);
+      liveMonitorTimer = null;
+    }
+  }
+
+  function renderLiveMonitorPanelHtml(m) {
+    if (!m || m.status !== "OK") {
+      return '<div class="inspector-card"><div class="muted">Suivi temps réel indisponible.</div></div>';
+    }
+    const res = m.resources || {};
+    const prog = m.patrimony_progress || {};
+    const sep = m.data_origin_separation || {};
+    const contras = m.contradictions || {};
+    const evs = m.recent_events || [];
+    const stFr = m.display_state_fr || "ARRÊTÉ";
+    const stDot = stFr === "ACTIF" ? "● " : (stFr === "EN ATTENTE" ? "◐ " : (stFr === "EN PAUSE" ? "❚❚ " : "■ "));
+    const pctVis = Math.min(100, Math.max(0.4, Number(prog.progress_pct || 0)));
+    const diskBarColor = res.disk_guard_ok ? "#34d399" : "#f87171";
+
+    return '' +
+      '<div class="inspector-card" style="border:1px solid rgba(56,189,248,0.55);margin-bottom:14px;">' +
+        '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">' +
+          '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+            '<h3 style="margin:0;font-size:0.98rem;">Suivi Temps Réel — Service Autonome Obsidia</h3>' +
+            '<span class="tag ' + esc(m.display_badge_cls || "t-gap") + '" id="v136LiveStateBadge">' + stDot + esc(stFr) + '</span>' +
+            (m.worker_pid ? '<span class="meta-pill">PID ' + esc(m.worker_pid) + '</span>' : '') +
+            '<span class="meta-pill">Réseau externe : ' + fmtNum(prog.external_network_attempts || 0) + ' appel</span>' +
+          '</div>' +
+          '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
+            '<button class="tool-btn" data-v136-ctl="start" title="Démarrer le service local autonome">▶ Démarrer</button>' +
+            '<button class="tool-btn" data-v136-ctl="pause" title="Mettre en pause">❚❚ Pause</button>' +
+            '<button class="tool-btn" data-v136-ctl="resume" title="Reprendre">↻ Reprendre</button>' +
+            '<button class="tool-btn" data-v136-ctl="stop" title="Arrêter proprement">■ Arrêter</button>' +
+            '<button class="btn-green" data-v136-ctl="pilot_cycle" title="Lancer 1 cycle borné (70 entrées, production illimitée OFF)">⚡ +1 Cycle (' + (prog.budget_items_per_cycle || 70) + ')</button>' +
+            '<button class="tool-btn" id="btnV136ToggleAuto">' + (liveAutoRefreshEnabled ? "⏱ Auto 3s : ON" : "⏱ Auto 3s : OFF") + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="muted" style="font-size:0.77rem;margin-bottom:8px;">' +
+          '<b>Tâche courante :</b> <span id="v136CurrentTask">' + esc(m.current_task || "—") + '</span> · ' +
+          '<b>Gouvernance :</b> Couche dérivée uniquement · <code>FREEZE=HOLD</code> · <code>WRITE_RELEASE=HOLD</code> · <code>KX108=UNCHANGED</code> · Service unique (aucune fenêtre séparée)' +
+        '</div>' +
+        '<div id="v136CtlFeedback" class="muted" style="font-size:0.74rem;margin-bottom:6px;color:#7dd3fc;"></div>' +
+
+        // Row 1: Patrimony progress + CPU/RAM/Disk meters
+        '<div class="chain-grid" style="margin-bottom:10px;">' +
+          '<div class="chain-step">' +
+            '<div class="chain-kicker">Progression du Patrimoine (File 202 341 entrées V1.34)</div>' +
+            '<div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:4px;">' +
+              '<span><b>' + fmtNum(prog.examined_cumulative || 0) + '</b> / ' + fmtNum(prog.target_documentary_entries || 202341) + ' examinées (' + esc(prog.progress_pct || 0) + '%)</span>' +
+              '<span>Cycles bornés : <b>' + fmtNum(prog.cycles_completed || 0) + '</b></span>' +
+            '</div>' +
+            '<div style="height:7px;border-radius:999px;background:rgba(148,163,184,0.2);overflow:hidden;margin-bottom:6px;">' +
+              '<div style="height:100%;width:' + pctVis + '%;background:linear-gradient(90deg,#38bdf8,#34d399);"></div>' +
+            '</div>' +
+            '<div class="muted" style="font-size:0.75rem;">Références en attente (non faits) : <b>' + fmtNum(prog.pending_references_unresolved || 0) + '</b> · Résolues par preuve locale : ' + fmtNum(prog.pending_references_resolved || 0) + ' · Quarantaine invalides : ' + fmtNum(prog.quarantined_invalid || 0) + ' · Lexique : ' + fmtNum(prog.lexicon_terms || 0) + ' termes · Branches : ' + fmtNum(prog.derived_branches || 0) + '</div>' +
+          '</div>' +
+          '<div class="chain-step">' +
+            '<div class="chain-kicker">Ressources Temps Réel (CPU / RAM / Disque)</div>' +
+            '<div class="muted" style="font-size:0.76rem;line-height:1.55;">' +
+              '<b>CPU :</b> ' + (res.process_cpu_seconds != null ? esc(res.process_cpu_seconds) + " s (" + esc(res.telemetry_target || "") + ")" : "—") + ' · Plafond : <b>' + esc(res.max_cpu_threads || 2) + '</b> / ' + esc(res.cpu_count || "?") + ' cœurs<br/>' +
+              '<b>RAM :</b> Processus <b>' + (res.process_rss_mb != null ? esc(res.process_rss_mb) + " MB" : "—") + '</b> · Système : <b>' + (res.system_ram_used_pct != null ? esc(res.system_ram_used_pct) + "%" : "—") + '</b> (' + (res.system_ram_available_mb != null ? fmtNum(Math.round(res.system_ram_available_mb)) + " MB libres" : "—") + ')<br/>' +
+              '<b>Disque C:</b> <span style="color:' + diskBarColor + ';font-weight:700;">' + esc(res.disk_free_gb != null ? res.disk_free_gb + " GB libres" : "—") + '</span> / ' + esc(res.disk_total_gb || "?") + ' GB (seuil pause : ' + esc(res.min_free_disk_gb || 10) + ' GB · ' + (res.disk_guard_ok ? "OK" : "PAUSE DISQUE BAS") + ')' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+
+        // Row 2: STRICT Separation Real Acquisitions vs Demo/Proof Fixtures!
+        '<div class="chain-grid" style="margin-bottom:10px;">' +
+          '<div class="chain-step" style="border-color:rgba(52,211,153,0.6);">' +
+            '<div class="chain-kicker">Connaissances Acquises — ACQUISITIONS RÉELLES (' + fmtNum(sep.real_acquisitions_count || 0) + ')</div>' +
+            ((sep.real_recent_items || []).slice(0, 5).map(it =>
+              '<div class="link-row" style="cursor:default;"><div class="link-target"><span>' + esc(shortLabel(it.title, 48)) + '</span><span class="tag t-est">ACQUISITION RÉELLE</span></div>' +
+              '<div class="muted" style="font-size:0.73rem;">Domaine : ' + esc(it.domain) + ' · Strate : ' + esc(it.epistemic_stratum) + ' · Arbres : ' + esc((it.trees || []).join(", ") || "non rattaché") + '</div></div>'
+            ).join("") || '<div class="muted" style="font-size:0.76rem;">Aucune acquisition réelle du patrimoine encore ingérée.</div>') +
+          '</div>' +
+          '<div class="chain-step" style="border-color:rgba(251,191,36,0.55);">' +
+            '<div class="chain-kicker">DONNÉES DE DÉMONSTRATION / PREUVES (' + fmtNum(sep.demo_fixtures_count || 0) + ') &amp; Contradictions (' + fmtNum(contras.total || 0) + ')</div>' +
+            ((sep.demo_recent_items || []).slice(0, 3).map(it =>
+              '<div class="link-row" style="cursor:default;"><div class="link-target"><span>' + esc(shortLabel(it.title, 46)) + '</span><span class="tag t-cand">DÉMO / PREUVE</span></div>' +
+              '<div class="muted" style="font-size:0.73rem;">' + esc(it.domain) + ' · ' + esc(it.status) + ' · ' + esc(it.promotion_gate) + '</div></div>'
+            ).join("") || '<div class="muted" style="font-size:0.75rem;">Aucune donnée de démonstration.</div>') +
+            ((contras.recent || []).slice(0, 3).map(ct =>
+              '<div class="link-row" style="cursor:default;border-left:2px solid #f472b6;padding-left:6px;"><div class="link-target"><span>⚖ ' + esc(ct.shared_context) + '</span><span class="tag t-mem">' + esc(ct.resolution_status) + '</span></div>' +
+              '<div class="muted" style="font-size:0.72rem;">' + esc(shortLabel(ct.justification, 110)) + '</div></div>'
+            ).join("")) +
+          '</div>' +
+        '</div>' +
+
+        // Row 3: Live Events Stream (v135_journal)
+        '<details class="fold-box" open><summary>Derniers événements du service autonome (' + evs.length + ')</summary><div class="fold-content">' +
+          (evs.slice(0, 6).map(ev =>
+            '<div style="font-size:0.74rem;padding:2px 0;border-bottom:1px solid rgba(148,163,184,0.12);">' +
+              '<code style="color:#93c5fd;">' + esc(String(ev.at || "").slice(11, 19)) + '</code> ' +
+              '<b>' + esc(ev.event) + '</b> · <span class="muted">' + esc(JSON.stringify(ev.detail || {}).slice(0, 140)) + '</span>' +
+            '</div>'
+          ).join("") || '<span class="muted">Aucun événement enregistré.</span>') +
+        '</div></details>' +
+      '</div>';
+  }
+
+  async function refreshLiveMonitorHost(feedbackMsg) {
+    const host = document.getElementById("v136LiveMonitorHost");
+    if (!host || state.space !== "stack") {
+      stopLiveMonitorPolling();
+      return;
+    }
+    try {
+      const m = await apiServiceLiveMonitor();
+      host.innerHTML = renderLiveMonitorPanelHtml(m);
+      if (feedbackMsg) {
+        const fb = document.getElementById("v136CtlFeedback");
+        if (fb) fb.textContent = feedbackMsg;
+      }
+      host.querySelectorAll("[data-v136-ctl]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const act = btn.getAttribute("data-v136-ctl");
+          btn.disabled = true;
+          try {
+            const r = await apiServiceControl(act);
+            await refreshLiveMonitorHost("Commande « " + act + " » exécutée : " + (r.status || "OK") + " (base canonique intacte, KX108 inchangé)");
+          } catch (err) {
+            await refreshLiveMonitorHost("Erreur commande « " + act + " » : " + String(err && err.message ? err.message : err));
+          }
+        });
+      });
+      const autoBtn = document.getElementById("btnV136ToggleAuto");
+      if (autoBtn) {
+        autoBtn.addEventListener("click", () => {
+          liveAutoRefreshEnabled = !liveAutoRefreshEnabled;
+          if (!liveAutoRefreshEnabled) stopLiveMonitorPolling();
+          else ensureLiveMonitorPolling();
+          refreshLiveMonitorHost();
+        });
+      }
+    } catch (err) {
+      host.innerHTML = '<div class="inspector-card"><div class="muted">Suivi temps réel en attente : ' + esc(String(err && err.message ? err.message : err)) + '</div></div>';
+    }
+  }
+
+  function ensureLiveMonitorPolling() {
+    stopLiveMonitorPolling();
+    if (!liveAutoRefreshEnabled || state.space !== "stack") return;
+    liveMonitorTimer = setInterval(() => {
+      if (state.space !== "stack" || !document.getElementById("v136LiveMonitorHost")) {
+        stopLiveMonitorPolling();
+        return;
+      }
+      refreshLiveMonitorHost();
+    }, 3000);
+  }
+
   /* ── Local UI-Only Preferences (Favorites & Recents) ── */
   async function loadPrefs() {
     if (HAS_TAURI) {
@@ -2177,8 +2354,8 @@
     renderStackGraph(data);
     await renderStackInspector(data);
 
-    // Build center results: live chain (if active question) + filtered Stack items cards (ALL clicks stay INSIDE Stack Obsidia!)
-    let html = "";
+    // Build center results: live real-time autonomous service monitor + live chain + pilot cards + filtered Stack items!
+    let html = '<div id="v136LiveMonitorHost"><div class="inspector-card"><div class="muted">Chargement du suivi temps réel du service autonome Obsidia…</div></div></div>';
     const chain = data.active_chain;
     if (chain) {
       const v19 = chain.v119 || {};
@@ -2229,6 +2406,46 @@
         ((v19.missing_gaps || []).map(g => '<div class="link-row stack-not-acquired-card" data-st-local-item="gap::' + esc(g.concept_id) + '"><b>' + esc(g.concept_id) + '</b> <span class="tag t-gap">NON INTÉGRÉ · LACUNE</span><div class="muted">' + esc(g.gap_label_fr) + '</div></div>').join("") || '') +
         locks.map(l => '<div class="muted" style="font-size:0.77rem;">• <b>' + esc(l.lock_owner) + '</b> : ' + esc(l.detail_fr) + '</div>').join("") + '</div>' +
         '</div>';
+    }
+
+    // V1.36 Bounded Patrimony Backlog Feeding, 7-Slot Proposition Identity, Anti-Majority HOLD & Native SENS/GMS Lock Diagnostics
+    const p36 = data.patrimony_pilot_v136 || {};
+    if (p36.status === "OK") {
+      const psum36 = p36.pilot_proof_summary || {};
+      const ivf36 = p36.initial_vs_final_state || {};
+      const init36 = ivf36.initial || {};
+      const fin36 = ivf36.final || {};
+      const pref36 = p36.pending_references_by_status || {};
+      const tw36 = p36.three_way_brody_eval || {};
+      const cyc36 = p36.pilot_cycles || [];
+      const cases36 = p36.blind_cases || [];
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(56,189,248,0.78);">' +
+          '<div class="chain-kicker">Pilote Patrimoine Autonome V1.36 · File 202 341 entrées &amp; Qualification Robuste (' + (p36.pilot_cycles_count || 0) + ' cycles bornés)</div>' +
+          '<div class="link-row" style="cursor:default;"><b>Avancement Backlog &amp; Budget Pilote</b> <span class="tag t-est">Production illimitée : OFF</span> <span class="tag t-est">Réseau externe : ' + fmtNum(p36.external_network_attempts_total || 0) + ' appel</span>' +
+            '<div class="muted">Examinées : <b>' + fmtNum(p36.backlog_examined_cumulative || 0) + '</b> / ' + fmtNum(p36.backlog_target_v134_documentary_entries || 202341) + ' · Réf. en attente : <b>' + fmtNum(pref36.PENDING_REFERENCE_UNRESOLVED || 0) + '</b> (résolues par preuve locale : ' + fmtNum(pref36.RESOLVED_BY_NEW_LOCAL_EVIDENCE || 0) + ') · Quarantaine invalides : ' + fmtNum(p36.quarantined_invalid_count || 0) + '</div></div>' +
+          '<div class="link-row" style="cursor:default;"><b>État Initial → État Final &amp; Garde-Fous Épistémiques</b>' +
+            '<div class="muted">Unités : <b>' + fmtNum(init36.units_total || 0) + ' → ' + fmtNum(fin36.units_total || 0) + '</b> · Branches dérivées : <b>' + fmtNum(init36.derived_branches || 0) + ' → ' + fmtNum(fin36.derived_branches || 0) + '</b> · Anti-majorité : ' + (psum36.anti_majority_truth_proven ? "PROUVÉ (HOLD)" : "actif") + ' · Copies rejetées : ' + (psum36.copy_and_scope_mismatch_rejected ? "PROUVÉ" : "actif") + ' · Réévaluation transitive A→B→C : ' + (psum36.transitive_reevaluation_proven ? "PROUVÉE" : "active") + '</div></div>' +
+          (cyc36.length ? cyc36.map(cy =>
+            '<div class="link-row" style="cursor:default;"><b>Cycle ' + cy.cycle_seq + ' (' + esc(cy.cycle_label) + ')</b>' +
+              '<div class="muted">Examinées : ' + cy.examined_in_cycle + ' · Propositions segmentées : ' + cy.propositions_extracted + ' · Nouvelles unités : ' + cy.units_ingested_new + ' · Réf. en attente : ' + cy.pending_references_added + ' · SENS FR : ' + cy.native_sens_units_parsed + ' · GMS 21D : ' + cy.native_gms_vectors_computed + ' · Réseau ext. : ' + cy.external_network_attempts + '</div></div>'
+          ).join("") : '') +
+        '</div>' +
+        '<div class="chain-step" style="border-color:rgba(244,114,182,0.68);">' +
+          '<div class="chain-kicker">Séparation 3 Voies Brody V1.36 (Restitution · Abstention · Inférence) &amp; Verrous SENS/GMS</div>' +
+          '<div class="link-row" style="cursor:default;"><b>Mesure 3 Voies Brody MEGA11</b>' +
+            '<div class="muted">Restitution : <b>' + fmtNum(tw36.restitution_count || 0) + '</b> · Abstention honnête : <b>' + fmtNum(tw36.abstention_count || 0) + '</b> · Inférence véritable : <b>' + fmtNum(tw36.genuine_inference_count || 0) + '</b> · Cas réussis : <b>' + fmtNum(tw36.passed_count || 0) + '/' + fmtNum(tw36.total_count || cases36.length) + '</b></div></div>' +
+          (cases36.length ? cases36.map(c => {
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            return '<div class="link-row" style="cursor:default;"><b>' + esc(c.case_id) + '</b> ' +
+              '<span class="tag ' + (c.passed ? "t-est" : "t-gap") + '">' + esc(c.category || "CHECK") + '</span> ' +
+              '<span class="tag t-mem">Brody: ' + esc(offSt) + ' → ' + esc(onSt) + '</span>' +
+              '<div class="muted">' + esc(c.question) + '</div></div>';
+          }).join("") : '') +
+          '<div class="link-row" style="cursor:default;"><b>Contrats Natifs Brody/SENS/GMS (Verrous Qualifiés)</b>' +
+            '<div class="muted">' + esc(JSON.stringify(p36.native_sens_gms_frame_stats || {})) + ' · Aucune simulation de compréhension · KX108=UNCHANGED · FREEZE=HOLD.</div></div>' +
+        '</div></div>';
     }
 
     // V1.35 Standalone Local Autonomous Service (AGY-Independent, Safe Epistemic Learning & Disk-Space Guard)
@@ -2671,6 +2888,8 @@
     }
 
     out.innerHTML = html;
+    refreshLiveMonitorHost();
+    ensureLiveMonitorPolling();
 
     // EVERY click inside Stack Obsidia stays inside Stack Obsidia!
     out.querySelectorAll("[data-st-local-tax]").forEach(el => {

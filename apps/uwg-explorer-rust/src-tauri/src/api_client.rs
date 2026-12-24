@@ -130,6 +130,27 @@ impl UwgApiClient {
         Ok(val)
     }
 
+    pub async fn post_service_control(&self, action: &str) -> Result<Value, String> {
+        let allowed = ["start", "pause", "resume", "stop", "pilot_cycle"];
+        if !allowed.contains(&action) {
+            return Err(format!("Disallowed governed service action: {action}"));
+        }
+        let url = format!("{}/v1/obsidia/v136/service-control", self.base_url);
+        let resp = self
+            .http
+            .post(&url)
+            .json(&serde_json::json!({ "action": action }))
+            .send()
+            .await
+            .map_err(|e| format!("UWG service-control unreachable at {url}: {e}"))?;
+        if !resp.status().is_success() {
+            return Err(format!("UWG service-control HTTP {}", resp.status()));
+        }
+        resp.json::<Value>()
+            .await
+            .map_err(|e| format!("Invalid JSON from service-control: {e}"))
+    }
+
     pub async fn clear_cache(&self) {
         let mut st = self.cache.lock().await;
         st.map.clear();

@@ -510,8 +510,8 @@ def enrich_obsidia_contracts_with_v129_generic(
                 neg_det = bool(ares.get("negation_detected") or ana.get("negation_detected"))
                 q_low_c = _fold(question)
                 v135_contested_hold = any(
-                    h.get("status") == "ACTIVE_CONTESTED_HOLD"
-                    or h.get("promotion_gate") == "HOLD_UNDECIDABLE_CONTRADICTION"
+                    h.get("status") in ("ACTIVE_CONTESTED_HOLD", "REEVALUATED_PREMISE_CONTESTED_HOLD", "REEVALUATED_PREMISE_SUPERSEDED_HOLD")
+                    or h.get("promotion_gate") in ("HOLD_UNDECIDABLE_CONTRADICTION", "HOLD_CONTESTED_NO_MAJORITY_TRUTH")
                     for h in sem_hits
                 )
                 has_claim_contra = v135_contested_hold or (

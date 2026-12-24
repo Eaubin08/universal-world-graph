@@ -32,6 +32,7 @@ import ctypes
 import hashlib
 import json
 import os
+import re
 import shutil
 import signal
 import sqlite3
@@ -43,18 +44,55 @@ from pathlib import Path
 from typing import Any
 
 from .autonomous_sense_graph_v134 import DEFAULT_V134_DB_PATH
+from .canonical_storage import CANONICAL_DB_PATH
 from .compute_backend import ComputeMode, get_compute_backend
 from .contracts import utc_now
+from .proposition_qualification_v136 import (
+    ExternalNetworkGuardV136,
+    resolve_canonical_backlog_node_v136,
+    segment_into_contextualized_propositions_v136,
+)
 from .safe_epistemic_learning_v135 import (
     contextualized_sense_search_v135,
     ingest_and_qualify_unit_v135,
     init_v135_knowledge_schema,
+    process_reevaluate_dependent_v136,
+    record_pending_reference_v136,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_V135_STATE_DIR = ROOT / "data" / "derived" / "v135_service"
 DEFAULT_V135_ARTIFACTS_DIR = ROOT / "artifacts" / "v1.35"
 DEFAULT_V135_PROOF_PATH = DEFAULT_V135_ARTIFACTS_DIR / "UWG_V1.35_AUTONOMOUS_SERVICE_PROOF.json"
+DEFAULT_V136_ARTIFACTS_DIR = ROOT / "artifacts" / "v1.36"
+DEFAULT_V136_PROOF_PATH = DEFAULT_V136_ARTIFACTS_DIR / "UWG_V1.36_PATRIMONY_PILOT_PROOF.json"
+
+DEFAULT_V136_BUDGET_CONFIG: dict[str, Any] = {
+    "version": "1.36",
+    "pilot_mode": True,
+    "unlimited_production_enabled": False,
+    "backlog_target_v134_documentary_entries": 202341,
+    "authorized_local_sources": [
+        "data/canonical/worldgraph.sqlite3 (read-only)",
+        "data/derived/v135_service/inbox (local drop)",
+    ],
+    "allowed_canonical_kinds": [
+        "concept",
+        "knowledge",
+        "assertion",
+        "semantic_proposition",
+        "evidence",
+        "doctrine_source_reference",
+        "memory_payload_reference_v027",
+    ],
+    "max_backlog_items_per_cycle": 70,
+    "max_cycles_per_pilot": 3,
+    "max_propositions_per_node": 3,
+    "min_free_disk_gb": 10.0,
+    "max_cpu_threads": 2,
+    "block_external_network": True,
+    "use_native_sens_gms": True,
+}
 
 _EXTERNAL_AI_ENV_KEYS = (
     "OPENAI_API_KEY",
@@ -209,36 +247,107 @@ def _get_control(conn: sqlite3.Connection, key: str, default: str = "") -> str:
     return str(r[0]) if r else default
 
 
+def _budget_config_path_for(state_dir: Path) -> Path:
+    return state_dir / "v136_acquisition_budget.json"
+
+
+def load_or_init_budget_config_v136(
+    state_dir: Path,
+    override_path: str | Path | None = None,
+) -> dict[str, Any]:
+    """Load or create the bounded V1.36 acquisition scope & budget config (Section 6)."""
+    cfg = dict(DEFAULT_V136_BUDGET_CONFIG)
+    cfg_path = Path(override_path).resolve() if override_path else _budget_config_path_for(state_dir)
+    if cfg_path.is_file():
+        try:
+            loaded = json.loads(cfg_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                cfg.update(loaded)
+        except Exception:
+            pass
+    else:
+        state_dir.mkdir(parents=True, exist_ok=True)
+        cfg_path.write_text(json.dumps(cfg, indent=2, ensure_ascii=False), encoding="utf-8")
+    return cfg
+
+
+def _quarantine_invalid_input(conn: sqlite3.Connection, source_ref: str, reason: str, raw_excerpt: str) -> str:
+    qid = "quar136_" + _sha256_str(f"{source_ref}|{reason}|{raw_excerpt[:120]}")[:14]
+    now_ts = utc_now()
+    conn.execute(
+        """
+        INSERT OR IGNORE INTO v136_quarantine(quarantine_id, source_ref, reason, raw_excerpt, created_at)
+        VALUES (?, ?, ?, ?, ?)
+        """,
+        (qid, source_ref[:160], reason[:160], raw_excerpt[:320], now_ts),
+    )
+    _log_journal(conn, "INPUT_QUARANTINED_INVALID", {"quarantine_id": qid, "source_ref": source_ref[:120], "reason": reason[:140]}, severity="WARN")
+    return qid
+
+
 def _parse_local_input_file(file_path: Path) -> list[dict[str, Any]]:
-    """Parse local `.json`, `.jsonl`, `.md`, or `.txt` input files into normalized ingestion items."""
+    """Parse local `.json`, `.jsonl`, `.md`, or `.txt` input files into contextualized proposition items (V1.36 Section 1).
+
+    TXT/MD documents and multi-sentence passages are segmented into contextualized propositions instead of
+    ingesting a whole document as a single giant assertion!
+    """
     raw_bytes = file_path.read_bytes()
     text = raw_bytes.decode("utf-8", errors="ignore").strip()
     if not text:
-        return []
+        raise ValueError("EMPTY_INPUT_FILE")
     suf = file_path.suffix.lower()
     items: list[dict[str, Any]] = []
 
     if suf == ".json":
         obj = json.loads(text)
         records = obj if isinstance(obj, list) else [obj]
+        if not records or not any(isinstance(r, dict) for r in records):
+            raise ValueError("INVALID_JSON_NO_OBJECT_RECORD")
         for idx, rec in enumerate(records):
             if not isinstance(rec, dict):
                 continue
             body = str(rec.get("text") or rec.get("content") or rec.get("definition") or rec.get("statement") or "").strip()
             if len(body) < 12:
                 continue
-            items.append(
-                {
-                    "title": str(rec.get("title") or file_path.stem)[:150],
-                    "text": body,
-                    "source_id": str(rec.get("source_id") or f"local:{file_path.name}#{idx}"),
-                    "domain": str(rec.get("domain") or "emergent_local"),
-                    "conditions": list(rec.get("conditions") or []),
-                    "hypotheses": list(rec.get("hypotheses") or []),
-                    "revision_of_source": rec.get("revision_of_source"),
-                    "depends_on_unit_ids": list(rec.get("depends_on_unit_ids") or []),
-                }
-            )
+            base_title = str(rec.get("title") or file_path.stem)[:150]
+            base_src = str(rec.get("source_id") or f"local:{file_path.name}#{idx}")
+            base_dom = str(rec.get("domain") or "emergent_local")
+            seg_flag = rec.get("segment_propositions")
+            should_segment = bool(seg_flag) if seg_flag is not None else (len(body) > 260 and ("\n" in body or body.count(". ") >= 2))
+            if should_segment:
+                for seg in segment_into_contextualized_propositions_v136(
+                    title=base_title,
+                    raw_text=body,
+                    domain=base_dom,
+                    source_id=base_src,
+                    conditions=list(rec.get("conditions") or []),
+                    hypotheses=list(rec.get("hypotheses") or []),
+                    lineage=rec.get("lineage") if isinstance(rec.get("lineage"), dict) else {},
+                    revision_of_source=rec.get("revision_of_source"),
+                    depends_on_unit_ids=list(rec.get("depends_on_unit_ids") or []),
+                    explicit_refutation=rec.get("explicit_refutation") if isinstance(rec.get("explicit_refutation"), dict) else None,
+                ):
+                    seg["job_type"] = "INGEST_LOCAL"
+                    items.append(seg)
+            else:
+                items.append(
+                    {
+                        "job_type": "INGEST_LOCAL",
+                        "title": base_title,
+                        "text": body,
+                        "source_id": base_src,
+                        "domain": base_dom,
+                        "conditions": list(rec.get("conditions") or []),
+                        "hypotheses": list(rec.get("hypotheses") or []),
+                        "lineage": rec.get("lineage") if isinstance(rec.get("lineage"), dict) else {},
+                        "revision_of_source": rec.get("revision_of_source"),
+                        "depends_on_unit_ids": list(rec.get("depends_on_unit_ids") or []),
+                        "explicit_refutation": rec.get("explicit_refutation") if isinstance(rec.get("explicit_refutation"), dict) else None,
+                        "structured_spo": rec.get("structured_spo") if isinstance(rec.get("structured_spo"), dict) else None,
+                    }
+                )
+        if not items:
+            raise ValueError("JSON_RECORDS_CONTAIN_NO_SUBSTANTIVE_TEXT")
     elif suf == ".jsonl":
         for idx, line in enumerate(text.splitlines()):
             line = line.strip()
@@ -252,34 +361,42 @@ def _parse_local_input_file(file_path: Path) -> list[dict[str, Any]]:
                 continue
             items.append(
                 {
+                    "job_type": "INGEST_LOCAL",
                     "title": str(rec.get("title") or f"{file_path.stem}_{idx}")[:150],
                     "text": body,
                     "source_id": str(rec.get("source_id") or f"local:{file_path.name}#{idx}"),
                     "domain": str(rec.get("domain") or "emergent_local"),
                     "conditions": list(rec.get("conditions") or []),
                     "hypotheses": list(rec.get("hypotheses") or []),
+                    "lineage": rec.get("lineage") if isinstance(rec.get("lineage"), dict) else {},
                     "revision_of_source": rec.get("revision_of_source"),
                     "depends_on_unit_ids": list(rec.get("depends_on_unit_ids") or []),
+                    "explicit_refutation": rec.get("explicit_refutation") if isinstance(rec.get("explicit_refutation"), dict) else None,
                 }
             )
+        if not items:
+            raise ValueError("JSONL_CONTAINS_NO_SUBSTANTIVE_TEXT")
     else:
-        # Markdown / Plain text: first `# Heading` or first line as title, rest as verbatim body
+        # V1.36 Section 1: Segment TXT / MD documents into individual contextualized propositions!
         lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
-        title = lines[0].lstrip("#").strip() if lines else file_path.stem
-        body = " ".join(lines[1:]) if len(lines) > 1 else title
-        if len(body) >= 12:
-            items.append(
-                {
-                    "title": title[:150],
-                    "text": body,
-                    "source_id": f"local:{file_path.name}",
-                    "domain": "emergent_local",
-                    "conditions": [],
-                    "hypotheses": [],
-                    "revision_of_source": None,
-                    "depends_on_unit_ids": [],
-                }
-            )
+        doc_title = lines[0].lstrip("#").strip() if lines else file_path.stem
+        doc_dom = "emergent_local"
+        for ln in lines[:4]:
+            m_d = re.match(r"^(?:domain|domaine)\s*:\s*([A-Za-z0-9_\- ]+)$", ln, re.IGNORECASE)
+            if m_d:
+                doc_dom = m_d.group(1).strip().lower().replace(" ", "_")
+        segs = segment_into_contextualized_propositions_v136(
+            title=doc_title[:150],
+            raw_text=text,
+            domain=doc_dom,
+            source_id=f"local:{file_path.name}",
+            lineage={"local_file": file_path.name},
+        )
+        for s in segs:
+            s["job_type"] = "INGEST_LOCAL"
+            items.append(s)
+        if not items:
+            raise ValueError("TEXT_DOC_CONTAINS_NO_SUBSTANTIVE_PROPOSITIONS")
     return items
 
 
@@ -358,7 +475,7 @@ def _scan_inbox_directory(conn: sqlite3.Connection, state_dir: Path, *, max_retr
         try:
             items = _parse_local_input_file(fp)
         except Exception as exc:
-            _log_journal(conn, "INBOX_PARSE_ERROR", {"file": fp.name, "error": str(exc)[:140]}, severity="WARN")
+            _quarantine_invalid_input(conn, fp.name, f"INBOX_PARSE_ERROR:{type(exc).__name__}:{str(exc)[:100]}", raw_b.decode("utf-8", errors="ignore")[:260])
             conn.execute(
                 "INSERT OR REPLACE INTO v135_inbox_seen(file_path, file_sha256, mtime_ns, seen_at) VALUES (?, ?, ?, ?)",
                 (fp.name, fsha, stat.st_mtime_ns, now_ts),
@@ -445,6 +562,7 @@ def run_worker_loop_v135(
     _inbox_dir_for(sdir).mkdir(parents=True, exist_ok=True)
 
     iso_info = apply_local_isolation_and_resource_caps(max_cpu_threads=max_cpu_threads)
+    net_guard_snap = ExternalNetworkGuardV136.install()
     lock = SingleInstanceLockV135(sdir)
     ok_lock, lock_msg = lock.acquire()
     if not ok_lock:
@@ -492,9 +610,12 @@ def run_worker_loop_v135(
                 "recovered_stale_lock_pid": lock.recovered_stale_pid,
                 "recovered_interrupted_jobs": recovered_jobs,
                 "min_free_disk_gb": min_free_disk_gb,
+                "external_network_guard_active": net_guard_snap["guard_active"],
                 **iso_info,
             },
         )
+        _set_control(conn, "external_network_guard_active", "1")
+        _set_control(conn, "external_network_attempts", str(ExternalNetworkGuardV136.snapshot()["external_attempts"]))
         conn.commit()
 
         # Shared ComputeBackend health check (read-only capability probe, no busy GPU allocation)
@@ -545,6 +666,7 @@ def run_worker_loop_v135(
                 continue
 
             _set_control(conn, "runtime_state", "RUNNING")
+            _set_control(conn, "current_task", "Veille événementielle (inbox/ + file persistante)")
             conn.commit()
 
             # 1. Watch local inbox/ directory for new/updated inputs (zero AGY intervention!)
@@ -588,26 +710,41 @@ def run_worker_loop_v135(
                 try:
                     item = json.loads(pjson)
                     conn.execute("BEGIN IMMEDIATE")
-                    res = ingest_and_qualify_unit_v135(
+                    jtype = str(item.get("job_type") or "INGEST_LOCAL")
+                    _set_control(
                         conn,
-                        title=item["title"],
-                        source_text_verbatim=item["text"],
-                        source_id=item["source_id"],
-                        domain=item.get("domain") or "emergent_local",
-                        conditions=item.get("conditions") or [],
-                        hypotheses=item.get("hypotheses") or [],
-                        revision_of_source=item.get("revision_of_source"),
-                        depends_on_unit_ids=item.get("depends_on_unit_ids") or [],
-                        v134_db_path=v134_db_path,
+                        "current_task",
+                        f"Réévaluation dépendance : {item.get('dependent_unit_id', '')}"
+                        if jtype == "REEVALUATE_DEPENDENT"
+                        else f"Qualification : {str(item.get('title') or spath)[:64]}",
                     )
+                    if jtype == "REEVALUATE_DEPENDENT":
+                        res = process_reevaluate_dependent_v136(conn, str(item["dependent_unit_id"]))
+                    else:
+                        res = ingest_and_qualify_unit_v135(
+                            conn,
+                            title=item["title"],
+                            source_text_verbatim=item["text"],
+                            source_id=item["source_id"],
+                            domain=item.get("domain") or "emergent_local",
+                            conditions=item.get("conditions") or [],
+                            hypotheses=item.get("hypotheses") or [],
+                            revision_of_source=item.get("revision_of_source"),
+                            depends_on_unit_ids=item.get("depends_on_unit_ids") or [],
+                            v134_db_path=v134_db_path,
+                            lineage=item.get("lineage") if isinstance(item.get("lineage"), dict) else None,
+                            structured_spo=item.get("structured_spo") if isinstance(item.get("structured_spo"), dict) else None,
+                            explicit_refutation=item.get("explicit_refutation") if isinstance(item.get("explicit_refutation"), dict) else None,
+                        )
                     conn.execute(
                         "UPDATE v135_queue SET status='DONE', attempts=?, result_json=?, last_error=NULL, updated_at=? WHERE job_id=?",
                         (int(att) + 1, json.dumps(res, ensure_ascii=False), utc_now(), jid),
                     )
+                    _set_control(conn, "external_network_attempts", str(ExternalNetworkGuardV136.snapshot()["external_attempts"]))
                     _log_journal(
                         conn,
-                        "JOB_PROCESSED_AUTONOMOUSLY",
-                        {"job_id": jid, "source_path": spath, "outcome": res.get("status"), "unit_id": res.get("unit_id"), "promotion_gate": res.get("promotion_gate")},
+                        "DEPENDENT_REEVALUATED_AUTONOMOUSLY" if jtype == "REEVALUATE_DEPENDENT" else "JOB_PROCESSED_AUTONOMOUSLY",
+                        {"job_id": jid, "job_type": jtype, "source_path": spath, "outcome": res.get("status"), "unit_id": res.get("unit_id"), "promotion_gate": res.get("promotion_gate") or res.get("new_promotion_gate")},
                     )
                     conn.commit()
                 except Exception as exc:
@@ -637,6 +774,764 @@ def run_worker_loop_v135(
             pass
         conn.close()
         lock.release()
+
+
+def run_bounded_patrimony_cycle_v136(
+    *,
+    state_dir: str | Path = DEFAULT_V135_STATE_DIR,
+    budget_config_path: str | Path | None = None,
+    cycle_label: str = "pilot_cycle",
+    max_items_override: int | None = None,
+    canonical_db_path: Path = CANONICAL_DB_PATH,
+    v134_db_path: Path | None = DEFAULT_V134_DB_PATH,
+) -> dict[str, Any]:
+    """V1.36 Section 1, 5 & 6: Run ONE bounded, resumable patrimony-backlog acquisition cycle inside
+    the EXISTING V1.35 service database with active external network blocking & disk-space guard!"""
+    sdir = Path(state_dir).resolve()
+    sdir.mkdir(parents=True, exist_ok=True)
+    cfg = load_or_init_budget_config_v136(sdir, override_path=budget_config_path)
+    min_disk = float(cfg.get("min_free_disk_gb", 10.0))
+    apply_local_isolation_and_resource_caps(max_cpu_threads=int(cfg.get("max_cpu_threads", 2)))
+    if cfg.get("block_external_network", True):
+        ExternalNetworkGuardV136.install()
+
+    free_gb = get_free_disk_gb(sdir)
+    conn = sqlite3.connect(str(_db_path_for(sdir)), timeout=30.0)
+    _init_service_schema(conn)
+    try:
+        if free_gb < min_disk:
+            conn.execute("BEGIN IMMEDIATE")
+            _set_control(conn, "runtime_state", "PAUSED_LOW_DISK_SPACE")
+            _log_journal(conn, "DISK_GUARD_PAUSED_LOW_SPACE", {"free_disk_gb": free_gb, "min_free_disk_gb": min_disk, "phase": "V136_PATRIMONY_CYCLE"}, severity="WARN")
+            conn.commit()
+            return {"status": "PAUSED_LOW_DISK_SPACE", "free_disk_gb": free_gb, "min_free_disk_gb": min_disk}
+
+        v134_extracted_ids: set[str] = set()
+        if v134_db_path and Path(v134_db_path).is_file():
+            c34 = sqlite3.connect(f"file:{Path(v134_db_path).resolve().as_posix()}?mode=ro", uri=True)
+            try:
+                v134_extracted_ids = {r[0] for r in c34.execute("SELECT canonical_node_id FROM v134_knowledge_units WHERE canonical_node_id IS NOT NULL").fetchall()}
+            finally:
+                c34.close()
+
+        allowed_kinds = list(cfg.get("allowed_canonical_kinds") or DEFAULT_V136_BUDGET_CONFIG["allowed_canonical_kinds"])
+        budget_items = int(max_items_override if max_items_override is not None else cfg.get("max_backlog_items_per_cycle", 70))
+        per_kind_quota = max(2, budget_items // max(1, len(allowed_kinds)))
+        max_props_per_node = int(cfg.get("max_propositions_per_node", 3))
+        use_native = bool(cfg.get("use_native_sens_gms", True))
+
+        net_before = ExternalNetworkGuardV136.snapshot()["external_attempts"]
+        examined = 0
+        props_extracted = 0
+        units_new = 0
+        corrobs_ok = 0
+        copies_or_mismatches = 0
+        prefs_added = 0
+        prefs_resolved = 0
+        quarantined = 0
+        sens_units_parsed = 0
+        gms_vectors_ok = 0
+        locks_counter: dict[str, int] = {}
+
+        cc_ro = sqlite3.connect(f"file:{canonical_db_path.resolve().as_posix()}?mode=ro", uri=True)
+        try:
+            conn.execute("BEGIN IMMEDIATE")
+            _set_control(conn, "current_task", f"Cycle patrimoine borné ({cycle_label}, budget={budget_items})")
+            now_ts = utc_now()
+            for kind in allowed_kinds:
+                if examined >= budget_items:
+                    break
+                cur_name = f"patrimony_kind:{kind}"
+                row_cur = conn.execute(
+                    "SELECT last_canonical_rowid, examined_total, extracted_propositions_total, pending_references_total, quarantined_total, cycles_completed FROM v136_backlog_cursor WHERE cursor_name=?",
+                    (cur_name,),
+                ).fetchone()
+                last_rid = int(row_cur[0]) if row_cur else 0
+                prev_ex = int(row_cur[1]) if row_cur else 0
+                prev_pr = int(row_cur[2]) if row_cur else 0
+                prev_pf = int(row_cur[3]) if row_cur else 0
+                prev_qr = int(row_cur[4]) if row_cur else 0
+                prev_cy = int(row_cur[5]) if row_cur else 0
+
+                rows_k = cc_ro.execute(
+                    "SELECT rowid, id, kind, payload FROM nodes WHERE kind=? ORDER BY updated_at ASC LIMIT ? OFFSET ?",
+                    (kind, per_kind_quota + 12, last_rid),
+                ).fetchall()
+                kind_ex = 0
+                kind_pr = 0
+                kind_pf = 0
+                kind_qr = 0
+                scanned_rows = 0
+
+                for rid, nid, nkind, praw in rows_k:
+                    if kind_ex >= per_kind_quota or examined >= budget_items:
+                        break
+                    scanned_rows += 1
+                    if nid in v134_extracted_ids:
+                        continue
+                    examined += 1
+                    kind_ex += 1
+                    res_node = resolve_canonical_backlog_node_v136(
+                        node_id=nid, kind=nkind, payload_raw=praw, authorized_local_root=ROOT / "docs"
+                    )
+                    r_type = res_node["resolution"]
+                    if r_type.startswith("QUARANTINED"):
+                        _quarantine_invalid_input(conn, f"canonical:{nid}", r_type, str(praw or "")[:240])
+                        quarantined += 1
+                        kind_qr += 1
+                    elif r_type == "PENDING_REFERENCE_UNRESOLVED":
+                        record_pending_reference_v136(
+                            conn,
+                            canonical_node_id=nid,
+                            kind=nkind,
+                            title=res_node.get("title") or nid,
+                            domain=res_node.get("domain") or "canonical_patrimony",
+                            source_id=res_node.get("source_id") or f"uwg:canonical:{nid}",
+                            reason=res_node.get("reason") or "NO_LOCAL_CONTENT",
+                        )
+                        prefs_added += 1
+                        kind_pf += 1
+                    else:
+                        for prop in (res_node.get("propositions") or [])[:max_props_per_node]:
+                            props_extracted += 1
+                            kind_pr += 1
+                            ing = ingest_and_qualify_unit_v135(
+                                conn,
+                                title=prop["title"],
+                                source_text_verbatim=prop["text"],
+                                source_id=prop["source_id"],
+                                domain=prop.get("domain") or "canonical_patrimony",
+                                conditions=prop.get("conditions") or [],
+                                hypotheses=prop.get("hypotheses") or [],
+                                lineage=prop.get("lineage"),
+                                structured_spo=prop.get("structured_spo"),
+                                v134_db_path=v134_db_path,
+                                use_native_sens_gms=use_native,
+                            )
+                            st_ing = ing.get("status")
+                            if st_ing == "INGESTED_AND_QUALIFIED":
+                                units_new += 1
+                                if ing.get("scope_or_modality_mismatches"):
+                                    copies_or_mismatches += 1
+                                prefs_resolved += len(ing.get("resolved_pending_references") or [])
+                            elif st_ing == "CORROBORATED_BY_INDEPENDENT_SOURCE":
+                                corrobs_ok += 1
+                            elif st_ing == "REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION":
+                                copies_or_mismatches += 1
+                            nsg = ing.get("native_sens_gms") or {}
+                            if nsg.get("sens_predicate_units"):
+                                sens_units_parsed += len(nsg["sens_predicate_units"])
+                            if nsg.get("native_gms_executed"):
+                                gms_vectors_ok += 1
+                            for lk in nsg.get("native_locks") or []:
+                                locks_counter[lk] = locks_counter.get(lk, 0) + 1
+
+                conn.execute(
+                    """
+                    INSERT OR REPLACE INTO v136_backlog_cursor
+                    (cursor_name, last_canonical_rowid, total_canonical_backlog_target, examined_total,
+                     extracted_propositions_total, pending_references_total, quarantined_total, cycles_completed, updated_at)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        cur_name, last_rid + scanned_rows, int(cfg.get("backlog_target_v134_documentary_entries", 202341)),
+                        prev_ex + kind_ex, prev_pr + kind_pr, prev_pf + kind_pf, prev_qr + kind_qr, prev_cy + 1, now_ts,
+                    ),
+                )
+
+            # Drain any pending REEVALUATE_DEPENDENT jobs queued during this cycle!
+            deps_reeval = 0
+            for _ in range(16):
+                rjobs = conn.execute(
+                    "SELECT job_id, payload_json FROM v135_queue WHERE status='PENDING' AND payload_json LIKE '%REEVALUATE_DEPENDENT%' LIMIT 16"
+                ).fetchall()
+                if not rjobs:
+                    break
+                for jid, pj in rjobs:
+                    pobj = json.loads(pj)
+                    rres = process_reevaluate_dependent_v136(conn, str(pobj["dependent_unit_id"]))
+                    conn.execute(
+                        "UPDATE v135_queue SET status='DONE', attempts=attempts+1, result_json=?, updated_at=? WHERE job_id=?",
+                        (json.dumps(rres, ensure_ascii=False), utc_now(), jid),
+                    )
+                    deps_reeval += 1
+
+            net_delta = ExternalNetworkGuardV136.snapshot()["external_attempts"] - net_before
+            conn.execute(
+                """
+                INSERT INTO v136_pilot_cycles
+                (cycle_label, budget_items, examined_in_cycle, propositions_extracted, units_ingested_new,
+                 corroborations_verified, copies_or_mismatches_rejected, pending_references_added,
+                 pending_references_resolved, dependents_reevaluated, quarantined_in_cycle,
+                 external_network_attempts, native_sens_units_parsed, native_gms_vectors_computed,
+                 native_locks_summary_json, created_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    cycle_label, budget_items, examined, props_extracted, units_new, corrobs_ok,
+                    copies_or_mismatches, prefs_added, prefs_resolved, deps_reeval, quarantined,
+                    net_delta, sens_units_parsed, gms_vectors_ok, json.dumps(locks_counter, ensure_ascii=False), now_ts,
+                ),
+            )
+            _set_control(conn, "external_network_attempts", str(ExternalNetworkGuardV136.snapshot()["external_attempts"]))
+            _set_control(conn, "current_task", f"Cycle terminé ({cycle_label} : {examined} examinées, +{units_new} unités)")
+            _log_journal(
+                conn,
+                "V136_PATRIMONY_CYCLE_COMPLETED",
+                {
+                    "cycle_label": cycle_label,
+                    "examined": examined,
+                    "propositions_extracted": props_extracted,
+                    "units_new": units_new,
+                    "pending_references_added": prefs_added,
+                    "pending_references_resolved": prefs_resolved,
+                    "dependents_reevaluated": deps_reeval,
+                    "external_network_attempts": net_delta,
+                },
+            )
+            conn.commit()
+        finally:
+            cc_ro.close()
+
+        return {
+            "status": "CYCLE_COMPLETED",
+            "cycle_label": cycle_label,
+            "budget_items": budget_items,
+            "examined_in_cycle": examined,
+            "propositions_extracted": props_extracted,
+            "units_ingested_new": units_new,
+            "corroborations_verified": corrobs_ok,
+            "copies_or_mismatches_rejected": copies_or_mismatches,
+            "pending_references_added": prefs_added,
+            "pending_references_resolved": prefs_resolved,
+            "dependents_reevaluated": deps_reeval,
+            "quarantined_in_cycle": quarantined,
+            "external_network_attempts": net_delta,
+            "native_sens_units_parsed": sens_units_parsed,
+            "native_gms_vectors_computed": gms_vectors_ok,
+            "native_locks_summary": locks_counter,
+        }
+    finally:
+        conn.close()
+
+
+def get_v136_progress_report(
+    *,
+    state_dir: str | Path = DEFAULT_V135_STATE_DIR,
+    proof_path: str | Path = DEFAULT_V136_PROOF_PATH,
+) -> dict[str, Any]:
+    """Read-only V1.36 progress report consumable by the existing Stack Obsidia UI & CLI (Section 6)."""
+    sdir = Path(state_dir).resolve()
+    dbp = _db_path_for(sdir)
+    cfg = load_or_init_budget_config_v136(sdir) if sdir.exists() else dict(DEFAULT_V136_BUDGET_CONFIG)
+    out: dict[str, Any] = {
+        "status": "OK",
+        "version": "1.36",
+        "read_only": True,
+        "budget_config": cfg,
+        "backlog_target_v134_documentary_entries": int(cfg.get("backlog_target_v134_documentary_entries", 202341)),
+        "external_network_guard": ExternalNetworkGuardV136.snapshot(),
+        "governance": {
+            "freeze_mutations": "HOLD",
+            "write_release": "HOLD",
+            "release": "HOLD",
+            "kx108_authority": "UNCHANGED",
+            "canonical_db_mutated": False,
+            "canonical_trees_mutated": False,
+            "windows_settings_modified": False,
+            "unlimited_production_enabled": bool(cfg.get("unlimited_production_enabled", False)),
+        },
+    }
+    if dbp.is_file():
+        conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+        try:
+            tabs = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+            cursors = [
+                {
+                    "cursor_name": r[0],
+                    "last_canonical_rowid": r[1],
+                    "examined_total": r[2],
+                    "extracted_propositions_total": r[3],
+                    "pending_references_total": r[4],
+                    "quarantined_total": r[5],
+                    "cycles_completed": r[6],
+                }
+                for r in (
+                    conn.execute(
+                        "SELECT cursor_name, last_canonical_rowid, examined_total, extracted_propositions_total, pending_references_total, quarantined_total, cycles_completed FROM v136_backlog_cursor ORDER BY cursor_name"
+                    ).fetchall()
+                    if "v136_backlog_cursor" in tabs
+                    else []
+                )
+            ]
+            cycles = [
+                {
+                    "cycle_seq": r[0],
+                    "cycle_label": r[1],
+                    "budget_items": r[2],
+                    "examined_in_cycle": r[3],
+                    "propositions_extracted": r[4],
+                    "units_ingested_new": r[5],
+                    "corroborations_verified": r[6],
+                    "copies_or_mismatches_rejected": r[7],
+                    "pending_references_added": r[8],
+                    "pending_references_resolved": r[9],
+                    "dependents_reevaluated": r[10],
+                    "quarantined_in_cycle": r[11],
+                    "external_network_attempts": r[12],
+                    "native_sens_units_parsed": r[13],
+                    "native_gms_vectors_computed": r[14],
+                    "native_locks_summary": json.loads(r[15]),
+                    "at": r[16],
+                }
+                for r in (
+                    conn.execute(
+                        "SELECT cycle_seq, cycle_label, budget_items, examined_in_cycle, propositions_extracted, units_ingested_new, corroborations_verified, copies_or_mismatches_rejected, pending_references_added, pending_references_resolved, dependents_reevaluated, quarantined_in_cycle, external_network_attempts, native_sens_units_parsed, native_gms_vectors_computed, native_locks_summary_json, created_at FROM v136_pilot_cycles ORDER BY cycle_seq ASC"
+                    ).fetchall()
+                    if "v136_pilot_cycles" in tabs
+                    else []
+                )
+            ]
+            pref_counts = {r[0]: r[1] for r in conn.execute("SELECT status, COUNT(*) FROM v136_pending_references GROUP BY status").fetchall()} if "v136_pending_references" in tabs else {}
+            quar_cnt = int(conn.execute("SELECT COUNT(*) FROM v136_quarantine").fetchone()[0]) if "v136_quarantine" in tabs else 0
+            frame_stats = {r[0]: r[1] for r in conn.execute("SELECT native_sens_status, COUNT(*) FROM v136_proposition_frames GROUP BY native_sens_status").fetchall()} if "v136_proposition_frames" in tabs else {}
+            u_counts = {r[0]: r[1] for r in conn.execute("SELECT status, COUNT(*) FROM v135_units GROUP BY status").fetchall()}
+            c_counts = {r[0]: r[1] for r in conn.execute("SELECT resolution_status, COUNT(*) FROM v135_contradictions GROUP BY resolution_status").fetchall()}
+            out.update(
+                {
+                    "backlog_cursors": cursors,
+                    "backlog_examined_cumulative": sum(c["examined_total"] for c in cursors),
+                    "backlog_remaining_estimated": max(0, int(cfg.get("backlog_target_v134_documentary_entries", 202341)) - sum(c["examined_total"] for c in cursors)),
+                    "pilot_cycles": cycles,
+                    "pilot_cycles_count": len(cycles),
+                    "pending_references_by_status": pref_counts,
+                    "quarantined_invalid_count": quar_cnt,
+                    "native_sens_gms_frame_stats": frame_stats,
+                    "units_by_status": u_counts,
+                    "contradictions_by_resolution": c_counts,
+                    "external_network_attempts_total": sum(c["external_network_attempts"] for c in cycles),
+                }
+            )
+        finally:
+            conn.close()
+
+    pp = Path(proof_path)
+    if pp.is_file():
+        try:
+            proof = json.loads(pp.read_text(encoding="utf-8"))
+            out["pilot_proof_available"] = True
+            out["pilot_proof_summary"] = proof.get("summary")
+            out["initial_vs_final_state"] = proof.get("initial_vs_final_state")
+            out["three_way_brody_eval"] = proof.get("three_way_brody_evaluation")
+            out["blind_cases"] = proof.get("brody_cognitive_cases", [])
+        except Exception:
+            out["pilot_proof_available"] = False
+    else:
+        out["pilot_proof_available"] = False
+    return out
+
+
+_DEMO_PROOF_SOURCE_MARKERS = (
+    "lab_electrochem_2026_a",
+    "genomics_review_2026_a",
+    "geophysics_monograph_2026_a",
+    "forest_ecology_2026_a",
+    "sensory_biophysics_2026_a",
+    "epigraphy_monograph_2026_a",
+    "soil_blog_contrarian_2026_b",
+    "forum_skeptic_2026_b",
+    "bench_memo_2026_d",
+    "biochem_journal_2026_c",
+    "thermodynamics_fr_handbook_v136",
+    "sandbox_",
+    "caloric_lab_2026",
+)
+
+
+def _classify_unit_origin_v136(sources: list[str], lineage: dict[str, Any]) -> str:
+    """Strictly separate REAL patrimony/local acquisitions from automated demo/proof fixtures."""
+    if lineage.get("canonical_origin") or any(str(s).startswith("uwg:canonical:") or "#concept:" in str(s) or "#knowledge:" in str(s) or "#assertion:" in str(s) for s in sources):
+        return "REAL_PATRIMONY_ACQUISITION"
+    for s in sources:
+        sl = str(s).lower()
+        if any(m in sl for m in _DEMO_PROOF_SOURCE_MARKERS):
+            return "DEMO_OR_PROOF_FIXTURE"
+    return "REAL_LOCAL_ACQUISITION"
+
+
+def get_live_resource_telemetry_v136(state_dir: Path, worker_pid: int | None = None) -> dict[str, Any]:
+    """Fast (<2ms), zero-dependency live CPU, RAM & Disk telemetry via stdlib + native Win32 ctypes."""
+    check_path = state_dir if state_dir.exists() else state_dir.parent
+    du = shutil.disk_usage(str(check_path))
+    disk_total_gb = round(du.total / (1024 ** 3), 2)
+    disk_free_gb = get_free_disk_gb(state_dir)
+    disk_used_pct = round(((du.total - du.free) / max(1, du.total)) * 100.0, 1)
+
+    sys_ram_total_mb = None
+    sys_ram_avail_mb = None
+    sys_ram_used_pct = None
+    worker_rss_mb = None
+    worker_cpu_sec = None
+
+    if os.name == "nt":
+        try:
+            class _MEMORYSTATUSEX(ctypes.Structure):
+                _fields_ = [
+                    ("dwLength", ctypes.c_ulong),
+                    ("dwMemoryLoad", ctypes.c_ulong),
+                    ("ullTotalPhys", ctypes.c_ulonglong),
+                    ("ullAvailPhys", ctypes.c_ulonglong),
+                    ("ullTotalPageFile", ctypes.c_ulonglong),
+                    ("ullAvailPageFile", ctypes.c_ulonglong),
+                    ("ullTotalVirtual", ctypes.c_ulonglong),
+                    ("ullAvailVirtual", ctypes.c_ulonglong),
+                    ("ullAvailExtendedVirtual", ctypes.c_ulonglong),
+                ]
+
+            ms = _MEMORYSTATUSEX()
+            ms.dwLength = ctypes.sizeof(_MEMORYSTATUSEX)
+            if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(ms)):
+                sys_ram_total_mb = round(ms.ullTotalPhys / (1024 ** 2), 1)
+                sys_ram_avail_mb = round(ms.ullAvailPhys / (1024 ** 2), 1)
+                sys_ram_used_pct = float(ms.dwMemoryLoad)
+        except Exception:
+            pass
+
+        target_pid = worker_pid if (worker_pid and is_pid_alive(worker_pid)) else os.getpid()
+        try:
+            class _PROCESS_MEMORY_COUNTERS(ctypes.Structure):
+                _fields_ = [
+                    ("cb", ctypes.c_ulong),
+                    ("PageFaultCount", ctypes.c_ulong),
+                    ("PeakWorkingSetSize", ctypes.c_size_t),
+                    ("WorkingSetSize", ctypes.c_size_t),
+                    ("QuotaPeakPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaPeakNonPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaNonPagedPoolUsage", ctypes.c_size_t),
+                    ("PagefileUsage", ctypes.c_size_t),
+                    ("PeakPagefileUsage", ctypes.c_size_t),
+                ]
+
+            class _FILETIME(ctypes.Structure):
+                _fields_ = [("dwLowDateTime", ctypes.c_ulong), ("dwHighDateTime", ctypes.c_ulong)]
+
+            PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
+            PROCESS_VM_READ = 0x0010
+            h = ctypes.windll.kernel32.OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION | PROCESS_VM_READ, False, int(target_pid))
+            if h:
+                try:
+                    pmc = _PROCESS_MEMORY_COUNTERS()
+                    pmc.cb = ctypes.sizeof(_PROCESS_MEMORY_COUNTERS)
+                    if ctypes.windll.psapi.GetProcessMemoryInfo(h, ctypes.byref(pmc), pmc.cb):
+                        worker_rss_mb = round(pmc.WorkingSetSize / (1024 ** 2), 1)
+                    ct, et, kt, ut = _FILETIME(), _FILETIME(), _FILETIME(), _FILETIME()
+                    if ctypes.windll.kernel32.GetProcessTimes(h, ctypes.byref(ct), ctypes.byref(et), ctypes.byref(kt), ctypes.byref(ut)):
+                        k_100ns = (kt.dwHighDateTime << 32) | kt.dwLowDateTime
+                        u_100ns = (ut.dwHighDateTime << 32) | ut.dwLowDateTime
+                        worker_cpu_sec = round((k_100ns + u_100ns) / 1e7, 2)
+                finally:
+                    ctypes.windll.kernel32.CloseHandle(h)
+        except Exception:
+            pass
+
+    return {
+        "disk_free_gb": disk_free_gb,
+        "disk_total_gb": disk_total_gb,
+        "disk_used_pct": disk_used_pct,
+        "system_ram_total_mb": sys_ram_total_mb,
+        "system_ram_available_mb": sys_ram_avail_mb,
+        "system_ram_used_pct": sys_ram_used_pct,
+        "process_rss_mb": worker_rss_mb,
+        "process_cpu_seconds": worker_cpu_sec,
+        "telemetry_target": "AUTONOMOUS_WORKER" if (worker_pid and is_pid_alive(worker_pid)) else "UWG_SERVER_PROCESS",
+        "cpu_count": os.cpu_count() or 1,
+    }
+
+
+_LIVE_PILOT_LOCK = threading.Lock()
+_LIVE_PILOT_ACTIVE = False
+
+
+def execute_governed_service_control_v136(
+    action: str,
+    *,
+    state_dir: str | Path = DEFAULT_V135_STATE_DIR,
+) -> dict[str, Any]:
+    """Governed local lifecycle control for the EXISTING derived autonomous service ONLY.
+
+    Strictly forbids any canonical DB write, any KX108 mutation, any Windows setting change,
+    and any unlimited production mode (`FREEZE=HOLD`, `WRITE_RELEASE=HOLD`, `KX108=UNCHANGED`).
+    """
+    global _LIVE_PILOT_ACTIVE
+    act = str(action or "").strip().lower()
+    allowed = {"start", "pause", "resume", "stop", "pilot_cycle"}
+    if act not in allowed:
+        return {"status": "REJECTED_INVALID_ACTION", "allowed_actions": sorted(allowed)}
+
+    sdir = Path(state_dir).resolve()
+    cfg = load_or_init_budget_config_v136(sdir)
+    if act == "start":
+        res = start_detached_service_v135(
+            state_dir=sdir,
+            min_free_disk_gb=float(cfg.get("min_free_disk_gb", 10.0)),
+            max_cpu_threads=int(cfg.get("max_cpu_threads", 2)),
+            poll_interval_s=1.5,
+        )
+    elif act in ("pause", "resume", "stop"):
+        res = send_control_command_v135(act, state_dir=sdir)
+    else:
+        # Run strictly ONE bounded patrimony cycle asynchronously so Stack Obsidia updates live!
+        with _LIVE_PILOT_LOCK:
+            if _LIVE_PILOT_ACTIVE:
+                return {"status": "PILOT_CYCLE_ALREADY_RUNNING", "action": act, "canonical_db_mutated": False}
+            _LIVE_PILOT_ACTIVE = True
+
+        def _bg_cycle() -> None:
+            global _LIVE_PILOT_ACTIVE
+            try:
+                run_bounded_patrimony_cycle_v136(
+                    state_dir=sdir,
+                    cycle_label="ui_governed_bounded_cycle",
+                    max_items_override=int(cfg.get("max_backlog_items_per_cycle", 70)),
+                )
+            finally:
+                with _LIVE_PILOT_LOCK:
+                    _LIVE_PILOT_ACTIVE = False
+
+        threading.Thread(target=_bg_cycle, daemon=True, name="uwg_v136_bounded_cycle").start()
+        res = {
+            "status": "BOUNDED_CYCLE_STARTED",
+            "budget_items": int(cfg.get("max_backlog_items_per_cycle", 70)),
+            "unlimited_production_enabled": False,
+        }
+
+    return {
+        **res,
+        "action": act,
+        "governance": {
+            "scope": "DERIVED_AUTONOMOUS_SERVICE_LIFECYCLE_ONLY",
+            "canonical_db_mutated": False,
+            "canonical_trees_mutated": False,
+            "freeze_mutations": "HOLD",
+            "write_release": "HOLD",
+            "kx108_authority": "UNCHANGED",
+            "windows_settings_modified": False,
+        },
+    }
+
+
+def get_live_service_monitor_v136(
+    *,
+    state_dir: str | Path = DEFAULT_V135_STATE_DIR,
+) -> dict[str, Any]:
+    """Fast (~5–15ms) live monitoring snapshot for the existing Stack Obsidia tab (auto-refreshable every 3s)."""
+    sdir = Path(state_dir).resolve()
+    dbp = _db_path_for(sdir)
+    cfg = load_or_init_budget_config_v136(sdir) if sdir.exists() else dict(DEFAULT_V136_BUDGET_CONFIG)
+    lp = _lock_path_for(sdir)
+    lock_pid = 0
+    if lp.is_file():
+        try:
+            lock_pid = int(json.loads(lp.read_text(encoding="utf-8")).get("pid") or 0)
+        except Exception:
+            lock_pid = 0
+    pid_alive = is_pid_alive(lock_pid)
+    res_tel = get_live_resource_telemetry_v136(sdir, lock_pid if pid_alive else None)
+
+    pilot_running = bool(_LIVE_PILOT_ACTIVE)
+    rt_state = "STOPPED"
+    desired_state = "RUNNING"
+    cur_task = "Service arrêté — aucune tâche active"
+    heartbeat = None
+    max_threads = int(cfg.get("max_cpu_threads", 2))
+    min_disk = float(cfg.get("min_free_disk_gb", 10.0))
+    q_counts: dict[str, int] = {}
+    u_counts: dict[str, int] = {}
+    c_counts: dict[str, int] = {}
+    active_contras: list[dict[str, Any]] = []
+    pref_counts: dict[str, int] = {}
+    quar_cnt = 0
+    backlog_examined = 0
+    backlog_target = int(cfg.get("backlog_target_v134_documentary_entries", 202341))
+    cycles_cnt = 0
+    ext_net_attempts = 0
+    lexicon_cnt = 0
+    branches_cnt = 0
+    recent_events: list[dict[str, Any]] = []
+    real_acqs: list[dict[str, Any]] = []
+    demo_fixtures: list[dict[str, Any]] = []
+    real_count = 0
+    demo_count = 0
+
+    if dbp.is_file():
+        conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+        try:
+            ctrl = {r[0]: r[1] for r in conn.execute("SELECT key, value FROM v135_control").fetchall()}
+            rt_raw = ctrl.get("runtime_state", "STOPPED")
+            desired_state = ctrl.get("desired_state", "RUNNING")
+            heartbeat = ctrl.get("last_heartbeat_at")
+            cur_task = ctrl.get("current_task") or cur_task
+            max_threads = int(ctrl.get("max_cpu_threads") or max_threads)
+            min_disk = float(ctrl.get("min_free_disk_gb") or min_disk)
+            rt_state = rt_raw if pid_alive else ("PAUSED_LOW_DISK_SPACE" if rt_raw == "PAUSED_LOW_DISK_SPACE" else ("RUNNING" if pilot_running else "STOPPED"))
+            q_counts = {r[0]: r[1] for r in conn.execute("SELECT status, COUNT(*) FROM v135_queue GROUP BY status").fetchall()}
+            u_counts = {r[0]: r[1] for r in conn.execute("SELECT status, COUNT(*) FROM v135_units GROUP BY status").fetchall()}
+            c_counts = {r[0]: r[1] for r in conn.execute("SELECT resolution_status, COUNT(*) FROM v135_contradictions GROUP BY resolution_status").fetchall()}
+            active_contras = [
+                {
+                    "contradiction_id": r[0],
+                    "resolution_status": r[1],
+                    "shared_context": r[2],
+                    "justification": r[3],
+                    "created_at": r[4],
+                }
+                for r in conn.execute(
+                    "SELECT contradiction_id, resolution_status, shared_context, justification, created_at FROM v135_contradictions ORDER BY created_at DESC LIMIT 6"
+                ).fetchall()
+            ]
+            lexicon_cnt = int(conn.execute("SELECT COUNT(*) FROM v135_lexicon").fetchone()[0])
+            branches_cnt = int(conn.execute("SELECT COUNT(*) FROM v135_derived_branches").fetchone()[0])
+            recent_events = [
+                {"seq": r[0], "event": r[1], "severity": r[2], "detail": json.loads(r[3]), "at": r[4]}
+                for r in conn.execute("SELECT seq, event_type, severity, detail_json, created_at FROM v135_journal ORDER BY seq DESC LIMIT 12").fetchall()
+            ]
+            # V1.36 tables (safe if present)
+            tabs = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+            if "v136_pending_references" in tabs:
+                pref_counts = {r[0]: r[1] for r in conn.execute("SELECT status, COUNT(*) FROM v136_pending_references GROUP BY status").fetchall()}
+            if "v136_quarantine" in tabs:
+                quar_cnt = int(conn.execute("SELECT COUNT(*) FROM v136_quarantine").fetchone()[0])
+            if "v136_backlog_cursor" in tabs:
+                row_b = conn.execute("SELECT COALESCE(SUM(examined_total), 0) FROM v136_backlog_cursor").fetchone()
+                backlog_examined = int(row_b[0] or 0)
+            if "v136_pilot_cycles" in tabs:
+                row_c = conn.execute("SELECT COUNT(*), COALESCE(SUM(external_network_attempts), 0) FROM v136_pilot_cycles").fetchone()
+                cycles_cnt = int(row_c[0] or 0)
+                ext_net_attempts = int(row_c[1] or 0)
+
+            # Strictly separate REAL acquisitions vs DEMO/PROOF fixtures!
+            has_frames = "v136_proposition_frames" in tabs
+            sql_u = (
+                "SELECT u.unit_id, u.title, u.domain, u.epistemic_stratum, u.status, u.promotion_gate, u.independent_sources_json, u.effective_tree_ids_json, u.created_at, COALESCE(f.lineage_json, '{}') "
+                "FROM v135_units u LEFT JOIN v136_proposition_frames f ON f.unit_id = u.unit_id ORDER BY u.created_at DESC"
+                if has_frames
+                else "SELECT unit_id, title, domain, epistemic_stratum, status, promotion_gate, independent_sources_json, effective_tree_ids_json, created_at, '{}' FROM v135_units ORDER BY created_at DESC"
+            )
+            for r in conn.execute(sql_u).fetchall():
+                srcs = json.loads(r[6] or "[]")
+                lin = json.loads(r[9] or "{}")
+                orig = _classify_unit_origin_v136(srcs, lin)
+                item_obj = {
+                    "unit_id": r[0],
+                    "title": r[1],
+                    "domain": r[2],
+                    "epistemic_stratum": r[3],
+                    "status": r[4],
+                    "promotion_gate": r[5],
+                    "trees": json.loads(r[7] or "[]"),
+                    "source_preview": str(srcs[0])[:64] if srcs else "",
+                    "origin_class": orig,
+                    "created_at": r[8],
+                }
+                if orig == "DEMO_OR_PROOF_FIXTURE":
+                    demo_count += 1
+                    if len(demo_fixtures) < 6:
+                        demo_fixtures.append(item_obj)
+                else:
+                    real_count += 1
+                    if len(real_acqs) < 8:
+                        real_acqs.append(item_obj)
+        finally:
+            conn.close()
+
+    # Clear human-readable state: ACTIF / EN ATTENTE / EN PAUSE / ARRÊTÉ
+    has_active_work = pilot_running or int(q_counts.get("PROCESSING", 0)) > 0 or int(q_counts.get("PENDING", 0)) > 0
+    if rt_state == "PAUSED_LOW_DISK_SPACE" or rt_state == "PAUSED" or desired_state == "PAUSED":
+        display_state = "EN PAUSE"
+        display_badge_cls = "t-cand"
+        if rt_state == "PAUSED_LOW_DISK_SPACE":
+            cur_task = f"Pause automatique garde disque ({res_tel['disk_free_gb']} GB < {min_disk} GB)"
+        elif desired_state == "PAUSED":
+            cur_task = "En pause opérateur (reprise possible à tout moment)"
+    elif pilot_running or (pid_alive and has_active_work):
+        display_state = "ACTIF"
+        display_badge_cls = "t-est"
+        if pilot_running and "Cycle" not in cur_task:
+            cur_task = "Cycle patrimoine borné en cours (acquisition locale)..."
+    elif pid_alive:
+        display_state = "EN ATTENTE"
+        display_badge_cls = "t-conf"
+        cur_task = "Veille événementielle (inbox/ + file persistante · 0% CPU actif)"
+    else:
+        display_state = "ARRÊTÉ"
+        display_badge_cls = "t-gap"
+        if not cur_task or "Veille" in cur_task:
+            cur_task = "Service arrêté — utilisez Démarrer ou +1 Cycle borné"
+
+    pct = round((backlog_examined / max(1, backlog_target)) * 100.0, 3)
+
+    return {
+        "status": "OK",
+        "version": "1.36",
+        "timestamp": utc_now(),
+        "display_state_fr": display_state,
+        "display_badge_cls": display_badge_cls,
+        "runtime_state": rt_state,
+        "desired_state": desired_state,
+        "service_running": pid_alive,
+        "pilot_cycle_running": pilot_running,
+        "worker_pid": lock_pid if pid_alive else None,
+        "current_task": cur_task,
+        "last_heartbeat_at": heartbeat,
+        "resources": {
+            **res_tel,
+            "min_free_disk_gb": min_disk,
+            "max_cpu_threads": max_threads,
+            "disk_guard_ok": res_tel["disk_free_gb"] >= min_disk,
+        },
+        "patrimony_progress": {
+            "examined_cumulative": backlog_examined,
+            "target_documentary_entries": backlog_target,
+            "progress_pct": pct,
+            "cycles_completed": cycles_cnt,
+            "budget_items_per_cycle": int(cfg.get("max_backlog_items_per_cycle", 70)),
+            "unlimited_production_enabled": bool(cfg.get("unlimited_production_enabled", False)),
+            "pending_references_unresolved": int(pref_counts.get("PENDING_REFERENCE_UNRESOLVED", 0)),
+            "pending_references_resolved": int(pref_counts.get("RESOLVED_BY_NEW_LOCAL_EVIDENCE", 0)),
+            "quarantined_invalid": quar_cnt,
+            "queue_counts": q_counts,
+            "lexicon_terms": lexicon_cnt,
+            "derived_branches": branches_cnt,
+            "external_network_attempts": ext_net_attempts,
+        },
+        "data_origin_separation": {
+            "strict_separation_note": "Les acquisitions réelles du patrimoine/local sont strictement séparées des données de démonstration et fixtures de preuve.",
+            "real_acquisitions_count": real_count,
+            "real_recent_items": real_acqs,
+            "demo_fixtures_count": demo_count,
+            "demo_recent_items": demo_fixtures,
+            "units_by_status": u_counts,
+        },
+        "contradictions": {
+            "by_resolution": c_counts,
+            "total": sum(int(v) for v in c_counts.values()),
+            "recent": active_contras,
+        },
+        "recent_events": recent_events,
+        "controls_allowed": ["start", "pause", "resume", "stop", "pilot_cycle"],
+        "governance": {
+            "single_service_only": True,
+            "no_independent_window": True,
+            "canonical_db_mutated": False,
+            "canonical_trees_mutated": False,
+            "freeze_mutations": "HOLD",
+            "write_release": "HOLD",
+            "kx108_authority": "UNCHANGED",
+            "windows_settings_modified": False,
+            "external_ai_disabled": True,
+        },
+    }
 
 
 def send_control_command_v135(command: str, *, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
@@ -815,9 +1710,12 @@ def read_service_journal_v135(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR,
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="UWG V1.35 Standalone Local Autonomous Enrichment Service (AGY-Independent)")
-    parser.add_argument("action", choices=("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search"))
+    parser.add_argument("action", choices=("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search", "pilot-cycle", "progress"))
     parser.add_argument("target", nargs="?", default="", help="Path for ingest or query for search")
     parser.add_argument("--state-dir", default=str(DEFAULT_V135_STATE_DIR))
+    parser.add_argument("--budget-config", default="", help="Optional V1.36 acquisition budget JSON path")
+    parser.add_argument("--cycle-label", default="cli_pilot_cycle")
+    parser.add_argument("--max-items", type=int, default=0)
     parser.add_argument("--min-free-disk-gb", type=float, default=10.0)
     parser.add_argument("--max-cpu-threads", type=int, default=2)
     parser.add_argument("--poll-interval", type=float, default=1.5)
@@ -866,6 +1764,23 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(contextualized_sense_search_v135(args.target, conn, limit=args.limit), indent=2, ensure_ascii=False))
         finally:
             conn.close()
+        return 0
+    if args.action == "pilot-cycle":
+        print(
+            json.dumps(
+                run_bounded_patrimony_cycle_v136(
+                    state_dir=sdir,
+                    budget_config_path=args.budget_config or None,
+                    cycle_label=args.cycle_label,
+                    max_items_override=args.max_items if args.max_items > 0 else None,
+                ),
+                indent=2,
+                ensure_ascii=False,
+            )
+        )
+        return 0
+    if args.action == "progress":
+        print(json.dumps(get_v136_progress_report(state_dir=sdir), indent=2, ensure_ascii=False))
         return 0
     return 0
 

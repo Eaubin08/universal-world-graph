@@ -485,6 +485,12 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 elif parsed.path=="/v1/obsidia/v135/status":
                     from .autonomous_daemon_v135 import get_service_status_v135
                     result=get_service_status_v135()
+                elif parsed.path=="/v1/obsidia/v136/progress":
+                    from .autonomous_daemon_v135 import get_v136_progress_report
+                    result=get_v136_progress_report()
+                elif parsed.path=="/v1/obsidia/v136/live-monitor":
+                    from .autonomous_daemon_v135 import get_live_service_monitor_v136
+                    result=get_live_service_monitor_v136()
                 elif parsed.path=="/v1/obsidia/v135/journal":
                     from .autonomous_daemon_v135 import read_service_journal_v135
                     lim=max(1,min(int(query.get("limit",["30"])[0]),200))
@@ -665,6 +671,10 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         limit=int(payload.get("limit",50)),
                         conn=engine.store.db,
                     )
+                    self._json(200,result); return
+                if self.path=="/v1/obsidia/v136/service-control":
+                    from .autonomous_daemon_v135 import execute_governed_service_control_v136
+                    result=execute_governed_service_control_v136(str(payload.get("action","")))
                     self._json(200,result); return
                 if self.path=="/v1/summaries/compose":
                     result=engine.registry.invoke("summary.compose",engine.public_api._context("http-summary-compose"),payload)

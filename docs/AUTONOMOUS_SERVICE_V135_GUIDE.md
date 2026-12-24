@@ -82,3 +82,28 @@ Depuis la racine du dépôt (`universal-world-graph`) :
 | **World Physique** | Dépôt frère `brody-world-physique-obsidien-` | Lecture seule | Vérification dimensionnelle/physique des lois exécutables | **Aucune modification du dépôt frère** |
 | **Noyau souverain KX108** | Périmètre souverain Obsidia | Hors périmètre de mutation | Seule autorité de décision (`decision_authority = KX108_ONLY`) | `KX108=UNCHANGED` |
 | **Endpoints HTTP lecture seule** | `/v1/obsidia/v135/{status,journal,search}` | Lecture seule HTTP | Consultation de l'état, du journal et du graphe V1.35 depuis Stack Obsidia et les organes | `READ_ONLY_CONSUMER_MODE` |
+
+
+---
+
+## 5. Extension V1.36 — Alimentation autonome bornée du patrimoine & Qualification robuste
+
+Le service unique V1.35 a été enrichi sans créer aucun second service ni agent :
+
+### Commandes additionnelles (toutes les commandes V1.35 restent inchangées)
+
+```powershell
+# Exécuter un cycle borné d'alimentation du backlog patrimonial (202 341 entrées V1.34)
+.\scripts\uwg_autonomous_service.ps1 -Action pilot-cycle -MaxItems 70
+
+# Consulter le rapport d'avancement V1.36 (identique à GET /v1/obsidia/v136/progress)
+.\scripts\uwg_autonomous_service.ps1 -Action progress
+```
+
+### Configuration de périmètre et de budget (`data/derived/v135_service/v136_acquisition_budget.json`)
+
+- `unlimited_production_enabled: false` par défaut (aucun traitement illimité avant validation du pilote).
+- `max_backlog_items_per_cycle: 70`, `max_cycles_per_pilot: 3`, `min_free_disk_gb: 10.0`, `block_external_network: true`.
+- **Blocage réseau actif** (`ExternalNetworkGuardV136`) : bloque au niveau socket OS toute tentative non-loopback (`ExternalNetworkBlockedError`) et mesure le compteur réel d'appels externes (`0`).
+- **Qualification 7 slots + Anti-majorité** : vérifie `(sujet, prédicat, objet, portée de négation, quantification, temps/modalité, conditions)`, rejette les copies/quasi-reformulations et origines partagées, et refuse de trancher la vérité par majorité de sources (`HOLD_CONTESTED_NO_MAJORITY_TRUTH`).
+- **Réévaluation transitive par la file** : les dépendances `NEEDS_REEVALUATION_PREMISE_CHANGED` sont traitées réellement par des jobs `REEVALUATE_DEPENDENT` propagés transitivement (`A -> B -> C`), et les références en attente (`PENDING_REFERENCE_UNRESOLVED`) ré-entrent automatiquement dès l'arrivée d'une preuve locale substantielle.

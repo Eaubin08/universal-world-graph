@@ -1,0 +1,588 @@
+{
+  "version": "1.36",
+  "generated_at": "2026-12-24T03:24:30.016942+00:00",
+  "summary": {
+    "all_v136_proofs_passed": true,
+    "active_network_guard_proven": true,
+    "external_network_attempts_during_pilot": 0,
+    "cycles_completed": 3,
+    "backlog_examined_cumulative": 201,
+    "units_gain_initial_to_final": 34,
+    "pending_references_preserved_not_facts": 158,
+    "copy_and_scope_mismatch_rejected": true,
+    "anti_majority_truth_proven": true,
+    "transitive_reevaluation_proven": true,
+    "native_brody_sens_fr_parsed": true,
+    "native_brody_gms_21d_executed": true,
+    "brody_three_way_eval_passed": true,
+    "unlimited_production_enabled": false,
+    "canonical_db_intact": true,
+    "canonical_db_bytes": 3494367232,
+    "elapsed_seconds": 126.71
+  },
+  "budget_config": {
+    "version": "1.36",
+    "pilot_mode": true,
+    "unlimited_production_enabled": false,
+    "backlog_target_v134_documentary_entries": 202341,
+    "authorized_local_sources": [
+      "data/canonical/worldgraph.sqlite3 (read-only)",
+      "data/derived/v135_service/inbox (local drop)"
+    ],
+    "allowed_canonical_kinds": [
+      "concept",
+      "knowledge",
+      "assertion",
+      "semantic_proposition",
+      "evidence",
+      "doctrine_source_reference",
+      "memory_payload_reference_v027"
+    ],
+    "max_backlog_items_per_cycle": 70,
+    "max_cycles_per_pilot": 3,
+    "max_propositions_per_node": 3,
+    "min_free_disk_gb": 10.0,
+    "max_cpu_threads": 2,
+    "block_external_network": true,
+    "use_native_sens_gms": true
+  },
+  "initial_vs_final_state": {
+    "initial": {
+      "units_total": 10,
+      "units_by_status": {
+        "ACTIVE": 5,
+        "ACTIVE_CONTESTED_HOLD": 2,
+        "NEEDS_REEVALUATION_PREMISE_CHANGED": 1,
+        "SUPERSEDED_BY_SOURCE_REVISION": 1,
+        "SUPERSEDED_REVERSIBLE": 1
+      },
+      "derived_branches": 7,
+      "lexicon_terms": 162,
+      "backlog_examined_cumulative": 0,
+      "pending_references_by_status": {},
+      "quarantined_invalid_count": 0,
+      "contradictions_by_resolution": {
+        "HOLD_UNDECIDABLE_BOTH_PRESERVED": 1,
+        "RESOLVED_CORROBORATED_MAJORITY": 1
+      }
+    },
+    "final": {
+      "units_total": 44,
+      "units_by_status": {
+        "ACTIVE": 39,
+        "ACTIVE_CONTESTED_HOLD": 2,
+        "NEEDS_REEVALUATION_PREMISE_CHANGED": 1,
+        "SUPERSEDED_BY_SOURCE_REVISION": 1,
+        "SUPERSEDED_REVERSIBLE": 1
+      },
+      "derived_branches": 14,
+      "lexicon_terms": 345,
+      "backlog_examined_cumulative": 201,
+      "pending_references_by_status": {
+        "PENDING_REFERENCE_UNRESOLVED": 158
+      },
+      "quarantined_invalid_count": 0,
+      "contradictions_by_resolution": {
+        "HOLD_UNDECIDABLE_BOTH_PRESERVED": 1,
+        "RESOLVED_CORROBORATED_MAJORITY": 1
+      }
+    }
+  },
+  "pilot_cycles": [
+    {
+      "status": "CYCLE_COMPLETED",
+      "cycle_label": "v136_pilot_cycle_1",
+      "budget_items": 70,
+      "examined_in_cycle": 66,
+      "propositions_extracted": 22,
+      "units_ingested_new": 14,
+      "corroborations_verified": 0,
+      "copies_or_mismatches_rejected": 9,
+      "pending_references_added": 44,
+      "pending_references_resolved": 0,
+      "dependents_reevaluated": 0,
+      "quarantined_in_cycle": 0,
+      "external_network_attempts": 0,
+      "native_sens_units_parsed": 0,
+      "native_gms_vectors_computed": 22,
+      "native_locks_summary": {
+        "NATIVE_SENS_LOCK_NO_PREDICATE_UNITS_EN": 22,
+        "NATIVE_SENS_DECIPHER_LOCK_EN:ValueError:P4_P1_STRUCTURE_REQUIRED": 22,
+        "NATIVE_SENS_LOCK_QUANTIFIER_AND_TENSE_MODALITY_NOT_EXPOSED": 22
+      }
+    },
+    {
+      "status": "CYCLE_COMPLETED",
+      "cycle_label": "v136_pilot_cycle_2",
+      "budget_items": 70,
+      "examined_in_cycle": 70,
+      "propositions_extracted": 12,
+      "units_ingested_new": 10,
+      "corroborations_verified": 0,
+      "copies_or_mismatches_rejected": 6,
+      "pending_references_added": 58,
+      "pending_references_resolved": 0,
+      "dependents_reevaluated": 0,
+      "quarantined_in_cycle": 0,
+      "external_network_attempts": 0,
+      "native_sens_units_parsed": 0,
+      "native_gms_vectors_computed": 12,
+      "native_locks_summary": {
+        "NATIVE_SENS_LOCK_NO_PREDICATE_UNITS_EN": 12,
+        "NATIVE_SENS_DECIPHER_LOCK_EN:ValueError:P4_P1_STRUCTURE_REQUIRED": 12,
+        "NATIVE_SENS_LOCK_QUANTIFIER_AND_TENSE_MODALITY_NOT_EXPOSED": 12
+      }
+    },
+    {
+      "status": "CYCLE_COMPLETED",
+      "cycle_label": "v136_pilot_cycle_3",
+      "budget_items": 70,
+      "examined_in_cycle": 65,
+      "propositions_extracted": 9,
+      "units_ingested_new": 9,
+      "corroborations_verified": 0,
+      "copies_or_mismatches_rejected": 0,
+      "pending_references_added": 56,
+      "pending_references_resolved": 0,
+      "dependents_reevaluated": 0,
+      "quarantined_in_cycle": 0,
+      "external_network_attempts": 0,
+      "native_sens_units_parsed": 0,
+      "native_gms_vectors_computed": 9,
+      "native_locks_summary": {
+        "NATIVE_SENS_LOCK_NO_PREDICATE_UNITS_EN": 9,
+        "NATIVE_SENS_DECIPHER_LOCK_EN:ValueError:P4_P1_STRUCTURE_REQUIRED": 9,
+        "NATIVE_SENS_LOCK_QUANTIFIER_AND_TENSE_MODALITY_NOT_EXPOSED": 9
+      }
+    }
+  ],
+  "backlog_cursors": [
+    {
+      "cursor_name": "patrimony_kind:assertion",
+      "last_canonical_rowid": 35,
+      "examined_total": 30,
+      "extracted_propositions_total": 27,
+      "pending_references_total": 3,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:concept",
+      "last_canonical_rowid": 30,
+      "examined_total": 30,
+      "extracted_propositions_total": 0,
+      "pending_references_total": 30,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:doctrine_source_reference",
+      "last_canonical_rowid": 30,
+      "examined_total": 30,
+      "extracted_propositions_total": 0,
+      "pending_references_total": 30,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:evidence",
+      "last_canonical_rowid": 30,
+      "examined_total": 30,
+      "extracted_propositions_total": 3,
+      "pending_references_total": 27,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:knowledge",
+      "last_canonical_rowid": 31,
+      "examined_total": 30,
+      "extracted_propositions_total": 13,
+      "pending_references_total": 17,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:memory_payload_reference_v027",
+      "last_canonical_rowid": 30,
+      "examined_total": 30,
+      "extracted_propositions_total": 0,
+      "pending_references_total": 30,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    },
+    {
+      "cursor_name": "patrimony_kind:semantic_proposition",
+      "last_canonical_rowid": 66,
+      "examined_total": 21,
+      "extracted_propositions_total": 0,
+      "pending_references_total": 21,
+      "quarantined_total": 0,
+      "cycles_completed": 3
+    }
+  ],
+  "native_sens_gms_diagnostics": {
+    "fr_sample_sens_units": [
+      {
+        "id": "u1",
+        "predicate": "VALOIR",
+        "lemma": "valoir",
+        "surface": "vaut",
+        "pragmatic": "ASSERTED",
+        "subject": "chaleur latente vaporisation eau",
+        "object": "Argument(text='2257 kj kg', head='2257 kj kg', kind='NP', reference='LITERAL', antecedent=None, antecedent_unit=None, span=(49, 59))",
+        "negated": false
+      }
+    ],
+    "fr_sample_decipher_ok": true,
+    "fr_sample_gms_21d_layers": [
+      "authority_layer",
+      "cic_core_layer"
+    ],
+    "fr_sample_native_locks": [
+      "NATIVE_SENS_LOCK_QUANTIFIER_AND_TENSE_MODALITY_NOT_EXPOSED"
+    ],
+    "frame_status_distribution": {
+      "NATIVE_LOCK_QUALIFIED_FALLBACK_STRUCTURAL": 33,
+      "NATIVE_SENS_GMS_PARTIAL_WITH_QUALIFIED_LOCKS": 1
+    }
+  },
+  "section2_robust_corroboration_proof": {
+    "passed": true,
+    "copy_rejection": {
+      "status": "REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION",
+      "existing_unit_id": "u135_f7c3e482247e2e",
+      "independence_verdict": "NEAR_VERBATIM_COPY_OR_REFORMULATION",
+      "reason": "Near-verbatim similarity (dice=0.99, jaccard=1.00) without attested distinct origin/methodology.",
+      "independent_sources_incremented": false,
+      "native_sens_gms": {
+        "language": "en",
+        "native_sens_executed": true,
+        "native_sens_decipher_ok": false,
+        "native_gms_executed": true,
+        "sens_predicate_units": [],
+        "sens_quantity_predications": [],
+        "gms_active_layers": [
+          "authority_layer",
+          "cic_core_layer"
+        ],
+        "gms_vector_nonzero_axes": [
+          "2",
+          "3",
+          "17",
+          "18",
+          "19",
+          "21"
+        ],
+        "native_locks": [
+          "NATIVE_SENS_LOCK_NO_PREDICATE_UNITS_EN",
+          "NATIVE_SENS_DECIPHER_LOCK_EN:ValueError:P4_P1_STRUCTURE_REQUIRED",
+          "NATIVE_SENS_LOCK_QUANTIFIER_AND_TENSE_MODALITY_NOT_EXPOSED"
+        ],
+        "honest_status": "NATIVE_LOCK_QUALIFIED_FALLBACK_STRUCTURAL"
+      }
+    },
+    "shared_lineage_check": "INGESTED_AND_QUALIFIED",
+    "modality_quantifier_mismatch_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+    "true_independent_corroboration": {
+      "status": "CORROBORATED_BY_INDEPENDENT_SOURCE",
+      "independent_sources_count": 2,
+      "epistemic_stratum": "ATTESTED_CAUSALITY"
+    },
+    "anti_majority_2_vs_1_hold": {
+      "resolution_status": "HOLD_CONTESTED_NO_MAJORITY_TRUTH",
+      "winner_unit_id": null,
+      "both_preserved_active_contested": true
+    },
+    "explicit_refutation_resolution": {
+      "resolution_status": "RESOLVED_EXPLICIT_REFUTATION_REVERSIBLE",
+      "winner_unit_id": "u135_f7c3e482247e2e",
+      "superseded_unit_id": "u135_2d0a5964d752de",
+      "rollback_status": "CORRECTION_ROLLED_BACK_REVERSIBLY"
+    }
+  },
+  "section4_transitive_reeval_quarantine_reentry_proof": {
+    "passed": true,
+    "markdown_segmented_propositions_count": 4,
+    "invalid_inputs_quarantined": 1,
+    "file_modification_detected_and_revised_a": "SUPERSEDED_BY_SOURCE_REVISION",
+    "dependent_b_after_queue_reeval": {
+      "status": "REEVALUATED_PREMISE_SUPERSEDED_HOLD",
+      "gate": "HOLD_UPSTREAM_PREMISE_SUPERSEDED"
+    },
+    "transitive_dependent_c_after_queue_reeval": {
+      "status": "REEVALUATED_PREMISE_CONTESTED_HOLD",
+      "gate": "HOLD_UPSTREAM_PREMISE_CONTESTED"
+    },
+    "reevaluate_dependent_jobs_processed": 2,
+    "pending_reference_reentry_status": "RESOLVED_BY_NEW_LOCAL_EVIDENCE"
+  },
+  "section5_active_network_guard_probe": {
+    "passed": true,
+    "probe_target": "8.8.8.8:53",
+    "probe_error": "UWG_V136_EXTERNAL_NETWORK_BLOCKED:create_connection:8.8.8.8",
+    "probe_blocked_count": 1
+  },
+  "three_way_brody_evaluation": {
+    "passed": true,
+    "total_count": 3,
+    "passed_count": 3,
+    "restitution_count": 1,
+    "abstention_count": 1,
+    "genuine_inference_count": 1
+  },
+  "brody_cognitive_cases": [
+    {
+      "case_id": "v136_restitution_patrimony_backlog",
+      "category": "RESTITUTION",
+      "question": "Quelle est la chaleur latente de vaporisation de l'eau à 100 °C et 1 atm ?",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "SUCCESS",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 21357.04,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 11100.91,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.35 ASSERTION] Chaleur latente de vaporisation de l'eau (SENS FR) » — La chaleur latente de vaporisation de l'eau vaut 2257 kJ/kg à 100 °C et 1 atm. | Source: thermodynamics_fr_handbook_v136 | Arbres: T04,T11,T13 | Termes: quelle est chaleur latente vaporisation l'eau 100 atm [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T11, T13] (source : thermodynamics_fr_handbook_v136)\nReciprocal relation candidates from persisted UWG relations: 8 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 8,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v135:u135_cd76f8d8e48122"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T04",
+            "T11",
+            "T13"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T13",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "u135_cd76f8d8e48122"
+        ],
+        "uwg_candidates_count": 3,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": true,
+      "note": "Direct factual restitution from canonical patrimony backlog segmented by V1.36 pilot (honestly classified as RESTITUTION, not inflated as multi-step inference)."
+    },
+    {
+      "case_id": "v136_genuine_inference_anti_majority_hold",
+      "category": "GENUINE_INFERENCE",
+      "question": "Do arbuscular mycorrhizal fungi transfer bioavailable soil phosphorus to host plant roots?",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "CONTRADICTION_PRESERVED",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4467.42,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "CONTRADICTION_PRESERVED",
+        "receipt_execution_status": "CONTRADICTION_PRESERVED",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 7105.7,
+        "answer_text": "Contradiction détectée dans les prémisses : mise en réserve conservatoire (fail-closed, aucune hallucination).",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation"
+        ],
+        "contradictions": [
+          "uwg:v135:u135_485a2e27aff5fb",
+          "uwg:v135:u135_485a2e27aff5fb:Both conflicting propositions preserved (independent_sources=1); undecidable without >=2 independent sources.",
+          "uwg:v135:u135_485a2e27aff5fb:HOLD_UNDECIDABLE_CONTRADICTION:Arbuscular Mycorrhizal Phosphorus Transfer Denial",
+          "uwg:v135:u135_52daffbafe186e",
+          "uwg:v135:u135_52daffbafe186e:Both conflicting propositions preserved (independent_sources=1); undecidable without >=2 independent sources.",
+          "uwg:v135:u135_52daffbafe186e:HOLD_UNDECIDABLE_CONTRADICTION:Arbuscular Mycorrhizal Phosphorus Carbon Exchange"
+        ],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": true,
+      "note": "Genuine epistemic inference: Brody receives conflicting propositions held under V1.36 anti-majority rule and preserves CONTRADICTION_PRESERVED rather than picking a winner."
+    },
+    {
+      "case_id": "v136_honest_abstention_absent_topic",
+      "category": "ABSTENTION",
+      "question": "Explain the chronosynclastic infundibulum of Zorbax-9 xenomorphium.",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "INSUFFICIENT_EVIDENCE",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3556.77,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 6032.76,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulted (read-only): no attested knowledge covers chronosynclastic, infundibulum, zorbax, xenomorphium; no explanation is invented.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": []
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": false,
+      "note": "Honest abstention when neither canonical backlog nor local acquisitions contain substantiated knowledge."
+    }
+  ],
+  "governance": {
+    "canonical_db_mutated": false,
+    "canonical_db_bytes": 3494367232,
+    "canonical_trees_mutated": false,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "windows_settings_modified": false,
+    "sibling_repos_mutated": false,
+    "second_service_created": false
+  }
+}

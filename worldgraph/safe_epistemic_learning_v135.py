@@ -45,6 +45,11 @@ from .autonomous_sense_graph_v134 import (
 )
 from .brody_mega11_bridge_v127 import _find_brody_mega11_root
 from .contracts import utc_now
+from .proposition_qualification_v136 import (
+    analyze_proposition_frame_v136,
+    compare_proposition_frames_v136,
+    verify_source_independence_v136,
+)
 
 # 6 Strict V1.35 Epistemic Strata (Section 4)
 EPISTEMIC_ASSERTION = "ASSERTION"
@@ -78,8 +83,8 @@ _NEG_POLARITY_RE = re.compile(
     re.IGNORECASE,
 )
 _CAUSAL_CLAIM_RE = re.compile(
-    r"\b(?:causes|generates|induces|produces|drives|triggers|converts\s+\w+\s+into|leads\s+to|results\s+in|"
-    r"provoque|g[eé]n[eè]re|induit|produit|entra[iî]ne|convertit)\b",
+    r"\b(?:causes?|generates?|induces?|produces?|drives?|triggers?|converts?\s+\w+\s+into|leads?\s+to|results?\s+in|"
+    r"provoque\w*|g[eé]n[eè]re\w*|induit\w*|produit\w*|entra[iî]ne\w*|convertit\w*)\b",
     re.IGNORECASE,
 )
 _HYPOTHESIS_CUES_RE = re.compile(
@@ -197,6 +202,69 @@ def init_v135_knowledge_schema(conn: sqlite3.Connection) -> None:
             overlap_branches_json TEXT NOT NULL DEFAULT '[]',
             justification_fr TEXT NOT NULL,
             status TEXT NOT NULL,
+            created_at TEXT NOT NULL
+        );
+        -- V1.36 additive tables inside the SAME service database (zero second service!)
+        CREATE TABLE IF NOT EXISTS v136_proposition_frames (
+            unit_id TEXT PRIMARY KEY,
+            frame_json TEXT NOT NULL,
+            lineage_json TEXT NOT NULL DEFAULT '{}',
+            native_sens_status TEXT NOT NULL DEFAULT 'NOT_RUN',
+            native_locks_json TEXT NOT NULL DEFAULT '[]',
+            created_at TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS v136_pending_references (
+            ref_id TEXT PRIMARY KEY,
+            canonical_node_id TEXT NOT NULL UNIQUE,
+            kind TEXT NOT NULL,
+            title TEXT NOT NULL,
+            domain TEXT NOT NULL,
+            source_id TEXT NOT NULL,
+            subject_tokens_json TEXT NOT NULL,
+            reason TEXT NOT NULL,
+            status TEXT NOT NULL DEFAULT 'PENDING_REFERENCE_UNRESOLVED',
+            resolved_by_unit_id TEXT,
+            created_at TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_v136_pref_status ON v136_pending_references(status);
+        CREATE INDEX IF NOT EXISTS idx_v136_pref_dom ON v136_pending_references(domain);
+        CREATE TABLE IF NOT EXISTS v136_quarantine (
+            quarantine_id TEXT PRIMARY KEY,
+            source_ref TEXT NOT NULL,
+            reason TEXT NOT NULL,
+            raw_excerpt TEXT NOT NULL,
+            created_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS v136_backlog_cursor (
+            cursor_name TEXT PRIMARY KEY,
+            last_canonical_rowid INTEGER NOT NULL DEFAULT 0,
+            total_canonical_backlog_target INTEGER NOT NULL DEFAULT 202341,
+            examined_total INTEGER NOT NULL DEFAULT 0,
+            extracted_propositions_total INTEGER NOT NULL DEFAULT 0,
+            pending_references_total INTEGER NOT NULL DEFAULT 0,
+            quarantined_total INTEGER NOT NULL DEFAULT 0,
+            cycles_completed INTEGER NOT NULL DEFAULT 0,
+            updated_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS v136_pilot_cycles (
+            cycle_seq INTEGER PRIMARY KEY AUTOINCREMENT,
+            cycle_label TEXT NOT NULL,
+            budget_items INTEGER NOT NULL,
+            examined_in_cycle INTEGER NOT NULL,
+            propositions_extracted INTEGER NOT NULL,
+            units_ingested_new INTEGER NOT NULL,
+            corroborations_verified INTEGER NOT NULL,
+            copies_or_mismatches_rejected INTEGER NOT NULL,
+            pending_references_added INTEGER NOT NULL,
+            pending_references_resolved INTEGER NOT NULL,
+            dependents_reevaluated INTEGER NOT NULL,
+            quarantined_in_cycle INTEGER NOT NULL,
+            external_network_attempts INTEGER NOT NULL,
+            native_sens_units_parsed INTEGER NOT NULL,
+            native_gms_vectors_computed INTEGER NOT NULL,
+            native_locks_summary_json TEXT NOT NULL DEFAULT '{}',
             created_at TEXT NOT NULL
         );
         """
@@ -436,6 +504,201 @@ def _infer_effective_trees_from_v134(
     return top_t, "VERIFIED_TREE34_ATTACHED"
 
 
+def _load_or_build_unit_frame_v136(
+    conn: sqlite3.Connection,
+    unit_id: str,
+    title: str,
+    text: str,
+    conditions: list[str],
+    hypotheses: list[str],
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    row = conn.execute("SELECT frame_json, lineage_json FROM v136_proposition_frames WHERE unit_id=?", (unit_id,)).fetchone()
+    if row:
+        return _safe_json(row[0], {}), _safe_json(row[1], {})
+    fr = analyze_proposition_frame_v136(title, text, conditions=conditions, hypotheses=hypotheses, use_native_sens_gms=False)
+    return fr, {}
+
+
+def _table_exists(conn: sqlite3.Connection, table_name: str) -> bool:
+    r = conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table_name,)).fetchone()
+    return r is not None
+
+
+def _enqueue_dependent_reeval_jobs(conn: sqlite3.Connection, dependent_ids: list[str], trigger_premise_id: str, reason: str, now_ts: str) -> int:
+    """Enqueue real `REEVALUATE_DEPENDENT` jobs into `v135_queue` so the daemon processes them transitively!"""
+    if not dependent_ids or not _table_exists(conn, "v135_queue"):
+        return 0
+    enqueued = 0
+    for duid in dependent_ids:
+        jid = "reeval136_" + _sha256(f"{duid}|{trigger_premise_id}|{reason}|{now_ts[:19]}")[:16]
+        payload = {
+            "job_type": "REEVALUATE_DEPENDENT",
+            "dependent_unit_id": duid,
+            "trigger_premise_id": trigger_premise_id,
+            "reason": reason,
+        }
+        cur = conn.execute(
+            """
+            INSERT OR IGNORE INTO v135_queue
+            (job_id, source_path, file_sha256, payload_json, status, attempts, max_retries, created_at, updated_at)
+            VALUES (?, ?, ?, ?, 'PENDING', 0, 3, ?, ?)
+            """,
+            (jid, f"reeval:{duid}", _sha256(jid), json.dumps(payload, ensure_ascii=False), now_ts, now_ts),
+        )
+        if cur.rowcount > 0:
+            enqueued += 1
+    return enqueued
+
+
+def record_pending_reference_v136(
+    conn: sqlite3.Connection,
+    *,
+    canonical_node_id: str,
+    kind: str,
+    title: str,
+    domain: str,
+    source_id: str,
+    reason: str,
+) -> dict[str, Any]:
+    """Persist an unresolved bibliographic/canonical reference WITHOUT promoting it to a fact (Section 1)."""
+    now_ts = utc_now()
+    ref_id = "pref136_" + _sha256(canonical_node_id)[:14]
+    dom_norm = re.sub(r"[^a-z0-9_]+", "_", fold_accents(domain or "canonical_patrimony").lower()).strip("_") or "canonical_patrimony"
+    subj_toks = [t for t in tokenize_content_words(f"{title} {domain}") if len(t) >= 3][:12]
+    conn.execute(
+        """
+        INSERT OR IGNORE INTO v136_pending_references
+        (ref_id, canonical_node_id, kind, title, domain, source_id, subject_tokens_json, reason, status, created_at, updated_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'PENDING_REFERENCE_UNRESOLVED', ?, ?)
+        """,
+        (ref_id, canonical_node_id, kind, title[:150], dom_norm, source_id[:140], json.dumps(subj_toks), reason[:120], now_ts, now_ts),
+    )
+    return {"status": "PENDING_REFERENCE_UNRESOLVED", "ref_id": ref_id, "canonical_node_id": canonical_node_id, "reason": reason}
+
+
+def recheck_pending_references_v136(
+    conn: sqlite3.Connection,
+    *,
+    new_unit_id: str,
+    domain_norm: str,
+    subject_tokens: list[str],
+    now_ts: str,
+) -> list[dict[str, Any]]:
+    """Section 4: Allow previously unresolved pending references to re-enter automatically when matching
+    substantive local evidence becomes available!"""
+    if not _table_exists(conn, "v136_pending_references"):
+        return []
+    new_toks = set(subject_tokens)
+    if len(new_toks) < 2:
+        return []
+    rows = conn.execute(
+        """
+        SELECT ref_id, canonical_node_id, title, domain, subject_tokens_json
+        FROM v136_pending_references
+        WHERE status='PENDING_REFERENCE_UNRESOLVED' AND (domain=? OR domain='canonical_patrimony')
+        LIMIT 200
+        """,
+        (domain_norm,),
+    ).fetchall()
+    resolved: list[dict[str, Any]] = []
+    for ref_id, cnid, rtitle, rdom, rtoks_j in rows:
+        rtoks = set(_safe_json(rtoks_j, []))
+        shared = sorted(new_toks & rtoks)
+        if len(shared) >= 2 and (len(shared) / max(1, min(len(new_toks), len(rtoks))) >= 0.45):
+            conn.execute(
+                """
+                UPDATE v136_pending_references
+                SET status='RESOLVED_BY_NEW_LOCAL_EVIDENCE', resolved_by_unit_id=?, updated_at=?
+                WHERE ref_id=?
+                """,
+                (new_unit_id, now_ts, ref_id),
+            )
+            rel_id = "rel136_ref_" + _sha256(f"{ref_id}|{new_unit_id}")[:12]
+            conn.execute(
+                """
+                INSERT OR IGNORE INTO v135_relations
+                (rel_id, source_unit_id, target_unit_id, relation_type, sense_resolution_label, directionality, independent_evidence_json, status, created_at)
+                VALUES (?, ?, ?, 'REFERENCE_RESOLVED_BY_LOCAL_EVIDENCE', ?, 'DIRECTED_EVIDENCE', ?, 'ACTIVE', ?)
+                """,
+                (rel_id, ref_id, new_unit_id, SENSE_CONTEXTUAL_IDENTITY, json.dumps({"canonical_node_id": cnid, "shared_tokens": shared}), now_ts),
+            )
+            resolved.append({"ref_id": ref_id, "canonical_node_id": cnid, "resolved_by_unit_id": new_unit_id, "shared_tokens": shared})
+    return resolved
+
+
+def process_reevaluate_dependent_v136(
+    conn: sqlite3.Connection,
+    dependent_unit_id: str,
+    *,
+    visited: set[str] | None = None,
+) -> dict[str, Any]:
+    """Section 4: Actually process `NEEDS_REEVALUATION_PREMISE_CHANGED` inside the persistent queue and
+    propagate transitively across multi-hop derivations (A -> B -> C) with cycle protection!"""
+    now_ts = utc_now()
+    seen = visited if visited is not None else set()
+    if dependent_unit_id in seen:
+        return {"status": "CYCLE_GUARD_STOPPED", "unit_id": dependent_unit_id}
+    seen.add(dependent_unit_id)
+
+    dep_row = conn.execute("SELECT status, promotion_gate FROM v135_units WHERE unit_id=?", (dependent_unit_id,)).fetchone()
+    if not dep_row:
+        return {"status": "DEPENDENT_NOT_FOUND", "unit_id": dependent_unit_id}
+
+    prem_rows = conn.execute(
+        """
+        SELECT e.premise_unit_id, u.status, u.promotion_gate
+        FROM v135_dependency_edges e
+        LEFT JOIN v135_units u ON u.unit_id = e.premise_unit_id
+        WHERE e.dependent_unit_id=? AND e.status='ACTIVE'
+        """,
+        (dependent_unit_id,),
+    ).fetchall()
+
+    prem_statuses = {r[0]: (r[1] or "MISSING", r[2] or "") for r in prem_rows}
+    if any(st in ("SUPERSEDED_REVERSIBLE", "SUPERSEDED_BY_SOURCE_REVISION") for st, _ in prem_statuses.values()):
+        new_st = "REEVALUATED_PREMISE_SUPERSEDED_HOLD"
+        new_gate = "HOLD_UPSTREAM_PREMISE_SUPERSEDED"
+    elif any(st in ("ACTIVE_CONTESTED_HOLD", "REEVALUATED_PREMISE_CONTESTED_HOLD", "REEVALUATED_PREMISE_SUPERSEDED_HOLD") for st, _ in prem_statuses.values()):
+        new_st = "REEVALUATED_PREMISE_CONTESTED_HOLD"
+        new_gate = "HOLD_UPSTREAM_PREMISE_CONTESTED"
+    elif any(st == "NEEDS_REEVALUATION_PREMISE_CHANGED" for st, _ in prem_statuses.values()):
+        new_st = "NEEDS_REEVALUATION_PREMISE_CHANGED"
+        new_gate = "PENDING_UPSTREAM_REEVALUATION"
+    else:
+        new_st = "ACTIVE"
+        new_gate = "REEVALUATED_PREMISES_ACTIVE"
+
+    conn.execute(
+        "UPDATE v135_units SET status=?, promotion_gate=?, updated_at=? WHERE unit_id=?",
+        (new_st, new_gate, now_ts, dependent_unit_id),
+    )
+
+    # Transitively mark & enqueue downstream dependents (B -> C)!
+    downstream = [
+        r[0]
+        for r in conn.execute(
+            "SELECT dependent_unit_id FROM v135_dependency_edges WHERE premise_unit_id=? AND status='ACTIVE'",
+            (dependent_unit_id,),
+        ).fetchall()
+        if r[0] not in seen
+    ]
+    for ds_id in downstream:
+        conn.execute(
+            "UPDATE v135_units SET status='NEEDS_REEVALUATION_PREMISE_CHANGED', promotion_gate='TRANSITIVE_UPSTREAM_CHANGED', updated_at=? WHERE unit_id=?",
+            (now_ts, ds_id),
+        )
+    enqueued_next = _enqueue_dependent_reeval_jobs(conn, downstream, dependent_unit_id, f"TRANSITIVE_FROM:{new_st}", now_ts)
+    return {
+        "status": "DEPENDENT_REEVALUATED",
+        "unit_id": dependent_unit_id,
+        "new_status": new_st,
+        "new_promotion_gate": new_gate,
+        "upstream_premises": prem_statuses,
+        "downstream_dependents_enqueued": downstream,
+        "downstream_jobs_added": enqueued_next,
+    }
+
+
 def ingest_and_qualify_unit_v135(
     conn: sqlite3.Connection,
     *,
@@ -448,31 +711,45 @@ def ingest_and_qualify_unit_v135(
     revision_of_source: str | None = None,
     depends_on_unit_ids: list[str] | None = None,
     v134_db_path: Path | None = DEFAULT_V134_DB_PATH,
+    lineage: dict[str, Any] | None = None,
+    structured_spo: dict[str, Any] | None = None,
+    explicit_refutation: dict[str, Any] | None = None,
+    use_native_sens_gms: bool = True,
 ) -> dict[str, Any]:
-    """Safe, verifiable, idempotent ingestion & epistemic qualification (Section 4 & Section 5).
+    """V1.35 + V1.36 Safe, verifiable, idempotent ingestion & epistemic qualification.
 
-    - Idempotent: identical `(source_origin_family, quote_sha256)` never duplicates!
-    - Independent Corroboration: a SECOND independent source corroborating an existing proposition
-      upgrades `independent_sources_count` (`1 -> 2+`), lifts `promotion_gate` to `CORROBORATED_INDEPENDENT`,
-      and (if explicit causal mechanism is attested by `>= 2` independent sources) upgrades to `ATTESTED_CAUSALITY`!
-    - Automatic Contradiction Detection (NO blind `contradicts_unit_id`!):
-      Detects propositions on the same object, same context, compatible hypotheses, and opposite polarity:
-        * Equal/insufficient evidence -> PRESERVES BOTH (`ACTIVE_CONTESTED_HOLD`) + `HOLD_UNDECIDABLE_CONTRADICTION`!
-        * Strictly superior independent corroboration (`>= 2` vs `1`) -> JUSTIFIED, REVERSIBLE correction
-          (`SUPERSEDED_REVERSIBLE`) + dependency propagation to `v135_dependency_edges`!
+    V1.36 Rigor Upgrades (Sections 2, 3 & 4):
+      - Strict 7-slot proposition identity (subject, predicate, object, negation_scope,
+        quantification, tense_modality, conditions) using real native Brody SENS/GMS when available.
+      - True source independence check: rejects verbatim copies, near-verbatim reformulations,
+        same origin family, and shared upstream provenance (`derived_from` / `cites_origin`).
+      - NEVER decides truth by majority of sources: conflicting propositions remain preserved in
+        `HOLD_CONTESTED_NO_MAJORITY_TRUTH` (`ACTIVE_CONTESTED_HOLD`) even when 2+ vs 1!
+      - Reversible supersession ONLY on explicit epistemic refutation/retraction or source revision,
+        enqueuing real transitive `REEVALUATE_DEPENDENT` jobs in `v135_queue`!
+      - Automatically re-checks `v136_pending_references` whenever matching new local evidence arrives.
     """
     now_ts = utc_now()
     struct = analyze_proposition_structure_v135(
         title, source_text_verbatim, domain=domain, conditions=conditions, hypotheses=hypotheses
     )
+    frame_v136 = analyze_proposition_frame_v136(
+        title,
+        source_text_verbatim,
+        conditions=struct["conditions"],
+        hypotheses=struct["hypotheses"],
+        structured_spo=structured_spo,
+        use_native_sens_gms=use_native_sens_gms,
+    )
+    lineage_meta = dict(lineage or {})
     qsha = _sha256(f"{title.strip().lower()}|{source_text_verbatim.strip().lower()}")
     src_family = _extract_source_origin_family(source_id)
     idemp_key = _sha256(f"{src_family}|{qsha}")
     dom_norm = struct["domain_norm"]
-    subj_toks = struct["subject_tokens"]
-    polarity = struct["polarity"]
+    subj_toks = list(dict.fromkeys(frame_v136["subject_tokens"] + struct["subject_tokens"]))[:14]
+    polarity = frame_v136["polarity"]
 
-    # 1. Idempotency check: if exact same `(src_family, qsha)` already ingested -> zero duplicate!
+    # 1. Idempotency check: exact same `(src_family, qsha)` never duplicates!
     existing_exact = conn.execute(
         "SELECT unit_id, epistemic_stratum, independent_sources_count, promotion_gate, status FROM v135_units WHERE idempotency_key=?",
         (idemp_key,),
@@ -485,61 +762,94 @@ def ingest_and_qualify_unit_v135(
             "independent_sources_count": existing_exact[2],
             "promotion_gate": existing_exact[3],
             "unit_status": existing_exact[4],
+            "native_sens_gms": frame_v136["native_sens_gms"],
         }
 
-    # 2. Check if another INDEPENDENT source already stated the exact same proposition (same polarity & >= 65% subject overlap in same domain)
-    # OR if a REVISION of the same source updates a prior version!
+    # 2. Compare against active/contested units in the same domain using V1.36 7-slot frame + true independence!
     same_domain_rows = conn.execute(
         """
         SELECT unit_id, title, source_text_verbatim, epistemic_stratum, polarity, subject_signature_json,
-               hypotheses_json, independent_sources_json, independent_sources_count, status, revision
+               conditions_json, hypotheses_json, independent_sources_json, independent_sources_count, status, revision
         FROM v135_units
         WHERE domain = ? AND status IN ('ACTIVE', 'ACTIVE_CONTESTED_HOLD')
         """,
         (dom_norm,),
     ).fetchall()
 
-    subj_set = set(subj_toks)
     corroborated_existing_uid: str | None = None
+    independence_rejection: dict[str, Any] | None = None
+    scope_mismatch_notes: list[dict[str, Any]] = []
     revised_existing_uid: str | None = None
     contradiction_candidates: list[dict[str, Any]] = []
 
     for r in same_domain_rows:
-        ouid, otitle, otext, ostratum, opol, osubj_j, ohyp_j, osrcs_j, osrc_cnt, ost, orev = r
-        osubj_set = set(_safe_json(osubj_j, []))
-        shared_obj = sorted(subj_set & osubj_set)
-        min_len = max(1, min(len(subj_set), len(osubj_set)))
-        overlap_ratio = len(shared_obj) / min_len
-        ohyp = _safe_json(ohyp_j, [])
+        ouid, otitle, otext, ostratum, opol, osubj_j, ocond_j, ohyp_j, osrcs_j, osrc_cnt, ost, orev = r
         osrcs = _safe_json(osrcs_j, [])
         osrc_fams = {_extract_source_origin_family(s) for s in osrcs}
+        oframe, olineage = _load_or_build_unit_frame_v136(
+            conn, ouid, otitle, otext, _safe_json(ocond_j, []), _safe_json(ohyp_j, [])
+        )
 
-        # Case A: Source revision of an existing unit from the same source family
-        if revision_of_source and _extract_source_origin_family(revision_of_source) in osrc_fams and overlap_ratio >= 0.35:
+        # Case A: Explicit source revision from the same source family
+        osubj_set = set(_safe_json(osubj_j, []))
+        shared_rev = sorted(set(subj_toks) & osubj_set)
+        rev_ov = len(shared_rev) / max(1, min(len(subj_toks), len(osubj_set))) if subj_toks and osubj_set else 0.0
+        if revision_of_source and _extract_source_origin_family(revision_of_source) in osrc_fams and rev_ov >= 0.35:
             revised_existing_uid = ouid
             continue
 
-        if len(shared_obj) >= 3 and overlap_ratio >= 0.40 and _hypotheses_compatible(struct["hypotheses"], ohyp):
-            if opol == polarity and src_family not in osrc_fams and overlap_ratio >= 0.55:
-                # Independent corroboration of the SAME proposition from a genuinely distinct source!
-                corroborated_existing_uid = ouid
-            elif opol != polarity:
-                # AUTOMATIC CONTRADICTION DETECTED: same object, same context, compatible hypotheses, opposite polarity!
-                contradiction_candidates.append(
-                    {
-                        "other_unit_id": ouid,
-                        "other_title": otitle,
-                        "other_sources_count": int(osrc_cnt),
-                        "other_sources": osrcs,
-                        "other_stratum": ostratum,
-                        "shared_object_tokens": shared_obj,
-                    }
-                )
+        # Case B: Strict 7-slot proposition frame comparison!
+        cmp_res = compare_proposition_frames_v136(frame_v136, oframe)
+        rel_kind = cmp_res["relation"]
 
-    # 2a. If genuinely corroborated by a SECOND independent source -> upgrade existing unit!
+        if rel_kind == "IDENTICAL_PROPOSITION_FRAME":
+            # MUST verify TRUE source independence (reject copies, near-verbatim reformulations, shared origins!)
+            ind_checks = [
+                verify_source_independence_v136(
+                    source_id_a=source_id,
+                    text_a=source_text_verbatim,
+                    lineage_a=lineage_meta,
+                    source_id_b=str(os_id),
+                    text_b=otext,
+                    lineage_b=olineage,
+                )
+                for os_id in osrcs
+            ]
+            all_ind = all(ic["independent"] for ic in ind_checks)
+            if all_ind:
+                corroborated_existing_uid = ouid
+            else:
+                first_fail = next(ic for ic in ind_checks if not ic["independent"])
+                independence_rejection = {
+                    "candidate_existing_unit_id": ouid,
+                    "verdict": first_fail["verdict"],
+                    "reason": first_fail["reason"],
+                }
+        elif rel_kind == "INCOMPATIBLE_CONTRADICTION":
+            contradiction_candidates.append(
+                {
+                    "other_unit_id": ouid,
+                    "other_title": otitle,
+                    "other_sources_count": int(osrc_cnt),
+                    "other_sources": osrcs,
+                    "other_stratum": ostratum,
+                    "shared_object_tokens": cmp_res["shared_tokens"],
+                    "comparison_reason": cmp_res["reason"],
+                }
+            )
+        elif rel_kind in ("SCOPE_OR_MODALITY_MISMATCH_CANDIDATE", "MODAL_TENSION_CANDIDATE"):
+            scope_mismatch_notes.append(
+                {
+                    "other_unit_id": ouid,
+                    "relation": rel_kind,
+                    "reason": cmp_res["reason"],
+                }
+            )
+
+    # 2a. If genuinely corroborated by an INDEPENDENT non-copy origin with IDENTICAL 7-slot proposition frame:
     if corroborated_existing_uid:
         row_e = conn.execute(
-            "SELECT independent_sources_json, epistemic_stratum, conditions_json, source_text_verbatim FROM v135_units WHERE unit_id=?",
+            "SELECT independent_sources_json, epistemic_stratum, conditions_json, source_text_verbatim, status FROM v135_units WHERE unit_id=?",
             (corroborated_existing_uid,),
         ).fetchone()
         srcs = list(_safe_json(row_e[0], []))
@@ -548,30 +858,49 @@ def ingest_and_qualify_unit_v135(
         new_strat = row_e[1]
         if new_cnt >= 2 and struct["has_causal_claim"] and _CAUSAL_CLAIM_RE.search(row_e[3] or ""):
             new_strat = EPISTEMIC_ATTESTED_CAUSALITY
-        new_gate = "CORROBORATED_INDEPENDENT" if new_cnt >= 2 else "CANDIDATE_SINGLE_SOURCE"
+        # CRITICAL V1.36 RULE: If unit is currently contested (`ACTIVE_CONTESTED_HOLD`), NEVER declare it winner by majority!
+        if row_e[4] == "ACTIVE_CONTESTED_HOLD":
+            new_gate = "HOLD_CONTESTED_NO_MAJORITY_TRUTH"
+            re_eval = _reevaluate_contradictions_for_unit(
+                conn, corroborated_existing_uid, now_ts, explicit_refutation=explicit_refutation
+            )
+        else:
+            new_gate = "CORROBORATED_INDEPENDENT" if new_cnt >= 2 else "CANDIDATE_SINGLE_SOURCE"
+            re_eval = []
         conn.execute(
             "UPDATE v135_units SET independent_sources_json=?, independent_sources_count=?, epistemic_stratum=?, promotion_gate=?, updated_at=? WHERE unit_id=?",
             (json.dumps(srcs, ensure_ascii=False), new_cnt, new_strat, new_gate, now_ts, corroborated_existing_uid),
         )
-        # Re-evaluate any previously undecidable contradictions involving this now-corroborated unit!
-        resolved_contras = _reevaluate_contradictions_for_unit(conn, corroborated_existing_uid, now_ts)
         return {
             "status": "CORROBORATED_BY_INDEPENDENT_SOURCE",
             "unit_id": corroborated_existing_uid,
             "independent_sources_count": new_cnt,
             "epistemic_stratum": new_strat,
             "promotion_gate": new_gate,
-            "contradictions_reevaluated": resolved_contras,
+            "majority_rule_refused": row_e[4] == "ACTIVE_CONTESTED_HOLD" and not explicit_refutation,
+            "contradictions_reevaluated": re_eval,
+            "native_sens_gms": frame_v136["native_sens_gms"],
         }
 
-    # 3. Insert new unit (or source revision) cleanly!
+    # 2b. If a COPY / NEAR-VERBATIM REFORMULATION / SHARED-ORIGIN duplicate was rejected as non-independent:
+    if independence_rejection and not contradiction_candidates and not revised_existing_uid:
+        return {
+            "status": "REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION",
+            "existing_unit_id": independence_rejection["candidate_existing_unit_id"],
+            "independence_verdict": independence_rejection["verdict"],
+            "reason": independence_rejection["reason"],
+            "independent_sources_incremented": False,
+            "native_sens_gms": frame_v136["native_sens_gms"],
+        }
+
+    # 3. Insert new unit (or source revision) cleanly + persist V1.36 7-slot frame!
     eff_trees, att_st = _infer_effective_trees_from_v134(title, source_text_verbatim, dom_norm, v134_db_path=v134_db_path)
     new_uid = "u135_" + _sha256(f"{idemp_key}|{now_ts}")[:14]
-    init_gate = "CANDIDATE_SINGLE_SOURCE"
+    init_gate = "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT" if scope_mismatch_notes else "CANDIDATE_SINGLE_SOURCE"
     init_status = "ACTIVE"
     if contradiction_candidates:
-        # Undecidable until independent corroboration proves superiority -> HOLD both!
-        init_gate = "HOLD_UNDECIDABLE_CONTRADICTION"
+        # V1.36: NEVER decide truth by source majority -> HOLD both unless explicit formal refutation/retraction!
+        init_gate = "HOLD_CONTESTED_NO_MAJORITY_TRUTH"
         init_status = "ACTIVE_CONTESTED_HOLD"
 
     conn.execute(
@@ -586,8 +915,8 @@ def ingest_and_qualify_unit_v135(
         (
             new_uid, idemp_key, title[:150], dom_norm, source_text_verbatim[:600], qsha,
             struct["initial_stratum"], polarity, json.dumps(subj_toks, ensure_ascii=False),
-            json.dumps(struct["conditions"], ensure_ascii=False),
-            json.dumps(struct["hypotheses"], ensure_ascii=False),
+            json.dumps(frame_v136["conditions"], ensure_ascii=False),
+            json.dumps(frame_v136["hypotheses"], ensure_ascii=False),
             json.dumps([source_id], ensure_ascii=False),
             json.dumps(eff_trees), att_st, init_gate, init_status, now_ts, now_ts,
         ),
@@ -595,6 +924,22 @@ def ingest_and_qualify_unit_v135(
     conn.execute(
         "INSERT INTO v135_units_fts(unit_id, title, domain, body) VALUES (?, ?, ?, ?)",
         (new_uid, title[:150], dom_norm, source_text_verbatim[:600]),
+    )
+    conn.execute(
+        """
+        INSERT OR REPLACE INTO v136_proposition_frames
+        (unit_id, frame_json, lineage_json, native_sens_status, native_locks_json, created_at, updated_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        """,
+        (
+            new_uid,
+            json.dumps({k: v for k, v in frame_v136.items() if k != "native_sens_gms"}, ensure_ascii=False),
+            json.dumps(lineage_meta, ensure_ascii=False),
+            str(frame_v136["native_sens_gms"].get("honest_status") or "UNKNOWN"),
+            json.dumps(frame_v136["native_sens_gms"].get("native_locks") or [], ensure_ascii=False),
+            now_ts,
+            now_ts,
+        ),
     )
 
     # Record explicit dependency edges if provided
@@ -604,7 +949,7 @@ def ingest_and_qualify_unit_v135(
             (new_uid, dep_id),
         )
 
-    # 4. Handle source revision cleanly (reversible supersession + propagate re-evaluation to dependents!)
+    # 4. Handle source revision cleanly (reversible supersession + enqueue transitive dependent re-evaluation!)
     propagated_dependents: list[str] = []
     if revised_existing_uid:
         conn.execute(
@@ -614,22 +959,37 @@ def ingest_and_qualify_unit_v135(
         conn.execute("UPDATE v135_units SET revision = revision + 1 WHERE unit_id=?", (new_uid,))
         propagated_dependents = _propagate_invalidation_to_dependents(conn, revised_existing_uid, now_ts, "PREMISE_SOURCE_REVISED")
 
-    # 5. Record automatically detected contradictions (HOLD if undecidable, never blind invalidation!)
+    # 5. Record automatically detected contradictions (STRICT NO-MAJORITY-RULE TRUTH in V1.36!)
     recorded_contras: list[dict[str, Any]] = []
+    valid_refutation_types = {"EXECUTED_LAW_COUNTEREXAMPLE", "FORMAL_PROOF_REFUTATION", "SOURCE_RETRACTION"}
+    has_explicit_ref = bool(
+        isinstance(explicit_refutation, dict)
+        and str(explicit_refutation.get("proof_type") or "") in valid_refutation_types
+        and str(explicit_refutation.get("evidence_ref") or "").strip()
+    )
     for cc_info in contradiction_candidates:
         ouid = cc_info["other_unit_id"]
         cid = "ctr135_" + _sha256(f"{min(new_uid, ouid)}|{max(new_uid, ouid)}")[:14]
-        # New unit has 1 source; if the OTHER unit ALREADY has >= 2 independent sources, the OTHER unit wins (reversible)!
-        if cc_info["other_sources_count"] >= 2:
-            res_st = "RESOLVED_CORROBORATED_MAJORITY"
-            winner, superseded = ouid, new_uid
-            just = f"Contradiction résolue de manière réversible : {ouid} est corroboré par {cc_info['other_sources_count']} sources indépendantes contre 1 source unique pour {new_uid}."
-            conn.execute("UPDATE v135_units SET status='SUPERSEDED_REVERSIBLE', promotion_gate='SUPERSEDED_BY_CORROBORATED', updated_at=? WHERE unit_id=?", (now_ts, new_uid))
+        if has_explicit_ref:
+            res_st = "RESOLVED_EXPLICIT_REFUTATION_REVERSIBLE"
+            winner, superseded = new_uid, ouid
+            just = (
+                f"Correction réversible sur réfutation épistémique explicite ({explicit_refutation.get('proof_type')}, "
+                f"ref={explicit_refutation.get('evidence_ref')}) : {ouid} remplacé réversiblement par {new_uid}."
+            )
+            conn.execute("UPDATE v135_units SET status='ACTIVE', promotion_gate='VERIFIED_EXPLICIT_REFUTATION', updated_at=? WHERE unit_id=?", (now_ts, new_uid))
+            conn.execute("UPDATE v135_units SET status='SUPERSEDED_REVERSIBLE', promotion_gate='SUPERSEDED_BY_EXPLICIT_REFUTATION', updated_at=? WHERE unit_id=?", (now_ts, ouid))
+            propagated_dependents.extend(_propagate_invalidation_to_dependents(conn, ouid, now_ts, "PREMISE_SUPERSEDED_EXPLICIT_REFUTATION"))
         else:
-            res_st = "HOLD_UNDECIDABLE_BOTH_PRESERVED"
+            # NEVER decide truth by source majority (even if other_sources_count >= 2 > 1)!
+            res_st = "HOLD_CONTESTED_NO_MAJORITY_TRUTH"
             winner, superseded = None, None
-            just = f"Contradiction indécidable ({cc_info['other_sources_count']} source vs 1 source sur {cc_info['shared_object_tokens'][:4]}) : les DEUX versions sont préservées et placées en HOLD."
-            conn.execute("UPDATE v135_units SET status='ACTIVE_CONTESTED_HOLD', promotion_gate='HOLD_UNDECIDABLE_CONTRADICTION', updated_at=? WHERE unit_id=?", (now_ts, ouid))
+            just = (
+                f"Contradiction conservée en HOLD sans vote à la majorité ({cc_info['other_sources_count']} origine(s) vs 1 origine sur "
+                f"{cc_info['shared_object_tokens'][:4]}) : les DEUX versions restent préservées."
+            )
+            conn.execute("UPDATE v135_units SET status='ACTIVE_CONTESTED_HOLD', promotion_gate='HOLD_CONTESTED_NO_MAJORITY_TRUTH', updated_at=? WHERE unit_id=?", (now_ts, ouid))
+            propagated_dependents.extend(_propagate_invalidation_to_dependents(conn, ouid, now_ts, "PREMISE_CONTESTED_HOLD"))
 
         conn.execute(
             """
@@ -685,6 +1045,11 @@ def ingest_and_qualify_unit_v135(
     # 7. Auto-grow derived sub-trees, transversal structures & founder-review new-tree proposals!
     branch_info = _grow_derived_architecture_v135(conn, new_uid, dom_norm, eff_trees, now_ts)
 
+    # 8. V1.36 Section 4: Re-check pending unresolved references when new local evidence arrives!
+    resolved_pending_refs = recheck_pending_references_v136(
+        conn, new_unit_id=new_uid, domain_norm=dom_norm, subject_tokens=subj_toks, now_ts=now_ts
+    )
+
     return {
         "status": "INGESTED_AND_QUALIFIED",
         "unit_id": new_uid,
@@ -696,8 +1061,11 @@ def ingest_and_qualify_unit_v135(
         "attachment_status": att_st,
         "branch_assigned": branch_info,
         "revised_prior_unit_id": revised_existing_uid,
-        "propagated_dependents": propagated_dependents,
+        "propagated_dependents": list(dict.fromkeys(propagated_dependents)),
         "automatic_contradictions_detected": recorded_contras,
+        "scope_or_modality_mismatches": scope_mismatch_notes,
+        "resolved_pending_references": resolved_pending_refs,
+        "native_sens_gms": frame_v136["native_sens_gms"],
     }
 
 
@@ -707,7 +1075,7 @@ def _propagate_invalidation_to_dependents(
     now_ts: str,
     reason_gate: str,
 ) -> list[str]:
-    """Propagate premise correction/revision to all dependent units cleanly & reversibly."""
+    """Propagate premise change to direct dependents AND enqueue real `REEVALUATE_DEPENDENT` jobs for transitive processing!"""
     deps = [
         r[0]
         for r in conn.execute(
@@ -720,6 +1088,7 @@ def _propagate_invalidation_to_dependents(
             "UPDATE v135_units SET promotion_gate=?, status='NEEDS_REEVALUATION_PREMISE_CHANGED', updated_at=? WHERE unit_id=?",
             (reason_gate, now_ts, duid),
         )
+    _enqueue_dependent_reeval_jobs(conn, deps, premise_unit_id, reason_gate, now_ts)
     return deps
 
 
@@ -727,50 +1096,79 @@ def _reevaluate_contradictions_for_unit(
     conn: sqlite3.Connection,
     corroborated_uid: str,
     now_ts: str,
+    *,
+    explicit_refutation: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
-    """When a unit achieves >= 2 independent sources, resolve any previously HOLD contradictions against single-source rivals!"""
-    row_c = conn.execute("SELECT independent_sources_count FROM v135_units WHERE unit_id=?", (corroborated_uid,)).fetchone()
-    if not row_c or int(row_c[0]) < 2:
-        return []
-    win_cnt = int(row_c[0])
-    resolved: list[dict[str, Any]] = []
+    """V1.36 NO-MAJORITY-RULE: Contradictions are NEVER resolved simply because one side has more sources!
+
+    Reversible resolution happens ONLY when an explicit epistemic refutation/retraction (`EXECUTED_LAW_COUNTEREXAMPLE`,
+    `FORMAL_PROOF_REFUTATION`, or `SOURCE_RETRACTION`) is supplied; otherwise BOTH versions stay in HOLD!
+    """
+    valid_ref_types = {"EXECUTED_LAW_COUNTEREXAMPLE", "FORMAL_PROOF_REFUTATION", "SOURCE_RETRACTION"}
+    has_explicit_ref = bool(
+        isinstance(explicit_refutation, dict)
+        and str(explicit_refutation.get("proof_type") or "") in valid_ref_types
+        and str(explicit_refutation.get("evidence_ref") or "").strip()
+    )
     rows = conn.execute(
         """
         SELECT contradiction_id, unit_a_id, unit_b_id
         FROM v135_contradictions
-        WHERE resolution_status='HOLD_UNDECIDABLE_BOTH_PRESERVED' AND rolled_back=0
+        WHERE resolution_status IN ('HOLD_UNDECIDABLE_BOTH_PRESERVED', 'HOLD_CONTESTED_NO_MAJORITY_TRUTH') AND rolled_back=0
           AND (unit_a_id=? OR unit_b_id=?)
         """,
         (corroborated_uid, corroborated_uid),
     ).fetchall()
+    resolved: list[dict[str, Any]] = []
     for cid, ua, ub in rows:
         rival = ub if ua == corroborated_uid else ua
-        r_row = conn.execute("SELECT independent_sources_count FROM v135_units WHERE unit_id=?", (rival,)).fetchone()
-        rival_cnt = int(r_row[0]) if r_row else 1
-        if win_cnt >= 2 and rival_cnt < win_cnt:
-            just = f"Résolution justifiée et réversible : {corroborated_uid} corroboré par {win_cnt} sources indépendantes contre {rival_cnt} pour {rival}."
-            conn.execute(
-                "UPDATE v135_contradictions SET resolution_status='RESOLVED_CORROBORATED_MAJORITY', winner_unit_id=?, superseded_unit_id=?, justification=? WHERE contradiction_id=?",
-                (corroborated_uid, rival, just, cid),
+        if not has_explicit_ref:
+            # Record updated origin counts transparently, but REFUSE majority-rule truth!
+            just = (
+                f"Règle anti-majorité V1.36 : {corroborated_uid} dispose de nouvelles sources indépendantes, "
+                f"mais la vérité ne se décide pas à la majorité ; les deux versions ({corroborated_uid}, {rival}) restent en HOLD."
             )
             conn.execute(
-                "UPDATE v135_units SET status='ACTIVE', promotion_gate='CORROBORATED_INDEPENDENT', updated_at=? WHERE unit_id=?",
-                (now_ts, corroborated_uid),
+                "UPDATE v135_contradictions SET resolution_status='HOLD_CONTESTED_NO_MAJORITY_TRUTH', justification=? WHERE contradiction_id=?",
+                (just, cid),
             )
-            conn.execute(
-                "UPDATE v135_units SET status='SUPERSEDED_REVERSIBLE', promotion_gate='SUPERSEDED_BY_CORROBORATED', updated_at=? WHERE unit_id=?",
-                (now_ts, rival),
-            )
-            prop = _propagate_invalidation_to_dependents(conn, rival, now_ts, "PREMISE_SUPERSEDED_BY_CONTRADICTION")
             resolved.append(
                 {
                     "contradiction_id": cid,
-                    "winner_unit_id": corroborated_uid,
-                    "superseded_unit_id": rival,
-                    "propagated_dependents": prop,
+                    "resolution_status": "HOLD_CONTESTED_NO_MAJORITY_TRUTH",
+                    "majority_rule_refused": True,
+                    "contested_pair": [corroborated_uid, rival],
                     "justification": just,
                 }
             )
+            continue
+        just = (
+            f"Résolution réversible par réfutation épistémique explicite ({explicit_refutation.get('proof_type')}, "
+            f"ref={explicit_refutation.get('evidence_ref')}) : {corroborated_uid} prévaut sur {rival}."
+        )
+        conn.execute(
+            "UPDATE v135_contradictions SET resolution_status='RESOLVED_EXPLICIT_REFUTATION_REVERSIBLE', winner_unit_id=?, superseded_unit_id=?, justification=? WHERE contradiction_id=?",
+            (corroborated_uid, rival, just, cid),
+        )
+        conn.execute(
+            "UPDATE v135_units SET status='ACTIVE', promotion_gate='VERIFIED_EXPLICIT_REFUTATION', updated_at=? WHERE unit_id=?",
+            (now_ts, corroborated_uid),
+        )
+        conn.execute(
+            "UPDATE v135_units SET status='SUPERSEDED_REVERSIBLE', promotion_gate='SUPERSEDED_BY_EXPLICIT_REFUTATION', updated_at=? WHERE unit_id=?",
+            (now_ts, rival),
+        )
+        prop = _propagate_invalidation_to_dependents(conn, rival, now_ts, "PREMISE_SUPERSEDED_EXPLICIT_REFUTATION")
+        resolved.append(
+            {
+                "contradiction_id": cid,
+                "resolution_status": "RESOLVED_EXPLICIT_REFUTATION_REVERSIBLE",
+                "winner_unit_id": corroborated_uid,
+                "superseded_unit_id": rival,
+                "propagated_dependents": prop,
+                "justification": just,
+            }
+        )
     return resolved
 
 
@@ -785,14 +1183,21 @@ def rollback_correction_v135(conn: sqlite3.Connection, contradiction_id: str) ->
     winner, superseded, _ = row
     now_ts = utc_now()
     conn.execute(
-        "UPDATE v135_contradictions SET resolution_status='HOLD_UNDECIDABLE_BOTH_PRESERVED', rolled_back=1 WHERE contradiction_id=?",
+        "UPDATE v135_contradictions SET resolution_status='HOLD_CONTESTED_NO_MAJORITY_TRUTH', rolled_back=1 WHERE contradiction_id=?",
         (contradiction_id,),
     )
     conn.execute(
-        "UPDATE v135_units SET status='ACTIVE_CONTESTED_HOLD', promotion_gate='HOLD_UNDECIDABLE_CONTRADICTION', updated_at=? WHERE unit_id IN (?, ?)",
+        "UPDATE v135_units SET status='ACTIVE_CONTESTED_HOLD', promotion_gate='HOLD_CONTESTED_NO_MAJORITY_TRUTH', updated_at=? WHERE unit_id IN (?, ?)",
         (now_ts, winner, superseded),
     )
-    # Restore any dependents that were flagged from this superseded premise
+    # Restore direct dependents AND enqueue transitive re-evaluation!
+    deps = [
+        r[0]
+        for r in conn.execute(
+            "SELECT dependent_unit_id FROM v135_dependency_edges WHERE premise_unit_id=?",
+            (superseded,),
+        ).fetchall()
+    ]
     conn.execute(
         """
         UPDATE v135_units SET status='ACTIVE', promotion_gate='RESTORED_BY_ROLLBACK', updated_at=?
@@ -800,11 +1205,13 @@ def rollback_correction_v135(conn: sqlite3.Connection, contradiction_id: str) ->
         """,
         (now_ts, superseded),
     )
+    _enqueue_dependent_reeval_jobs(conn, deps, superseded, "ROLLBACK_RESTORED_PREMISE", now_ts)
     return {
         "status": "CORRECTION_ROLLED_BACK_REVERSIBLY",
         "contradiction_id": contradiction_id,
         "restored_unit_id": superseded,
         "contested_pair": [winner, superseded],
+        "restored_dependents": deps,
     }
 
 
