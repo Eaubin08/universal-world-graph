@@ -1,0 +1,2265 @@
+{
+  "version": "1.39",
+  "generated_at": "2026-12-24T15:33:18.392073+00:00",
+  "duration_seconds": 35.85,
+  "summary": {
+    "all_v139_proofs_passed": true,
+    "overnight_acquisitions_preserved_no_reset": true,
+    "no_new_massive_campaign_executed": true,
+    "wall_clock_sleep_idle_autofinalize_verified": true,
+    "positive_and_negative_correlation_qualification_verified": true,
+    "persistent_unresolved_lead_index_verified": true,
+    "uwg_disk_growth_budget_and_4gb_floor_verified": true,
+    "default_latest_real_campaign_report_verified": true,
+    "cdp_ui_verification_passed": true,
+    "native_rust_v139_window_capture_verified": true,
+    "canonical_db_intact": true,
+    "canonical_db_bytes": 3494367232,
+    "external_network_attempts": 0,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "kx108_authority": "UNCHANGED"
+  },
+  "overnight_consolidation_audit": {
+    "status": "CONSOLIDATION_AUDITED",
+    "version": "1.39",
+    "overnight_units_audited": 7764,
+    "raw_id_titles_detected": 962,
+    "titles_reconstructed_intelligibly": 2236,
+    "missing_content_explicitly_flagged": 0,
+    "relations_audited_total": 8028,
+    "relations_verified_v139": 234,
+    "relations_downgraded_weak_lexical_preserved_history": 7794,
+    "audit_breakdown_by_type_and_tier": {
+      "CROSS_TREE_BRIDGE_V138": {
+        "MANQUE_DE_PREUVE": 4386,
+        "PISTE": 398,
+        "CANDIDAT": 115,
+        "RELATION_VERIFIEE": 176
+      },
+      "RETROACTIVE_UNLOCK_CORRESPONDENCE": {
+        "RELATION_VERIFIEE": 58,
+        "MANQUE_DE_PREUVE": 2756,
+        "CANDIDAT": 53,
+        "PISTE": 86
+      }
+    },
+    "persistent_unresolved_leads_indexed": 4446,
+    "emergent_subtrees_discovered": 121,
+    "canonical_extension_proposals_awaiting_founder": 5,
+    "verified_multihop_chains_count": 20,
+    "verified_multihop_chains_sample": [
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_0c0ecf286fa89f",
+            "title": "Mathematical expression in Molar volume [prop #1]",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_587d6e891038a8",
+            "title": "15 K and is approximately equal to 22.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_f116a307f36585",
+            "title": "Mathematical expression in Molar volume [prop #1]",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "approximately",
+          "equal"
+        ],
+        "shared_tokens_hop2": [
+          "approximately",
+          "equal"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_542415bc6b70f8] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_1706c1c25c1082",
+            "title": "15 K and in this case is approximately equal to 44.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_0c0ecf286fa89f",
+            "title": "Mathematical expression in Molar volume [prop #1]",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_f9317464b9c027",
+            "title": "15 K and is approximately equal to 22.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "approximately",
+          "equal"
+        ],
+        "shared_tokens_hop2": [
+          "approximately",
+          "equal"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_1706c1c25c1082",
+            "title": "15 K and in this case is approximately equal to 44.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_0c0ecf286fa89f",
+            "title": "Mathematical expression in Molar volume [prop #1]",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_587d6e891038a8",
+            "title": "15 K and is approximately equal to 22.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "approximately",
+          "equal"
+        ],
+        "shared_tokens_hop2": [
+          "approximately",
+          "equal"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_f116a307f36585] [Rétroactif V1.38 via u135_542415bc6b70f8] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_f9317464b9c027",
+            "title": "15 K and is approximately equal to 22.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_0c0ecf286fa89f",
+            "title": "Mathematical expression in Molar volume [prop #1]",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_587d6e891038a8",
+            "title": "15 K and is approximately equal to 22.",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "approximately",
+          "equal"
+        ],
+        "shared_tokens_hop2": [
+          "approximately",
+          "equal"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_f116a307f36585] [Rétroactif V1.38 via u135_542415bc6b70f8] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_58b79a5c911a75",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_c4b250961b2785",
+            "title": "This quantity is commonly called \"mole fraction of B\" but this Guide p",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_e821379f872388",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "shared_tokens_hop2": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_44ad8308ebe8e1] [Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_44ad8308ebe8e1] [Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_58b79a5c911a75",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_c4b250961b2785",
+            "title": "This quantity is commonly called \"mole fraction of B\" but this Guide p",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_bcc496d9134dac",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "shared_tokens_hop2": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_44ad8308ebe8e1] [Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_e821379f872388] [Rétroactif V1.38 via u135_44ad8308ebe8e1] [Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_58b79a5c911a75",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_c4b250961b2785",
+            "title": "This quantity is commonly called \"mole fraction of B\" but this Guide p",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_44ad8308ebe8e1",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "shared_tokens_hop2": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_44ad8308ebe8e1] [Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T",
+          "[Rétroactif V1.38 via u135_0c0ecf286fa89f] [Rétroactif V1.38 via u135_e57456f2daec4f] given to 1/ V m of a real gas at p = 101 325 Pa and T"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      },
+      {
+        "hops": 2,
+        "trees_spanned": [
+          "T03",
+          "T04",
+          "T10"
+        ],
+        "nodes": [
+          {
+            "unit_id": "u135_c4b250961b2785",
+            "title": "This quantity is commonly called \"mole fraction of B\" but this Guide p",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_e821379f872388",
+            "title": "Mathematical expression in Mole fraction of B; amount-of-substance fra",
+            "trees": [
+              "T03",
+              "T10"
+            ]
+          },
+          {
+            "unit_id": "u135_c8c640cd8f2282",
+            "title": "A related quantity is amount-of-substance ratio of B (commonly called ",
+            "trees": [
+              "T03",
+              "T04",
+              "T10"
+            ]
+          }
+        ],
+        "shared_tokens_hop1": [
+          "fraction",
+          "mole",
+          "substance"
+        ],
+        "shared_tokens_hop2": [
+          "mole",
+          "solute",
+          "substance"
+        ],
+        "conditions_and_limits": [
+          "[Rétroactif V1.38 via u135_c8c640cd8f2282] [Rétroactif V1.38 via u135_838ffd7f88040e] [Rétroactif V1.38 via u135_51bb7ec0074ebe] the table and its associated sections",
+          "[Rétroactif V1.38 via u135_838ffd7f88040e] [Rétroactif V1.38 via u135_51bb7ec0074ebe] the table and its associated sections"
+        ],
+        "epistemic_tier": "RELATION_VERIFIEE"
+      }
+    ],
+    "convergence_and_scope_audit": {
+      "canonical_total_nodes": 208346,
+      "v134_legacy_target_display": 202341,
+      "initial_7_kinds_nodes": 83964,
+      "extended_substantive_kinds_nodes": 90297,
+      "exploitable_scope_total_nodes": 174261,
+      "technical_or_trace_excluded_nodes": 34085,
+      "examined_cumulative": 80344,
+      "remaining_exploitable_nodes": 90297,
+      "pending_references_no_content": 68036,
+      "open_persistent_unresolved_leads": 4446,
+      "exhausted_kinds_count": 7,
+      "exhausted_kinds": [
+        "concept",
+        "knowledge",
+        "assertion",
+        "semantic_proposition",
+        "evidence",
+        "doctrine_source_reference",
+        "memory_payload_reference_v027"
+      ],
+      "true_convergence_reached": false,
+      "convergence_diagnosis_fr": "Les 7 familles initiales V1.36 (83964 nœuds, dont 80344 examinés hors doublons V1.34) sont épuisées à 100 % ; les 121 997 entrées restantes provenaient des autres familles du canon : 90297 nœuds substantiels nouvellement ouverts (18 familles V1.39, 90297 encore à parcourir) et 34085 nœuds techniques/traces exclus. Ce n'était donc PAS une convergence globale véritable.",
+      "per_kind_breakdown": [
+        {
+          "kind": "concept",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 11653,
+          "cursor_offset": 11653,
+          "examined": 11332,
+          "extracted_propositions": 1968,
+          "pending_references": 9364,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "knowledge",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 2022,
+          "cursor_offset": 2022,
+          "examined": 1563,
+          "extracted_propositions": 1025,
+          "pending_references": 622,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "assertion",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 8949,
+          "cursor_offset": 8949,
+          "examined": 8873,
+          "extracted_propositions": 8083,
+          "pending_references": 809,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "semantic_proposition",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 5940,
+          "cursor_offset": 5940,
+          "examined": 3176,
+          "extracted_propositions": 2,
+          "pending_references": 3174,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "evidence",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 29541,
+          "cursor_offset": 29541,
+          "examined": 29541,
+          "extracted_propositions": 1234,
+          "pending_references": 28333,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "doctrine_source_reference",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 42,
+          "cursor_offset": 42,
+          "examined": 42,
+          "extracted_propositions": 0,
+          "pending_references": 42,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "memory_payload_reference_v027",
+          "tier": "INITIAL_7_V136",
+          "canonical_nodes": 25817,
+          "cursor_offset": 25817,
+          "examined": 25817,
+          "extracted_propositions": 0,
+          "pending_references": 25817,
+          "remaining_in_kind": 0,
+          "exhausted": true
+        },
+        {
+          "kind": "semantic_knowledge_candidate",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 3275,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 3275,
+          "exhausted": false
+        },
+        {
+          "kind": "mathematical_expression",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 951,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 951,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v068",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 2000,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 2000,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v067",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 1500,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 1500,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v069",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 1500,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 1500,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v070",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 1500,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 1500,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v071",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 1500,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 1500,
+          "exhausted": false
+        },
+        {
+          "kind": "enriched_knowledge_v075",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 500,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 500,
+          "exhausted": false
+        },
+        {
+          "kind": "memory_payload_canonical_v027",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 6015,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 6015,
+          "exhausted": false
+        },
+        {
+          "kind": "method",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 670,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 670,
+          "exhausted": false
+        },
+        {
+          "kind": "observation",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 857,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 857,
+          "exhausted": false
+        },
+        {
+          "kind": "knowledge_gap",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 554,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 554,
+          "exhausted": false
+        },
+        {
+          "kind": "SymbolRecord",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 465,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 465,
+          "exhausted": false
+        },
+        {
+          "kind": "SymbolInterpretation",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 444,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 444,
+          "exhausted": false
+        },
+        {
+          "kind": "differential_activated_v072",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 400,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 400,
+          "exhausted": false
+        },
+        {
+          "kind": "entity",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 15095,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 15095,
+          "exhausted": false
+        },
+        {
+          "kind": "LearnedLinguisticStructure",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 15774,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 15774,
+          "exhausted": false
+        },
+        {
+          "kind": "linguistic_frame",
+          "tier": "EXTENDED_SUBSTANTIVE_V139",
+          "canonical_nodes": 37297,
+          "cursor_offset": 0,
+          "examined": 0,
+          "extracted_propositions": 0,
+          "pending_references": 0,
+          "remaining_in_kind": 37297,
+          "exhausted": false
+        }
+      ]
+    },
+    "history_deleted": false,
+    "canonical_db_mutated": false
+  },
+  "tree34_deepening_summary": {
+    "trees_populated_in_derived_layer": 27,
+    "trees_still_empty_in_derived_layer": [
+      "T02",
+      "T06",
+      "T15",
+      "T20",
+      "T27",
+      "T30",
+      "T31"
+    ],
+    "total_emergent_subtrees": 121,
+    "canonical_extension_proposals": [
+      {
+        "proposal_id": "prop139_24a97b31d5",
+        "suggested_parent_tree": "FOUNDER_REVIEW_REQUIRED",
+        "label_fr": "Extension candidate : Evolution And Biodiversity",
+        "rationale_fr": "98 unités dérivées dans le domaine 'evolution_and_biodiversity' (termes dominants : linnaeus, has_species_name, classified_in_genus, classified_in_family) sans rattachement Tree34 établi ; soumise à validation fondateur sans imposition.",
+        "status": "AWAITING_FOUNDER_VALIDATION"
+      },
+      {
+        "proposal_id": "prop139_fb73156a76",
+        "suggested_parent_tree": "FOUNDER_REVIEW_REQUIRED",
+        "label_fr": "Extension candidate : World History",
+        "rationale_fr": "95 unités dérivées dans le domaine 'world_history' (termes dominants : empire, carthage, p13591, p1617) sans rattachement Tree34 établi ; soumise à validation fondateur sans imposition.",
+        "status": "AWAITING_FOUNDER_VALIDATION"
+      },
+      {
+        "proposal_id": "prop139_8934384c96",
+        "suggested_parent_tree": "FOUNDER_REVIEW_REQUIRED",
+        "label_fr": "Extension candidate : Earth Sciences",
+        "rationale_fr": "10 unités dérivées dans le domaine 'earth_sciences' (termes dominants : make_in) sans rattachement Tree34 établi ; soumise à validation fondateur sans imposition.",
+        "status": "AWAITING_FOUNDER_VALIDATION"
+      },
+      {
+        "proposal_id": "prop139_b8600954ba",
+        "suggested_parent_tree": "FOUNDER_REVIEW_REQUIRED",
+        "label_fr": "Extension candidate : Biology And Earth Sciences",
+        "rationale_fr": "6 unités dérivées dans le domaine 'biology_and_earth_sciences' (termes dominants : ) sans rattachement Tree34 établi ; soumise à validation fondateur sans imposition.",
+        "status": "AWAITING_FOUNDER_VALIDATION"
+      },
+      {
+        "proposal_id": "prop139_64bffa6097",
+        "suggested_parent_tree": "FOUNDER_REVIEW_REQUIRED",
+        "label_fr": "Extension candidate : Physics",
+        "rationale_fr": "5 unités dérivées dans le domaine 'physics' (termes dominants : area) sans rattachement Tree34 établi ; soumise à validation fondateur sans imposition.",
+        "status": "AWAITING_FOUNDER_VALIDATION"
+      }
+    ],
+    "top_trees": [
+      {
+        "tree_id": "T04",
+        "units_total": 5753,
+        "corroborated_units": 77,
+        "with_conditions": 2740,
+        "missing_conditions": 3013,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T04_b6797273",
+            "label_fr": "World History · empire / achaemenid / mughal",
+            "domain": "world_history",
+            "unit_count": 829
+          },
+          {
+            "subtree_id": "sub139_T04_dfbe7dcc",
+            "label_fr": "Canonical Patrimony · substance / definition / divided",
+            "domain": "canonical_patrimony",
+            "unit_count": 469
+          },
+          {
+            "subtree_id": "sub139_T04_0c8c242b",
+            "label_fr": "Hydrology · water / surface / groundwater",
+            "domain": "hydrology",
+            "unit_count": 421
+          },
+          {
+            "subtree_id": "sub139_T04_1e879586",
+            "label_fr": "Physics · pressure / fluid / flow",
+            "domain": "physics",
+            "unit_count": 385
+          },
+          {
+            "subtree_id": "sub139_T04_3ffab9fd",
+            "label_fr": "Biology · food / species / evolution",
+            "domain": "biology",
+            "unit_count": 354
+          },
+          {
+            "subtree_id": "sub139_T04_0c2a1bf4",
+            "label_fr": "Chemical Kinetics And Mathematical Modelling · reaction / parameters / biochemical",
+            "domain": "chemical_kinetics_and_mathematical_modelling",
+            "unit_count": 311
+          },
+          {
+            "subtree_id": "sub139_T04_f286a0c8",
+            "label_fr": "Earth Sciences · water / earth / surface",
+            "domain": "earth_sciences",
+            "unit_count": 305
+          },
+          {
+            "subtree_id": "sub139_T04_ef340f63",
+            "label_fr": "Metrology · substance / definition / mass",
+            "domain": "metrology",
+            "unit_count": 300
+          },
+          {
+            "subtree_id": "sub139_T04_10945463",
+            "label_fr": "Biodiversity And Palaeontology · ecosystem / engineers / reef",
+            "domain": "biodiversity_and_palaeontology",
+            "unit_count": 300
+          },
+          {
+            "subtree_id": "sub139_T04_b626ca7a",
+            "label_fr": "Biology And Chemistry · electrons / atoms / electron",
+            "domain": "biology_and_chemistry",
+            "unit_count": 273
+          },
+          {
+            "subtree_id": "sub139_T04_55c962ad",
+            "label_fr": "Climate Science · changes / genesis / frequency",
+            "domain": "climate_science",
+            "unit_count": 257
+          },
+          {
+            "subtree_id": "sub139_T04_bd6b3267",
+            "label_fr": "Mathematics · stage / water / rational",
+            "domain": "mathematics",
+            "unit_count": 233
+          },
+          {
+            "subtree_id": "sub139_T04_673f9c57",
+            "label_fr": "Earth Science · water / earth / clouds",
+            "domain": "earth_science",
+            "unit_count": 201
+          },
+          {
+            "subtree_id": "sub139_T04_99ad33fb",
+            "label_fr": "Astronomy · universe / webb / stars",
+            "domain": "astronomy",
+            "unit_count": 114
+          },
+          {
+            "subtree_id": "sub139_T04_9c6abfa7",
+            "label_fr": "Ecology · lakes / food / trophic",
+            "domain": "ecology",
+            "unit_count": 110
+          },
+          {
+            "subtree_id": "sub139_T04_c3eb82fc",
+            "label_fr": "Biology And Earth Sciences · stromatolite / stromatolites / modern",
+            "domain": "biology_and_earth_sciences",
+            "unit_count": 98
+          },
+          {
+            "subtree_id": "sub139_T04_f56a5335",
+            "label_fr": "Mathematics Computing · array / elements / numpy",
+            "domain": "mathematics_computing",
+            "unit_count": 88
+          },
+          {
+            "subtree_id": "sub139_T04_40098524",
+            "label_fr": "Chemistry · water / oxygen / dissolved",
+            "domain": "chemistry",
+            "unit_count": 80
+          },
+          {
+            "subtree_id": "sub139_T04_100eabe5",
+            "label_fr": "Ecology And Ocean Chemistry · ocean / acidification / carbon",
+            "domain": "ecology_and_ocean_chemistry",
+            "unit_count": 80
+          },
+          {
+            "subtree_id": "sub139_T04_5a1e6954",
+            "label_fr": "Chemistry And Thermochemistry · species / molecular / weight",
+            "domain": "chemistry_and_thermochemistry",
+            "unit_count": 70
+          },
+          {
+            "subtree_id": "sub139_T04_7587acaf",
+            "label_fr": "Evolutionary Biology · population / allele / frequency",
+            "domain": "evolutionary_biology",
+            "unit_count": 69
+          },
+          {
+            "subtree_id": "sub139_T04_4e0ee758",
+            "label_fr": "Geography · census / statistical / geographic",
+            "domain": "geography",
+            "unit_count": 59
+          },
+          {
+            "subtree_id": "sub139_T04_a0420d54",
+            "label_fr": "Computer Science · graph / list / nodes",
+            "domain": "computer_science",
+            "unit_count": 57
+          },
+          {
+            "subtree_id": "sub139_T04_ed2de313",
+            "label_fr": "Linguistics · languages / language / census",
+            "domain": "linguistics",
+            "unit_count": 39
+          },
+          {
+            "subtree_id": "sub139_T04_b710cf03",
+            "label_fr": "History Of Technology · browser / server / access",
+            "domain": "history_of_technology",
+            "unit_count": 38
+          },
+          {
+            "subtree_id": "sub139_T04_5e0625f9",
+            "label_fr": "Physics And Metrology · conversion / ratio / measurement",
+            "domain": "physics_and_metrology",
+            "unit_count": 37
+          },
+          {
+            "subtree_id": "sub139_T04_e6aa7581",
+            "label_fr": "Cosmology · universe / years / stars",
+            "domain": "cosmology",
+            "unit_count": 35
+          },
+          {
+            "subtree_id": "sub139_T04_320738f8",
+            "label_fr": "Evolution And Biodiversity · oryza / sativa / gorilla",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 30
+          },
+          {
+            "subtree_id": "sub139_T04_6a29beb5",
+            "label_fr": "History · repeated / long",
+            "domain": "history",
+            "unit_count": 24
+          },
+          {
+            "subtree_id": "sub139_T04_c19422c8",
+            "label_fr": "Human Sciences · family / income / poverty",
+            "domain": "human_sciences",
+            "unit_count": 14
+          }
+        ],
+        "verified_relations": 191,
+        "downgraded_weak_candidates": 7224,
+        "open_leads": 3013,
+        "contradictions": 11
+      },
+      {
+        "tree_id": "T10",
+        "units_total": 5559,
+        "corroborated_units": 62,
+        "with_conditions": 2834,
+        "missing_conditions": 2725,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T10_ca3f66ec",
+            "label_fr": "World History · empire / civilization / mughal",
+            "domain": "world_history",
+            "unit_count": 670
+          },
+          {
+            "subtree_id": "sub139_T10_bcdc6bf7",
+            "label_fr": "Canonical Patrimony · substance / definition / divided",
+            "domain": "canonical_patrimony",
+            "unit_count": 478
+          },
+          {
+            "subtree_id": "sub139_T10_50a4b513",
+            "label_fr": "Metrology · substance / logarithmic / neper",
+            "domain": "metrology",
+            "unit_count": 472
+          },
+          {
+            "subtree_id": "sub139_T10_2c25d974",
+            "label_fr": "Hydrology · water / surface / groundwater",
+            "domain": "hydrology",
+            "unit_count": 398
+          },
+          {
+            "subtree_id": "sub139_T10_739f3798",
+            "label_fr": "Physics · pressure / fluid / flow",
+            "domain": "physics",
+            "unit_count": 378
+          },
+          {
+            "subtree_id": "sub139_T10_50f466e0",
+            "label_fr": "Biology · food / species / change",
+            "domain": "biology",
+            "unit_count": 337
+          },
+          {
+            "subtree_id": "sub139_T10_9d5d7348",
+            "label_fr": "Chemical Kinetics And Mathematical Modelling · reaction / parameters / biochemical",
+            "domain": "chemical_kinetics_and_mathematical_modelling",
+            "unit_count": 308
+          },
+          {
+            "subtree_id": "sub139_T10_10c523bf",
+            "label_fr": "Biology And Chemistry · electrons / atoms / electron",
+            "domain": "biology_and_chemistry",
+            "unit_count": 261
+          },
+          {
+            "subtree_id": "sub139_T10_e5289ee3",
+            "label_fr": "Climate Science · changes / genesis / future",
+            "domain": "climate_science",
+            "unit_count": 254
+          },
+          {
+            "subtree_id": "sub139_T10_a0fdd22c",
+            "label_fr": "Mathematics · stage / expressions / water",
+            "domain": "mathematics",
+            "unit_count": 250
+          },
+          {
+            "subtree_id": "sub139_T10_d0cc605f",
+            "label_fr": "Earth Sciences · water / earth / hydrologists",
+            "domain": "earth_sciences",
+            "unit_count": 244
+          },
+          {
+            "subtree_id": "sub139_T10_dcada13e",
+            "label_fr": "Biodiversity And Palaeontology · ecosystem / engineers / reef",
+            "domain": "biodiversity_and_palaeontology",
+            "unit_count": 229
+          },
+          {
+            "subtree_id": "sub139_T10_82d941ae",
+            "label_fr": "Earth Science · water / clouds / earth",
+            "domain": "earth_science",
+            "unit_count": 165
+          },
+          {
+            "subtree_id": "sub139_T10_1356fbae",
+            "label_fr": "Mathematics Computing · array / elements / shape",
+            "domain": "mathematics_computing",
+            "unit_count": 122
+          },
+          {
+            "subtree_id": "sub139_T10_69a7b006",
+            "label_fr": "Astronomy · universe / stars / webb",
+            "domain": "astronomy",
+            "unit_count": 109
+          },
+          {
+            "subtree_id": "sub139_T10_6683aa59",
+            "label_fr": "Ecology · lakes / food / trophic",
+            "domain": "ecology",
+            "unit_count": 108
+          },
+          {
+            "subtree_id": "sub139_T10_563423ad",
+            "label_fr": "Biology And Earth Sciences · microbial / water / lake",
+            "domain": "biology_and_earth_sciences",
+            "unit_count": 81
+          },
+          {
+            "subtree_id": "sub139_T10_0a88ee95",
+            "label_fr": "Chemistry And Thermochemistry · heat / capacity / species",
+            "domain": "chemistry_and_thermochemistry",
+            "unit_count": 80
+          },
+          {
+            "subtree_id": "sub139_T10_a47b8ce6",
+            "label_fr": "Chemistry · water / oxygen / dissolved",
+            "domain": "chemistry",
+            "unit_count": 80
+          },
+          {
+            "subtree_id": "sub139_T10_b122d46f",
+            "label_fr": "Ecology And Ocean Chemistry · ocean / acidification / carbon",
+            "domain": "ecology_and_ocean_chemistry",
+            "unit_count": 79
+          },
+          {
+            "subtree_id": "sub139_T10_329818f5",
+            "label_fr": "Evolutionary Biology · population / allele / alleles",
+            "domain": "evolutionary_biology",
+            "unit_count": 73
+          },
+          {
+            "subtree_id": "sub139_T10_70531c94",
+            "label_fr": "Computer Science · list / graph / nodes",
+            "domain": "computer_science",
+            "unit_count": 67
+          },
+          {
+            "subtree_id": "sub139_T10_3797fdd1",
+            "label_fr": "Geography · census / statistical / geographic",
+            "domain": "geography",
+            "unit_count": 57
+          },
+          {
+            "subtree_id": "sub139_T10_2f3e392c",
+            "label_fr": "Linguistics · languages / language / census",
+            "domain": "linguistics",
+            "unit_count": 40
+          },
+          {
+            "subtree_id": "sub139_T10_a62dcfed",
+            "label_fr": "Cosmology · universe / years / stars",
+            "domain": "cosmology",
+            "unit_count": 32
+          },
+          {
+            "subtree_id": "sub139_T10_4f8d2bf9",
+            "label_fr": "History Of Technology · browser / access / users",
+            "domain": "history_of_technology",
+            "unit_count": 31
+          },
+          {
+            "subtree_id": "sub139_T10_f152bc40",
+            "label_fr": "Evolution And Biodiversity · oryza / sativa / gorilla",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 30
+          },
+          {
+            "subtree_id": "sub139_T10_74871a5a",
+            "label_fr": "Physics And Metrology · length / denominator / represent",
+            "domain": "physics_and_metrology",
+            "unit_count": 29
+          },
+          {
+            "subtree_id": "sub139_T10_8f3a30c7",
+            "label_fr": "Human Sciences · family / income / poverty",
+            "domain": "human_sciences",
+            "unit_count": 14
+          }
+        ],
+        "verified_relations": 211,
+        "downgraded_weak_candidates": 6934,
+        "open_leads": 2725,
+        "contradictions": 10
+      },
+      {
+        "tree_id": "T11",
+        "units_total": 5042,
+        "corroborated_units": 27,
+        "with_conditions": 2406,
+        "missing_conditions": 2636,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T11_8b81454b",
+            "label_fr": "Physics · pressure / flow / fluid",
+            "domain": "physics",
+            "unit_count": 433
+          },
+          {
+            "subtree_id": "sub139_T11_7f0016e9",
+            "label_fr": "Hydrology · water / surface / groundwater",
+            "domain": "hydrology",
+            "unit_count": 431
+          },
+          {
+            "subtree_id": "sub139_T11_d5fb7dbb",
+            "label_fr": "Canonical Patrimony · pressure / relations / flow",
+            "domain": "canonical_patrimony",
+            "unit_count": 406
+          },
+          {
+            "subtree_id": "sub139_T11_7dc696de",
+            "label_fr": "Biology · food / species / evolution",
+            "domain": "biology",
+            "unit_count": 378
+          },
+          {
+            "subtree_id": "sub139_T11_97ddc3c6",
+            "label_fr": "World History · ancient / egypt / civilization",
+            "domain": "world_history",
+            "unit_count": 323
+          },
+          {
+            "subtree_id": "sub139_T11_f6e2f6cf",
+            "label_fr": "Chemical Kinetics And Mathematical Modelling · reaction / parameters / biochemical",
+            "domain": "chemical_kinetics_and_mathematical_modelling",
+            "unit_count": 315
+          },
+          {
+            "subtree_id": "sub139_T11_0ce584ac",
+            "label_fr": "Earth Sciences · water / earth / surface",
+            "domain": "earth_sciences",
+            "unit_count": 313
+          },
+          {
+            "subtree_id": "sub139_T11_e63a761b",
+            "label_fr": "Mathematics · stage / real / rational",
+            "domain": "mathematics",
+            "unit_count": 289
+          },
+          {
+            "subtree_id": "sub139_T11_c0cb48ad",
+            "label_fr": "Biology And Chemistry · electrons / electron / atoms",
+            "domain": "biology_and_chemistry",
+            "unit_count": 277
+          },
+          {
+            "subtree_id": "sub139_T11_69f38456",
+            "label_fr": "Climate Science · changes / genesis / frequency",
+            "domain": "climate_science",
+            "unit_count": 260
+          },
+          {
+            "subtree_id": "sub139_T11_72ba1a7e",
+            "label_fr": "Earth Science · water / earth / clouds",
+            "domain": "earth_science",
+            "unit_count": 204
+          },
+          {
+            "subtree_id": "sub139_T11_5ecfbae0",
+            "label_fr": "Biodiversity And Palaeontology · ecosystem / engineers / formations",
+            "domain": "biodiversity_and_palaeontology",
+            "unit_count": 170
+          },
+          {
+            "subtree_id": "sub139_T11_ecd3b5ef",
+            "label_fr": "Mathematics Computing · array / elements / shape",
+            "domain": "mathematics_computing",
+            "unit_count": 117
+          },
+          {
+            "subtree_id": "sub139_T11_e8b2fb01",
+            "label_fr": "Astronomy · universe / stars / webb",
+            "domain": "astronomy",
+            "unit_count": 117
+          },
+          {
+            "subtree_id": "sub139_T11_bc6d7a57",
+            "label_fr": "Ecology · food / lakes / trophic",
+            "domain": "ecology",
+            "unit_count": 115
+          },
+          {
+            "subtree_id": "sub139_T11_35ac92c2",
+            "label_fr": "Metrology · mass / relations / atom",
+            "domain": "metrology",
+            "unit_count": 114
+          },
+          {
+            "subtree_id": "sub139_T11_e1f5a8ac",
+            "label_fr": "Biology And Earth Sciences · stromatolite / stromatolites / socompa",
+            "domain": "biology_and_earth_sciences",
+            "unit_count": 108
+          },
+          {
+            "subtree_id": "sub139_T11_f6ed05af",
+            "label_fr": "Chemistry And Thermochemistry · heat / species / capacity",
+            "domain": "chemistry_and_thermochemistry",
+            "unit_count": 92
+          },
+          {
+            "subtree_id": "sub139_T11_d67f568c",
+            "label_fr": "Evolutionary Biology · population / allele / alleles",
+            "domain": "evolutionary_biology",
+            "unit_count": 86
+          },
+          {
+            "subtree_id": "sub139_T11_93f99cc9",
+            "label_fr": "Chemistry · water / oxygen / dissolved",
+            "domain": "chemistry",
+            "unit_count": 81
+          },
+          {
+            "subtree_id": "sub139_T11_30df233a",
+            "label_fr": "Ecology And Ocean Chemistry · ocean / acidification / carbon",
+            "domain": "ecology_and_ocean_chemistry",
+            "unit_count": 76
+          },
+          {
+            "subtree_id": "sub139_T11_d1043e7d",
+            "label_fr": "Geography · census / statistical / geographic",
+            "domain": "geography",
+            "unit_count": 62
+          },
+          {
+            "subtree_id": "sub139_T11_cb42d557",
+            "label_fr": "Evolution And Biodiversity · linnaeus / homo / sapiens",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 55
+          },
+          {
+            "subtree_id": "sub139_T11_960f70fc",
+            "label_fr": "Physics And Metrology · conversion / measurement / length",
+            "domain": "physics_and_metrology",
+            "unit_count": 42
+          },
+          {
+            "subtree_id": "sub139_T11_456724fc",
+            "label_fr": "Cosmology · universe / years / stars",
+            "domain": "cosmology",
+            "unit_count": 39
+          },
+          {
+            "subtree_id": "sub139_T11_aed26b0a",
+            "label_fr": "History Geography Demography · population / world / live",
+            "domain": "history_geography_demography",
+            "unit_count": 21
+          }
+        ],
+        "verified_relations": 149,
+        "downgraded_weak_candidates": 5881,
+        "open_leads": 2636,
+        "contradictions": 11
+      },
+      {
+        "tree_id": "T25",
+        "units_total": 1814,
+        "corroborated_units": 43,
+        "with_conditions": 198,
+        "missing_conditions": 1616,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T25_5d6f4de7",
+            "label_fr": "World History · empire / carthage / ottoman",
+            "domain": "world_history",
+            "unit_count": 1438
+          },
+          {
+            "subtree_id": "sub139_T25_83075b60",
+            "label_fr": "Canonical Patrimony · q12560 / empire / q6343",
+            "domain": "canonical_patrimony",
+            "unit_count": 114
+          },
+          {
+            "subtree_id": "sub139_T25_0a722a8e",
+            "label_fr": "Physics · pressure / need / integrate",
+            "domain": "physics",
+            "unit_count": 29
+          },
+          {
+            "subtree_id": "sub139_T25_17770b7e",
+            "label_fr": "History Of Technology · berners / browser / server",
+            "domain": "history_of_technology",
+            "unit_count": 21
+          },
+          {
+            "subtree_id": "sub139_T25_8f310eea",
+            "label_fr": "History Geography Demography · population / world / versions",
+            "domain": "history_geography_demography",
+            "unit_count": 21
+          },
+          {
+            "subtree_id": "sub139_T25_c25c8c95",
+            "label_fr": "Evolution And Biodiversity · oryza / sativa / classified_in_kingdom",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 10
+          }
+        ],
+        "verified_relations": 17,
+        "downgraded_weak_candidates": 1770,
+        "open_leads": 1616,
+        "contradictions": 0
+      },
+      {
+        "tree_id": "T19",
+        "units_total": 898,
+        "corroborated_units": 12,
+        "with_conditions": 67,
+        "missing_conditions": 831,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T19_cbd01dba",
+            "label_fr": "World History · empire / carthage / ottoman",
+            "domain": "world_history",
+            "unit_count": 787
+          },
+          {
+            "subtree_id": "sub139_T19_636e6617",
+            "label_fr": "Canonical Patrimony · q12560 / q6343 / empire",
+            "domain": "canonical_patrimony",
+            "unit_count": 65
+          }
+        ],
+        "verified_relations": 1,
+        "downgraded_weak_candidates": 790,
+        "open_leads": 831,
+        "contradictions": 0
+      },
+      {
+        "tree_id": "T03",
+        "units_total": 699,
+        "corroborated_units": 23,
+        "with_conditions": 611,
+        "missing_conditions": 88,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T03_6571c068",
+            "label_fr": "Metrology · substance / logarithmic / neper",
+            "domain": "metrology",
+            "unit_count": 454
+          },
+          {
+            "subtree_id": "sub139_T03_52719ca8",
+            "label_fr": "Canonical Patrimony · substance / definition / divided",
+            "domain": "canonical_patrimony",
+            "unit_count": 138
+          },
+          {
+            "subtree_id": "sub139_T03_bbaa8381",
+            "label_fr": "Physics And Metrology · conversion / multiplication / division",
+            "domain": "physics_and_metrology",
+            "unit_count": 26
+          },
+          {
+            "subtree_id": "sub139_T03_cdaf6110",
+            "label_fr": "Evolution And Biodiversity · drosophila / melanogaster / meigen",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 23
+          }
+        ],
+        "verified_relations": 134,
+        "downgraded_weak_candidates": 2114,
+        "open_leads": 88,
+        "contradictions": 0
+      },
+      {
+        "tree_id": "T07",
+        "units_total": 353,
+        "corroborated_units": 4,
+        "with_conditions": 240,
+        "missing_conditions": 113,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T07_37057699",
+            "label_fr": "Biodiversity And Palaeontology · ecosystem / engineers / reef",
+            "domain": "biodiversity_and_palaeontology",
+            "unit_count": 220
+          },
+          {
+            "subtree_id": "sub139_T07_a31d26f4",
+            "label_fr": "Evolution And Biodiversity · linnaeus / homo / sapiens",
+            "domain": "evolution_and_biodiversity",
+            "unit_count": 46
+          },
+          {
+            "subtree_id": "sub139_T07_7d280400",
+            "label_fr": "World History · entity / calendarmodel / http",
+            "domain": "world_history",
+            "unit_count": 16
+          },
+          {
+            "subtree_id": "sub139_T07_499ba46d",
+            "label_fr": "Canonical Patrimony · http / time / precision",
+            "domain": "canonical_patrimony",
+            "unit_count": 14
+          }
+        ],
+        "verified_relations": 80,
+        "downgraded_weak_candidates": 1111,
+        "open_leads": 113,
+        "contradictions": 1
+      },
+      {
+        "tree_id": "T13",
+        "units_total": 303,
+        "corroborated_units": 0,
+        "with_conditions": 88,
+        "missing_conditions": 215,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T13_bf66c6e1",
+            "label_fr": "World History · ancient / egypt / none",
+            "domain": "world_history",
+            "unit_count": 96
+          },
+          {
+            "subtree_id": "sub139_T13_b5ddfccf",
+            "label_fr": "Earth Sciences · water / surface / earth",
+            "domain": "earth_sciences",
+            "unit_count": 67
+          },
+          {
+            "subtree_id": "sub139_T13_66cbac57",
+            "label_fr": "Earth Science · water / earth / cycle",
+            "domain": "earth_science",
+            "unit_count": 33
+          },
+          {
+            "subtree_id": "sub139_T13_8e8e8f9a",
+            "label_fr": "Biology And Earth Sciences · stromatolite / stromatolites / socompa",
+            "domain": "biology_and_earth_sciences",
+            "unit_count": 27
+          },
+          {
+            "subtree_id": "sub139_T13_bbdeff40",
+            "label_fr": "Hydrology · water / earth / surface",
+            "domain": "hydrology",
+            "unit_count": 21
+          },
+          {
+            "subtree_id": "sub139_T13_ea31b093",
+            "label_fr": "Biology · network / acquired / representation",
+            "domain": "biology",
+            "unit_count": 12
+          }
+        ],
+        "verified_relations": 15,
+        "downgraded_weak_candidates": 798,
+        "open_leads": 215,
+        "contradictions": 0
+      },
+      {
+        "tree_id": "T18",
+        "units_total": 248,
+        "corroborated_units": 3,
+        "with_conditions": 96,
+        "missing_conditions": 152,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T18_205c0cc5",
+            "label_fr": "World History · ancient / egypt / p6104",
+            "domain": "world_history",
+            "unit_count": 94
+          },
+          {
+            "subtree_id": "sub139_T18_afc487a1",
+            "label_fr": "Canonical Patrimony · relations / flow / rate",
+            "domain": "canonical_patrimony",
+            "unit_count": 44
+          },
+          {
+            "subtree_id": "sub139_T18_6398ae7b",
+            "label_fr": "Physics · flow / fluid / rate",
+            "domain": "physics",
+            "unit_count": 33
+          },
+          {
+            "subtree_id": "sub139_T18_1f054c59",
+            "label_fr": "Mathematics · real / rational / algebraic",
+            "domain": "mathematics",
+            "unit_count": 15
+          },
+          {
+            "subtree_id": "sub139_T18_3d417acc",
+            "label_fr": "Biology And Chemistry · element / elements / isotopes",
+            "domain": "biology_and_chemistry",
+            "unit_count": 13
+          },
+          {
+            "subtree_id": "sub139_T18_85c35488",
+            "label_fr": "Evolutionary Biology · evolution / viruses",
+            "domain": "evolutionary_biology",
+            "unit_count": 11
+          }
+        ],
+        "verified_relations": 3,
+        "downgraded_weak_candidates": 737,
+        "open_leads": 152,
+        "contradictions": 1
+      },
+      {
+        "tree_id": "T23",
+        "units_total": 224,
+        "corroborated_units": 0,
+        "with_conditions": 24,
+        "missing_conditions": 200,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T23_a636536d",
+            "label_fr": "World History · ottoman / empire / p1343",
+            "domain": "world_history",
+            "unit_count": 185
+          },
+          {
+            "subtree_id": "sub139_T23_905ecd8b",
+            "label_fr": "Canonical Patrimony · q12560 / q6343 / ottoman",
+            "domain": "canonical_patrimony",
+            "unit_count": 17
+          }
+        ],
+        "verified_relations": 0,
+        "downgraded_weak_candidates": 184,
+        "open_leads": 200,
+        "contradictions": 0
+      },
+      {
+        "tree_id": "T12",
+        "units_total": 122,
+        "corroborated_units": 1,
+        "with_conditions": 50,
+        "missing_conditions": 72,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T12_d69a3340",
+            "label_fr": "Computer Science · list / graph / nodes",
+            "domain": "computer_science",
+            "unit_count": 51
+          },
+          {
+            "subtree_id": "sub139_T12_3a28d539",
+            "label_fr": "History Of Technology · browser / berners / server",
+            "domain": "history_of_technology",
+            "unit_count": 19
+          }
+        ],
+        "verified_relations": 1,
+        "downgraded_weak_candidates": 194,
+        "open_leads": 72,
+        "contradictions": 1
+      },
+      {
+        "tree_id": "T01",
+        "units_total": 71,
+        "corroborated_units": 0,
+        "with_conditions": 39,
+        "missing_conditions": 32,
+        "emergent_subtrees": [
+          {
+            "subtree_id": "sub139_T01_23aee404",
+            "label_fr": "History Geography Demography · population / world / live",
+            "domain": "history_geography_demography",
+            "unit_count": 20
+          },
+          {
+            "subtree_id": "sub139_T01_226c9f00",
+            "label_fr": "Evolutionary Biology · evolution / viruses / population",
+            "domain": "evolutionary_biology",
+            "unit_count": 12
+          },
+          {
+            "subtree_id": "sub139_T01_36162aff",
+            "label_fr": "Canonical Patrimony · past / versions / live",
+            "domain": "canonical_patrimony",
+            "unit_count": 12
+          },
+          {
+            "subtree_id": "sub139_T01_1e8d6b08",
+            "label_fr": "Human Sciences · family / income / poverty",
+            "domain": "human_sciences",
+            "unit_count": 10
+          }
+        ],
+        "verified_relations": 0,
+        "downgraded_weak_candidates": 99,
+        "open_leads": 32,
+        "contradictions": 0
+      }
+    ]
+  },
+  "obsidia_and_memoriam_time_links": {
+    "status": "OK",
+    "version": "1.39",
+    "read_only": true,
+    "brody_runtime_mutated": false,
+    "brody_usage_simulated": false,
+    "other_pc_contacted": false,
+    "local_components": [
+      {
+        "component": "ARBRES_34_CANON",
+        "relative_ref": "../OBSIDIA_HISTORICAL_RECOVERY_MASTER/01_SOURCES_ORIGINALES/ARBRES_34/SRC-GH-P2ARB-001__arbres_34.canon.json",
+        "available_locally": true,
+        "access_mode": "READ_ONLY_INDEX_REFERENCE",
+        "status": "CONNECTED_READONLY"
+      },
+      {
+        "component": "OBSIDIA_P1_CAPABILITIES",
+        "relative_ref": "../OBSIDIA_UNIFIED/capabilities/CAP-MEM-01_memory-read",
+        "available_locally": true,
+        "access_mode": "READ_ONLY_CONTRACT_ADAPTER",
+        "status": "CONNECTED_READONLY"
+      },
+      {
+        "component": "BRODY_SENS_AND_COGNITION",
+        "relative_ref": "../BRODY_X138/brody/cognition/sens_structural_reading.py",
+        "available_locally": true,
+        "access_mode": "READ_ONLY_CONTRACT_PREPARED",
+        "status": "CONNECTED_READONLY_ZERO_RUNTIME_MUTATION"
+      },
+      {
+        "component": "WORLD_PHYSIQUE_TIMELINE",
+        "relative_ref": "../brody-world-physique-obsidien-/brody_world_physique/cognitive_memory_timeline_v1.py",
+        "available_locally": true,
+        "access_mode": "READ_ONLY_INDEX_REFERENCE",
+        "status": "CONNECTED_READONLY"
+      },
+      {
+        "component": "MEMORIAM_TIME",
+        "relative_ref": "NOT_PRESENT_ON_LOCAL_DISK",
+        "available_locally": false,
+        "access_mode": "LIGHTWEIGHT_CONTRACT_PREPARED",
+        "status": "LOCAL_SOURCE_ABSENT_CONTRACT_PREPARED",
+        "missing_detail_fr": "Aucun dépôt ou base Memoriam Time n'est présent localement sur ce PC. Contrat léger de raccordement lecture seule préparé (pont chronologique vers /v1/frieze/timeline, cognitive_memory_timeline_v1.py et CAP-MEM-01) sans copie physique ni transfert distant.",
+        "estimated_future_transfer_space": {
+          "lightweight_readonly_index_mb": "5 à 45 Mo (recommandé : index JSON/SQLite lecture seule sans recopie brute)",
+          "full_raw_archive_mb": "Non chiffrable sans inspection de la machine source (ne pas rapatrier sans validation fondateur et marge disque > 5 Go)"
+        }
+      }
+    ],
+    "brody_ready_verified_paths_count": 12,
+    "brody_ready_verified_paths": [
+      {
+        "path_id": "rel138_retro_4f508085bf98",
+        "relation_type": "RETROACTIVE_UNLOCK_CORRESPONDENCE",
+        "source": {
+          "unit_id": "u135_a005ae2330e0dc",
+          "title": "Definition: ratio of the amount of substance of B to the amount of substanc",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_3d3f6afd35bf4f",
+          "title": "Definition: mass of substance B divided by the mass of the mixture: w B = m",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "substantive_tokens": [
+          "definition",
+          "mixture",
+          "substance"
+        ],
+        "justification_fr": "Correspondance qualifiée (intra-domaine, sources indépendantes) sur 3 termes substantiels : definition, mixture, substance (recouvrement=0.75, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_retro_3836f57a52eb",
+        "relation_type": "RETROACTIVE_UNLOCK_CORRESPONDENCE",
+        "source": {
+          "unit_id": "u135_a005ae2330e0dc",
+          "title": "Definition: ratio of the amount of substance of B to the amount of substanc",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_41b749823c0717",
+          "title": "Definition: amount of substance of solute B in a solution divided by the ma",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "substantive_tokens": [
+          "definition",
+          "substance"
+        ],
+        "justification_fr": "Correspondance qualifiée (intra-domaine, sources indépendantes) sur 2 termes substantiels : definition, substance (recouvrement=0.5, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_5d598ff235ba",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_0e1da30d1f1aad",
+          "title": "$.status: ok $.message-type: work-list $.message-version: 1.0.0 $.message.t",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_83e5f699e298a9",
+          "title": "82 (trans: Ada, Augusta, Countess of Lovelace) $.message.items[2].container",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T10",
+            "T11",
+            "T25"
+          ]
+        },
+        "substantive_tokens": [
+          "date",
+          "items",
+          "message",
+          "version"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 4 termes substantiels : date, items, message, version (recouvrement=0.25, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_4bcada4cd039",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_0e1da30d1f1aad",
+          "title": "$.status: ok $.message-type: work-list $.message-version: 1.0.0 $.message.t",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_9afed241831abf",
+          "title": "$.message.items[1].published-print.date-parts[0][0]: 2007 $.message.items[1",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "date",
+          "items",
+          "message",
+          "time",
+          "timestamp"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 5 termes substantiels : date, items, message, time, timestamp (recouvrement=0.36, transfert auto de conditions=autorisé).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_dcb25a0fa383",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_57083595b784b4",
+          "title": "$.message.items[3].assertion[0].order: 1 $.message.items[3].assertion[0].na",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T11"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_83e5f699e298a9",
+          "title": "82 (trans: Ada, Augusta, Countess of Lovelace) $.message.items[2].container",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T10",
+            "T11",
+            "T25"
+          ]
+        },
+        "substantive_tokens": [
+          "http",
+          "items",
+          "message"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 3 termes substantiels : http, items, message (recouvrement=0.19, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_0df87f79f3a7",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_0ccb206080ae2b",
+          "title": "$.message.items[0].prefix: 10.1145 $.message.items[0].author[0].given: Eliz",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_9afed241831abf",
+          "title": "$.message.items[1].published-print.date-parts[0][0]: 2007 $.message.items[1",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "crossref",
+          "items",
+          "message"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 3 termes substantiels : crossref, items, message (recouvrement=0.21, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_b61f3d55ed49",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_83e5f699e298a9",
+          "title": "82 (trans: Ada, Augusta, Countess of Lovelace) $.message.items[2].container",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T10",
+            "T11",
+            "T25"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_9afed241831abf",
+          "title": "$.message.items[1].published-print.date-parts[0][0]: 2007 $.message.items[1",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "date",
+          "items",
+          "message"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 3 termes substantiels : date, items, message (recouvrement=0.21, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_360436f92fc7",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_88ac8fce249da0",
+          "title": "Q202687 P3219 empire-songhay-reperes-chronologiques",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T19",
+            "T25"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_604661f62b115f",
+          "title": "Q28573 P3219 expansion-inca-reperes-chronologiques",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T10",
+            "T11",
+            "T25"
+          ]
+        },
+        "substantive_tokens": [
+          "chronologiques",
+          "p3219",
+          "reperes"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 3 termes substantiels : chronologiques, p3219, reperes (recouvrement=0.5, transfert auto de conditions=bloqué — à vérifier).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_bd03e6399b80",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_efd39084486bc2",
+          "title": "Formula : C 2 H 6 O Molecular weight : 46.0684 IUPAC Standard InChI: InChI=",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_b51eb74bbb27fa",
+          "title": "Carbon dioxide",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "available",
+          "chemical",
+          "computed",
+          "file",
+          "html",
+          "inchi",
+          "inchikey",
+          "isotopologues"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 17 termes substantiels : available, chemical, computed, file, html (recouvrement=0.65, transfert auto de conditions=autorisé).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_65fe9cebb575",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_efd39084486bc2",
+          "title": "Formula : C 2 H 6 O Molecular weight : 46.0684 IUPAC Standard InChI: InChI=",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_49512b028c08f0",
+          "title": "Formula : H 2 O Molecular weight : 18.0153 IUPAC Standard InChI: InChI=1S/H",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "available",
+          "chemical",
+          "computed",
+          "file",
+          "html",
+          "inchi",
+          "inchikey",
+          "isotopologues"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 17 termes substantiels : available, chemical, computed, file, html (recouvrement=0.63, transfert auto de conditions=autorisé).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_2351b90cd521",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_edd4ee1c0960de",
+          "title": "Formula : CH 4 Molecular weight : 16.0425 IUPAC Standard InChI: InChI=1S/CH",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_b51eb74bbb27fa",
+          "title": "Carbon dioxide",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "available",
+          "chemical",
+          "computed",
+          "file",
+          "html",
+          "inchi",
+          "inchikey",
+          "iupac"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 16 termes substantiels : available, chemical, computed, file, html (recouvrement=0.62, transfert auto de conditions=autorisé).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      },
+      {
+        "path_id": "rel138_xt_d779b01713bc",
+        "relation_type": "CROSS_TREE_BRIDGE_V138",
+        "source": {
+          "unit_id": "u135_edd4ee1c0960de",
+          "title": "Formula : CH 4 Molecular weight : 16.0425 IUPAC Standard InChI: InChI=1S/CH",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T03",
+            "T04",
+            "T10"
+          ]
+        },
+        "target": {
+          "unit_id": "u135_49512b028c08f0",
+          "title": "Formula : H 2 O Molecular weight : 18.0153 IUPAC Standard InChI: InChI=1S/H",
+          "domain": "canonical_patrimony",
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ]
+        },
+        "substantive_tokens": [
+          "available",
+          "chemical",
+          "computed",
+          "file",
+          "html",
+          "inchi",
+          "inchikey",
+          "iupac"
+        ],
+        "justification_fr": "Correspondance qualifiée (inter-arbres, sources indépendantes) sur 16 termes substantiels : available, chemical, computed, file, html (recouvrement=0.57, transfert auto de conditions=autorisé).",
+        "brody_consumer_stage": {
+          "data_available": true,
+          "readonly_contract_connected": true,
+          "selected_by_brody": false,
+          "attested_brody_usage": false
+        }
+      }
+    ],
+    "four_stage_separation_note": "Disponibilité des données != raccordement != sélection != usage effectif attesté par Brody (attested_brody_usage=0 durant la phase d'éducation UWG)."
+  },
+  "proof_1_wall_clock_sleep_idle": {
+    "passed": true,
+    "status": "COMPLETED_MAX_DURATION",
+    "timers": {
+      "wall_elapsed_s": 4205.59,
+      "effective_duration_s": 3605.59,
+      "active_work_s": 0.19,
+      "idle_sleep_s": 3605.4,
+      "paused_s": 600.0
+    },
+    "auto_finalized_while_idle": true
+  },
+  "proof_2_correlation_and_persistent_leads": {
+    "passed": true,
+    "negative_boilerplate_rejected": true,
+    "negative_same_origin_rejected": true,
+    "positive_scientific_verified": true,
+    "cross_domain_auto_condition_blocked": true,
+    "old_unit_buried_behind_30_reopened": true,
+    "intelligible_title_sample": "In the sand-pack experiment at 90 °C, maximum injection pressure reached 0.42 MPa.",
+    "missing_content_title_sample": "[Contenu manquant — référence en attente (physics)] evidence:deadbeef-0000-11"
+  },
+  "proof_3_disk_growth_budget_and_floor": {
+    "passed": true,
+    "founder_floor_preserved_gb": 4.0,
+    "budget_pause_status": "PAUSED_DISK_BUDGET_REACHED",
+    "storage_growth": {
+      "uwg_total_mb": 1.03,
+      "uwg_db_mb": 0.28,
+      "uwg_wal_shm_mb": 0.75,
+      "uwg_reports_mb": 0.0,
+      "campaign_growth_mb": 0.3,
+      "campaign_disk_budget_mb": 0.4,
+      "founder_min_free_disk_gb": 4.0
+    }
+  },
+  "proof_4_ui_and_native_rust": {
+    "sample_verified_unit_id": "u135_a005ae2330e0dc",
+    "sample_verified_unit_title": "Definition: ratio of the amount of substance of B to the amount of substance of the mixture: x B…",
+    "cdp_verification": {
+      "passed": true,
+      "learning_tab_state": {
+        "active": true,
+        "minDiskVal": "4",
+        "hasBudgetInput": true,
+        "hasGlobalMetrics": true,
+        "hasRealCampaignReport": true,
+        "hasGroupedJournal": true,
+        "hasTree34Strip": true,
+        "hasVerifiedBadge": true
+      },
+      "world_graph_verified_state": {
+        "inUni": true,
+        "title": "Definition: ratio of the amount of substance of B to the amount of substance of the mixture: x B…",
+        "hasRelation": true
+      },
+      "learning_screenshot": "artifacts/v1.39/v139_tab_learning_consolidated.png",
+      "world_graph_screenshot": "artifacts/v1.39/v139_world_graph_verified_unit.png"
+    },
+    "native_rust_window": {
+      "passed": true,
+      "window_title": "Universal World Graph — Knowledge Explorer V1.39 (Consolidation, 34 Arbres Approfondis & Apprentissage Fiabilisé)",
+      "native_learning_capture": {
+        "window_size": [
+          1456,
+          959
+        ],
+        "print_window_ok": true,
+        "screenshot_file": "artifacts/v1.39/v139_native_rust_window_learning.png",
+        "screenshot_bytes": 120173,
+        "dark_theme_pixel_ratio": 0.8589,
+        "bright_white_pixel_ratio": 0.0475,
+        "green_p1_accent_ratio": 0.0131,
+        "styled_dark_ui_confirmed": true
+      }
+    }
+  }
+}

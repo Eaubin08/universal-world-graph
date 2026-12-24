@@ -207,7 +207,7 @@ def test_v136_pilot_proof_powershell_and_readonly_http():
         cc = sqlite3.connect(f"file:{CANONICAL_DB_PATH.resolve().as_posix()}?mode=ro", uri=True)
         try:
             scope = build_obsidia_stack_scope_v122_2(cc)
-            assert scope["version"] in ("1.36", "1.37", "1.38")
+            assert scope["version"] in ("1.36", "1.37", "1.38", "1.39")
             assert scope["patrimony_pilot_v136"]["version"] == "1.36"
         finally:
             cc.close()

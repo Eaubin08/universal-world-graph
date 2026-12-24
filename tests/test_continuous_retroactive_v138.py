@@ -198,7 +198,7 @@ def test_v138_http_endpoints_and_proof_artifact():
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/obsidia/v137/learning/status", timeout=30) as r:
             st = json.loads(r.read().decode("utf-8"))
         assert st["status"] == "OK"
-        assert st["version"] == "1.38"
+        assert st["version"] in ("1.38", "1.39")
         assert st["artificial_caps_removed"] is True
         assert len(st.get("comprehension_log") or []) >= 1
         assert (st.get("retroactive_summary") or {}).get("locks_lifted_total", 0) >= 1
@@ -207,7 +207,7 @@ def test_v138_http_endpoints_and_proof_artifact():
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/obsidia/v138/comprehension-log?limit=20", timeout=30) as r:
             cl = json.loads(r.read().decode("utf-8"))
         assert cl["status"] == "OK"
-        assert cl["version"] == "1.38"
+        assert cl["version"] in ("1.38", "1.39")
         assert cl["count"] >= 1
 
         # Verify retroactively unlocked unit exposes its relation & proof live!

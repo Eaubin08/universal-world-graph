@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universal World Graph — Knowledge Explorer V1.38</title>
+  <title>Universal World Graph — Knowledge Explorer V1.39</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -14,7 +14,7 @@
       <div class="brand" id="btnHomeBrand" title="Accueil — Constellation &amp; 34 arbres fondateurs">
         <span class="brand-dot"></span>
         <h1>Universal World Graph</h1>
-        <span class="brand-sub">Explorateur Tree34 · V1.38</span>
+        <span class="brand-sub">Explorateur Tree34 · V1.39</span>
       </div>
 
       <!-- 3 MAIN SPACES (Vision globale, Stack Obsidia, Apprentissage autonome indépendant) -->
@@ -385,8 +385,12 @@
             <input type="number" id="lrnBatchSize" min="5" max="100" value="20" style="width:72px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
           </div>
           <div>
-            <label for="lrnMinDisk" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Seuil disque libre (GB)</label>
-            <input type="number" id="lrnMinDisk" min="2" max="200" step="0.5" value="10" style="width:76px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+            <label for="lrnMinDisk" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Seuil C: libre (Go)</label>
+            <input type="number" id="lrnMinDisk" min="2" max="200" step="0.5" value="4" style="width:72px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" title="Seuil global d'espace libre C: choisi par le fondateur" />
+          </div>
+          <div>
+            <label for="lrnDiskBudgetGb" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Budget croissance UWG (Go)</label>
+            <input type="number" id="lrnDiskBudgetGb" min="0" max="100" step="0.5" value="3" style="width:82px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(56,189,248,0.45);" title="Budget optionnel de croissance disque UWG pour cette campagne (0 = illimité, distinct du seuil C: libre)" />
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
             <span class="muted" style="font-size:0.72rem;">Préréglages :</span>

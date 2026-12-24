@@ -503,7 +503,17 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     from .autonomous_daemon_v135 import get_comprehension_log_endpoint_v138
                     cid=query.get("campaign_id",[None])[0]
                     lim=max(1,min(int(query.get("limit",["40"])[0]),200))
-                    result=get_comprehension_log_endpoint_v138(campaign_id=cid or None,limit=lim)
+                    grouped=query.get("grouped",["1"])[0].lower() not in {"0","false","no"}
+                    result=get_comprehension_log_endpoint_v138(campaign_id=cid or None,limit=lim,grouped=grouped)
+                elif parsed.path=="/v1/obsidia/v139/consolidation-status":
+                    from .autonomous_daemon_v135 import get_v139_consolidation_status
+                    result=get_v139_consolidation_status()
+                elif parsed.path=="/v1/obsidia/v139/tree34-deepening":
+                    from .autonomous_daemon_v135 import get_v139_tree34_deepening
+                    result=get_v139_tree34_deepening()
+                elif parsed.path=="/v1/obsidia/v139/obsidia-links":
+                    from .autonomous_daemon_v135 import get_v139_obsidia_links
+                    result=get_v139_obsidia_links()
                 elif parsed.path=="/v1/obsidia/v135/journal":
                     from .autonomous_daemon_v135 import read_service_journal_v135
                     lim=max(1,min(int(query.get("limit",["30"])[0]),200))

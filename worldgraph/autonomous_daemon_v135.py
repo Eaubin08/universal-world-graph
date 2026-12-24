@@ -40,12 +40,24 @@ import subprocess
 import sys
 import threading
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from .autonomous_sense_graph_v134 import DEFAULT_V134_DB_PATH
 from .canonical_storage import CANONICAL_DB_PATH
 from .compute_backend import ComputeMode, get_compute_backend
+from .consolidation_v139 import (
+    ALL_EXPLOITABLE_CANONICAL_KINDS,
+    audit_convergence_and_scope_v139,
+    build_obsidia_v139_connections,
+    ensure_v139_tables,
+    format_intelligible_title_v139,
+    get_tree34_deepening_summary_v139,
+    read_grouped_comprehension_log_v139,
+    register_unresolved_lead_v139,
+    run_overnight_consolidation_audit_v139,
+)
 from .contracts import utc_now
 from .proposition_qualification_v136 import (
     ExternalNetworkGuardV136,
@@ -83,15 +95,7 @@ DEFAULT_V136_BUDGET_CONFIG: dict[str, Any] = {
         "data/canonical/worldgraph.sqlite3 (read-only)",
         "data/derived/v135_service/inbox (local drop)",
     ],
-    "allowed_canonical_kinds": [
-        "concept",
-        "knowledge",
-        "assertion",
-        "semantic_proposition",
-        "evidence",
-        "doctrine_source_reference",
-        "memory_payload_reference_v027",
-    ],
+    "allowed_canonical_kinds": list(ALL_EXPLOITABLE_CANONICAL_KINDS),
     "max_backlog_items_per_cycle": 70,
     "max_cycles_per_pilot": 3,
     "max_propositions_per_node": 3,
@@ -270,6 +274,14 @@ def load_or_init_budget_config_v136(
             loaded = json.loads(cfg_path.read_text(encoding="utf-8"))
             if isinstance(loaded, dict):
                 cfg.update(loaded)
+                # V1.39 Section 3: Upgrade legacy 7-kind lists in-memory to include newly opened substantive kinds (ZERO cursor reset!)
+                cur_k = list(cfg.get("allowed_canonical_kinds") or [])
+                if not override_path and len(cur_k) <= 7 and "evidence" in cur_k:
+                    merged = list(cur_k)
+                    for ek in ALL_EXPLOITABLE_CANONICAL_KINDS:
+                        if ek not in merged:
+                            merged.append(ek)
+                    cfg["allowed_canonical_kinds"] = merged
         except Exception:
             pass
     else:
@@ -992,19 +1004,34 @@ def run_bounded_patrimony_cycle_v136(
                             st_ing = ing.get("status")
                             if st_ing == "INGESTED_AND_QUALIFIED":
                                 units_new += 1
-                                if ing.get("unit_id"):
-                                    new_unit_ids.append(str(ing["unit_id"]))
-                                if clog_written < clog_budget and ing.get("unit_id"):
-                                    tr_ids = ing.get("effective_tree_ids") or []
-                                    dom_lbl = prop.get("domain") or "canonical_patrimony"
+                                uid_new = str(ing.get("unit_id") or "")
+                                tr_ids = ing.get("effective_tree_ids") or []
+                                dom_lbl = prop.get("domain") or "canonical_patrimony"
+                                disp_t, _, _ = format_intelligible_title_v139(prop["title"], prop["text"], dom_lbl)
+                                if uid_new:
+                                    new_unit_ids.append(uid_new)
+                                    # V1.39 Section 3: Register open leads in persistent inverted token index!
+                                    if not tr_ids:
+                                        register_unresolved_lead_v139(
+                                            conn, unit_id=uid_new, lead_type="UNATTACHED_TREE34",
+                                            domain=dom_lbl, title=disp_t, text=prop["text"],
+                                            note="Rattachement Tree34 en attente de recoupement qualifié",
+                                        )
+                                    elif not (prop.get("conditions") or []):
+                                        register_unresolved_lead_v139(
+                                            conn, unit_id=uid_new, lead_type="MISSING_VALIDITY_CONDITIONS",
+                                            domain=dom_lbl, title=disp_t, text=prop["text"],
+                                            note="Conditions de validité manquantes (en attente de source)",
+                                        )
+                                if clog_written < clog_budget and uid_new:
                                     att_note = f"rattachée aux arbres {', '.join(tr_ids)}" if tr_ids else "verrou Tree34 ouvert (en attente de recoupement)"
                                     log_comprehension_v138(
                                         conn,
                                         category="NOUVELLE_CONNAISSANCE",
-                                        headline_fr=f"Nouvelle connaissance extraite : {prop['title'][:72]}",
+                                        headline_fr=f"Nouvelle connaissance extraite : {disp_t[:76]}",
                                         detail_fr=f"Proposition contextualisée issue de {nkind} ({dom_lbl}), {att_note}. Strate : {ing.get('epistemic_stratum') or 'CANDIDATE'} (source unique, non promue en fait canonique).",
                                         campaign_id=camp_id_for_log,
-                                        unit_id=str(ing["unit_id"]),
+                                        unit_id=uid_new,
                                         tree_ids=tr_ids,
                                         source_ref=prop["source_id"][:90],
                                     )
@@ -1016,10 +1043,11 @@ def run_bounded_patrimony_cycle_v136(
                                 corrobs_ok += 1
                                 if ing.get("unit_id"):
                                     new_unit_ids.append(str(ing["unit_id"]))
+                                    disp_c, _, _ = format_intelligible_title_v139(prop["title"], prop["text"], prop.get("domain") or "")
                                     log_comprehension_v138(
                                         conn,
                                         category="CORROBORATION",
-                                        headline_fr=f"Corroboration indépendante confirmée : {prop['title'][:70]}",
+                                        headline_fr=f"Corroboration indépendante confirmée : {disp_c[:74]}",
                                         detail_fr=f"Identité de proposition vérifiée sur 7 slots avec source indépendante ({ing.get('independent_sources_count', 2)} sources distinctes).",
                                         campaign_id=camp_id_for_log,
                                         unit_id=str(ing["unit_id"]),
@@ -1029,10 +1057,11 @@ def run_bounded_patrimony_cycle_v136(
                             elif st_ing == "REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION":
                                 copies_or_mismatches += 1
                                 if clog_written < clog_budget:
+                                    disp_r, _, _ = format_intelligible_title_v139(prop["title"], prop["text"], prop.get("domain") or "")
                                     log_comprehension_v138(
                                         conn,
                                         category="CONTRADICTION_OU_MANQUE",
-                                        headline_fr=f"Copie ou reformulation non indépendante refusée : {prop['title'][:62]}",
+                                        headline_fr=f"Copie ou reformulation non indépendante refusée : {disp_r[:66]}",
                                         detail_fr="Refus Anti-Ouroboros : la source ne démontre pas d'indépendance réelle vis-à-vis de l'acquis existant.",
                                         campaign_id=camp_id_for_log,
                                         unit_id=str(ing.get("unit_id") or "") or None,
@@ -1413,21 +1442,107 @@ def _v138_clock_offset_s(conn: sqlite3.Connection | None = None) -> float:
     return 0.0
 
 
+def _measure_uwg_storage_bytes_v139(sdir: Path) -> dict[str, Any]:
+    """V1.39 Section 8: Measure exact UWG derived footprint (SQLite + WAL + SHM + reports + temp/cache)."""
+    db_b = 0
+    wal_b = 0
+    rep_b = 0
+    tmp_b = 0
+    if sdir.exists():
+        for p in sdir.rglob("*"):
+            if not p.is_file():
+                continue
+            try:
+                sz = p.stat().st_size
+            except OSError:
+                continue
+            nm = p.name.lower()
+            if nm.endswith(".sqlite3"):
+                db_b += sz
+            elif nm.endswith(("-wal", "-shm", "-journal")):
+                wal_b += sz
+            elif "reports" in p.parts:
+                rep_b += sz
+            else:
+                tmp_b += sz
+    tot_b = db_b + wal_b + rep_b + tmp_b
+    return {
+        "total_bytes": tot_b,
+        "total_mb": round(tot_b / 1048576.0, 2),
+        "db_mb": round(db_b / 1048576.0, 2),
+        "wal_shm_mb": round(wal_b / 1048576.0, 2),
+        "reports_mb": round(rep_b / 1048576.0, 2),
+        "temp_other_mb": round(tmp_b / 1048576.0, 2),
+    }
+
+
+def _iso_to_epoch(ts_str: str | None) -> float:
+    if not ts_str:
+        return time.time()
+    try:
+        dt = datetime.fromisoformat(str(ts_str).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.timestamp()
+    except Exception:
+        return time.time()
+
+
+def _compute_campaign_timers_v139(camp: dict[str, Any], conn: sqlite3.Connection | None = None) -> dict[str, float]:
+    """V1.39 Section 2: Compute real wall-clock elapsed time (including PC sleep & idle), active work time,
+    idle/sleep time, and explicit operator pause time separately!"""
+    now_eff = time.time() + _v138_clock_offset_s(conn)
+    w_start = float(camp.get("wall_started_ts") or 0.0)
+    if w_start <= 0.0:
+        w_start = _iso_to_epoch(camp.get("started_at"))
+    # For already-ended historical campaigns, anchor end at ended_at rather than current wall clock
+    if camp.get("status") not in ("RUNNING", "PAUSED", "STOP_REQUESTED") and camp.get("ended_at"):
+        end_ep = _iso_to_epoch(camp.get("ended_at"))
+        wall_total = max(float(camp.get("elapsed_seconds") or 0.0), max(0.0, end_ep - w_start))
+    else:
+        wall_total = max(0.0, now_eff - w_start)
+
+    paused_acc = float(camp.get("paused_seconds") or 0.0)
+    p_start = float(camp.get("pause_started_ts") or 0.0)
+    if camp.get("status") == "PAUSED" and p_start > 0.0:
+        paused_acc += max(0.0, now_eff - p_start)
+
+    effective_dur = max(0.0, wall_total - paused_acc)
+    active_work = float(camp.get("active_work_seconds") or 0.0)
+    if active_work <= 0.0 and camp.get("elapsed_seconds"):
+        active_work = min(effective_dur, float(camp.get("elapsed_seconds") or 0.0))
+    idle_sleep = max(0.0, effective_dur - active_work)
+    return {
+        "wall_elapsed_s": round(wall_total, 2),
+        "effective_duration_s": round(effective_dur, 2),
+        "active_work_s": round(active_work, 2),
+        "idle_sleep_s": round(idle_sleep, 2),
+        "paused_s": round(paused_acc, 2),
+    }
+
+
 def _ensure_v137_columns(conn: sqlite3.Connection) -> None:
-    """Idempotently add V1.37 & V1.38 columns and tables on pre-existing service DBs."""
+    """Idempotently add V1.37, V1.38 & V1.39 columns and tables on pre-existing service DBs."""
     cols = {r[1] for r in conn.execute("PRAGMA table_info(v137_campaigns)").fetchall()}
-    if cols and "final_report_md" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN final_report_md TEXT")
-    if cols and "current_source_or_tree" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN current_source_or_tree TEXT NOT NULL DEFAULT ''")
-    if cols and "retro_reevaluated" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN retro_reevaluated INTEGER NOT NULL DEFAULT 0")
-    if cols and "locks_lifted" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN locks_lifted INTEGER NOT NULL DEFAULT 0")
-    if cols and "bridges_created" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN bridges_created INTEGER NOT NULL DEFAULT 0")
-    if cols and "convergence_reached" not in cols:
-        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN convergence_reached INTEGER NOT NULL DEFAULT 0")
+    add_cols = [
+        ("final_report_md", "TEXT"),
+        ("current_source_or_tree", "TEXT NOT NULL DEFAULT ''"),
+        ("retro_reevaluated", "INTEGER NOT NULL DEFAULT 0"),
+        ("locks_lifted", "INTEGER NOT NULL DEFAULT 0"),
+        ("bridges_created", "INTEGER NOT NULL DEFAULT 0"),
+        ("convergence_reached", "INTEGER NOT NULL DEFAULT 0"),
+        ("wall_started_ts", "REAL NOT NULL DEFAULT 0.0"),
+        ("active_work_seconds", "REAL NOT NULL DEFAULT 0.0"),
+        ("idle_sleep_seconds", "REAL NOT NULL DEFAULT 0.0"),
+        ("paused_seconds", "REAL NOT NULL DEFAULT 0.0"),
+        ("pause_started_ts", "REAL NOT NULL DEFAULT 0.0"),
+        ("campaign_disk_budget_mb", "REAL NOT NULL DEFAULT 0.0"),
+        ("initial_uwg_bytes", "INTEGER NOT NULL DEFAULT 0"),
+        ("is_demo_campaign", "INTEGER NOT NULL DEFAULT 0"),
+    ]
+    for cname, cdef in add_cols:
+        if cols and cname not in cols:
+            conn.execute(f"ALTER TABLE v137_campaigns ADD COLUMN {cname} {cdef}")
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS v137_update_events (
@@ -1440,6 +1555,7 @@ def _ensure_v137_columns(conn: sqlite3.Connection) -> None:
         """
     )
     ensure_v138_tables(conn)
+    ensure_v139_tables(conn)
     conn.commit()
 
 
@@ -1640,6 +1756,18 @@ def _finalize_campaign_in_worker(
     ]
     comp_highlights = read_comprehension_log_v138(conn, campaign_id=cid, limit=25)
 
+    # V1.39 Section 2 & 8: Compute separated timers (wall/active/idle/pause) & UWG-only disk growth!
+    timers = _compute_campaign_timers_v139(camp_row, conn)
+    eff_elapsed_final = max(float(elapsed_final), float(timers["effective_duration_s"]))
+    uwg_stor_now = _measure_uwg_storage_bytes_v139(sdir)
+    init_uwg_b = int(camp_row.get("initial_uwg_bytes") or 0)
+    uwg_growth_mb = round(max(0.0, (uwg_stor_now["total_bytes"] - init_uwg_b) / 1048576.0), 2) if init_uwg_b > 0 else 0.0
+
+    newly_acquired_fmt = []
+    for u in newly_acquired[:25]:
+        dt, was_rec, is_miss = format_intelligible_title_v139(u["title"], u["excerpt"], u["domain"])
+        newly_acquired_fmt.append({**u, "title": dt, "raw_title": u["title"], "title_reconstructed": was_rec, "content_missing": is_miss})
+
     final_report = {
         "campaign_id": cid,
         "status": end_status,
@@ -1649,7 +1777,23 @@ def _finalize_campaign_in_worker(
         "batch_size": int(camp_row["batch_size"]),
         "started_at": started_at,
         "ended_at": ended_ts,
-        "elapsed_seconds": round(elapsed_final, 2),
+        "elapsed_seconds": round(eff_elapsed_final, 2),
+        "timers": {
+            "wall_elapsed_s": round(max(timers["wall_elapsed_s"], eff_elapsed_final), 2),
+            "effective_duration_s": round(eff_elapsed_final, 2),
+            "active_work_s": round(timers["active_work_s"], 2),
+            "idle_sleep_s": round(max(0.0, eff_elapsed_final - timers["active_work_s"]), 2),
+            "paused_s": round(timers["paused_s"], 2),
+        },
+        "storage_growth": {
+            "uwg_total_mb": uwg_stor_now["total_mb"],
+            "uwg_db_mb": uwg_stor_now["db_mb"],
+            "uwg_wal_shm_mb": uwg_stor_now["wal_shm_mb"],
+            "uwg_reports_mb": uwg_stor_now["reports_mb"],
+            "campaign_growth_mb": uwg_growth_mb,
+            "campaign_disk_budget_mb": float(camp_row.get("campaign_disk_budget_mb") or 0.0),
+            "founder_min_free_disk_gb": float(camp_row.get("min_free_disk_gb") or 4.0),
+        },
         "lots_executed": max(1, (int(camp_row["items_examined"]) + max(1, int(camp_row["batch_size"])) - 1) // max(1, int(camp_row["batch_size"]))),
         "metrics": metrics,
         "initial_snapshot": {k: v for k, v in init_snap.items() if k not in ("by_domain", "by_tree")},
@@ -1671,14 +1815,14 @@ def _finalize_campaign_in_worker(
             "calcule": 0,
             "integre": metrics["real_units_acquired"] + metrics["locks_lifted"] + metrics["bridges_created"],
             "utilise_brody": 0,
-            "note": "Séparation stricte V1.38 : une affirmation issue d'une seule source reste extrait/candidat, jamais fait validé ; calcule et utilise_brody ne comptent que les exécutions réelles attestées.",
+            "note": "Séparation stricte V1.38–V1.39 : une affirmation issue d'une seule source reste extrait/candidat, jamais fait validé ; calcule et utilise_brody ne comptent que les exécutions réelles attestées.",
         },
         "four_level_epistemic_distinction": {
             "demonstration_fixtures_total": demo_cnt,
             "extraction_propositions_in_campaign": metrics["propositions_extracted"],
             "corroboration_independent_in_campaign": metrics["corroborations_verified"],
             "brody_real_mobilization_attested_turns": 0,
-            "note": "La campagne locale effectue l'extraction, la qualification 7 slots et les levées rétroactives ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés.",
+            "note": "La campagne locale effectue l'extraction, la qualification 7 slots et les levées rétroactives vérifiées ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés.",
         },
         "retroactive_improvements": retro_improvements,
         "comprehension_highlights": comp_highlights,
@@ -1689,9 +1833,9 @@ def _finalize_campaign_in_worker(
             "pending_references_to_resume": metrics["pending_references_added"],
             "rejected_copies_or_scope_mismatches": metrics["copies_or_mismatches_rejected"],
             "quarantined_invalid": metrics["quarantined_count"],
-            "reason_summary": f"Campagne clôturée ({end_status}) après {metrics['items_examined']} entrées parcourues, +{metrics['real_units_acquired']} acquises, {metrics['locks_lifted']} verrou(x) levé(s) et {metrics['bridges_created']} pont(s) inter-arbres.",
+            "reason_summary": f"Campagne clôturée ({end_status}) après {metrics['items_examined']} entrées parcourues, +{metrics['real_units_acquired']} acquises, {metrics['locks_lifted']} verrou(x) levé(s) et {metrics['bridges_created']} pont(s) inter-arbres (temps réel {round(eff_elapsed_final,1)}s : actif {round(timers['active_work_s'],1)}s, veille {round(max(0.0, eff_elapsed_final - timers['active_work_s']),1)}s, pause {round(timers['paused_s'],1)}s).",
         },
-        "newly_acquired_units": newly_acquired[:25],
+        "newly_acquired_units": newly_acquired_fmt,
         "governance": {
             "single_service_worker": True,
             "http_server_autonomous_threads": 0,
@@ -1715,18 +1859,24 @@ def _finalize_campaign_in_worker(
     conn.execute(
         """
         UPDATE v137_campaigns
-        SET status=?, ended_at=?, elapsed_seconds=?, final_snapshot_json=?, final_report_json=?, final_report_md=?, updated_at=?
+        SET status=?, ended_at=?, elapsed_seconds=?, active_work_seconds=?, idle_sleep_seconds=?, paused_seconds=?,
+            final_snapshot_json=?, final_report_json=?, final_report_md=?, updated_at=?
         WHERE campaign_id=?
         """,
-        (end_status, ended_ts, round(elapsed_final, 2), json.dumps(fin_snap, ensure_ascii=False), json.dumps(final_report, ensure_ascii=False), md_text, ended_ts, cid),
+        (
+            end_status, ended_ts, round(eff_elapsed_final, 2), round(timers["active_work_s"], 2),
+            round(max(0.0, eff_elapsed_final - timers["active_work_s"]), 2), round(timers["paused_s"], 2),
+            json.dumps(fin_snap, ensure_ascii=False), json.dumps(final_report, ensure_ascii=False), md_text, ended_ts, cid,
+        ),
     )
-    _set_control(conn, "runtime_state", "PAUSED_LOW_DISK_SPACE" if end_status == "PAUSED_LOW_DISK_SPACE" else "IDLE_WAITING")
-    _set_control(conn, "current_task", f"Campagne {cid} terminée ({end_status} : {metrics['items_examined']} examinées, +{metrics['real_units_acquired']} acquises en {round(elapsed_final, 1)}s)")
+    rt_after = "PAUSED_LOW_DISK_SPACE" if end_status in ("PAUSED_LOW_DISK_SPACE", "PAUSED_DISK_BUDGET_REACHED") else "IDLE_WAITING"
+    _set_control(conn, "runtime_state", rt_after)
+    _set_control(conn, "current_task", f"Campagne {cid} terminée ({end_status} : {metrics['items_examined']} examinées, +{metrics['real_units_acquired']} acquises en {round(eff_elapsed_final, 1)}s réels)")
     _publish_update_event_v137(conn, "CAMPAIGN_FINALIZED", cid, {"status": end_status, "real_units_acquired": metrics["real_units_acquired"], "items_examined": metrics["items_examined"]})
     _log_journal(
         conn,
         "V137_CAMPAIGN_COMPLETED",
-        {"campaign_id": cid, "status": end_status, "items_examined": metrics["items_examined"], "real_units_acquired": metrics["real_units_acquired"], "elapsed_seconds": round(elapsed_final, 2), "external_network_attempts": metrics["external_network_attempts"]},
+        {"campaign_id": cid, "status": end_status, "items_examined": metrics["items_examined"], "real_units_acquired": metrics["real_units_acquired"], "elapsed_seconds": round(eff_elapsed_final, 2), "active_work_s": round(timers["active_work_s"], 2), "idle_sleep_s": round(max(0.0, eff_elapsed_final - timers["active_work_s"]), 2), "external_network_attempts": metrics["external_network_attempts"]},
     )
     conn.commit()
 
@@ -1739,7 +1889,10 @@ def _step_active_v137_campaign_in_worker(
     v134_db_path: Path | None,
     stop_event: threading.Event,
 ) -> bool:
-    """Section 6: Execute ONE bounded sub-batch of any active `RUNNING` founder campaign inside the single worker."""
+    """Section 2, 6 & 8: Execute ONE bounded sub-batch of any active `RUNNING` founder campaign inside the single worker.
+    Tracks real wall-clock duration (including PC sleep/idle), auto-finalizes at deadline even when idle,
+    and enforces both the founder's free-disk floor AND optional UWG disk-growth budget!"""
+    _ensure_v137_columns(conn)
     row = conn.execute(
         """
         SELECT campaign_id, status, stop_mode, target_max_items, target_max_duration_s, batch_size,
@@ -1747,7 +1900,9 @@ def _step_active_v137_campaign_in_worker(
                propositions_extracted, real_units_acquired, corroborations_verified,
                copies_or_mismatches_rejected, pending_references_added, pending_references_resolved,
                dependents_reevaluated, quarantined_count, external_network_attempts, initial_snapshot_json,
-               retro_reevaluated, locks_lifted, bridges_created, convergence_reached
+               retro_reevaluated, locks_lifted, bridges_created, convergence_reached,
+               wall_started_ts, active_work_seconds, idle_sleep_seconds, paused_seconds, pause_started_ts,
+               campaign_disk_budget_mb, initial_uwg_bytes
         FROM v137_campaigns
         WHERE status IN ('RUNNING', 'STOP_REQUESTED')
         ORDER BY started_at ASC LIMIT 1
@@ -1782,27 +1937,59 @@ def _step_active_v137_campaign_in_worker(
         "locks_lifted": int(row[22] or 0),
         "bridges_created": int(row[23] or 0),
         "convergence_reached": int(row[24] or 0),
+        "wall_started_ts": float(row[25] or 0.0),
+        "active_work_seconds": float(row[26] or 0.0),
+        "idle_sleep_seconds": float(row[27] or 0.0),
+        "paused_seconds": float(row[28] or 0.0),
+        "pause_started_ts": float(row[29] or 0.0),
+        "campaign_disk_budget_mb": float(row[30] or 0.0),
+        "initial_uwg_bytes": int(row[31] or 0),
     }
     cid = camp["campaign_id"]
     mode = camp["stop_mode"]
     lim_items = camp["target_max_items"]
     lim_dur = camp["target_max_duration_s"]
-    eff_elapsed = round(camp["elapsed_seconds"] + _v138_clock_offset_s(conn), 2)
+    timers = _compute_campaign_timers_v139(camp, conn)
+    eff_elapsed = timers["effective_duration_s"]
 
     if camp["status"] == "STOP_REQUESTED" or stop_event.is_set():
         _finalize_campaign_in_worker(conn, sdir, cid, "STOPPED_BY_FOUNDER", camp, eff_elapsed)
         return True
 
-    if get_free_disk_gb(sdir) < camp["min_free_disk_gb"]:
-        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, eff_elapsed)
-        return True
-
+    # V1.39 Section 2: ALWAYS finalize at real wall-clock deadline (including sleep/idle), EVEN with no work available!
     if mode in ("MAX_DURATION", "ITEMS_AND_DURATION") and lim_dur > 0 and eff_elapsed >= lim_dur:
         _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, eff_elapsed)
         return True
     if mode in ("MAX_ITEMS", "ITEMS_AND_DURATION") and lim_items > 0 and camp["items_examined"] >= lim_items:
         _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_ITEMS", camp, eff_elapsed)
         return True
+
+    # V1.39 Section 8: Check global free-disk floor (preserving founder's threshold!) AND optional UWG-only growth budget!
+    if get_free_disk_gb(sdir) < camp["min_free_disk_gb"]:
+        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, eff_elapsed)
+        return True
+
+    if camp["campaign_disk_budget_mb"] > 0.0 and camp["initial_uwg_bytes"] > 0:
+        uwg_now = _measure_uwg_storage_bytes_v139(sdir)
+        growth_mb = max(0.0, (uwg_now["total_bytes"] - camp["initial_uwg_bytes"]) / 1048576.0)
+        anticipated_write_mb = 0.5  # conservative anticipation for next transactional chunk + WAL
+        if growth_mb + anticipated_write_mb >= camp["campaign_disk_budget_mb"]:
+            try:
+                conn.execute("PRAGMA wal_checkpoint(PASSIVE)")
+            except Exception:
+                pass
+            conn.execute("BEGIN IMMEDIATE")
+            log_comprehension_v138(
+                conn,
+                category="CONTRADICTION_OU_MANQUE",
+                headline_fr=f"Pause budget croissance disque UWG atteint ({round(growth_mb, 2)} Mo / {round(camp['campaign_disk_budget_mb'], 1)} Mo)",
+                detail_fr=f"Croissance UWG mesurée (SQLite+WAL+rapports) : {round(growth_mb, 2)} Mo (+0,5 Mo anticipé) >= budget campagne {round(camp['campaign_disk_budget_mb'], 1)} Mo. Sauvegarde propre effectuée (seuil global C: intact).",
+                campaign_id=cid,
+                source_ref=f"disk_budget:{cid}",
+            )
+            conn.commit()
+            _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_DISK_BUDGET_REACHED", camp, eff_elapsed)
+            return True
 
     # Technical transactional batch chunk (NEVER a global campaign cap!).
     sub_budget = min(max(5, camp["batch_size"]), 20)
@@ -1848,8 +2035,11 @@ def _step_active_v137_campaign_in_worker(
         _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, eff_elapsed + dt_batch)
         return True
 
-    camp["elapsed_seconds"] = round(camp["elapsed_seconds"] + dt_batch, 2)
-    eff_elapsed = round(camp["elapsed_seconds"] + _v138_clock_offset_s(conn), 2)
+    camp["active_work_seconds"] = round(camp["active_work_seconds"] + dt_batch, 2)
+    timers = _compute_campaign_timers_v139(camp, conn)
+    eff_elapsed = timers["effective_duration_s"]
+    camp["elapsed_seconds"] = eff_elapsed
+    camp["idle_sleep_seconds"] = timers["idle_sleep_s"]
     camp["items_examined"] += int(bres.get("examined_in_cycle") or 0)
     camp["propositions_extracted"] += int(bres.get("propositions_extracted") or 0)
     camp["real_units_acquired"] += int(bres.get("units_ingested_new") or 0)
@@ -1861,7 +2051,7 @@ def _step_active_v137_campaign_in_worker(
     camp["quarantined_count"] += int(bres.get("quarantined_in_cycle") or 0)
     camp["external_network_attempts"] += int(bres.get("external_network_attempts") or 0)
 
-    # V1.38 Section 2: Cumulative & retroactive loop — unlock older locked units & discover cross-tree bridges!
+    # V1.38–V1.39: Strict cumulative & retroactive loop + persistent unresolved leads index!
     src_tree_lbl = ", ".join((camp["scope_kinds"] or ["patrimony"])[:3])
     conn.execute("BEGIN IMMEDIATE")
     r_pass = run_retroactive_unlock_pass_v138(conn, campaign_id=cid, trigger_unit_ids=bres.get("new_unit_ids") or None)
@@ -1881,29 +2071,31 @@ def _step_active_v137_campaign_in_worker(
         log_comprehension_v138(
             conn,
             category="CONVERGENCE",
-            headline_fr="Convergence honnête atteinte sur le patrimoine autorisé",
-            detail_fr="Aucune nouvelle avancée utile ni verrou levable détecté dans les sources autorisées. Le service reste en veille honnête sans jamais fabriquer de connaissances pour remplir la durée.",
+            headline_fr="Convergence honnête atteinte sur le périmètre ouvert",
+            detail_fr="Aucune nouvelle avancée utile ni verrou levable détecté dans le périmètre autorisé. Le service reste en veille honnête jusqu'à l'échéance réelle (ou l'arrivée de nouvelles sources) sans fabriquer de connaissances.",
             campaign_id=cid,
             source_ref=f"convergence:{cid}",
         )
-        _set_control(conn, "current_task", f"Campagne {cid} · convergence atteinte (en attente de nouvelles sources · zéro fabrication)")
+        _set_control(conn, "current_task", f"Campagne {cid} · veille de convergence (échéance réelle surveillée · zéro fabrication)")
 
     conn.execute(
         """
         UPDATE v137_campaigns
-        SET elapsed_seconds=?, items_examined=?, propositions_extracted=?, real_units_acquired=?,
-            corroborations_verified=?, copies_or_mismatches_rejected=?, pending_references_added=?,
-            pending_references_resolved=?, dependents_reevaluated=?, quarantined_count=?,
-            external_network_attempts=?, retro_reevaluated=?, locks_lifted=?, bridges_created=?,
-            convergence_reached=?, current_source_or_tree=?, updated_at=?
+        SET elapsed_seconds=?, active_work_seconds=?, idle_sleep_seconds=?, items_examined=?,
+            propositions_extracted=?, real_units_acquired=?, corroborations_verified=?,
+            copies_or_mismatches_rejected=?, pending_references_added=?, pending_references_resolved=?,
+            dependents_reevaluated=?, quarantined_count=?, external_network_attempts=?,
+            retro_reevaluated=?, locks_lifted=?, bridges_created=?, convergence_reached=?,
+            current_source_or_tree=?, updated_at=?
         WHERE campaign_id=?
         """,
         (
-            camp["elapsed_seconds"], camp["items_examined"], camp["propositions_extracted"], camp["real_units_acquired"],
-            camp["corroborations_verified"], camp["copies_or_mismatches_rejected"], camp["pending_references_added"],
-            camp["pending_references_resolved"], camp["dependents_reevaluated"], camp["quarantined_count"],
-            camp["external_network_attempts"], camp["retro_reevaluated"], camp["locks_lifted"], camp["bridges_created"],
-            camp["convergence_reached"], src_tree_lbl, utc_now(), cid,
+            camp["elapsed_seconds"], camp["active_work_seconds"], camp["idle_sleep_seconds"], camp["items_examined"],
+            camp["propositions_extracted"], camp["real_units_acquired"], camp["corroborations_verified"],
+            camp["copies_or_mismatches_rejected"], camp["pending_references_added"], camp["pending_references_resolved"],
+            camp["dependents_reevaluated"], camp["quarantined_count"], camp["external_network_attempts"],
+            camp["retro_reevaluated"], camp["locks_lifted"], camp["bridges_created"], camp["convergence_reached"],
+            src_tree_lbl, utc_now(), cid,
         ),
     )
     if (
@@ -1935,7 +2127,6 @@ def _step_active_v137_campaign_in_worker(
         _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, eff_elapsed)
     elif no_advance:
         if mode == "MAX_DURATION" and lim_dur > 0 and eff_elapsed < lim_dur:
-            # Stay honestly converged without fabricating knowledge until duration expires or new sources arrive!
             return False
         _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_CONVERGENCE_REACHED", camp, eff_elapsed)
     return True
@@ -1947,13 +2138,14 @@ def start_founder_campaign_v137(
     max_items: int = 60,
     max_duration_seconds: int = 0,
     batch_size: int = 20,
-    min_free_disk_gb: float = 10.0,
+    min_free_disk_gb: float | None = None,
+    campaign_disk_budget_mb: float = 0.0,
     scope_kinds: list[str] | None = None,
     state_dir: str | Path = DEFAULT_V135_STATE_DIR,
     ensure_worker: bool = True,
 ) -> dict[str, Any]:
-    """V1.37–V1.38 Section 1: Queue a founder-governed continuous learning campaign with ZERO artificial 4h/50k caps.
-    Time or volume is ONLY a limit when expressly selected by the founder; batch sizes are strictly technical chunks."""
+    """V1.37–V1.39: Queue a founder-governed continuous learning campaign with ZERO artificial 4h/50k caps,
+    real wall-clock duration tracking (including sleep), founder's preserved free-disk floor, and optional UWG growth budget."""
     sdir = Path(state_dir).resolve()
     sdir.mkdir(parents=True, exist_ok=True)
     cfg = load_or_init_budget_config_v136(sdir)
@@ -1961,31 +2153,41 @@ def start_founder_campaign_v137(
     mode = str(stop_mode or "MAX_ITEMS").strip().upper()
     if mode not in ("MAX_ITEMS", "MAX_DURATION", "ITEMS_AND_DURATION"):
         mode = "MAX_ITEMS"
-    # V1.38 Section 1: NO artificial 50,000-item or 14,400s (4h) global ceilings!
     lim_items = max(0, int(max_items or 0))
     lim_dur = max(0, int(max_duration_seconds or 0))
     if mode == "MAX_ITEMS":
         if lim_items <= 0:
             lim_items = 60
-        lim_dur = 0  # Only item limit was chosen
+        lim_dur = 0
     elif mode == "MAX_DURATION":
         if lim_dur <= 0:
             lim_dur = 300
-        lim_items = 0  # Only duration was chosen (no artificial item cap!)
+        lim_items = 0
     elif mode == "ITEMS_AND_DURATION":
         if lim_items <= 0:
             lim_items = 200
         if lim_dur <= 0:
             lim_dur = 300
     eff_batch = max(5, min(int(batch_size or 20), 100))
-    eff_disk = max(2.0, float(min_free_disk_gb or cfg.get("min_free_disk_gb", 10.0)))
-    kinds = [str(k) for k in (scope_kinds or cfg.get("allowed_canonical_kinds") or DEFAULT_V136_BUDGET_CONFIG["allowed_canonical_kinds"]) if str(k).strip()]
+    eff_budget_mb = max(0.0, float(campaign_disk_budget_mb or 0.0))
+    kinds = [str(k) for k in (scope_kinds or cfg.get("allowed_canonical_kinds") or list(ALL_EXPLOITABLE_CANONICAL_KINDS)) if str(k).strip()]
 
     now_ts = utc_now()
+    wall_now = time.time()
+    init_uwg_b = _measure_uwg_storage_bytes_v139(sdir)["total_bytes"]
     conn = sqlite3.connect(str(_db_path_for(sdir)), timeout=30.0)
     _init_service_schema(conn)
     _ensure_v137_columns(conn)
     try:
+        # V1.39 Section 8: Preserve founder's persisted `min_free_disk_gb` (e.g. 4.0 GB) unless explicitly passed!
+        persisted_floor = _get_control(conn, "min_free_disk_gb", "")
+        if min_free_disk_gb is not None and float(min_free_disk_gb) > 0:
+            eff_disk = max(2.0, float(min_free_disk_gb))
+        elif persisted_floor:
+            eff_disk = max(2.0, float(persisted_floor))
+        else:
+            eff_disk = max(2.0, float(cfg.get("min_free_disk_gb", 4.0)))
+
         existing_active = conn.execute(
             "SELECT campaign_id, status FROM v137_campaigns WHERE status IN ('RUNNING', 'PAUSED') ORDER BY started_at DESC LIMIT 1"
         ).fetchone()
@@ -1997,38 +2199,42 @@ def start_founder_campaign_v137(
                 "canonical_db_mutated": False,
             }
 
-        cid = "camp138_" + now_ts.replace(":", "").replace("-", "").replace(".", "")[:18] + "_" + _sha256_str(f"{mode}|{lim_items}|{lim_dur}|{time.time_ns()}")[:6]
+        cid = "camp139_" + now_ts.replace(":", "").replace("-", "").replace(".", "")[:18] + "_" + _sha256_str(f"{mode}|{lim_items}|{lim_dur}|{time.time_ns()}")[:6]
         init_snap = _take_light_snapshot_v137(conn)
         conn.execute("BEGIN IMMEDIATE")
         conn.execute(
             """
             INSERT INTO v137_campaigns
             (campaign_id, status, stop_mode, target_max_items, target_max_duration_s, batch_size,
-             min_free_disk_gb, scope_kinds_json, started_at, initial_snapshot_json, current_source_or_tree, updated_at)
-            VALUES (?, 'RUNNING', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             min_free_disk_gb, scope_kinds_json, started_at, initial_snapshot_json, current_source_or_tree,
+             wall_started_ts, active_work_seconds, idle_sleep_seconds, paused_seconds, pause_started_ts,
+             campaign_disk_budget_mb, initial_uwg_bytes, updated_at)
+            VALUES (?, 'RUNNING', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0.0, 0.0, 0.0, 0.0, ?, ?, ?)
             """,
             (
                 cid, mode, lim_items, lim_dur, eff_batch, eff_disk,
                 json.dumps(kinds, ensure_ascii=False), now_ts, json.dumps(init_snap, ensure_ascii=False),
-                ", ".join(kinds[:3]), now_ts,
+                ", ".join(kinds[:3]), wall_now, eff_budget_mb, init_uwg_b, now_ts,
             ),
         )
+        _set_control(conn, "min_free_disk_gb", str(eff_disk))
         _set_control(conn, "desired_state", "RUNNING")
         _set_control(conn, "runtime_state", "RUNNING_CAMPAIGN")
         lim_desc = f"{lim_dur}s" if mode == "MAX_DURATION" else (f"{lim_items} élém." if mode == "MAX_ITEMS" else f"{lim_items} élém. / {lim_dur}s")
-        _set_control(conn, "current_task", f"Campagne {cid} démarrée ({mode} : {lim_desc})")
+        bud_note = f", budget croissance UWG {round(eff_budget_mb/1024.0, 2)} Go" if eff_budget_mb > 0 else ""
+        _set_control(conn, "current_task", f"Campagne {cid} démarrée ({mode} : {lim_desc}{bud_note})")
         log_comprehension_v138(
             conn,
             category="NOTION_EXAMINEE",
             headline_fr=f"Campagne lancée par le fondateur ({lim_desc})",
-            detail_fr=f"Boucle cumulative et rétroactive activée sur les familles {', '.join(kinds[:4])} (lots techniques de {eff_batch}, garde disque {eff_disk} GB, sans plafond artificiel).",
+            detail_fr=f"Boucle cumulative et rétroactive V1.39 ({len(kinds)} familles exploitables, lots techniques de {eff_batch}, seuil disque libre {eff_disk} Go{bud_note}, durée réelle horloge murale incluant veille).",
             campaign_id=cid,
             source_ref=f"campaign:{cid}",
         )
         _log_journal(
             conn,
-            "V138_CAMPAIGN_STARTED",
-            {"campaign_id": cid, "stop_mode": mode, "max_items": lim_items, "max_duration_s": lim_dur, "batch_size": eff_batch, "min_free_disk_gb": eff_disk, "artificial_caps_removed": True},
+            "V139_CAMPAIGN_STARTED",
+            {"campaign_id": cid, "stop_mode": mode, "max_items": lim_items, "max_duration_s": lim_dur, "batch_size": eff_batch, "min_free_disk_gb": eff_disk, "campaign_disk_budget_mb": eff_budget_mb, "artificial_caps_removed": True},
         )
         conn.commit()
     finally:
@@ -2051,6 +2257,7 @@ def start_founder_campaign_v137(
         "target_max_duration_s": lim_dur,
         "batch_size": eff_batch,
         "min_free_disk_gb": eff_disk,
+        "campaign_disk_budget_mb": eff_budget_mb,
         "worker": worker_res,
         "http_server_autonomous_threads": 0,
         "governance": {
@@ -2069,12 +2276,17 @@ def control_founder_campaign_v137(payload: dict[str, Any], *, state_dir: str | P
     act = str(payload.get("action") or "").strip().lower()
     sdir = Path(state_dir).resolve()
     if act == "start_campaign":
+        raw_disk = payload.get("min_free_disk_gb")
+        raw_bud_mb = float(payload.get("campaign_disk_budget_mb") or 0.0)
+        if raw_bud_mb <= 0.0 and payload.get("campaign_disk_budget_gb"):
+            raw_bud_mb = float(payload.get("campaign_disk_budget_gb") or 0.0) * 1024.0
         return start_founder_campaign_v137(
             stop_mode=str(payload.get("stop_mode") or "MAX_ITEMS"),
             max_items=int(payload.get("max_items") or 0),
             max_duration_seconds=int(payload.get("max_duration_seconds") or 0),
             batch_size=int(payload.get("batch_size") or 20),
-            min_free_disk_gb=float(payload.get("min_free_disk_gb") or 10.0),
+            min_free_disk_gb=float(raw_disk) if (raw_disk is not None and str(raw_disk).strip() != "") else None,
+            campaign_disk_budget_mb=raw_bud_mb,
             scope_kinds=payload.get("scope_kinds") if isinstance(payload.get("scope_kinds"), list) else None,
             state_dir=sdir,
         )
@@ -2083,9 +2295,13 @@ def control_founder_campaign_v137(payload: dict[str, Any], *, state_dir: str | P
         _init_service_schema(conn)
         _ensure_v137_columns(conn)
         try:
+            now_ep = time.time() + _v138_clock_offset_s(conn)
             conn.execute("BEGIN IMMEDIATE")
             _set_control(conn, "desired_state", "PAUSED")
-            conn.execute("UPDATE v137_campaigns SET status='PAUSED', updated_at=? WHERE status='RUNNING'", (utc_now(),))
+            conn.execute(
+                "UPDATE v137_campaigns SET status='PAUSED', pause_started_ts=?, updated_at=? WHERE status='RUNNING'",
+                (now_ep, utc_now()),
+            )
             _log_journal(conn, "OPERATOR_COMMAND_PAUSED", {"command": "pause"})
             conn.commit()
         finally:
@@ -2095,15 +2311,24 @@ def control_founder_campaign_v137(payload: dict[str, Any], *, state_dir: str | P
         conn = sqlite3.connect(str(_db_path_for(sdir)), timeout=30.0)
         _init_service_schema(conn)
         _ensure_v137_columns(conn)
+        eff_disk = 4.0
         try:
+            now_ep = time.time() + _v138_clock_offset_s(conn)
+            p_fl = _get_control(conn, "min_free_disk_gb", "4.0")
+            eff_disk = max(2.0, float(p_fl or 4.0))
             conn.execute("BEGIN IMMEDIATE")
             _set_control(conn, "desired_state", "RUNNING")
-            conn.execute("UPDATE v137_campaigns SET status='RUNNING', updated_at=? WHERE status='PAUSED'", (utc_now(),))
+            for cid_p, p_ts, p_acc in conn.execute("SELECT campaign_id, pause_started_ts, paused_seconds FROM v137_campaigns WHERE status='PAUSED'").fetchall():
+                add_p = max(0.0, now_ep - float(p_ts or 0.0)) if float(p_ts or 0.0) > 0.0 else 0.0
+                conn.execute(
+                    "UPDATE v137_campaigns SET status='RUNNING', paused_seconds=?, pause_started_ts=0.0, updated_at=? WHERE campaign_id=?",
+                    (round(float(p_acc or 0.0) + add_p, 2), utc_now(), cid_p),
+                )
             _log_journal(conn, "OPERATOR_COMMAND_RUNNING", {"command": "resume"})
             conn.commit()
         finally:
             conn.close()
-        start_detached_service_v135(state_dir=sdir, poll_interval_s=0.4)
+        start_detached_service_v135(state_dir=sdir, min_free_disk_gb=eff_disk, poll_interval_s=0.4)
         return {"status": "CAMPAIGN_RESUMED", "desired_state": "RUNNING", "canonical_db_mutated": False}
     if act == "stop":
         conn = sqlite3.connect(str(_db_path_for(sdir)), timeout=30.0)
@@ -2170,24 +2395,83 @@ def get_comprehension_log_endpoint_v138(
     *,
     campaign_id: str | None = None,
     limit: int = 40,
+    grouped: bool = True,
     state_dir: str | Path = DEFAULT_V135_STATE_DIR,
 ) -> dict[str, Any]:
-    """V1.38 Section 3: Read-only clickable plain-French comprehension journal."""
+    """V1.38–V1.39 Section 7: Read-only intelligible & grouped plain-French comprehension journal."""
     dbp = _db_path_for(Path(state_dir).resolve())
     if not dbp.is_file():
-        return {"status": "OK", "version": "1.38", "read_only": True, "count": 0, "entries": []}
+        return {"status": "OK", "version": "1.39", "read_only": True, "grouped": grouped, "count": 0, "entries": []}
     conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
     try:
-        entries = read_comprehension_log_v138(conn, campaign_id=campaign_id, limit=limit)
-        return {"status": "OK", "version": "1.38", "read_only": True, "count": len(entries), "entries": entries}
+        entries = (
+            read_grouped_comprehension_log_v139(conn, campaign_id=campaign_id, limit_groups=limit)
+            if grouped
+            else read_comprehension_log_v138(conn, campaign_id=campaign_id, limit=limit)
+        )
+        return {"status": "OK", "version": "1.39", "read_only": True, "grouped": grouped, "count": len(entries), "entries": entries}
+    finally:
+        conn.close()
+
+
+def get_v139_consolidation_status(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
+    """V1.39 Sections 3 & 4: Fast read-only consolidation, correlation-audit & convergence scope breakdown."""
+    sdir = Path(state_dir).resolve()
+    dbp = _db_path_for(sdir)
+    if not dbp.is_file():
+        return {"status": "SERVICE_DB_NOT_INITIALIZED", "version": "1.39"}
+    conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+    try:
+        tabs = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+        scope = audit_convergence_and_scope_v139(conn)
+        audit_by_tier = {r[0]: int(r[1]) for r in conn.execute("SELECT v139_tier, COUNT(*) FROM v139_correlation_audit GROUP BY v139_tier").fetchall()} if "v139_correlation_audit" in tabs else {}
+        leads_by_st = {r[0]: int(r[1]) for r in conn.execute("SELECT status, COUNT(*) FROM v139_unresolved_leads GROUP BY status").fetchall()} if "v139_unresolved_leads" in tabs else {}
+        subtrees_cnt = int(conn.execute("SELECT COUNT(*) FROM v139_emergent_subtrees").fetchone()[0]) if "v139_emergent_subtrees" in tabs else 0
+        proposals_cnt = int(conn.execute("SELECT COUNT(*) FROM v139_canonical_extension_proposals").fetchone()[0]) if "v139_canonical_extension_proposals" in tabs else 0
+        return {
+            "status": "OK",
+            "version": "1.39",
+            "read_only": True,
+            "convergence_and_scope": scope,
+            "correlation_audit_by_tier": audit_by_tier,
+            "persistent_leads_by_status": leads_by_st,
+            "emergent_subtrees_count": subtrees_cnt,
+            "canonical_extension_proposals_count": proposals_cnt,
+            "uwg_storage_footprint": _measure_uwg_storage_bytes_v139(sdir),
+        }
+    finally:
+        conn.close()
+
+
+def get_v139_tree34_deepening(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
+    """V1.39 Section 5: Read-only per-Tree34 deepening, emergent sub-trees, verified relations & founder proposals."""
+    dbp = _db_path_for(Path(state_dir).resolve())
+    if not dbp.is_file():
+        return {"status": "SERVICE_DB_NOT_INITIALIZED", "version": "1.39"}
+    conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+    try:
+        return get_tree34_deepening_summary_v139(conn)
+    finally:
+        conn.close()
+
+
+def get_v139_obsidia_links(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
+    """V1.39 Section 6: Read-only Obsidia/SENS/Brody/Memoriam Time integration matrix & verified Brody-ready paths."""
+    dbp = _db_path_for(Path(state_dir).resolve())
+    if not dbp.is_file():
+        return {"status": "SERVICE_DB_NOT_INITIALIZED", "version": "1.39"}
+    conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+    try:
+        return build_obsidia_v139_connections(conn)
     finally:
         conn.close()
 
 
 def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
-    """Fast (<20ms) complete payload for the independent `Apprentissage autonome` workspace tab (V1.37–V1.38)."""
+    """Fast (<35ms) complete payload for the independent `Apprentissage autonome` workspace tab (V1.37–V1.39)."""
     sdir = Path(state_dir).resolve()
     live = get_live_service_monitor_v136(state_dir=sdir)
+    uwg_stor = _measure_uwg_storage_bytes_v139(sdir)
     dbp = _db_path_for(sdir)
     campaigns: list[dict[str, Any]] = []
     active_campaign: dict[str, Any] | None = None
@@ -2202,6 +2486,10 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
     bridges_total = 0
     retro_recent: list[dict[str, Any]] = []
     propositions_total = 0
+    corr_audit_summary: dict[str, int] = {}
+    open_leads_count = 0
+    emergent_subtrees_count = 0
+    founder_min_disk = float((live.get("resources") or {}).get("min_free_disk_gb") or 4.0)
 
     if dbp.is_file():
         conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
@@ -2218,10 +2506,17 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                 r_ev = conn.execute("SELECT COALESCE(MAX(event_seq), 0) FROM v137_update_events").fetchone()
                 latest_event_seq = int(r_ev[0] or 0)
             if "v138_comprehension_log" in tabs:
-                comprehension_log = read_comprehension_log_v138(conn, limit=40)
+                # V1.39 Section 7: Grouped & intelligible titles by default (never floods UI with repeated pending lines!)
+                comprehension_log = read_grouped_comprehension_log_v139(conn, limit_groups=35)
+            if "v139_correlation_audit" in tabs:
+                corr_audit_summary = {r[0]: int(r[1]) for r in conn.execute("SELECT v139_tier, COUNT(*) FROM v139_correlation_audit GROUP BY v139_tier").fetchall()}
+            if "v139_unresolved_leads" in tabs:
+                open_leads_count = int(conn.execute("SELECT COUNT(*) FROM v139_unresolved_leads WHERE status='OPEN'").fetchone()[0])
+            if "v139_emergent_subtrees" in tabs:
+                emergent_subtrees_count = int(conn.execute("SELECT COUNT(*) FROM v139_emergent_subtrees").fetchone()[0])
             if "v138_retroactive_events" in tabs:
                 retro_total = int(conn.execute("SELECT COUNT(*) FROM v138_retroactive_events").fetchone()[0])
-                locks_lifted_total = int(conn.execute("SELECT COUNT(*) FROM v138_retroactive_events WHERE action_type IN ('LOCK_UNLOCKED_BY_NEW_ACQUISITION','PENDING_REF_RESOLVED_BY_NEW_ACQUISITION')").fetchone()[0])
+                locks_lifted_total = int(conn.execute("SELECT COUNT(*) FROM v138_retroactive_events WHERE action_type IN ('LOCK_UNLOCKED_BY_NEW_ACQUISITION','LOCK_UNLOCKED_PERSISTENT_LEAD_V139','PENDING_REF_RESOLVED_BY_NEW_ACQUISITION')").fetchone()[0])
                 retro_recent = [
                     {
                         "retro_id": r[0],
@@ -2237,11 +2532,8 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                 ]
             if "v137_campaigns" in tabs:
                 cols = {r[1] for r in conn.execute("PRAGMA table_info(v137_campaigns)").fetchall()}
-                src_col = "current_source_or_tree" if "current_source_or_tree" in cols else "''"
-                rr_col = "retro_reevaluated" if "retro_reevaluated" in cols else "0"
-                ll_col = "locks_lifted" if "locks_lifted" in cols else "0"
-                br_col = "bridges_created" if "bridges_created" in cols else "0"
-                cv_col = "convergence_reached" if "convergence_reached" in cols else "0"
+                def _col(nm: str, dft: str) -> str:
+                    return nm if nm in cols else dft
                 for r in conn.execute(
                     f"""
                     SELECT campaign_id, status, stop_mode, target_max_items, target_max_duration_s, batch_size,
@@ -2249,27 +2541,52 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                            propositions_extracted, real_units_acquired, corroborations_verified,
                            copies_or_mismatches_rejected, pending_references_added, pending_references_resolved,
                            dependents_reevaluated, quarantined_count, external_network_attempts,
-                           (final_report_json IS NOT NULL) AS has_report, {src_col}, {rr_col}, {ll_col}, {br_col}, {cv_col}
+                           (final_report_json IS NOT NULL) AS has_report,
+                           {_col('current_source_or_tree', "''")}, {_col('retro_reevaluated', '0')},
+                           {_col('locks_lifted', '0')}, {_col('bridges_created', '0')}, {_col('convergence_reached', '0')},
+                           {_col('wall_started_ts', '0.0')}, {_col('active_work_seconds', '0.0')},
+                           {_col('idle_sleep_seconds', '0.0')}, {_col('paused_seconds', '0.0')},
+                           {_col('pause_started_ts', '0.0')}, {_col('campaign_disk_budget_mb', '0.0')},
+                           {_col('initial_uwg_bytes', '0')}
                     FROM v137_campaigns ORDER BY started_at DESC LIMIT 20
                     """
                 ).fetchall():
                     lim_i = int(r[3] or 0)
                     lim_d = int(r[4] or 0)
-                    elap = float(r[9] or 0.0)
                     ex = int(r[10] or 0)
+                    raw_camp = {
+                        "status": r[1],
+                        "started_at": r[7],
+                        "ended_at": r[8],
+                        "elapsed_seconds": float(r[9] or 0.0),
+                        "wall_started_ts": float(r[26] or 0.0),
+                        "active_work_seconds": float(r[27] or 0.0),
+                        "idle_sleep_seconds": float(r[28] or 0.0),
+                        "paused_seconds": float(r[29] or 0.0),
+                        "pause_started_ts": float(r[30] or 0.0),
+                    }
+                    tm = _compute_campaign_timers_v139(raw_camp, conn)
+                    elap = tm["effective_duration_s"]
+                    is_real_camp = bool(ex >= 50 or lim_d >= 60 or elap >= 30.0)
                     cobj = {
                         "campaign_id": r[0],
                         "status": r[1],
                         "stop_mode": r[2],
+                        "is_real_campaign": is_real_camp,
                         "target_max_items": lim_i,
                         "target_max_duration_s": lim_d,
                         "remaining_items": max(0, lim_i - ex) if lim_i > 0 else None,
                         "remaining_seconds": max(0.0, round(lim_d - elap, 1)) if lim_d > 0 else None,
                         "batch_size": r[5],
                         "min_free_disk_gb": r[6],
+                        "campaign_disk_budget_mb": float(r[31] or 0.0),
                         "started_at": r[7],
                         "ended_at": r[8],
                         "elapsed_seconds": elap,
+                        "wall_elapsed_s": tm["wall_elapsed_s"],
+                        "active_work_s": tm["active_work_s"],
+                        "idle_sleep_s": tm["idle_sleep_s"],
+                        "paused_s": tm["paused_s"],
                         "items_examined": ex,
                         "propositions_extracted": r[11],
                         "real_units_acquired": r[12],
@@ -2290,15 +2607,30 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                     campaigns.append(cobj)
                     if active_campaign is None and r[1] in ("RUNNING", "PAUSED", "STOP_REQUESTED"):
                         active_campaign = cobj
-                row_rep = conn.execute("SELECT final_report_json FROM v137_campaigns WHERE final_report_json IS NOT NULL ORDER BY started_at DESC LIMIT 1").fetchone()
+
+                # V1.39 Section 7: Default report = LATEST REAL CAMPAIGN (not a tiny 14-item smoke/demo run!)
+                row_rep = conn.execute(
+                    """
+                    SELECT final_report_json FROM v137_campaigns
+                    WHERE final_report_json IS NOT NULL
+                    ORDER BY CASE WHEN (items_examined >= 50 OR target_max_duration_s >= 60 OR elapsed_seconds >= 30) THEN 0 ELSE 1 END,
+                             started_at DESC
+                    LIMIT 1
+                    """
+                ).fetchone()
                 if row_rep and row_rep[0]:
                     latest_report = json.loads(row_rep[0])
         finally:
             conn.close()
 
-    # Section 3 STRICT 6-state discipline: EN ATTENTE / EN COURS / EN PAUSE / TERMINÉ / BLOQUÉ / ARRÊTÉ
+    # Clean intelligible titles in `real_recent_items` too!
+    for it in (live.get("data_origin_separation") or {}).get("real_recent_items") or []:
+        dt, _, _ = format_intelligible_title_v139(it.get("title") or "", "", it.get("domain") or "")
+        it["title"] = dt
+
+    # STRICT 6-state discipline: EN ATTENTE / EN COURS / EN PAUSE / TERMINÉ / BLOQUÉ / ARRÊTÉ
     rt = live.get("runtime_state", "STOPPED")
-    if rt == "PAUSED_LOW_DISK_SPACE" or (active_campaign and active_campaign["status"] == "PAUSED_LOW_DISK_SPACE"):
+    if rt in ("PAUSED_LOW_DISK_SPACE", "PAUSED_DISK_BUDGET_REACHED") or (active_campaign and active_campaign["status"] in ("PAUSED_LOW_DISK_SPACE", "PAUSED_DISK_BUDGET_REACHED")):
         state_6 = "BLOQUÉ"
         badge_6 = "t-gap"
     elif active_campaign and active_campaign["status"] == "PAUSED" or rt == "PAUSED":
@@ -2333,24 +2665,36 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
         "extrait": max(propositions_total, int(live["data_origin_separation"]["real_acquisitions_count"])),
         "corrobore": corroborated_count,
         "calcule": 0,
-        "integre": int(live["data_origin_separation"]["real_acquisitions_count"]) + locks_lifted_total + bridges_total,
+        "integre": int(live["data_origin_separation"]["real_acquisitions_count"]) + corr_audit_summary.get("RELATION_VERIFIEE", 0),
         "utilise_brody": 0,
     }
 
+    focus_camp = active_campaign or next((c for c in campaigns if c.get("is_real_campaign")), campaigns[0] if campaigns else None)
+
     return {
         "status": "OK",
-        "version": "1.38",
+        "version": "1.39",
         "independent_workspace": True,
         "artificial_caps_removed": True,
         "state_6_enum": ["EN ATTENTE", "EN COURS", "EN PAUSE", "TERMINÉ", "BLOQUÉ", "ARRÊTÉ"],
         "display_state_fr": state_6,
         "display_badge_cls": badge_6,
         "latest_update_event_seq": latest_event_seq,
+        "founder_min_free_disk_gb": founder_min_disk,
+        "uwg_storage_footprint": uwg_stor,
         "live_monitor": live,
         "active_campaign": active_campaign,
+        "focus_campaign": focus_camp,
         "campaigns_history": campaigns,
         "latest_final_report": latest_report,
         "comprehension_log": comprehension_log,
+        "correlation_audit_summary": {
+            "by_tier": corr_audit_summary,
+            "verified_relations": corr_audit_summary.get("RELATION_VERIFIEE", 0),
+            "downgraded_weak_candidates": corr_audit_summary.get("CANDIDAT", 0) + corr_audit_summary.get("PISTE", 0) + corr_audit_summary.get("MANQUE_DE_PREUVE", 0),
+            "open_persistent_leads": open_leads_count,
+            "emergent_subtrees": emergent_subtrees_count,
+        },
         "retroactive_summary": {
             "retro_reevaluated_total": retro_total,
             "locks_lifted_total": locks_lifted_total,
@@ -2358,7 +2702,7 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
             "recent": retro_recent,
         },
         "six_way_totals": six_way_totals,
-        "world_graph_revision_token": f"{latest_event_seq}:{live['patrimony_progress']['examined_cumulative']}:{live['data_origin_separation']['real_acquisitions_count']}:{locks_lifted_total}",
+        "world_graph_revision_token": f"{latest_event_seq}:{live['patrimony_progress']['examined_cumulative']}:{live['data_origin_separation']['real_acquisitions_count']}:{locks_lifted_total}:{corr_audit_summary.get('RELATION_VERIFIEE', 0)}",
         "governance": {**live["governance"], "http_server_autonomous_threads": 0, "survives_ui_close": True},
     }
 

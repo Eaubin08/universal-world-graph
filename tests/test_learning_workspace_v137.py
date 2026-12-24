@@ -28,7 +28,7 @@ def test_v137_sandbox_campaigns_item_stop_duration_stop_and_final_report(tmp_pat
 
     # 1. Stop by MAX_ITEMS (14 items)
     r_it = control_founder_campaign_v137(
-        {"action": "start_campaign", "stop_mode": "MAX_ITEMS", "max_items": 14, "batch_size": 7, "min_free_disk_gb": 5.0},
+        {"action": "start_campaign", "stop_mode": "MAX_ITEMS", "max_items": 14, "batch_size": 7, "min_free_disk_gb": 2.0},
         state_dir=sdir,
     )
     assert r_it["status"] == "CAMPAIGN_STARTED"
@@ -55,7 +55,7 @@ def test_v137_sandbox_campaigns_item_stop_duration_stop_and_final_report(tmp_pat
 
     # 2. Stop by MAX_DURATION (3 seconds)
     r_dur = control_founder_campaign_v137(
-        {"action": "start_campaign", "stop_mode": "MAX_DURATION", "max_duration_seconds": 3, "batch_size": 7, "min_free_disk_gb": 5.0},
+        {"action": "start_campaign", "stop_mode": "MAX_DURATION", "max_duration_seconds": 3, "batch_size": 7, "min_free_disk_gb": 2.0},
         state_dir=sdir,
     )
     assert r_dur["status"] == "CAMPAIGN_STARTED"
@@ -101,7 +101,7 @@ def test_v137_http_endpoints_world_graph_refresh_and_proof_artifact():
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/obsidia/v137/learning/status", timeout=30) as r:
             st = json.loads(r.read().decode("utf-8"))
         assert st["status"] == "OK"
-        assert st["version"] in ("1.37", "1.38")
+        assert st["version"] in ("1.37", "1.38", "1.39")
         assert st["independent_workspace"] is True
         assert st["latest_final_report"] is not None
 

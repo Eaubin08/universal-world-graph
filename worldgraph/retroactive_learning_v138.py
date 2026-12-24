@@ -12,6 +12,12 @@ import sqlite3
 from typing import Any
 
 from .autonomous_sense_graph_v134 import tokenize_content_words
+from .consolidation_v139 import (
+    ensure_v139_tables,
+    format_intelligible_title_v139,
+    qualify_correlation_v139,
+    reopen_matching_leads_v139,
+)
 from .contracts import utc_now
 from .safe_epistemic_learning_v135 import SENSE_CONTEXTUAL_IDENTITY
 
@@ -246,7 +252,8 @@ def run_retroactive_unlock_pass_v138(
         ouid, otitle, odom, otext, ocond_j, ohyp_j, otree_j, oatt, ogate, osubj_j, ocreated = old
         oconds = _safe_json(ocond_j, [])
         otrees = _safe_json(otree_j, [])
-        otoks = set(_safe_json(osubj_j, [])) | set(tokenize_content_words(f"{otitle} {otext}"))
+        osrc_row = conn.execute("SELECT independent_sources_json FROM v135_units WHERE unit_id=?", (ouid,)).fetchone()
+        osrcs = _safe_json(osrc_row[0] if osrc_row else "[]", [])
 
         for tr in triggers:
             tuid, ttitle, tdom, ttext, tcond_j, thyp_j, ttree_j, tsrc_j, tsubj_j = tr
@@ -254,10 +261,17 @@ def run_retroactive_unlock_pass_v138(
                 continue
             tconds = _safe_json(tcond_j, [])
             ttrees = _safe_json(ttree_j, [])
-            ttoks = set(_safe_json(tsubj_j, [])) | set(tokenize_content_words(f"{ttitle} {ttext}"))
-            shared = sorted(otoks & ttoks)
-            if len(shared) < 2:
+            tsrcs = _safe_json(tsrc_j, [])
+
+            # V1.39 Section 4: Strict substantive + Anti-Ouroboros qualification (NO boilerplate 2-word triggers!)
+            q = qualify_correlation_v139(
+                title_a=ttitle, text_a=ttext, domain_a=tdom, trees_a=ttrees, sources_a=tsrcs,
+                title_b=otitle, text_b=otext, domain_b=odom, trees_b=otrees, sources_b=osrcs,
+                relation_kind="RETROACTIVE_UNLOCK_CORRESPONDENCE",
+            )
+            if not q["qualified"]:
                 continue
+            shared = q["substantive_tokens"]
 
             new_trees = list(otrees)
             new_att = oatt
@@ -268,26 +282,29 @@ def run_retroactive_unlock_pass_v138(
             if (not otrees or oatt == "UNATTACHED_TREE34") and ttrees:
                 new_trees = sorted(set(otrees) | set(ttrees))
                 new_att = "RETROACTIVELY_ATTACHED_V138"
-                lifted_reasons.append(f"rattachement Tree34 levé ({', '.join(new_trees)})")
+                lifted_reasons.append(f"rattachement Tree34 vérifié ({', '.join(new_trees)})")
 
-            # 2. Lift missing-condition lock if the newer unit brings explicit domain conditions!
-            if not oconds and tconds:
+            # 2. V1.39 Section 4: Condition transfer ONLY when strictly authorized (same domain + >=4 substantive terms + >=0.35 overlap)
+            if not oconds and tconds and q["allow_condition_transfer"]:
                 for c_item in tconds[:3]:
-                    tagged = f"[Rétroactif V1.38 via {tuid}] {c_item}"
+                    tagged = f"[Rétroactif V1.39 vérifié via {tuid}] {c_item}"
                     if tagged not in new_conds:
                         new_conds.append(tagged)
-                lifted_reasons.append(f"{len(tconds[:3])} condition(s) de validité complétée(s)")
+                lifted_reasons.append(f"{len(tconds[:3])} condition(s) de validité vérifiée(s) complétée(s)")
 
             if not lifted_reasons:
                 continue
 
+            disp_old, _, _ = format_intelligible_title_v139(otitle, otext, odom)
+            disp_new, _, _ = format_intelligible_title_v139(ttitle, ttext, tdom)
             before_st = {"attachment_status": oatt, "effective_tree_ids": otrees, "conditions_count": len(oconds)}
             after_st = {"attachment_status": new_att, "effective_tree_ids": new_trees, "conditions_count": len(new_conds)}
             just_fr = (
-                f"Verrou levé rétroactivement sur « {otitle[:70]} » grâce au nouvel acquis « {ttitle[:70]} » "
-                f"(termes communs : {', '.join(shared[:4])}) : {' ; '.join(lifted_reasons)}."
+                f"Verrou levé rétroactivement (vérifié V1.39) sur « {disp_old[:70]} » grâce au nouvel acquis « {disp_new[:70]} » "
+                f"(termes substantiels : {', '.join(shared[:5])}) : {' ; '.join(lifted_reasons)}."
             )
 
+            ensure_v139_tables(conn)
             conn.execute(
                 """
                 UPDATE v135_units
@@ -302,16 +319,24 @@ def run_retroactive_unlock_pass_v138(
                 INSERT OR IGNORE INTO v135_relations
                 (rel_id, source_unit_id, target_unit_id, relation_type, sense_resolution_label, directionality,
                  independent_evidence_json, status, created_at)
-                VALUES (?, ?, ?, 'RETROACTIVE_UNLOCK_CORRESPONDENCE', ?, 'DIRECTED_RETROACTIVE', ?, 'ACTIVE', ?)
+                VALUES (?, ?, ?, 'RETROACTIVE_UNLOCK_CORRESPONDENCE', ?, 'DIRECTED_RETROACTIVE', ?, 'VERIFIED_V139', ?)
                 """,
                 (
                     rel_id,
                     tuid,
                     ouid,
                     SENSE_CONTEXTUAL_IDENTITY,
-                    json.dumps({"shared_tokens": shared[:6], "lifted": lifted_reasons, "campaign_id": campaign_id}, ensure_ascii=False),
+                    json.dumps({"shared_tokens": shared[:6], "v139_tier": "RELATION_VERIFIEE", "lifted": lifted_reasons, "campaign_id": campaign_id}, ensure_ascii=False),
                     now_ts,
                 ),
+            )
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO v139_correlation_audit
+                (rel_id, relation_type, original_status, v139_tier, substantive_tokens_json, rejected_generic_tokens_json, same_origin_suspect, justification_fr, audited_at)
+                VALUES (?, 'RETROACTIVE_UNLOCK_CORRESPONDENCE', 'VERIFIED_V139', 'RELATION_VERIFIEE', ?, ?, 0, ?, ?)
+                """,
+                (rel_id, json.dumps(shared[:6]), json.dumps(q["rejected_generic_tokens"]), q["justification_fr"], now_ts),
             )
             retro_id = "ret138_" + _sha256(f"{ouid}|{tuid}|{now_ts}")[:14]
             conn.execute(
@@ -325,7 +350,7 @@ def run_retroactive_unlock_pass_v138(
             log_comprehension_v138(
                 conn,
                 category="VERROU_LEVE",
-                headline_fr=f"Verrou levé rétroactivement : {otitle[:75]}",
+                headline_fr=f"Verrou levé rétroactivement : {disp_old[:75]}",
                 detail_fr=just_fr,
                 campaign_id=campaign_id,
                 unit_id=ouid,
@@ -347,6 +372,30 @@ def run_retroactive_unlock_pass_v138(
                 }
             )
             break
+
+    # 2B. V1.39 Section 3: Also query the persistent inverted lead index (`v139_lead_tokens`) for EVERY trigger
+    # so older unresolved units ANYWHERE in the DB history are reopened (never blinded by a 20-unit window!)
+    leads_reopened = 0
+    for tr in triggers[:8]:
+        if len(events_out) >= max_unlocks:
+            break
+        tuid, ttitle, tdom, ttext, tcond_j, _thyp_j, ttree_j, tsrc_j, _tsubj_j = tr
+        lres = reopen_matching_leads_v139(
+            conn,
+            trigger_unit_id=tuid,
+            trigger_title=ttitle,
+            trigger_text=ttext,
+            trigger_domain=tdom,
+            trigger_trees=_safe_json(ttree_j, []),
+            trigger_sources=_safe_json(tsrc_j, []),
+            trigger_conditions=_safe_json(tcond_j, []),
+            campaign_id=campaign_id,
+            max_resolve=max(1, max_unlocks - len(events_out)),
+        )
+        leads_reopened += int(lres.get("leads_reopened") or 0)
+        locks_lifted += int(lres.get("locks_lifted") or 0)
+        retro_reevaluated += int(lres.get("locks_lifted") or 0)
+        events_out.extend(lres.get("events") or [])
 
     # 3. Also retroactively re-check `v136_pending_references` against recent triggers!
     pending_resolved = 0
@@ -424,13 +473,14 @@ def discover_cross_tree_bridges_v138(
     """Section 2: Discover justified cross-tree bridges between recently acquired units across distinct Tree34 roots
     with independent sources (Anti-Ouroboros: never links two units from the same source!)."""
     ensure_v138_tables(conn)
+    ensure_v139_tables(conn)
     now_ts = utc_now()
     recent = conn.execute(
         """
-        SELECT unit_id, title, domain, effective_tree_ids_json, independent_sources_json, subject_signature_json
+        SELECT unit_id, title, domain, source_text_verbatim, effective_tree_ids_json, independent_sources_json, subject_signature_json
         FROM v135_units
         WHERE status='ACTIVE' AND effective_tree_ids_json != '[]'
-        ORDER BY created_at DESC LIMIT 35
+        ORDER BY updated_at DESC LIMIT 35
         """
     ).fetchall()
     existing_rels = {
@@ -441,42 +491,56 @@ def discover_cross_tree_bridges_v138(
     for i in range(len(recent)):
         if len(created) >= max_bridges:
             break
-        u1, t1, d1, tr1_j, s1_j, tok1_j = recent[i]
-        tr1 = set(_safe_json(tr1_j, []))
-        s1 = set(_safe_json(s1_j, []))
-        tok1 = set(_safe_json(tok1_j, []))
-        if not tr1 or len(tok1) < 2:
+        u1, t1, d1, txt1, tr1_j, s1_j, _tok1_j = recent[i]
+        tr1 = _safe_json(tr1_j, [])
+        s1 = _safe_json(s1_j, [])
+        if not tr1:
             continue
         for j in range(i + 1, len(recent)):
             if len(created) >= max_bridges:
                 break
-            u2, t2, d2, tr2_j, s2_j, tok2_j = recent[j]
+            u2, t2, d2, txt2, tr2_j, s2_j, _tok2_j = recent[j]
             if (u1, u2) in existing_rels or (u2, u1) in existing_rels:
                 continue
-            tr2 = set(_safe_json(tr2_j, []))
-            s2 = set(_safe_json(s2_j, []))
-            # Anti-Ouroboros: require disjoint source IDs and at least one distinct Tree34 root!
-            if not tr2 or tr1 == tr2 or (s1 & s2):
+            tr2 = _safe_json(tr2_j, [])
+            s2 = _safe_json(s2_j, [])
+            if not tr2 or set(tr1) == set(tr2):
                 continue
-            tok2 = set(_safe_json(tok2_j, []))
-            shared = sorted(tok1 & tok2)
-            if len(shared) < 2:
+
+            # V1.39 Section 4: Strict substantive + Anti-Ouroboros gate (rejects boilerplate/same-origin bridges!)
+            q = qualify_correlation_v139(
+                title_a=t1, text_a=txt1 or "", domain_a=d1, trees_a=tr1, sources_a=s1,
+                title_b=t2, text_b=txt2 or "", domain_b=d2, trees_b=tr2, sources_b=s2,
+                relation_kind="CROSS_TREE_BRIDGE_V138",
+            )
+            if not q["qualified"]:
                 continue
+            shared = q["substantive_tokens"]
+            disp1, _, _ = format_intelligible_title_v139(t1, txt1 or "", d1)
+            disp2, _, _ = format_intelligible_title_v139(t2, txt2 or "", d2)
             rel_id = "rel138_xt_" + _sha256(f"{min(u1, u2)}|{max(u1, u2)}")[:12]
-            trees_union = sorted(tr1 | tr2)
-            just = f"Pont inter-arbres ({', '.join(sorted(tr1))} <-> {', '.join(sorted(tr2))}) entre « {t1[:55]} » et « {t2[:55]} » via termes communs {shared[:4]} (sources indépendantes)."
+            trees_union = sorted(set(tr1) | set(tr2))
+            just = f"Pont inter-arbres vérifié V1.39 ({', '.join(sorted(set(tr1)))} <-> {', '.join(sorted(set(tr2)))}) entre « {disp1[:55]} » et « {disp2[:55]} » via termes substantiels {shared[:5]} (sources indépendantes)."
             conn.execute(
                 """
                 INSERT OR IGNORE INTO v135_relations
                 (rel_id, source_unit_id, target_unit_id, relation_type, sense_resolution_label, directionality, independent_evidence_json, status, created_at)
-                VALUES (?, ?, ?, 'CROSS_TREE_BRIDGE_V138', ?, 'SYMMETRIC_CROSS_TREE', ?, 'ACTIVE', ?)
+                VALUES (?, ?, ?, 'CROSS_TREE_BRIDGE_V138', ?, 'SYMMETRIC_CROSS_TREE', ?, 'VERIFIED_V139', ?)
                 """,
-                (rel_id, u1, u2, SENSE_CONTEXTUAL_IDENTITY, json.dumps({"shared_tokens": shared[:6], "trees_a": sorted(tr1), "trees_b": sorted(tr2)}, ensure_ascii=False), now_ts),
+                (rel_id, u1, u2, SENSE_CONTEXTUAL_IDENTITY, json.dumps({"shared_tokens": shared[:6], "v139_tier": "RELATION_VERIFIEE", "trees_a": sorted(set(tr1)), "trees_b": sorted(set(tr2))}, ensure_ascii=False), now_ts),
+            )
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO v139_correlation_audit
+                (rel_id, relation_type, original_status, v139_tier, substantive_tokens_json, rejected_generic_tokens_json, same_origin_suspect, justification_fr, audited_at)
+                VALUES (?, 'CROSS_TREE_BRIDGE_V138', 'VERIFIED_V139', 'RELATION_VERIFIEE', ?, ?, 0, ?, ?)
+                """,
+                (rel_id, json.dumps(shared[:6]), json.dumps(q["rejected_generic_tokens"]), q["justification_fr"], now_ts),
             )
             log_comprehension_v138(
                 conn,
                 category="RELATION_CREEE",
-                headline_fr=f"Nouveau pont inter-arbres ({', '.join(trees_union[:3])})",
+                headline_fr=f"Pont inter-arbres vérifié ({', '.join(trees_union[:3])}) : {disp1[:48]}",
                 detail_fr=just,
                 campaign_id=campaign_id,
                 unit_id=u1,
@@ -485,5 +549,5 @@ def discover_cross_tree_bridges_v138(
                 source_ref=rel_id,
             )
             existing_rels.add((u1, u2))
-            created.append({"rel_id": rel_id, "source_unit_id": u1, "target_unit_id": u2, "trees": trees_union, "shared_tokens": shared[:4]})
+            created.append({"rel_id": rel_id, "source_unit_id": u1, "target_unit_id": u2, "trees": trees_union, "shared_tokens": shared[:5]})
     return {"bridges_created": len(created), "bridges": created}

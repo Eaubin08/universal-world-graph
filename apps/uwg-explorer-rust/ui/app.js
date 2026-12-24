@@ -255,12 +255,29 @@
   let lastWorldGraphRevToken = null;
   let worldGraphDirty = false;
   let selectedReportCampaignId = null;
+  let founderMinDiskSyncedOnce = false;
 
   async function apiLearningStatus() {
     if (HAS_TAURI) {
       return invokeTauri("uwg_learning_status", {});
     }
     const r = await fetch("/v1/obsidia/v137/learning/status", { cache: "no-store" });
+    return r.json();
+  }
+
+  async function apiV139ConsolidationStatus() {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_v139_consolidation_status", {});
+    }
+    const r = await fetch("/v1/obsidia/v139/consolidation-status", { cache: "no-store" });
+    return r.json();
+  }
+
+  async function apiV139Tree34Deepening() {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_v139_tree34_deepening", {});
+    }
+    const r = await fetch("/v1/obsidia/v139/tree34-deepening", { cache: "no-store" });
     return r.json();
   }
 
@@ -349,16 +366,19 @@
     return '' +
       '<div class="chain-step" style="border-color:rgba(56,189,248,0.75);margin-bottom:12px;">' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">' +
-          '<div class="chain-kicker" style="margin:0;">📖 Journal de compréhension en direct (' + list.length + ') — Cliquable vers le World Graph</div>' +
-          '<span class="muted" style="font-size:0.72rem;">Opérations réelles en français clair · Clic = ouvrir la fiche &amp; ses liens</span>' +
+          '<div class="chain-kicker" style="margin:0;">📖 Journal de compréhension en direct (' + list.length + ' groupes) — Cliquable vers le World Graph</div>' +
+          '<span class="muted" style="font-size:0.72rem;">Intitulés intelligibles · Répétitions regroupées sans perte · Clic = ouvrir la fiche</span>' +
         '</div>' +
         (list.slice(0, 14).map(e => {
           const cm = COMPREHENSION_CAT_META[e.category] || COMPREHENSION_CAT_META.NOTION_EXAMINEE;
           const tlist = (e.tree_ids || []).slice(0, 3);
+          const repCnt = Number(e.repeat_count || 1);
+          const gDets = e.grouped_details || [];
           return '<div class="link-row" style="cursor:default;border-left:3px solid ' + cm.border + ';padding-left:8px;margin-bottom:5px;">' +
             '<div class="link-target" style="flex-wrap:wrap;gap:6px;">' +
               '<span><code style="color:#93c5fd;font-size:0.71rem;">' + esc(String(e.at || "").slice(11, 19)) + '</code> ' +
                 '<span class="tag ' + cm.cls + '" style="font-size:0.67rem;">' + esc(cm.label) + '</span> ' +
+                (repCnt > 1 ? '<span class="meta-pill" style="border-color:rgba(56,189,248,0.5);">×' + fmtNum(repCnt) + ' regroupés</span> ' : '') +
                 '<b>' + esc(e.headline_fr || "") + '</b></span>' +
               '<span style="display:flex;gap:4px;flex-wrap:wrap;">' +
                 (e.unit_id ? '<button class="starter-chip" data-lrn-open-wg="' + esc(e.unit_id) + '">🌐 Ouvrir la fiche</button>' : '') +
@@ -367,8 +387,11 @@
               '</span>' +
             '</div>' +
             '<div class="muted" style="font-size:0.74rem;line-height:1.45;margin-top:2px;">' + esc(e.detail_fr || "") + '</div>' +
+            (gDets.length ? ('<details style="margin-top:3px;"><summary class="muted" style="font-size:0.7rem;cursor:pointer;">Voir les traces détaillées (' + repCnt + ' occurrences)</summary>' +
+              gDets.slice(0, 4).map(d => '<div class="muted" style="font-size:0.7rem;padding:2px 0;"><code>' + esc(String(d.at || "").slice(11, 19)) + '</code> ' + esc(d.headline_fr || "") + '</div>').join("") +
+            '</details>') : '') +
           '</div>';
-        }).join("") || '<div class="muted" style="font-size:0.76rem;">Lancez une campagne pour suivre en direct chaque connaissance extraite, chaque verrou levé rétroactivement et chaque pont inter-arbres créé.</div>') +
+        }).join("") || '<div class="muted" style="font-size:0.76rem;">Lancez une campagne pour suivre en direct chaque connaissance extraite, chaque verrou levé et chaque pont vérifié.</div>') +
       '</div>';
   }
 
@@ -394,10 +417,13 @@
     };
     const byTree = rep.by_tree_delta || {};
     const byDom = rep.by_domain_delta || {};
+    const tm = rep.timers || { wall_elapsed_s: rep.elapsed_seconds || 0, active_work_s: rep.elapsed_seconds || 0, idle_sleep_s: 0, paused_s: 0 };
+    const stg = rep.storage_growth || null;
+    const isRealRep = Boolean((m.items_examined || 0) >= 50 || (rep.target_max_duration_s || 0) >= 60 || (rep.elapsed_seconds || 0) >= 30);
     return '' +
       '<div class="chain-step" style="border-color:rgba(52,211,153,0.7);">' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">' +
-          '<div class="chain-kicker" style="margin:0;">📄 Rapport final · ' + esc(rep.campaign_id) + '</div>' +
+          '<div class="chain-kicker" style="margin:0;">📄 Rapport (' + (isRealRep ? 'CAMPAGNE RÉELLE' : 'ÉCHANTILLON / TEST') + ') · ' + esc(rep.campaign_id) + '</div>' +
           '<div style="display:flex;gap:5px;">' +
             '<button class="starter-chip" data-lrn-export-json="' + esc(rep.campaign_id) + '">⬇ Export JSON</button>' +
             '<button class="starter-chip" data-lrn-export-md="' + esc(rep.campaign_id) + '">⬇ Export Markdown</button>' +
@@ -405,10 +431,11 @@
         '</div>' +
         '<div class="pill-row" style="margin-bottom:8px;">' +
           '<span class="tag t-est">' + esc(rep.status) + '</span>' +
-          '<span class="meta-pill">Mode : ' + esc(rep.stop_mode) + '</span>' +
-          '<span class="meta-pill">Durée : ' + esc(formatDurationFr(rep.elapsed_seconds)) + '</span>' +
-          '<span class="meta-pill">Verrous levés : ' + fmtNum(m.locks_lifted || 0) + '</span>' +
-          '<span class="meta-pill">Ponts créés : ' + fmtNum(m.bridges_created || 0) + '</span>' +
+          '<span class="meta-pill">Écoulé : ' + esc(formatDurationFr(tm.wall_elapsed_s != null ? tm.wall_elapsed_s : rep.elapsed_seconds)) + '</span>' +
+          '<span class="meta-pill">Actif : ' + esc(formatDurationFr(tm.active_work_s)) + '</span>' +
+          '<span class="meta-pill">Veille : ' + esc(formatDurationFr(tm.idle_sleep_s)) + '</span>' +
+          '<span class="meta-pill">Pause : ' + esc(formatDurationFr(tm.paused_s)) + '</span>' +
+          (stg && stg.campaign_growth_mb != null ? '<span class="meta-pill">Croissance UWG : +' + esc(stg.campaign_growth_mb) + ' Mo</span>' : '') +
           '<span class="meta-pill">Réseau ext. : ' + fmtNum(gov.external_network_attempts || 0) + '</span>' +
         '</div>' +
         '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px;">' +
@@ -480,10 +507,25 @@
       const contras = m.contradictions || {};
       const evs = m.recent_events || [];
       const actC = data.active_campaign;
+      const focusC = data.focus_campaign || actC || null;
       const hist = data.campaigns_history || [];
       const compLog = data.comprehension_log || [];
       const retroSum = data.retroactive_summary || {};
+      const corrAud = data.correlation_audit_summary || {};
+      const uwgStor = data.uwg_storage_footprint || {};
       const sixTot = data.six_way_totals || {};
+
+      if (!founderMinDiskSyncedOnce && data.founder_min_free_disk_gb != null) {
+        const mdEl = document.getElementById("lrnMinDisk");
+        if (mdEl) mdEl.value = String(data.founder_min_free_disk_gb);
+        founderMinDiskSyncedOnce = true;
+      }
+
+      let cons139 = null;
+      let t34Deep = null;
+      try {
+        [cons139, t34Deep] = await Promise.all([apiV139ConsolidationStatus(), apiV139Tree34Deepening()]);
+      } catch (_) {}
 
       let reportToShow = data.latest_final_report || null;
       if (selectedReportCampaignId && (!reportToShow || reportToShow.campaign_id !== selectedReportCampaignId)) {
@@ -530,41 +572,53 @@
               '<b>Campagne en cours : <code>' + esc(actC.campaign_id) + '</code> · Source/Familles : ' + esc(actC.current_source_or_tree || "patrimoine") + '</b>' +
               '<span class="tag t-est">' + esc(campLabel) + '</span>' +
             '</div>' +
+            '<div class="pill-row" style="margin-bottom:6px;">' +
+              '<span class="meta-pill">Écoulé réel : ' + esc(formatDurationFr(actC.wall_elapsed_s != null ? actC.wall_elapsed_s : actC.elapsed_seconds)) + '</span>' +
+              '<span class="meta-pill">Actif : ' + esc(formatDurationFr(actC.active_work_s || 0)) + '</span>' +
+              '<span class="meta-pill">Veille : ' + esc(formatDurationFr(actC.idle_sleep_s || 0)) + '</span>' +
+              '<span class="meta-pill">Pause : ' + esc(formatDurationFr(actC.paused_s || 0)) + '</span>' +
+              (actC.campaign_disk_budget_mb > 0 ? '<span class="meta-pill">Budget croissance UWG : ' + esc(Math.round(actC.campaign_disk_budget_mb / 102.4) / 10) + ' Go</span>' : '') +
+            '</div>' +
             '<div style="height:9px;border-radius:999px;background:rgba(148,163,184,0.22);overflow:hidden;">' +
               '<div style="height:100%;width:' + Math.max(3, campPct) + '%;background:linear-gradient(90deg,#38bdf8,#34d399);transition:width 0.3s;"></div>' +
             '</div>' +
           '</div>';
       }
 
+      const convScope = (cons139 && cons139.convergence_and_scope) || null;
       const pctGlobal = Math.min(100, Math.max(0.4, Number(prog.progress_pct || 0)));
       const diskColor = res.disk_guard_ok ? "#34d399" : "#f87171";
+      const topDeepTrees = ((t34Deep && t34Deep.per_tree) || []).filter(t => t.units_total > 0).sort((a, b) => b.units_total - a.units_total).slice(0, 8);
 
       root.innerHTML =
         actCampaignHtml +
-        // Row 1: Patrimony Progress + Live CPU/RAM/Disk
+        // Row 1: SEPARATED Global Patrimony Metrics vs Current/Latest Real Campaign + Live Resources & UWG Storage
         '<div class="chain-grid" style="margin-bottom:12px;">' +
           '<div class="chain-step">' +
-            '<div class="chain-kicker">Progression Globale du Patrimoine (202 341 entrées V1.34)</div>' +
+            '<div class="chain-kicker">MÉTRIQUES GLOBALES DU PATRIMOINE (vs Périmètre exploitable V1.39)</div>' +
             '<div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">' +
-              '<span><b>' + fmtNum(prog.examined_cumulative || 0) + '</b> / ' + fmtNum(prog.target_documentary_entries || 202341) + ' examinées (' + esc(prog.progress_pct || 0) + '%)</span>' +
-              '<span>Cycles / lots : <b>' + fmtNum(prog.cycles_completed || 0) + '</b></span>' +
+              '<span><b>' + fmtNum(prog.examined_cumulative || 0) + '</b> / ' + fmtNum(convScope ? convScope.exploitable_scope_total_nodes : (prog.target_documentary_entries || 202341)) + ' exploitables (' + esc(prog.progress_pct || 0) + '%)</span>' +
+              '<span>Restantes exploitables : <b>' + fmtNum(convScope ? convScope.remaining_exploitable_nodes : (prog.remaining_estimated || 0)) + '</b></span>' +
             '</div>' +
             '<div style="height:8px;border-radius:999px;background:rgba(148,163,184,0.2);overflow:hidden;margin-bottom:6px;">' +
               '<div style="height:100%;width:' + pctGlobal + '%;background:linear-gradient(90deg,#38bdf8,#34d399);"></div>' +
             '</div>' +
-            '<div class="muted" style="font-size:0.76rem;">Restantes : <b>' + fmtNum(prog.remaining_estimated || 0) + '</b> · Acquisitions réelles : <b>' + fmtNum(sep.real_acquisitions_count || 0) + '</b> · Candidats : ' + fmtNum(sep.candidates_count || 0) + ' · Corroborées : ' + fmtNum(sep.corroborated_count || 0) + ' · Réf. en attente : <b>' + fmtNum(prog.pending_references_unresolved || 0) + '</b> · Branches : ' + fmtNum(prog.derived_branches || 0) + ' · Liens : ' + fmtNum(prog.relations_total || 0) + ' · Événement MAJ : #' + fmtNum(data.latest_update_event_seq || 0) + '</div>' +
+            '<div class="muted" style="font-size:0.75rem;line-height:1.5;">' +
+              '<b>Global :</b> Acquisitions réelles <b>' + fmtNum(sep.real_acquisitions_count || 0) + '</b> · Corroborées : <b>' + fmtNum(sep.corroborated_count || 0) + '</b> · Réf. sans contenu : <b>' + fmtNum(prog.pending_references_unresolved || 0) + '</b> · Pistes ouvertes (index V1.39) : <b>' + fmtNum(corrAud.open_persistent_leads || 0) + '</b><br/>' +
+              (focusC ? ('<b>' + (actC ? 'Campagne active' : 'Dernière campagne réelle') + ' (' + esc(focusC.campaign_id) + ') :</b> ' + fmtNum(focusC.items_examined) + ' parcourues · +' + fmtNum(focusC.real_units_acquired) + ' acquises · Temps réel ' + esc(formatDurationFr(focusC.wall_elapsed_s || focusC.elapsed_seconds)) + ' (Actif ' + esc(formatDurationFr(focusC.active_work_s || 0)) + ' · Veille ' + esc(formatDurationFr(focusC.idle_sleep_s || 0)) + ')') : '') +
+            '</div>' +
           '</div>' +
           '<div class="chain-step">' +
-            '<div class="chain-kicker">Ressources Temps Réel (CPU / RAM / Disque)</div>' +
-            '<div class="muted" style="font-size:0.77rem;line-height:1.6;">' +
-              '<b>CPU :</b> ' + (res.process_cpu_seconds != null ? esc(res.process_cpu_seconds) + " s" : "—") + ' · Plafond : <b>' + esc(res.max_cpu_threads || 2) + '</b> / ' + esc(res.cpu_count || "?") + ' cœurs<br/>' +
-              '<b>RAM :</b> Processus <b>' + (res.process_rss_mb != null ? esc(res.process_rss_mb) + " MB" : "—") + '</b> · Système : <b>' + (res.system_ram_used_pct != null ? esc(res.system_ram_used_pct) + "%" : "—") + '</b> (' + (res.system_ram_available_mb != null ? fmtNum(Math.round(res.system_ram_available_mb)) + " MB libres" : "—") + ')<br/>' +
-              '<b>Disque C:</b> <span style="color:' + diskColor + ';font-weight:700;">' + esc(res.disk_free_gb != null ? res.disk_free_gb + " GB libres" : "—") + '</span> / ' + esc(res.disk_total_gb || "?") + ' GB (seuil pause : ' + esc(res.min_free_disk_gb || 10) + ' GB · ' + (res.disk_guard_ok ? "OK" : "PAUSE DISQUE BAS") + ')' +
+            '<div class="chain-kicker">Ressources Temps Réel · Disque C: &amp; Empreinte UWG (SQLite/WAL)</div>' +
+            '<div class="muted" style="font-size:0.76rem;line-height:1.55;">' +
+              '<b>CPU :</b> ' + (res.process_cpu_seconds != null ? esc(res.process_cpu_seconds) + " s" : "—") + ' · Plafond : <b>' + esc(res.max_cpu_threads || 2) + '</b> / ' + esc(res.cpu_count || "?") + ' cœurs · <b>RAM :</b> ' + (res.process_rss_mb != null ? esc(res.process_rss_mb) + " Mo" : "—") + ' (système ' + (res.system_ram_used_pct != null ? esc(res.system_ram_used_pct) + "%" : "—") + ')<br/>' +
+              '<b>Disque C: libre :</b> <span style="color:' + diskColor + ';font-weight:700;">' + esc(res.disk_free_gb != null ? res.disk_free_gb + " Go" : "—") + '</span> / ' + esc(res.disk_total_gb || "?") + ' Go (seuil fondateur préservé : <b>' + esc(data.founder_min_free_disk_gb || res.min_free_disk_gb || 4) + ' Go</b>)<br/>' +
+              '<b>Empreinte UWG dérivée :</b> <b>' + esc(uwgStor.total_mb != null ? uwgStor.total_mb + " Mo" : "—") + '</b> (SQLite ' + esc(uwgStor.db_mb || 0) + ' Mo · WAL/SHM ' + esc(uwgStor.wal_shm_mb || 0) + ' Mo · Rapports ' + esc(uwgStor.reports_mb || 0) + ' Mo)' +
             '</div>' +
           '</div>' +
         '</div>' +
 
-        // Row 1B: V1.38 Strict 6-Way Separation + Retroactive Counters
+        // Row 1B: V1.39 Strict 6-Way Separation + Audited Verified vs Downgraded Correlations + Convergence Honesty
         '<div class="inspector-card" style="margin-bottom:12px;padding:10px 14px;">' +
           '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
             '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">' +
@@ -572,16 +626,32 @@
               '<span class="meta-pill" style="border-color:rgba(56,189,248,0.45);"><b>Extrait :</b> ' + fmtNum(sixTot.extrait || 0) + '</span>' +
               '<span class="meta-pill" style="border-color:rgba(52,211,153,0.45);"><b>Corroboré :</b> ' + fmtNum(sixTot.corrobore || sep.corroborated_count || 0) + '</span>' +
               '<span class="meta-pill"><b>Calculé :</b> ' + fmtNum(sixTot.calcule || 0) + '</span>' +
-              '<span class="meta-pill" style="border-color:rgba(34,211,238,0.5);"><b>Intégré (dérivé) :</b> ' + fmtNum(sixTot.integre || sep.real_acquisitions_count || 0) + '</span>' +
+              '<span class="meta-pill" style="border-color:rgba(34,211,238,0.5);"><b>Intégré (vérifié) :</b> ' + fmtNum(sixTot.integre || 0) + '</span>' +
               '<span class="meta-pill" style="border-color:rgba(251,191,36,0.45);"><b>Utilisé Brody :</b> ' + fmtNum(sixTot.utilise_brody || 0) + '</span>' +
             '</div>' +
             '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">' +
-              '<span class="tag t-est">🔓 Verrous levés : ' + fmtNum(retroSum.locks_lifted_total || 0) + '</span>' +
-              '<span class="tag t-conf">↺ Rétro-réévaluées : ' + fmtNum(retroSum.retro_reevaluated_total || 0) + '</span>' +
-              '<span class="tag t-mem">⇄ Ponts inter-arbres : ' + fmtNum(retroSum.bridges_created_total || 0) + '</span>' +
+              '<span class="tag t-est">✓ Relations vérifiées V1.39 : ' + fmtNum(corrAud.verified_relations || 0) + '</span>' +
+              '<span class="tag t-cand">⚠ Rétrogradées (candidats faibles) : ' + fmtNum(corrAud.downgraded_weak_candidates || 0) + '</span>' +
+              '<span class="tag t-conf">🌿 Sous-arbres émergents : ' + fmtNum(corrAud.emergent_subtrees || 0) + '</span>' +
             '</div>' +
           '</div>' +
+          (convScope ? ('<div class="muted" style="font-size:0.73rem;margin-top:6px;"><b>Diagnostic convergence V1.39 :</b> ' + esc(convScope.convergence_diagnosis_fr) + '</div>') : '') +
         '</div>' +
+
+        // Row 1C: Per-Tree34 & Emergent Sub-Trees Deepening Strip (Section 5 & 7)
+        (topDeepTrees.length ? (
+          '<div class="inspector-card" style="margin-bottom:12px;padding:10px 14px;">' +
+            '<div class="chain-kicker" style="margin-bottom:6px;">🌳 Évolution par arbre Tree34 &amp; sous-arbres émergents (' + fmtNum(t34Deep.trees_populated_in_derived_layer || 0) + '/34 peuplés · ' + fmtNum(t34Deep.total_emergent_subtrees || 0) + ' sous-arbres dérivés · ' + fmtNum((t34Deep.canonical_extension_proposals || []).length) + ' proposition(s) fondateur)</div>' +
+            '<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;">' +
+              topDeepTrees.map(t =>
+                '<div class="link-row" data-lrn-open-tax="' + esc(t.tree_id) + '" style="padding:6px 8px;border:1px solid rgba(56,189,248,0.28);border-radius:8px;cursor:pointer;">' +
+                  '<div class="link-target"><b>📁 ' + esc(t.tree_id) + '</b><span class="tag t-est">' + fmtNum(t.units_total) + ' unités</span></div>' +
+                  '<div class="muted" style="font-size:0.71rem;margin-top:3px;">Vérifiées : <b>' + fmtNum(t.verified_relations) + '</b> · Faibles : ' + fmtNum(t.downgraded_weak_candidates) + ' · Sous-arbres : <b>' + fmtNum((t.emergent_subtrees || []).length) + '</b> · Lacunes : ' + fmtNum(t.open_leads) + '</div>' +
+                '</div>'
+              ).join("") +
+            '</div>' +
+          '</div>'
+        ) : '') +
 
         // Row 2: Left = Live Clickable Comprehension Journal + Real Acquisitions vs Demo/Contradictions | Right = Mes campagnes & Final Report
         '<div class="chain-grid" style="margin-bottom:12px;">' +
@@ -620,7 +690,7 @@
               '<div class="chain-kicker">📁 Mes campagnes (' + hist.length + ')</div>' +
               (hist.map(c =>
                 '<div class="link-row" style="cursor:default;"><div class="link-target">' +
-                  '<span><b>' + esc(c.campaign_id) + '</b> · <span class="muted">' + esc(c.stop_mode) + '</span></span>' +
+                  '<span><b>' + esc(c.campaign_id) + '</b> · <span class="tag ' + (c.is_real_campaign ? 't-est' : 't-cand') + '" style="font-size:0.66rem;">' + (c.is_real_campaign ? 'RÉELLE' : 'TEST') + '</span></span>' +
                   '<span style="display:flex;gap:5px;align-items:center;">' +
                     '<span class="tag ' + (c.status.startsWith("COMPLETED") ? "t-est" : (c.status === "RUNNING" ? "t-conf" : "t-cand")) + '">' + esc(c.status) + '</span>' +
                     (c.has_final_report ? '<button class="starter-chip" data-lrn-view-report="' + esc(c.campaign_id) + '">📄 Rapport</button>' : '') +
@@ -3485,14 +3555,17 @@
         const durVal = parseInt(document.getElementById("lrnMaxDurVal").value || "2", 10) || 2;
         const durUnit = parseInt(document.getElementById("lrnMaxDurUnit").value || "60", 10) || 60;
         const batchSize = parseInt(document.getElementById("lrnBatchSize").value || "20", 10) || 20;
-        const minDisk = parseFloat(document.getElementById("lrnMinDisk").value || "10") || 10.0;
+        const minDisk = parseFloat(document.getElementById("lrnMinDisk").value || "4") || 4.0;
+        const budGbEl = document.getElementById("lrnDiskBudgetGb");
+        const budGb = budGbEl ? (parseFloat(budGbEl.value || "0") || 0.0) : 0.0;
         const r = await apiLearningCampaignControl({
           action: "start_campaign",
           stop_mode: mode,
           max_items: maxItems,
           max_duration_seconds: durVal * durUnit,
           batch_size: batchSize,
-          min_free_disk_gb: minDisk
+          min_free_disk_gb: minDisk,
+          campaign_disk_budget_gb: budGb
         });
         selectedReportCampaignId = null;
         await refreshLearningWorkspace("Campagne lancée : " + (r.campaign_id || r.status) + " (" + mode + ")");
