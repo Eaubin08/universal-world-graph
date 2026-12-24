@@ -1,0 +1,812 @@
+{
+  "version": "1.37",
+  "generated_at": "2026-12-24T04:10:50.812002+00:00",
+  "summary": {
+    "all_v137_proofs_passed": true,
+    "pause_resume_verified": true,
+    "http_server_zero_autonomous_threads": true,
+    "markdown_and_json_export_verified": true,
+    "versioned_update_events_seq": 13,
+    "independent_learning_tab_verified": true,
+    "stop_by_item_count_verified": true,
+    "stop_by_duration_verified": true,
+    "final_reports_available": true,
+    "cross_space_world_graph_refresh_zero_restart": true,
+    "native_rust_window_captures_verified": true,
+    "backlog_examined_before": 270,
+    "backlog_examined_after": 354,
+    "real_acquisitions_before": 42,
+    "real_acquisitions_after": 66,
+    "external_network_attempts_total": 0,
+    "canonical_db_intact": true,
+    "canonical_db_bytes": 3494367232,
+    "elapsed_seconds": 69.4
+  },
+  "campaign_max_items": {
+    "start": {
+      "status": "CAMPAIGN_STARTED",
+      "campaign_id": "camp137_20261224T041011681_7d579e",
+      "stop_mode": "MAX_ITEMS",
+      "target_max_items": 28,
+      "target_max_duration_s": 0,
+      "batch_size": 14,
+      "min_free_disk_gb": 10.0,
+      "worker": {
+        "status": "STARTED_LOCAL_AUTONOMOUS_SERVICE",
+        "pid": 7092,
+        "state_dir": ".\\data\\derived\\v135_service",
+        "external_ai_disabled": true,
+        "windows_autostart_modified": false,
+        "canonical_db_mutated": false
+      },
+      "http_server_autonomous_threads": 0,
+      "governance": {
+        "single_service_only": true,
+        "survives_ui_close": true,
+        "canonical_db_mutated": false,
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD",
+        "kx108_authority": "UNCHANGED"
+      }
+    },
+    "final_row": {
+      "campaign_id": "camp137_20261224T041011681_7d579e",
+      "status": "COMPLETED_MAX_ITEMS",
+      "stop_mode": "MAX_ITEMS",
+      "target_max_items": 28,
+      "target_max_duration_s": 0,
+      "remaining_items": 0,
+      "remaining_seconds": null,
+      "batch_size": 14,
+      "min_free_disk_gb": 10.0,
+      "started_at": "2026-12-24T04:10:11.681218+00:00",
+      "ended_at": "2026-12-24T04:10:20.047321+00:00",
+      "elapsed_seconds": 2.93,
+      "items_examined": 28,
+      "propositions_extracted": 6,
+      "real_units_acquired": 6,
+      "corroborations_verified": 0,
+      "copies_or_mismatches_rejected": 2,
+      "pending_references_added": 22,
+      "pending_references_resolved": 0,
+      "dependents_reevaluated": 0,
+      "quarantined_count": 0,
+      "external_network_attempts": 0,
+      "has_final_report": true,
+      "current_source_or_tree": "concept, knowledge, assertion"
+    },
+    "report": {
+      "campaign_id": "camp137_20261224T041011681_7d579e",
+      "status": "COMPLETED_MAX_ITEMS",
+      "stop_mode": "MAX_ITEMS",
+      "target_max_items": 28,
+      "target_max_duration_s": 0,
+      "batch_size": 14,
+      "started_at": "2026-12-24T04:10:11.681218+00:00",
+      "ended_at": "2026-12-24T04:10:20.047321+00:00",
+      "elapsed_seconds": 2.93,
+      "lots_executed": 2,
+      "metrics": {
+        "items_examined": 28,
+        "propositions_extracted": 6,
+        "real_units_acquired": 6,
+        "corroborations_verified": 0,
+        "copies_or_mismatches_rejected": 2,
+        "pending_references_added": 22,
+        "pending_references_resolved": 0,
+        "dependents_reevaluated": 0,
+        "quarantined_count": 0,
+        "external_network_attempts": 0
+      },
+      "initial_snapshot": {
+        "units_total": 53,
+        "derived_branches": 14,
+        "relations_total": 2,
+        "lexicon_terms": 385,
+        "backlog_examined": 270,
+        "pending_references_unresolved": 217,
+        "contradictions_total": 2
+      },
+      "final_snapshot": {
+        "units_total": 59,
+        "derived_branches": 15,
+        "relations_total": 2,
+        "lexicon_terms": 416,
+        "backlog_examined": 298,
+        "pending_references_unresolved": 239,
+        "contradictions_total": 2
+      },
+      "deltas": {
+        "units_total": 6,
+        "derived_branches": 1,
+        "relations_total": 0,
+        "lexicon_terms": 31,
+        "backlog_examined": 28,
+        "pending_references_unresolved": 22
+      },
+      "by_tree_delta": {
+        "T01": 1,
+        "T04": 3,
+        "T10": 3,
+        "T11": 6,
+        "T18": 3
+      },
+      "by_domain_delta": {
+        "evolutionary_biology": 2,
+        "physics": 4
+      },
+      "four_level_epistemic_distinction": {
+        "demonstration_fixtures_total": 11,
+        "extraction_propositions_in_campaign": 6,
+        "corroboration_independent_in_campaign": 0,
+        "brody_real_mobilization_attested_turns": 0,
+        "note": "La campagne locale effectue l'extraction et la qualification 7 slots ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés."
+      },
+      "outcomes": {
+        "succeeded": 6,
+        "pending_references_to_resume": 22,
+        "rejected_copies_or_scope_mismatches": 2,
+        "quarantined_invalid": 0,
+        "reason_summary": "Campagne clôturée (COMPLETED_MAX_ITEMS) après 28 entrées examinées et +6 connaissances acquises."
+      },
+      "newly_acquired_units": [
+        {
+          "unit_id": "u135_6e0448abb87a5a",
+          "title": "all",
+          "domain": "evolutionary_biology",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Frequency-based concept candidate; meaning not inferred."
+        },
+        {
+          "unit_id": "u135_d277bdde15a1a1",
+          "title": "Evolution of these viruses",
+          "domain": "evolutionary_biology",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T01",
+            "T11",
+            "T18"
+          ],
+          "excerpt": "continued adaptations to ensure survival, including adaptations to survive previous vaccines"
+        },
+        {
+          "unit_id": "u135_d667b12d8ec59c",
+          "title": "The drag both between adjacent layers of fluid and between the fluid and its surroundings forms swirls and eddies, if the speed is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "The drag both between adjacent layers of fluid and between the fluid and its surroundings forms swirls and eddies, if the speed is great enough."
+        },
+        {
+          "unit_id": "u135_bd392dea241c37",
+          "title": "Notice that viscosity causes",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T11",
+            "T18"
+          ],
+          "excerpt": "Notice that viscosity causes drag between layers as well as with the fixed surface."
+        },
+        {
+          "unit_id": "u135_be8c07196b1564",
+          "title": "b) An obstruction in the vessel produces",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T11",
+            "T18"
+          ],
+          "excerpt": "b) An obstruction in the vessel produces turbulence."
+        },
+        {
+          "unit_id": "u135_56ddbcead620c2",
+          "title": "There is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "There is more interaction, greater heating, and more resistance than in laminar flow."
+        }
+      ],
+      "governance": {
+        "single_service_worker": true,
+        "http_server_autonomous_threads": 0,
+        "canonical_db_mutated": false,
+        "canonical_trees_mutated": false,
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD",
+        "kx108_authority": "UNCHANGED",
+        "external_network_attempts": 0,
+        "external_ai_disabled": true,
+        "windows_settings_modified": false
+      }
+    }
+  },
+  "campaign_max_duration": {
+    "start": {
+      "status": "CAMPAIGN_STARTED",
+      "campaign_id": "camp137_20261224T041020253_b72d8c",
+      "stop_mode": "MAX_DURATION",
+      "target_max_items": 0,
+      "target_max_duration_s": 4,
+      "batch_size": 10,
+      "min_free_disk_gb": 10.0,
+      "worker": {
+        "status": "ALREADY_RUNNING",
+        "pid": 28852,
+        "state_dir": ".\\data\\derived\\v135_service"
+      },
+      "http_server_autonomous_threads": 0,
+      "governance": {
+        "single_service_only": true,
+        "survives_ui_close": true,
+        "canonical_db_mutated": false,
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD",
+        "kx108_authority": "UNCHANGED"
+      }
+    },
+    "final_row": {
+      "campaign_id": "camp137_20261224T041020253_b72d8c",
+      "status": "COMPLETED_MAX_DURATION",
+      "stop_mode": "MAX_DURATION",
+      "target_max_items": 0,
+      "target_max_duration_s": 4,
+      "remaining_items": null,
+      "remaining_seconds": 0.0,
+      "batch_size": 10,
+      "min_free_disk_gb": 10.0,
+      "started_at": "2026-12-24T04:10:20.253993+00:00",
+      "ended_at": "2026-12-24T04:10:25.964868+00:00",
+      "elapsed_seconds": 4.1,
+      "items_examined": 56,
+      "propositions_extracted": 34,
+      "real_units_acquired": 18,
+      "corroborations_verified": 0,
+      "copies_or_mismatches_rejected": 19,
+      "pending_references_added": 22,
+      "pending_references_resolved": 8,
+      "dependents_reevaluated": 0,
+      "quarantined_count": 0,
+      "external_network_attempts": 0,
+      "has_final_report": true,
+      "current_source_or_tree": "concept, knowledge, assertion"
+    },
+    "report": {
+      "campaign_id": "camp137_20261224T041020253_b72d8c",
+      "status": "COMPLETED_MAX_DURATION",
+      "stop_mode": "MAX_DURATION",
+      "target_max_items": 0,
+      "target_max_duration_s": 4,
+      "batch_size": 10,
+      "started_at": "2026-12-24T04:10:20.253993+00:00",
+      "ended_at": "2026-12-24T04:10:25.964868+00:00",
+      "elapsed_seconds": 4.1,
+      "lots_executed": 6,
+      "metrics": {
+        "items_examined": 56,
+        "propositions_extracted": 34,
+        "real_units_acquired": 18,
+        "corroborations_verified": 0,
+        "copies_or_mismatches_rejected": 19,
+        "pending_references_added": 22,
+        "pending_references_resolved": 8,
+        "dependents_reevaluated": 0,
+        "quarantined_count": 0,
+        "external_network_attempts": 0
+      },
+      "initial_snapshot": {
+        "units_total": 59,
+        "derived_branches": 15,
+        "relations_total": 2,
+        "lexicon_terms": 416,
+        "backlog_examined": 298,
+        "pending_references_unresolved": 239,
+        "contradictions_total": 2
+      },
+      "final_snapshot": {
+        "units_total": 77,
+        "derived_branches": 17,
+        "relations_total": 10,
+        "lexicon_terms": 512,
+        "backlog_examined": 354,
+        "pending_references_unresolved": 253,
+        "contradictions_total": 2
+      },
+      "deltas": {
+        "units_total": 18,
+        "derived_branches": 2,
+        "relations_total": 8,
+        "lexicon_terms": 96,
+        "backlog_examined": 56,
+        "pending_references_unresolved": 14
+      },
+      "by_tree_delta": {
+        "T03": 2,
+        "T04": 16,
+        "T10": 15,
+        "T11": 16,
+        "T18": 3
+      },
+      "by_domain_delta": {
+        "metrology": 3,
+        "physics": 15
+      },
+      "four_level_epistemic_distinction": {
+        "demonstration_fixtures_total": 11,
+        "extraction_propositions_in_campaign": 34,
+        "corroboration_independent_in_campaign": 0,
+        "brody_real_mobilization_attested_turns": 0,
+        "note": "La campagne locale effectue l'extraction et la qualification 7 slots ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés."
+      },
+      "outcomes": {
+        "succeeded": 18,
+        "pending_references_to_resume": 22,
+        "rejected_copies_or_scope_mismatches": 19,
+        "quarantined_invalid": 0,
+        "reason_summary": "Campagne clôturée (COMPLETED_MAX_DURATION) après 56 entrées examinées et +18 connaissances acquises."
+      },
+      "newly_acquired_units": [
+        {
+          "unit_id": "u135_92dc95b2a8c010",
+          "title": "This book uses the Creative Commons Attribution-NonCommercial-ShareAlike License , which means",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+          "conditions": [
+            "under the same license"
+          ],
+          "trees": [
+            "T04",
+            "T11",
+            "T18"
+          ],
+          "excerpt": "This book uses the Creative Commons Attribution-NonCommercial-ShareAlike License , which means that you can reuse and modify the material only for noncommercial purposes, must attr"
+        },
+        {
+          "unit_id": "u135_e159bab880b086",
+          "title": "OpenStax-copyrighted images, activities, assessments, and similar components of this book is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "OpenStax-copyrighted images, activities, assessments, and similar components of this book is subject to the same licensing – CC-BY-NC-SA."
+        },
+        {
+          "unit_id": "u135_be0129136bee91",
+          "title": "Mathematical expression in Logarithmic quantities and units: level, neper, bel",
+          "domain": "metrology",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+          "conditions": [],
+          "trees": [
+            "T03",
+            "T10"
+          ],
+          "excerpt": "F = 2 lg( F / F 0 ) B = 20 lg( F / F 0 ) dB L P = lg( P / P 0 ) B = 10 lg( P / P 0 ) dB."
+        },
+        {
+          "unit_id": "u135_e368c6db69551a",
+          "title": "Mathematical expression in Logarithmic quantities and units: level, neper, bel",
+          "domain": "metrology",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T03",
+            "T10"
+          ],
+          "excerpt": "Np = 2 lg( F / F 0 ) B, which implies"
+        },
+        {
+          "unit_id": "u135_8b4950194713e4",
+          "title": "Permission requests: Anyone who intends to incorporate this content (including text, images, and other components) into large language models, use it ",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Permission requests: Anyone who intends to incorporate this content (including text, images, and other components) into large language models, use it in AI offerings, use it commer"
+        },
+        {
+          "unit_id": "u135_d38e788bae01dc",
+          "title": "Mathematical expression in Viscosity",
+          "domain": "metrology",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "P = 0.1 Pa·s and 1 St = 10 -4 m 2 /s."
+        },
+        {
+          "unit_id": "u135_af4ba9f51929cb",
+          "title": "If you is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "If you is redistributing all or part of this book in a noncommercial digital format."
+        },
+        {
+          "unit_id": "u135_229895227cb707",
+          "title": "Textbook content produced by OpenStax is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [
+            "under a Creative Commons Attribution-NonCommercial-ShareAlike License"
+          ],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Textbook content produced by OpenStax is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike License."
+        },
+        {
+          "unit_id": "u135_e0d1f28439b3cd",
+          "title": "Rice University name, and Rice University logo trademarks, or wordmarks is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Rice University name, and Rice University logo trademarks, or wordmarks is subject to the Creative."
+        },
+        {
+          "unit_id": "u135_f9fe41973eff36",
+          "title": "The difference is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "The difference is fluid friction, both within the fluid itself and between the fluid and its surroundings."
+        },
+        {
+          "unit_id": "u135_34e462f2439eba",
+          "title": "The precise definition of viscosity is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "The precise definition of viscosity is based on laminar , or nonturbulent, flow."
+        },
+        {
+          "unit_id": "u135_4349d5d4048e8b",
+          "title": "The smooth flow is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T11",
+            "T18"
+          ],
+          "excerpt": "The smooth flow is called laminar flow, whereas the swirls and eddies typify turbulent flow."
+        },
+        {
+          "unit_id": "u135_b7c458002af711",
+          "title": "Layers flow without mixing when flow is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SCOPE_OR_MODALITY_DISTINCT",
+          "conditions": [
+            "when flow is laminar"
+          ],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Layers flow without mixing when flow is laminar."
+        },
+        {
+          "unit_id": "u135_198996848989ba",
+          "title": "the layers mix, and there is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [
+            "there is turbulence"
+          ],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "the layers mix, and there is significant velocities in directions other than the overall direction of flow."
+        },
+        {
+          "unit_id": "u135_9ef0afe31b05a1",
+          "title": "The lines that is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "The lines that is shown in many illustrations are the paths followed by small volumes of fluids."
+        },
+        {
+          "unit_id": "u135_fd87e22ac82f00",
+          "title": "These is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "These is called streamlines."
+        },
+        {
+          "unit_id": "u135_1e3cb6ef2cd89c",
+          "title": "Streamlines is",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [
+            "when flow is laminar",
+            "when flow is turbulent"
+          ],
+          "trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "excerpt": "Streamlines is smooth and continuous when flow is laminar, but break up and mix when flow is turbulent."
+        },
+        {
+          "unit_id": "u135_ee0efbd0e306f8",
+          "title": "Second, high speeds causes",
+          "domain": "physics",
+          "epistemic_stratum": "ASSERTION",
+          "status": "ACTIVE",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE",
+          "conditions": [],
+          "trees": [
+            "T04",
+            "T11",
+            "T18"
+          ],
+          "excerpt": "Second, high speeds causes turbulence."
+        }
+      ],
+      "governance": {
+        "single_service_worker": true,
+        "http_server_autonomous_threads": 0,
+        "canonical_db_mutated": false,
+        "canonical_trees_mutated": false,
+        "freeze_mutations": "HOLD",
+        "write_release": "HOLD",
+        "kx108_authority": "UNCHANGED",
+        "external_network_attempts": 0,
+        "external_ai_disabled": true,
+        "windows_settings_modified": false
+      }
+    }
+  },
+  "cross_space_refresh_proof": {
+    "tree34_live_summary_before": {
+      "real_acquisitions_count": 42,
+      "demo_fixtures_count": 11,
+      "backlog_examined": 270,
+      "derived_branches": 14,
+      "display_state_fr": "ARRÊTÉ"
+    },
+    "tree34_live_summary_after": {
+      "real_acquisitions_count": 66,
+      "demo_fixtures_count": 11,
+      "backlog_examined": 354,
+      "derived_branches": 17,
+      "display_state_fr": "ARRÊTÉ"
+    },
+    "sample_unit_inspected_in_world_graph": {
+      "status": "OK",
+      "id": "u135_6e0448abb87a5a",
+      "display_title": "all",
+      "semantic_nature": "PROPOSITION",
+      "nature_fr": "Acquisition autonome (ASSERTION)",
+      "semantic_domain": "evolutionary_biology",
+      "title_reconstructed": false,
+      "definition_or_summary": "Frequency-based concept candidate; meaning not inferred.",
+      "conditions": [
+        "Statut : ACTIVE (CANDIDATE_SINGLE_SOURCE)",
+        "Couche dérivée autonome V1.35–V1.37 (base canonique intacte)"
+      ],
+      "taxonomy_attachments": [
+        {
+          "tax_id": "T04",
+          "name_fr": "Arbre T04",
+          "verification_tier": "CONFIRMED_MULTI_EVIDENCE"
+        },
+        {
+          "tax_id": "T10",
+          "name_fr": "Arbre T10",
+          "verification_tier": "CONFIRMED_MULTI_EVIDENCE"
+        },
+        {
+          "tax_id": "T11",
+          "name_fr": "Arbre T11",
+          "verification_tier": "CONFIRMED_MULTI_EVIDENCE"
+        }
+      ],
+      "relations": [],
+      "supporting_layers": {
+        "proofs": [],
+        "memories": [],
+        "technical_traces": []
+      },
+      "sources": [
+        "d5e87510-9089-5853-ac47-1d96a34a68bd#concept:19584252-8"
+      ],
+      "derived_autonomous_layer": true,
+      "created_at": "2026-12-24T04:10:19.886643+00:00"
+    },
+    "world_graph_search_hits_count": 20
+  },
+  "cdp_verification": {
+    "passed": true,
+    "independent_learning_tab_load_ms": 828.1,
+    "learning_tab_state": {
+      "active": true,
+      "hasStart": true,
+      "hasRep": true,
+      "hasReal": true,
+      "errs": []
+    },
+    "world_graph_jump_state": {
+      "inUni": true,
+      "hasAcq": true,
+      "footer": "0 voisin(s) directs pour « This book uses the Creative Commons Attribu… » · Acquisitions autonomes réelles : 66 (354 examinées)"
+    },
+    "learning_tab_screenshot": "artifacts/v1.37/v137_tab_learning_workspace.png",
+    "world_graph_refreshed_screenshot": "artifacts/v1.37/v137_world_graph_refreshed_unit.png"
+  },
+  "native_rust_verification": {
+    "passed": true,
+    "window_title": "Universal World Graph — Knowledge Explorer V1.37 (Apprentissage Autonome, Campagnes Bornées & World Graph Temps Réel)",
+    "universe_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.37/v137_native_rust_window_universe.png",
+      "screenshot_bytes": 210111,
+      "dark_theme_pixel_ratio": 0.8609,
+      "bright_white_pixel_ratio": 0.0539,
+      "green_p1_accent_ratio": 0.01,
+      "styled_dark_ui_confirmed": true
+    },
+    "stack_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.37/v137_native_rust_window_stack.png",
+      "screenshot_bytes": 210269,
+      "dark_theme_pixel_ratio": 0.8609,
+      "bright_white_pixel_ratio": 0.0539,
+      "green_p1_accent_ratio": 0.01,
+      "styled_dark_ui_confirmed": true
+    },
+    "learning_capture": {
+      "window_size": [
+        1456,
+        959
+      ],
+      "print_window_ok": true,
+      "screenshot_file": "artifacts/v1.37/v137_native_rust_window_learning.png",
+      "screenshot_bytes": 124527,
+      "dark_theme_pixel_ratio": 0.8789,
+      "bright_white_pixel_ratio": 0.0441,
+      "green_p1_accent_ratio": 0.0112,
+      "styled_dark_ui_confirmed": true
+    }
+  },
+  "founder_launch_commands": {
+    "powershell_recommended": ".\\scripts\\launch_uwg_explorer_v122.ps1",
+    "powershell_with_rebuild": ".\\scripts\\launch_uwg_explorer_v122.ps1 -Rebuild",
+    "direct_native_exe": ".\\apps\\uwg-explorer-rust\\src-tauri\\target\\release\\uwg-knowledge-explorer.exe"
+  },
+  "governance": {
+    "single_service_only": true,
+    "no_separate_window": true,
+    "agy_required": false,
+    "canonical_db_mutated": false,
+    "canonical_db_bytes": 3494367232,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "windows_settings_modified": false
+  }
+}

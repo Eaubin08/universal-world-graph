@@ -249,6 +249,341 @@
     }, bypass);
   }
 
+  /* ── V1.37 Independent Apprentissage Autonome Workspace & Live Cross-Space Refresh ── */
+  let learningPollTimer = null;
+  let learningAutoRefresh = true;
+  let lastWorldGraphRevToken = null;
+  let worldGraphDirty = false;
+  let selectedReportCampaignId = null;
+
+  async function apiLearningStatus() {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_learning_status", {});
+    }
+    const r = await fetch("/v1/obsidia/v137/learning/status", { cache: "no-store" });
+    return r.json();
+  }
+
+  async function apiLearningReport(campaignId) {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_learning_report", { campaignId: campaignId || null });
+    }
+    const qs = campaignId ? "?campaign_id=" + encodeURIComponent(campaignId) : "";
+    const r = await fetch("/v1/obsidia/v137/learning/report" + qs, { cache: "no-store" });
+    return r.json();
+  }
+
+  async function apiLearningCampaignControl(payload) {
+    if (HAS_TAURI) {
+      return invokeTauri("uwg_learning_campaign_control", { payload: payload });
+    }
+    const r = await fetch("/v1/obsidia/v137/learning/campaign", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload || {})
+    });
+    return r.json();
+  }
+
+  function stopLearningPolling() {
+    if (learningPollTimer) {
+      clearInterval(learningPollTimer);
+      learningPollTimer = null;
+    }
+  }
+
+  function ensureLearningPolling() {
+    stopLearningPolling();
+    if (!learningAutoRefresh || state.space !== "learning") return;
+    learningPollTimer = setInterval(() => {
+      if (state.space !== "learning") {
+        stopLearningPolling();
+        return;
+      }
+      refreshLearningWorkspace();
+    }, 2000);
+  }
+
+  function downloadTextFile(filename, content, mimeType) {
+    const blob = new Blob([content], { type: mimeType || "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 500);
+  }
+
+  function renderLearningFinalReportHtml(rep) {
+    if (!rep) {
+      return '<div class="chain-step"><div class="chain-kicker">Rapport final de campagne</div>' +
+        '<p class="muted" style="font-size:0.78rem;">Aucun rapport final généré pour le moment. Lancez une campagne bornée (éléments ou durée) pour produire automatiquement son rapport complet.</p></div>';
+    }
+    const m = rep.metrics || {};
+    const d = rep.deltas || {};
+    const initS = rep.initial_snapshot || {};
+    const finS = rep.final_snapshot || {};
+    const newUnits = rep.newly_acquired_units || [];
+    const gov = rep.governance || {};
+    const sep4 = rep.four_level_epistemic_distinction || {};
+    const byTree = rep.by_tree_delta || {};
+    const byDom = rep.by_domain_delta || {};
+    return '' +
+      '<div class="chain-step" style="border-color:rgba(52,211,153,0.7);">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">' +
+          '<div class="chain-kicker" style="margin:0;">Rapport final · ' + esc(rep.campaign_id) + '</div>' +
+          '<div style="display:flex;gap:5px;">' +
+            '<button class="starter-chip" data-lrn-export-json="' + esc(rep.campaign_id) + '">⬇ Export JSON</button>' +
+            '<button class="starter-chip" data-lrn-export-md="' + esc(rep.campaign_id) + '">⬇ Export Markdown</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="pill-row" style="margin-bottom:8px;">' +
+          '<span class="tag t-est">' + esc(rep.status) + '</span>' +
+          '<span class="meta-pill">Mode : ' + esc(rep.stop_mode) + '</span>' +
+          '<span class="meta-pill">Durée réelle : ' + esc(rep.elapsed_seconds) + ' s</span>' +
+          '<span class="meta-pill">Lots : ' + fmtNum(rep.lots_executed || 0) + '</span>' +
+          '<span class="meta-pill">Réseau ext. : ' + fmtNum(gov.external_network_attempts || 0) + '</span>' +
+        '</div>' +
+        '<div class="muted" style="font-size:0.76rem;line-height:1.55;margin-bottom:8px;">' +
+          '<b>Entrées examinées :</b> ' + fmtNum(m.items_examined || 0) + ' (backlog : ' + fmtNum(initS.backlog_examined || 0) + ' → ' + fmtNum(finS.backlog_examined || 0) + ')<br/>' +
+          '<b>Distinction 4 niveaux :</b> Démo=' + fmtNum(sep4.demonstration_fixtures_total || 0) + ' · Extraction=' + fmtNum(sep4.extraction_propositions_in_campaign || m.propositions_extracted || 0) + ' · Corroboration=' + fmtNum(sep4.corroboration_independent_in_campaign || m.corroborations_verified || 0) + ' · Mobilisation Brody=' + fmtNum(sep4.brody_real_mobilization_attested_turns || 0) + '<br/>' +
+          '<b>Avant/Après :</b> Unités +' + fmtNum(d.units_total || m.real_units_acquired || 0) + ' · Branches ' + fmtNum(initS.derived_branches || 0) + ' → ' + fmtNum(finS.derived_branches || 0) + ' · Relations +' + fmtNum(d.relations_total || 0) + ' · Réf. attente +' + fmtNum(m.pending_references_added || 0) + ' · Rejets copies/modalité : ' + fmtNum(m.copies_or_mismatches_rejected || 0) + '<br/>' +
+          (Object.keys(byTree).length ? ('<b>Delta par arbre :</b> ' + esc(JSON.stringify(byTree)) + '<br/>') : '') +
+          (Object.keys(byDom).length ? ('<b>Delta par domaine :</b> ' + esc(JSON.stringify(byDom).slice(0, 140)) + '<br/>') : '') +
+          '<b>Gouvernance :</b> Worker unique (0 thread HTTP) · Base canonique mutée = <code>' + esc(String(Boolean(gov.canonical_db_mutated))) + '</code> · <code>FREEZE=HOLD</code> · <code>KX108=UNCHANGED</code>' +
+        '</div>' +
+        '<div class="chain-kicker" style="margin-top:6px;">Nouvelles connaissances stabilisées retrouvables dans le World Graph (' + newUnits.length + ')</div>' +
+        (newUnits.slice(0, 8).map(u =>
+          '<div class="link-row" style="cursor:default;"><div class="link-target">' +
+            '<span><b>' + esc(shortLabel(u.title, 48)) + '</b> <span class="muted">(' + esc(u.domain) + ' · ' + esc(u.status || "ACTIVE") + ')</span></span>' +
+            '<span style="display:flex;gap:4px;">' +
+              '<button class="starter-chip" data-lrn-open-wg="' + esc(u.unit_id) + '">🌐 World Graph</button>' +
+              '<button class="starter-chip" data-lrn-open-stack="' + esc(u.title) + '">⚡ Stack</button>' +
+            '</span>' +
+          '</div></div>'
+        ).join("") || '<div class="muted" style="font-size:0.75rem;">Les entrées examinées de cette campagne étaient des références en attente ou déjà acquises.</div>') +
+      '</div>';
+  }
+
+  async function refreshLearningWorkspace(feedbackMsg) {
+    const root = document.getElementById("learningLiveRoot");
+    if (!root) return;
+    try {
+      const data = await apiLearningStatus();
+      if (!data || data.status !== "OK") {
+        root.innerHTML = '<div class="inspector-card"><p class="muted">Statut indisponible : ' + esc(JSON.stringify(data || {})) + '</p></div>';
+        return;
+      }
+
+      // Live Cross-Space Refresh WITHOUT restarting the app!
+      const revTok = data.world_graph_revision_token || "";
+      if (lastWorldGraphRevToken !== null && revTok !== lastWorldGraphRevToken) {
+        worldGraphDirty = true;
+        memCache.clear();
+        if (HAS_TAURI) {
+          try { await invokeTauri("uwg_clear_cache"); } catch (_) {}
+        }
+        const sb = document.getElementById("lrnSyncBadge");
+        if (sb) sb.style.display = "inline-flex";
+      }
+      lastWorldGraphRevToken = revTok;
+
+      const m = data.live_monitor || {};
+      const res = m.resources || {};
+      const prog = m.patrimony_progress || {};
+      const sep = m.data_origin_separation || {};
+      const contras = m.contradictions || {};
+      const evs = m.recent_events || [];
+      const actC = data.active_campaign;
+      const hist = data.campaigns_history || [];
+
+      let reportToShow = data.latest_final_report || null;
+      if (selectedReportCampaignId && (!reportToShow || reportToShow.campaign_id !== selectedReportCampaignId)) {
+        try {
+          const rr = await apiLearningReport(selectedReportCampaignId);
+          if (rr && rr.status === "OK" && rr.report) reportToShow = rr.report;
+        } catch (_) {}
+      }
+
+      const stFr = data.display_state_fr || m.display_state_fr || "ARRÊTÉ";
+      const stDot = stFr === "EN COURS" ? "● " : (stFr === "EN ATTENTE" ? "◐ " : (stFr === "EN PAUSE" ? "❚❚ " : (stFr === "TERMINÉ" ? "✓ " : (stFr === "BLOQUÉ" ? "⚠ " : "■ "))));
+      const badgeEl = document.getElementById("lrnStateBadge");
+      if (badgeEl) {
+        badgeEl.className = "tag " + (data.display_badge_cls || m.display_badge_cls || "t-gap");
+        badgeEl.textContent = stDot + stFr;
+      }
+      const netEl = document.getElementById("lrnNetBadge");
+      if (netEl) netEl.textContent = "Réseau externe : " + fmtNum(prog.external_network_attempts || 0) + " appel";
+      const taskEl = document.getElementById("lrnCurrentTask");
+      if (taskEl) taskEl.textContent = m.current_task || "Prêt";
+      if (feedbackMsg) {
+        const fb = document.getElementById("lrnFeedback");
+        if (fb) fb.textContent = feedbackMsg;
+      }
+
+      // Active campaign progress bar if running/paused (shows BOTH elapsed AND remaining time/budget + current source/tree!)
+      let actCampaignHtml = "";
+      if (actC) {
+        let campPct = 0;
+        let campLabel = "";
+        const remTxt = [];
+        if (actC.remaining_items != null) remTxt.push("Reste : " + fmtNum(actC.remaining_items) + " élém.");
+        if (actC.remaining_seconds != null) remTxt.push("Reste : " + actC.remaining_seconds + " s");
+        if (actC.stop_mode === "MAX_DURATION" && actC.target_max_duration_s > 0) {
+          campPct = Math.min(100, Math.round((Number(actC.elapsed_seconds || 0) / actC.target_max_duration_s) * 100));
+          campLabel = "Écoulé : " + actC.elapsed_seconds + " s / " + actC.target_max_duration_s + " s · " + remTxt.join(" · ");
+        } else if (actC.target_max_items > 0) {
+          campPct = Math.min(100, Math.round((Number(actC.items_examined || 0) / actC.target_max_items) * 100));
+          campLabel = fmtNum(actC.items_examined || 0) + " / " + fmtNum(actC.target_max_items) + " élém. (" + campPct + "%) · Écoulé : " + actC.elapsed_seconds + " s · " + remTxt.join(" · ");
+        }
+        actCampaignHtml =
+          '<div class="inspector-card" style="border:1px solid rgba(52,211,153,0.75);margin-bottom:12px;">' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;flex-wrap:wrap;gap:6px;">' +
+              '<b>Campagne en cours : <code>' + esc(actC.campaign_id) + '</code> · Source/Familles : ' + esc(actC.current_source_or_tree || "patrimoine") + '</b>' +
+              '<span class="tag t-est">' + esc(campLabel) + '</span>' +
+            '</div>' +
+            '<div style="height:9px;border-radius:999px;background:rgba(148,163,184,0.22);overflow:hidden;">' +
+              '<div style="height:100%;width:' + Math.max(3, campPct) + '%;background:linear-gradient(90deg,#38bdf8,#34d399);transition:width 0.3s;"></div>' +
+            '</div>' +
+          '</div>';
+      }
+
+      const pctGlobal = Math.min(100, Math.max(0.4, Number(prog.progress_pct || 0)));
+      const diskColor = res.disk_guard_ok ? "#34d399" : "#f87171";
+
+      root.innerHTML =
+        actCampaignHtml +
+        // Row 1: Patrimony Progress + Live CPU/RAM/Disk
+        '<div class="chain-grid" style="margin-bottom:12px;">' +
+          '<div class="chain-step">' +
+            '<div class="chain-kicker">Progression Globale du Patrimoine (202 341 entrées V1.34)</div>' +
+            '<div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">' +
+              '<span><b>' + fmtNum(prog.examined_cumulative || 0) + '</b> / ' + fmtNum(prog.target_documentary_entries || 202341) + ' examinées (' + esc(prog.progress_pct || 0) + '%)</span>' +
+              '<span>Cycles / lots : <b>' + fmtNum(prog.cycles_completed || 0) + '</b></span>' +
+            '</div>' +
+            '<div style="height:8px;border-radius:999px;background:rgba(148,163,184,0.2);overflow:hidden;margin-bottom:6px;">' +
+              '<div style="height:100%;width:' + pctGlobal + '%;background:linear-gradient(90deg,#38bdf8,#34d399);"></div>' +
+            '</div>' +
+            '<div class="muted" style="font-size:0.76rem;">Restantes : <b>' + fmtNum(prog.remaining_estimated || 0) + '</b> · Acquisitions réelles : <b>' + fmtNum(sep.real_acquisitions_count || 0) + '</b> · Candidats : ' + fmtNum(sep.candidates_count || 0) + ' · Corroborées : ' + fmtNum(sep.corroborated_count || 0) + ' · Réf. en attente : <b>' + fmtNum(prog.pending_references_unresolved || 0) + '</b> · Branches : ' + fmtNum(prog.derived_branches || 0) + ' · Liens : ' + fmtNum(prog.relations_total || 0) + ' · Événement MAJ : #' + fmtNum(data.latest_update_event_seq || 0) + '</div>' +
+          '</div>' +
+          '<div class="chain-step">' +
+            '<div class="chain-kicker">Ressources Temps Réel (CPU / RAM / Disque)</div>' +
+            '<div class="muted" style="font-size:0.77rem;line-height:1.6;">' +
+              '<b>CPU :</b> ' + (res.process_cpu_seconds != null ? esc(res.process_cpu_seconds) + " s" : "—") + ' · Plafond : <b>' + esc(res.max_cpu_threads || 2) + '</b> / ' + esc(res.cpu_count || "?") + ' cœurs<br/>' +
+              '<b>RAM :</b> Processus <b>' + (res.process_rss_mb != null ? esc(res.process_rss_mb) + " MB" : "—") + '</b> · Système : <b>' + (res.system_ram_used_pct != null ? esc(res.system_ram_used_pct) + "%" : "—") + '</b> (' + (res.system_ram_available_mb != null ? fmtNum(Math.round(res.system_ram_available_mb)) + " MB libres" : "—") + ')<br/>' +
+              '<b>Disque C:</b> <span style="color:' + diskColor + ';font-weight:700;">' + esc(res.disk_free_gb != null ? res.disk_free_gb + " GB libres" : "—") + '</span> / ' + esc(res.disk_total_gb || "?") + ' GB (seuil pause : ' + esc(res.min_free_disk_gb || 10) + ' GB · ' + (res.disk_guard_ok ? "OK" : "PAUSE DISQUE BAS") + ')' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+
+        // Row 2: Left = Real Acquisitions vs Demo/Contradictions + Events | Right = Final Report + Campaign History
+        '<div class="chain-grid" style="margin-bottom:12px;">' +
+          '<div>' +
+            '<div class="chain-step" style="border-color:rgba(52,211,153,0.65);margin-bottom:12px;">' +
+              '<div class="chain-kicker">ACQUISITIONS RÉELLES STABILISÉES (' + fmtNum(sep.real_acquisitions_count || 0) + ') — Cliquables vers le World Graph</div>' +
+              ((sep.real_recent_items || []).slice(0, 7).map(it =>
+                '<div class="link-row" style="cursor:default;"><div class="link-target">' +
+                  '<span><b>' + esc(shortLabel(it.title, 44)) + '</b></span>' +
+                  '<span style="display:flex;gap:4px;align-items:center;">' +
+                    '<span class="tag t-est">ACQUISITION RÉELLE</span>' +
+                    '<button class="starter-chip" data-lrn-open-wg="' + esc(it.unit_id) + '">🌐 World Graph</button>' +
+                  '</span></div>' +
+                '<div class="muted" style="font-size:0.73rem;">Domaine : ' + esc(it.domain) + ' · Strate : ' + esc(it.epistemic_stratum) + ' · Arbres : ' + esc((it.trees || []).join(", ") || "dérivé") + '</div></div>'
+              ).join("") || '<div class="muted" style="font-size:0.76rem;">Aucune acquisition réelle stabilisée pour le moment.</div>') +
+            '</div>' +
+
+            '<div class="chain-step" style="border-color:rgba(251,191,36,0.55);margin-bottom:12px;">' +
+              '<div class="chain-kicker">DONNÉES DE DÉMONSTRATION / PREUVES (' + fmtNum(sep.demo_fixtures_count || 0) + ') &amp; CONTRADICTIONS (' + fmtNum(contras.total || 0) + ')</div>' +
+              ((sep.demo_recent_items || []).slice(0, 3).map(it =>
+                '<div class="link-row" style="cursor:default;"><div class="link-target"><span>' + esc(shortLabel(it.title, 46)) + '</span><span class="tag t-cand">DÉMO / PREUVE</span></div>' +
+                '<div class="muted" style="font-size:0.72rem;">' + esc(it.domain) + ' · ' + esc(it.status) + '</div></div>'
+              ).join("")) +
+              ((contras.recent || []).slice(0, 3).map(ct =>
+                '<div class="link-row" style="cursor:default;border-left:2px solid #f472b6;padding-left:6px;"><div class="link-target"><span>⚖ ' + esc(ct.shared_context) + '</span><span class="tag t-mem">' + esc(ct.resolution_status) + '</span></div>' +
+                '<div class="muted" style="font-size:0.72rem;">' + esc(shortLabel(ct.justification, 115)) + '</div></div>'
+              ).join("")) +
+            '</div>' +
+
+            '<div class="chain-step">' +
+              '<div class="chain-kicker">Derniers événements en direct (' + evs.length + ')</div>' +
+              (evs.slice(0, 8).map(ev =>
+                '<div style="font-size:0.74rem;padding:2px 0;border-bottom:1px solid rgba(148,163,184,0.12);">' +
+                  '<code style="color:#93c5fd;">' + esc(String(ev.at || "").slice(11, 19)) + '</code> ' +
+                  '<b>' + esc(ev.event) + '</b> · <span class="muted">' + esc(JSON.stringify(ev.detail || {}).slice(0, 120)) + '</span>' +
+                '</div>'
+              ).join("") || '<span class="muted">Aucun événement.</span>') +
+            '</div>' +
+          '</div>' +
+
+          '<div>' +
+            renderLearningFinalReportHtml(reportToShow) +
+            '<div class="chain-step" style="margin-top:12px;">' +
+              '<div class="chain-kicker">Historique des campagnes fondateur (' + hist.length + ')</div>' +
+              (hist.map(c =>
+                '<div class="link-row" style="cursor:default;"><div class="link-target">' +
+                  '<span><b>' + esc(c.campaign_id) + '</b> · <span class="muted">' + esc(c.stop_mode) + '</span></span>' +
+                  '<span style="display:flex;gap:5px;align-items:center;">' +
+                    '<span class="tag ' + (c.status.startsWith("COMPLETED") ? "t-est" : (c.status === "RUNNING" ? "t-conf" : "t-cand")) + '">' + esc(c.status) + '</span>' +
+                    (c.has_final_report ? '<button class="starter-chip" data-lrn-view-report="' + esc(c.campaign_id) + '">📄 Rapport</button>' : '') +
+                  '</span></div>' +
+                '<div class="muted" style="font-size:0.73rem;">Examinées : ' + fmtNum(c.items_examined) + ' · Acquises : +' + fmtNum(c.real_units_acquired) + ' · Réf. attente : +' + fmtNum(c.pending_references_added) + ' · Durée : ' + esc(c.elapsed_seconds) + ' s</div></div>'
+              ).join("") || '<div class="muted" style="font-size:0.76rem;">Aucune campagne lancée depuis cet onglet pour le moment.</div>') +
+            '</div>' +
+          '</div>' +
+        '</div>';
+
+      // Bind interactive World Graph / Stack / Report buttons inside Learning workspace!
+      root.querySelectorAll("[data-lrn-open-wg]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const uid = btn.getAttribute("data-lrn-open-wg");
+          worldGraphDirty = true;
+          memCache.clear();
+          if (HAS_TAURI) { try { await invokeTauri("uwg_clear_cache"); } catch (_) {} }
+          go({ space: "universe", opened_obj_id: uid, selected_id: uid, selected_kind: "object", search_q: "" });
+        });
+      });
+      root.querySelectorAll("[data-lrn-open-stack]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const q = btn.getAttribute("data-lrn-open-stack");
+          document.getElementById("stackInput").value = q;
+          go({ space: "stack", stack_q: q });
+        });
+      });
+      root.querySelectorAll("[data-lrn-view-report]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedReportCampaignId = btn.getAttribute("data-lrn-view-report");
+          refreshLearningWorkspace("Rapport chargé pour " + selectedReportCampaignId);
+        });
+      });
+      root.querySelectorAll("[data-lrn-export-json]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const cid = btn.getAttribute("data-lrn-export-json");
+          const rr = await apiLearningReport(cid);
+          if (rr && rr.report) {
+            downloadTextFile(cid + ".json", JSON.stringify(rr.report, null, 2), "application/json;charset=utf-8");
+            const fb = document.getElementById("lrnFeedback");
+            if (fb) fb.textContent = "Rapport JSON exporté : " + cid + ".json";
+          }
+        });
+      });
+      root.querySelectorAll("[data-lrn-export-md]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const cid = btn.getAttribute("data-lrn-export-md");
+          const rr = await apiLearningReport(cid);
+          if (rr && rr.markdown) {
+            downloadTextFile(cid + ".md", rr.markdown, "text/markdown;charset=utf-8");
+            const fb = document.getElementById("lrnFeedback");
+            if (fb) fb.textContent = "Rapport Markdown exporté : " + cid + ".md";
+          }
+        });
+      });
+    } catch (err) {
+      root.innerHTML = '<div class="inspector-card stack-not-acquired-card"><h3>Erreur de connexion au service local</h3><p class="muted">' + esc(String(err && err.message ? err.message : err)) + '</p></div>';
+    }
+  }
+
   /* ── V1.36 Real-Time Autonomous Service Live Monitor & Governed Control (Inside Stack Obsidia Only!) ── */
   let liveMonitorTimer = null;
   let liveAutoRefreshEnabled = true;
@@ -1306,8 +1641,12 @@
   function syncUIControls() {
     document.getElementById("tabUniverse").classList.toggle("active", state.space === "universe");
     document.getElementById("tabStack").classList.toggle("active", state.space === "stack");
+    const tabLrn = document.getElementById("tabLearning");
+    if (tabLrn) tabLrn.classList.toggle("active", state.space === "learning");
     document.getElementById("spaceUniverse").classList.toggle("active", state.space === "universe");
     document.getElementById("spaceStack").classList.toggle("active", state.space === "stack");
+    const spLrn = document.getElementById("spaceLearning");
+    if (spLrn) spLrn.classList.toggle("active", state.space === "learning");
 
     const inUni = state.space === "universe";
     document.getElementById("explorerAddressRow").style.display = inUni ? "flex" : "none";
@@ -2921,16 +3260,55 @@
     await renderStackWorkspace(false);
   }
 
+  async function ensureRootDataLoaded(forceReload) {
+    if (rootData && !forceReload) return rootData;
+    rootData = await apiTree34({}, Boolean(forceReload));
+    taxById = {};
+    kidsByParent = {};
+    for (const n of (rootData.all_nodes || [])) {
+      taxById[n.tax_id] = n;
+      if (n.parent_id) {
+        if (!kidsByParent[n.parent_id]) kidsByParent[n.parent_id] = [];
+        kidsByParent[n.parent_id].push(n);
+      }
+    }
+    return rootData;
+  }
+
   async function renderApp(bypassCache) {
     const mySeq = ++loadSeq;
     syncUIControls();
     setLoading(true);
     try {
+      if (state.space === "learning") {
+        stopLiveMonitorPolling();
+        await refreshLearningWorkspace();
+        ensureLearningPolling();
+        return;
+      }
+      stopLearningPolling();
+      const effBypass = Boolean(bypassCache || worldGraphDirty);
+      if (worldGraphDirty) {
+        worldGraphDirty = false;
+        memCache.clear();
+        if (HAS_TAURI) { try { await invokeTauri("uwg_clear_cache"); } catch (_) {} }
+      }
+      await ensureRootDataLoaded(effBypass);
       renderTreeSidebar(document.getElementById("sidebarFilter").value || "");
       if (state.space === "stack") {
-        await renderStack(state.stack_q || "", mySeq);
+        if (state.stack_q && state.stack_q.trim()) stackState.question = state.stack_q.trim();
+        if (stackState.histIdx === -1) pushStackHistory(stackState);
+        await renderStackWorkspace(effBypass);
       } else {
-        await renderUniverse(bypassCache, mySeq);
+        stopLiveMonitorPolling();
+        await renderUniverse(effBypass, mySeq);
+        const als = rootData && rootData.autonomous_learning_live_summary;
+        if (als && als.real_acquisitions_count != null) {
+          const sf = document.getElementById("statusFooter");
+          if (sf && !sf.textContent.includes("Acquisitions autonomes")) {
+            sf.textContent += " · Acquisitions autonomes réelles : " + fmtNum(als.real_acquisitions_count) + " (" + fmtNum(als.backlog_examined || 0) + " examinées)";
+          }
+        }
       }
     } finally {
       if (mySeq === loadSeq) setLoading(false);
@@ -2939,8 +3317,9 @@
 
   function parseInitialState() {
     const p = new URLSearchParams(window.location.search);
+    const sp = p.get("space");
     return {
-      space: p.get("space") === "stack" ? "stack" : "universe",
+      space: sp === "learning" ? "learning" : (sp === "stack" ? "stack" : "universe"),
       mode: ["visual", "cards", "list"].includes(p.get("mode")) ? p.get("mode") : "visual",
       macro_group: "families",
       tax_id: p.get("tax") || null,
@@ -2962,17 +3341,80 @@
     if (HAS_TAURI) {
       document.getElementById("govBadge").textContent = "Rust/Tauri Natif · Lecture seule · Tree34 · KX108 intact";
     }
-    rootData = await apiTree34({}, false);
-    taxById = {};
-    kidsByParent = {};
-    for (const n of (rootData.all_nodes || [])) {
-      taxById[n.tax_id] = n;
-      if (n.parent_id) {
-        if (!kidsByParent[n.parent_id]) kidsByParent[n.parent_id] = [];
-        kidsByParent[n.parent_id].push(n);
-      }
+    // Bind topbar spaces IMMEDIATELY BEFORE heavy graph loading so `Apprentissage autonome` is 100% independent!
+    document.getElementById("tabUniverse").addEventListener("click", () => go({ space: "universe" }));
+    document.getElementById("tabStack").addEventListener("click", () => go({ space: "stack" }));
+    const tabLrn = document.getElementById("tabLearning");
+    if (tabLrn) tabLrn.addEventListener("click", () => go({ space: "learning" }));
+
+    // Bind Apprentissage autonome founder campaign controls immediately
+    document.querySelectorAll("[data-lrn-preset]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const spec = String(btn.getAttribute("data-lrn-preset") || "");
+        const [kind, val] = spec.split(":");
+        if (kind === "items") {
+          document.getElementById("lrnStopMode").value = "MAX_ITEMS";
+          document.getElementById("lrnMaxItems").value = val;
+        } else if (kind === "dur") {
+          const secs = parseInt(val, 10) || 60;
+          document.getElementById("lrnStopMode").value = "MAX_DURATION";
+          if (secs >= 60 && secs % 60 === 0) {
+            document.getElementById("lrnMaxDurUnit").value = "60";
+            document.getElementById("lrnMaxDurVal").value = String(secs / 60);
+          } else {
+            document.getElementById("lrnMaxDurUnit").value = "1";
+            document.getElementById("lrnMaxDurVal").value = String(secs);
+          }
+        }
+      });
+    });
+    const btnLrnStart = document.getElementById("btnLrnStart");
+    if (btnLrnStart) {
+      btnLrnStart.addEventListener("click", async () => {
+        const mode = document.getElementById("lrnStopMode").value;
+        const maxItems = parseInt(document.getElementById("lrnMaxItems").value || "60", 10) || 60;
+        const durVal = parseInt(document.getElementById("lrnMaxDurVal").value || "2", 10) || 2;
+        const durUnit = parseInt(document.getElementById("lrnMaxDurUnit").value || "60", 10) || 60;
+        const batchSize = parseInt(document.getElementById("lrnBatchSize").value || "20", 10) || 20;
+        const minDisk = parseFloat(document.getElementById("lrnMinDisk").value || "10") || 10.0;
+        const r = await apiLearningCampaignControl({
+          action: "start_campaign",
+          stop_mode: mode,
+          max_items: maxItems,
+          max_duration_seconds: durVal * durUnit,
+          batch_size: batchSize,
+          min_free_disk_gb: minDisk
+        });
+        selectedReportCampaignId = null;
+        await refreshLearningWorkspace("Campagne lancée : " + (r.campaign_id || r.status) + " (" + mode + ")");
+        ensureLearningPolling();
+      });
     }
+    const bindSimpleLrnCtl = (id, act, lbl) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("click", async () => {
+        const r = await apiLearningCampaignControl({ action: act });
+        await refreshLearningWorkspace(lbl + " : " + (r.status || "OK"));
+      });
+    };
+    bindSimpleLrnCtl("btnLrnPause", "pause", "Pause demandée");
+    bindSimpleLrnCtl("btnLrnResume", "resume", "Reprise");
+    bindSimpleLrnCtl("btnLrnStop", "stop", "Arrêt demandé");
+    const btnLrnAuto = document.getElementById("btnLrnAutoToggle");
+    if (btnLrnAuto) {
+      btnLrnAuto.addEventListener("click", () => {
+        learningAutoRefresh = !learningAutoRefresh;
+        btnLrnAuto.textContent = learningAutoRefresh ? "⏱ Auto 2s : ON" : "⏱ Auto 2s : OFF";
+        if (learningAutoRefresh) ensureLearningPolling();
+        else stopLearningPolling();
+      });
+    }
+
     await loadPrefs();
+    state = parseInitialState();
+    if (state.space !== "learning") {
+      await ensureRootDataLoaded(false);
+    }
 
     const goHome = () => go({ space: "universe", tax_id: null, opened_obj_id: null, selected_id: null, selected_kind: null, search_q: "", page: 1 });
     document.getElementById("btnHomeBrand").addEventListener("click", goHome);
@@ -2999,9 +3441,6 @@
       if (HAS_TAURI) await invokeTauri("uwg_clear_cache");
       await renderApp(true);
     });
-
-    document.getElementById("tabUniverse").addEventListener("click", () => go({ space: "universe" }));
-    document.getElementById("tabStack").addEventListener("click", () => go({ space: "stack" }));
 
     document.querySelectorAll(".mode-pill").forEach(btn => {
       btn.addEventListener("click", () => go({ space: "universe", mode: btn.getAttribute("data-mode") }));
@@ -3146,7 +3585,6 @@
       }
     });
 
-    state = parseInitialState();
     commitHistory({}, true);
     await renderApp(false);
   }

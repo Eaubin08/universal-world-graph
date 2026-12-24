@@ -151,6 +151,23 @@ impl UwgApiClient {
             .map_err(|e| format!("Invalid JSON from service-control: {e}"))
     }
 
+    pub async fn post_learning_campaign(&self, payload: Value) -> Result<Value, String> {
+        let url = format!("{}/v1/obsidia/v137/learning/campaign", self.base_url);
+        let resp = self
+            .http
+            .post(&url)
+            .json(&payload)
+            .send()
+            .await
+            .map_err(|e| format!("UWG learning campaign API unreachable at {url}: {e}"))?;
+        if !resp.status().is_success() {
+            return Err(format!("UWG learning campaign HTTP {}", resp.status()));
+        }
+        resp.json::<Value>()
+            .await
+            .map_err(|e| format!("Invalid JSON from learning campaign: {e}"))
+    }
+
     pub async fn clear_cache(&self) {
         let mut st = self.cache.lock().await;
         st.map.clear();

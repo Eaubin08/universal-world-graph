@@ -267,6 +267,44 @@ def init_v135_knowledge_schema(conn: sqlite3.Connection) -> None:
             native_locks_summary_json TEXT NOT NULL DEFAULT '{}',
             created_at TEXT NOT NULL
         );
+        -- V1.37 founder-controlled bounded learning campaigns & final reports inside the SAME service DB
+        CREATE TABLE IF NOT EXISTS v137_campaigns (
+            campaign_id TEXT PRIMARY KEY,
+            status TEXT NOT NULL,
+            stop_mode TEXT NOT NULL,
+            target_max_items INTEGER NOT NULL DEFAULT 0,
+            target_max_duration_s INTEGER NOT NULL DEFAULT 0,
+            batch_size INTEGER NOT NULL DEFAULT 25,
+            min_free_disk_gb REAL NOT NULL DEFAULT 10.0,
+            scope_kinds_json TEXT NOT NULL DEFAULT '[]',
+            started_at TEXT NOT NULL,
+            ended_at TEXT,
+            elapsed_seconds REAL NOT NULL DEFAULT 0.0,
+            items_examined INTEGER NOT NULL DEFAULT 0,
+            propositions_extracted INTEGER NOT NULL DEFAULT 0,
+            real_units_acquired INTEGER NOT NULL DEFAULT 0,
+            corroborations_verified INTEGER NOT NULL DEFAULT 0,
+            copies_or_mismatches_rejected INTEGER NOT NULL DEFAULT 0,
+            pending_references_added INTEGER NOT NULL DEFAULT 0,
+            pending_references_resolved INTEGER NOT NULL DEFAULT 0,
+            contradictions_held INTEGER NOT NULL DEFAULT 0,
+            dependents_reevaluated INTEGER NOT NULL DEFAULT 0,
+            quarantined_count INTEGER NOT NULL DEFAULT 0,
+            external_network_attempts INTEGER NOT NULL DEFAULT 0,
+            initial_snapshot_json TEXT NOT NULL DEFAULT '{}',
+            final_snapshot_json TEXT NOT NULL DEFAULT '{}',
+            final_report_json TEXT,
+            final_report_md TEXT,
+            current_source_or_tree TEXT NOT NULL DEFAULT '',
+            updated_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS v137_update_events (
+            event_seq INTEGER PRIMARY KEY AUTOINCREMENT,
+            event_type TEXT NOT NULL,
+            campaign_id TEXT,
+            summary_json TEXT NOT NULL DEFAULT '{}',
+            created_at TEXT NOT NULL
+        );
         """
     )
 

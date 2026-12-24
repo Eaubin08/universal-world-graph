@@ -74,6 +74,9 @@ READ_ONLY_HTTP_ENDPOINTS = [
     {"method": "GET", "path": "/v1/obsidia/v136/progress", "purpose": "V1.36 bounded patrimony backlog progress over 202,341 entries, 7-slot proposition qualification, anti-majority HOLD, transitive re-evaluation & active network guard telemetry"},
     {"method": "GET", "path": "/v1/obsidia/v136/live-monitor", "purpose": "V1.36 real-time Stack Obsidia autonomous service monitor (ACTIF/EN ATTENTE/EN PAUSE, current task, CPU/RAM/disk, real vs demo separation, contradictions & journal)"},
     {"method": "POST", "path": "/v1/obsidia/v136/service-control", "purpose": "V1.36 governed loopback-only lifecycle control of the derived autonomous service (start/pause/resume/stop/pilot_cycle; zero canonical/KX108 mutation)"},
+    {"method": "GET", "path": "/v1/obsidia/v137/learning/status", "purpose": "V1.37 independent Apprentissage autonome workspace status: live campaign progress, CPU/RAM/disk, real vs demo separation, history & latest final report"},
+    {"method": "GET", "path": "/v1/obsidia/v137/learning/report", "purpose": "V1.37 structured final report of any completed or stopped bounded learning campaign"},
+    {"method": "POST", "path": "/v1/obsidia/v137/learning/campaign", "purpose": "V1.37 founder-governed bounded campaign controller (duration/items stop, pause/resume/stop; derived layer only, FREEZE=HOLD, KX108=UNCHANGED)"},
     {"method": "GET", "path": "/v1/backbone/v117/bilan", "purpose": "V1.17 Anti-Ouroboros before/after Tree34 bilan, LOFO ablation, batch qualification & remaining locks"},
     {"method": "GET", "path": "/v1/backbone/v117/paths", "purpose": "V1.17 concrete replayable inter-tree paths with provenance & epistemic status"},
     {"method": "GET", "path": "/v1/backbone/v117/replay", "purpose": "V1.17 live-replay a qualified inter-tree path against canonical DB and verify its reciprocal"},
@@ -177,6 +180,8 @@ READ_ONLY_GET_PATHS = frozenset({
     "/v1/obsidia/v135/search",
     "/v1/obsidia/v136/progress",
     "/v1/obsidia/v136/live-monitor",
+    "/v1/obsidia/v137/learning/status",
+    "/v1/obsidia/v137/learning/report",
     "/v1/backbone/v117/bilan",
     "/v1/backbone/v117/paths",
     "/v1/backbone/v117/replay",
@@ -201,6 +206,7 @@ READ_ONLY_POST_PATHS = frozenset({
     "/v1/patrimony/query",
     "/v1/frieze/timeline",
     "/v1/obsidia/v136/service-control",
+    "/v1/obsidia/v137/learning/campaign",
 })
 
 FOUNDER_READONLY_CONSUMER_SIGNOFF = {

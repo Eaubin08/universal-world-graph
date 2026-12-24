@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universal World Graph — Knowledge Explorer V1.36</title>
+  <title>Universal World Graph — Knowledge Explorer V1.37</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -14,13 +14,14 @@
       <div class="brand" id="btnHomeBrand" title="Accueil — Constellation &amp; 34 arbres fondateurs">
         <span class="brand-dot"></span>
         <h1>Universal World Graph</h1>
-        <span class="brand-sub">Explorateur Tree34 · V1.36</span>
+        <span class="brand-sub">Explorateur Tree34 · V1.37</span>
       </div>
 
-      <!-- ONLY 2 MAIN SPACES -->
+      <!-- 3 MAIN SPACES (Vision globale, Stack Obsidia, Apprentissage autonome indépendant) -->
       <nav class="space-tabs" role="tablist">
         <button class="space-btn active" id="tabUniverse" data-space="universe" role="tab">Univers de la connaissance</button>
         <button class="space-btn stack-tab" id="tabStack" data-space="stack" role="tab">Stack Obsidia</button>
+        <button class="space-btn" id="tabLearning" data-space="learning" role="tab" style="border-color:rgba(56,189,248,0.65);">⚡ Apprentissage autonome</button>
       </nav>
 
       <div class="top-spacer"></div>
@@ -329,6 +330,84 @@
             </div>
           </div>
         </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACE 3: APPRENTISSAGE AUTONOME (V1.37 Independent Founder Campaign Control, Live Telemetry & Final Reports) -->
+  <section class="space-panel" id="spaceLearning">
+    <div style="height:100%;overflow-y:auto;padding:14px 18px 28px;box-sizing:border-box;">
+      <!-- FOUNDER CAMPAIGN CONTROL HEADER -->
+      <div class="inspector-card" style="border:1px solid rgba(56,189,248,0.65);margin-bottom:14px;">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <h2 style="margin:0;font-size:1.08rem;">⚡ Apprentissage autonome — Pilotage des campagnes Obsidia</h2>
+            <span class="tag t-gap" id="lrnStateBadge">■ CHARGEMENT</span>
+            <span class="meta-pill" id="lrnNetBadge">Réseau externe : 0 appel</span>
+            <span class="meta-pill" id="lrnSyncBadge" style="display:none;background:rgba(52,211,153,0.18);color:#6ee7b7;border:1px solid rgba(52,211,153,0.45);">✓ World Graph actualisé sans redémarrage</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button class="btn-green" id="btnLrnStart">▶ Démarrer la campagne</button>
+            <button class="tool-btn" id="btnLrnPause">❚❚ Pause</button>
+            <button class="tool-btn" id="btnLrnResume">↻ Reprendre</button>
+            <button class="tool-btn" id="btnLrnStop" style="border-color:rgba(248,113,113,0.55);color:#fca5a5;">■ Arrêter</button>
+            <button class="tool-btn" id="btnLrnAutoToggle">⏱ Auto 2s : ON</button>
+          </div>
+        </div>
+
+        <!-- FOUNDER DURATION / ITEM COUNT PARAMETERS -->
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.2);margin-bottom:8px;">
+          <div>
+            <label for="lrnStopMode" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Condition d'arrêt</label>
+            <select id="lrnStopMode" style="padding:6px 9px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);">
+              <option value="MAX_ITEMS" selected>Nombre d'éléments</option>
+              <option value="MAX_DURATION">Durée fixée</option>
+              <option value="ITEMS_AND_DURATION">Double limite (Éléments ou Durée)</option>
+            </select>
+          </div>
+          <div>
+            <label for="lrnMaxItems" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Nombre d'éléments à traiter</label>
+            <input type="number" id="lrnMaxItems" min="5" max="50000" value="60" style="width:110px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+          </div>
+          <div>
+            <label for="lrnMaxDurVal" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Durée maximale</label>
+            <div style="display:flex;gap:4px;">
+              <input type="number" id="lrnMaxDurVal" min="3" max="14400" value="2" style="width:74px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+              <select id="lrnMaxDurUnit" style="padding:6px 7px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);">
+                <option value="60" selected>min</option>
+                <option value="1">sec</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="lrnBatchSize" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Taille de lot</label>
+            <input type="number" id="lrnBatchSize" min="5" max="50" value="20" style="width:72px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+          </div>
+          <div>
+            <label for="lrnMinDisk" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Seuil disque libre (GB)</label>
+            <input type="number" id="lrnMinDisk" min="2" max="100" step="0.5" value="10" style="width:76px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+          </div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
+            <span class="muted" style="font-size:0.72rem;">Préréglages :</span>
+            <button class="starter-chip" data-lrn-preset="items:40">40 élém.</button>
+            <button class="starter-chip" data-lrn-preset="items:150">150 élém.</button>
+            <button class="starter-chip" data-lrn-preset="items:500">500 élém.</button>
+            <button class="starter-chip" data-lrn-preset="dur:60">1 min</button>
+            <button class="starter-chip" data-lrn-preset="dur:300">5 min</button>
+            <button class="starter-chip" data-lrn-preset="dur:900">15 min</button>
+          </div>
+        </div>
+
+        <div class="muted" style="font-size:0.77rem;">
+          <b>Tâche courante :</b> <span id="lrnCurrentTask">Prêt — choisissez une durée ou un nombre d'éléments puis cliquez sur Démarrer.</span> ·
+          <b>Gouvernance :</b> Service local unique · Couche dérivée uniquement · <code>FREEZE=HOLD</code> · <code>WRITE_RELEASE=HOLD</code> · <code>KX108=UNCHANGED</code> · Sans AGY ni IA externe.
+        </div>
+        <div id="lrnFeedback" style="font-size:0.76rem;color:#7dd3fc;margin-top:5px;"></div>
+      </div>
+
+      <!-- LIVE CAMPAIGN & PATRIMONY TELEMETRY + REAL VS DEMO + FINAL REPORT -->
+      <div id="learningLiveRoot">
+        <div class="inspector-card"><p class="muted">Chargement immédiat de l'espace Apprentissage autonome…</p></div>
       </div>
     </div>
   </section>

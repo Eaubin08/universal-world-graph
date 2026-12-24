@@ -20,7 +20,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search", "pilot-cycle", "progress")]
+    [ValidateSet("start", "run", "status", "pause", "resume", "stop", "ingest", "journal", "search", "pilot-cycle", "progress", "campaign", "report")]
     [string]$Action,
 
     [Parameter(Position = 1)]
@@ -31,6 +31,12 @@ param(
     [string]$BudgetConfig = "",
 
     [int]$MaxItems = 0,
+
+    [string]$StopMode = "MAX_ITEMS",
+
+    [int]$MaxDurationSeconds = 0,
+
+    [int]$BatchSize = 20,
 
     [double]$MinFreeDiskGb = 10.0,
 
@@ -61,7 +67,7 @@ $ArgsList = @(
     $Action
 )
 
-if ($Target -and ($Action -eq "ingest" -or $Action -eq "search")) {
+if ($Target -and ($Action -eq "ingest" -or $Action -eq "search" -or $Action -eq "report")) {
     $ArgsList += $Target
 }
 if ($StateDir) {
@@ -83,6 +89,9 @@ if ($Action -eq "journal" -or $Action -eq "search") {
 if ($Action -eq "pilot-cycle") {
     if ($BudgetConfig) { $ArgsList += @("--budget-config", $BudgetConfig) }
     if ($MaxItems -gt 0) { $ArgsList += @("--max-items", "$MaxItems") }
+}
+if ($Action -eq "campaign") {
+    $ArgsList += @("--stop-mode", $StopMode, "--max-items", "$MaxItems", "--max-duration-seconds", "$MaxDurationSeconds", "--batch-size", "$BatchSize", "--min-free-disk-gb", "$MinFreeDiskGb")
 }
 
 Push-Location $RepoRoot

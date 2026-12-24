@@ -275,10 +275,25 @@ def navigate_tree34_v120(
         ]
 
         if not tax_id:
+            # V1.37: Surface live derived autonomous acquisitions summary in Vision globale without restart!
+            auto_live_sum = {}
+            try:
+                from .autonomous_daemon_v135 import get_live_service_monitor_v136
+                lm_v = get_live_service_monitor_v136()
+                auto_live_sum = {
+                    "real_acquisitions_count": (lm_v.get("data_origin_separation") or {}).get("real_acquisitions_count", 0),
+                    "demo_fixtures_count": (lm_v.get("data_origin_separation") or {}).get("demo_fixtures_count", 0),
+                    "backlog_examined": (lm_v.get("patrimony_progress") or {}).get("examined_cumulative", 0),
+                    "derived_branches": (lm_v.get("patrimony_progress") or {}).get("derived_branches", 0),
+                    "display_state_fr": lm_v.get("display_state_fr", "ARRÊTÉ"),
+                }
+            except Exception:
+                pass
             return {
                 "status": "OK",
-                "version": "1.21",
+                "version": "1.37",
                 "read_only": True,
+                "autonomous_learning_live_summary": auto_live_sum,
                 "total_taxonomy_nodes": len(all_nodes),
                 "counts_by_layer": {"V1.18": len(v18_nodes), "V1.19": len(v19_nodes), "V1.20": len(v20_nodes)},
                 "honest_coverage": v18_summary.get("object_classification_summary", {}),
@@ -511,7 +526,50 @@ def inspect_object_v121(
     v119_db_path: str | Path = DEFAULT_V119_DB_PATH,
     max_relations: int = 18,
 ) -> dict[str, Any]:
-    """Full V1.21 object detail grounded in V1.18 + V1.19 + canonical DB (no raw UUID titles, support separated)."""
+    """Full V1.21+V1.37 object detail grounded in V1.18 + V1.19 + canonical DB + stabilized autonomous derived layer."""
+    # V1.37: Allow inspecting newly stabilized autonomous acquisitions (`u135_*`) directly in Vision globale WITHOUT restart!
+    if str(node_id).startswith("u135_"):
+        try:
+            from .autonomous_daemon_v135 import DEFAULT_V135_STATE_DIR
+            db35 = DEFAULT_V135_STATE_DIR / "v135_autonomous_service.sqlite3"
+            if db35.is_file():
+                c35 = sqlite3.connect(f"file:{db35.resolve().as_posix()}?mode=ro", uri=True)
+                try:
+                    urow = c35.execute(
+                        """
+                        SELECT unit_id, title, domain, source_text_verbatim, epistemic_stratum, status,
+                               promotion_gate, conditions_json, hypotheses_json, independent_sources_json,
+                               effective_tree_ids_json, derived_branch_ids_json, created_at
+                        FROM v135_units WHERE unit_id=?
+                        """,
+                        (node_id,),
+                    ).fetchone()
+                    if urow:
+                        trees = json.loads(urow[10] or "[]")
+                        srcs = json.loads(urow[9] or "[]")
+                        conds = json.loads(urow[7] or "[]") + json.loads(urow[8] or "[]")
+                        atts = [{"tax_id": t, "name_fr": f"Arbre {t}", "verification_tier": "CONFIRMED_MULTI_EVIDENCE"} for t in trees]
+                        return {
+                            "status": "OK",
+                            "id": urow[0],
+                            "display_title": urow[1],
+                            "semantic_nature": "PROPOSITION",
+                            "nature_fr": f"Acquisition autonome ({urow[4]})",
+                            "semantic_domain": urow[2],
+                            "title_reconstructed": False,
+                            "definition_or_summary": urow[3],
+                            "conditions": conds + [f"Statut : {urow[5]} ({urow[6]})", "Couche dérivée autonome V1.35–V1.37 (base canonique intacte)"],
+                            "taxonomy_attachments": atts,
+                            "relations": [],
+                            "supporting_layers": {"proofs": [], "memories": [], "technical_traces": []},
+                            "sources": srcs,
+                            "derived_autonomous_layer": True,
+                            "created_at": urow[12],
+                        }
+                finally:
+                    c35.close()
+        except Exception:
+            pass
     crow = canonical_conn.execute("SELECT id, kind, payload, updated_at FROM nodes WHERE id=?", (node_id,)).fetchone()
     if not crow:
         return {"status": "NOT_FOUND", "id": node_id}
@@ -752,7 +810,42 @@ def search_patrimony_paginated_v121(
                     seen.add(nid)
                     cand_ids.append(nid)
 
-        if not cand_ids:
+        # V1.37: Also search stabilized real autonomous derived acquisitions (`v135_units`) so new knowledge appears in World Graph immediately without restart!
+        derived_items: list[dict[str, Any]] = []
+        if page == 1:
+            try:
+                from .autonomous_daemon_v135 import DEFAULT_V135_STATE_DIR
+                from .safe_epistemic_learning_v135 import contextualized_sense_search_v135
+                db35 = DEFAULT_V135_STATE_DIR / "v135_autonomous_service.sqlite3"
+                if db35.is_file():
+                    c35 = sqlite3.connect(f"file:{db35.resolve().as_posix()}?mode=ro", uri=True)
+                    try:
+                        s35 = contextualized_sense_search_v135(q_clean, c35, limit=6)
+                        for h in s35.get("hits") or []:
+                            trees_h = h.get("effective_tree_ids") or []
+                            derived_items.append(
+                                {
+                                    "id": h["unit_id"],
+                                    "title": h["title"],
+                                    "is_title_gap": False,
+                                    "kind": "autonomous_derived_unit",
+                                    "semantic_nature": "PROPOSITION",
+                                    "nature_fr": f"Acquisition autonome ({h.get('epistemic_stratum', 'ASSERTION')})",
+                                    "ui_layer": "KNOWLEDGE",
+                                    "primary_tax_id": trees_h[0] if trees_h else None,
+                                    "verification_tier": "CONFIRMED_MULTI_EVIDENCE" if int(h.get("independent_sources_count") or 1) >= 2 else "CANDIDATE_SINGLE_SIGNAL",
+                                    "formula": "",
+                                    "domain": h.get("domain") or "",
+                                    "excerpt": (h.get("source_text_verbatim") or "")[:160],
+                                    "derived_autonomous_layer": True,
+                                }
+                            )
+                    finally:
+                        c35.close()
+            except Exception:
+                pass
+
+        if not cand_ids and not derived_items:
             return {"status": "NO_RESULTS", "query": q_clean, "items": [], "pagination": {"page": 1, "page_size": page_size, "total_matching": 0, "total_pages": 0}}
 
         allowed: set[str] | None = None
@@ -780,15 +873,16 @@ def search_patrimony_paginated_v121(
                     disp, is_gap = _safe_display_title(rtitle, otitle, kind, nat)
                     matched.append((row, disp, is_gap))
 
-        if not matched:
+        if not matched and not derived_items:
             return {"status": "NO_RESULTS", "query": q_clean, "items": [], "pagination": {"page": 1, "page_size": page_size, "total_matching": 0, "total_pages": 0}}
 
         layer_order = {"KNOWLEDGE": 0, "PROOF": 1, "MEMORY_SOURCE": 2, "FRAGMENT": 3, "TRACE": 4}
         matched.sort(key=lambda x: (0 if x[0][9] else 1, layer_order.get(_NATURE_TO_UI_LAYER.get(x[0][2], "TRACE"), 9), 0 if not x[2] else 1, x[1].lower()))
-        total = len(matched)
+        total = len(matched) + len(derived_items)
         total_pages = max(1, (total + page_size - 1) // page_size)
-        items = []
-        for row, disp, is_gap in matched[offset : offset + page_size]:
+        items = list(derived_items)
+        rem_slots = max(0, page_size - len(items))
+        for row, disp, is_gap in matched[offset : offset + rem_slots]:
             nid, kind, nat, otitle, rtitle, tstat, formula, dom, scont, _ = row
             t_info = c18.execute(
                 "SELECT tax_id, verification_tier FROM object_taxonomy_attachments WHERE node_id=? ORDER BY CASE verification_tier WHEN 'ESTABLISHED_CANONICAL' THEN 0 WHEN 'CONFIRMED_MULTI_EVIDENCE' THEN 1 ELSE 2 END LIMIT 1",
@@ -1979,7 +2073,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.36",
+        "version": "1.37",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {

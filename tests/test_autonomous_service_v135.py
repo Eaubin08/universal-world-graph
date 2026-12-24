@@ -273,7 +273,7 @@ def test_v135_proof_artifact_and_readonly_http_endpoints():
         cc = sqlite3.connect(f"file:{CANONICAL_DB_PATH.resolve().as_posix()}?mode=ro", uri=True)
         try:
             scope = build_obsidia_stack_scope_v122_2(cc)
-            assert scope["version"] in ("1.35", "1.36")
+            assert scope["version"] in ("1.35", "1.36", "1.37")
             assert scope["autonomous_service_v135"]["version"] == "1.35"
         finally:
             cc.close()
