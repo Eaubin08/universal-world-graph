@@ -442,6 +442,46 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         finally:
                             _db.close()
                     result={"status":"OK","version":"1.33","read_only":True,"count":len(ch_out),"chains":ch_out}
+                elif parsed.path=="/v1/obsidia/v134/status":
+                    from .massive_autonomous_crawler_v134 import get_v134_autonomous_growth_summary
+                    result=get_v134_autonomous_growth_summary()
+                elif parsed.path=="/v1/obsidia/v134/autonomous-search":
+                    from .autonomous_sense_graph_v134 import autonomous_sense_search_v134
+                    q_txt=query.get("q",[""])[0]
+                    lim=max(1,min(int(query.get("limit",["8"])[0]),30))
+                    result=autonomous_sense_search_v134(q_txt,limit=lim) if q_txt.strip() else {"status":"ABSTAIN_EMPTY_QUERY","version":"1.34","hits":[]}
+                elif parsed.path=="/v1/obsidia/v134/taxonomy-evolution":
+                    import sqlite3 as _sq
+                    from .autonomous_sense_graph_v134 import DEFAULT_V134_DB_PATH
+                    btype_f=query.get("type",[""])[0].strip()
+                    lim=max(1,min(int(query.get("limit",["50"])[0]),200))
+                    br_out=[]
+                    if DEFAULT_V134_DB_PATH.is_file():
+                        _db=_sq.connect(f"file:{DEFAULT_V134_DB_PATH.resolve().as_posix()}?mode=ro",uri=True)
+                        try:
+                            if btype_f:
+                                cur=_db.execute("SELECT branch_id,branch_type,topic_key,parent_trees_json,units_count,distinct_sources_count,sample_titles_json,justification_fr,status FROM v134_discovered_branches WHERE branch_type=? ORDER BY units_count DESC LIMIT ?",(btype_f,lim))
+                            else:
+                                cur=_db.execute("SELECT branch_id,branch_type,topic_key,parent_trees_json,units_count,distinct_sources_count,sample_titles_json,justification_fr,status FROM v134_discovered_branches ORDER BY units_count DESC LIMIT ?",(lim,))
+                            for r in cur.fetchall():
+                                br_out.append({"branch_id":r[0],"branch_type":r[1],"topic_key":r[2],"parent_trees":json.loads(r[3]),"units_count":r[4],"distinct_sources_count":r[5],"sample_titles":json.loads(r[6]),"justification_fr":r[7],"status":r[8]})
+                        finally:
+                            _db.close()
+                    result={"status":"OK","version":"1.34","read_only":True,"canonical_trees_mutated":False,"count":len(br_out),"branches":br_out}
+                elif parsed.path=="/v1/obsidia/v134/fractal-corridors":
+                    import sqlite3 as _sq
+                    from .autonomous_sense_graph_v134 import DEFAULT_V134_DB_PATH
+                    lim=max(1,min(int(query.get("limit",["40"])[0]),200))
+                    fc_out=[]
+                    if DEFAULT_V134_DB_PATH.is_file():
+                        _db=_sq.connect(f"file:{DEFAULT_V134_DB_PATH.resolve().as_posix()}?mode=ro",uri=True)
+                        try:
+                            cur=_db.execute("SELECT corridor_id,source_tree,target_tree,predicate,directionality,derived_branches_json,obsidia_organs_json,supporting_units_count,independent_sources_count,limits_and_asymmetries_json,anti_ouroboros_status FROM v134_fractal_corridors ORDER BY independent_sources_count DESC LIMIT ?",(lim,))
+                            for r in cur.fetchall():
+                                fc_out.append({"corridor_id":r[0],"source_tree":r[1],"target_tree":r[2],"predicate":r[3],"directionality":r[4],"derived_branches":json.loads(r[5]),"obsidia_organs":json.loads(r[6]),"supporting_units_count":r[7],"independent_sources_count":r[8],"limits_and_asymmetries":json.loads(r[9]),"anti_ouroboros_status":r[10]})
+                        finally:
+                            _db.close()
+                    result={"status":"OK","version":"1.34","read_only":True,"count":len(fc_out),"corridors":fc_out}
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

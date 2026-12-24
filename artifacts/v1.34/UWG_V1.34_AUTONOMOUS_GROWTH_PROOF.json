@@ -1,0 +1,2543 @@
+{
+  "status": "OK",
+  "version": "1.34",
+  "timestamp": "2026-12-24T02:08:36.700130+00:00",
+  "elapsed_seconds": 191.72,
+  "canonical_db_bytes_unchanged": 3494367232,
+  "atomic_resume_proof": {
+    "phase1_status": "PAUSED_AT_CHECKPOINT",
+    "phase1_last_rowid": 75000,
+    "phase1_checkpoints": 3,
+    "phase2_status": "FULL_EXPLOITABLE_PERIMETER_TRAVERSED",
+    "phase2_examined_nodes": 208346,
+    "phase2_examined_edges": 434209,
+    "phase2_checkpoints": 11,
+    "resume_without_data_loss_verified": true
+  },
+  "structural_learning_proof": {
+    "pre_learning_hits_count": 0,
+    "pre_learning_unknown_terms": [
+      "effet",
+      "seebeck",
+      "jonction",
+      "bismuth",
+      "telluride",
+      "soumise",
+      "thermique"
+    ],
+    "learned_event": {
+      "status": "STRUCTURALLY_LEARNED_AND_MOBILIZABLE",
+      "event_id": "sl134_0a8b97b8856165",
+      "new_unit_id": "u134_learn_a8d4b69c7a420c",
+      "source_id": "uwg:v134:live_enrichment:seebeck_2026",
+      "quote_sha256": "a8d4b69c7a420c06552a0058d220ac2922419640173c95f1babafa22ec069ebe",
+      "already_known_count": 5,
+      "already_known_sample": [
+        {
+          "unit_id": "u134_learn_50e3f3f9d17c24",
+          "title": "Invalid thermoelectric Seebeck claim (to be corrected)",
+          "epistemic_relation": "SENSE_IDENTITY"
+        },
+        {
+          "unit_id": "u134_524e4feb64bc9a4e",
+          "title": "thermoelectric power - plant cooling",
+          "epistemic_relation": "LEXICAL_PROXIMITY"
+        },
+        {
+          "unit_id": "u134_b8333159127c7a8e",
+          "title": "a thermodynamically consistent model calibration TCMC method that can be effecti",
+          "epistemic_relation": "MORPHOLOGICAL_COGNATE"
+        }
+      ],
+      "unknown_terms_discovered": [
+        "electromotive",
+        "requiring",
+        "two",
+        "dissimilar",
+        "doped"
+      ],
+      "proposed_links": [
+        {
+          "source_unit_id": "u134_learn_a8d4b69c7a420c",
+          "target_unit_id": "u134_learn_50e3f3f9d17c24",
+          "target_title": "Invalid thermoelectric Seebeck claim (to be corrected)",
+          "epistemic_relation": "SENSE_IDENTITY",
+          "shared_terms": [
+            "thermoelectric",
+            "seebeck",
+            "bismuth",
+            "telluride",
+            "junctions"
+          ],
+          "evidence_basis": "Structural enrichment overlap with uwg:v134:unverified_draft_0"
+        },
+        {
+          "source_unit_id": "u134_learn_a8d4b69c7a420c",
+          "target_unit_id": "u134_524e4feb64bc9a4e",
+          "target_title": "thermoelectric power - plant cooling",
+          "epistemic_relation": "LEXICAL_PROXIMITY",
+          "shared_terms": [
+            "thermoelectric"
+          ],
+          "evidence_basis": "Structural enrichment overlap with uwg:canonical:d11171c9-7b46-51f1-9796-89cc49a7854c"
+        },
+        {
+          "source_unit_id": "u134_learn_a8d4b69c7a420c",
+          "target_unit_id": "u134_b8333159127c7a8e",
+          "target_title": "a thermodynamically consistent model calibration TCMC method that can be effecti",
+          "epistemic_relation": "MORPHOLOGICAL_COGNATE",
+          "shared_terms": [
+            "effecti"
+          ],
+          "evidence_basis": "Structural enrichment overlap with uwg:canonical:df864d78-5572-5333-a330-c3962b0845ef"
+        },
+        {
+          "source_unit_id": "u134_learn_a8d4b69c7a420c",
+          "target_unit_id": "u134_0445a88416ef20f9",
+          "target_title": "1983 reef - building genera",
+          "epistemic_relation": "MORPHOLOGICAL_COGNATE",
+          "shared_terms": [
+            "genera"
+          ],
+          "evidence_basis": "Structural enrichment overlap with uwg:canonical:20a4a267-036c-5741-8579-c8183413c0f8"
+        }
+      ],
+      "proposed_branch_id": "T04.D134_LEARNED_THERMOELECTRIC_MATER",
+      "proposed_branch_type": "DERIVED_SUBTREE_V134",
+      "proposed_branch_status": "DERIVED_ACTIVE_REVERSIBLE",
+      "effective_trees_attached": [
+        "T04",
+        "T10",
+        "T11"
+      ],
+      "corrected_invalid_links": [
+        {
+          "invalidated_unit_id": "u134_learn_50e3f3f9d17c24",
+          "reason": "Superseded/contradicted by structurally learned unit u134_learn_a8d4b69c7a420c (uwg:v134:live_enrichment:seebeck_2026)"
+        }
+      ],
+      "canonical_db_mutated": false
+    },
+    "invalid_link_corrected": true,
+    "new_branch_proposed": "T04.D134_LEARNED_THERMOELECTRIC_MATER",
+    "canonical_db_mutated": false
+  },
+  "crawl_summary": {
+    "status": "OK",
+    "version": "1.34",
+    "timestamp": "2026-12-24T02:06:20.433827+00:00",
+    "elapsed_seconds": 26.46,
+    "crawl_status": "FULL_EXPLOITABLE_PERIMETER_TRAVERSED",
+    "derived_db_path": "data/derived/v134_autonomous_knowledge_graph.sqlite3",
+    "hardcoded_word_clusters_removed": true,
+    "artificial_per_tree_caps_removed": true,
+    "five_stage_funnel": {
+      "1_examined_canonical_nodes": 208346,
+      "1b_examined_total_edges_canonical_plus_derived": 434209,
+      "2_extracted_substantive_units": 4583,
+      "3_corroborated_units": 4458,
+      "4_integrated_units_tree34_or_derived_branch": 4573,
+      "4b_unattached_preserved_never_discarded": 18,
+      "5_used_in_reasoning_attested_note": "Populated strictly from live Brody MEGA11 proof turns.",
+      "5_used_in_reasoning_attested_v134_turns": 7
+    },
+    "epistemic_strata_5way": {
+      "ASSERTION": 4515,
+      "OPERATIONAL_LAW": 53,
+      "CORROBORATED_CAUSALITY": 15,
+      "DOCUMENTARY_DATA": 202341
+    },
+    "units_by_cognitive_kind": {
+      "PROPERTY": 2707,
+      "CONCEPT": 1458,
+      "DEFINITION": 262,
+      "EXAMPLE": 86,
+      "CONSTRAINT": 32,
+      "ATTESTED_CAUSALITY": 20,
+      "PRECONDITION": 15,
+      "CORRESPONDENCE": 2,
+      "OPPOSITION": 1
+    },
+    "top_25_domains_non_physics_included": {
+      "earth_sciences": 414,
+      "physics": 389,
+      "biodiversity and palaeontology": 354,
+      "biology": 295,
+      "chemical kinetics and mathematical modelling": 274,
+      "hydrology": 248,
+      "mathematics": 243,
+      "world_history": 230,
+      "climate science": 219,
+      "biology_and_chemistry": 203,
+      "paleontology_and_evolution": 180,
+      "metrology": 144,
+      "earth_science": 142,
+      "mathematics_computing": 104,
+      "geography": 93,
+      "astronomy": 90,
+      "computer_science": 89,
+      "chemistry_and_thermochemistry": 83,
+      "ecology": 81,
+      "chemistry": 70,
+      "biology_and_earth_sciences": 68,
+      "evolutionary biology": 64,
+      "ecology_and_ocean_chemistry": 64,
+      "physics_and_metrology": 45,
+      "linguistics": 43
+    },
+    "trees_covered_count": 34,
+    "ventilated_by_effective_tree34": {
+      "T01": 41,
+      "T02": 2,
+      "T03": 199,
+      "T04": 2778,
+      "T05": 2,
+      "T06": 4,
+      "T07": 537,
+      "T08": 4,
+      "T09": 12,
+      "T10": 3003,
+      "T11": 3896,
+      "T12": 190,
+      "T13": 643,
+      "T14": 21,
+      "T15": 2,
+      "T16": 1,
+      "T17": 35,
+      "T18": 40,
+      "T19": 28,
+      "T20": 4,
+      "T21": 12,
+      "T22": 2,
+      "T23": 32,
+      "T24": 3,
+      "T25": 441,
+      "T26": 53,
+      "T27": 2,
+      "T28": 1,
+      "T29": 5,
+      "T30": 3,
+      "T31": 3,
+      "T32": 7,
+      "T33": 5,
+      "T34": 11
+    },
+    "multi_tree_attached_units": 3848,
+    "corpus_owned_lexicon_terms_count": 7099,
+    "edge_audit": {
+      "canonical_edges_examined": 208797,
+      "derived_v125_v126_edges_examined": 225412,
+      "total_edges_examined": 434209,
+      "units_with_edge_support": 4550,
+      "causal_corroborated_upgraded": 1,
+      "operational_laws_integrated": 53,
+      "derived_relation_types_total": {
+        "DEPENDENCY": 75371,
+        "PROOF": 75124,
+        "TRANSFORMATION": 37498,
+        "SEMANTIC_PROXIMITY": 13073,
+        "RECIPROCITY": 11951,
+        "IMPLICATION": 6435,
+        "APPLICATION_CONDITION": 3790,
+        "ISOMORPHISM": 1245,
+        "ATTESTED_CAUSALITY": 372,
+        "ANALOGY": 352,
+        "OPPOSITION": 187,
+        "CONTRADICTION": 14
+      }
+    },
+    "evolutive_taxonomy": {
+      "discovered_branches_total": 37,
+      "by_branch_type": {
+        "TRANSVERSAL_STRUCTURE_V134": 32,
+        "DERIVED_SUBTREE_V134": 4,
+        "NEW_TREE_CANDIDATE_FOUNDER_REVIEW": 1
+      },
+      "units_attached_to_derived_branches": 4428,
+      "multi_derived_branch_units": 0,
+      "founder_review_proposals_count": 1,
+      "canonical_trees_mutated": false
+    },
+    "fractal_corridors": {
+      "corridors_corroborated_total": 68,
+      "symmetric_reciprocal_corridors": 15,
+      "asymmetric_directed_corridors": 53,
+      "tree_pairs_with_multiple_simultaneous_paths": 13,
+      "anti_ouroboros_single_source_or_self_rejected": 71,
+      "independent_evidence_gate_enforced": true
+    },
+    "gpu_v123_benchmark": {
+      "status": "BENCHMARKED",
+      "branches_vectorized": 37,
+      "auto_backend": "NUMPY_CPU",
+      "auto_device": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+      "decision_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=454656<60000000)",
+      "auto_ms": 3.881,
+      "cpu_ms": 0.185
+    },
+    "checkpoints_persisted_count": 11,
+    "checkpoints_history": [
+      {
+        "seq": 45,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 25000,
+        "examined": 25000,
+        "extracted": 392,
+        "sha256": "039480ce2145ce21"
+      },
+      {
+        "seq": 46,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 50000,
+        "examined": 25000,
+        "extracted": 544,
+        "sha256": "9f30340312b0bddf"
+      },
+      {
+        "seq": 47,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 75000,
+        "examined": 25000,
+        "extracted": 0,
+        "sha256": "e93b3311d758efe7"
+      },
+      {
+        "seq": 48,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 100000,
+        "examined": 25000,
+        "extracted": 666,
+        "sha256": "151838df163a1c6e"
+      },
+      {
+        "seq": 49,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 125000,
+        "examined": 25000,
+        "extracted": 966,
+        "sha256": "7cb726092f2a41f1"
+      },
+      {
+        "seq": 50,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 150000,
+        "examined": 25000,
+        "extracted": 759,
+        "sha256": "9fc6bebb57e86219"
+      },
+      {
+        "seq": 51,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 175000,
+        "examined": 25000,
+        "extracted": 999,
+        "sha256": "68de29d21de40521"
+      },
+      {
+        "seq": 52,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 200000,
+        "examined": 25000,
+        "extracted": 111,
+        "sha256": "1203213c8ffac94d"
+      },
+      {
+        "seq": 53,
+        "phase": "CANONICAL_NODES_BATCH",
+        "last_rowid": 208346,
+        "examined": 8346,
+        "extracted": 93,
+        "sha256": "325ff56adb265b7d"
+      },
+      {
+        "seq": 54,
+        "phase": "EDGES_AND_OPERATIONAL_SYNC",
+        "last_rowid": 208346,
+        "examined": 434209,
+        "extracted": 53,
+        "sha256": "ba64de7273af15c1"
+      },
+      {
+        "seq": 55,
+        "phase": "LEXICON_TAXONOMY_AND_FRACTAL",
+        "last_rowid": 208346,
+        "examined": 7099,
+        "extracted": 37,
+        "sha256": "94852f6af42a343a"
+      }
+    ],
+    "structural_learning_events_count": 0,
+    "governance": {
+      "canonical_db_mutated": false,
+      "canonical_trees_mutated": false,
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "kx108_authority": "UNCHANGED"
+    }
+  },
+  "summary": {
+    "blind_cases_total": 7,
+    "blind_cases_passed": 7,
+    "zero_hardcoded_clusters_all_cases": true,
+    "used_in_reasoning_attested_count": 7,
+    "resume_without_data_loss_verified": true,
+    "live_structural_learning_verified": true
+  },
+  "cases": [
+    {
+      "case_id": "G1_NOVEL_FR_BIOLOGY_PHOTOSYNTHESIS_COGNATE",
+      "domain_label": "FR Biologie / Photosynthèse & Biodiversité (absent des clusters V1.33 — découverte morphologique autonome)",
+      "question": "Explique le mécanisme de la photosynthèse et son rôle biologique dans la biodiversité.",
+      "blind_output_sha256": "25fda0fbe2fe7447055e12fe045a6fb41d57382c6d95c0b0256a9b8fb6d9f0d7",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [
+          "son"
+        ],
+        "trees_mobilized": [
+          "T04",
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "derived_branches_mobilized": [
+          "XT134_T04_T07_T10_BIODIVERSITY_AND_P"
+        ],
+        "polysemy_detected": false,
+        "polysemy_interpretations_count": 1,
+        "top_hits": [
+          {
+            "unit_id": "u134_35899e6f43f1673f",
+            "title": "similar ecosystem engineering roles",
+            "domain": "biodiversity and palaeontology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T07",
+              "T10",
+              "T11"
+            ]
+          },
+          {
+            "unit_id": "u134_3bfeccf70ed114d9",
+            "title": "critical ecological roles",
+            "domain": "biodiversity and palaeontology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T07",
+              "T10",
+              "T11"
+            ]
+          },
+          {
+            "unit_id": "u134_781355fedea590ae",
+            "title": "the same ecosystem engineering roles",
+            "domain": "biodiversity and palaeontology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T07",
+              "T10",
+              "T11"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "morphological_cognate_discovered": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5697.89,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4920.48,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 PROPERTY] similar ecosystem engineering roles » — similar ecosystem engineering roles | Source: uwg:canonical:c0ea5b49-b823-5516-ae73-54c3cd6b0af7 | Arbres: T04,T07,T10,T11 | Termes: explique mecanisme photosynthese son role biologique dans biodiversite [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T07, T10, T11] (source : uwg:canonical:c0ea5b49-b823-5516-ae73-54c3cd6b0af7)\n- « [V1.34 PROPERTY] critical ecological roles » — critical ecological roles | Source: uwg:canonical:8195818c-8752-534b-8ef3-1542e702472b | Arbres: T04,T07,T10,T11 | Termes: explique mecanisme photosynthese son role biologique dans biodiversite [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T07, T10, T11] (source : uwg:canonical:8195818c-8752-534b-8ef3-1542e702472b)\n- « [V1.34 PROPERTY] the same ecosystem engineering",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 5,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_35899e6f43f1673f",
+            "uwg:v134:u134_3bfeccf70ed114d9",
+            "uwg:v134:u134_781355fedea590ae"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T04",
+            "T07",
+            "T10",
+            "T11"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T07",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_35899e6f43f1673f",
+          "u134_3bfeccf70ed114d9",
+          "u134_781355fedea590ae"
+        ],
+        "uwg_candidates_count": 5,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 5,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "A53428428F96_v4_by_role.json",
+              "score": 280
+            },
+            {
+              "title": "FFA7357BA992_agents_roles_index.json",
+              "score": 280
+            },
+            {
+              "title": "09B9BB057365_v4_by_folder.json",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 5,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 5 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 1,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G2_NOVEL_EN_HYDROLOGY_CLIMATE_WATER_CYCLE",
+      "domain_label": "EN Hydrologie & Sciences du climat (domaine hors physique — structure transversale découverte)",
+      "question": "How do hydrology and climate science describe water cycle dynamics and river precipitation?",
+      "blind_output_sha256": "ae018344d4e963e590b6f31584202e14bce9844403d4d3429549f4dfe0cef05c",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [],
+        "trees_mobilized": [
+          "T04",
+          "T10",
+          "T11"
+        ],
+        "derived_branches_mobilized": [
+          "XT134_T04_T10_T11_CLIMATE_SCIENCE",
+          "XT134_T04_T10_T11_HYDROLOGY"
+        ],
+        "polysemy_detected": true,
+        "polysemy_interpretations_count": 3,
+        "top_hits": [
+          {
+            "unit_id": "u134_f133364dfa5df700",
+            "title": "Organized scientific synthesis: Description of Hydrologic Cycle",
+            "domain": "hydrology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T11"
+            ]
+          },
+          {
+            "unit_id": "u134_8d7771bc131129e1",
+            "title": "broad science that utilizes information from a wide range of other sciences and",
+            "domain": "hydrology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "SENSE_IDENTITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11"
+            ]
+          },
+          {
+            "unit_id": "u134_9dd27bffee270b4a",
+            "title": "a broad science that utilizes information from a wide range of other sciences an",
+            "domain": "hydrology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "SENSE_IDENTITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3614.16,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_11__Arbre_de_la_Science"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4279.11,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 DEFINITION] Organized scientific synthesis: Description of Hydrologic Cycle » — Definitions and identities\nHydrology, therefore is a broad science that utilizes information from a wide range of other sciences and integrates them to quantify the movement of water. The information presented below is a greatly simplified  [nature : CONCEPT_OR_DEFINITION ; Tree34 : T11 (aligné sur l’arbre dominant)] (source : uwg:canonical:f6b8c297-024d-5198-9da7-63f0f6244c42)\n- « [V1.34 PROPERTY] broad science that utilizes information from a wide range of other sciences and » — broad science that utilizes information from a wide range of other sciences and integrates them to quantify the movement of water | Source: uwg:canonical:457f333a-3eeb-5427-8f90-828e4d8ceb82 | Arbres: T04,T10,T11 | Termes: how hydrolo",
+        "dominant_trees": [
+          "ARBRE_11__Arbre_de_la_Science"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_f133364dfa5df700",
+            "uwg:v134:u134_8d7771bc131129e1",
+            "uwg:v134:u134_9dd27bffee270b4a"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [
+            "T11"
+          ],
+          "aligned_items": [
+            "u134_f133364dfa5df700",
+            "u134_8d7771bc131129e1",
+            "u134_9dd27bffee270b4a"
+          ],
+          "knowledge_domain_roots": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T11",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_f133364dfa5df700",
+          "u134_8d7771bc131129e1",
+          "u134_9dd27bffee270b4a"
+        ],
+        "uwg_candidates_count": 12,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 16,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_11__Arbre_de_la_Science"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "9840D1D5ECE8_LES 34 ARBRES _ Architecture et Structure Cognitive Globale.docx",
+              "score": 130
+            },
+            {
+              "title": "2C6000D53716_05_GARDIEN_T02__Gardien_de_fond__Conscience_Distribuee_Validation_reciprocite",
+              "score": 120
+            },
+            {
+              "title": "2C6000D53716_T02__Gardien_de_fond__Conscience_Distribuee_Validation_reciprocite.md",
+              "score": 120
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G3_NOVEL_FR_PALEONTOLOGY_EVOLUTION_ADAPTATION",
+      "domain_label": "FR Paléontologie & Évolution biologique (absent des clusters V1.33 — découverte morphologique autonome)",
+      "question": "Comment la paléontologie et l'évolution biologique documentent-elles l'adaptation des espèces?",
+      "blind_output_sha256": "1a03ce69ff22e5a61869617d8833c432f3479e71de7e526528fab93c91af8a3b",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [
+          "elles",
+          "especes"
+        ],
+        "trees_mobilized": [
+          "T01",
+          "T04",
+          "T10",
+          "T11",
+          "T18"
+        ],
+        "derived_branches_mobilized": [
+          "XT134_T04_T10_T11_EVOLUTIONARY_BIOLO"
+        ],
+        "polysemy_detected": true,
+        "polysemy_interpretations_count": 3,
+        "top_hits": [
+          {
+            "unit_id": "u134_006c4313b7efba2a",
+            "title": "Lexical condensation: 19.1 Population Evolution - Biology 2e | OpenStax",
+            "domain": "evolutionary biology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T01",
+              "T11",
+              "T18"
+            ]
+          },
+          {
+            "unit_id": "u134_03c37f43b2d3c727",
+            "title": "Lexical condensation: 18.1 Understanding Evolution - Biology 2e | OpenStax",
+            "domain": "evolutionary biology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T11",
+              "T18"
+            ]
+          },
+          {
+            "unit_id": "u134_309308367f3527b3",
+            "title": "Evolution of these viruses",
+            "domain": "evolutionary biology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T11"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "morphological_cognate_discovered": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3075.25,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4022.88,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 CONCEPT] Lexical condensation: 19.1 Population Evolution - Biology 2e | OpenStax » — Source lexical themes: population, evolution\nSource lexical themes: population, genetics, define, describe, how, scientists, use, studying, evolution\nSource lexical themes: evolution, flu, vaccines\nSource lexical themes: population, genetic [nature : CONCEPT_OR_DEFINITION ; Tree34 : T01, T11, T18] (source : uwg:canonical:9dd06112-8364-5fd3-b472-1e8e33ed09b7)\n- « [V1.34 CONCEPT] Lexical condensation: 18.1 Understanding Evolution - Biology 2e | OpenStax » — Source lexical themes: understanding, evolution\nSource lexical themes: evolution, natural, selection, describes, mechanism, how, species, change, time\nSource lexical themes: charles, darwin, natural, selection\nSource lexical themes: darwin, [nature : CONC",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_006c4313b7efba2a",
+            "uwg:v134:u134_03c37f43b2d3c727",
+            "uwg:v134:u134_309308367f3527b3"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T01",
+            "T11",
+            "T18"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T01",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T18",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_006c4313b7efba2a",
+          "u134_03c37f43b2d3c727",
+          "u134_309308367f3527b3"
+        ],
+        "uwg_candidates_count": 11,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 16,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "8CC9CE893E22_PRE_FREEZE.md",
+              "score": 130
+            },
+            {
+              "title": "9840D1D5ECE8_LES 34 ARBRES _ Architecture et Structure Cognitive Globale.docx",
+              "score": 130
+            },
+            {
+              "title": "E09FD660DE77_math formlisation memoir eect .docx",
+              "score": 130
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 6,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G4_NOVEL_FR_ASTRONOMY_WORLD_HISTORY",
+      "domain_label": "FR Astronomie & Histoire des sciences (absent des clusters V1.33 — classement IDF autonome)",
+      "question": "Quelles observations fondamentales relient l'astronomie planétaire à l'histoire mondiale?",
+      "blind_output_sha256": "ae8bca4daa4ecd3c44d55d0ae74e747d478c47297ce65e17efcffa7b85e9dd84",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [
+          "relient",
+          "planetaire",
+          "mondiale"
+        ],
+        "trees_mobilized": [
+          "T04",
+          "T10",
+          "T11",
+          "T25"
+        ],
+        "derived_branches_mobilized": [
+          "XT134_T04_T10_T11_ASTRONOMY",
+          "XT134_T04_T10_T11_PHYSICS"
+        ],
+        "polysemy_detected": true,
+        "polysemy_interpretations_count": 3,
+        "top_hits": [
+          {
+            "unit_id": "u134_a6f4428655d218da",
+            "title": "MoM-z14 confirmed as a very early galaxy observation",
+            "domain": "astronomy",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T11",
+              "T25"
+            ]
+          },
+          {
+            "unit_id": "u134_460b232bad1a2f3b",
+            "title": "Arbre de l’Histoire",
+            "domain": "Arbres Temporels & Mémoriels",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "LEXICAL_PROXIMITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T25"
+            ]
+          },
+          {
+            "unit_id": "u134_936536ca02c50a50",
+            "title": "Earliest supernova confirmed by Webb (reported source claim)",
+            "domain": "astronomy",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T11",
+              "T25"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "morphological_cognate_discovered": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 7906.57,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation",
+          "ARBRE_19__Arbre_de_la_Culture",
+          "ARBRE_25__Arbre_de_l_Histoire"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 6686.64,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 CONCEPT] MoM-z14 confirmed as a very early galaxy observation » — NASA's Webb page states that MoM-z14 was confirmed in June 2025 at redshift z=14.44 and existed about 280 million years after the Big Bang. | Source: uwg:canonical:6fc50b04-8411-5b59-b3b4-fea7c6164ce7 | Arbres: T11,T25 | Termes: quelles obs [nature : CONCEPT_OR_DEFINITION ; Tree34 : T11, T25 (aligné sur l’arbre dominant)] (source : uwg:canonical:6fc50b04-8411-5b59-b3b4-fea7c6164ce7)\n- « [V1.34 DEFINITION] Arbre de l’Histoire » — Synthèse narrative et structurelle des événements, permettant de comprendre les trajectoires d'évolution à long terme | Source: uwg:canonical:0049274f-5618-5895-a8e5-124c09802034 | Arbres: T25 | Termes: quelles observations fondamentales re [nature : CONCEPT_OR_DEFINITION ; Tree34 : T25 (aligné sur l",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation",
+          "ARBRE_19__Arbre_de_la_Culture",
+          "ARBRE_25__Arbre_de_l_Histoire"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 2,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_a6f4428655d218da",
+            "uwg:v134:u134_460b232bad1a2f3b",
+            "uwg:v134:u134_936536ca02c50a50"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [
+            "T07",
+            "T19",
+            "T25"
+          ],
+          "aligned_items": [
+            "u134_a6f4428655d218da",
+            "u134_460b232bad1a2f3b",
+            "u134_936536ca02c50a50"
+          ],
+          "knowledge_domain_roots": [
+            "T11",
+            "T25"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T07",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T19",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T25",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_a6f4428655d218da",
+          "u134_460b232bad1a2f3b",
+          "u134_936536ca02c50a50"
+        ],
+        "uwg_candidates_count": 5,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 2,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_07__Arbre_de_l_Organisation",
+            "ARBRE_19__Arbre_de_la_Culture",
+            "ARBRE_25__Arbre_de_l_Histoire"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "A8B628DFBA18_CARTOGRAPHE_34_ARBRES.md",
+              "score": 130
+            },
+            {
+              "title": "activation_rules.md",
+              "score": 35
+            },
+            {
+              "title": "definition.md",
+              "score": 35
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 5,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 5 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 1,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G5_LIVE_STRUCTURAL_LEARNING_SEEBECK_HARVESTING",
+      "domain_label": "Apprentissage par enrichissement structurel en direct (concept inédit appris -> immédiatement mobilisé par Brody)",
+      "question": "Explique l'effet Seebeck thermoélectrique dans une jonction bismuth-telluride soumise à un gradient thermique.",
+      "blind_output_sha256": "cacf18c256df2baad796952b7c146f7a29e834a7f6d16cf784f56b0bd44d1fa9",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [
+          "effet",
+          "jonction",
+          "soumise",
+          "thermique"
+        ],
+        "trees_mobilized": [
+          "T01",
+          "T03",
+          "T04",
+          "T09",
+          "T10",
+          "T11",
+          "T13",
+          "T25",
+          "T33"
+        ],
+        "derived_branches_mobilized": [
+          "T04.D134_LEARNED_THERMOELECTRIC_MATER",
+          "XT134_T03_T11_PHYSICS_AND_METROL",
+          "XT134_T11_T13_EARTH_SCIENCES"
+        ],
+        "polysemy_detected": true,
+        "polysemy_interpretations_count": 4,
+        "top_hits": [
+          {
+            "unit_id": "u134_learn_a8d4b69c7a420c",
+            "title": "Thermoelectric Seebeck effect in bismuth-telluride junctions",
+            "domain": "thermoelectric_materials",
+            "epistemic_stratum": "CORROBORATED_CAUSALITY",
+            "match_epistemic_relation": "SENSE_IDENTITY",
+            "origin_mode": "STRUCTURAL_LEARNING_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11"
+            ]
+          },
+          {
+            "unit_id": "u134_524e4feb64bc9a4e",
+            "title": "thermoelectric power - plant cooling",
+            "domain": "earth_sciences",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "MORPHOLOGICAL_COGNATE",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11",
+              "T13"
+            ]
+          },
+          {
+            "unit_id": "u134_2cf4d1ae6e1e9509",
+            "title": "Statistical Learning, Neural Networks & Backpropagation",
+            "domain": "artificial_intelligence",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "LEXICAL_PROXIMITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T01",
+              "T09",
+              "T13",
+              "T25",
+              "T33"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "structurally_learned_unit_retrieved": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5615.1,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 6149.42,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 DEFINITION] Thermoelectric Seebeck effect in bismuth-telluride junctions » — The thermoelectric Seebeck effect generates an electromotive voltage proportional to a temperature gradient across a bismuth-telluride semiconductor junction (V = S * delta_T), valid below the material decomposition temperature and requirin [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T10, T11] (source : uwg:v134:live_enrichment:seebeck_2026)\n- « [V1.34 PROPERTY] thermoelectric power - plant cooling » — thermoelectric power - plant cooling | Source: uwg:canonical:d11171c9-7b46-51f1-9796-89cc49a7854c | Arbres: T04,T10,T11,T13 | Termes: explique l'effet seebeck thermoelectrique dans une jonction bismuth-telluride soumise gradient thermique [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T10, T11, T13] (source : u",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 4,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_learn_a8d4b69c7a420c",
+            "uwg:v134:u134_524e4feb64bc9a4e",
+            "uwg:v134:u134_2cf4d1ae6e1e9509"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T01",
+            "T04",
+            "T09",
+            "T10",
+            "T11",
+            "T13",
+            "T25",
+            "T33"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T01",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T09",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T13",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T25",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T33",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_learn_a8d4b69c7a420c",
+          "u134_524e4feb64bc9a4e",
+          "u134_2cf4d1ae6e1e9509"
+        ],
+        "uwg_candidates_count": 6,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 4,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "9132B27F2222_src_branche149.txt",
+              "score": 130
+            },
+            {
+              "title": "1E1C60E219B4_05_GARDIEN_T07__Gardien_de_fond__Resilience_Test_memoire_fractale.md",
+              "score": 30
+            },
+            {
+              "title": "1E1C60E219B4_T07__Gardien_de_fond__Resilience_Test_memoire_fractale.md",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 2,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G6_POLYSEMY_PRESERVATION_MULTI_DOMAIN",
+      "domain_label": "Préservation de la polysémie inter-domaines (cycle & équilibre sans effondrement sémantique)",
+      "question": "What are the distinct meanings of cycle and equilibrium across ecology, chemistry, and earth sciences?",
+      "blind_output_sha256": "702ff6572dbd26b11d824d5f0f0399fadc3e058c471a7f7f0095f813ecef39d6",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 4,
+        "unknown_tokens": [],
+        "trees_mobilized": [
+          "T04",
+          "T10",
+          "T11",
+          "T13",
+          "T25"
+        ],
+        "derived_branches_mobilized": [
+          "XT134_T04_T10_T11_CHEMICAL_KINETICS_",
+          "XT134_T04_T10_T11_HYDROLOGY",
+          "XT134_T04_T10_T25_WORLD_HISTORY",
+          "XT134_T11_T13_EARTH_SCIENCES"
+        ],
+        "polysemy_detected": true,
+        "polysemy_interpretations_count": 4,
+        "top_hits": [
+          {
+            "unit_id": "u134_f71dd27c093493cd",
+            "title": "slightly different meanings",
+            "domain": "earth_sciences",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "LEXICAL_PROXIMITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11",
+              "T13"
+            ]
+          },
+          {
+            "unit_id": "u134_1788c133f0511e48",
+            "title": "their own distinct deities such as Insushinak the Lord of the Dead",
+            "domain": "world_history",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "LEXICAL_PROXIMITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T25"
+            ]
+          },
+          {
+            "unit_id": "u134_60d3f078fe05feaf",
+            "title": "two distinct rainfall zones by the Cascade Range",
+            "domain": "hydrology",
+            "epistemic_stratum": "ASSERTION",
+            "match_epistemic_relation": "LEXICAL_PROXIMITY",
+            "origin_mode": "MASSIVE_CRAWL_V134",
+            "effective_tree_ids": [
+              "T04",
+              "T10",
+              "T11"
+            ]
+          }
+        ]
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "polysemy_preserved": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3905.1,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_04__Arbre_du_Sens",
+          "ARBRE_11__Arbre_de_la_Science"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5332.68,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.34 PROPERTY] slightly different meanings » — slightly different meanings | Source: uwg:canonical:8db68efd-0601-5e96-9b2e-5a6eade09c89 | Arbres: T04,T10,T11,T13 | Termes: what are the distinct meanings cycle and equilibrium across ecology chemistry earth sciences [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T10, T11, T13 (aligné sur l’arbre dominant)] (source : uwg:canonical:8db68efd-0601-5e96-9b2e-5a6eade09c89)\n- « [V1.34 EXAMPLE] their own distinct deities such as Insushinak the Lord of the Dead » — their own distinct deities such as Insushinak the Lord of the Dead | Source: uwg:canonical:078aef70-ee5c-5939-b4bf-f9094b81a03f | Arbres: T04,T10,T25 | Termes: what are the distinct meanings cycle and equilibrium across ecology chemistry ea [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T10, ",
+        "dominant_trees": [
+          "ARBRE_04__Arbre_du_Sens",
+          "ARBRE_11__Arbre_de_la_Science"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v134:u134_f71dd27c093493cd",
+            "uwg:v134:u134_1788c133f0511e48",
+            "uwg:v134:u134_60d3f078fe05feaf"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [
+            "T04",
+            "T11"
+          ],
+          "aligned_items": [
+            "u134_f71dd27c093493cd",
+            "u134_1788c133f0511e48",
+            "u134_60d3f078fe05feaf"
+          ],
+          "knowledge_domain_roots": [
+            "T04",
+            "T10",
+            "T11",
+            "T13",
+            "T25"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T04",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "BRODY_READING_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T13",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T25",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "u134_f71dd27c093493cd",
+          "u134_1788c133f0511e48",
+          "u134_60d3f078fe05feaf"
+        ],
+        "uwg_candidates_count": 12,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 16,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_04__Arbre_du_Sens",
+            "ARBRE_11__Arbre_de_la_Science"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "2DD155A0127A_OBSIDIA_REVERSE_OS_TO_KX108_READONLY_SIGNAL_CONTRACT_OBLIGATIONS_V1.md",
+              "score": 130
+            },
+            {
+              "title": "58CDBA359EDA_AI_TERMINAL_FIRST_COLLAB_PROTOCOL.md",
+              "score": 130
+            },
+            {
+              "title": "0278B5554B6B_tlc_v3_14_DistributedX108_MC.txt",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 10,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "G7_HONEST_ABSTENTION_GENUINELY_ABSENT",
+      "domain_label": "Abstention honnête FR sur concept absent (>65 % de termes inconnus -> 0 hit, INSUFFICIENT_EVIDENCE)",
+      "question": "Quel est l'indice chronodynamique des tachyons hyperboliques dans un réseau d'axions sombres?",
+      "blind_output_sha256": "7d7d68c292bba574d013b5e7842f7289637c402225921542998e798dcd861cbd",
+      "autonomous_search_summary": {
+        "hardcoded_clusters_used": false,
+        "hits_count": 0,
+        "unknown_tokens": [
+          "chronodynamique",
+          "tachyons",
+          "hyperboliques",
+          "axions",
+          "sombres"
+        ],
+        "trees_mobilized": [],
+        "derived_branches_mobilized": [],
+        "polysemy_detected": false,
+        "polysemy_interpretations_count": 0,
+        "top_hits": []
+      },
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "zero_hardcoded_clusters": true,
+          "hits_match": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5447.72,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 8910.94,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulted (read-only): no attested knowledge covers l'indice, chronodynamique, tachyon, hyperbolique, reseau, d'axion, sombre; no explanation is invented.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": []
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_ABSTENTION_AFTER_UWG_CONSULT",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": false,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": false,
+          "reciprocal_candidate_count": 0,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "HONEST_ABSTENTION_PRESERVED_AFTER_UWG_CONSULTATION"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "33E955F71FFE_AGENTS_ET_ROLES_DETECTES.md",
+              "score": 30
+            },
+            {
+              "title": "4311C2EA2A26_CI_POLICY.md",
+              "score": 30
+            },
+            {
+              "title": "6CB901D5F755_03_SPEC_07__Replay_Pack_Format_bundle_standard_P64_P70_valider_V4.md",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 0,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": false,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_NO_INPUT",
+          "detail_fr": "B7 réel exécuté : 0 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 0,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": false,
+          "qualification_lines_changed": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSULTED_NO_DELTA"
+        }
+      }
+    }
+  ],
+  "governance": {
+    "canonical_db_mutated": false,
+    "canonical_trees_mutated": false,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED"
+  }
+}

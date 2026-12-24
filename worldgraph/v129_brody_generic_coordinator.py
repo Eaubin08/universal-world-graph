@@ -466,20 +466,28 @@ def enrich_obsidia_contracts_with_v129_generic(
     if v129_res is None:
         # V1.32 Non-Numeric Semantic Knowledge Mobilization:
         # Even when a question has NO numeric parameters, retrieve preserved definitions, constants,
-        # regime inequalities & qualitative theorems via V1.33 meaning-level retrieval (FR/EN paraphrases, Tree34, negation)!
+        # V1.34 Autonomous Data-Driven Sense Search (ZERO hardcoded word clusters!) + V1.33 fallback for negation/continuity!
         try:
+            from .autonomous_sense_graph_v134 import autonomous_sense_search_v134
             from .cognitive_meaning_retrieval_v133 import query_cognitive_meaning_v133
 
+            ares = autonomous_sense_search_v134(question, limit=4)
             mres = query_cognitive_meaning_v133(question, limit=4)
-            sem_hits = mres.get("hits") or []
+            # Prefer V1.34 zero-hardcoding autonomous hits whenever found; merge with V1.33 negation/paraphrase if needed
+            sem_hits = list(ares.get("hits") or [])
+            if not sem_hits:
+                sem_hits = list(mres.get("hits") or [])
+            elif ares.get("status") == "OK":
+                # Keep V1.34 hits first, preserving exact V1.34 epistemic relation & derived branches!
+                pass
             if sem_hits:
                 now = utc_now()
                 ctx_states = list(projected.get("cap_ctx_01_states") or [])
                 comp_items = list(projected.get("cap_comp_01_items") or [])
-                q_words = [w.lower() for w in re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]{3,}", _fold(question))]
-                q_terms = " ".join(dict.fromkeys(q_words[:20]))
+                q_words = [w.lower() for w in re.findall(r"[a-z0-9'-]{3,}", _fold(question))]
+                q_terms = " ".join(dict.fromkeys(q_words[:28]))
                 ana = mres.get("analysis") or {}
-                neg_det = bool(ana.get("negation_detected"))
+                neg_det = bool(ares.get("negation_detected") or ana.get("negation_detected"))
                 q_low_c = _fold(question)
                 has_claim_contra = neg_det and (
                     any(h.get("knowledge_kind") == "OPPOSITION" for h in sem_hits)
@@ -491,7 +499,7 @@ def enrich_obsidia_contracts_with_v129_generic(
                     ctx_states = [s for s in ctx_states if s.get("status") != "KNOWN"]
                     comp_items = [ci for ci in comp_items if ci.get("is_contradictory")]
                 brody_rels_v133 = list(projected.get("brody_persisted_relations_payload") or [])
-                for sh in sem_hits:
+                for sh in reversed(sem_hits):
                     kid = sh.get("unit_id") or sh["knowledge_id"]
                     cat = sh.get("knowledge_kind") or sh.get("category") or "CONCEPT"
                     trees = sh.get("effective_tree_ids") or []
@@ -503,8 +511,8 @@ def enrich_obsidia_contracts_with_v129_generic(
                     ctx_states.insert(
                         0,
                         {
-                            "state_id": f"uwg:v133:{kid}",
-                            "state_type": "UWG_V129_CONTRADICTION" if is_c_item else f"UWG_V133_{cat}",
+                            "state_id": f"uwg:v134:{kid}",
+                            "state_type": "UWG_V129_CONTRADICTION" if is_c_item else f"UWG_V134_{cat}",
                             "source_ref": sh["source_id"],
                             "payload": {
                                 "uwg_id": kid,
@@ -512,11 +520,12 @@ def enrich_obsidia_contracts_with_v129_generic(
                                 "title": sh["title"],
                                 "exact_quote": sh["exact_quote"],
                                 "quote_sha256": sh["quote_sha256"],
-                                "interpretation_rule_id": sh.get("interpretation_rule_id", ""),
+                                "interpretation_rule_id": sh.get("interpretation_rule_id", sh.get("origin_mode", "")),
                                 "conditions": sh.get("conditions") or [],
                                 "oppositions_or_limits": sh.get("oppositions_or_limits") or [],
                                 "effective_tree_ids": trees,
-                                "match_mode": sh.get("match_mode", "DIRECT_LEXICAL"),
+                                "tree34_scope": trees,
+                                "match_mode": sh.get("match_epistemic_relation", sh.get("match_mode", "DIRECT_LEXICAL")),
                                 "is_contradictory": is_c_item,
                                 "contradictions": contra_msgs,
                             },
@@ -528,7 +537,7 @@ def enrich_obsidia_contracts_with_v129_generic(
                             ),
                             "status": "OPEN" if is_c_item else "KNOWN",
                             "visibility": "LONG" if is_c_item else "SHORT",
-                            "tags": (["V133_CONTRADICTION", "CONTRADICTION"] if is_c_item else ["V133_MEANING", cat]) + trees[:4],
+                            "tags": (["V134_CONTRADICTION", "CONTRADICTION"] if is_c_item else ["V134_AUTONOMOUS", cat]) + trees[:4],
                             "summary": f"{sh['title']}: {sh['exact_quote'][:180]}"[:265],
                             "observed_at": now,
                         },
@@ -537,10 +546,10 @@ def enrich_obsidia_contracts_with_v129_generic(
                         0,
                         {
                             "uwg_id": kid,
-                            "title": f"[V1.33 {'CONTRADICTION' if is_c_item else cat}] {sh['title']}"[:140],
+                            "title": f"[V1.34 {'CONTRADICTION' if is_c_item else cat}] {sh['title']}"[:140],
                             "source_ref": sh["source_id"],
-                            "score": 115 if is_c_item else (105 + int(sh.get("match_score", 0))),
-                            "excerpt": f"{sh['exact_quote']} | Source: {sh['source_id']} | Arbres: {','.join(trees)} | Termes: {q_terms}"[:760],
+                            "score": 115 if is_c_item else (108 + min(25, int(sh.get("score") or sh.get("match_score") or 0))),
+                            "excerpt": f"{sh['exact_quote'][:340]} | Source: {sh['source_id'][:80]} | Arbres: {','.join(trees)} | Termes: {q_terms}"[:760],
                             "semantic_nature": "CONCEPT_OR_DEFINITION",
                             "epistemic_stratum": STRATUM_STRUCTURAL_RELATION,
                             "is_contradictory": is_c_item,

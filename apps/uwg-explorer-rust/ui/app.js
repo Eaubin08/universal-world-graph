@@ -2231,6 +2231,50 @@
         '</div>';
     }
 
+    // V1.34 Autonomous Growth, Zero Hardcoded Clusters, Uncapped 208,346-Node + 434,209-Edge Crawl, Evolutive Taxonomy, Fractal Corridors & Live Structural Learning
+    const aut34 = data.autonomous_growth_v134 || {};
+    const cases34 = aut34.blind_qualification_cases || [];
+    const bsum34 = aut34.blind_qualification_summary || {};
+    if (cases34.length || aut34.status === "OK") {
+      const f5 = aut34.five_stage_funnel || {};
+      const tax34 = aut34.evolutive_taxonomy || {};
+      const bt34 = tax34.by_branch_type || {};
+      const fr34 = aut34.fractal_corridors || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(52,211,153,0.65);">' +
+          '<div class="chain-kicker">Croissance autonome V1.34 · Zéro clusters fixes &amp; apprentissage structurel (' + (bsum34.blind_cases_passed || 0) + '/' + (bsum34.blind_cases_total || cases34.length) + ' PASS)</div>' +
+          cases34.map(c => {
+            const asum = c.autonomous_search_summary || {};
+            const fs = (c.evaluation && c.evaluation.four_stage_measurement) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const topRel = (asum.top_hits && asum.top_hits[0] && asum.top_hits[0].match_epistemic_relation) || "ABSTAIN";
+            const fstr = (fs.stage_1_reception ? "1" : "0") + "/" + (fs.stage_2_native_selection ? "1" : "0") + "/" + (fs.stage_3_native_execution ? "1" : "0") + "/" + (fs.stage_4_effective_response_influence ? "1" : "0");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(52,211,153,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span>' +
+                '<span class="tag t-proof">' + esc(topRel) + ' · R/S/E/I ' + fstr + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">Hits : <b>' + (asum.hits_count || 0) + '</b> · Arbres : <code>' + esc((asum.trees_mobilized || []).slice(0, 4).join(",") || "—") + '</code>' + (asum.polysemy_detected ? ' · <b>Polysémie préservée (' + (asum.polysemy_interpretations_count || 0) + ')</b>' : '') + '</div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Parcours intégral 208 346 nœuds · Taxonomie évolutive &amp; corridors fractals V1.34</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Examinés : ' + fmtNum(f5["1_examined_canonical_nodes"] || 0) + ' nœuds · ' + fmtNum(f5["1b_examined_total_edges_canonical_plus_derived"] || 0) + ' liens</span>' +
+            '<span class="tag t-law">Extraits : ' + fmtNum(f5["2_extracted_substantive_units"] || 0) + ' (' + fmtNum(f5["3_corroborated_units"] || 0) + ' corrob.)</span>' +
+            '<span class="tag t-proof">Branches découvertes : ' + (tax34.discovered_branches_total || 0) + ' (dont ' + (bt34.NEW_TREE_CANDIDATE_FOUNDER_REVIEW || 0) + ' prop. arbre)</span>' +
+            '<span class="tag t-conf">Corridors fractals : ' + (fr34.corridors_corroborated_total || 0) + ' (sym ' + (fr34.symmetric_reciprocal_corridors || 0) + ' / asym ' + (fr34.asymmetric_directed_corridors || 0) + ')</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Lexique autonome :</b> <b>' + fmtNum(aut34.corpus_owned_lexicon_terms_count || 0) + '</b> termes (zéro clusters fixes) · <b>Multi-arbres :</b> <b>' + fmtNum(aut34.multi_tree_attached_units || 0) + '</b> unités · <b>Non rattachés préservés :</b> <b>' + (f5["4b_unattached_preserved_never_discarded"] || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>Apprentissage structurel &amp; Anti-Ouroboros V1.34</b>' +
+            '<div class="muted" style="font-size:0.7rem;">Apprentissage en direct vérifié : <code>' + String(Boolean(bsum34.live_structural_learning_verified)) + '</code> · Rejets Anti-Ouroboros : <b>' + (fr34.anti_ouroboros_single_source_or_self_rejected || 0) + '</b> · Paires multi-chemins : <b>' + (fr34.tree_pairs_with_multiple_simultaneous_paths || 0) + '</b> · 34 arbres canoniques intacts · FREEZE=HOLD.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.33 Cognitive Patrimony Spreading across ALL 34 Trees, 980 Noise Ventilation, Multi-Branch Implicit Isolation, Uncapped Chains, Targeted Invalidation & 7 FR/EN Cases
     const cog33 = data.cognitive_spreading_v133 || {};
     const cases33 = cog33.blind_qualification_cases || [];
