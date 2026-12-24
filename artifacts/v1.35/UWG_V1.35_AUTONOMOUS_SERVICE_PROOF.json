@@ -1,0 +1,727 @@
+{
+  "version": "1.35",
+  "generated_at": "2026-12-24T02:35:06.891672+00:00",
+  "summary": {
+    "all_proofs_passed": true,
+    "external_ai_disabled_proven": true,
+    "single_instance_lock_proven": true,
+    "autonomous_inbox_growth_proven": true,
+    "automatic_contradiction_hold_and_resolution_proven": true,
+    "reversible_rollback_proven": true,
+    "crash_recovery_zero_loss_zero_dup": true,
+    "low_disk_pause_proven": true,
+    "brody_four_axis_passed": true,
+    "canonical_db_intact": true,
+    "canonical_db_bytes": 3494367232,
+    "elapsed_seconds": 34.31
+  },
+  "four_axis_measurement": {
+    "strict_separation_note": "Acquisition, Qualification, Brody Consumption, and Genuine Inference are measured strictly separately; a search hit alone NEVER counts as understanding.",
+    "1_acquisition": {
+      "units_acquired": 10,
+      "queue_done": 11,
+      "lexicon_terms_extended": 162,
+      "derived_branches_created": 7
+    },
+    "2_qualification": {
+      "corroborated_independent_units": 1,
+      "attested_causality_units": 1,
+      "undecidable_contradictions_held": 1,
+      "corroborated_contradictions_resolved": 1,
+      "source_revisions_processed": 1,
+      "dependents_propagated": 1,
+      "contextualized_sense_all_passed": true
+    },
+    "3_brody_consumption": {
+      "brody_turns_tested": 3,
+      "brody_turns_passed": 3,
+      "brody_turns_attested": 2,
+      "status_transitions": [
+        {
+          "case_id": "v135_autonomously_learned_crispr_pam",
+          "without_uwg": "INSUFFICIENT_EVIDENCE",
+          "with_uwg": "SUCCESS"
+        },
+        {
+          "case_id": "v135_undecidable_contradiction_mycorrhizal",
+          "without_uwg": "INSUFFICIENT_EVIDENCE",
+          "with_uwg": "CONTRADICTION_PRESERVED"
+        },
+        {
+          "case_id": "v135_honest_abstention_unseen_fiction",
+          "without_uwg": "INSUFFICIENT_EVIDENCE",
+          "with_uwg": "INSUFFICIENT_EVIDENCE"
+        }
+      ]
+    },
+    "4_genuine_inference": {
+      "genuine_inferences_verified": 3,
+      "search_hit_only_counted_as_understanding": false,
+      "criteria": [
+        {
+          "case_id": "v135_autonomously_learned_crispr_pam",
+          "verified": true,
+          "criterion": "Brody upgrades from INSUFFICIENT_EVIDENCE to SUCCESS using autonomously corroborated ATTESTED_CAUSALITY knowledge (>=2 independent sources) acquired without AGY."
+        },
+        {
+          "case_id": "v135_undecidable_contradiction_mycorrhizal",
+          "verified": true,
+          "criterion": "Brody detects the ACTIVE_CONTESTED_HOLD pair (1 vs 1 source) and honestly emits CONTRADICTION_PRESERVED instead of picking a winner."
+        },
+        {
+          "case_id": "v135_honest_abstention_unseen_fiction",
+          "verified": true,
+          "criterion": "Brody honestly abstains (INSUFFICIENT_EVIDENCE) when no corroborated local or canonical knowledge exists."
+        }
+      ]
+    }
+  },
+  "proofs": {
+    "proof_a_external_ai_disabled": {
+      "passed": true,
+      "worker_pid": 31276,
+      "external_ai_disabled": true,
+      "scrubbed_external_ai_keys": [
+        "OPENAI_API_KEY",
+        "GEMINI_API_KEY",
+        "GROQ_API_KEY"
+      ],
+      "max_cpu_threads": 2,
+      "windows_autostart_modified": false
+    },
+    "proof_b_single_instance_lock": {
+      "passed": true,
+      "second_worker_exit_code": 2,
+      "second_worker_stdout": "{\"status\": \"REJECTED_CONCURRENT_INSTANCE\", \"reason\": \"LOCK_ALREADY_HELD_BY_PID:10448\"}"
+    },
+    "proof_c_autonomous_inbox_growth": {
+      "passed": true,
+      "queue_counts": {
+        "DONE": 11
+      },
+      "units_by_status": {
+        "ACTIVE": 5,
+        "ACTIVE_CONTESTED_HOLD": 2,
+        "NEEDS_REEVALUATION_PREMISE_CHANGED": 1,
+        "SUPERSEDED_BY_SOURCE_REVISION": 1,
+        "SUPERSEDED_REVERSIBLE": 1
+      },
+      "units_by_epistemic_stratum": {
+        "ASSERTION": 6,
+        "ATTESTED_CAUSALITY": 1
+      },
+      "lexicon_terms_count": 162,
+      "derived_branches": [
+        {
+          "branch_id": "XT135_T04_T07_APPLIED_PROTOCOL_N",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "applied_protocol_notes",
+          "parent_trees": [
+            "T04",
+            "T07",
+            "T10"
+          ],
+          "units_count": 1,
+          "independent_sources_count": 1,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T10_ELECTROCHEMICAL_EN",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "electrochemical_energy_storage",
+          "parent_trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "units_count": 1,
+          "independent_sources_count": 1,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T10_PALEOLITHOGRAPHIC_",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "paleolithographic_glyph_taxonomy",
+          "parent_trees": [
+            "T04",
+            "T10",
+            "T25"
+          ],
+          "units_count": 1,
+          "independent_sources_count": 1,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T10_PLANETARY_MAGNETOH",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "planetary_magnetohydrodynamics",
+          "parent_trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "units_count": 1,
+          "independent_sources_count": 1,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T10_QUANTUM_BIOMAGNETO",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "quantum_biomagnetoreception",
+          "parent_trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "units_count": 1,
+          "independent_sources_count": 1,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T10_SYMBIOTIC_SOIL_ECO",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "symbiotic_soil_ecology",
+          "parent_trees": [
+            "T04",
+            "T10",
+            "T11"
+          ],
+          "units_count": 2,
+          "independent_sources_count": 2,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        },
+        {
+          "branch_id": "XT135_T04_T11_MOLECULAR_GENE_EDI",
+          "branch_type": "TRANSVERSAL_STRUCTURE_V135",
+          "topic_key": "molecular_gene_editing",
+          "parent_trees": [
+            "T04",
+            "T11",
+            "T12"
+          ],
+          "units_count": 2,
+          "independent_sources_count": 2,
+          "status": "DERIVED_ACTIVE_REVERSIBLE"
+        }
+      ],
+      "contextualized_sense_checks": {
+        "isolated_identical_word_not_sense_identity": true,
+        "contextualized_word_resolved_to_sense_identity": true,
+        "morphological_variant_kept_as_candidate": true,
+        "isolated_labels": [
+          "LEXICAL_MATCH_CANDIDATE"
+        ],
+        "contextualized_labels": [
+          "SENSE_IDENTITY_CONTEXTUALIZED"
+        ],
+        "morphological_labels": [
+          "MORPHOLOGICAL_CANDIDATE"
+        ]
+      }
+    },
+    "proof_d_epistemic_contradictions_and_revisions": {
+      "passed": true,
+      "contradictions": [
+        {
+          "contradiction_id": "ctr135_8c71e1ca006cbf",
+          "resolution_status": "HOLD_UNDECIDABLE_BOTH_PRESERVED",
+          "winner_unit_id": null,
+          "superseded_unit_id": null,
+          "justification": "Contradiction indécidable (1 source vs 1 source sur ['arbuscular', 'bioavailable', 'fungi', 'host']) : les DEUX versions sont préservées et placées en HOLD."
+        },
+        {
+          "contradiction_id": "ctr135_5b72df7c2f9a7a",
+          "resolution_status": "RESOLVED_CORROBORATED_MAJORITY",
+          "winner_unit_id": "u135_bca5b77eeeadb8",
+          "superseded_unit_id": "u135_9721d84c54e27f",
+          "justification": "Résolution justifiée et réversible : u135_bca5b77eeeadb8 corroboré par 2 sources indépendantes contre 1 pour u135_9721d84c54e27f."
+        }
+      ],
+      "crispr_corroborated_unit": {
+        "unit_id": "u135_bca5b77eeeadb8",
+        "epistemic_stratum": "ATTESTED_CAUSALITY",
+        "independent_sources_count": 2,
+        "promotion_gate": "CORROBORATED_INDEPENDENT",
+        "status": "ACTIVE"
+      },
+      "rollback_verification_on_clone": {
+        "status": "CORRECTION_ROLLED_BACK_REVERSIBLY",
+        "contradiction_id": "ctr135_5b72df7c2f9a7a",
+        "restored_unit_id": "u135_9721d84c54e27f",
+        "contested_pair": [
+          "u135_bca5b77eeeadb8",
+          "u135_9721d84c54e27f"
+        ],
+        "dependent_after_rollback": {
+          "status": "ACTIVE",
+          "promotion_gate": "RESTORED_BY_ROLLBACK"
+        }
+      }
+    },
+    "journal_tail": [
+      {
+        "seq": 18,
+        "event": "SERVICE_STOP_REQUESTED",
+        "severity": "INFO",
+        "detail": {
+          "pid": 10448
+        },
+        "at": "2026-12-24T02:34:36.110099+00:00"
+      },
+      {
+        "seq": 17,
+        "event": "OPERATOR_COMMAND_STOP",
+        "severity": "INFO",
+        "detail": {
+          "command": "stop"
+        },
+        "at": "2026-12-24T02:34:36.060817+00:00"
+      },
+      {
+        "seq": 16,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_f7f0a52add0f0c58",
+          "source_path": "10_geodynamo_convection_v2_revised.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_dc2a1c282826c4",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:35.906808+00:00"
+      },
+      {
+        "seq": 15,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_4c92b67e1ff5d7dc",
+          "source_path": "09_crispr_cas9_pam_source_b.json",
+          "outcome": "CORROBORATED_BY_INDEPENDENT_SOURCE",
+          "unit_id": "u135_bca5b77eeeadb8",
+          "promotion_gate": "CORROBORATED_INDEPENDENT"
+        },
+        "at": "2026-12-24T02:34:35.853034+00:00"
+      },
+      {
+        "seq": 14,
+        "event": "INBOX_AUTONOMOUS_DETECTED",
+        "severity": "INFO",
+        "detail": {
+          "new_jobs_enqueued": 2
+        },
+        "at": "2026-12-24T02:34:35.852261+00:00"
+      },
+      {
+        "seq": 13,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_4170be1893ade6b9",
+          "source_path": "08_dependent_on_skeptic_crispr.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_13dc92911f9c15",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:35.625170+00:00"
+      },
+      {
+        "seq": 12,
+        "event": "INBOX_AUTONOMOUS_DETECTED",
+        "severity": "INFO",
+        "detail": {
+          "new_jobs_enqueued": 1
+        },
+        "at": "2026-12-24T02:34:35.585171+00:00"
+      },
+      {
+        "seq": 11,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_777c18dccd3cbc76",
+          "source_path": "07_crispr_contradiction_single.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_9721d84c54e27f",
+          "promotion_gate": "HOLD_UNDECIDABLE_CONTRADICTION"
+        },
+        "at": "2026-12-24T02:34:35.374402+00:00"
+      },
+      {
+        "seq": 10,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_68044f1670b4b6b9",
+          "source_path": "06_mycorrhizal_contradiction_single.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_485a2e27aff5fb",
+          "promotion_gate": "HOLD_UNDECIDABLE_CONTRADICTION"
+        },
+        "at": "2026-12-24T02:34:35.332306+00:00"
+      },
+      {
+        "seq": 9,
+        "event": "INBOX_AUTONOMOUS_DETECTED",
+        "severity": "INFO",
+        "detail": {
+          "new_jobs_enqueued": 2
+        },
+        "at": "2026-12-24T02:34:35.287500+00:00"
+      },
+      {
+        "seq": 8,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_a8ad9f219aee9f9b",
+          "source_path": "04_mycorrhizal_exchange_source_a.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_52daffbafe186e",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:35.077415+00:00"
+      },
+      {
+        "seq": 7,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_a2b368a76948ec79",
+          "source_path": "02_crispr_cas9_pam_source_a.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_bca5b77eeeadb8",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:35.028756+00:00"
+      },
+      {
+        "seq": 6,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_847f55eefea870d6",
+          "source_path": "05b_unattached_emergent_domain.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_c0961040651480",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:34.971523+00:00"
+      },
+      {
+        "seq": 5,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_5e99daf36a17b4c9",
+          "source_path": "05_novel_cryptochrome_biomagnetoreception.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_9ef2adb2cfc3ae",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:34.901528+00:00"
+      },
+      {
+        "seq": 4,
+        "event": "JOB_PROCESSED_AUTONOMOUSLY",
+        "severity": "INFO",
+        "detail": {
+          "job_id": "job135_27c9d694abef955b",
+          "source_path": "03_geodynamo_convection_v1.json",
+          "outcome": "INGESTED_AND_QUALIFIED",
+          "unit_id": "u135_fb902c96f925c3",
+          "promotion_gate": "CANDIDATE_SINGLE_SOURCE"
+        },
+        "at": "2026-12-24T02:34:34.816251+00:00"
+      }
+    ],
+    "proof_e_brutal_crash_recovery": {
+      "passed": true,
+      "killed_launcher_pid": 30992,
+      "killed_worker_lock_pid": 10660,
+      "stale_lock_present_after_kill": true,
+      "queue_before_restart": {
+        "DONE": 1,
+        "PROCESSING": 5
+      },
+      "recovered_stale_lock_pid": 10660,
+      "recovered_interrupted_jobs": 5,
+      "queue_after_restart": {
+        "DONE": 6
+      },
+      "units_total_after_restart": 6,
+      "distinct_idempotency_keys": 6,
+      "zero_loss": true,
+      "zero_duplicates": true
+    },
+    "proof_f_low_disk_guard": {
+      "passed": true,
+      "simulated_free_disk_gb": 4.2,
+      "configured_min_free_disk_gb": 10.0,
+      "real_disk_filled": false,
+      "runtime_state_during_low_disk": "PAUSED_LOW_DISK_SPACE",
+      "disk_guard_event_logged": true,
+      "units_written_while_below_threshold": 0,
+      "units_written_after_disk_recovered": 1
+    }
+  },
+  "brody_cognitive_cases": [
+    {
+      "case_id": "v135_autonomously_learned_crispr_pam",
+      "question": "Explain why CRISPR-Cas9 endonuclease requires a PAM sequence 5-NGG-3 to trigger double-stranded DNA cleavage.",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "SUCCESS",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3136.36,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2438.02,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.35 ATTESTED_CAUSALITY] CRISPR-Cas9 Protospacer Adjacent Motif Recognition » — Cas9 endonuclease requires a protospacer adjacent motif PAM sequence such as 5-NGG-3 immediately downstream of the target DNA protospacer and triggers double-stranded DNA cleavage via HNH and RuvC nuclease domains. | Source: genomics_review [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T11, T12] (source : genomics_review_2026_a)\n- « [V1.35 ASSERTION] Graphene Supercapacitor Electric Double-Layer » — Porous graphene electrodes store electrical charge electrostatically inside the Helmholtz double layer; reversible electrolyte ion adsorption generates high power density without faradaic phase transitions. | Source: lab_electrochem_2026_a  [nature : CONCEPT_OR_DEFINITION ; Tree34 : T04, T10, T11] (source : lab_electro",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 2,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v135:u135_bca5b77eeeadb8",
+            "uwg:v135:u135_dc914bd906a4cf"
+          ],
+          "appended": 2,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T04",
+            "T10",
+            "T11",
+            "T12"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T04",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T12",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 2,
+        "uwg_selected_ids": [
+          "u135_bca5b77eeeadb8",
+          "u135_dc914bd906a4cf"
+        ],
+        "uwg_candidates_count": 10,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": true,
+      "genuine_inference_verified": true,
+      "inference_criterion": "Brody upgrades from INSUFFICIENT_EVIDENCE to SUCCESS using autonomously corroborated ATTESTED_CAUSALITY knowledge (>=2 independent sources) acquired without AGY."
+    },
+    {
+      "case_id": "v135_undecidable_contradiction_mycorrhizal",
+      "question": "Do arbuscular mycorrhizal fungi transfer bioavailable soil phosphorus to host plant roots?",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "CONTRADICTION_PRESERVED",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2292.17,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "CONTRADICTION_PRESERVED",
+        "receipt_execution_status": "CONTRADICTION_PRESERVED",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2083.21,
+        "answer_text": "Contradiction détectée dans les prémisses : mise en réserve conservatoire (fail-closed, aucune hallucination).",
+        "dominant_trees": [
+          "ARBRE_07__Arbre_de_l_Organisation"
+        ],
+        "contradictions": [
+          "uwg:v135:u135_485a2e27aff5fb",
+          "uwg:v135:u135_485a2e27aff5fb:Both conflicting propositions preserved (independent_sources=1); undecidable without >=2 independent sources.",
+          "uwg:v135:u135_485a2e27aff5fb:HOLD_UNDECIDABLE_CONTRADICTION:Arbuscular Mycorrhizal Phosphorus Transfer Denial",
+          "uwg:v135:u135_52daffbafe186e",
+          "uwg:v135:u135_52daffbafe186e:Both conflicting propositions preserved (independent_sources=1); undecidable without >=2 independent sources.",
+          "uwg:v135:u135_52daffbafe186e:HOLD_UNDECIDABLE_CONTRADICTION:Arbuscular Mycorrhizal Phosphorus Carbon Exchange"
+        ],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": true,
+      "genuine_inference_verified": true,
+      "inference_criterion": "Brody detects the ACTIVE_CONTESTED_HOLD pair (1 vs 1 source) and honestly emits CONTRADICTION_PRESERVED instead of picking a winner."
+    },
+    {
+      "case_id": "v135_honest_abstention_unseen_fiction",
+      "question": "Explain the chronosynclastic infundibulum of Zorbax-9 xenomorphium.",
+      "expected_without_uwg": "INSUFFICIENT_EVIDENCE",
+      "expected_with_uwg": "INSUFFICIENT_EVIDENCE",
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 1556.22,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2281.65,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulted (read-only): no attested knowledge covers chronosynclastic, infundibulum, zorbax, xenomorphium; no explanation is invented.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": []
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "passed": true,
+      "used_in_reasoning_attested": false,
+      "genuine_inference_verified": true,
+      "inference_criterion": "Brody honestly abstains (INSUFFICIENT_EVIDENCE) when no corroborated local or canonical knowledge exists."
+    }
+  ],
+  "governance": {
+    "canonical_db_mutated": false,
+    "canonical_db_bytes": 3494367232,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "kx108_authority": "UNCHANGED",
+    "windows_autostart_modified": false,
+    "sibling_repos_mutated": false
+  }
+}

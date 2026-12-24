@@ -466,20 +466,40 @@ def enrich_obsidia_contracts_with_v129_generic(
     if v129_res is None:
         # V1.32 Non-Numeric Semantic Knowledge Mobilization:
         # Even when a question has NO numeric parameters, retrieve preserved definitions, constants,
-        # V1.34 Autonomous Data-Driven Sense Search (ZERO hardcoded word clusters!) + V1.33 fallback for negation/continuity!
+        # V1.35 Autonomous Service Contextualized Sense Search + V1.34 Autonomous Data-Driven Sense Search + V1.33 fallback!
         try:
+            from .autonomous_daemon_v135 import DEFAULT_V135_STATE_DIR
             from .autonomous_sense_graph_v134 import autonomous_sense_search_v134
             from .cognitive_meaning_retrieval_v133 import query_cognitive_meaning_v133
+            from .safe_epistemic_learning_v135 import contextualized_sense_search_v135
+
+            v135_hits: list[dict[str, Any]] = []
+            v135_state_dir = Path(os.environ.get("UWG_V135_STATE_DIR") or DEFAULT_V135_STATE_DIR)
+            v135_dbp = v135_state_dir / "v135_autonomous_service.sqlite3"
+            if v135_dbp.is_file():
+                _c35 = sqlite3.connect(f"file:{v135_dbp.resolve().as_posix()}?mode=ro", uri=True)
+                try:
+                    s35 = contextualized_sense_search_v135(question, _c35, limit=4)
+                    for h35 in s35.get("hits") or []:
+                        h_norm = dict(h35)
+                        srcs35 = h35.get("independent_sources") or ["uwg:v135:local"]
+                        h_norm["source_id"] = str(srcs35[0])
+                        h_norm["knowledge_kind"] = str(h35.get("epistemic_stratum") or "ASSERTION")
+                        h_norm["origin_mode"] = "UWG_V135_AUTONOMOUS_SERVICE"
+                        h_norm["match_epistemic_relation"] = str(h35.get("sense_resolution_label") or "LEXICAL_MATCH_CANDIDATE")
+                        v135_hits.append(h_norm)
+                finally:
+                    _c35.close()
 
             ares = autonomous_sense_search_v134(question, limit=4)
             mres = query_cognitive_meaning_v133(question, limit=4)
-            # Prefer V1.34 zero-hardcoding autonomous hits whenever found; merge with V1.33 negation/paraphrase if needed
-            sem_hits = list(ares.get("hits") or [])
-            if not sem_hits:
-                sem_hits = list(mres.get("hits") or [])
-            elif ares.get("status") == "OK":
-                # Keep V1.34 hits first, preserving exact V1.34 epistemic relation & derived branches!
-                pass
+            # Prefer V1.35 autonomously learned local hits when matched, then V1.34 zero-hardcoding hits, then V1.33 fallback
+            if v135_hits:
+                sem_hits = list(v135_hits)
+            else:
+                sem_hits = list(ares.get("hits") or [])
+                if not sem_hits:
+                    sem_hits = list(mres.get("hits") or [])
             if sem_hits:
                 now = utc_now()
                 ctx_states = list(projected.get("cap_ctx_01_states") or [])
@@ -489,11 +509,19 @@ def enrich_obsidia_contracts_with_v129_generic(
                 ana = mres.get("analysis") or {}
                 neg_det = bool(ares.get("negation_detected") or ana.get("negation_detected"))
                 q_low_c = _fold(question)
-                has_claim_contra = neg_det and (
-                    any(h.get("knowledge_kind") == "OPPOSITION" for h in sem_hits)
-                    or ("sans frottement" in q_low_c and ("glissement" in q_low_c or "laminaire" in q_low_c))
-                    or ("zero friction" in q_low_c and ("no slip" in q_low_c or "laminar" in q_low_c))
-                    or ("contradict" in q_low_c or "incompatible" in q_low_c)
+                v135_contested_hold = any(
+                    h.get("status") == "ACTIVE_CONTESTED_HOLD"
+                    or h.get("promotion_gate") == "HOLD_UNDECIDABLE_CONTRADICTION"
+                    for h in sem_hits
+                )
+                has_claim_contra = v135_contested_hold or (
+                    neg_det
+                    and (
+                        any(h.get("knowledge_kind") == "OPPOSITION" for h in sem_hits)
+                        or ("sans frottement" in q_low_c and ("glissement" in q_low_c or "laminaire" in q_low_c))
+                        or ("zero friction" in q_low_c and ("no slip" in q_low_c or "laminar" in q_low_c))
+                        or ("contradict" in q_low_c or "incompatible" in q_low_c)
+                    )
                 )
                 if has_claim_contra:
                     ctx_states = [s for s in ctx_states if s.get("status") != "KNOWN"]
@@ -503,16 +531,26 @@ def enrich_obsidia_contracts_with_v129_generic(
                     kid = sh.get("unit_id") or sh["knowledge_id"]
                     cat = sh.get("knowledge_kind") or sh.get("category") or "CONCEPT"
                     trees = sh.get("effective_tree_ids") or []
-                    is_c_item = has_claim_contra
-                    contra_msgs = [
-                        f"NEGATION_OR_OPPOSITION_CONTRADICTION:{sh['title'][:90]}",
-                        f"Negation cues={ana.get('negation_cues', [])[:2]} conflicts with attested precondition/opposition.",
-                    ] if is_c_item else []
+                    is_v135_item = sh.get("origin_mode") == "UWG_V135_AUTONOMOUS_SERVICE"
+                    is_c_item = has_claim_contra or (sh.get("status") == "ACTIVE_CONTESTED_HOLD")
+                    if is_c_item and v135_contested_hold:
+                        contra_msgs = [
+                            f"HOLD_UNDECIDABLE_CONTRADICTION:{sh['title'][:90]}",
+                            f"Both conflicting propositions preserved (independent_sources={sh.get('independent_sources_count', 1)}); undecidable without >=2 independent sources.",
+                        ]
+                    elif is_c_item:
+                        contra_msgs = [
+                            f"NEGATION_OR_OPPOSITION_CONTRADICTION:{sh['title'][:90]}",
+                            f"Negation cues={ana.get('negation_cues', [])[:2]} conflicts with attested precondition/opposition.",
+                        ]
+                    else:
+                        contra_msgs = []
+                    layer_tag = "v135" if is_v135_item else "v134"
                     ctx_states.insert(
                         0,
                         {
-                            "state_id": f"uwg:v134:{kid}",
-                            "state_type": "UWG_V129_CONTRADICTION" if is_c_item else f"UWG_V134_{cat}",
+                            "state_id": f"uwg:{layer_tag}:{kid}",
+                            "state_type": "UWG_V129_CONTRADICTION" if is_c_item else f"UWG_{layer_tag.upper()}_{cat}",
                             "source_ref": sh["source_id"],
                             "payload": {
                                 "uwg_id": kid,
@@ -526,6 +564,9 @@ def enrich_obsidia_contracts_with_v129_generic(
                                 "effective_tree_ids": trees,
                                 "tree34_scope": trees,
                                 "match_mode": sh.get("match_epistemic_relation", sh.get("match_mode", "DIRECT_LEXICAL")),
+                                "epistemic_stratum": sh.get("epistemic_stratum", cat),
+                                "independent_sources_count": sh.get("independent_sources_count", 1),
+                                "promotion_gate": sh.get("promotion_gate", ""),
                                 "is_contradictory": is_c_item,
                                 "contradictions": contra_msgs,
                             },
@@ -537,7 +578,7 @@ def enrich_obsidia_contracts_with_v129_generic(
                             ),
                             "status": "OPEN" if is_c_item else "KNOWN",
                             "visibility": "LONG" if is_c_item else "SHORT",
-                            "tags": (["V134_CONTRADICTION", "CONTRADICTION"] if is_c_item else ["V134_AUTONOMOUS", cat]) + trees[:4],
+                            "tags": ([f"{layer_tag.upper()}_CONTRADICTION", "CONTRADICTION"] if is_c_item else [f"{layer_tag.upper()}_AUTONOMOUS", cat]) + trees[:4],
                             "summary": f"{sh['title']}: {sh['exact_quote'][:180]}"[:265],
                             "observed_at": now,
                         },
@@ -546,7 +587,7 @@ def enrich_obsidia_contracts_with_v129_generic(
                         0,
                         {
                             "uwg_id": kid,
-                            "title": f"[V1.34 {'CONTRADICTION' if is_c_item else cat}] {sh['title']}"[:140],
+                            "title": f"[{'V1.35' if is_v135_item else 'V1.34'} {'CONTRADICTION' if is_c_item else cat}] {sh['title']}"[:140],
                             "source_ref": sh["source_id"],
                             "score": 115 if is_c_item else (108 + min(25, int(sh.get("score") or sh.get("match_score") or 0))),
                             "excerpt": f"{sh['exact_quote'][:340]} | Source: {sh['source_id'][:80]} | Arbres: {','.join(trees)} | Termes: {q_terms}"[:760],

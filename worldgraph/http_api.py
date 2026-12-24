@@ -482,6 +482,31 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                         finally:
                             _db.close()
                     result={"status":"OK","version":"1.34","read_only":True,"count":len(fc_out),"corridors":fc_out}
+                elif parsed.path=="/v1/obsidia/v135/status":
+                    from .autonomous_daemon_v135 import get_service_status_v135
+                    result=get_service_status_v135()
+                elif parsed.path=="/v1/obsidia/v135/journal":
+                    from .autonomous_daemon_v135 import read_service_journal_v135
+                    lim=max(1,min(int(query.get("limit",["30"])[0]),200))
+                    entries=read_service_journal_v135(limit=lim)
+                    result={"status":"OK","version":"1.35","read_only":True,"count":len(entries),"journal":entries}
+                elif parsed.path=="/v1/obsidia/v135/search":
+                    import sqlite3 as _sq
+                    from .autonomous_daemon_v135 import DEFAULT_V135_STATE_DIR
+                    from .safe_epistemic_learning_v135 import contextualized_sense_search_v135
+                    q_txt=query.get("q",[""])[0]
+                    lim=max(1,min(int(query.get("limit",["8"])[0]),30))
+                    db35=DEFAULT_V135_STATE_DIR/"v135_autonomous_service.sqlite3"
+                    if not q_txt.strip():
+                        result={"status":"ABSTAIN_EMPTY_QUERY","version":"1.35","hits":[]}
+                    elif not db35.is_file():
+                        result={"status":"SERVICE_DB_NOT_INITIALIZED","version":"1.35","hits":[]}
+                    else:
+                        _c35=_sq.connect(f"file:{db35.resolve().as_posix()}?mode=ro",uri=True)
+                        try:
+                            result=contextualized_sense_search_v135(q_txt,_c35,limit=lim)
+                        finally:
+                            _c35.close()
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

@@ -2231,6 +2231,40 @@
         '</div>';
     }
 
+    // V1.35 Standalone Local Autonomous Service (AGY-Independent, Safe Epistemic Learning & Disk-Space Guard)
+    const svc35 = data.autonomous_service_v135 || {};
+    if (svc35.status === "OK") {
+      const psum35 = svc35.independence_proof_summary || {};
+      const ax35 = svc35.four_axis_metrics || {};
+      const strata35 = svc35.units_by_epistemic_stratum || {};
+      const contra35 = svc35.contradictions_by_resolution || {};
+      const br35 = svc35.derived_branches_by_type || {};
+      const cases35 = svc35.blind_cases || [];
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(96,165,250,0.75);">' +
+          '<div class="chain-kicker">Service Autonome Local V1.35 · Indépendant d\'AGY &amp; Apprentissage Épistémique Sûr (' + esc(svc35.runtime_state || "STOPPED") + ')</div>' +
+          '<div class="link-row" style="cursor:default;"><b>Autonomie &amp; Garde Disque</b> <span class="tag t-est">IA externe = OFF · AGY = OFF</span>' +
+            '<div class="muted">Disque libre : <code>' + esc(svc35.free_disk_gb != null ? svc35.free_disk_gb + " GB" : "?") + '</code> (seuil pause : ' + esc(svc35.min_free_disk_gb != null ? svc35.min_free_disk_gb + " GB" : "10 GB") + ') · Verrou mono-instance : ' + (psum35.single_instance_lock_proven ? "PROUVÉ" : "ACTIF") + ' · Reprise crash brutal : ' + (psum35.crash_recovery_zero_loss_zero_dup ? "0 perte / 0 doublon" : "prêt") + ' · Pause disque bas : ' + (psum35.low_disk_pause_proven ? "PROUVÉE" : "active") + '</div></div>' +
+          '<div class="link-row" style="cursor:default;"><b>6 Strates Épistémiques &amp; Contradictions Automatiques</b>' +
+            '<div class="muted">Causalité attestée (>=2 sources) : <b>' + fmtNum(strata35.ATTESTED_CAUSALITY || 0) + '</b> · Assertions : ' + fmtNum(strata35.ASSERTION || 0) + ' · Hypothèses : ' + fmtNum(strata35.HYPOTHESIS || 0) + ' · Corrélations : ' + fmtNum(strata35.CORRELATION || 0) + ' · HOLD indécidable : <b>' + fmtNum(contra35.HOLD_UNDECIDABLE_BOTH_PRESERVED || 0) + '</b> · Corrigées réversibles : <b>' + fmtNum(contra35.RESOLVED_CORROBORATED_MAJORITY || 0) + '</b> · Branches dérivées : ' + fmtNum((br35.DERIVED_SUBTREE_V135 || 0) + (br35.TRANSVERSAL_STRUCTURE_V135 || 0) + (br35.NEW_TREE_PROPOSAL_FOUNDER_REVIEW || 0)) + '</div></div>' +
+          (cases35.length ? cases35.map(c => {
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            return '<div class="link-row" style="cursor:default;"><b>' + esc(c.case_id) + '</b> ' +
+              '<span class="tag ' + (c.passed ? "t-est" : "t-gap") + '">' + (c.passed ? "PASS" : "CHECK") + '</span> ' +
+              '<span class="tag t-mem">Brody: ' + esc(offSt) + ' → ' + esc(onSt) + '</span>' +
+              '<div class="muted">' + esc(c.question) + '</div></div>';
+          }).join("") : '') +
+        '</div>' +
+        '<div class="chain-step" style="border-color:rgba(168,85,247,0.65);">' +
+          '<div class="chain-kicker">Mesure Séparée 4 Axes V1.35 (Recherche ≠ Compréhension)</div>' +
+          '<div class="link-row" style="cursor:default;"><b>1. Acquisition autonome locale</b><div class="muted">Unités acquises : <b>' + fmtNum((ax35["1_acquisition"] && ax35["1_acquisition"].units_acquired) || 0) + '</b> · Termes lexique dynamique : ' + fmtNum(svc35.lexicon_terms_count || 0) + '</div></div>' +
+          '<div class="link-row" style="cursor:default;"><b>2. Qualification épistémique</b><div class="muted">Corroborées >=2 sources : <b>' + fmtNum((ax35["2_qualification"] && ax35["2_qualification"].corroborated_independent_units) || 0) + '</b> · Rollback réversible prouvé : ' + (psum35.reversible_rollback_proven ? "OUI" : "NON") + '</div></div>' +
+          '<div class="link-row" style="cursor:default;"><b>3. Consommation native Brody MEGA11</b><div class="muted">Tours attestés : <b>' + fmtNum((ax35["3_brody_consumption"] && ax35["3_brody_consumption"].brody_turns_attested) || 0) + '</b> / ' + fmtNum((ax35["3_brody_consumption"] && ax35["3_brody_consumption"].brody_turns_tested) || 0) + '</div></div>' +
+          '<div class="link-row" style="cursor:default;"><b>4. Inférences véritables (distinctes d\'un hit)</b><div class="muted">Inférences vérifiées : <b>' + fmtNum((ax35["4_genuine_inference"] && ax35["4_genuine_inference"].genuine_inferences_verified) || 0) + '</b> · Zéro mutation canonique / Windows / KX108.</div></div>' +
+        '</div></div>';
+    }
+
     // V1.34 Autonomous Growth, Zero Hardcoded Clusters, Uncapped 208,346-Node + 434,209-Edge Crawl, Evolutive Taxonomy, Fractal Corridors & Live Structural Learning
     const aut34 = data.autonomous_growth_v134 || {};
     const cases34 = aut34.blind_qualification_cases || [];
