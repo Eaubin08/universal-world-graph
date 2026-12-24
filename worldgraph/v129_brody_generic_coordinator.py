@@ -67,7 +67,7 @@ DEFAULT_V129_PROOF_PATH = DEFAULT_V129_ARTIFACTS_DIR / "UWG_V1.29_GENERIC_ENGINE
 # Recognize compound/multi-char unit tokens including W/m^2, m/s^2, kg*m/s, etc.
 _KNOWN_UNITS: tuple[str, ...] = (
     "mmol/(L*s)", "mol/(L*s)", "L/(mol*cm)", "Pa*s/m^3", "m^3/(kg*s^2)", "J/(mol*K)", "W/(m^2*K^4)", "J/(kg*K)",
-    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m", "m/s^2", "W/m^2", "kg*m/s", "C/m^2", "1/m^3", "N*m",
+    "kg/m^3", "g/cm^3", "m^3/kg", "m^3/mol", "mol/m^3", "mol/kg", "m^3/s", "m^2/s", "N*s/m", "rad/s", "rad/m", "m/s^2", "W/m^2", "kg*m/s", "C/m^2", "1/m^3", "N*m",
     "mmol/L", "mol/L", "g/mol", "kg/mol", "km/h", "m/s", "N/m", "K/W", "J/K",
     "cm^2", "m^2", "m^3", "cm^3", "1/day", "1/m",
     "kOhm", "Ohm", "degC", "kPa", "kHz", "kW", "mW", "mA", "mV", "kJ", "ms", "mg", "mL", "uF", "mF", "mH", "mC", "uC",
@@ -235,18 +235,16 @@ def resolve_and_execute_generic_v129(
     Returns `None` if the question does not reference any compiled V1.29 contract or variables.
     NEVER fabricates missing parameters (`ABSTAIN_MISSING_PARAMETERS`).
     """
-    # V1.31 seamless integration: load unified V1.29 + V1.30 + V1.31 L4 operational contracts
-    # (V1.31 signed contracts supersede artificial positive bounds cleanly!)
+    # V1.32 seamless integration: load unified V1.29 + V1.30 + V1.31 + V1.32 L4 operational contracts!
     try:
-        from .semantic_acquisition_loop_v131 import load_all_operational_contracts_v131
-        contracts = load_all_operational_contracts_v131(v129_db_path=v129_db_path)
+        from .cumulative_acquisition_loop_v132 import load_all_operational_contracts_v132
+        contracts = load_all_operational_contracts_v132(v129_db_path=v129_db_path)
     except Exception:
-        contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
         try:
-            from .continuous_acquisition_loop_v130 import load_auto_compiled_contracts_v130
-            contracts = list(contracts) + load_auto_compiled_contracts_v130()
+            from .semantic_acquisition_loop_v131 import load_all_operational_contracts_v131
+            contracts = load_all_operational_contracts_v131(v129_db_path=v129_db_path)
         except Exception:
-            pass
+            contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
     if not contracts:
         return None
 
@@ -462,6 +460,69 @@ def enrich_obsidia_contracts_with_v129_generic(
     if _SESSION_MEMORY_ENABLED and extract_params_with_units_from_text(question):
         push_v129_session_turn(question)
     if v129_res is None:
+        # V1.32 Non-Numeric Semantic Knowledge Mobilization:
+        # Even when a question has NO numeric parameters, retrieve preserved definitions, constants,
+        # regime inequalities & qualitative theorems from `semantic_mobilizable_knowledge_v132`!
+        try:
+            from .cumulative_acquisition_loop_v132 import query_semantic_mobilizable_knowledge_v132
+
+            sem_hits = query_semantic_mobilizable_knowledge_v132(question, limit=3)
+            if sem_hits:
+                now = utc_now()
+                ctx_states = list(projected.get("cap_ctx_01_states") or [])
+                comp_items = list(projected.get("cap_comp_01_items") or [])
+                q_words = [w.lower() for w in re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]{3,}", _fold(question))]
+                q_terms = " ".join(dict.fromkeys(q_words[:20]))
+                for sh in sem_hits:
+                    kid = sh["knowledge_id"]
+                    trees = sh.get("effective_tree_ids") or []
+                    ctx_states.insert(
+                        0,
+                        {
+                            "state_id": f"uwg:v132:{kid}",
+                            "state_type": f"UWG_V132_{sh['category']}",
+                            "source_ref": sh["source_id"],
+                            "payload": {
+                                "uwg_id": kid,
+                                "category": sh["category"],
+                                "title": sh["title"],
+                                "exact_quote": sh["exact_quote"],
+                                "quote_sha256": sh["quote_sha256"],
+                                "conditions": sh["conditions"],
+                                "effective_tree_ids": trees,
+                            },
+                            "provenance": [sh["source_id"], f"sha256:{sh['quote_sha256'][:16]}"],
+                            "uncertainty": ["NON_NUMERIC_QUALITATIVE_KNOWLEDGE"],
+                            "status": "KNOWN",
+                            "visibility": "SHORT",
+                            "tags": ["V132_SEMANTIC", sh["category"]] + trees[:4],
+                            "summary": f"{sh['title']}: {sh['exact_quote'][:180]}"[:265],
+                            "observed_at": now,
+                        },
+                    )
+                    comp_items.insert(
+                        0,
+                        {
+                            "uwg_id": kid,
+                            "title": f"[V1.32 {sh['category']}] {sh['title']}"[:140],
+                            "source_ref": sh["source_id"],
+                            "score": 105 + int(sh.get("match_score", 0)),
+                            "excerpt": f"{sh['exact_quote']} | Source: {sh['source_id']} | Arbres: {','.join(trees)} | Termes: {q_terms}"[:760],
+                            "semantic_nature": "CONCEPT_OR_DEFINITION",
+                            "epistemic_stratum": STRATUM_STRUCTURAL_RELATION,
+                            "is_contradictory": False,
+                            "read_only": True,
+                            "allowed_to_act": False,
+                            "allowed_to_decide": False,
+                        },
+                    )
+                projected_out = dict(projected)
+                projected_out["cap_ctx_01_states"] = ctx_states[:20]
+                projected_out["cap_comp_01_items"] = comp_items[:12]
+                projected_out["v132_semantic_mobilized"] = sem_hits
+                return projected_out
+        except Exception:
+            pass
         return projected
 
     now = utc_now()

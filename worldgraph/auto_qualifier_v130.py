@@ -65,7 +65,8 @@ _PINT_UNIT_MAP: dict[str, str] = {
     "A": "ampere", "V": "volt", "Ohm": "ohm", "F": "farad", "H": "henry", "C": "coulomb",
     "N/m": "newton/meter", "N*s/m": "newton*second/meter", "kg*m/s": "kilogram*meter/second",
     "1/m": "1/meter", "m^3/(kg*s^2)": "meter**3/(kilogram*second**2)", "L/(mol*cm)": "liter/(mole*centimeter)",
-    "cm": "centimeter", "m^3/mol": "meter**3/mole",
+    "cm": "centimeter", "m^3/mol": "meter**3/mole", "mol/m^3": "mole/meter**3", "mol/kg": "mole/kilogram",
+    "C/m^2": "coulomb/meter**2", "N*m": "newton*meter", "Pa*s": "pascal*second",
 }
 
 

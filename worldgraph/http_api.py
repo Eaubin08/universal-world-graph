@@ -389,6 +389,33 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                 elif parsed.path=="/v1/obsidia/v131/locked-inventory":
                     from .semantic_lexicon_v131 import inventory_v130_locked_clauses_v131
                     result=inventory_v130_locked_clauses_v131()
+                elif parsed.path=="/v1/obsidia/v132/status":
+                    from .cumulative_acquisition_loop_v132 import get_v132_autonomous_summary
+                    result=get_v132_autonomous_summary()
+                elif parsed.path=="/v1/obsidia/v132/semantic-knowledge":
+                    from .cumulative_acquisition_loop_v132 import query_semantic_mobilizable_knowledge_v132
+                    q_txt=query.get("q",[""])[0]
+                    lim=max(1,min(int(query.get("limit",["10"])[0]),50))
+                    hits=query_semantic_mobilizable_knowledge_v132(q_txt,limit=lim) if q_txt.strip() else []
+                    result={"status":"OK","version":"1.32","read_only":True,"question":q_txt,"count":len(hits),"items":hits}
+                elif parsed.path=="/v1/obsidia/v132/chains":
+                    import sqlite3 as _sq
+                    from .cumulative_acquisition_loop_v132 import DEFAULT_V132_DB_PATH
+                    st_f=query.get("state",[""])[0].strip()
+                    lim=max(1,min(int(query.get("limit",["30"])[0]),100))
+                    ch_out=[]
+                    if DEFAULT_V132_DB_PATH.is_file():
+                        _db=_sq.connect(f"file:{DEFAULT_V132_DB_PATH.resolve().as_posix()}?mode=ro",uri=True)
+                        try:
+                            if st_f:
+                                cur=_db.execute("SELECT chain_id,chain_state,hop_count,contracts_json,input_variables_json,output_variable,effective_trees_json,e2e_final_value,e2e_final_unit FROM chains_v132 WHERE chain_state=? LIMIT ?",(st_f,lim))
+                            else:
+                                cur=_db.execute("SELECT chain_id,chain_state,hop_count,contracts_json,input_variables_json,output_variable,effective_trees_json,e2e_final_value,e2e_final_unit FROM chains_v132 ORDER BY chain_state DESC,hop_count DESC LIMIT ?",(lim,))
+                            for r in cur.fetchall():
+                                ch_out.append({"chain_id":r[0],"chain_state":r[1],"hop_count":r[2],"contracts":json.loads(r[3]),"inputs":json.loads(r[4]),"output":r[5],"effective_trees":json.loads(r[6]),"e2e_value":r[7],"e2e_unit":r[8]})
+                        finally:
+                            _db.close()
+                    result={"status":"OK","version":"1.32","read_only":True,"count":len(ch_out),"chains":ch_out}
                 elif parsed.path=="/v1/obsidia/v120/context-packet":
                     from .semantic_relevance_v119 import search_semantic_relevance_v119
                     from .obsidia_native_bridge_v120 import project_uwg_to_obsidia_contracts_v120

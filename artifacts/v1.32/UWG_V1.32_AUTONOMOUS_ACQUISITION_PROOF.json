@@ -1,0 +1,2945 @@
+{
+  "status": "OK",
+  "version": "1.32",
+  "timestamp": "2026-12-24T00:20:10.248590+00:00",
+  "elapsed_seconds": 202.98,
+  "canonical_db_bytes_unchanged": 3494367232,
+  "atomic_resume_proof": {
+    "phase1_status": "PAUSED_AT_CHECKPOINT",
+    "phase1_checkpoints": 3,
+    "phase1_pending_remaining": 998,
+    "phase1_l4_acquired": 3,
+    "phase2_status": "CONVERGED_DIRTY_QUEUE_EMPTY",
+    "phase2_checkpoints": 6,
+    "phase2_pending_remaining": 0,
+    "phase2_l4_acquired": 3,
+    "resume_without_data_loss_verified": true
+  },
+  "acquisition_summary": {
+    "status": "OK",
+    "version": "1.32",
+    "timestamp": "2026-12-24T00:17:30.702053+00:00",
+    "elapsed_seconds": 20.66,
+    "convergence_status": "CONVERGED_DIRTY_QUEUE_EMPTY",
+    "batches_executed_this_call": 3,
+    "total_checkpoints_persisted": 6,
+    "pending_remaining": 0,
+    "targeted_reevaluations_this_call": 0,
+    "derived_db_path": "data/derived/v132_autonomous_acquisition.sqlite3",
+    "bootstrap_stats": {
+      "extraction_stats": {
+        "auto_extracted_from_uwg_text": 13,
+        "auto_extracted_from_uwg_operational_model": 10,
+        "auto_extracted_from_brody_ast_and_mmi": 131,
+        "auto_extracted_from_world_physique_and_gms": 2,
+        "auto_extracted_from_native_memory": 0,
+        "historical_manual_reference_loaded": 155
+      },
+      "category_8_counts": {
+        "CODE_OR_OCR_NOISE": 980,
+        "RECOVERABLE_SCALAR_EQUATION": 606,
+        "QUALITATIVE_RELATION": 15,
+        "IMPLICIT_EQUATION": 49,
+        "SEMANTIC_DEFINITION": 213,
+        "PHYSICAL_CONSTANT_OR_VALUE": 181,
+        "INEQUALITY_OR_CONSTRAINT": 4
+      },
+      "initial_senses_count": 178,
+      "semantic_mobilizable_knowledge_count": 599,
+      "initial_queue_size": 2048
+    },
+    "senses_by_origin_tier": {
+      "AUTO_EXTRACTED_FROM_SOURCE": 26,
+      "HISTORICAL_MANUAL_REFERENCE": 155
+    },
+    "clauses_by_maturity_level": {
+      "L1_RECONSTRUCTED_ONLY": 1778,
+      "L2_DIMENSIONALLY_CONSISTENT_ONLY": 180,
+      "L3_SCIENTIFICALLY_SPECIFIED": 26,
+      "L4_EXECUTED_OPERATIONAL": 64
+    },
+    "clauses_by_source_family": {
+      "UWG_CANONICAL:mathematical_expression": 1067,
+      "UWG_SUBSTANTIVE_2279": 740,
+      "UWG_AUDIT_193_LOCKED": 210,
+      "BRODY_MATH_MEMORY_INDEX": 15,
+      "UWG_CANONICAL:derived_scientific_v073": 3,
+      "UWG_CANONICAL:derived_scientific_v068": 3,
+      "UWG_CANONICAL:derived_scientific_v075": 2,
+      "UWG_CANONICAL:derived_scientific_v064": 2,
+      "UWG_CANONICAL:derived_scientific_v063": 2,
+      "UWG_CANONICAL:derived_knowledge": 2,
+      "BRODY_NATIVE_PHYSICS_AST": 2
+    },
+    "semantic_mobilizable_by_category": {
+      "SEMANTIC_DEFINITION": 263,
+      "PHYSICAL_CONSTANT_OR_VALUE": 181,
+      "QUALITATIVE_RELATION": 150,
+      "INEQUALITY_OR_CONSTRAINT": 5
+    },
+    "semantic_mobilizable_total": 599,
+    "l4_new_contracts_v132_count": 3,
+    "l4_new_contracts_by_domain": {
+      "chemistry_metrology": 3
+    },
+    "total_operational_contracts_v129_to_v132": 53,
+    "ventilated_by_effective_tree34": {
+      "T01": 1,
+      "T03": 163,
+      "T10": 257,
+      "T11": 231,
+      "T12": 3,
+      "T13": 2,
+      "T14": 2,
+      "T21": 135,
+      "T24": 192,
+      "T26": 3,
+      "T30": 1,
+      "T32": 3
+    },
+    "chains_3state_counts": {
+      "chain_candidates_total": 170,
+      "chain_composed_verified_total": 142,
+      "chain_executed_end_to_end_total": 80,
+      "chain_executed_cross_tree_total": 80,
+      "anti_ouroboros_rejections_total": 28
+    },
+    "l4_contracts_catalog": [
+      {
+        "contract_id": "uwg_auto132_chemistry__V_molar_ec274c35e2",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "domain": "chemistry_metrology",
+        "target_variable": "V_molar",
+        "symbolic_equation": "V_molar = V_gas / n_mol",
+        "effective_trees": [
+          "T03",
+          "T10"
+        ],
+        "law_conditions_count": 1,
+        "counterexamples_passed": 3
+      },
+      {
+        "contract_id": "uwg_auto132_chemistry__b_molality_702f1c4103",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "domain": "chemistry_metrology",
+        "target_variable": "b_molality",
+        "symbolic_equation": "b_molality = n_solute_mol / m_solvent_kg",
+        "effective_trees": [
+          "T03",
+          "T10"
+        ],
+        "law_conditions_count": 1,
+        "counterexamples_passed": 3
+      },
+      {
+        "contract_id": "uwg_auto132_chemistry__c_molar_conc_adf21f9d29",
+        "source_family": "UWG_CANONICAL:mathematical_expression",
+        "domain": "chemistry_metrology",
+        "target_variable": "c_molar_conc",
+        "symbolic_equation": "c_molar_conc = n_solute_mol / V_gas",
+        "effective_trees": [
+          "T03",
+          "T10"
+        ],
+        "law_conditions_count": 1,
+        "counterexamples_passed": 3
+      }
+    ],
+    "executed_chains_sample": [
+      {
+        "chain_id": "ch132_9a5bd6f39b2c",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_brody_mech_F_net_42567dc578"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "a"
+        ],
+        "output_variable": "F_net",
+        "domains": [
+          "fluid_mechanics",
+          "brody_mechanics"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 1309.0,
+        "e2e_final_unit": "N",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_1bb10fb1e5e7",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_chemistry__M_mol_f0700edfe4"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "n_mol"
+        ],
+        "output_variable": "M_mol",
+        "domains": [
+          "fluid_mechanics",
+          "chemistry_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 6,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 18.117647059,
+        "e2e_final_unit": "kg/mol",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_7fc310c41798",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_classical__p_mom_f1a884f982"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "v_flow"
+        ],
+        "output_variable": "p_mom",
+        "domains": [
+          "fluid_mechanics",
+          "classical_mechanics"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 5,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 1309.0,
+        "e2e_final_unit": "kg*m/s",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_5a7a2c000bd6",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_thermodyna_s_spec_entropy_1f19eaec99"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "S_entropy"
+        ],
+        "output_variable": "s_spec_entropy",
+        "domains": [
+          "fluid_mechanics",
+          "thermodynamics_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 5,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 0.055194805,
+        "e2e_final_unit": "J/(kg*K)",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_bbfa9d06f315",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_thermodyna_v_spec_72eb627b0c"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "V_gas"
+        ],
+        "output_variable": "v_spec",
+        "domains": [
+          "fluid_mechanics",
+          "thermodynamics_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 0.055194805,
+        "e2e_final_unit": "m^3/kg",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_12cb5173c1da",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_moles_from_mass_molar_mass"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "M_mol"
+        ],
+        "output_variable": "n_mol",
+        "domains": [
+          "fluid_mechanics",
+          "chemistry_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 18.117647059,
+        "e2e_final_unit": "mol",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_217eb7dc6b9c",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_moles_from_mass_molar_mass",
+          "uwg_auto132_chemistry__V_molar_ec274c35e2"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "M_mol",
+          "V_gas"
+        ],
+        "output_variable": "V_molar",
+        "domains": [
+          "fluid_mechanics",
+          "chemistry_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 5,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 0.551948052,
+        "e2e_final_unit": "m^3/mol",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_550029447075",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_moles_from_mass_molar_mass",
+          "uwg_c129_ideal_gas_pressure"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "M_mol",
+          "T_K",
+          "V_gas"
+        ],
+        "output_variable": "P_gas",
+        "domains": [
+          "fluid_mechanics",
+          "chemistry_metrology",
+          "thermodynamics"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T03",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 6,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 7859.399958166,
+        "e2e_final_unit": "Pa",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_a25915902bb7",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_oscillator_omega"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "k_stiff"
+        ],
+        "output_variable": "omega_0",
+        "domains": [
+          "fluid_mechanics",
+          "mechanical_oscillation"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T12",
+          "T21",
+          "T22",
+          "T32"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 5,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 0.234935747,
+        "e2e_final_unit": "rad/s",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_90274f031499",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_auto130_brody_energy_E_kin_135e8039c9"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "v_flow"
+        ],
+        "output_variable": "E_kin",
+        "domains": [
+          "fluid_mechanics",
+          "brody_energy"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 5563.25,
+        "e2e_final_unit": "J",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_3c42cc6a7733",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_auto130_brody_energy_E_pot_062a2c0a4d"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len",
+          "h_depth"
+        ],
+        "output_variable": "E_pot",
+        "domains": [
+          "fluid_mechanics",
+          "brody_energy"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 12836.90485,
+        "e2e_final_unit": "J",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_3c30a67b8b42",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_auto130_fluid_mechan_w_cb7b938f36"
+        ],
+        "input_variables": [
+          "A_section",
+          "rho",
+          "x_len"
+        ],
+        "output_variable": "w",
+        "domains": [
+          "fluid_mechanics"
+        ],
+        "effective_trees_crossed": [
+          "T10",
+          "T11"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 3,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 1510.2241,
+        "e2e_final_unit": "N",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_8aa099ade509",
+        "hop_count": 2,
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f"
+        ],
+        "input_variables": [
+          "v_spec",
+          "A_section",
+          "x_len"
+        ],
+        "output_variable": "m_mass",
+        "domains": [
+          "fluid_mechanics"
+        ],
+        "effective_trees_crossed": [
+          "T03",
+          "T10",
+          "T11"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 4,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 9.625,
+        "e2e_final_unit": "kg",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_97a8dab32b3b",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_brody_mech_F_net_42567dc578"
+        ],
+        "input_variables": [
+          "v_spec",
+          "A_section",
+          "x_len",
+          "a"
+        ],
+        "output_variable": "F_net",
+        "domains": [
+          "fluid_mechanics",
+          "brody_mechanics"
+        ],
+        "effective_trees_crossed": [
+          "T03",
+          "T10",
+          "T11",
+          "T12",
+          "T26"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 5,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 81.8125,
+        "e2e_final_unit": "N",
+        "e2e_reciprocity_verified": true
+      },
+      {
+        "chain_id": "ch132_e447ef7415f6",
+        "hop_count": 3,
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_chemistry__M_mol_f0700edfe4"
+        ],
+        "input_variables": [
+          "v_spec",
+          "A_section",
+          "x_len",
+          "n_mol"
+        ],
+        "output_variable": "M_mol",
+        "domains": [
+          "fluid_mechanics",
+          "chemistry_metrology"
+        ],
+        "effective_trees_crossed": [
+          "T03",
+          "T10",
+          "T11"
+        ],
+        "cross_tree": true,
+        "propagated_hypotheses_count": 7,
+        "chain_state": "CHAIN_EXECUTED_END_TO_END",
+        "e2e_final_value": 1.132352941,
+        "e2e_final_unit": "kg/mol",
+        "e2e_reciprocity_verified": true
+      }
+    ],
+    "anti_ouroboros_rejections_sample": [
+      {
+        "rejection_id": "ao_cyc_ch132_e3b9663c5183",
+        "contracts": [
+          "uwg_sem131_chemistry__M_mol_f0700edfe4",
+          "uwg_c129_moles_from_mass_molar_mass"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `n_mol` already in chain inputs ['m_mass', 'n_mol']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_1ba6ccdc07af",
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_chemistry__M_mol_f0700edfe4",
+          "uwg_c129_moles_from_mass_molar_mass"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `n_mol` already in chain inputs ['A_section', 'rho', 'x_len', 'n_mol']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_bf33d5652acc",
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_thermodyna_v_spec_72eb627b0c",
+          "uwg_sem131_fluid_mech_rho_8591f840e2"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `rho` already in chain inputs ['A_section', 'rho', 'x_len', 'V_gas']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_05b1cc3f271c",
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_density_mass_volume"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `rho` already in chain inputs ['A_section', 'rho', 'x_len', 'V_gas']"
+      },
+      {
+        "rejection_id": "ao_dup_ch132_254e2de83608",
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_density_mass_volume",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5"
+        ],
+        "reason": "ANTI_OUROBOROS_DUPLICATE_TARGET_CYCLE:['m_mass', 'rho', 'm_mass']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_5a0e45fa3b21",
+        "contracts": [
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_moles_from_mass_molar_mass",
+          "uwg_sem131_chemistry__M_mol_f0700edfe4"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `M_mol` already in chain inputs ['A_section', 'rho', 'x_len', 'M_mol']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_7263b1032609",
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_sem131_thermodyna_v_spec_72eb627b0c"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `v_spec` already in chain inputs ['v_spec', 'A_section', 'x_len', 'V_gas']"
+      },
+      {
+        "rejection_id": "ao_dup_ch132_3ca0867e1c78",
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f",
+          "uwg_c129_density_mass_volume"
+        ],
+        "reason": "ANTI_OUROBOROS_DUPLICATE_TARGET_CYCLE:['rho', 'm_mass', 'rho']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_65b0177a34fa",
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_c129_specific_volume"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `v_spec` already in chain inputs ['v_spec']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_affb9ad10c66",
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_sem131_thermodyna_v_spec_72eb627b0c"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `v_spec` already in chain inputs ['v_spec', 'V_gas']"
+      },
+      {
+        "rejection_id": "ao_dup_ch132_6b702abf7abf",
+        "contracts": [
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_auto130_fluid_mechan_m_mass_efa65dcdb5",
+          "uwg_c129_density_mass_volume"
+        ],
+        "reason": "ANTI_OUROBOROS_DUPLICATE_TARGET_CYCLE:['rho', 'm_mass', 'rho']"
+      },
+      {
+        "rejection_id": "ao_cyc_ch132_ad8786ed35d2",
+        "contracts": [
+          "uwg_sem131_thermodyna_v_spec_72eb627b0c",
+          "uwg_sem131_fluid_mech_rho_8591f840e2",
+          "uwg_sem131_fluid_mech_m_mass_7ece3bb61f"
+        ],
+        "reason": "ANTI_OUROBOROS_CIRCULAR_REDERIVATION:output `m_mass` already in chain inputs ['V_gas', 'm_mass', 'A_section', 'x_len']"
+      }
+    ],
+    "checkpoints_history": [
+      {
+        "seq": 13,
+        "batch_id": "v132_batch_001",
+        "pass_round": 1,
+        "items": 350,
+        "pending": 1698,
+        "l4_cum": 3,
+        "sha256": "9e65f80451114938"
+      },
+      {
+        "seq": 14,
+        "batch_id": "v132_batch_002",
+        "pass_round": 2,
+        "items": 350,
+        "pending": 1348,
+        "l4_cum": 3,
+        "sha256": "1ac95fe95d2f0b70"
+      },
+      {
+        "seq": 15,
+        "batch_id": "v132_batch_003",
+        "pass_round": 3,
+        "items": 350,
+        "pending": 998,
+        "l4_cum": 3,
+        "sha256": "9118774c382a6c7a"
+      },
+      {
+        "seq": 16,
+        "batch_id": "v132_batch_004",
+        "pass_round": 4,
+        "items": 350,
+        "pending": 648,
+        "l4_cum": 3,
+        "sha256": "e7dd834c499e6212"
+      },
+      {
+        "seq": 17,
+        "batch_id": "v132_batch_005",
+        "pass_round": 5,
+        "items": 350,
+        "pending": 298,
+        "l4_cum": 3,
+        "sha256": "e7af324619c2a0e2"
+      },
+      {
+        "seq": 18,
+        "batch_id": "v132_batch_006",
+        "pass_round": 6,
+        "items": 298,
+        "pending": 0,
+        "l4_cum": 3,
+        "sha256": "19a158099818c4af"
+      }
+    ],
+    "gpu_v123_benchmark": {
+      "status": "BENCHMARKED",
+      "items_vectorized": 512,
+      "auto_backend": "NUMPY_CPU",
+      "auto_device": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+      "decision_reason": "AUTO_CPU_SMALL_WORKLOAD(flops=6291456<60000000)",
+      "auto_ms": 70.088,
+      "cpu_ms": 1.986
+    },
+    "governance": {
+      "canonical_db_mutated": false,
+      "freeze_mutations": "HOLD",
+      "write_release": "HOLD",
+      "kx108_authority": "UNCHANGED",
+      "ties_never_broken_arbitrarily": true,
+      "law_level_conditions_required_for_l3_l4": true,
+      "effective_tree34_used_no_default_t11_t12_t26": true
+    }
+  },
+  "summary": {
+    "blind_cases_total": 6,
+    "blind_cases_passed": 6,
+    "non_numeric_cases_passed": 3,
+    "numeric_cases_passed": 3,
+    "stage_1_reception_cases": 6,
+    "stage_2_native_selection_cases": 6,
+    "stage_3_native_execution_cases": 2,
+    "stage_4_effective_response_influence_cases": 6,
+    "resume_without_data_loss_verified": true
+  },
+  "cases": [
+    {
+      "case_id": "N1_NON_NUMERIC_PRESSURE_DEFINITION",
+      "kind": "NON_NUMERIC_DEFINITION",
+      "domain_label": "Non-Numeric Definition Mobilization (Pressure scalar definition from UWG patrimony)",
+      "question": "What is pressure defined as in fluid mechanics and why is it a scalar quantity acting perpendicular to a surface?",
+      "blind_output_sha256": "b926b82c3c9b4cc758d2c620e6bccbaad048c57b35a2fd6591e9973ed63a3efe",
+      "semantic_mobilized_hits": [
+        {
+          "knowledge_id": "sem132_cls_18b46422147f",
+          "category": "PHYSICAL_CONSTANT_OR_VALUE",
+          "source_id": "uwg:v128:extract:ext128_d92c716b3b454a",
+          "title": "Mathematical expression in Pressure in a fluid with a constant density",
+          "domain": "DEREFERENCED_CANONICAL_FORMULA",
+          "exact_quote": "y = 0",
+          "quote_sha256": "ce0a98a8255533b20b83bfc25adb496e2ce66b0539a1cd57fda468da0d92d7fb",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "Constante ou mesure numérique de référence (séparée des paramètres contextuels)."
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "pressure",
+            "fluid"
+          ],
+          "match_score": 4
+        },
+        {
+          "knowledge_id": "sem132_cls_70a4b0edec7c",
+          "category": "PHYSICAL_CONSTANT_OR_VALUE",
+          "source_id": "uwg:v128:extract:ext128_9980f0dc9ef018",
+          "title": "Mathematical expression in Pressure in a fluid with a constant density",
+          "domain": "DEREFERENCED_CANONICAL_FORMULA",
+          "exact_quote": "y = 0",
+          "quote_sha256": "2581837afe8af5b220933cd6cfb804e3f81c49d1f1e5bd3b4bbdf0655124e8d2",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "Constante ou mesure numérique de référence (séparée des paramètres contextuels)."
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "pressure",
+            "fluid"
+          ],
+          "match_score": 4
+        },
+        {
+          "knowledge_id": "sem132_cls_7448e0795e02",
+          "category": "PHYSICAL_CONSTANT_OR_VALUE",
+          "source_id": "uwg:v128:extract:ext128_36203907083974",
+          "title": "Mathematical expression in Pressure in a fluid with a constant density",
+          "domain": "DEREFERENCED_CANONICAL_FORMULA",
+          "exact_quote": "y = 0",
+          "quote_sha256": "821c15a3d5fa88f34801040825ffffee8b53610c1e2709c74ae209a03dad9b42",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "Constante ou mesure numérique de référence (séparée des paramètres contextuels)."
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "pressure",
+            "fluid"
+          ],
+          "match_score": 4
+        }
+      ],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "semantic_knowledge_match": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": false
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": false
+        },
+        "uwg_generic_engine_execution": {
+          "executed": false,
+          "status": null,
+          "mode": null,
+          "contracts_chain": [],
+          "hops_count": 0,
+          "target_variable": null,
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": null,
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 10978.75,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [
+          "ARBRE_20__Arbre_de_l_Action"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 10172.94,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « [V1.32 PHYSICAL_CONSTANT_OR_VALUE] Mathematical expression in Pressure in a fluid with a constant density » — y = 0 | Source: uwg:v128:extract:ext128_36203907083974 | Arbres: T24 | Termes: what pressure defined fluid mechanics and why scalar quantity acting perpendicular surface [nature : CONCEPT_OR_DEFINITION] (source : uwg:v128:extract:ext128_36203907083974)\n- « [V1.32 PHYSICAL_CONSTANT_OR_VALUE] Mathematical expression in Pressure in a fluid with a constant density » — y = 0 | Source: uwg:v128:extract:ext128_9980f0dc9ef018 | Arbres: T24 | Termes: what pressure defined fluid mechanics and why scalar quantity acting perpendicular surface [nature : CONCEPT_OR_DEFINITION] (source : uwg:v128:extract:ext128_9980f0dc9ef018)\n- « [V1.32 PHYSICAL_CONSTANT_OR_VALUE] Mathematical expression in Pressure in",
+        "dominant_trees": [
+          "ARBRE_20__Arbre_de_l_Action"
+        ],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v132:sem132_cls_7448e0795e02",
+            "uwg:v132:sem132_cls_70a4b0edec7c",
+            "uwg:v132:sem132_cls_18b46422147f"
+          ],
+          "appended": 3,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [
+            "T20"
+          ],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": [
+            {
+              "tree": "T20",
+              "provenance": "BRODY_READING_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 3,
+        "uwg_selected_ids": [
+          "sem132_cls_7448e0795e02",
+          "sem132_cls_70a4b0edec7c",
+          "sem132_cls_18b46422147f"
+        ],
+        "uwg_candidates_count": 12,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": null,
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 3,
+          "uwg_items_selected_in_brody": 3,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [
+            "ARBRE_20__Arbre_de_l_Action"
+          ],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "0D1BADD5C7F8_P2_BANK_SECURITY_FUZZ_EXTENDED_SCOPE.md",
+              "score": 30
+            },
+            {
+              "title": "185BAB6FC44E_P2_BANK_ADVERSARIAL_SCOPE.md",
+              "score": 30
+            },
+            {
+              "title": "1FF574A1589F_BRODY_OBSIDIEN_V1_4_5_LONG_SESSION_STABILITY.md",
+              "score": 30
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 9,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "N2_NON_NUMERIC_LAMINAR_NO_SLIP_BOUNDARY",
+      "kind": "NON_NUMERIC_QUALITATIVE_CONDITION",
+      "domain_label": "Non-Numeric Qualitative Condition Mobilization (Laminar pipe flow no-slip boundary)",
+      "question": "What is the special case of laminar flow where friction between the pipe and fluid gives the no slip boundary condition?",
+      "blind_output_sha256": "591b7a735c4765512eb8e5d45bdf1bf3235c648ad20e2480fb631b55d5985fb1",
+      "semantic_mobilized_hits": [
+        {
+          "knowledge_id": "sem132_def_462f742d94b6",
+          "category": "SEMANTIC_DEFINITION",
+          "source_id": "uwg:canonical:v027-payload-ref-4232ff56f227f64cff0d053618a2c1c74bf736c586f93094e6f0e4babc836543",
+          "title": "This",
+          "domain": "DEREFERENCED_CANONICAL_KNOWLEDGE",
+          "exact_quote": "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions",
+          "quote_sha256": "921f469fa3f47f6c236be8d0f92fb060f07302f87943325a53bc069087e445bb",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions"
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "special",
+            "laminar",
+            "flow",
+            "friction",
+            "pipe",
+            "fluid",
+            "slip",
+            "boundary"
+          ],
+          "match_score": 8
+        },
+        {
+          "knowledge_id": "sem132_def_7c887ab915f3",
+          "category": "SEMANTIC_DEFINITION",
+          "source_id": "uwg:canonical:v027-payload-sha256-152d5fd10b776fbc7d97e18c33128ae3c9af97c1aafd6bfc1ea56d9a33ae382e",
+          "title": "This",
+          "domain": "SUBSTANTIVE_PROPOSITION_OR_DEFINITION",
+          "exact_quote": "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions",
+          "quote_sha256": "356a56ee616972f16cc2273eceb74d6425032e67dfac436e5f7009bdf640077f",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions"
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "special",
+            "laminar",
+            "flow",
+            "friction",
+            "pipe",
+            "fluid",
+            "slip",
+            "boundary"
+          ],
+          "match_score": 8
+        },
+        {
+          "knowledge_id": "sem132_def_9d2b185089a1",
+          "category": "SEMANTIC_DEFINITION",
+          "source_id": "uwg:canonical:v027-payload-ref-1282196554db4c83309896eb72e58a10781ad601243b1878126d5ceab841bc4f",
+          "title": "This",
+          "domain": "DEREFERENCED_CANONICAL_KNOWLEDGE",
+          "exact_quote": "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions",
+          "quote_sha256": "d3b6dda8772d58cb898f7845ef0cac15aa28e4c77699c52271b935f555a5e72d",
+          "effective_tree_ids": [
+            "T24"
+          ],
+          "effective_tax_ids": [
+            "T24.1"
+          ],
+          "conditions": [
+            "special case of laminar flow, where the friction between the pipe and the fluid is high, known as no slip boundary conditions"
+          ],
+          "origin_tier": "AUTO_EXTRACTED_FROM_SOURCE",
+          "matched_tokens": [
+            "special",
+            "laminar",
+            "flow",
+            "friction",
+            "pipe",
+            "fluid",
+            "slip",
+            "boundary"
+          ],
+          "match_score": 8
+        }
+      ],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "semantic_knowledge_match": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": false
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "SUCCESS",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-FRICTION",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": false
+        },
+        "uwg_generic_engine_execution": {
+          "executed": false,
+          "status": null,
+          "mode": null,
+          "contracts_chain": [],
+          "hops_count": 0,
+          "target_variable": null,
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": null,
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 6502.88,
+        "answer_text": "Native methods executed for this question:\n- [ESTABLISHED_FACT] COG-FRICTION (COGNITIVE) exécuté -> 0.5 (méthode COG-FRICTION)\nEach result keeps its epistemic status; nothing beyond these executed results is asserted.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 20210.57,
+        "answer_text": "Native methods executed for this question:\n- [ESTABLISHED_FACT] COG-FRICTION (COGNITIVE) exécuté -> 0.5 (méthode COG-FRICTION)\nEach result keeps its epistemic status; nothing beyond these executed results is asserted.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 15,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "uwg_generic_execution": null,
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "SUCCESS",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 15,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 3,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-FRICTION",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "4D36F4158CEB_UseCase_E2E.md",
+              "score": 220
+            },
+            {
+              "title": "4D36F4158CEB_USECASE_E2E_TRADING.md",
+              "score": 220
+            },
+            {
+              "title": "EB24459E5505_WORKFLOW.md",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "N3_NON_NUMERIC_HONEST_ABSTENTION_ABSENT_CONCEPT",
+      "kind": "NON_NUMERIC_ABSTENTION",
+      "domain_label": "Non-Numeric Honest Abstention (Absent concept -> zero fabrication, INSUFFICIENT_EVIDENCE)",
+      "question": "What is the hyper-exotic xenophotonic tachyonic lattice index of dark axion matter?",
+      "blind_output_sha256": "ce041921051e59fbeda25105b03498a93664f3950024b7b7c922bbcf29e56514",
+      "semantic_mobilized_hits": [],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "semantic_knowledge_match": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": false
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "MATH-MEMORY-INDEX",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": false
+        },
+        "uwg_generic_engine_execution": {
+          "executed": false,
+          "status": null,
+          "mode": null,
+          "contracts_chain": [],
+          "hops_count": 0,
+          "target_variable": null,
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": null,
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2868.3,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4000.62,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.\n\nUniversal World Graph consulted (read-only): no attested knowledge covers hyper-exotic, xenophotonic, tachyonic, lattice, index, dark, axion, matter; no explanation is invented.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 20,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [],
+          "cooperating_trees": []
+        },
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 8,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": null,
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_changed": false,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 20,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES",
+            "HONEST_ABSTENTION_PRESERVED_AFTER_UWG_CONSULTATION"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 3,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "MATH-MEMORY-INDEX",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": false,
+          "status": "NO_TX"
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "26C170E3D76E_graphiti_readonly_index.json",
+              "score": 120
+            },
+            {
+              "title": "4F168C081436_GRAPHITI_READONLY_INDEX_STATUS.txt",
+              "score": 120
+            },
+            {
+              "title": "98006139FAE4_GRAPHITI_READONLY_INDEX_STATUS.json",
+              "score": 120
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "N4_NEW_V132_2HOP_MOLAR_VOLUME_CHAIN",
+      "kind": "NUMERIC_MULTIHOP_V132",
+      "domain_label": "New V1.32 Auto-Extracted IUPAC 2-Hop Chain (m_mass + M_mol -> n_mol -> V_molar with g, g/mol, L)",
+      "question": "In chemistry metrology, for a sample of m_mass = 88 g with molar mass M_mol = 44 g/mol occupying V_gas = 50 L, what is the molar volume V_molar?",
+      "blind_output_sha256": "a3d687e722dd36c8b4655392ecfccf7f73f64d5603d2318efc7af30737f8c4aa",
+      "semantic_mobilized_hits": [],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "hops_count_match": true,
+          "uses_v132_extracted_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": true,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+          "mode": "MULTI_HOP_COMPOSITION",
+          "contracts_chain": [
+            "uwg_c129_moles_from_mass_molar_mass",
+            "uwg_auto132_chemistry__V_molar_ec274c35e2"
+          ],
+          "hops_count": 2,
+          "target_variable": "V_molar",
+          "final_value": 0.025,
+          "final_unit": "m^3/mol",
+          "validity_class": [
+            "STATIC_LAW"
+          ],
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 5211.36,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 6244.43,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_c129_moles_from_mass_molar_mass -> uwg_auto132_chemistry__V_molar_ec274c35e2) » — Statut: COMPOSED_CHAIN_EXECUTED_VALID | Résultat: V_molar=0.025 m^3/mol | Réciprocité symbolique: True | Classe: STATIC_LAW | Stabilité dynamique établie: False | Note:  | Termes: chemistry metrology for sample m_mass with molar mass m_mol  [nature : LAW_OR_EQUATION ; Tree34 : T03, T10, T11, T26] (source : uwg://v129/generic/v129_6c14c8acd380)\nReciprocal relation candidates from persisted UWG relations: 17 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 17,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_6c14c8acd380"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T03",
+            "T10",
+            "T11",
+            "T26"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T03",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T11",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T26",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_6c14c8acd380"
+        ],
+        "uwg_candidates_count": 9,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "COMPOSED_CHAIN_EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "target_variable": "V_molar",
+        "final_value": 0.025,
+        "final_unit": "m^3/mol",
+        "hops_count": 2,
+        "contracts_chain": [
+          "uwg_c129_moles_from_mass_molar_mass",
+          "uwg_auto132_chemistry__V_molar_ec274c35e2"
+        ],
+        "domains_crossed": [
+          "chemistry_metrology"
+        ],
+        "trees_crossed": [
+          "T11",
+          "T26",
+          "T03",
+          "T10"
+        ],
+        "full_chain_reciprocity_verified": true,
+        "propagated_hypotheses": [
+          "chemically_pure_single_species_or_known_mean_molar_mass",
+          "iupac_green_book_stoichiometric_definition_homogeneous_mixture"
+        ],
+        "propagated_limits": [
+          "M_mol must be strictly positive.",
+          "Conditions propres à la loi requises à chaque appel."
+        ],
+        "propagated_invariants": [
+          "mass_conservation_species",
+          "quantity_kind:POSITIVE_SCALAR_m^3/mol",
+          "law_level_conditions_verified",
+          "dimensional_homogeneity_pint"
+        ],
+        "validity_classes_crossed": [
+          "STATIC_LAW"
+        ],
+        "dynamic_stability_established": false,
+        "silent_defaults_used": false,
+        "is_valid": true,
+        "is_contradictory": false,
+        "hops": [
+          {
+            "hop_index": 1,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_c129_moles_from_mass_molar_mass",
+            "canonical_node_id": "b071ed16-bec8-5867-b94c-31f8abe364c9",
+            "label": "Metrology/Chemistry: Moles from Mass and Molar Mass",
+            "domain": "chemistry_metrology",
+            "tree_ids": [
+              "T11",
+              "T26"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "n_mol = m_mass / M_mol",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "m_mass": 0.088,
+              "M_mol": 0.044
+            },
+            "unit_conversions": [
+              "m_mass: 88.0 g -> 0.088 kg",
+              "M_mol: 44.0 g/mol -> 0.044 kg/mol"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "n_mol",
+            "output_value": 2.0,
+            "output_unit": "mol",
+            "reciprocity": {
+              "inverted_variable": "m_mass",
+              "original_value": 0.088,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "m_mass = M_mol*n_mol",
+              "recovered_value": 0.088,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:kg/mol"
+              ]
+            },
+            "hypotheses": [
+              "chemically_pure_single_species_or_known_mean_molar_mass"
+            ],
+            "limits": [
+              "M_mol must be strictly positive."
+            ],
+            "invariants_required": [
+              "mass_conservation_species"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "uwg:canonical:b071ed16-bec8-5867-b94c-31f8abe364c9"
+          },
+          {
+            "hop_index": 2,
+            "status": "EXECUTED_VALID",
+            "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+            "contract_id": "uwg_auto132_chemistry__V_molar_ec274c35e2",
+            "canonical_node_id": "c4b57929-12a8-51c6-af6b-04ac05b6fb38",
+            "label": "[Auto V1.32] mathematical_expression:c4b57929-12a",
+            "domain": "chemistry_metrology",
+            "tree_ids": [
+              "T03",
+              "T10"
+            ],
+            "relation_kind": "LAW_EQUATION",
+            "symbolic_equation": "V_molar = V_gas / n_mol",
+            "validity_class": "STATIC_LAW",
+            "dynamic_stability_established": false,
+            "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+            "inputs_si": {
+              "V_gas": 0.05,
+              "n_mol": 2.0
+            },
+            "unit_conversions": [
+              "V_gas: 50.0 L -> 0.05 m^3",
+              "n_mol: 2.0 mol (direct)"
+            ],
+            "explicit_assumptions_used": {},
+            "silent_defaults_used": false,
+            "output_variable": "V_molar",
+            "output_value": 0.025,
+            "output_unit": "m^3/mol",
+            "reciprocity": {
+              "inverted_variable": "V_gas",
+              "original_value": 0.05000000000000001,
+              "genuine_symbolic_inversion": true,
+              "copied_input_value": false,
+              "inverse_symbolic_formula": "V_gas = V_molar*n_mol",
+              "recovered_value": 0.05,
+              "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+              "status": "RECIPROCAL_VERIFIED",
+              "reciprocal_verified": true,
+              "cycle_detected": false,
+              "abs_diff": 0.0,
+              "rel_diff": 0.0
+            },
+            "dimensional_hygiene": {
+              "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+              "has_units": true,
+              "units_consistent": false,
+              "risk_flags": [
+                "DIMENSIONAL_MISMATCH:m^3/mol,m^3"
+              ]
+            },
+            "hypotheses": [
+              "iupac_green_book_stoichiometric_definition_homogeneous_mixture"
+            ],
+            "limits": [
+              "Conditions propres à la loi requises à chaque appel."
+            ],
+            "invariants_required": [
+              "quantity_kind:POSITIVE_SCALAR_m^3/mol",
+              "law_level_conditions_verified",
+              "dimensional_homogeneity_pint"
+            ],
+            "is_valid": true,
+            "is_contradictory": false,
+            "provenance": "v132:uwg:canonical:c4b57929-12a8-51c6-af6b-04ac05b6fb38 | quote_sha=392937833815"
+          }
+        ],
+        "mode": "MULTI_HOP_COMPOSITION",
+        "parameter_provenance": {
+          "m_mass": "CURRENT_QUESTION",
+          "M_mol": "CURRENT_QUESTION",
+          "V_gas": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 17,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "3D1ED100A50F_Plan d_Execution Industriel et Checklist de Forge Holistique P2+.docx",
+              "score": 220
+            },
+            {
+              "title": "1D74A90DB75C_obsidia_llmobsidien_response_layer_v0.json",
+              "score": 130
+            },
+            {
+              "title": "260E7CE19585_AUDIT_REVERSE_OS.md",
+              "score": 130
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "N5_NEW_V132_IUPAC_MOLALITY_NON_SI",
+      "kind": "NUMERIC_SINGLE_V132",
+      "domain_label": "New V1.32 Auto-Extracted IUPAC Molality (500 mmol solute in 250 g solvent -> 2.0 mol/kg)",
+      "question": "In chemistry metrology, for a solution with solute amount n_solute_mol = 500 mmol dissolved in solvent mass m_solvent_kg = 250 g, what is the molality b_molality?",
+      "blind_output_sha256": "ea9009d198772f521535d45b1dbcd1113060aaaded9d25ecf781a450eefa6e88",
+      "semantic_mobilized_hits": [],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "numeric_value_match": true,
+          "unit_match": true,
+          "uses_v132_extracted_law": true,
+          "genuine_reciprocity_verified": true,
+          "brody_status_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": true,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "SUCCESS",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "brody_native_checks_called": [
+            "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+            "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE"
+          ],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "EXECUTED_VALID",
+          "mode": "SINGLE_CONTRACT",
+          "contracts_chain": [
+            "uwg_auto132_chemistry__b_molality_702f1c4103"
+          ],
+          "hops_count": 1,
+          "target_variable": "b_molality",
+          "final_value": 2.0,
+          "final_unit": "mol/kg",
+          "validity_class": "STATIC_LAW",
+          "dynamic_stability_established": false,
+          "full_chain_reciprocity_verified": true,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3333.61,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "SUCCESS",
+        "receipt_execution_status": "SUCCESS",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 4782.81,
+        "answer_text": "Attested knowledge mobilized from the Universal World Graph (read-only, contract V1.20):\n- « Transformation générique UWG V1.29 (uwg_auto132_chemistry__b_molality_702f1c4103) » — Statut: EXECUTED_VALID | Résultat: b_molality=2.0 mol/kg | Réciprocité symbolique: True | Classe: STATIC_LAW | Stabilité dynamique établie: False | Note: Loi statique / relation d'état vérifiée sous conditions et unités SI. | Termes: chemis [nature : LAW_OR_EQUATION ; Tree34 : T03, T10] (source : uwg://v129/generic/v129_97a2224419ac)\nReciprocal relation candidates from persisted UWG relations: 17 (advisory, not verified).\nThese items are restated with their conditions and source; they are neither new proofs nor decisions, and nothing is extrapolated beyond them.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 17,
+        "uwg_b6_ingestion": {
+          "state_ids": [
+            "uwg:v129:v129_97a2224419ac"
+          ],
+          "appended": 1,
+          "packet_entry_count": 0,
+          "read_only": true
+        },
+        "uwg_tree_alignment": {
+          "brody_dominant_roots": [],
+          "aligned_items": [],
+          "knowledge_domain_roots": [
+            "T03",
+            "T10"
+          ],
+          "cooperating_trees": [
+            {
+              "tree": "T03",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            },
+            {
+              "tree": "T10",
+              "provenance": "UWG_KNOWLEDGE_DOMAIN_TREE"
+            }
+          ]
+        },
+        "uwg_selected_count": 1,
+        "uwg_selected_ids": [
+          "v129_97a2224419ac"
+        ],
+        "uwg_candidates_count": 9,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_readonly_client"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "EXECUTED_VALID",
+        "execution_origin": "UWG_GENERIC_ENGINE_EXECUTION",
+        "contract_id": "uwg_auto132_chemistry__b_molality_702f1c4103",
+        "canonical_node_id": "1ec2630c-8ea9-54fd-8500-494dac4f47ff",
+        "label": "[Auto V1.32] mathematical_expression:1ec2630c-8ea",
+        "domain": "chemistry_metrology",
+        "tree_ids": [
+          "T03",
+          "T10"
+        ],
+        "relation_kind": "LAW_EQUATION",
+        "symbolic_equation": "b_molality = n_solute_mol / m_solvent_kg",
+        "validity_class": "STATIC_LAW",
+        "dynamic_stability_established": false,
+        "epistemic_caveat_fr": "Loi statique / relation d'état vérifiée sous conditions et unités SI.",
+        "inputs_si": {
+          "m_solvent_kg": 0.25,
+          "n_solute_mol": 0.5
+        },
+        "unit_conversions": [
+          "m_solvent_kg: 250.0 g -> 0.25 kg",
+          "n_solute_mol: 500.0 mmol -> 0.5 mol"
+        ],
+        "explicit_assumptions_used": {},
+        "silent_defaults_used": false,
+        "output_variable": "b_molality",
+        "output_value": 2.0,
+        "output_unit": "mol/kg",
+        "reciprocity": {
+          "inverted_variable": "m_solvent_kg",
+          "original_value": 0.25,
+          "genuine_symbolic_inversion": true,
+          "copied_input_value": false,
+          "inverse_symbolic_formula": "m_solvent_kg = n_solute_mol/b_molality",
+          "recovered_value": 0.25,
+          "verified_via": "BRODY_NATIVE:COG-RECIPROCAL-OUROBOROS",
+          "status": "RECIPROCAL_VERIFIED",
+          "reciprocal_verified": true,
+          "cycle_detected": false,
+          "abs_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "dimensional_hygiene": {
+          "verified_via": "BRODY_NATIVE:WORLD-DIMENSIONAL-HYGIENE",
+          "has_units": true,
+          "units_consistent": false,
+          "risk_flags": [
+            "DIMENSIONAL_MISMATCH:mol/kg"
+          ]
+        },
+        "hypotheses": [
+          "iupac_green_book_stoichiometric_definition_homogeneous_mixture"
+        ],
+        "limits": [
+          "Conditions propres à la loi requises à chaque appel."
+        ],
+        "invariants_required": [
+          "quantity_kind:NON_NEG_mol/kg",
+          "law_level_conditions_verified",
+          "dimensional_homogeneity_pint"
+        ],
+        "is_valid": true,
+        "is_contradictory": false,
+        "provenance": "v132:uwg:canonical:1ec2630c-8ea9-54fd-8500-494dac4f47ff | quote_sha=8d1557f61db3",
+        "mode": "SINGLE_CONTRACT",
+        "hops_count": 1,
+        "contracts_chain": [
+          "uwg_auto132_chemistry__b_molality_702f1c4103"
+        ],
+        "domains_crossed": [
+          "chemistry_metrology"
+        ],
+        "trees_crossed": [
+          "T03",
+          "T10"
+        ],
+        "final_value": 2.0,
+        "final_unit": "mol/kg",
+        "full_chain_reciprocity_verified": true,
+        "parameter_provenance": {
+          "n_solute_mol": "CURRENT_QUESTION",
+          "m_solvent_kg": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "SUCCESS",
+          "status_changed": true,
+          "b6_states_appended": 1,
+          "uwg_items_selected_in_brody": 1,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 17,
+          "contradiction_preserved_triggered": false,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONCLUSION_TRANSITION_INSUFFICIENT_EVIDENCE_TO_SUCCESS_WITH_UWG_PREMISES",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_AND_EXECUTED",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 1,
+          "executed_method_ids": [
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "NONE",
+          "is_safe_to_apply": true,
+          "rejection_reasons": [],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer approved: experience invariants and calibration align with task.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_TRANSFER_APPROVED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=NONE, safe=True, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "E1985B1F79B2_02_PEPITE_P157__Suspense_incertitude_de_resolution.md",
+              "score": 220
+            },
+            {
+              "title": "E1985B1F79B2_P157__Suspense_incertitude_de_resolution.md",
+              "score": 220
+            },
+            {
+              "title": "EFAD69088E29_02_PEPITE_P152__Resolution_du_conflit.md",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 0,
+          "unresolved_kinds": [],
+          "eligible_roles_routed": [],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 0,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "B7_RECEIVED_NO_UNRESOLVED_STATE",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 0 demande(s) non résolue(s) (aucune), rôles=[], validés=0/rejetés=0."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 8,
+          "packet_unknowns_count": 0,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    },
+    {
+      "case_id": "N6_NEW_V132_MOLALITY_NEGATIVE_SOLUTE_CONTRADICTION",
+      "kind": "NUMERIC_COUNTEREXAMPLE_V132",
+      "domain_label": "Counter-Example on New V1.32 IUPAC Molality (negative solute moles -> REJECTED + CONTRADICTION)",
+      "question": "In chemistry metrology, for a solution with negative solute n_solute_mol = -2 mol in solvent mass m_solvent_kg = 1 kg, what is the molality b_molality?",
+      "blind_output_sha256": "1fe581633a63e6aa16b43cf365ecd5c26021370cd2aa0afb7cffbc84f9bb4fae",
+      "semantic_mobilized_hits": [],
+      "evaluation": {
+        "passed": true,
+        "checks": {
+          "uwg_status_match": true,
+          "zero_silent_defaults": true,
+          "contradiction_flagged": true,
+          "brody_status_match": true,
+          "world_physique_gate_match": true
+        },
+        "four_stage_measurement": {
+          "stage_1_reception": true,
+          "stage_2_native_selection": true,
+          "stage_3_native_execution": false,
+          "stage_4_effective_response_influence": true,
+          "uwg_engine_executed": true
+        },
+        "used_in_reasoning_attested": true
+      },
+      "used_in_reasoning_attested": true,
+      "execution_attribution": {
+        "strict_separation_enforced": true,
+        "native_brody_execution": {
+          "executed": true,
+          "pipeline_status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "pipeline_status_with_uwg": "CONTRADICTION_PRESERVED",
+          "pipeline_consequence_observed": true,
+          "self_selected_methods": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "self_executed_methods": [],
+          "brody_native_checks_called": [],
+          "native_translator_roundtrip": true
+        },
+        "uwg_generic_engine_execution": {
+          "executed": true,
+          "status": "REJECTED_BOUND_OR_INVARIANT_VIOLATION",
+          "mode": "SINGLE_CONTRACT",
+          "contracts_chain": [
+            "uwg_auto132_chemistry__b_molality_702f1c4103"
+          ],
+          "hops_count": 1,
+          "target_variable": null,
+          "final_value": null,
+          "final_unit": null,
+          "validity_class": "STATIC_LAW",
+          "dynamic_stability_established": null,
+          "full_chain_reciprocity_verified": false,
+          "silent_defaults_used": false,
+          "session_memory_params_used": []
+        }
+      },
+      "without_uwg": {
+        "turn_index": 1,
+        "status": "INSUFFICIENT_EVIDENCE",
+        "receipt_execution_status": "INSUFFICIENT_EVIDENCE",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 2907.66,
+        "answer_text": "Preuves insuffisantes dans le corpus mémoire pour conclure. Inconnus exposés sans hallucination.",
+        "dominant_trees": [],
+        "contradictions": [],
+        "reciprocal_signal_status": "BLOCKED_NO_RELATION_PRODUCER",
+        "reciprocal_candidate_count": 0,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "with_uwg": {
+        "turn_index": 1,
+        "status": "CONTRADICTION_PRESERVED",
+        "receipt_execution_status": "CONTRADICTION_PRESERVED",
+        "is_native_correct": true,
+        "is_justified_refusal": true,
+        "qwen_fallback_used": false,
+        "execution_time_ms": 3206.66,
+        "answer_text": "Contradiction détectée dans les prémisses : mise en réserve conservatoire (fail-closed, aucune hallucination).",
+        "dominant_trees": [],
+        "contradictions": [
+          "uwg:v129:v129_c389b445f8b6",
+          "uwg:v129:v129_c389b445f8b6:BOUND_VIOLATED:n_solute_mol=-2.0 must satisfy >= 0"
+        ],
+        "reciprocal_signal_status": "RECIPROCAL_CANDIDATES_FROM_UWG_PERSISTED_RELATIONS",
+        "reciprocal_candidate_count": 16,
+        "uwg_b6_ingestion": null,
+        "uwg_tree_alignment": null,
+        "uwg_selected_count": 0,
+        "uwg_selected_ids": [],
+        "uwg_candidates_count": 0,
+        "uwg_modules_invoked": [
+          "brody.cognition.shazam",
+          "brody.cognition.trees",
+          "brody.memory.memzum",
+          "brody.reasoning.evidence_reasoner",
+          "brody.knowledge.uwg_contract_consumers",
+          "brody.cognition.uwg_exploration.reciprocal_candidate",
+          "brody.reasoning.evidence_reasoner"
+        ]
+      },
+      "uwg_generic_execution": {
+        "status": "REJECTED_BOUND_OR_INVARIANT_VIOLATION",
+        "contract_id": "uwg_auto132_chemistry__b_molality_702f1c4103",
+        "canonical_node_id": "1ec2630c-8ea9-54fd-8500-494dac4f47ff",
+        "label": "[Auto V1.32] mathematical_expression:1ec2630c-8ea",
+        "domain": "chemistry_metrology",
+        "tree_ids": [
+          "T03",
+          "T10"
+        ],
+        "validity_class": "STATIC_LAW",
+        "inputs_si": {
+          "m_solvent_kg": 1.0,
+          "n_solute_mol": -2.0
+        },
+        "unit_conversions": [
+          "m_solvent_kg: 1.0 kg (direct)",
+          "n_solute_mol: -2.0 mol (direct)"
+        ],
+        "violations": [
+          "BOUND_VIOLATED:n_solute_mol=-2.0 must satisfy >= 0"
+        ],
+        "is_valid": false,
+        "is_contradictory": true,
+        "silent_defaults_used": false,
+        "reason_fr": "Rejet scientifique : BOUND_VIOLATED:n_solute_mol=-2.0 must satisfy >= 0.",
+        "mode": "SINGLE_CONTRACT",
+        "hops_count": 1,
+        "contracts_chain": [
+          "uwg_auto132_chemistry__b_molality_702f1c4103"
+        ],
+        "domains_crossed": [
+          "chemistry_metrology"
+        ],
+        "trees_crossed": [
+          "T03",
+          "T10"
+        ],
+        "final_value": null,
+        "final_unit": null,
+        "full_chain_reciprocity_verified": false,
+        "parameter_provenance": {
+          "n_solute_mol": "CURRENT_QUESTION",
+          "m_solvent_kg": "CURRENT_QUESTION"
+        },
+        "session_memory_params_used": []
+      },
+      "organ_receipts": {
+        "BRODY_MEGA11": {
+          "organ_id": "BRODY_MEGA11",
+          "status": "BRODY_USED_IN_REASONING_ATTESTED",
+          "live_executed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "used_in_reasoning_attested": true,
+          "status_without_uwg": "INSUFFICIENT_EVIDENCE",
+          "status_with_uwg": "CONTRADICTION_PRESERVED",
+          "status_changed": true,
+          "b6_states_appended": 0,
+          "uwg_items_selected_in_brody": 0,
+          "reciprocal_producer_lifted": true,
+          "reciprocal_candidate_count": 16,
+          "contradiction_preserved_triggered": true,
+          "evidence_reasoner_invoked": false,
+          "observable_effects": [
+            "CONTRADICTION_PRESERVED_TRIGGERED_BY_UWG_B6_LIMIT",
+            "RECIPROCAL_PRODUCER_LIFTED_FROM_BLOCKED_TO_UWG_CANDIDATES"
+          ]
+        },
+        "BRODY_NATIVE_SELF_SELECTION": {
+          "execution_origin": "NATIVE_BRODY_EXECUTION",
+          "live_executed": true,
+          "status": "BRODY_SELF_SELECTED_ONLY",
+          "selected_count": 2,
+          "selected_method_ids": [
+            "REASON-EVIDENCE",
+            "COG-RECIPROCAL-OUROBOROS"
+          ],
+          "executed_count": 0,
+          "executed_method_ids": [],
+          "advisory_only": true,
+          "decision_authority": "KX108_ONLY"
+        },
+        "WORLD_PHYSIQUE": {
+          "organ_id": "WORLD_PHYSIQUE",
+          "live_executed": true,
+          "workspace": "brody-world-physique-obsidien-",
+          "transfer_risk_level": "MILD_RISK",
+          "is_safe_to_apply": false,
+          "rejection_reasons": [
+            "INSUFFICIENT_CALIBRATION: Experience confidence (0.35) is below safe threshold 0.60"
+          ],
+          "colliding_counter_examples": [],
+          "epistemic_recommendation": "Transfer halted: risk of negative transfer or boundary contradiction detected.",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "WP_NEGATIVE_TRANSFER_REJECTED",
+          "detail_fr": "World Physique NegativeTransferDetectorV1 : risque=MILD_RISK, safe=False, collisions=0."
+        },
+        "NATIVE_TRANSLATOR": {
+          "organ_id": "NATIVE_TRANSLATOR",
+          "live_executed": true,
+          "source_format": "uwg_v128_symbolic_law",
+          "roundtrip_equal": true,
+          "status": "TRANSLATOR_ROUNDTRIP_VERIFIED",
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "detail_fr": "Traducteur natif Brody (TR-EXPR-INTEROP normalize_expression_roundtrip) : roundtrip_equal=True."
+        },
+        "GMS_21D": {
+          "organ_id": "GMS_21D",
+          "live_executed": true,
+          "transition_present": false,
+          "transition_verified": false,
+          "projected_via_trajectory_adapter_direct": false,
+          "previous_turn_index": null,
+          "current_turn_index": null,
+          "drift_magnitude_l1": null,
+          "dominant_trees_brody": [],
+          "transition_differs_with_uwg": false,
+          "stage_1_reception": true,
+          "stage_2_selection": false,
+          "stage_3_utilization": false,
+          "stage_4_observable_consequence": false,
+          "status": "GMS_TURN1_INITIALIZED",
+          "detail_fr": "Tour 1 de session (vecteur GMS 21D initialisé ; transition vérifiée à partir du tour 2)."
+        },
+        "NATIVE_MEMORY_CAP_MEM_01": {
+          "organ_id": "NATIVE_MEMORY_CAP_MEM_01",
+          "live_executed": true,
+          "index_records_total": 3267,
+          "all_records_non_authoritative": true,
+          "matched_memory_records_count": 5,
+          "matched_memory_sample": [
+            {
+              "title": "E1985B1F79B2_02_PEPITE_P157__Suspense_incertitude_de_resolution.md",
+              "score": 220
+            },
+            {
+              "title": "E1985B1F79B2_P157__Suspense_incertitude_de_resolution.md",
+              "score": 220
+            },
+            {
+              "title": "EFAD69088E29_02_PEPITE_P152__Resolution_du_conflit.md",
+              "score": 220
+            }
+          ],
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "MEMORY_RECORDS_CORROBORATED",
+          "detail_fr": "CAP-MEM-01 consulté sur 3267 fiches réelles : 5 fiche(s) non-autoritaires retrouvée(s)."
+        },
+        "B7_TRANSLATOR": {
+          "organ_id": "B7_TRANSLATOR",
+          "live_executed": true,
+          "entries_received": 6,
+          "unresolved_requests_detected": 1,
+          "unresolved_kinds": [
+            "CONTRADICTION"
+          ],
+          "eligible_roles_routed": [
+            "CRITIC",
+            "COMPARATOR"
+          ],
+          "candidates_proposed": 0,
+          "candidates_accepted": 0,
+          "candidates_rejected": 1,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "status": "B7_UNRESOLVED_DETECTED_AND_ROUTED",
+          "detail_fr": "B7 réel exécuté : 6 StateEntry reçus, 1 demande(s) non résolue(s) (CONTRADICTION), rôles=['CRITIC', 'COMPARATOR'], validés=0/rejetés=1."
+        },
+        "P1_ADAPTERS": {
+          "organ_id": "P1_ADAPTERS",
+          "live_executed": true,
+          "adapters": [
+            "CAP-ORCH-01",
+            "CAP-CTX-01",
+            "CAP-COMP-01"
+          ],
+          "intent_guard": null,
+          "packet_state_delta": 9,
+          "packet_unknowns_count": 1,
+          "sources_lines_changed": true,
+          "qualification_lines_changed": true,
+          "stage_1_reception": true,
+          "stage_2_selection": true,
+          "stage_3_utilization": true,
+          "stage_4_observable_consequence": true,
+          "note_honesty": "Vérification adaptateurs P1 uniquement (ne promeut JAMAIS USED_IN_REASONING à la place de Brody).",
+          "status": "P1_CONSUMED_WITH_DELTA"
+        }
+      }
+    }
+  ],
+  "governance": {
+    "canonical_db_mutated": false,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "kx108_authority": "UNCHANGED"
+  }
+}

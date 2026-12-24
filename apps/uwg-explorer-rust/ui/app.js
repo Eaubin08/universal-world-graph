@@ -2231,6 +2231,53 @@
         '</div>';
     }
 
+    // V1.32 Autonomous Cumulative Acquisition & Deep Semantic Propagation Panel (Resume Proof, Auto Senses, Non-Calculable Mobilizable Knowledge, Strict Anti-Ouroboros 3-State Chains, 6 Numeric+Non-Numeric Cases)
+    const acq32 = data.autonomous_acquisition_v132 || {};
+    const cases32 = acq32.blind_qualification_cases || [];
+    const bsum32 = acq32.blind_qualification_summary || {};
+    if (cases32.length || acq32.status === "OK") {
+      const ch32 = acq32.chains_3state_counts || {};
+      const orig32 = acq32.senses_by_origin_tier || {};
+      const mat32 = acq32.clauses_by_maturity_level || {};
+      const trees32 = Object.keys(acq32.ventilated_by_effective_tree34 || {});
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(45,212,191,0.55);">' +
+          '<div class="chain-kicker">Acquisition autonome V1.32 · Numérique &amp; Non numérique (' + (bsum32.blind_cases_passed || 0) + '/' + (bsum32.blind_cases_total || cases32.length) + ' PASS · 4 étapes R/S/E/I)</div>' +
+          cases32.map(c => {
+            const eu = c.uwg_generic_execution || {};
+            const fs = (c.evaluation && c.evaluation.four_stage_measurement) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const semHits = c.semantic_mobilized_hits || [];
+            const valStr = eu.final_value != null
+              ? (String(eu.final_value) + " " + (eu.final_unit || "")).trim()
+              : (semHits.length ? ("Citation (" + semHits.length + " hit)") : (eu.status || "ABSTAIN"));
+            const fstr = (fs.stage_1_reception ? "1" : "0") + "/" + (fs.stage_2_native_selection ? "1" : "0") + "/" + (fs.stage_3_native_execution ? "1" : "0") + "/" + (fs.stage_4_effective_response_influence ? "1" : "0");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(45,212,191,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span>' +
+                '<span class="tag t-proof">R/S/E/I ' + fstr + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">Type : <code>' + esc(c.kind || "—") + '</code> · Résultat : <code>' + esc(valStr) + '</code></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Boucle cumulative V1.32 · Reprise atomique, Anti-Ouroboros &amp; Tree34 effectifs</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Sens auto : ' + (orig32.AUTO_EXTRACTED_FROM_SOURCE || 0) + ' (réf. hist. ' + (orig32.HISTORICAL_MANUAL_REFERENCE || 0) + ')</span>' +
+            '<span class="tag t-law">L4 V1.32 : +' + (acq32.l4_new_contracts_v132_count || 0) + ' (total ' + (acq32.total_operational_contracts_v129_to_v132 || 0) + ')</span>' +
+            '<span class="tag t-proof">Non calculables préservées : ' + (acq32.semantic_mobilizable_total || 0) + '</span>' +
+            '<span class="tag t-conf">Chaînes E2E : ' + (ch32.chain_executed_end_to_end_total || 0) + ' · Cycles AO rejetés : ' + (ch32.anti_ouroboros_rejections_total || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Reprise atomique :</b> <code>' + esc(acq32.convergence_status || "—") + '</code> (' + (acq32.total_checkpoints_persisted || 0) + ' checkpoints SHA-256, <code>resume_verified=' + String(Boolean(bsum32.resume_without_data_loss_verified)) + '</code>) · <b>L2 retenues (cond. loi manquante) :</b> <b>' + (mat32.L2_DIMENSIONALLY_CONSISTENT_ONLY || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>Arbres Tree34 effectifs (' + trees32.length + ' arbres réels, zéro défaut T11/T12/T26)</b>' +
+            '<div class="muted" style="font-size:0.7rem;"><code>' + esc(trees32.join(", ")) + '</code> · Chaînes candidates <b>' + (ch32.chain_candidates_total || 0) + '</b> → composées vérifiées <b>' + (ch32.chain_composed_verified_total || 0) + '</b> → exécutées E2E <b>' + (ch32.chain_executed_end_to_end_total || 0) + '</b> · FREEZE=HOLD.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.31 Semantic & Dimensional Lexicon Acquisition Panel (7-Cause Inventory, Multi-Sense Disambiguation, L1->L4, Signed Vars, Recused Analogies)
     const sem31 = data.semantic_acquisition_v131 || {};
     const pt31 = sem31.progression_totals || {};

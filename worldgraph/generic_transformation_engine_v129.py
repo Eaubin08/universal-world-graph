@@ -141,6 +141,9 @@ def _check_bound(var_name: str, val: float, bound_spec: str) -> tuple[bool, str 
     if spec == "0<x<=1":
         ok = 0.0 < val <= 1.0
         return ok, (None if ok else f"BOUND_VIOLATED:{var_name}={val} must satisfy 0 < {var_name} <= 1")
+    if spec == "0<=x<=1":
+        ok = 0.0 <= val <= 1.0
+        return ok, (None if ok else f"BOUND_VIOLATED:{var_name}={val} must satisfy 0 <= {var_name} <= 1")
     if spec == "0<=x<=90":
         ok = 0.0 <= val <= 90.0
         return ok, (None if ok else f"BOUND_VIOLATED:{var_name}={val} must satisfy 0 <= {var_name} <= 90")
@@ -182,6 +185,7 @@ def convert_unit_pint(value: float, from_unit: str | None, to_unit: str) -> tupl
         "C/m^2": "coulomb/meter**2", "N*m": "newton*meter", "m/s^2": "meter/second**2",
         "kg*m/s": "kilogram*meter/second", "J/(kg*K)": "joule/(kilogram*kelvin)",
         "1/m^3": "1/meter**3", "W/m^2": "watt/meter**2", "m^3/kg": "meter**3/kilogram",
+        "m^3/mol": "meter**3/mole", "mol/m^3": "mole/meter**3", "mol/kg": "mole/kilogram",
     }
     fu_p = alias.get(fu, fu)
     tu_p = alias.get(tu, tu)
