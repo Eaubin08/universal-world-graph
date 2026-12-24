@@ -1,0 +1,121 @@
+{
+  "version": "1.38",
+  "generated_at": "2026-12-24T04:57:12.665227+00:00",
+  "duration_seconds": 46.54,
+  "summary": {
+    "all_v138_proofs_passed": true,
+    "artificial_4h_50k_caps_removed": true,
+    "eight_hour_campaign_test_clock_verified": true,
+    "honest_convergence_zero_fabrication_verified": true,
+    "live_retroactive_lock_lift_verified": true,
+    "zero_restart_world_graph_retroactive_visibility": true,
+    "clickable_comprehension_journal_verified": true,
+    "native_rust_v138_window_capture_verified": true,
+    "canonical_db_intact": true,
+    "canonical_db_bytes": 3494367232,
+    "external_network_attempts": 0,
+    "freeze_mutations": "HOLD",
+    "write_release": "HOLD",
+    "release": "HOLD",
+    "kx108_authority": "UNCHANGED"
+  },
+  "proof_1_uncapped_8h_test_clock": {
+    "passed": true,
+    "items_75k_unclamped": 75000,
+    "duration_8h_unclamped_s": 28800,
+    "duration_8h_item_cap": 0,
+    "paused_at_simulated_4h": true,
+    "resumed_cleanly_at_4h": true,
+    "completed_at_simulated_8h_status": "COMPLETED_MAX_DURATION",
+    "completed_elapsed_s": 28803.39,
+    "items_examined_in_test_steps": 20,
+    "six_way_epistemic_separation": {
+      "parcouru": 20,
+      "extrait": 8,
+      "corrobore": 0,
+      "calcule": 0,
+      "integre": 10,
+      "utilise_brody": 0,
+      "note": "Séparation stricte V1.38 : une affirmation issue d'une seule source reste extrait/candidat, jamais fait validé ; calcule et utilise_brody ne comptent que les exécutions réelles attestées."
+    },
+    "markdown_report_chars": 4466
+  },
+  "proof_2_honest_convergence": {
+    "passed": true,
+    "fabricated_units": 0,
+    "convergence_logged": true,
+    "convergence_headline": "Convergence honnête atteinte sur le patrimoine autorisé"
+  },
+  "proof_3_live_retroactive_campaign": {
+    "campaign_id": "camp138_20261224T045640525_471620",
+    "campaign_status": "COMPLETED_MAX_ITEMS",
+    "retro_reevaluated": 13,
+    "locks_lifted": 13,
+    "bridges_created": 12,
+    "old_locked_unit_id": "u135_34fc6c097d8fa8",
+    "new_trigger_unit_id": "u135_80b0573a2a8d85",
+    "before_trees": [],
+    "after_trees": [
+      "T05",
+      "T12"
+    ],
+    "after_attachment_status": "RETROACTIVELY_ATTACHED_V138",
+    "retroactive_relations_count": 1,
+    "retroactive_proofs_count": 1,
+    "verrou_leve_journal_headline": "Verrou levé rétroactivement : Thermoacoustic standing-wave resonance in narrow capillary tubes",
+    "six_way_epistemic_separation": {
+      "parcouru": 14,
+      "extrait": 4,
+      "corrobore": 0,
+      "calcule": 0,
+      "integre": 29,
+      "utilise_brody": 0,
+      "note": "Séparation stricte V1.38 : une affirmation issue d'une seule source reste extrait/candidat, jamais fait validé ; calcule et utilise_brody ne comptent que les exécutions réelles attestées."
+    },
+    "comprehension_log_entries_count": 34,
+    "workspace_version": "1.38"
+  },
+  "proof_4_ui_and_native_rust": {
+    "cdp_verification": {
+      "passed": true,
+      "learning_tab_state": {
+        "active": true,
+        "has8h": true,
+        "hasJournal": true,
+        "hasVerrouLeve": true,
+        "hasMesCampagnes": true
+      },
+      "preset_8h_click_state": {
+        "mode": "MAX_DURATION",
+        "val": "8",
+        "unit": "3600",
+        "secs": 28800
+      },
+      "world_graph_retro_state": {
+        "inUni": true,
+        "hasRetroRel": true,
+        "hasRetroAtt": true,
+        "title": "Thermoacoustic standing-wave resonance in narrow capillary tubes"
+      },
+      "learning_journal_screenshot": "artifacts/v1.38/v138_tab_learning_journal.png",
+      "world_graph_retro_screenshot": "artifacts/v1.38/v138_world_graph_retroactive_unit.png"
+    },
+    "native_rust_window": {
+      "passed": true,
+      "window_title": "Universal World Graph — Knowledge Explorer V1.38 (Apprentissage Continu, Boucle Rétroactive & Journal de Compréhension)",
+      "native_learning_capture": {
+        "window_size": [
+          1456,
+          959
+        ],
+        "print_window_ok": true,
+        "screenshot_file": "artifacts/v1.38/v138_native_rust_window_learning.png",
+        "screenshot_bytes": 126895,
+        "dark_theme_pixel_ratio": 0.8843,
+        "bright_white_pixel_ratio": 0.0426,
+        "green_p1_accent_ratio": 0.0103,
+        "styled_dark_ui_confirmed": true
+      }
+    }
+  }
+}

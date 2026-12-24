@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universal World Graph — Knowledge Explorer V1.37</title>
+  <title>Universal World Graph — Knowledge Explorer V1.38</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -14,7 +14,7 @@
       <div class="brand" id="btnHomeBrand" title="Accueil — Constellation &amp; 34 arbres fondateurs">
         <span class="brand-dot"></span>
         <h1>Universal World Graph</h1>
-        <span class="brand-sub">Explorateur Tree34 · V1.37</span>
+        <span class="brand-sub">Explorateur Tree34 · V1.38</span>
       </div>
 
       <!-- 3 MAIN SPACES (Vision globale, Stack Obsidia, Apprentissage autonome indépendant) -->
@@ -358,43 +358,44 @@
         <!-- FOUNDER DURATION / ITEM COUNT PARAMETERS -->
         <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.2);margin-bottom:8px;">
           <div>
-            <label for="lrnStopMode" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Condition d'arrêt</label>
+            <label for="lrnStopMode" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Condition d'arrêt (choisie par le fondateur)</label>
             <select id="lrnStopMode" style="padding:6px 9px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);">
-              <option value="MAX_ITEMS" selected>Nombre d'éléments</option>
-              <option value="MAX_DURATION">Durée fixée</option>
-              <option value="ITEMS_AND_DURATION">Double limite (Éléments ou Durée)</option>
+              <option value="MAX_DURATION" selected>Durée choisie (sans plafond)</option>
+              <option value="MAX_ITEMS">Nombre d'éléments choisi</option>
+              <option value="ITEMS_AND_DURATION">Double limite (Durée ou Éléments)</option>
             </select>
           </div>
           <div>
-            <label for="lrnMaxItems" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Nombre d'éléments à traiter</label>
-            <input type="number" id="lrnMaxItems" min="5" max="50000" value="60" style="width:110px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+            <label for="lrnMaxItems" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Limite d'éléments (optionnel)</label>
+            <input type="number" id="lrnMaxItems" min="5" value="150" style="width:115px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
           </div>
           <div>
-            <label for="lrnMaxDurVal" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Durée maximale</label>
+            <label for="lrnMaxDurVal" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Durée choisie (5 min, 4 h, 8 h+)</label>
             <div style="display:flex;gap:4px;">
-              <input type="number" id="lrnMaxDurVal" min="3" max="14400" value="2" style="width:74px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+              <input type="number" id="lrnMaxDurVal" min="1" value="5" style="width:74px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
               <select id="lrnMaxDurUnit" style="padding:6px 7px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);">
+                <option value="3600">heures</option>
                 <option value="60" selected>min</option>
                 <option value="1">sec</option>
               </select>
             </div>
           </div>
           <div>
-            <label for="lrnBatchSize" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Taille de lot</label>
-            <input type="number" id="lrnBatchSize" min="5" max="50" value="20" style="width:72px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+            <label for="lrnBatchSize" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Lot technique</label>
+            <input type="number" id="lrnBatchSize" min="5" max="100" value="20" style="width:72px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
           </div>
           <div>
             <label for="lrnMinDisk" class="muted" style="display:block;font-size:0.73rem;margin-bottom:3px;">Seuil disque libre (GB)</label>
-            <input type="number" id="lrnMinDisk" min="2" max="100" step="0.5" value="10" style="width:76px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
+            <input type="number" id="lrnMinDisk" min="2" max="200" step="0.5" value="10" style="width:76px;padding:6px 8px;border-radius:8px;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,0.35);" />
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
             <span class="muted" style="font-size:0.72rem;">Préréglages :</span>
-            <button class="starter-chip" data-lrn-preset="items:40">40 élém.</button>
-            <button class="starter-chip" data-lrn-preset="items:150">150 élém.</button>
-            <button class="starter-chip" data-lrn-preset="items:500">500 élém.</button>
-            <button class="starter-chip" data-lrn-preset="dur:60">1 min</button>
             <button class="starter-chip" data-lrn-preset="dur:300">5 min</button>
-            <button class="starter-chip" data-lrn-preset="dur:900">15 min</button>
+            <button class="starter-chip" data-lrn-preset="dur:3600">1 h</button>
+            <button class="starter-chip" data-lrn-preset="dur:14400">4 h</button>
+            <button class="starter-chip" data-lrn-preset="dur:28800">8 h</button>
+            <button class="starter-chip" data-lrn-preset="items:150">150 élém.</button>
+            <button class="starter-chip" data-lrn-preset="items:1000">1 000 élém.</button>
           </div>
         </div>
 

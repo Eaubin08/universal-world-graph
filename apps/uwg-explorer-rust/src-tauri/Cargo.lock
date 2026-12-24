@@ -3560,7 +3560,7 @@ dependencies = [
 
 [[package]]
 name = "uwg-knowledge-explorer"
-version = "1.37.0"
+version = "1.38.0"
 dependencies = [
  "reqwest 0.12.28",
  "serde",

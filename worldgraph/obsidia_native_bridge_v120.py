@@ -291,7 +291,7 @@ def navigate_tree34_v120(
                 pass
             return {
                 "status": "OK",
-                "version": "1.37",
+                "version": "1.38",
                 "read_only": True,
                 "autonomous_learning_live_summary": auto_live_sum,
                 "total_taxonomy_nodes": len(all_nodes),
@@ -527,7 +527,7 @@ def inspect_object_v121(
     max_relations: int = 18,
 ) -> dict[str, Any]:
     """Full V1.21+V1.37 object detail grounded in V1.18 + V1.19 + canonical DB + stabilized autonomous derived layer."""
-    # V1.37: Allow inspecting newly stabilized autonomous acquisitions (`u135_*`) directly in Vision globale WITHOUT restart!
+    # V1.37–V1.38: Allow inspecting newly stabilized autonomous acquisitions (`u135_*`) AND their retroactive relations/proofs directly in Vision globale WITHOUT restart!
     if str(node_id).startswith("u135_"):
         try:
             from .autonomous_daemon_v135 import DEFAULT_V135_STATE_DIR
@@ -539,7 +539,7 @@ def inspect_object_v121(
                         """
                         SELECT unit_id, title, domain, source_text_verbatim, epistemic_stratum, status,
                                promotion_gate, conditions_json, hypotheses_json, independent_sources_json,
-                               effective_tree_ids_json, derived_branch_ids_json, created_at
+                               effective_tree_ids_json, derived_branch_ids_json, created_at, attachment_status
                         FROM v135_units WHERE unit_id=?
                         """,
                         (node_id,),
@@ -548,22 +548,90 @@ def inspect_object_v121(
                         trees = json.loads(urow[10] or "[]")
                         srcs = json.loads(urow[9] or "[]")
                         conds = json.loads(urow[7] or "[]") + json.loads(urow[8] or "[]")
-                        atts = [{"tax_id": t, "name_fr": f"Arbre {t}", "verification_tier": "CONFIRMED_MULTI_EVIDENCE"} for t in trees]
+                        att_status = urow[13] or "ATTACHED"
+                        tier_lbl = "RETROACTIVELY_ATTACHED_V138" if att_status == "RETROACTIVELY_ATTACHED_V138" else "CONFIRMED_MULTI_EVIDENCE"
+                        atts = [{"tax_id": t, "name_fr": f"Arbre {t}", "verification_tier": tier_lbl} for t in trees]
+
+                        # Load real derived & retroactive relations touching this unit!
+                        rels_out: list[dict[str, Any]] = []
+                        rel_rows = c35.execute(
+                            """
+                            SELECT rel_id, source_unit_id, target_unit_id, relation_type, directionality, independent_evidence_json
+                            FROM v135_relations
+                            WHERE source_unit_id=? OR target_unit_id=?
+                            ORDER BY created_at DESC LIMIT ?
+                            """,
+                            (node_id, node_id, max_relations),
+                        ).fetchall()
+                        for rid, suid, tuid, rtype, rdir, evj in rel_rows:
+                            other_id = tuid if suid == node_id else suid
+                            orow = c35.execute("SELECT title, effective_tree_ids_json FROM v135_units WHERE unit_id=?", (other_id,)).fetchone()
+                            otitle = orow[0] if orow else other_id
+                            otrees = json.loads(orow[1] or "[]") if orow else []
+                            is_xt = bool(set(trees) and set(otrees) and set(trees) != set(otrees)) or rtype == "CROSS_TREE_BRIDGE_V138"
+                            rels_out.append(
+                                {
+                                    "rel_id": rid,
+                                    "direction": "OUTGOING" if suid == node_id else "INCOMING",
+                                    "predicate": rtype,
+                                    "neighbor_id": other_id,
+                                    "neighbor_title": otitle,
+                                    "neighbor_trees": otrees,
+                                    "neighbor_nature": "PROPOSITION",
+                                    "neighbor_nature_fr": "Connaissance dérivée V1.35–V1.38",
+                                    "semantic_domain": urow[2],
+                                    "target_id": other_id,
+                                    "target_title": otitle,
+                                    "target_trees": otrees,
+                                    "is_cross_tree": is_xt,
+                                    "evidence": json.loads(evj or "{}"),
+                                }
+                            )
+
+                        # Load V1.38 retroactive unlock history as transparent supporting proofs!
+                        proofs_out: list[dict[str, Any]] = []
+                        tabs35 = {r[0] for r in c35.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+                        if "v138_retroactive_events" in tabs35:
+                            for r_ev in c35.execute(
+                                """
+                                SELECT retro_id, action_type, trigger_unit_id, target_unit_id, justification_fr, created_at
+                                FROM v138_retroactive_events
+                                WHERE target_unit_id=? OR trigger_unit_id=?
+                                ORDER BY created_at DESC LIMIT 8
+                                """,
+                                (node_id, node_id),
+                            ).fetchall():
+                                other_p = r_ev[2] if r_ev[3] == node_id else r_ev[3]
+                                proofs_out.append(
+                                    {
+                                        "id": r_ev[0],
+                                        "neighbor_id": other_p,
+                                        "neighbor_title": r_ev[4],
+                                        "predicate": f"RÉTROACTIF V1.38 · {r_ev[1]}",
+                                        "title": f"[{r_ev[1]}] {r_ev[4]}",
+                                        "role": "RETROACTIVE_LOCK_LIFT_V138",
+                                        "trigger_unit_id": r_ev[2],
+                                        "target_unit_id": r_ev[3],
+                                        "at": r_ev[5],
+                                    }
+                                )
+
                         return {
                             "status": "OK",
                             "id": urow[0],
                             "display_title": urow[1],
                             "semantic_nature": "PROPOSITION",
-                            "nature_fr": f"Acquisition autonome ({urow[4]})",
+                            "nature_fr": f"Acquisition autonome ({urow[4]} · {att_status})",
                             "semantic_domain": urow[2],
                             "title_reconstructed": False,
                             "definition_or_summary": urow[3],
-                            "conditions": conds + [f"Statut : {urow[5]} ({urow[6]})", "Couche dérivée autonome V1.35–V1.37 (base canonique intacte)"],
+                            "conditions": conds + [f"Statut : {urow[5]} ({urow[6]}) · Rattachement : {att_status}", "Couche dérivée autonome V1.35–V1.38 (base canonique intacte)"],
                             "taxonomy_attachments": atts,
-                            "relations": [],
-                            "supporting_layers": {"proofs": [], "memories": [], "technical_traces": []},
+                            "relations": rels_out,
+                            "supporting_layers": {"proofs": proofs_out, "memories": [], "technical_traces": []},
                             "sources": srcs,
                             "derived_autonomous_layer": True,
+                            "attachment_status": att_status,
                             "created_at": urow[12],
                         }
                 finally:
@@ -2073,7 +2141,7 @@ def build_obsidia_stack_scope_v122_2(
 
     return {
         "status": "OK",
-        "version": "1.37",
+        "version": "1.38",
         "read_only": True,
         "autonomous_stack_space": True,
         "governance": {

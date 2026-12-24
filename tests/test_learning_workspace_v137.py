@@ -101,7 +101,7 @@ def test_v137_http_endpoints_world_graph_refresh_and_proof_artifact():
         with urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/obsidia/v137/learning/status", timeout=30) as r:
             st = json.loads(r.read().decode("utf-8"))
         assert st["status"] == "OK"
-        assert st["version"] == "1.37"
+        assert st["version"] in ("1.37", "1.38")
         assert st["independent_workspace"] is True
         assert st["latest_final_report"] is not None
 

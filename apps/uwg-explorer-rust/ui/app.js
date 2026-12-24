@@ -316,24 +316,88 @@
     setTimeout(() => URL.revokeObjectURL(url), 500);
   }
 
+  function formatDurationFr(secs) {
+    const s = Math.max(0, Math.round(Number(secs || 0)));
+    if (s >= 3600) {
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      return m > 0 ? (h + "h " + m + "min") : (h + "h");
+    }
+    if (s >= 60) {
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return r > 0 ? (m + "min " + r + "s") : (m + "min");
+    }
+    return s + " s";
+  }
+
+  const COMPREHENSION_CAT_META = {
+    VERROU_LEVE: { label: "VERROU LEVÉ", cls: "t-est", border: "#34d399" },
+    RETRO_REEVALUATION: { label: "RÉTRO-RÉÉVALUATION", cls: "t-est", border: "#22d3ee" },
+    NOUVELLE_CONNAISSANCE: { label: "NOUVELLE CONNAISSANCE", cls: "t-conf", border: "#38bdf8" },
+    RELATION_CREEE: { label: "PONT / RELATION", cls: "t-conf", border: "#a78bfa" },
+    CORROBORATION: { label: "CORROBORATION", cls: "t-est", border: "#10b981" },
+    CONTRADICTION_OU_MANQUE: { label: "MANQUE / REFUS / HOLD", cls: "t-cand", border: "#f59e0b" },
+    USAGE_ORGANE: { label: "ORGANE NATIF", cls: "t-mem", border: "#818cf8" },
+    CONVERGENCE: { label: "CONVERGENCE HONNÊTE", cls: "t-cand", border: "#38bdf8" },
+    RATTACHEMENT_ARBRE: { label: "RATTACHEMENT TREE34", cls: "t-conf", border: "#34d399" },
+    NOTION_EXAMINEE: { label: "CAMPAGNE / EXAMEN", cls: "t-conf", border: "#64748b" }
+  };
+
+  function renderComprehensionJournalHtml(entries) {
+    const list = entries || [];
+    return '' +
+      '<div class="chain-step" style="border-color:rgba(56,189,248,0.75);margin-bottom:12px;">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">' +
+          '<div class="chain-kicker" style="margin:0;">📖 Journal de compréhension en direct (' + list.length + ') — Cliquable vers le World Graph</div>' +
+          '<span class="muted" style="font-size:0.72rem;">Opérations réelles en français clair · Clic = ouvrir la fiche &amp; ses liens</span>' +
+        '</div>' +
+        (list.slice(0, 14).map(e => {
+          const cm = COMPREHENSION_CAT_META[e.category] || COMPREHENSION_CAT_META.NOTION_EXAMINEE;
+          const tlist = (e.tree_ids || []).slice(0, 3);
+          return '<div class="link-row" style="cursor:default;border-left:3px solid ' + cm.border + ';padding-left:8px;margin-bottom:5px;">' +
+            '<div class="link-target" style="flex-wrap:wrap;gap:6px;">' +
+              '<span><code style="color:#93c5fd;font-size:0.71rem;">' + esc(String(e.at || "").slice(11, 19)) + '</code> ' +
+                '<span class="tag ' + cm.cls + '" style="font-size:0.67rem;">' + esc(cm.label) + '</span> ' +
+                '<b>' + esc(e.headline_fr || "") + '</b></span>' +
+              '<span style="display:flex;gap:4px;flex-wrap:wrap;">' +
+                (e.unit_id ? '<button class="starter-chip" data-lrn-open-wg="' + esc(e.unit_id) + '">🌐 Ouvrir la fiche</button>' : '') +
+                (e.related_unit_id ? '<button class="starter-chip" data-lrn-open-wg="' + esc(e.related_unit_id) + '">🔗 Acquis lié</button>' : '') +
+                tlist.map(tid => '<button class="starter-chip" data-lrn-open-tax="' + esc(tid) + '">📁 ' + esc(tid) + '</button>').join("") +
+              '</span>' +
+            '</div>' +
+            '<div class="muted" style="font-size:0.74rem;line-height:1.45;margin-top:2px;">' + esc(e.detail_fr || "") + '</div>' +
+          '</div>';
+        }).join("") || '<div class="muted" style="font-size:0.76rem;">Lancez une campagne pour suivre en direct chaque connaissance extraite, chaque verrou levé rétroactivement et chaque pont inter-arbres créé.</div>') +
+      '</div>';
+  }
+
   function renderLearningFinalReportHtml(rep) {
     if (!rep) {
-      return '<div class="chain-step"><div class="chain-kicker">Rapport final de campagne</div>' +
-        '<p class="muted" style="font-size:0.78rem;">Aucun rapport final généré pour le moment. Lancez une campagne bornée (éléments ou durée) pour produire automatiquement son rapport complet.</p></div>';
+      return '<div class="chain-step"><div class="chain-kicker">Rapport de campagne (Mes campagnes)</div>' +
+        '<p class="muted" style="font-size:0.78rem;">Aucun rapport final généré pour le moment. Lancez une campagne (durée choisie ou volume) pour produire automatiquement son rapport complet.</p></div>';
     }
     const m = rep.metrics || {};
     const d = rep.deltas || {};
     const initS = rep.initial_snapshot || {};
     const finS = rep.final_snapshot || {};
     const newUnits = rep.newly_acquired_units || [];
+    const retroImps = rep.retroactive_improvements || [];
     const gov = rep.governance || {};
-    const sep4 = rep.four_level_epistemic_distinction || {};
+    const sep6 = rep.six_way_epistemic_separation || {
+      parcouru: m.items_examined || 0,
+      extrait: m.propositions_extracted || 0,
+      corrobore: m.corroborations_verified || 0,
+      calcule: 0,
+      integre: (m.real_units_acquired || 0) + (m.locks_lifted || 0) + (m.bridges_created || 0),
+      utilise_brody: 0
+    };
     const byTree = rep.by_tree_delta || {};
     const byDom = rep.by_domain_delta || {};
     return '' +
       '<div class="chain-step" style="border-color:rgba(52,211,153,0.7);">' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">' +
-          '<div class="chain-kicker" style="margin:0;">Rapport final · ' + esc(rep.campaign_id) + '</div>' +
+          '<div class="chain-kicker" style="margin:0;">📄 Rapport final · ' + esc(rep.campaign_id) + '</div>' +
           '<div style="display:flex;gap:5px;">' +
             '<button class="starter-chip" data-lrn-export-json="' + esc(rep.campaign_id) + '">⬇ Export JSON</button>' +
             '<button class="starter-chip" data-lrn-export-md="' + esc(rep.campaign_id) + '">⬇ Export Markdown</button>' +
@@ -342,22 +406,41 @@
         '<div class="pill-row" style="margin-bottom:8px;">' +
           '<span class="tag t-est">' + esc(rep.status) + '</span>' +
           '<span class="meta-pill">Mode : ' + esc(rep.stop_mode) + '</span>' +
-          '<span class="meta-pill">Durée réelle : ' + esc(rep.elapsed_seconds) + ' s</span>' +
-          '<span class="meta-pill">Lots : ' + fmtNum(rep.lots_executed || 0) + '</span>' +
+          '<span class="meta-pill">Durée : ' + esc(formatDurationFr(rep.elapsed_seconds)) + '</span>' +
+          '<span class="meta-pill">Verrous levés : ' + fmtNum(m.locks_lifted || 0) + '</span>' +
+          '<span class="meta-pill">Ponts créés : ' + fmtNum(m.bridges_created || 0) + '</span>' +
           '<span class="meta-pill">Réseau ext. : ' + fmtNum(gov.external_network_attempts || 0) + '</span>' +
         '</div>' +
-        '<div class="muted" style="font-size:0.76rem;line-height:1.55;margin-bottom:8px;">' +
-          '<b>Entrées examinées :</b> ' + fmtNum(m.items_examined || 0) + ' (backlog : ' + fmtNum(initS.backlog_examined || 0) + ' → ' + fmtNum(finS.backlog_examined || 0) + ')<br/>' +
-          '<b>Distinction 4 niveaux :</b> Démo=' + fmtNum(sep4.demonstration_fixtures_total || 0) + ' · Extraction=' + fmtNum(sep4.extraction_propositions_in_campaign || m.propositions_extracted || 0) + ' · Corroboration=' + fmtNum(sep4.corroboration_independent_in_campaign || m.corroborations_verified || 0) + ' · Mobilisation Brody=' + fmtNum(sep4.brody_real_mobilization_attested_turns || 0) + '<br/>' +
-          '<b>Avant/Après :</b> Unités +' + fmtNum(d.units_total || m.real_units_acquired || 0) + ' · Branches ' + fmtNum(initS.derived_branches || 0) + ' → ' + fmtNum(finS.derived_branches || 0) + ' · Relations +' + fmtNum(d.relations_total || 0) + ' · Réf. attente +' + fmtNum(m.pending_references_added || 0) + ' · Rejets copies/modalité : ' + fmtNum(m.copies_or_mismatches_rejected || 0) + '<br/>' +
+        '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px;">' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(148,163,184,0.2);font-size:0.73rem;"><b>Parcouru :</b> ' + fmtNum(sep6.parcouru) + '</div>' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(56,189,248,0.35);font-size:0.73rem;"><b>Extrait :</b> ' + fmtNum(sep6.extrait) + '</div>' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(52,211,153,0.4);font-size:0.73rem;"><b>Corroboré :</b> ' + fmtNum(sep6.corrobore) + '</div>' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(167,139,250,0.35);font-size:0.73rem;"><b>Calculé :</b> ' + fmtNum(sep6.calcule) + '</div>' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(34,211,238,0.4);font-size:0.73rem;"><b>Intégré (dérivé) :</b> ' + fmtNum(sep6.integre) + '</div>' +
+          '<div style="padding:5px 8px;border-radius:7px;background:rgba(15,23,42,0.6);border:1px solid rgba(251,191,36,0.35);font-size:0.73rem;"><b>Utilisé Brody :</b> ' + fmtNum(sep6.utilise_brody) + '</div>' +
+        '</div>' +
+        '<div class="muted" style="font-size:0.75rem;line-height:1.55;margin-bottom:8px;">' +
+          '<b>Avant/Après :</b> Backlog ' + fmtNum(initS.backlog_examined || 0) + ' → ' + fmtNum(finS.backlog_examined || 0) + ' · Unités +' + fmtNum(d.units_total || m.real_units_acquired || 0) + ' · Branches ' + fmtNum(initS.derived_branches || 0) + ' → ' + fmtNum(finS.derived_branches || 0) + ' · Relations +' + fmtNum(d.relations_total || 0) + '<br/>' +
+          '<b>Rétroactivité V1.38 :</b> Anciennes réévaluées=' + fmtNum(m.retro_reevaluated || 0) + ' · Verrous levés=' + fmtNum(m.locks_lifted || 0) + ' · Ponts inter-arbres=' + fmtNum(m.bridges_created || 0) + ' · Réf. résolues=' + fmtNum(m.pending_references_resolved || 0) + '<br/>' +
           (Object.keys(byTree).length ? ('<b>Delta par arbre :</b> ' + esc(JSON.stringify(byTree)) + '<br/>') : '') +
           (Object.keys(byDom).length ? ('<b>Delta par domaine :</b> ' + esc(JSON.stringify(byDom).slice(0, 140)) + '<br/>') : '') +
-          '<b>Gouvernance :</b> Worker unique (0 thread HTTP) · Base canonique mutée = <code>' + esc(String(Boolean(gov.canonical_db_mutated))) + '</code> · <code>FREEZE=HOLD</code> · <code>KX108=UNCHANGED</code>' +
+          '<b>Gouvernance :</b> Worker unique · Base canonique mutée = <code>' + esc(String(Boolean(gov.canonical_db_mutated))) + '</code> · <code>FREEZE=HOLD</code> · <code>KX108=UNCHANGED</code>' +
         '</div>' +
-        '<div class="chain-kicker" style="margin-top:6px;">Nouvelles connaissances stabilisées retrouvables dans le World Graph (' + newUnits.length + ')</div>' +
-        (newUnits.slice(0, 8).map(u =>
+        (retroImps.length ? (
+          '<div class="chain-kicker" style="margin-top:6px;">🔓 Anciennes connaissances améliorées rétroactivement (' + retroImps.length + ')</div>' +
+          retroImps.slice(0, 5).map(rv =>
+            '<div class="link-row" style="cursor:default;border-left:2px solid #34d399;padding-left:6px;"><div class="link-target">' +
+              '<span style="font-size:0.74rem;">' + esc(shortLabel(rv.justification_fr, 95)) + '</span>' +
+              '<span style="display:flex;gap:4px;">' +
+                '<button class="starter-chip" data-lrn-open-wg="' + esc(rv.target_unit_id) + '">🌐 Fiche levée</button>' +
+                '<button class="starter-chip" data-lrn-open-wg="' + esc(rv.trigger_unit_id) + '">🔗 Déclencheur</button>' +
+              '</span></div></div>'
+          ).join("")
+        ) : '') +
+        '<div class="chain-kicker" style="margin-top:6px;">Nouvelles connaissances stabilisées dans le World Graph (' + newUnits.length + ')</div>' +
+        (newUnits.slice(0, 6).map(u =>
           '<div class="link-row" style="cursor:default;"><div class="link-target">' +
-            '<span><b>' + esc(shortLabel(u.title, 48)) + '</b> <span class="muted">(' + esc(u.domain) + ' · ' + esc(u.status || "ACTIVE") + ')</span></span>' +
+            '<span><b>' + esc(shortLabel(u.title, 46)) + '</b> <span class="muted">(' + esc(u.domain) + ' · ' + esc(u.status || "ACTIVE") + ')</span></span>' +
             '<span style="display:flex;gap:4px;">' +
               '<button class="starter-chip" data-lrn-open-wg="' + esc(u.unit_id) + '">🌐 World Graph</button>' +
               '<button class="starter-chip" data-lrn-open-stack="' + esc(u.title) + '">⚡ Stack</button>' +
@@ -398,6 +481,9 @@
       const evs = m.recent_events || [];
       const actC = data.active_campaign;
       const hist = data.campaigns_history || [];
+      const compLog = data.comprehension_log || [];
+      const retroSum = data.retroactive_summary || {};
+      const sixTot = data.six_way_totals || {};
 
       let reportToShow = data.latest_final_report || null;
       if (selectedReportCampaignId && (!reportToShow || reportToShow.campaign_id !== selectedReportCampaignId)) {
@@ -430,13 +516,13 @@
         let campLabel = "";
         const remTxt = [];
         if (actC.remaining_items != null) remTxt.push("Reste : " + fmtNum(actC.remaining_items) + " élém.");
-        if (actC.remaining_seconds != null) remTxt.push("Reste : " + actC.remaining_seconds + " s");
+        if (actC.remaining_seconds != null) remTxt.push("Reste : " + formatDurationFr(actC.remaining_seconds));
         if (actC.stop_mode === "MAX_DURATION" && actC.target_max_duration_s > 0) {
           campPct = Math.min(100, Math.round((Number(actC.elapsed_seconds || 0) / actC.target_max_duration_s) * 100));
-          campLabel = "Écoulé : " + actC.elapsed_seconds + " s / " + actC.target_max_duration_s + " s · " + remTxt.join(" · ");
+          campLabel = "Écoulé : " + formatDurationFr(actC.elapsed_seconds) + " / " + formatDurationFr(actC.target_max_duration_s) + " · " + remTxt.join(" · ") + " · Verrous levés : " + fmtNum(actC.locks_lifted || 0);
         } else if (actC.target_max_items > 0) {
           campPct = Math.min(100, Math.round((Number(actC.items_examined || 0) / actC.target_max_items) * 100));
-          campLabel = fmtNum(actC.items_examined || 0) + " / " + fmtNum(actC.target_max_items) + " élém. (" + campPct + "%) · Écoulé : " + actC.elapsed_seconds + " s · " + remTxt.join(" · ");
+          campLabel = fmtNum(actC.items_examined || 0) + " / " + fmtNum(actC.target_max_items) + " élém. (" + campPct + "%) · " + formatDurationFr(actC.elapsed_seconds) + " · " + remTxt.join(" · ") + " · Verrous levés : " + fmtNum(actC.locks_lifted || 0);
         }
         actCampaignHtml =
           '<div class="inspector-card" style="border:1px solid rgba(52,211,153,0.75);margin-bottom:12px;">' +
@@ -478,12 +564,33 @@
           '</div>' +
         '</div>' +
 
-        // Row 2: Left = Real Acquisitions vs Demo/Contradictions + Events | Right = Final Report + Campaign History
+        // Row 1B: V1.38 Strict 6-Way Separation + Retroactive Counters
+        '<div class="inspector-card" style="margin-bottom:12px;padding:10px 14px;">' +
+          '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+            '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">' +
+              '<span class="meta-pill"><b>Parcouru :</b> ' + fmtNum(sixTot.parcouru || prog.examined_cumulative || 0) + '</span>' +
+              '<span class="meta-pill" style="border-color:rgba(56,189,248,0.45);"><b>Extrait :</b> ' + fmtNum(sixTot.extrait || 0) + '</span>' +
+              '<span class="meta-pill" style="border-color:rgba(52,211,153,0.45);"><b>Corroboré :</b> ' + fmtNum(sixTot.corrobore || sep.corroborated_count || 0) + '</span>' +
+              '<span class="meta-pill"><b>Calculé :</b> ' + fmtNum(sixTot.calcule || 0) + '</span>' +
+              '<span class="meta-pill" style="border-color:rgba(34,211,238,0.5);"><b>Intégré (dérivé) :</b> ' + fmtNum(sixTot.integre || sep.real_acquisitions_count || 0) + '</span>' +
+              '<span class="meta-pill" style="border-color:rgba(251,191,36,0.45);"><b>Utilisé Brody :</b> ' + fmtNum(sixTot.utilise_brody || 0) + '</span>' +
+            '</div>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">' +
+              '<span class="tag t-est">🔓 Verrous levés : ' + fmtNum(retroSum.locks_lifted_total || 0) + '</span>' +
+              '<span class="tag t-conf">↺ Rétro-réévaluées : ' + fmtNum(retroSum.retro_reevaluated_total || 0) + '</span>' +
+              '<span class="tag t-mem">⇄ Ponts inter-arbres : ' + fmtNum(retroSum.bridges_created_total || 0) + '</span>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+
+        // Row 2: Left = Live Clickable Comprehension Journal + Real Acquisitions vs Demo/Contradictions | Right = Mes campagnes & Final Report
         '<div class="chain-grid" style="margin-bottom:12px;">' +
           '<div>' +
+            renderComprehensionJournalHtml(compLog) +
+
             '<div class="chain-step" style="border-color:rgba(52,211,153,0.65);margin-bottom:12px;">' +
               '<div class="chain-kicker">ACQUISITIONS RÉELLES STABILISÉES (' + fmtNum(sep.real_acquisitions_count || 0) + ') — Cliquables vers le World Graph</div>' +
-              ((sep.real_recent_items || []).slice(0, 7).map(it =>
+              ((sep.real_recent_items || []).slice(0, 6).map(it =>
                 '<div class="link-row" style="cursor:default;"><div class="link-target">' +
                   '<span><b>' + esc(shortLabel(it.title, 44)) + '</b></span>' +
                   '<span style="display:flex;gap:4px;align-items:center;">' +
@@ -505,22 +612,12 @@
                 '<div class="muted" style="font-size:0.72rem;">' + esc(shortLabel(ct.justification, 115)) + '</div></div>'
               ).join("")) +
             '</div>' +
-
-            '<div class="chain-step">' +
-              '<div class="chain-kicker">Derniers événements en direct (' + evs.length + ')</div>' +
-              (evs.slice(0, 8).map(ev =>
-                '<div style="font-size:0.74rem;padding:2px 0;border-bottom:1px solid rgba(148,163,184,0.12);">' +
-                  '<code style="color:#93c5fd;">' + esc(String(ev.at || "").slice(11, 19)) + '</code> ' +
-                  '<b>' + esc(ev.event) + '</b> · <span class="muted">' + esc(JSON.stringify(ev.detail || {}).slice(0, 120)) + '</span>' +
-                '</div>'
-              ).join("") || '<span class="muted">Aucun événement.</span>') +
-            '</div>' +
           '</div>' +
 
           '<div>' +
             renderLearningFinalReportHtml(reportToShow) +
             '<div class="chain-step" style="margin-top:12px;">' +
-              '<div class="chain-kicker">Historique des campagnes fondateur (' + hist.length + ')</div>' +
+              '<div class="chain-kicker">📁 Mes campagnes (' + hist.length + ')</div>' +
               (hist.map(c =>
                 '<div class="link-row" style="cursor:default;"><div class="link-target">' +
                   '<span><b>' + esc(c.campaign_id) + '</b> · <span class="muted">' + esc(c.stop_mode) + '</span></span>' +
@@ -528,13 +625,13 @@
                     '<span class="tag ' + (c.status.startsWith("COMPLETED") ? "t-est" : (c.status === "RUNNING" ? "t-conf" : "t-cand")) + '">' + esc(c.status) + '</span>' +
                     (c.has_final_report ? '<button class="starter-chip" data-lrn-view-report="' + esc(c.campaign_id) + '">📄 Rapport</button>' : '') +
                   '</span></div>' +
-                '<div class="muted" style="font-size:0.73rem;">Examinées : ' + fmtNum(c.items_examined) + ' · Acquises : +' + fmtNum(c.real_units_acquired) + ' · Réf. attente : +' + fmtNum(c.pending_references_added) + ' · Durée : ' + esc(c.elapsed_seconds) + ' s</div></div>'
-              ).join("") || '<div class="muted" style="font-size:0.76rem;">Aucune campagne lancée depuis cet onglet pour le moment.</div>') +
+                '<div class="muted" style="font-size:0.73rem;">Parcouru : ' + fmtNum(c.items_examined) + ' · Acquises : +' + fmtNum(c.real_units_acquired) + ' · Verrous levés : ' + fmtNum(c.locks_lifted || 0) + ' · Ponts : ' + fmtNum(c.bridges_created || 0) + ' · Durée : ' + esc(formatDurationFr(c.elapsed_seconds)) + '</div></div>'
+              ).join("") || '<div class="muted" style="font-size:0.76rem;">Aucune campagne enregistrée pour le moment.</div>') +
             '</div>' +
           '</div>' +
         '</div>';
 
-      // Bind interactive World Graph / Stack / Report buttons inside Learning workspace!
+      // Bind interactive World Graph / Tree34 / Stack / Report buttons inside Learning workspace!
       root.querySelectorAll("[data-lrn-open-wg]").forEach(btn => {
         btn.addEventListener("click", async () => {
           const uid = btn.getAttribute("data-lrn-open-wg");
@@ -542,6 +639,15 @@
           memCache.clear();
           if (HAS_TAURI) { try { await invokeTauri("uwg_clear_cache"); } catch (_) {} }
           go({ space: "universe", opened_obj_id: uid, selected_id: uid, selected_kind: "object", search_q: "" });
+        });
+      });
+      root.querySelectorAll("[data-lrn-open-tax]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const tid = btn.getAttribute("data-lrn-open-tax");
+          worldGraphDirty = true;
+          memCache.clear();
+          if (HAS_TAURI) { try { await invokeTauri("uwg_clear_cache"); } catch (_) {} }
+          go({ space: "universe", tax_id: tid, opened_obj_id: null, selected_id: tid, selected_kind: "taxonomy", search_q: "", page: 1 });
         });
       });
       root.querySelectorAll("[data-lrn-open-stack]").forEach(btn => {
@@ -3356,9 +3462,12 @@
           document.getElementById("lrnStopMode").value = "MAX_ITEMS";
           document.getElementById("lrnMaxItems").value = val;
         } else if (kind === "dur") {
-          const secs = parseInt(val, 10) || 60;
+          const secs = parseInt(val, 10) || 300;
           document.getElementById("lrnStopMode").value = "MAX_DURATION";
-          if (secs >= 60 && secs % 60 === 0) {
+          if (secs >= 3600 && secs % 3600 === 0) {
+            document.getElementById("lrnMaxDurUnit").value = "3600";
+            document.getElementById("lrnMaxDurVal").value = String(secs / 3600);
+          } else if (secs >= 60 && secs % 60 === 0) {
             document.getElementById("lrnMaxDurUnit").value = "60";
             document.getElementById("lrnMaxDurVal").value = String(secs / 60);
           } else {

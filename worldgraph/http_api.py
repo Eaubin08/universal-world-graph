@@ -499,6 +499,11 @@ def create_server(engine, host="127.0.0.1", port=8765, *, enabled=False, read_on
                     cid=query.get("campaign_id",[None])[0]
                     fmt=query.get("format",["json"])[0]
                     result=get_founder_campaign_report_v137(campaign_id=cid or None,export_format=fmt)
+                elif parsed.path=="/v1/obsidia/v138/comprehension-log":
+                    from .autonomous_daemon_v135 import get_comprehension_log_endpoint_v138
+                    cid=query.get("campaign_id",[None])[0]
+                    lim=max(1,min(int(query.get("limit",["40"])[0]),200))
+                    result=get_comprehension_log_endpoint_v138(campaign_id=cid or None,limit=lim)
                 elif parsed.path=="/v1/obsidia/v135/journal":
                     from .autonomous_daemon_v135 import read_service_journal_v135
                     lim=max(1,min(int(query.get("limit",["30"])[0]),200))

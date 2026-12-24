@@ -52,6 +52,13 @@ from .proposition_qualification_v136 import (
     resolve_canonical_backlog_node_v136,
     segment_into_contextualized_propositions_v136,
 )
+from .retroactive_learning_v138 import (
+    discover_cross_tree_bridges_v138,
+    ensure_v138_tables,
+    log_comprehension_v138,
+    read_comprehension_log_v138,
+    run_retroactive_unlock_pass_v138,
+)
 from .safe_epistemic_learning_v135 import (
     contextualized_sense_search_v135,
     ingest_and_qualify_unit_v135,
@@ -554,6 +561,7 @@ def run_worker_loop_v135(
     batch_limit: int = 16,
     once: bool = False,
     v134_db_path: Path | None = DEFAULT_V134_DB_PATH,
+    canonical_db_path: Path = CANONICAL_DB_PATH,
     per_job_delay_s: float = 0.0,
 ) -> int:
     """Run the local autonomous enrichment worker (foreground loop or single `--once` pass)."""
@@ -747,6 +755,48 @@ def run_worker_loop_v135(
                             structured_spo=item.get("structured_spo") if isinstance(item.get("structured_spo"), dict) else None,
                             explicit_refutation=item.get("explicit_refutation") if isinstance(item.get("explicit_refutation"), dict) else None,
                         )
+                        # V1.38: Plain-French clickable comprehension log + targeted retroactive unlock!
+                        uid_ing = res.get("unit_id")
+                        st_ing = res.get("status") or ""
+                        if st_ing == "INGESTED_AND_QUALIFIED" and uid_ing:
+                            tr_ids = res.get("effective_tree_ids") or []
+                            log_comprehension_v138(
+                                conn,
+                                category="NOUVELLE_CONNAISSANCE",
+                                headline_fr=f"Nouvelle connaissance locale : {str(item.get('title') or '')[:70]}",
+                                detail_fr=f"Acquisition locale qualifiée (domaine {item.get('domain') or 'emergent_local'}, strate {res.get('epistemic_stratum') or 'CANDIDATE'}, arbres {', '.join(tr_ids) or 'verrou Tree34 ouvert'}).",
+                                unit_id=uid_ing,
+                                tree_ids=tr_ids,
+                                source_ref=str(item.get("source_id") or "")[:90],
+                            )
+                            r_u = run_retroactive_unlock_pass_v138(conn, trigger_unit_ids=[uid_ing])
+                            b_u = discover_cross_tree_bridges_v138(conn)
+                            _publish_update_event_v137(
+                                conn,
+                                "LOCAL_UNIT_AND_RETROACTIVE_PASS",
+                                None,
+                                {"unit_id": uid_ing, "locks_lifted": r_u["locks_lifted"], "bridges_created": b_u["bridges_created"]},
+                            )
+                        elif st_ing == "CORROBORATED_BY_INDEPENDENT_SOURCE" and uid_ing:
+                            log_comprehension_v138(
+                                conn,
+                                category="CORROBORATION",
+                                headline_fr=f"Corroboration indépendante : {str(item.get('title') or '')[:70]}",
+                                detail_fr=f"Identité de proposition confirmée sur 7 slots par une source réellement indépendante ({res.get('independent_sources_count', 2)} sources).",
+                                unit_id=uid_ing,
+                                tree_ids=res.get("effective_tree_ids") or [],
+                                source_ref=str(item.get("source_id") or "")[:90],
+                            )
+                            _publish_update_event_v137(conn, "LOCAL_CORROBORATION", None, {"unit_id": uid_ing})
+                        elif st_ing in ("REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION", "CONTRADICTION_RECORDED_HOLD"):
+                            log_comprehension_v138(
+                                conn,
+                                category="CONTRADICTION_OU_MANQUE",
+                                headline_fr=f"Rejet / contradiction en HOLD : {str(item.get('title') or '')[:65]}",
+                                detail_fr=f"Décision épistémique stricte ({st_ing}) — conservée sans promotion arbitraire.",
+                                unit_id=uid_ing,
+                                source_ref=str(item.get("source_id") or "")[:90],
+                            )
                     conn.execute(
                         "UPDATE v135_queue SET status='DONE', attempts=?, result_json=?, last_error=NULL, updated_at=? WHERE job_id=?",
                         (int(att) + 1, json.dumps(res, ensure_ascii=False), utc_now(), jid),
@@ -775,7 +825,7 @@ def run_worker_loop_v135(
             did_campaign_work = _step_active_v137_campaign_in_worker(
                 conn,
                 sdir=sdir,
-                canonical_db_path=CANONICAL_DB_PATH,
+                canonical_db_path=canonical_db_path,
                 v134_db_path=v134_db_path,
                 stop_event=stop_event,
             )
@@ -824,6 +874,7 @@ def run_bounded_patrimony_cycle_v136(
     free_gb = get_free_disk_gb(sdir)
     conn = sqlite3.connect(str(_db_path_for(sdir)), timeout=30.0)
     _init_service_schema(conn)
+    ensure_v138_tables(conn)
     try:
         if free_gb < min_disk:
             conn.execute("BEGIN IMMEDIATE")
@@ -858,6 +909,10 @@ def run_bounded_patrimony_cycle_v136(
         sens_units_parsed = 0
         gms_vectors_ok = 0
         locks_counter: dict[str, int] = {}
+        new_unit_ids: list[str] = []
+        clog_budget = 6
+        clog_written = 0
+        camp_id_for_log = cycle_label[:-6] if cycle_label.endswith("_batch") and cycle_label.startswith("camp13") else None
 
         cc_ro = sqlite3.connect(f"file:{canonical_db_path.resolve().as_posix()}?mode=ro", uri=True)
         try:
@@ -937,13 +992,53 @@ def run_bounded_patrimony_cycle_v136(
                             st_ing = ing.get("status")
                             if st_ing == "INGESTED_AND_QUALIFIED":
                                 units_new += 1
+                                if ing.get("unit_id"):
+                                    new_unit_ids.append(str(ing["unit_id"]))
+                                if clog_written < clog_budget and ing.get("unit_id"):
+                                    tr_ids = ing.get("effective_tree_ids") or []
+                                    dom_lbl = prop.get("domain") or "canonical_patrimony"
+                                    att_note = f"rattachée aux arbres {', '.join(tr_ids)}" if tr_ids else "verrou Tree34 ouvert (en attente de recoupement)"
+                                    log_comprehension_v138(
+                                        conn,
+                                        category="NOUVELLE_CONNAISSANCE",
+                                        headline_fr=f"Nouvelle connaissance extraite : {prop['title'][:72]}",
+                                        detail_fr=f"Proposition contextualisée issue de {nkind} ({dom_lbl}), {att_note}. Strate : {ing.get('epistemic_stratum') or 'CANDIDATE'} (source unique, non promue en fait canonique).",
+                                        campaign_id=camp_id_for_log,
+                                        unit_id=str(ing["unit_id"]),
+                                        tree_ids=tr_ids,
+                                        source_ref=prop["source_id"][:90],
+                                    )
+                                    clog_written += 1
                                 if ing.get("scope_or_modality_mismatches"):
                                     copies_or_mismatches += 1
                                 prefs_resolved += len(ing.get("resolved_pending_references") or [])
                             elif st_ing == "CORROBORATED_BY_INDEPENDENT_SOURCE":
                                 corrobs_ok += 1
+                                if ing.get("unit_id"):
+                                    new_unit_ids.append(str(ing["unit_id"]))
+                                    log_comprehension_v138(
+                                        conn,
+                                        category="CORROBORATION",
+                                        headline_fr=f"Corroboration indépendante confirmée : {prop['title'][:70]}",
+                                        detail_fr=f"Identité de proposition vérifiée sur 7 slots avec source indépendante ({ing.get('independent_sources_count', 2)} sources distinctes).",
+                                        campaign_id=camp_id_for_log,
+                                        unit_id=str(ing["unit_id"]),
+                                        tree_ids=ing.get("effective_tree_ids") or [],
+                                        source_ref=prop["source_id"][:90],
+                                    )
                             elif st_ing == "REJECTED_NON_INDEPENDENT_COPY_OR_REFORMULATION":
                                 copies_or_mismatches += 1
+                                if clog_written < clog_budget:
+                                    log_comprehension_v138(
+                                        conn,
+                                        category="CONTRADICTION_OU_MANQUE",
+                                        headline_fr=f"Copie ou reformulation non indépendante refusée : {prop['title'][:62]}",
+                                        detail_fr="Refus Anti-Ouroboros : la source ne démontre pas d'indépendance réelle vis-à-vis de l'acquis existant.",
+                                        campaign_id=camp_id_for_log,
+                                        unit_id=str(ing.get("unit_id") or "") or None,
+                                        source_ref=prop["source_id"][:90],
+                                    )
+                                    clog_written += 1
                             nsg = ing.get("native_sens_gms") or {}
                             if nsg.get("sens_predicate_units"):
                                 sens_units_parsed += len(nsg["sens_predicate_units"])
@@ -981,6 +1076,25 @@ def run_bounded_patrimony_cycle_v136(
                         (json.dumps(rres, ensure_ascii=False), utc_now(), jid),
                     )
                     deps_reeval += 1
+
+            if prefs_added > 0 and clog_written < clog_budget:
+                log_comprehension_v138(
+                    conn,
+                    category="CONTRADICTION_OU_MANQUE",
+                    headline_fr=f"{prefs_added} référence(s) sans contenu local mise(s) en attente",
+                    detail_fr="Données absentes ou notices bibliographiques conservées en référence en attente (jamais promues en faits tant que le contenu substantiel manque).",
+                    campaign_id=camp_id_for_log,
+                    source_ref=f"cycle:{cycle_label}",
+                )
+            if (sens_units_parsed > 0 or gms_vectors_ok > 0) and clog_written < clog_budget + 1:
+                log_comprehension_v138(
+                    conn,
+                    category="USAGE_ORGANE",
+                    headline_fr=f"Organes natifs mobilisés : Brody SENS ({sens_units_parsed} unités) · GMS 21D ({gms_vectors_ok} vecteurs)",
+                    detail_fr="Extraction contextuelle via contrats natifs en lecture seule (aucune IA externe, aucune duplication de moteur).",
+                    campaign_id=camp_id_for_log,
+                    source_ref=f"organs:{cycle_label}",
+                )
 
             net_delta = ExternalNetworkGuardV136.snapshot()["external_attempts"] - net_before
             conn.execute(
@@ -1036,6 +1150,7 @@ def run_bounded_patrimony_cycle_v136(
             "native_sens_units_parsed": sens_units_parsed,
             "native_gms_vectors_computed": gms_vectors_ok,
             "native_locks_summary": locks_counter,
+            "new_unit_ids": new_unit_ids,
         }
     finally:
         conn.close()
@@ -1279,13 +1394,40 @@ _LIVE_PILOT_LOCK = threading.Lock()
 _LIVE_PILOT_ACTIVE = False
 
 
+def _v138_clock_offset_s(conn: sqlite3.Connection | None = None) -> float:
+    """Optional deterministic test-clock offset (seconds) to validate 8h/24h stops & pause/resume without waiting 8 real hours.
+    Strictly 0.0 in production unless explicitly set via env `UWG_V138_TEST_CLOCK_OFFSET_S` or DB control key `test_clock_offset_s`."""
+    env_val = os.environ.get("UWG_V138_TEST_CLOCK_OFFSET_S", "").strip()
+    if env_val:
+        try:
+            return max(0.0, float(env_val))
+        except ValueError:
+            pass
+    if conn is not None:
+        try:
+            v = _get_control(conn, "test_clock_offset_s", "")
+            if v:
+                return max(0.0, float(v))
+        except Exception:
+            pass
+    return 0.0
+
+
 def _ensure_v137_columns(conn: sqlite3.Connection) -> None:
-    """Idempotently add V1.37 columns on pre-existing service DBs."""
+    """Idempotently add V1.37 & V1.38 columns and tables on pre-existing service DBs."""
     cols = {r[1] for r in conn.execute("PRAGMA table_info(v137_campaigns)").fetchall()}
     if cols and "final_report_md" not in cols:
         conn.execute("ALTER TABLE v137_campaigns ADD COLUMN final_report_md TEXT")
     if cols and "current_source_or_tree" not in cols:
         conn.execute("ALTER TABLE v137_campaigns ADD COLUMN current_source_or_tree TEXT NOT NULL DEFAULT ''")
+    if cols and "retro_reevaluated" not in cols:
+        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN retro_reevaluated INTEGER NOT NULL DEFAULT 0")
+    if cols and "locks_lifted" not in cols:
+        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN locks_lifted INTEGER NOT NULL DEFAULT 0")
+    if cols and "bridges_created" not in cols:
+        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN bridges_created INTEGER NOT NULL DEFAULT 0")
+    if cols and "convergence_reached" not in cols:
+        conn.execute("ALTER TABLE v137_campaigns ADD COLUMN convergence_reached INTEGER NOT NULL DEFAULT 0")
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS v137_update_events (
@@ -1297,6 +1439,7 @@ def _ensure_v137_columns(conn: sqlite3.Connection) -> None:
         )
         """
     )
+    ensure_v138_tables(conn)
     conn.commit()
 
 
@@ -1343,49 +1486,66 @@ def _render_campaign_markdown_v137(rep: dict[str, Any]) -> str:
     init_s = rep.get("initial_snapshot") or {}
     fin_s = rep.get("final_snapshot") or {}
     sep4 = rep.get("four_level_epistemic_distinction") or {}
+    sep6 = rep.get("six_way_epistemic_separation") or {}
     gov = rep.get("governance") or {}
     lines = [
         f"# Rapport de campagne autonome — `{rep.get('campaign_id')}`",
         "",
         f"- **Statut final** : `{rep.get('status')}`",
-        f"- **Configuration choisie** : mode=`{rep.get('stop_mode')}`, max_éléments=`{rep.get('target_max_items')}`, max_durée=`{rep.get('target_max_duration_s')}s`, taille_lot=`{rep.get('batch_size')}`",
-        f"- **Horodatage** : début `{rep.get('started_at')}` → fin `{rep.get('ended_at')}` (durée réelle : `{rep.get('elapsed_seconds')} s`, `{rep.get('lots_executed')}` lots)",
+        f"- **Configuration choisie** : mode=`{rep.get('stop_mode')}`, max_éléments=`{rep.get('target_max_items') or 'illimité (durée seule)'}`, max_durée=`{rep.get('target_max_duration_s') or 'illimitée (volume seul)'}s`, taille_lot=`{rep.get('batch_size')}`",
+        f"- **Horodatage** : début `{rep.get('started_at')}` → fin `{rep.get('ended_at')}` (durée réelle/effective : `{rep.get('elapsed_seconds')} s`, `{rep.get('lots_executed')}` lots)",
         f"- **Gouvernance** : base canonique mutée=`{gov.get('canonical_db_mutated')}`, `FREEZE=HOLD`, `WRITE_RELEASE=HOLD`, `KX108=UNCHANGED`, appels réseau externes=`{gov.get('external_network_attempts', 0)}`",
         "",
-        "## 1. Chiffres avant / après",
+        "## 1. Chiffres avant / après & améliorations rétroactives (V1.38)",
         "",
         "| Indicateur | Avant | Après | Delta |",
         "|---|---:|---:|---:|",
         f"| Entrées backlog examinées | `{init_s.get('backlog_examined', 0)}` | `{fin_s.get('backlog_examined', 0)}` | `+{d.get('backlog_examined', 0)}` |",
         f"| Unités de connaissance | `{init_s.get('units_total', 0)}` | `{fin_s.get('units_total', 0)}` | `+{d.get('units_total', 0)}` |",
         f"| Branches dérivées | `{init_s.get('derived_branches', 0)}` | `{fin_s.get('derived_branches', 0)}` | `+{d.get('derived_branches', 0)}` |",
-        f"| Relations dérivées | `{init_s.get('relations_total', 0)}` | `{fin_s.get('relations_total', 0)}` | `+{d.get('relations_total', 0)}` |",
+        f"| Relations dérivées & ponts | `{init_s.get('relations_total', 0)}` | `{fin_s.get('relations_total', 0)}` | `+{d.get('relations_total', 0)}` |",
         f"| Références en attente (non faits) | `{init_s.get('pending_references_unresolved', 0)}` | `{fin_s.get('pending_references_unresolved', 0)}` | `+{d.get('pending_references_unresolved', 0)}` |",
+        f"| Anciennes connaissances réévaluées rétroactivement | — | `{m.get('retro_reevaluated', 0)}` | `+{m.get('retro_reevaluated', 0)}` |",
+        f"| Verrous effectivement levés | — | `{m.get('locks_lifted', 0)}` | `+{m.get('locks_lifted', 0)}` |",
+        f"| Nouveaux ponts inter-arbres créés | — | `{m.get('bridges_created', 0)}` | `+{m.get('bridges_created', 0)}` |",
         "",
-        "## 2. Ventilation par arbre Tree34 & par domaine (Delta campagne)",
+        "## 2. Séparation stricte 6 axes (V1.38)",
+        "",
+        "| Axe | Valeur | Nature épistémique |",
+        "|---|---:|---|",
+        f"| **Parcouru** | `{sep6.get('parcouru', m.get('items_examined', 0))}` | Entrées patrimoniales examinées |",
+        f"| **Extrait** | `{sep6.get('extrait', m.get('propositions_extracted', 0))}` | Propositions segmentées (source unique = candidat, jamais vérité canonique) |",
+        f"| **Corroboré** | `{sep6.get('corrobore', m.get('corroborations_verified', 0))}` | Recoupement indépendant 7 slots vérifié |",
+        f"| **Calculé** | `{sep6.get('calcule', 0)}` | Calculs symboliques exécutés (distinct de la simple extraction textuelle) |",
+        f"| **Intégré (couche dérivée)** | `{sep6.get('integre', m.get('real_units_acquired', 0))}` | Stabilisé dans la couche dérivée World Graph (base canonique intacte) |",
+        f"| **Utilisé par Brody** | `{sep6.get('utilise_brody', 0)}` | Tours conversationnels MEGA11 attestés uniquement (jamais simulé) |",
+        "",
+        "## 3. Ventilation par arbre Tree34 & par domaine (Delta campagne)",
         "",
         f"- **Par arbre Tree34** : `{json.dumps(rep.get('by_tree_delta') or {}, ensure_ascii=False)}`",
         f"- **Par domaine** : `{json.dumps(rep.get('by_domain_delta') or {}, ensure_ascii=False)}`",
         "",
-        "## 3. Distinction explicite 4 niveaux",
+        "## 4. Distinction 4 niveaux & données de démonstration",
         "",
         f"- **Données de démonstration / preuves** : `{sep4.get('demonstration_fixtures_total', 0)}` (strictement séparées)",
         f"- **Extraction (propositions segmentées / candidats)** : `{sep4.get('extraction_propositions_in_campaign', 0)}`",
         f"- **Corroboration indépendante réelle (7 slots)** : `{sep4.get('corroboration_independent_in_campaign', 0)}`",
-        f"- **Mobilisation réelle attestée par Brody MEGA11** : `{sep4.get('brody_real_mobilization_attested_turns', 0)}` tours attestés (aucune mobilisation simulée durant le crawl)",
+        f"- **Mobilisation réelle attestée par Brody MEGA11** : `{sep4.get('brody_real_mobilization_attested_turns', 0)}` tours attestés",
         "",
-        "## 4. Réussites, rejets, contradictions & éléments à reprendre",
+        "## 5. Réussites, rejets, contradictions, verrous levés & éléments à reprendre",
         "",
         f"- Propositions extraites : `{m.get('propositions_extracted', 0)}` · Nouvelles unités : `{m.get('real_units_acquired', 0)}`",
+        f"- Anciennes connaissances réévaluées : `{m.get('retro_reevaluated', 0)}` · Verrous levés : `{m.get('locks_lifted', 0)}` · Ponts inter-arbres : `{m.get('bridges_created', 0)}`",
         f"- Copies / écarts de modalité rejetés : `{m.get('copies_or_mismatches_rejected', 0)}`",
         f"- Contradictions actives conservées en HOLD (anti-majorité) : `{fin_s.get('contradictions_total', 0)}`",
         f"- Données absentes / références en attente ajoutées : `{m.get('pending_references_added', 0)}` (résolues : `{m.get('pending_references_resolved', 0)}`)",
-        f"- Entrées invalides mises en quarantaine : `{m.get('quarantined_count', 0)}`",
-        f"- Dépendances réévaluées transitivement : `{m.get('dependents_reevaluated', 0)}`",
+        f"- Entrées invalides mises en quarantaine : `{m.get('quarantined_count', 0)}` · Dépendances réévaluées : `{m.get('dependents_reevaluated', 0)}`",
         "",
-        "## 5. Nouvelles connaissances stabilisées (échantillon)",
+        "## 6. Améliorations rétroactives & nouvelles connaissances stabilisées",
         "",
     ]
+    for rv in (rep.get("retroactive_improvements") or [])[:12]:
+        lines.append(f"- **[RÉTROACTIF `{rv.get('action_type')}`]** `{rv.get('target_unit_id')}` ← `{rv.get('trigger_unit_id')}` : {rv.get('justification_fr')}")
     for u in (rep.get("newly_acquired_units") or [])[:15]:
         lines.append(f"- **`{u.get('unit_id')}`** — {u.get('title')} (`{u.get('domain')}`, `{u.get('epistemic_stratum')}`, arbres=`{u.get('trees')}`, statut=`{u.get('status')}`)")
     return "\n".join(lines) + "\n"
@@ -1453,7 +1613,32 @@ def _finalize_campaign_in_worker(
         "dependents_reevaluated": int(camp_row["dependents_reevaluated"]),
         "quarantined_count": int(camp_row["quarantined_count"]),
         "external_network_attempts": int(camp_row["external_network_attempts"]),
+        "retro_reevaluated": int(camp_row.get("retro_reevaluated") or 0),
+        "locks_lifted": int(camp_row.get("locks_lifted") or 0),
+        "bridges_created": int(camp_row.get("bridges_created") or 0),
+        "convergence_reached": bool(camp_row.get("convergence_reached")),
     }
+
+    tabs = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+    retro_improvements = [
+        {
+            "retro_id": r[0],
+            "target_unit_id": r[1],
+            "trigger_unit_id": r[2],
+            "action_type": r[3],
+            "justification_fr": r[4],
+            "at": r[5],
+        }
+        for r in (
+            conn.execute(
+                "SELECT retro_id, target_unit_id, trigger_unit_id, action_type, justification_fr, created_at FROM v138_retroactive_events WHERE campaign_id=? ORDER BY created_at DESC LIMIT 25",
+                (cid,),
+            ).fetchall()
+            if "v138_retroactive_events" in tabs
+            else []
+        )
+    ]
+    comp_highlights = read_comprehension_log_v138(conn, campaign_id=cid, limit=25)
 
     final_report = {
         "campaign_id": cid,
@@ -1479,19 +1664,32 @@ def _finalize_campaign_in_worker(
         },
         "by_tree_delta": by_tree_delta,
         "by_domain_delta": by_domain_delta,
+        "six_way_epistemic_separation": {
+            "parcouru": metrics["items_examined"],
+            "extrait": metrics["propositions_extracted"],
+            "corrobore": metrics["corroborations_verified"],
+            "calcule": 0,
+            "integre": metrics["real_units_acquired"] + metrics["locks_lifted"] + metrics["bridges_created"],
+            "utilise_brody": 0,
+            "note": "Séparation stricte V1.38 : une affirmation issue d'une seule source reste extrait/candidat, jamais fait validé ; calcule et utilise_brody ne comptent que les exécutions réelles attestées.",
+        },
         "four_level_epistemic_distinction": {
             "demonstration_fixtures_total": demo_cnt,
             "extraction_propositions_in_campaign": metrics["propositions_extracted"],
             "corroboration_independent_in_campaign": metrics["corroborations_verified"],
             "brody_real_mobilization_attested_turns": 0,
-            "note": "La campagne locale effectue l'extraction et la qualification 7 slots ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés.",
+            "note": "La campagne locale effectue l'extraction, la qualification 7 slots et les levées rétroactives ; la mobilisation Brody MEGA11 n'est comptée que lors de tours conversationnels attestés.",
         },
+        "retroactive_improvements": retro_improvements,
+        "comprehension_highlights": comp_highlights,
         "outcomes": {
-            "succeeded": metrics["real_units_acquired"] + metrics["corroborations_verified"],
+            "succeeded": metrics["real_units_acquired"] + metrics["corroborations_verified"] + metrics["locks_lifted"],
+            "retro_locks_lifted": metrics["locks_lifted"],
+            "bridges_created": metrics["bridges_created"],
             "pending_references_to_resume": metrics["pending_references_added"],
             "rejected_copies_or_scope_mismatches": metrics["copies_or_mismatches_rejected"],
             "quarantined_invalid": metrics["quarantined_count"],
-            "reason_summary": f"Campagne clôturée ({end_status}) après {metrics['items_examined']} entrées examinées et +{metrics['real_units_acquired']} connaissances acquises.",
+            "reason_summary": f"Campagne clôturée ({end_status}) après {metrics['items_examined']} entrées parcourues, +{metrics['real_units_acquired']} acquises, {metrics['locks_lifted']} verrou(x) levé(s) et {metrics['bridges_created']} pont(s) inter-arbres.",
         },
         "newly_acquired_units": newly_acquired[:25],
         "governance": {
@@ -1548,7 +1746,8 @@ def _step_active_v137_campaign_in_worker(
                min_free_disk_gb, scope_kinds_json, started_at, elapsed_seconds, items_examined,
                propositions_extracted, real_units_acquired, corroborations_verified,
                copies_or_mismatches_rejected, pending_references_added, pending_references_resolved,
-               dependents_reevaluated, quarantined_count, external_network_attempts, initial_snapshot_json
+               dependents_reevaluated, quarantined_count, external_network_attempts, initial_snapshot_json,
+               retro_reevaluated, locks_lifted, bridges_created, convergence_reached
         FROM v137_campaigns
         WHERE status IN ('RUNNING', 'STOP_REQUESTED')
         ORDER BY started_at ASC LIMIT 1
@@ -1579,29 +1778,34 @@ def _step_active_v137_campaign_in_worker(
         "quarantined_count": int(row[18] or 0),
         "external_network_attempts": int(row[19] or 0),
         "initial_snapshot_json": row[20] or "{}",
+        "retro_reevaluated": int(row[21] or 0),
+        "locks_lifted": int(row[22] or 0),
+        "bridges_created": int(row[23] or 0),
+        "convergence_reached": int(row[24] or 0),
     }
     cid = camp["campaign_id"]
     mode = camp["stop_mode"]
     lim_items = camp["target_max_items"]
     lim_dur = camp["target_max_duration_s"]
+    eff_elapsed = round(camp["elapsed_seconds"] + _v138_clock_offset_s(conn), 2)
 
     if camp["status"] == "STOP_REQUESTED" or stop_event.is_set():
-        _finalize_campaign_in_worker(conn, sdir, cid, "STOPPED_BY_FOUNDER", camp, camp["elapsed_seconds"])
+        _finalize_campaign_in_worker(conn, sdir, cid, "STOPPED_BY_FOUNDER", camp, eff_elapsed)
         return True
 
     if get_free_disk_gb(sdir) < camp["min_free_disk_gb"]:
-        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, camp["elapsed_seconds"])
+        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, eff_elapsed)
         return True
 
-    if mode in ("MAX_DURATION", "ITEMS_AND_DURATION") and lim_dur > 0 and camp["elapsed_seconds"] >= lim_dur:
-        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, camp["elapsed_seconds"])
+    if mode in ("MAX_DURATION", "ITEMS_AND_DURATION") and lim_dur > 0 and eff_elapsed >= lim_dur:
+        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, eff_elapsed)
         return True
     if mode in ("MAX_ITEMS", "ITEMS_AND_DURATION") and lim_items > 0 and camp["items_examined"] >= lim_items:
-        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_ITEMS", camp, camp["elapsed_seconds"])
+        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_ITEMS", camp, eff_elapsed)
         return True
 
-    # Bounded sub-batch size so pause/stop/duration boundaries are crisp and UI updates live!
-    sub_budget = min(max(5, camp["batch_size"]), 14)
+    # Technical transactional batch chunk (NEVER a global campaign cap!).
+    sub_budget = min(max(5, camp["batch_size"]), 20)
     if mode in ("MAX_ITEMS", "ITEMS_AND_DURATION") and lim_items > 0:
         sub_budget = min(sub_budget, max(1, lim_items - camp["items_examined"]))
     if mode == "MAX_DURATION" and lim_dur <= 15:
@@ -1625,7 +1829,7 @@ def _step_active_v137_campaign_in_worker(
     t_b0 = time.perf_counter()
     conn.execute("BEGIN IMMEDIATE")
     _set_control(conn, "runtime_state", "RUNNING_CAMPAIGN")
-    _set_control(conn, "current_task", f"Campagne {cid} · lot en cours ({camp['items_examined']} examinées, +{camp['real_units_acquired']} acquises)")
+    _set_control(conn, "current_task", f"Campagne {cid} · boucle cumulative ({camp['items_examined']} parcourues, +{camp['real_units_acquired']} acquises, {camp['locks_lifted']} verrou(x) levé(s))")
     conn.commit()
     try:
         bres = run_bounded_patrimony_cycle_v136(
@@ -1641,10 +1845,11 @@ def _step_active_v137_campaign_in_worker(
     dt_batch = round(time.perf_counter() - t_b0, 2)
 
     if bres.get("status") == "PAUSED_LOW_DISK_SPACE":
-        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, camp["elapsed_seconds"] + dt_batch)
+        _finalize_campaign_in_worker(conn, sdir, cid, "PAUSED_LOW_DISK_SPACE", camp, eff_elapsed + dt_batch)
         return True
 
     camp["elapsed_seconds"] = round(camp["elapsed_seconds"] + dt_batch, 2)
+    eff_elapsed = round(camp["elapsed_seconds"] + _v138_clock_offset_s(conn), 2)
     camp["items_examined"] += int(bres.get("examined_in_cycle") or 0)
     camp["propositions_extracted"] += int(bres.get("propositions_extracted") or 0)
     camp["real_units_acquired"] += int(bres.get("units_ingested_new") or 0)
@@ -1656,43 +1861,83 @@ def _step_active_v137_campaign_in_worker(
     camp["quarantined_count"] += int(bres.get("quarantined_in_cycle") or 0)
     camp["external_network_attempts"] += int(bres.get("external_network_attempts") or 0)
 
+    # V1.38 Section 2: Cumulative & retroactive loop — unlock older locked units & discover cross-tree bridges!
     src_tree_lbl = ", ".join((camp["scope_kinds"] or ["patrimony"])[:3])
     conn.execute("BEGIN IMMEDIATE")
+    r_pass = run_retroactive_unlock_pass_v138(conn, campaign_id=cid, trigger_unit_ids=bres.get("new_unit_ids") or None)
+    b_pass = discover_cross_tree_bridges_v138(conn, campaign_id=cid)
+    camp["retro_reevaluated"] += int(r_pass.get("retro_reevaluated") or 0)
+    camp["locks_lifted"] += int(r_pass.get("locks_lifted") or 0)
+    camp["pending_references_resolved"] += int(r_pass.get("pending_refs_resolved") or 0)
+    camp["bridges_created"] += int(b_pass.get("bridges_created") or 0)
+
+    no_advance = (
+        int(bres.get("examined_in_cycle") or 0) == 0
+        and int(r_pass.get("retro_reevaluated") or 0) == 0
+        and int(b_pass.get("bridges_created") or 0) == 0
+    )
+    if no_advance and not camp["convergence_reached"]:
+        camp["convergence_reached"] = 1
+        log_comprehension_v138(
+            conn,
+            category="CONVERGENCE",
+            headline_fr="Convergence honnête atteinte sur le patrimoine autorisé",
+            detail_fr="Aucune nouvelle avancée utile ni verrou levable détecté dans les sources autorisées. Le service reste en veille honnête sans jamais fabriquer de connaissances pour remplir la durée.",
+            campaign_id=cid,
+            source_ref=f"convergence:{cid}",
+        )
+        _set_control(conn, "current_task", f"Campagne {cid} · convergence atteinte (en attente de nouvelles sources · zéro fabrication)")
+
     conn.execute(
         """
         UPDATE v137_campaigns
         SET elapsed_seconds=?, items_examined=?, propositions_extracted=?, real_units_acquired=?,
             corroborations_verified=?, copies_or_mismatches_rejected=?, pending_references_added=?,
             pending_references_resolved=?, dependents_reevaluated=?, quarantined_count=?,
-            external_network_attempts=?, current_source_or_tree=?, updated_at=?
+            external_network_attempts=?, retro_reevaluated=?, locks_lifted=?, bridges_created=?,
+            convergence_reached=?, current_source_or_tree=?, updated_at=?
         WHERE campaign_id=?
         """,
         (
             camp["elapsed_seconds"], camp["items_examined"], camp["propositions_extracted"], camp["real_units_acquired"],
             camp["corroborations_verified"], camp["copies_or_mismatches_rejected"], camp["pending_references_added"],
             camp["pending_references_resolved"], camp["dependents_reevaluated"], camp["quarantined_count"],
-            camp["external_network_attempts"], src_tree_lbl, utc_now(), cid,
+            camp["external_network_attempts"], camp["retro_reevaluated"], camp["locks_lifted"], camp["bridges_created"],
+            camp["convergence_reached"], src_tree_lbl, utc_now(), cid,
         ),
     )
-    if int(bres.get("units_ingested_new") or 0) > 0 or int(bres.get("examined_in_cycle") or 0) > 0:
+    if (
+        int(bres.get("units_ingested_new") or 0) > 0
+        or int(bres.get("examined_in_cycle") or 0) > 0
+        or int(r_pass.get("locks_lifted") or 0) > 0
+        or int(b_pass.get("bridges_created") or 0) > 0
+    ):
         _publish_update_event_v137(
             conn,
-            "DERIVED_BATCH_STABILIZED",
+            "DERIVED_BATCH_AND_RETROACTIVE_STABILIZED",
             cid,
-            {"items_examined": camp["items_examined"], "real_units_acquired": camp["real_units_acquired"], "batch_new": int(bres.get("units_ingested_new") or 0)},
+            {
+                "items_examined": camp["items_examined"],
+                "real_units_acquired": camp["real_units_acquired"],
+                "locks_lifted": camp["locks_lifted"],
+                "bridges_created": camp["bridges_created"],
+            },
         )
     conn.commit()
 
     # Check stop conditions right after committing batch!
     cur_st = conn.execute("SELECT status FROM v137_campaigns WHERE campaign_id=?", (cid,)).fetchone()
     if cur_st and cur_st[0] == "STOP_REQUESTED":
-        _finalize_campaign_in_worker(conn, sdir, cid, "STOPPED_BY_FOUNDER", camp, camp["elapsed_seconds"])
+        _finalize_campaign_in_worker(conn, sdir, cid, "STOPPED_BY_FOUNDER", camp, eff_elapsed)
     elif mode in ("MAX_ITEMS", "ITEMS_AND_DURATION") and lim_items > 0 and camp["items_examined"] >= lim_items:
-        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_ITEMS", camp, camp["elapsed_seconds"])
-    elif mode in ("MAX_DURATION", "ITEMS_AND_DURATION") and lim_dur > 0 and camp["elapsed_seconds"] >= lim_dur:
-        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, camp["elapsed_seconds"])
-    elif int(bres.get("examined_in_cycle") or 0) == 0:
-        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_BACKLOG_EXHAUSTED", camp, camp["elapsed_seconds"])
+        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_ITEMS", camp, eff_elapsed)
+    elif mode in ("MAX_DURATION", "ITEMS_AND_DURATION") and lim_dur > 0 and eff_elapsed >= lim_dur:
+        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_MAX_DURATION", camp, eff_elapsed)
+    elif no_advance:
+        if mode == "MAX_DURATION" and lim_dur > 0 and eff_elapsed < lim_dur:
+            # Stay honestly converged without fabricating knowledge until duration expires or new sources arrive!
+            return False
+        _finalize_campaign_in_worker(conn, sdir, cid, "COMPLETED_CONVERGENCE_REACHED", camp, eff_elapsed)
     return True
 
 
@@ -1707,9 +1952,8 @@ def start_founder_campaign_v137(
     state_dir: str | Path = DEFAULT_V135_STATE_DIR,
     ensure_worker: bool = True,
 ) -> dict[str, Any]:
-    """V1.37 Section 6: Queue a founder-bounded campaign in the persistent service DB & ensure the ONE
-    standalone detached worker is running (ZERO autonomous campaign threads inside the HTTP server;
-    closing the Rust UI window NEVER stops the campaign!)."""
+    """V1.37–V1.38 Section 1: Queue a founder-governed continuous learning campaign with ZERO artificial 4h/50k caps.
+    Time or volume is ONLY a limit when expressly selected by the founder; batch sizes are strictly technical chunks."""
     sdir = Path(state_dir).resolve()
     sdir.mkdir(parents=True, exist_ok=True)
     cfg = load_or_init_budget_config_v136(sdir)
@@ -1717,18 +1961,23 @@ def start_founder_campaign_v137(
     mode = str(stop_mode or "MAX_ITEMS").strip().upper()
     if mode not in ("MAX_ITEMS", "MAX_DURATION", "ITEMS_AND_DURATION"):
         mode = "MAX_ITEMS"
-    lim_items = max(0, min(int(max_items or 0), 50000))
-    lim_dur = max(0, min(int(max_duration_seconds or 0), 14400))
-    if mode == "MAX_ITEMS" and lim_items <= 0:
-        lim_items = 60
-    if mode == "MAX_DURATION" and lim_dur <= 0:
-        lim_dur = 60
-    if mode == "ITEMS_AND_DURATION":
+    # V1.38 Section 1: NO artificial 50,000-item or 14,400s (4h) global ceilings!
+    lim_items = max(0, int(max_items or 0))
+    lim_dur = max(0, int(max_duration_seconds or 0))
+    if mode == "MAX_ITEMS":
+        if lim_items <= 0:
+            lim_items = 60
+        lim_dur = 0  # Only item limit was chosen
+    elif mode == "MAX_DURATION":
+        if lim_dur <= 0:
+            lim_dur = 300
+        lim_items = 0  # Only duration was chosen (no artificial item cap!)
+    elif mode == "ITEMS_AND_DURATION":
         if lim_items <= 0:
             lim_items = 200
         if lim_dur <= 0:
-            lim_dur = 120
-    eff_batch = max(5, min(int(batch_size or 20), 50))
+            lim_dur = 300
+    eff_batch = max(5, min(int(batch_size or 20), 100))
     eff_disk = max(2.0, float(min_free_disk_gb or cfg.get("min_free_disk_gb", 10.0)))
     kinds = [str(k) for k in (scope_kinds or cfg.get("allowed_canonical_kinds") or DEFAULT_V136_BUDGET_CONFIG["allowed_canonical_kinds"]) if str(k).strip()]
 
@@ -1748,7 +1997,7 @@ def start_founder_campaign_v137(
                 "canonical_db_mutated": False,
             }
 
-        cid = "camp137_" + now_ts.replace(":", "").replace("-", "").replace(".", "")[:18] + "_" + _sha256_str(f"{mode}|{lim_items}|{lim_dur}|{time.time_ns()}")[:6]
+        cid = "camp138_" + now_ts.replace(":", "").replace("-", "").replace(".", "")[:18] + "_" + _sha256_str(f"{mode}|{lim_items}|{lim_dur}|{time.time_ns()}")[:6]
         init_snap = _take_light_snapshot_v137(conn)
         conn.execute("BEGIN IMMEDIATE")
         conn.execute(
@@ -1766,11 +2015,20 @@ def start_founder_campaign_v137(
         )
         _set_control(conn, "desired_state", "RUNNING")
         _set_control(conn, "runtime_state", "RUNNING_CAMPAIGN")
-        _set_control(conn, "current_task", f"Campagne {cid} démarrée ({mode} : {lim_items} élém. / {lim_dur}s)")
+        lim_desc = f"{lim_dur}s" if mode == "MAX_DURATION" else (f"{lim_items} élém." if mode == "MAX_ITEMS" else f"{lim_items} élém. / {lim_dur}s")
+        _set_control(conn, "current_task", f"Campagne {cid} démarrée ({mode} : {lim_desc})")
+        log_comprehension_v138(
+            conn,
+            category="NOTION_EXAMINEE",
+            headline_fr=f"Campagne lancée par le fondateur ({lim_desc})",
+            detail_fr=f"Boucle cumulative et rétroactive activée sur les familles {', '.join(kinds[:4])} (lots techniques de {eff_batch}, garde disque {eff_disk} GB, sans plafond artificiel).",
+            campaign_id=cid,
+            source_ref=f"campaign:{cid}",
+        )
         _log_journal(
             conn,
-            "V137_CAMPAIGN_STARTED",
-            {"campaign_id": cid, "stop_mode": mode, "max_items": lim_items, "max_duration_s": lim_dur, "batch_size": eff_batch, "min_free_disk_gb": eff_disk},
+            "V138_CAMPAIGN_STARTED",
+            {"campaign_id": cid, "stop_mode": mode, "max_items": lim_items, "max_duration_s": lim_dur, "batch_size": eff_batch, "min_free_disk_gb": eff_disk, "artificial_caps_removed": True},
         )
         conn.commit()
     finally:
@@ -1908,8 +2166,26 @@ def get_founder_campaign_report_v137(
         conn.close()
 
 
+def get_comprehension_log_endpoint_v138(
+    *,
+    campaign_id: str | None = None,
+    limit: int = 40,
+    state_dir: str | Path = DEFAULT_V135_STATE_DIR,
+) -> dict[str, Any]:
+    """V1.38 Section 3: Read-only clickable plain-French comprehension journal."""
+    dbp = _db_path_for(Path(state_dir).resolve())
+    if not dbp.is_file():
+        return {"status": "OK", "version": "1.38", "read_only": True, "count": 0, "entries": []}
+    conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
+    try:
+        entries = read_comprehension_log_v138(conn, campaign_id=campaign_id, limit=limit)
+        return {"status": "OK", "version": "1.38", "read_only": True, "count": len(entries), "entries": entries}
+    finally:
+        conn.close()
+
+
 def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_STATE_DIR) -> dict[str, Any]:
-    """Fast (<20ms) complete payload for the independent `Apprentissage autonome` workspace tab (Sections 3, 4, 5)."""
+    """Fast (<20ms) complete payload for the independent `Apprentissage autonome` workspace tab (V1.37–V1.38)."""
     sdir = Path(state_dir).resolve()
     live = get_live_service_monitor_v136(state_dir=sdir)
     dbp = _db_path_for(sdir)
@@ -1920,6 +2196,12 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
     relations_total = 0
     candidates_count = 0
     corroborated_count = 0
+    comprehension_log: list[dict[str, Any]] = []
+    retro_total = 0
+    locks_lifted_total = 0
+    bridges_total = 0
+    retro_recent: list[dict[str, Any]] = []
+    propositions_total = 0
 
     if dbp.is_file():
         conn = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
@@ -1928,12 +2210,38 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
             relations_total = int(conn.execute("SELECT COUNT(*) FROM v135_relations").fetchone()[0])
             candidates_count = int(conn.execute("SELECT COUNT(*) FROM v135_units WHERE promotion_gate LIKE 'CANDIDATE%'").fetchone()[0])
             corroborated_count = int(conn.execute("SELECT COUNT(*) FROM v135_units WHERE independent_sources_count >= 2").fetchone()[0])
+            bridges_total = int(conn.execute("SELECT COUNT(*) FROM v135_relations WHERE relation_type='CROSS_TREE_BRIDGE_V138'").fetchone()[0])
+            if "v136_backlog_cursor" in tabs:
+                r_pr = conn.execute("SELECT COALESCE(SUM(extracted_propositions_total), 0) FROM v136_backlog_cursor").fetchone()
+                propositions_total = int(r_pr[0] or 0)
             if "v137_update_events" in tabs:
                 r_ev = conn.execute("SELECT COALESCE(MAX(event_seq), 0) FROM v137_update_events").fetchone()
                 latest_event_seq = int(r_ev[0] or 0)
+            if "v138_comprehension_log" in tabs:
+                comprehension_log = read_comprehension_log_v138(conn, limit=40)
+            if "v138_retroactive_events" in tabs:
+                retro_total = int(conn.execute("SELECT COUNT(*) FROM v138_retroactive_events").fetchone()[0])
+                locks_lifted_total = int(conn.execute("SELECT COUNT(*) FROM v138_retroactive_events WHERE action_type IN ('LOCK_UNLOCKED_BY_NEW_ACQUISITION','PENDING_REF_RESOLVED_BY_NEW_ACQUISITION')").fetchone()[0])
+                retro_recent = [
+                    {
+                        "retro_id": r[0],
+                        "target_unit_id": r[1],
+                        "trigger_unit_id": r[2],
+                        "action_type": r[3],
+                        "justification_fr": r[4],
+                        "at": r[5],
+                    }
+                    for r in conn.execute(
+                        "SELECT retro_id, target_unit_id, trigger_unit_id, action_type, justification_fr, created_at FROM v138_retroactive_events ORDER BY created_at DESC LIMIT 8"
+                    ).fetchall()
+                ]
             if "v137_campaigns" in tabs:
                 cols = {r[1] for r in conn.execute("PRAGMA table_info(v137_campaigns)").fetchall()}
                 src_col = "current_source_or_tree" if "current_source_or_tree" in cols else "''"
+                rr_col = "retro_reevaluated" if "retro_reevaluated" in cols else "0"
+                ll_col = "locks_lifted" if "locks_lifted" in cols else "0"
+                br_col = "bridges_created" if "bridges_created" in cols else "0"
+                cv_col = "convergence_reached" if "convergence_reached" in cols else "0"
                 for r in conn.execute(
                     f"""
                     SELECT campaign_id, status, stop_mode, target_max_items, target_max_duration_s, batch_size,
@@ -1941,8 +2249,8 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                            propositions_extracted, real_units_acquired, corroborations_verified,
                            copies_or_mismatches_rejected, pending_references_added, pending_references_resolved,
                            dependents_reevaluated, quarantined_count, external_network_attempts,
-                           (final_report_json IS NOT NULL) AS has_report, {src_col}
-                    FROM v137_campaigns ORDER BY started_at DESC LIMIT 15
+                           (final_report_json IS NOT NULL) AS has_report, {src_col}, {rr_col}, {ll_col}, {br_col}, {cv_col}
+                    FROM v137_campaigns ORDER BY started_at DESC LIMIT 20
                     """
                 ).fetchall():
                     lim_i = int(r[3] or 0)
@@ -1974,6 +2282,10 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
                         "external_network_attempts": r[19],
                         "has_final_report": bool(r[20]),
                         "current_source_or_tree": r[21] or "",
+                        "retro_reevaluated": int(r[22] or 0),
+                        "locks_lifted": int(r[23] or 0),
+                        "bridges_created": int(r[24] or 0),
+                        "convergence_reached": bool(r[25]),
                     }
                     campaigns.append(cobj)
                     if active_campaign is None and r[1] in ("RUNNING", "PAUSED", "STOP_REQUESTED"):
@@ -1985,7 +2297,6 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
             conn.close()
 
     # Section 3 STRICT 6-state discipline: EN ATTENTE / EN COURS / EN PAUSE / TERMINÉ / BLOQUÉ / ARRÊTÉ
-    # Rule: "Un service en attente ne doit jamais être affiché comme en train d'apprendre."
     rt = live.get("runtime_state", "STOPPED")
     if rt == "PAUSED_LOW_DISK_SPACE" or (active_campaign and active_campaign["status"] == "PAUSED_LOW_DISK_SPACE"):
         state_6 = "BLOQUÉ"
@@ -2017,10 +2328,20 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
     live["data_origin_separation"]["candidates_count"] = candidates_count
     live["data_origin_separation"]["corroborated_count"] = corroborated_count
 
+    six_way_totals = {
+        "parcouru": int(live["patrimony_progress"]["examined_cumulative"]),
+        "extrait": max(propositions_total, int(live["data_origin_separation"]["real_acquisitions_count"])),
+        "corrobore": corroborated_count,
+        "calcule": 0,
+        "integre": int(live["data_origin_separation"]["real_acquisitions_count"]) + locks_lifted_total + bridges_total,
+        "utilise_brody": 0,
+    }
+
     return {
         "status": "OK",
-        "version": "1.37",
+        "version": "1.38",
         "independent_workspace": True,
+        "artificial_caps_removed": True,
         "state_6_enum": ["EN ATTENTE", "EN COURS", "EN PAUSE", "TERMINÉ", "BLOQUÉ", "ARRÊTÉ"],
         "display_state_fr": state_6,
         "display_badge_cls": badge_6,
@@ -2029,7 +2350,15 @@ def get_learning_workspace_status_v137(*, state_dir: str | Path = DEFAULT_V135_S
         "active_campaign": active_campaign,
         "campaigns_history": campaigns,
         "latest_final_report": latest_report,
-        "world_graph_revision_token": f"{latest_event_seq}:{live['patrimony_progress']['examined_cumulative']}:{live['data_origin_separation']['real_acquisitions_count']}",
+        "comprehension_log": comprehension_log,
+        "retroactive_summary": {
+            "retro_reevaluated_total": retro_total,
+            "locks_lifted_total": locks_lifted_total,
+            "bridges_created_total": bridges_total,
+            "recent": retro_recent,
+        },
+        "six_way_totals": six_way_totals,
+        "world_graph_revision_token": f"{latest_event_seq}:{live['patrimony_progress']['examined_cumulative']}:{live['data_origin_separation']['real_acquisitions_count']}:{locks_lifted_total}",
         "governance": {**live["governance"], "http_server_autonomous_threads": 0, "survives_ui_close": True},
     }
 
