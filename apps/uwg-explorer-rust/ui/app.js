@@ -2231,6 +2231,52 @@
         '</div>';
     }
 
+    // V1.33 Cognitive Patrimony Spreading across ALL 34 Trees, 980 Noise Ventilation, Multi-Branch Implicit Isolation, Uncapped Chains, Targeted Invalidation & 7 FR/EN Cases
+    const cog33 = data.cognitive_spreading_v133 || {};
+    const cases33 = cog33.blind_qualification_cases || [];
+    const bsum33 = cog33.blind_qualification_summary || {};
+    if (cases33.length || cog33.status === "OK") {
+      const ch33 = cog33.chains_v133_counts || {};
+      const nv33 = cog33.noise_980_ventilation || {};
+      const gs33 = cog33.generic_senses_stats || {};
+      html += '<div class="chain-grid" style="margin-bottom:14px;">' +
+        '<div class="chain-step" style="border-color:rgba(129,140,248,0.6);">' +
+          '<div class="chain-kicker">Étendage cognitif V1.33 · FR/EN, paraphrases, négation &amp; mémoire (' + (bsum33.blind_cases_passed || 0) + '/' + (bsum33.blind_cases_total || cases33.length) + ' PASS)</div>' +
+          cases33.map(c => {
+            const eu = c.uwg_generic_execution || {};
+            const ms = c.meaning_retrieval_summary || {};
+            const fs = (c.evaluation && c.evaluation.four_stage_measurement) || {};
+            const offSt = (c.without_uwg && c.without_uwg.status) || "?";
+            const onSt = (c.with_uwg && c.with_uwg.status) || "?";
+            const isOk = c.evaluation && c.evaluation.passed;
+            const valStr = eu.final_value != null
+              ? (String(eu.final_value) + " " + (eu.final_unit || "")).trim()
+              : (ms.hits_count ? ("Sens (" + ms.hits_count + " hits · " + (ms.trees_mobilized || []).slice(0, 3).join(",") + ")") : "Abstention (0)");
+            const fstr = (fs.stage_1_reception ? "1" : "0") + "/" + (fs.stage_2_native_selection ? "1" : "0") + "/" + (fs.stage_3_native_execution ? "1" : "0") + "/" + (fs.stage_4_effective_response_influence ? "1" : "0");
+            return '<div class="link-row" style="margin-bottom:5px;border-color:rgba(129,140,248,0.35);cursor:default;">' +
+              '<div class="link-target" style="flex-wrap:wrap;gap:4px;"><span><b>' + esc(c.case_id) + '</b></span>' +
+                '<span class="tag ' + (isOk ? "t-est" : "t-gap") + '">' + esc(offSt + " → " + onSt) + '</span>' +
+                '<span class="tag t-proof">' + esc(c.cognitive_mode || "—") + ' · R/S/E/I ' + fstr + '</span></div>' +
+              '<div class="muted" style="font-size:0.7rem;">Lang : <code>' + esc(c.language || "—") + '</code> · Résultat : <code>' + esc(valStr) + '</code>' + (c.memory_continuity_used ? ' · <b>Mémoire multi-tour</b>' : '') + '</div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        '<div class="chain-step">' +
+          '<div class="chain-kicker">Couverture 34/34 arbres V1.33 · Bruit 980 ventilé, chaînes non plafonnées &amp; invalidation</div>' +
+          '<div class="pill-wrap" style="margin-bottom:6px;">' +
+            '<span class="tag t-est">Arbres couverts : ' + (cog33.trees_covered_count || 0) + '/34 (' + fmtNum(cog33.patrimony_active_cognitive_units_v133 || 0) + ' unités)</span>' +
+            '<span class="tag t-law">L4 V1.33 : +' + (cog33.l4_new_contracts_v133_count || 0) + ' (total ' + (cog33.total_operational_contracts_v129_to_v133 || 0) + ')</span>' +
+            '<span class="tag t-proof">Chaînes E2E : ' + (ch33.chain_executed_end_to_end_total || 0) + '/' + (ch33.chain_composed_verified_total || 0) + ' (0 plafond · ' + (ch33.rejections_total || 0) + ' rejets)</span>' +
+            '<span class="tag t-conf">Bornes unité retirées : ' + (gs33.v133_unit_inferred_bounds_stripped || 0) + '</span>' +
+          '</div>' +
+          '<div class="muted" style="font-size:0.71rem;margin-bottom:5px;"><b>Bruit/OCR 980 ventilé :</b> Code <b>' + (nv33.GENUINE_CODE_OR_DOCTEST_NOISE || 0) + '</b> · OCR corrompu (non forcé) <b>' + (nv33.CORRUPTED_UNRECOVERABLE_OCR || 0) + '</b> · Concept récupéré <b>' + (nv33.RECOVERABLE_TEXT_OR_CONCEPT_FRAGMENT || 0) + '</b> · Éq. isolée multi-branches <b>' + (nv33.RECOVERABLE_EQUATION_OR_CONSTRAINT_CANDIDATE || 0) + '</b>.</div>' +
+          '<div class="link-row" style="cursor:default;margin-bottom:4px;"><b>Boucle continue &amp; Honnêteté patrimoniale</b>' +
+            '<div class="muted" style="font-size:0.7rem;">File : <code>' + esc(cog33.queue_status || "—") + '</code> (couverture réelle <b>' + esc(String(cog33.patrimony_assimilation_coverage_pct || 0)) + '%</b> des 208 346 nœuds) · Invalidation ciblée : <code>' + String(Boolean(bsum33.targeted_invalidation_verified)) + '</code> · Non rattachés Tree34 : <b>' + (cog33.unattached_tree34_honest_count || 0) + '</b> · FREEZE=HOLD.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
     // V1.32 Autonomous Cumulative Acquisition & Deep Semantic Propagation Panel (Resume Proof, Auto Senses, Non-Calculable Mobilizable Knowledge, Strict Anti-Ouroboros 3-State Chains, 6 Numeric+Non-Numeric Cases)
     const acq32 = data.autonomous_acquisition_v132 || {};
     const cases32 = acq32.blind_qualification_cases || [];

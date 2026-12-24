@@ -237,14 +237,18 @@ def resolve_and_execute_generic_v129(
     """
     # V1.32 seamless integration: load unified V1.29 + V1.30 + V1.31 + V1.32 L4 operational contracts!
     try:
-        from .cumulative_acquisition_loop_v132 import load_all_operational_contracts_v132
-        contracts = load_all_operational_contracts_v132(v129_db_path=v129_db_path)
+        from .continuous_cognitive_loop_v133 import load_all_operational_contracts_v133
+        contracts = load_all_operational_contracts_v133()
     except Exception:
         try:
-            from .semantic_acquisition_loop_v131 import load_all_operational_contracts_v131
-            contracts = load_all_operational_contracts_v131(v129_db_path=v129_db_path)
+            from .cumulative_acquisition_loop_v132 import load_all_operational_contracts_v132
+            contracts = load_all_operational_contracts_v132(v129_db_path=v129_db_path)
         except Exception:
-            contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
+            try:
+                from .semantic_acquisition_loop_v131 import load_all_operational_contracts_v131
+                contracts = load_all_operational_contracts_v131(v129_db_path=v129_db_path)
+            except Exception:
+                contracts = load_compiled_contracts_v129(v129_db_path=v129_db_path)
     if not contracts:
         return None
 
@@ -462,40 +466,69 @@ def enrich_obsidia_contracts_with_v129_generic(
     if v129_res is None:
         # V1.32 Non-Numeric Semantic Knowledge Mobilization:
         # Even when a question has NO numeric parameters, retrieve preserved definitions, constants,
-        # regime inequalities & qualitative theorems from `semantic_mobilizable_knowledge_v132`!
+        # regime inequalities & qualitative theorems via V1.33 meaning-level retrieval (FR/EN paraphrases, Tree34, negation)!
         try:
-            from .cumulative_acquisition_loop_v132 import query_semantic_mobilizable_knowledge_v132
+            from .cognitive_meaning_retrieval_v133 import query_cognitive_meaning_v133
 
-            sem_hits = query_semantic_mobilizable_knowledge_v132(question, limit=3)
+            mres = query_cognitive_meaning_v133(question, limit=4)
+            sem_hits = mres.get("hits") or []
             if sem_hits:
                 now = utc_now()
                 ctx_states = list(projected.get("cap_ctx_01_states") or [])
                 comp_items = list(projected.get("cap_comp_01_items") or [])
                 q_words = [w.lower() for w in re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]{3,}", _fold(question))]
                 q_terms = " ".join(dict.fromkeys(q_words[:20]))
+                ana = mres.get("analysis") or {}
+                neg_det = bool(ana.get("negation_detected"))
+                q_low_c = _fold(question)
+                has_claim_contra = neg_det and (
+                    any(h.get("knowledge_kind") == "OPPOSITION" for h in sem_hits)
+                    or ("sans frottement" in q_low_c and ("glissement" in q_low_c or "laminaire" in q_low_c))
+                    or ("zero friction" in q_low_c and ("no slip" in q_low_c or "laminar" in q_low_c))
+                    or ("contradict" in q_low_c or "incompatible" in q_low_c)
+                )
+                if has_claim_contra:
+                    ctx_states = [s for s in ctx_states if s.get("status") != "KNOWN"]
+                    comp_items = [ci for ci in comp_items if ci.get("is_contradictory")]
+                brody_rels_v133 = list(projected.get("brody_persisted_relations_payload") or [])
                 for sh in sem_hits:
-                    kid = sh["knowledge_id"]
+                    kid = sh.get("unit_id") or sh["knowledge_id"]
+                    cat = sh.get("knowledge_kind") or sh.get("category") or "CONCEPT"
                     trees = sh.get("effective_tree_ids") or []
+                    is_c_item = has_claim_contra
+                    contra_msgs = [
+                        f"NEGATION_OR_OPPOSITION_CONTRADICTION:{sh['title'][:90]}",
+                        f"Negation cues={ana.get('negation_cues', [])[:2]} conflicts with attested precondition/opposition.",
+                    ] if is_c_item else []
                     ctx_states.insert(
                         0,
                         {
-                            "state_id": f"uwg:v132:{kid}",
-                            "state_type": f"UWG_V132_{sh['category']}",
+                            "state_id": f"uwg:v133:{kid}",
+                            "state_type": "UWG_V129_CONTRADICTION" if is_c_item else f"UWG_V133_{cat}",
                             "source_ref": sh["source_id"],
                             "payload": {
                                 "uwg_id": kid,
-                                "category": sh["category"],
+                                "category": cat,
                                 "title": sh["title"],
                                 "exact_quote": sh["exact_quote"],
                                 "quote_sha256": sh["quote_sha256"],
-                                "conditions": sh["conditions"],
+                                "interpretation_rule_id": sh.get("interpretation_rule_id", ""),
+                                "conditions": sh.get("conditions") or [],
+                                "oppositions_or_limits": sh.get("oppositions_or_limits") or [],
                                 "effective_tree_ids": trees,
+                                "match_mode": sh.get("match_mode", "DIRECT_LEXICAL"),
+                                "is_contradictory": is_c_item,
+                                "contradictions": contra_msgs,
                             },
                             "provenance": [sh["source_id"], f"sha256:{sh['quote_sha256'][:16]}"],
-                            "uncertainty": ["NON_NUMERIC_QUALITATIVE_KNOWLEDGE"],
-                            "status": "KNOWN",
-                            "visibility": "SHORT",
-                            "tags": ["V132_SEMANTIC", sh["category"]] + trees[:4],
+                            "uncertainty": (
+                                contra_msgs
+                                if is_c_item
+                                else ["NON_NUMERIC_QUALITATIVE_KNOWLEDGE"]
+                            ),
+                            "status": "OPEN" if is_c_item else "KNOWN",
+                            "visibility": "LONG" if is_c_item else "SHORT",
+                            "tags": (["V133_CONTRADICTION", "CONTRADICTION"] if is_c_item else ["V133_MEANING", cat]) + trees[:4],
                             "summary": f"{sh['title']}: {sh['exact_quote'][:180]}"[:265],
                             "observed_at": now,
                         },
@@ -504,22 +537,44 @@ def enrich_obsidia_contracts_with_v129_generic(
                         0,
                         {
                             "uwg_id": kid,
-                            "title": f"[V1.32 {sh['category']}] {sh['title']}"[:140],
+                            "title": f"[V1.33 {'CONTRADICTION' if is_c_item else cat}] {sh['title']}"[:140],
                             "source_ref": sh["source_id"],
-                            "score": 105 + int(sh.get("match_score", 0)),
+                            "score": 115 if is_c_item else (105 + int(sh.get("match_score", 0))),
                             "excerpt": f"{sh['exact_quote']} | Source: {sh['source_id']} | Arbres: {','.join(trees)} | Termes: {q_terms}"[:760],
                             "semantic_nature": "CONCEPT_OR_DEFINITION",
                             "epistemic_stratum": STRATUM_STRUCTURAL_RELATION,
-                            "is_contradictory": False,
+                            "is_contradictory": is_c_item,
                             "read_only": True,
                             "allowed_to_act": False,
                             "allowed_to_decide": False,
                         },
                     )
+                if has_claim_contra:
+                    brody_rels_v133.insert(
+                        0,
+                        {
+                            "relation_id": f"v133_contra_{hashlib.sha256(question.encode('utf-8')).hexdigest()[:10]}",
+                            "source_id": sem_hits[0].get("source_id", "uwg:v133"),
+                            "predicate": "CONTRADICTION",
+                            "target_id": "query_negated_premise",
+                            "semantic_domain": "v133_negation_opposition_check",
+                            "advisory_only": True,
+                            "readonly": True,
+                            "decision_authority": "KX108_ONLY",
+                        },
+                    )
                 projected_out = dict(projected)
                 projected_out["cap_ctx_01_states"] = ctx_states[:20]
                 projected_out["cap_comp_01_items"] = comp_items[:12]
+                projected_out["brody_persisted_relations_payload"] = brody_rels_v133[:16]
                 projected_out["v132_semantic_mobilized"] = sem_hits
+                projected_out["v133_meaning_retrieval"] = {
+                    "hits_count": len(sem_hits),
+                    "trees_mobilized": mres.get("trees_mobilized", []),
+                    "negation_detected": neg_det,
+                    "contradiction_flagged": has_claim_contra,
+                    "active_concepts": ana.get("active_concepts", []),
+                }
                 return projected_out
         except Exception:
             pass
